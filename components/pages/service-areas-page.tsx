@@ -56,25 +56,34 @@ const copy = {
 
 const kindLabel: Record<Locale, Record<AreaContent["kind"], string>> = {
   en: {
+    metro: "Main city",
     city: "City",
+    subcity: "Sub-city",
     district: "District",
     town: "Town",
+    subtown: "Neighbourhood",
     kampung: "Kampung",
     commercial: "Commercial area",
     landmark: "Landmark area",
   },
   ms: {
+    metro: "Bandar utama",
     city: "Bandar",
+    subcity: "Sub-bandar",
     district: "Daerah",
     town: "Bandar kecil",
+    subtown: "Kawasan kejiranan",
     kampung: "Kampung",
     commercial: "Kawasan komersial",
     landmark: "Kawasan mercu tanda",
   },
   zh: {
+    metro: "主要城市",
     city: "城市",
+    subcity: "次级城市",
     district: "行政区",
     town: "城镇",
+    subtown: "社区",
     kampung: "甘榜",
     commercial: "商业区",
     landmark: "地标区",
@@ -111,29 +120,33 @@ export function ServiceAreasPage({ locale }: { locale: Locale }) {
                 <p className="mt-1.5 text-[12.5px] leading-relaxed text-ink-500">
                   {c.detail}
                 </p>
-                <ul className="mt-3.5 flex flex-col gap-1">
-                  {group.areas.map((area) => (
-                    <li key={area.slug}>
-                      <Link
-                        href={`${href(locale, "serviceAreas")}/${area.slug}`}
-                        className="group flex items-center justify-between gap-2 rounded-lg px-2 py-1.5 transition hover:bg-brand-50"
-                      >
-                        <span className="flex flex-col">
-                          <span className="text-[12.5px] font-semibold text-ink-800 group-hover:text-brand-700">
-                            {area.name[locale]}
-                          </span>
-                          <span className="text-[11px] text-ink-400">
-                            {kindLabel[locale][area.kind]}
-                          </span>
-                        </span>
-                        <ArrowRight
-                          aria-hidden
-                          className="size-3 shrink-0 text-ink-300 transition group-hover:translate-x-0.5 group-hover:text-brand-600"
-                        />
-                      </Link>
-                    </li>
+                <div className="mt-3.5 flex flex-col gap-3">
+                  {group.tiers.map((tier) => (
+                    <div key={tier.kind}>
+                      <h3 className="px-2 text-[10.5px] font-bold uppercase tracking-[0.09em] text-ink-400">
+                        {kindLabel[locale][tier.kind]}
+                      </h3>
+                      <ul className="mt-1 flex flex-col gap-0.5">
+                        {tier.areas.map((area) => (
+                          <li key={area.slug}>
+                            <Link
+                              href={`${href(locale, "serviceAreas")}/${area.slug}`}
+                              className="group flex items-center justify-between gap-2 rounded-lg px-2 py-1.5 transition hover:bg-brand-50"
+                            >
+                              <span className="text-[12.5px] font-semibold text-ink-800 group-hover:text-brand-700">
+                                {area.name[locale]}
+                              </span>
+                              <ArrowRight
+                                aria-hidden
+                                className="size-3 shrink-0 text-ink-300 transition group-hover:translate-x-0.5 group-hover:text-brand-600"
+                              />
+                            </Link>
+                          </li>
+                        ))}
+                      </ul>
+                    </div>
                   ))}
-                </ul>
+                </div>
               </div>
             ))}
           </div>

@@ -59,7 +59,16 @@ export interface ProblemContent {
  * industrial estates and shop-lot zones. `landmark` covers places customers name
  * by destination (KLCC, Bukit Bintang).
  */
-export type AreaKind = "city" | "district" | "town" | "kampung" | "commercial" | "landmark";
+export type AreaKind =
+  | "metro"
+  | "city"
+  | "subcity"
+  | "town"
+  | "subtown"
+  | "kampung"
+  | "commercial"
+  | "district"
+  | "landmark";
 
 export interface AreaContent {
   /** URL slug — identical across all three languages (proper noun). */

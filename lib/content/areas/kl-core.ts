@@ -16,7 +16,7 @@ import type { AreaContent } from "@/lib/content/types";
 
 export const kualaLumpurCity: AreaContent = {
   slug: "kuala-lumpur-city",
-  kind: "city",
+  kind: "metro",
   name: { en: "Kuala Lumpur City Centre", ms: "Pusat Bandar Kuala Lumpur", zh: "吉隆坡市中心" },
   region: { en: "Kuala Lumpur", ms: "Kuala Lumpur", zh: "吉隆坡" },
   headline: {
@@ -155,7 +155,7 @@ export const kualaLumpurCity: AreaContent = {
 
 export const bukitBintang: AreaContent = {
   slug: "bukit-bintang",
-  kind: "landmark",
+  kind: "commercial",
   name: { en: "Bukit Bintang", ms: "Bukit Bintang", zh: "武吉免登" },
   region: { en: "Kuala Lumpur", ms: "Kuala Lumpur", zh: "吉隆坡" },
   parent: { en: "Kuala Lumpur City Centre", ms: "Pusat Bandar Kuala Lumpur", zh: "吉隆坡市中心" },

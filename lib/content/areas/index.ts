@@ -28,6 +28,30 @@ import {
   seriKembangan,
   sunway,
 } from "@/lib/content/areas/selangor-towns";
+import {
+  klSentral,
+  kampungSungaiPenchala,
+  sentul,
+  tamanTunDrIsmail,
+  titiwangsa,
+} from "@/lib/content/areas/kl-tiers";
+import {
+  ampangJaya,
+  bangi,
+  banting,
+  kualaSelangor,
+  rawang,
+  semenyih,
+  sepang,
+} from "@/lib/content/areas/selangor-tiers";
+import {
+  kampungMelayuAmpang,
+  kotaDamansara,
+  kotaKemuning,
+  portKlang,
+  setiaAlam,
+  ss15SubangJaya,
+} from "@/lib/content/areas/selangor-local";
 
 /**
  * Every published area page.
@@ -51,6 +75,11 @@ export const areas: AreaContent[] = [
   wangsaMaju,
   kepong,
   ampang,
+  sentul,
+  titiwangsa,
+  tamanTunDrIsmail,
+  kampungSungaiPenchala,
+  klSentral,
 
   // ── Selangor ────────────────────────────────────────────────────────────
   petalingJaya,
@@ -65,6 +94,19 @@ export const areas: AreaContent[] = [
   seriKembangan,
   kajang,
   cyberjaya,
+  kotaDamansara,
+  kampungMelayuAmpang,
+  ampangJaya,
+  bangi,
+  semenyih,
+  rawang,
+  kualaSelangor,
+  banting,
+  sepang,
+  kotaKemuning,
+  setiaAlam,
+  ss15SubangJaya,
+  portKlang,
 
   // ── Federal territory ───────────────────────────────────────────────────
   putrajaya,
@@ -96,10 +138,34 @@ export function getNearbyAreas(slugs: string[]): AreaContent[] {
  */
 const regionOrder = ["Kuala Lumpur", "Selangor", "Putrajaya"];
 
+/**
+ * Settlement tiers, largest to smallest. This is the order the index page uses,
+ * because "where do you cover" is a question people ask by scale: the city they
+ * live in, then the neighbourhood inside it, then the shop-lot row they work in.
+ */
+export const kindOrder: AreaContent["kind"][] = [
+  "metro",
+  "city",
+  "subcity",
+  "town",
+  "subtown",
+  "commercial",
+  "kampung",
+  "district",
+  "landmark",
+];
+
+export interface AreaTierGroup {
+  kind: AreaContent["kind"];
+  areas: AreaContent[];
+}
+
 export interface AreaGroup {
   region: string;
   regionLabel: Record<"en" | "ms" | "zh", string>;
   areas: AreaContent[];
+  /** The same areas, split by settlement tier, in `kindOrder`. */
+  tiers: AreaTierGroup[];
 }
 
 export function groupedAreas(): AreaGroup[] {
@@ -118,9 +184,17 @@ export function groupedAreas(): AreaGroup[] {
       const bi = regionOrder.indexOf(b);
       return (ai === -1 ? 99 : ai) - (bi === -1 ? 99 : bi);
     })
-    .map(([region, list]) => ({
-      region,
-      regionLabel: list[0].region,
-      areas: [...list].sort((a, b) => a.name.en.localeCompare(b.name.en)),
-    }));
+    .map(([region, list]) => {
+      const byName = [...list].sort((a, b) => a.name.en.localeCompare(b.name.en));
+      const tiers = kindOrder
+        .map((kind) => ({ kind, areas: byName.filter((area) => area.kind === kind) }))
+        .filter((tier) => tier.areas.length > 0);
+
+      return {
+        region,
+        regionLabel: list[0].region,
+        areas: byName,
+        tiers,
+      };
+    });
 }
