@@ -1,10 +1,28 @@
-import { services } from "@/lib/data/services";
-import { faqs } from "@/lib/data/faqs";
+import { services } from "@/lib/content";
 import { flatCoverageAreas, siteConfig, siteUrl } from "@/lib/site";
+import type { Faq } from "@/lib/content/types";
+import { localeMeta, type Locale } from "@/lib/i18n/config";
+import { href } from "@/lib/i18n/routes";
 
 const organizationId = `${siteUrl}/#organization`;
 const websiteId = `${siteUrl}/#website`;
 const businessId = `${siteUrl}/#localbusiness`;
+
+/*
+ * Schema policy (see docs/phase-2-seo-architecture.md §6.2):
+ *  • Organization / WebSite / HVACBusiness on every page.
+ *  • Service + areaServed on service pages, BreadcrumbList on all inner pages.
+ *  • FAQPage only where the questions are genuinely visible on the page.
+ *  • NO AggregateRating and NO Review markup until the owner supplies real,
+ *    verifiable reviews. Sample or invented reviews would breach Google's
+ *    structured-data policy and destroy trust.
+ */
+
+const localizedDescriptions: Record<Locale, string> = {
+  en: "Air-cond servicing, chemical wash, repair, gas top-up and installation across Kuala Lumpur and Selangor.",
+  ms: "Servis aircond, cuci kimia, pembaikan, tambah gas dan pemasangan di seluruh Kuala Lumpur dan Selangor.",
+  zh: "吉隆坡与雪兰莪的空调保养、化学清洗、维修、充注冷媒与安装服务。",
+};
 
 export function getOrganizationSchema() {
   return {
@@ -24,24 +42,24 @@ export function getOrganizationSchema() {
   };
 }
 
-export function getWebsiteSchema() {
+export function getWebsiteSchema(locale: Locale = "en") {
   return {
     "@type": "WebSite",
-    "@id": websiteId,
-    url: siteUrl,
+    "@id": `${websiteId}-${locale}`,
+    url: locale === "en" ? siteUrl : `${siteUrl}/${locale}`,
     name: siteConfig.name,
-    description: siteConfig.description,
-    inLanguage: "en-MY",
+    description: localizedDescriptions[locale],
+    inLanguage: localeMeta[locale].htmlLang,
     publisher: { "@id": organizationId },
   };
 }
 
-export function getLocalBusinessSchema() {
+export function getLocalBusinessSchema(locale: Locale = "en") {
   return {
     "@type": "HVACBusiness",
     "@id": businessId,
     name: siteConfig.name,
-    description: siteConfig.description,
+    description: localizedDescriptions[locale],
     url: siteUrl,
     telephone: siteConfig.phone,
     email: siteConfig.email,
@@ -71,6 +89,7 @@ export function getLocalBusinessSchema() {
       opens: entry.opens,
       closes: entry.closes,
     })),
+    knowsLanguage: ["en-MY", "ms-MY", "zh-Hans-MY"],
     hasOfferCatalog: {
       "@type": "OfferCatalog",
       name: "Air-cond services",
@@ -78,9 +97,9 @@ export function getLocalBusinessSchema() {
         "@type": "Offer",
         itemOffered: {
           "@type": "Service",
-          name: service.name,
-          description: service.summary,
-          url: `${siteUrl}/services/${service.slug}`,
+          name: service.name[locale],
+          description: service.summary[locale],
+          url: `${siteUrl}${href(locale, service.route)}`,
         },
       })),
     },
@@ -88,10 +107,40 @@ export function getLocalBusinessSchema() {
   };
 }
 
-export function getFaqSchema(items: { question: string; answer: string }[] = faqs) {
+/** Service page schema, tied to the business entity and the serving area. */
+export function getServiceSchema({
+  locale,
+  name,
+  description,
+  path,
+  serviceType,
+}: {
+  locale: Locale;
+  name: string;
+  description: string;
+  path: string;
+  serviceType: string;
+}) {
+  return {
+    "@type": "Service",
+    name,
+    description,
+    serviceType,
+    url: `${siteUrl}${path}`,
+    inLanguage: localeMeta[locale].htmlLang,
+    provider: { "@id": businessId },
+    areaServed: [
+      { "@type": "AdministrativeArea", name: "Kuala Lumpur" },
+      { "@type": "AdministrativeArea", name: "Selangor" },
+    ],
+    audience: { "@type": "Audience", audienceType: "Residential and commercial air-cond owners" },
+  };
+}
+
+export function getFaqSchema(items: Faq[], id = "faq") {
   return {
     "@type": "FAQPage",
-    "@id": `${siteUrl}/faq#faq`,
+    "@id": `${siteUrl}/#${id}`,
     mainEntity: items.map((faq) => ({
       "@type": "Question",
       name: faq.question,
@@ -103,6 +152,9 @@ export function getFaqSchema(items: { question: string; answer: string }[] = faq
   };
 }
 
+/** Alias kept for the home section import. */
+export const faqPageSchema = (items: Faq[]) => getFaqSchema(items, "home-faq");
+
 export function getBreadcrumbSchema(items: { name: string; path: string }[]) {
   return {
     "@type": "BreadcrumbList",
@@ -112,6 +164,35 @@ export function getBreadcrumbSchema(items: { name: string; path: string }[]) {
       name: item.name,
       item: `${siteUrl}${item.path}`,
     })),
+  };
+}
+
+export function getArticleSchema({
+  locale,
+  headline,
+  description,
+  path,
+  datePublished,
+  dateModified,
+}: {
+  locale: Locale;
+  headline: string;
+  description: string;
+  path: string;
+  datePublished: string;
+  dateModified?: string;
+}) {
+  return {
+    "@type": "Article",
+    headline,
+    description,
+    url: `${siteUrl}${path}`,
+    inLanguage: localeMeta[locale].htmlLang,
+    datePublished,
+    dateModified: dateModified ?? datePublished,
+    author: { "@id": organizationId },
+    publisher: { "@id": organizationId },
+    isPartOf: { "@id": `${websiteId}-${locale}` },
   };
 }
 

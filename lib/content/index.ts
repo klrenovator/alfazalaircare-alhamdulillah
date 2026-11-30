@@ -1,0 +1,62 @@
+import type { AreaContent, ProblemContent, ServiceContent } from "@/lib/content/types";
+import type { RouteKey } from "@/lib/i18n/routes";
+
+import * as servicesA from "@/lib/content/services-a";
+import * as servicesB from "@/lib/content/services-b";
+import * as servicesC from "@/lib/content/services-c";
+import * as problemsA from "@/lib/content/problems-a";
+import * as problemsB from "@/lib/content/problems-b";
+import * as problemsC from "@/lib/content/problems-c";
+
+/* ── Services ─────────────────────────────────────────────────────────────── */
+
+export const services: ServiceContent[] = [
+  servicesA.installation,
+  servicesA.servicing,
+  servicesA.chemicalWash,
+  servicesB.chemicalOverhaul,
+  servicesB.repair,
+  servicesB.gasTopUp,
+  servicesC.maintenance,
+  servicesC.residential,
+  servicesC.commercial,
+];
+
+export const serviceByRoute = Object.fromEntries(
+  services.map((service) => [service.route, service]),
+) as Partial<Record<RouteKey, ServiceContent>>;
+
+export function getService(route: RouteKey): ServiceContent | undefined {
+  return serviceByRoute[route];
+}
+
+/* ── Problems ─────────────────────────────────────────────────────────────── */
+
+export const problems: ProblemContent[] = [
+  problemsA.notCooling,
+  problemsA.waterLeaking,
+  problemsC.notTurningOn,
+  problemsA.noisy,
+  problemsB.badSmell,
+  problemsB.freezing,
+  problemsB.weakAirflow,
+  problemsB.compressor,
+  problemsC.pcb,
+  problemsC.remote,
+  problemsC.switchingOff,
+  problemsC.tripping,
+];
+
+export const problemByRoute = Object.fromEntries(
+  problems.map((problem) => [problem.route, problem]),
+) as Partial<Record<RouteKey, ProblemContent>>;
+
+export function getProblem(route: RouteKey): ProblemContent | undefined {
+  return problemByRoute[route];
+}
+
+/* ── Areas ────────────────────────────────────────────────────────────────── */
+
+export const areas: AreaContent[] = [];
+
+export { servicesA, servicesB, servicesC, problemsA, problemsB, problemsC };

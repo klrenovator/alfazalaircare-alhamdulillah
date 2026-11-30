@@ -1,5 +1,5 @@
 import { NextResponse } from "next/server";
-import { serviceOptions, quoteSchema, type QuoteApiResponse } from "@/lib/quote-schema";
+import { quoteSchema, type QuoteApiResponse } from "@/lib/quote-schema";
 import { siteConfig } from "@/lib/site";
 
 /**
@@ -103,8 +103,9 @@ export async function POST(request: Request) {
   const data = parsed.data;
 
   const reference = buildReference();
-  const serviceLabel =
-    serviceOptions.find((option) => option.value === data.service)?.label ?? data.service;
+  // The human-readable label is resolved on the client in the visitor's
+  // language; the server stores the stable machine value.
+  const serviceLabel = data.service;
 
   const lead = {
     reference,

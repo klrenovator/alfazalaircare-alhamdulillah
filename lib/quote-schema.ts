@@ -7,19 +7,24 @@ import { z } from "zod";
  * zod runtime never ships to the browser — the form is validated again on the
  * server where it matters.
  */
+/**
+ * Accepted service values. Labels live in `lib/i18n/form-options.ts` because
+ * they are translated for every locale.
+ */
 export const serviceOptions = [
-  { value: "chemical-wash", label: "Chemical wash" },
-  { value: "normal-service", label: "Normal service" },
-  { value: "installation", label: "Installation / relocation" },
-  { value: "repair", label: "Repair & troubleshooting" },
-  { value: "gas-top-up", label: "Gas top-up / piping" },
-  { value: "maintenance-plan", label: "Maintenance plan (business)" },
-  { value: "other", label: "Not sure — please advise" },
+  { value: "chemical-wash" },
+  { value: "normal-service" },
+  { value: "chemical-overhaul" },
+  { value: "installation" },
+  { value: "repair" },
+  { value: "gas-top-up" },
+  { value: "maintenance-plan" },
+  { value: "not-sure" },
 ] as const;
 
 export const propertyTypeOptions = [
-  { value: "residential", label: "Home / residential" },
-  { value: "commercial", label: "Shop, office or commercial" },
+  { value: "residential" },
+  { value: "commercial" },
 ] as const;
 
 const phoneRegex = /^\+?[0-9][0-9\s()-]{7,19}$/;
@@ -41,11 +46,12 @@ export const quoteSchema = z.object({
     [
       "chemical-wash",
       "normal-service",
+      "chemical-overhaul",
       "installation",
       "repair",
       "gas-top-up",
       "maintenance-plan",
-      "other",
+      "not-sure",
     ],
     { message: "Please choose the service you need." },
   ),
