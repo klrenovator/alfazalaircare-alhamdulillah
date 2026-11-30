@@ -132,7 +132,7 @@ export function ServiceDetailPage({
             path,
             serviceType: service.name[locale],
           }),
-          faqPageSchema(service.faqs[locale]),
+          faqPageSchema(service.faqs[locale], path),
           getBreadcrumbSchema([
             { name: t.nav.home, path: href(locale, "home") },
             { name: t.nav.services, path: href(locale, "services") },

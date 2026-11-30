@@ -17,6 +17,13 @@ import { getArea, publishedAreas, problemByRoute, serviceByRoute } from "@/lib/c
 import { AreaDetailPage } from "@/components/pages/area-detail";
 import { locales, type Locale } from "@/lib/i18n/config";
 import { localizedMetadata } from "@/lib/i18n/metadata";
+import {
+  areaDescriptionFallback,
+  problemDescriptionFallback,
+  serpDescription,
+  serpTitle,
+  serviceDescriptionFallback,
+} from "@/lib/i18n/description";
 import { routes, type RouteKey } from "@/lib/i18n/routes";
 
 /**
@@ -153,7 +160,7 @@ const staticMeta: Record<
       zh: {
         title: "关于 ALFAZAL AIR CARE — 巴生谷空调专家",
         description:
-          "空调专家，不是万能师傅。我们如何在吉隆坡与雪兰莪诊断、报价与保修我们的工程。",
+          "空调专家，不是万能师傅。ALFAZAL AIR CARE 如何在吉隆坡与雪兰莪诊断故障、给出书面固定价格、执行工程并提供施工保修。",
       },
     },
   },
@@ -193,7 +200,7 @@ const staticMeta: Record<
       zh: {
         title: "常见问题 — 价格、保修与时间",
         description:
-          "关于空调保养价格、保修条款、冷媒充注、品牌、商业工程，以及上门当天流程的解答。",
+          "关于空调保养价格、保修条款、化学清洗与化学大修的差别、充填冷媒、适用品牌、商业与住家工程，以及技师上门当天完整流程的常见问题解答。",
       },
     },
   },
@@ -213,7 +220,7 @@ const staticMeta: Record<
       zh: {
         title: "空调服务价目表 — 吉隆坡与雪兰莪",
         description:
-          "保养、化学清洗、大修、安装与冷媒工程的起价，以及所有会影响最终金额的条件。",
+          "保养、化学清洗、化学大修、安装与充填冷媒的起价，以及所有会改变最终金额的条件：机型、脏污程度、进出难度、管长、零件与地区。",
       },
     },
   },
@@ -233,7 +240,7 @@ const staticMeta: Record<
       zh: {
         title: "空调服务 — 安装、清洗、维修等",
         description:
-          "为吉隆坡与雪兰莪住家与企业提供的九项空调服务，包含与不包含的项目一律先说清楚。",
+          "为吉隆坡与雪兰莪住家与企业提供的九项空调服务：安装、保养、化学清洗、大修、维修、充填冷媒与商用保养。每项服务都先说明包含与不包含的项目，动工前给出书面固定价格。",
       },
     },
   },
@@ -253,7 +260,7 @@ const staticMeta: Record<
       zh: {
         title: "空调故障 — 原因、自查与处理方式",
         description:
-          "十二种常见空调故障说明：按可能性排列的原因、安全自查、技师检测内容，以及何时维修值得。",
+          "十二种常见空调故障说明：不冷、漏水、异味、结冰、风弱、压缩机与电路板故障等。每页按可能性排列原因，列出可自行安全检查的项目，并说明技师上门会检测什么、何时修比换划算。",
       },
     },
   },
@@ -273,7 +280,7 @@ const staticMeta: Record<
       zh: {
         title: "服务地区 — 吉隆坡与雪兰莪覆盖范围",
         description:
-          "空调服务遍及吉隆坡与雪兰莪，从 Mont Kiara 到 Klang。预约时以书面确认覆盖范围。",
+          "空调服务遍及吉隆坡、雪兰莪与布城，从 Mont Kiara 到 Klang、加影、赛城。每个地区都有独立页面，说明当地建筑类型、常见故障与进出规定。预约时以书面确认覆盖。",
       },
     },
   },
@@ -318,8 +325,11 @@ export async function generateMetadata({
       return localizedMetadata({
         locale,
         key: service.route,
-        title: service.headline[locale],
-        description: service.summary[locale].slice(0, 158),
+        title: serpTitle(service.headline[locale]),
+        description: serpDescription({
+          primary: service.summary[locale],
+          fallback: serviceDescriptionFallback[locale],
+        }),
       });
     }
     case "problem": {
@@ -328,20 +338,30 @@ export async function generateMetadata({
       return localizedMetadata({
         locale,
         key: problem.route,
-        title: problem.headline[locale],
-        description: problem.summary[locale].slice(0, 158),
+        title: serpTitle(problem.headline[locale]),
+        description: serpDescription({
+          primary: problem.summary[locale],
+          fallback: problemDescriptionFallback[locale],
+        }),
       });
     }
     case "post": {
       const post = postBySlug(page.slug);
       if (!post) return {};
+      // Each post needs its OWN canonical. Pointing every article at /blog
+      // would tell Google to drop all three posts from the index.
       return localizedMetadata({
         locale,
         key: "blog",
-        title: post.title[locale],
-        description: post.excerpt[locale].slice(0, 158),
+        title: serpTitle(post.title[locale]),
+        description: serpDescription({
+          primary: post.excerpt[locale],
+          fallback: serviceDescriptionFallback[locale],
+        }),
         type: "article",
         publishedTime: post.date,
+        pathOverride: `${routes.blog[locale]}/${post.slug}`,
+        slugOverride: post.slug,
       });
     }
     case "area": {
@@ -351,8 +371,11 @@ export async function generateMetadata({
         locale,
         key: "serviceAreas",
         // The title template appends the brand once; never add it here.
-        title: area.headline[locale],
-        description: area.summary[locale].slice(0, 158),
+        title: serpTitle(area.headline[locale]),
+        description: serpDescription({
+          primary: area.summary[locale],
+          fallback: areaDescriptionFallback[locale],
+        }),
         pathOverride: `${routes.serviceAreas[locale]}/${area.slug}`,
         slugOverride: area.slug,
       });
@@ -377,12 +400,26 @@ export async function generateMetadata({
               : locale === "ms"
                 ? "Dasar Kuki"
                 : "Cookie 政策";
+      // Each legal page needs its own description — three identical ones
+      // would compete with each other in the index.
       const description =
-        locale === "en"
-          ? "How ALFAZAL AIR CARE handles your data, the terms of our service, and what cookies this site uses."
-          : locale === "ms"
-            ? "Bagaimana ALFAZAL AIR CARE mengendalikan data anda, terma perkhidmatan kami, dan kuki yang digunakan laman ini."
-            : "ALFAZAL AIR CARE 如何处理您的资料、我们的服务条款，以及本站使用的 Cookie。";
+        page.doc === "privacy"
+          ? locale === "en"
+            ? "How ALFAZAL AIR CARE collects, uses and protects your personal data under Malaysia's PDPA 2010, and how to exercise your rights."
+            : locale === "ms"
+              ? "Bagaimana ALFAZAL AIR CARE mengumpul, menggunakan dan melindungi data peribadi anda di bawah PDPA 2010, dan cara menggunakan hak anda."
+              : "ALFAZAL AIR CARE 如何依据马来西亚 PDPA 2010 收集、使用与保护您的个人资料，以及如何行使您的权利。"
+          : isTerms
+            ? locale === "en"
+              ? "The terms that apply when you book ALFAZAL AIR CARE: quotations, workmanship warranty, payment, cancellations and liability."
+              : locale === "ms"
+                ? "Terma yang terpakai apabila anda menempah ALFAZAL AIR CARE: sebut harga, waranti kerja, bayaran, pembatalan dan liabiliti."
+                : "预约 ALFAZAL AIR CARE 时适用的条款：报价与确认方式、施工保修的范围与期限、付款安排、取消与改期规定，以及双方的责任范围。"
+            : locale === "en"
+              ? "Which cookies this site sets, what each one does, and how to control them in your browser. No advertising or cross-site tracking cookies."
+              : locale === "ms"
+                ? "Kuki yang ditetapkan laman ini, fungsi setiap satu, dan cara mengawalnya dalam pelayar anda. Tiada kuki pengiklanan atau penjejakan merentas laman."
+                : "本站设置了哪些 Cookie、每一个的作用与保存期限，以及如何在浏览器中控制或清除它们。我们只使用网站运行所必需的 Cookie，不投放广告，也不做跨站追踪。";
       return localizedMetadata({
         locale,
         key: page.doc,
@@ -396,8 +433,8 @@ export async function generateMetadata({
       return localizedMetadata({
         locale,
         key: meta.key,
-        title: c.title,
-        description: c.description,
+        title: serpTitle(c.title),
+        description: serpDescription({ primary: c.description }),
       });
     }
   }

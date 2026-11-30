@@ -137,10 +137,18 @@ export function getServiceSchema({
   };
 }
 
-export function getFaqSchema(items: Faq[], id = "faq") {
+/**
+ * FAQPage schema for one page.
+ *
+ * `path` must be the page's own path. Every FAQPage node needs a unique `@id`
+ * — if service and problem pages all reuse "#home-faq" they claim the same
+ * entity and Google sees twenty pages asserting one ID, which is invalid.
+ */
+export function getFaqSchema(items: Faq[], path = "/") {
+  const normalised = path === "/" ? "" : path.replace(/\/$/, "");
   return {
     "@type": "FAQPage",
-    "@id": `${siteUrl}/#${id}`,
+    "@id": `${siteUrl}${normalised}/#faq`,
     mainEntity: items.map((faq) => ({
       "@type": "Question",
       name: faq.question,
@@ -152,8 +160,8 @@ export function getFaqSchema(items: Faq[], id = "faq") {
   };
 }
 
-/** Alias kept for the home section import. */
-export const faqPageSchema = (items: Faq[]) => getFaqSchema(items, "home-faq");
+/** Home page FAQ schema — unique to the root path. */
+export const faqPageSchema = (items: Faq[], path = "/") => getFaqSchema(items, path);
 
 export function getBreadcrumbSchema(items: { name: string; path: string }[]) {
   return {
