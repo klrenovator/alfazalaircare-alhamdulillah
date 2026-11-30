@@ -48,22 +48,33 @@ The hero is built to use it the moment it exists:
   or fails to load. **The video must never be the LCP element.**
 - Record or commission the clip, then drop it in at that path — no code change.
 
-## Problem images — `/images/problems/` — **PENDING**
+## Problem images — `/images/problems/`
 
-Twelve problem pages need one image each. The generation limit for this session was
-reached at 10 images, so these are queued for the next turn.
+One per problem page (16:9 hero on the detail page, 3:2 card on the problems index).
 
-Expected files (3:2, ~1600 px wide):
+| File | Shows | Used by |
+| --- | --- | --- |
+| `not-cooling.jpg` | Unit running with the flap open in a warm room, standing fan alongside | Air-cond not cooling |
+| `water-leaking.jpg` | Drip from an indoor unit onto a brown wall stain, bucket catching it | Leaking water |
+| `not-turning-on.jpg` | Dark display, remote on the bed, no power | Not turning on |
+| `noisy.jpg` | Condenser on a rusted bracket with a worn rubber foot | Noisy unit |
+| `bad-smell.jpg` | Open panel showing dark mould on blower wheel and coil | Smells bad |
+| `freezing.jpg` | Frost and ice across the evaporator coil and pipework | Freezing up |
+| `weak-airflow.jpg` | Vent barely moving a light curtain | Weak airflow |
+| `compressor.jpg` | Service panel off, compressor and terminals exposed, clamp meter attached | Compressor fault |
+| `pcb.jpg` | Removed board with a burn mark and bulging capacitor | PCB fault |
+| `remote.jpg` | Remote with the battery cover open, corroded contacts | Remote not working |
+
+**Still missing — 2 of 12:**
 
 ```
-not-cooling.jpg      water-leaking.jpg    not-turning-on.jpg
-noisy.jpg            bad-smell.jpg        freezing.jpg
-weak-airflow.jpg     compressor.jpg       pcb.jpg
-remote.jpg           switching-off.jpg    tripping.jpg
+switching-off.jpg   tripping.jpg
 ```
 
-Until they exist, problem pages render without an image — nothing breaks, because the
-component only draws the figure when a file is mapped.
+The session hit its image-generation limit. The component renders nothing for
+these two, so nothing breaks. Generate them, drop them in `public/images/problems/`,
+then uncomment the two entries in `problemImages` (in `components/media/illustration.tsx`)
+and add their alt text to `problemImageAlt`. Two-minute job.
 
 ## Area images — `/images/areas/` — **PENDING**
 

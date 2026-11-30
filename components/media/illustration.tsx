@@ -142,27 +142,78 @@ export const serviceImageAlt: Record<string, Record<Locale, string>> = {
 };
 
 /* ── Per-problem imagery ─────────────────────────────────────────────────── */
-/** Add entries here as the files land in public/images/problems/. */
+
+/**
+ * Every problem page has an image. The two missing files
+ * (switching-off, tripping) were not generated — the session hit its image
+ * limit. Add the files and uncomment the two entries; nothing else changes.
+ */
 export const problemImages: Record<string, string> = {
-  // notCooling: "/images/problems/not-cooling.jpg",
-  // waterLeaking: "/images/problems/water-leaking.jpg",
-  // notTurningOn: "/images/problems/not-turning-on.jpg",
-  // noisy: "/images/problems/noisy.jpg",
-  // badSmell: "/images/problems/bad-smell.jpg",
-  // freezing: "/images/problems/freezing.jpg",
-  // weakAirflow: "/images/problems/weak-airflow.jpg",
-  // compressor: "/images/problems/compressor.jpg",
-  // pcb: "/images/problems/pcb.jpg",
-  // remote: "/images/problems/remote.jpg",
+  notCooling: "/images/problems/not-cooling.jpg",
+  waterLeaking: "/images/problems/water-leaking.jpg",
+  notTurningOn: "/images/problems/not-turning-on.jpg",
+  noisy: "/images/problems/noisy.jpg",
+  badSmell: "/images/problems/bad-smell.jpg",
+  freezing: "/images/problems/freezing.jpg",
+  weakAirflow: "/images/problems/weak-airflow.jpg",
+  compressor: "/images/problems/compressor.jpg",
+  pcb: "/images/problems/pcb.jpg",
+  remote: "/images/problems/remote.jpg",
   // switchingOff: "/images/problems/switching-off.jpg",
   // tripping: "/images/problems/tripping.jpg",
 };
 
+/** Alt text describes what is shown — never a claim about a real job. */
 export const problemImageAlt: Record<string, Record<Locale, string>> = {
   notCooling: {
-    en: "A wall-mounted air-conditioner running with its flap open in a warm bedroom",
-    ms: "Aircond dinding beroperasi dengan flap terbuka di bilik tidur yang panas",
-    zh: "壁挂空调在闷热的卧室中运转，出风面板打开",
+    en: "A wall-mounted air-conditioner running with its flap open in a room that is still warm, with a standing fan alongside",
+    ms: "Aircond dinding beroperasi dengan flap terbuka di bilik yang masih panas, dengan kipas berdiri di sebelahnya",
+    zh: "壁挂空调运转中、出风面板打开，房间却依然闷热，旁边放着立式风扇",
+  },
+  waterLeaking: {
+    en: "Water dripping from an indoor air-conditioner unit onto a brown stain on the wall below, with a bucket catching the drip",
+    ms: "Air menitis dari unit aircond dalaman ke kesan perang pada dinding di bawahnya, dengan baldi menadah titisan",
+    zh: "室内机滴水，下方墙面留下褐色水痕，地上放了水桶接水",
+  },
+  notTurningOn: {
+    en: "A switched-off air-conditioner unit with a dark display and a remote control resting on the bed below it",
+    ms: "Unit aircond yang tidak hidup dengan paparan gelap dan alat kawalan jauh terletak di atas katil di bawahnya",
+    zh: "空调机组未通电、显示屏全黑，遥控器放在下方的床上",
+  },
+  noisy: {
+    en: "An outdoor condenser unit on a wall bracket showing rust and a worn rubber mounting foot",
+    ms: "Unit kondenser luaran pada braket dinding menunjukkan karat dan tapak getah yang haus",
+    zh: "装在墙面支架上的室外冷凝机，支架生锈、橡胶脚垫已磨损",
+  },
+  badSmell: {
+    en: "The open front panel of a split air-conditioner showing dark mould on the blower wheel and coil",
+    ms: "Panel depan aircond split terbuka menunjukkan kulat gelap pada roda blower dan gegelung",
+    zh: "分体空调面板打开，风轮与盘管上可见深色霉斑",
+  },
+  freezing: {
+    en: "A thick layer of frost and ice forming across the evaporator coil and pipework of an indoor unit",
+    ms: "Lapisan fros dan ais tebal terbentuk pada gegelung penyejat dan paip unit dalaman",
+    zh: "室内机蒸发器盘管与管路上结了厚厚一层霜冰",
+  },
+  weakAirflow: {
+    en: "An air-conditioner vent barely moving a light curtain, with airflow too weak to lift a tissue",
+    ms: "Vent aircond hampir tidak menggerakkan langsir nipis, aliran udara terlalu lemah untuk mengangkat tisu",
+    zh: "空调出风口几乎吹不动薄窗帘，风弱到托不起一张纸巾",
+  },
+  compressor: {
+    en: "An outdoor compressor unit with its service panel removed, exposing the compressor and electrical terminals, while a clamp meter reads the supply cable",
+    ms: "Unit kompressor luaran dengan panel servis dibuka, mendedahkan kompressor dan terminal elektrik, sementara meter penyepit membaca kabel bekalan",
+    zh: "室外压缩机检修面板已拆开，露出压缩机与电气端子，钳形表正夹在供电电缆上",
+  },
+  pcb: {
+    en: "A removed air-conditioner circuit board with a visible burn mark and a bulging capacitor",
+    ms: "Papan litar aircond yang ditanggalkan dengan kesan terbakar dan kapasitor yang menggelembung",
+    zh: "拆下的空调电路板上有明显烧痕与鼓起的电容",
+  },
+  remote: {
+    en: "An air-conditioner remote control with the battery cover open, showing corroded contacts from a leaked battery",
+    ms: "Alat kawalan jauh aircond dengan penutup bateri terbuka, menunjukkan sesentuh berkarat akibat bateri bocor",
+    zh: "空调遥控器电池盖打开，电池漏液导致接点腐蚀",
   },
 };
 

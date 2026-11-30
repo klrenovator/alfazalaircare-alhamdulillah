@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { AlertTriangle, ArrowRight } from "lucide-react";
 import { PageHeader } from "@/components/page-header";
+import { Illustration, problemImageAlt, problemImages } from "@/components/media/illustration";
 import { HomeCta } from "@/components/sections/home-cta";
 import { problems } from "@/lib/content";
 import { dictionaries } from "@/lib/i18n/dictionary";
@@ -66,6 +67,17 @@ export function ProblemsIndexPage({ locale }: { locale: Locale }) {
                   href={href(locale, problem.route)}
                   className="group flex h-full flex-col rounded-2xl border border-border bg-white p-5 transition hover:-translate-y-0.5 hover:border-brand-200 hover:shadow-lift"
                 >
+                  {problemImages[problem.route] ? (
+                    <Illustration
+                      src={problemImages[problem.route]}
+                      alt={problemImageAlt[problem.route]?.[locale] ?? problem.name[locale]}
+                      locale={locale}
+                      ratio="16/9"
+                      className="mb-3"
+                      sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 320px"
+                      caption={false}
+                    />
+                  ) : null}
                   <span className="text-[11px] font-bold uppercase tracking-[0.14em] text-ink-400">
                     {String(index + 1).padStart(2, "0")}
                   </span>
