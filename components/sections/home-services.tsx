@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { Illustration, serviceImageAlt, serviceImages } from "@/components/media/illustration";
 import { ArrowRight, Check } from "lucide-react";
 import { SectionHeading } from "@/components/section-heading";
 import { services } from "@/lib/content";
@@ -60,6 +61,24 @@ export function HomeServices({ locale }: { locale: Locale }) {
                 href={href(locale, service.route)}
                 className="group flex h-full flex-col rounded-2xl border border-border bg-white p-5 transition hover:-translate-y-0.5 hover:border-brand-200 hover:shadow-lift"
               >
+                {/*
+                  Only the three "popular" services show an image here. Nine
+                  full-width images on the home page would cost more in LCP and
+                  bandwidth than they return; the services index page carries
+                  the full set. `unoptimized` is deliberately NOT used — the
+                  Next image optimiser serves AVIF/WebP at the right size.
+                */}
+                {service.popular ? (
+                  <Illustration
+                    src={serviceImages[service.route] ?? serviceImages.servicing}
+                    alt={serviceImageAlt[service.route]?.[locale] ?? service.name[locale]}
+                    locale={locale}
+                    ratio="16/9"
+                    className="mb-3.5"
+                    sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 320px"
+                    caption={false}
+                  />
+                ) : null}
                 <div className="flex items-start justify-between gap-2">
                   <h3 className="font-display text-[15.5px] font-bold leading-snug text-ink-950">
                     {service.name[locale]}

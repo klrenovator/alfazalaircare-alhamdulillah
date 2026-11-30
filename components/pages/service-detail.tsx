@@ -10,6 +10,7 @@ import {
   X,
 } from "lucide-react";
 import { PageHeader } from "@/components/page-header";
+import { Illustration, serviceImageAlt, serviceImages } from "@/components/media/illustration";
 import { HomeCta } from "@/components/sections/home-cta";
 import { JsonLd } from "@/components/json-ld";
 import { WhatsAppIcon } from "@/components/icons/whatsapp";
@@ -175,6 +176,16 @@ export function ServiceDetailPage({
       <section className="bg-white py-12 sm:py-14 lg:py-16">
         <div className="container-page grid gap-10 lg:grid-cols-[1fr_20rem] lg:gap-14">
           <div className="min-w-0">
+            {/* Hero illustration for this service — illustrative, not documentary. */}
+            <Illustration
+              src={serviceImages[service.route] ?? serviceImages.servicing}
+              alt={serviceImageAlt[service.route]?.[locale] ?? service.name[locale]}
+              locale={locale}
+              ratio="16/9"
+              className="mb-7 border border-border"
+              sizes="(max-width: 1024px) 100vw, 720px"
+            />
+
             {/* Body copy */}
             <div className="space-y-4">
               {service.description[locale].map((paragraph) => (

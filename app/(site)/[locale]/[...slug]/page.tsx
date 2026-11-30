@@ -13,7 +13,8 @@ import { ServiceAreasPage } from "@/components/pages/service-areas-page";
 import { ServiceDetailPage } from "@/components/pages/service-detail";
 import { ServicesIndexPage } from "@/components/pages/services-index";
 import { postBySlug, posts } from "@/lib/content/blog";
-import { problemByRoute, serviceByRoute } from "@/lib/content";
+import { getArea, publishedAreas, problemByRoute, serviceByRoute } from "@/lib/content";
+import { AreaDetailPage } from "@/components/pages/area-detail";
 import { locales, type Locale } from "@/lib/i18n/config";
 import { localizedMetadata } from "@/lib/i18n/metadata";
 import { routes, type RouteKey } from "@/lib/i18n/routes";
@@ -42,6 +43,7 @@ type PageKind =
   | { kind: "problems" }
   | { kind: "problem"; route: RouteKey }
   | { kind: "areas" }
+  | { kind: "area"; slug: string }
   | { kind: "blog" }
   | { kind: "post"; slug: string }
   | { kind: "legal"; doc: "privacy" | "terms" | "cookies" };
@@ -85,6 +87,15 @@ function resolve(locale: Locale, slug: string[]): PageKind | null {
     }
   }
 
+  // Area detail pages: <areas-prefix>/<area-slug> — slug is a proper noun and
+  // is identical in every locale. See docs/phase-3-owner-decisions.md §5.
+  const areasPrefix = routes.serviceAreas[locale];
+  if (areasPrefix && path.startsWith(`${areasPrefix}/`)) {
+    const areaSlug = path.slice(areasPrefix.length + 1);
+    const area = getArea(areaSlug);
+    if (area?.confirmed && !areaSlug.includes("/")) return { kind: "area", slug: areaSlug };
+  }
+
   // Blog posts: <blog-prefix>/<slug> — the slug is identical in every locale.
   const blogPrefix = routes.blog[locale];
   if (path.startsWith(`${blogPrefix}/`)) {
@@ -111,6 +122,10 @@ export function generateStaticParams() {
     for (const post of posts) {
       params.push({ locale, slug: [routes.blog[locale], post.slug] });
     }
+
+    for (const area of publishedAreas) {
+      params.push({ locale, slug: [routes.serviceAreas[locale], area.slug] });
+    }
   }
 
   return params;
@@ -119,7 +134,7 @@ export function generateStaticParams() {
 /* ── Metadata per page ────────────────────────────────────────────────────── */
 
 const staticMeta: Record<
-  Exclude<PageKind["kind"], "service" | "problem" | "post" | "legal">,
+  Exclude<PageKind["kind"], "service" | "problem" | "post" | "legal" | "area">,
   { key: RouteKey; copy: Record<Locale, { title: string; description: string }> }
 > = {
   about: {
@@ -329,6 +344,19 @@ export async function generateMetadata({
         publishedTime: post.date,
       });
     }
+    case "area": {
+      const area = getArea(page.slug);
+      if (!area) return {};
+      return localizedMetadata({
+        locale,
+        key: "serviceAreas",
+        // The title template appends the brand once; never add it here.
+        title: area.headline[locale],
+        description: area.summary[locale].slice(0, 158),
+        pathOverride: `${routes.serviceAreas[locale]}/${area.slug}`,
+        slugOverride: area.slug,
+      });
+    }
     case "legal": {
       const isTerms = page.doc === "terms";
       const title =
@@ -414,6 +442,11 @@ export default async function InnerPage({
     }
     case "areas":
       return <ServiceAreasPage locale={locale} />;
+    case "area": {
+      const area = getArea(page.slug);
+      if (!area) notFound();
+      return <AreaDetailPage locale={locale} area={area} />;
+    }
     case "blog":
       return <BlogIndexPage locale={locale} />;
     case "post": {

@@ -1,4 +1,4 @@
-import type { AreaContent, ProblemContent, ServiceContent } from "@/lib/content/types";
+import type { ProblemContent, ServiceContent } from "@/lib/content/types";
 import type { RouteKey } from "@/lib/i18n/routes";
 
 import * as servicesA from "@/lib/content/services-a";
@@ -57,6 +57,16 @@ export function getProblem(route: RouteKey): ProblemContent | undefined {
 
 /* ── Areas ────────────────────────────────────────────────────────────────── */
 
-export const areas: AreaContent[] = [];
+// Areas live in their own module because there are many of them and each one
+// carries a full page of copy. Re-exported here so callers import from one place.
+export {
+  areaBySlug,
+  areas,
+  getArea,
+  getNearbyAreas,
+  groupedAreas,
+  publishedAreas,
+  type AreaGroup,
+} from "@/lib/content/areas";
 
 export { servicesA, servicesB, servicesC, problemsA, problemsB, problemsC };
