@@ -143,11 +143,7 @@ export const serviceImageAlt: Record<string, Record<Locale, string>> = {
 
 /* ── Per-problem imagery ─────────────────────────────────────────────────── */
 
-/**
- * Every problem page has an image. The two missing files
- * (switching-off, tripping) were not generated — the session hit its image
- * limit. Add the files and uncomment the two entries; nothing else changes.
- */
+/** Every problem page has an image. */
 export const problemImages: Record<string, string> = {
   notCooling: "/images/problems/not-cooling.jpg",
   waterLeaking: "/images/problems/water-leaking.jpg",
@@ -159,8 +155,8 @@ export const problemImages: Record<string, string> = {
   compressor: "/images/problems/compressor.jpg",
   pcb: "/images/problems/pcb.jpg",
   remote: "/images/problems/remote.jpg",
-  // switchingOff: "/images/problems/switching-off.jpg",
-  // tripping: "/images/problems/tripping.jpg",
+  switchingOff: "/images/problems/switching-off.jpg",
+  tripping: "/images/problems/tripping.jpg",
 };
 
 /** Alt text describes what is shown — never a claim about a real job. */
@@ -214,6 +210,16 @@ export const problemImageAlt: Record<string, Record<Locale, string>> = {
     en: "An air-conditioner remote control with the battery cover open, showing corroded contacts from a leaked battery",
     ms: "Alat kawalan jauh aircond dengan penutup bateri terbuka, menunjukkan sesentuh berkarat akibat bateri bocor",
     zh: "空调遥控器电池盖打开，电池漏液导致接点腐蚀",
+  },
+  switchingOff: {
+    en: "A wall-mounted air conditioner with a dark display after shutting itself off, with someone looking up at it from the sofa",
+    ms: "Aircond dinding dengan paparan gelap selepas terpadam sendiri, dengan seseorang memandang ke atas dari sofa",
+    zh: "壁挂空调自行关机后显示屏全黑，有人坐在沙发上抬头查看",
+  },
+  tripping: {
+    en: "An open household distribution board with one miniature circuit breaker tripped to the down position",
+    ms: "Papan agihan rumah yang terbuka dengan satu pemutus litar mini tercetus ke kedudukan bawah",
+    zh: "打开的家用配电箱，其中一个微型断路器已跳闸到下方位置",
   },
 };
 

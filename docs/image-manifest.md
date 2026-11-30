@@ -2,7 +2,8 @@
 
 Every image on the site, what it shows, and where the file lives.
 
-**Status:** AI-generated illustration. Not documentary photography of real jobs.
+**Status:** Complete — 23 images. AI-generated illustration, not documentary
+photography of real jobs.
 Every image carries an "Illustrative image" label wherever a caption is shown, and
 alt text describes **what is shown** rather than claiming a past customer or address.
 See `docs/phase-3-owner-decisions.md` §3 for the rule this enforces.
@@ -64,17 +65,10 @@ One per problem page (16:9 hero on the detail page, 3:2 card on the problems ind
 | `compressor.jpg` | Service panel off, compressor and terminals exposed, clamp meter attached | Compressor fault |
 | `pcb.jpg` | Removed board with a burn mark and bulging capacitor | PCB fault |
 | `remote.jpg` | Remote with the battery cover open, corroded contacts | Remote not working |
+| `switching-off.jpg` | Unit with a dark display after shutting itself off, someone looking up at it | Switching off by itself |
+| `tripping.jpg` | Open distribution board, one circuit breaker tripped down | Tripping electricity |
 
-**Still missing — 2 of 12:**
-
-```
-switching-off.jpg   tripping.jpg
-```
-
-The session hit its image-generation limit. The component renders nothing for
-these two, so nothing breaks. Generate them, drop them in `public/images/problems/`,
-then uncomment the two entries in `problemImages` (in `components/media/illustration.tsx`)
-and add their alt text to `problemImageAlt`. Two-minute job.
+**Complete — 12 of 12.** Every problem page has its own image.
 
 ## Area images — `/images/areas/` — **PENDING**
 
