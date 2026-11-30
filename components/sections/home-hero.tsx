@@ -38,6 +38,12 @@ const copy = {
     ],
     responseLabel: "Typical WhatsApp reply",
     responseValue: "within 15 min",
+    strip: [
+      { value: "RM 99", label: "Service from" },
+      { value: "RM 160", label: "Chemical wash from" },
+      { value: "15 min", label: "Typical WhatsApp reply" },
+      { value: "KL + Selangor", label: "Coverage, confirmed per booking" },
+    ],
   },
   ms: {
     eyebrow: "Lembah Klang · Slot hari sama tersedia",
@@ -60,6 +66,12 @@ const copy = {
     ],
     responseLabel: "Balasan WhatsApp biasa",
     responseValue: "dalam 15 minit",
+    strip: [
+      { value: "RM 99", label: "Servis dari" },
+      { value: "RM 160", label: "Cuci kimia dari" },
+      { value: "15 minit", label: "Balasan WhatsApp biasa" },
+      { value: "KL + Selangor", label: "Liputan, disahkan setiap tempahan" },
+    ],
   },
   zh: {
     eyebrow: "巴生谷 · 可安排当日上门",
@@ -82,6 +94,12 @@ const copy = {
     ],
     responseLabel: "WhatsApp 平均回复",
     responseValue: "15 分钟内",
+    strip: [
+      { value: "RM 99", label: "保养起价" },
+      { value: "RM 160", label: "化学清洗起价" },
+      { value: "15 分钟", label: "WhatsApp 平均回复" },
+      { value: "KL + Selangor", label: "覆盖范围，每次预约确认" },
+    ],
   },
 };
 
@@ -258,6 +276,29 @@ export function HomeHero({ locale }: { locale: Locale }) {
           </div>
 
           <p className="mt-3 text-center text-[12px] text-white/45">{c.trust}</p>
+        </div>
+      </div>
+
+      {/*
+        Proof strip: overlaps the section edge so the hero does not end in dead
+        space. These are commitments the business controls — no customer counts
+        or star ratings, because there are no verified ones yet.
+      */}
+      <div className="relative border-t border-white/10 bg-white/[0.03]">
+        <div className="container-page">
+          <ul className="grid grid-cols-2 divide-white/10 sm:grid-cols-4 sm:divide-x">
+            {c.strip.map((item) => (
+              <li
+                key={item.label}
+                className="flex flex-col gap-1 px-1 py-4 sm:items-center sm:px-4 sm:py-5"
+              >
+                <span className="font-display text-[15px] font-bold leading-none text-white">
+                  {item.value}
+                </span>
+                <span className="text-[11.5px] leading-tight text-white/45">{item.label}</span>
+              </li>
+            ))}
+          </ul>
         </div>
       </div>
     </section>

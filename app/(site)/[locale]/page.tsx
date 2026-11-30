@@ -14,9 +14,9 @@ import { localizedMetadata } from "@/lib/i18n/metadata";
 
 const copy = {
   en: {
-    title: "Air-Cond Servicing, Chemical Wash & Installation in KL & Selangor | ALFAZAL AIR CARE",
+    title: "Air-Cond Servicing, Chemical Wash & Installation",
     description:
-      "Air-cond specialist for Kuala Lumpur and Selangor. Chemical wash from RM160, servicing from RM99, installation from RM250. Written quote before work, diagnosed properly, WhatsApp reply within 15 minutes.",
+      "Air-cond specialist in KL and Selangor. Chemical wash from RM160, servicing RM99, installation RM250. Written quote before work; WhatsApp reply in 15 minutes.",
     keywords: [
       "aircond service KL",
       "air cond servicing Selangor",
@@ -27,9 +27,9 @@ const copy = {
     ],
   },
   ms: {
-    title: "Servis Aircond, Cuci Kimia & Pemasangan di KL & Selangor | ALFAZAL AIR CARE",
+    title: "Servis Aircond, Cuci Kimia & Pemasangan di KL & Selangor",
     description:
-      "Pakar aircond untuk Kuala Lumpur dan Selangor. Cuci kimia dari RM160, servis dari RM99, pemasangan dari RM250. Sebut harga bertulis sebelum kerja, diagnosis betul, balasan WhatsApp dalam 15 minit.",
+      "Pakar aircond di KL dan Selangor. Cuci kimia dari RM160, servis RM99, pasang RM250. Sebut harga bertulis sebelum kerja; balasan WhatsApp dalam 15 minit.",
     keywords: [
       "servis aircond KL",
       "cuci kimia aircond",
@@ -40,9 +40,9 @@ const copy = {
     ],
   },
   zh: {
-    title: "吉隆坡与雪兰莪空调保养、化学清洗与安装 | ALFAZAL AIR CARE",
+    title: "吉隆坡与雪兰莪空调保养、化学清洗与安装",
     description:
-      "吉隆坡与雪兰莪的空调专家。化学清洗 RM160 起、常规保养 RM99 起、安装 RM250 起。动工前书面报价、正规诊断、WhatsApp 15 分钟内回复。",
+      "吉隆坡与雪兰莪的空调专家。化学清洗 RM160 起、保养 RM99 起、安装 RM250 起。动工前书面报价，WhatsApp 15 分钟内回复。",
     keywords: [
       "吉隆坡空调服务",
       "空调清洗",

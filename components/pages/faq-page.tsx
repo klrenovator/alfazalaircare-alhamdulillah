@@ -23,6 +23,7 @@ const copy = {
     title: "Everything customers ask before booking",
     description:
       "Price, timing, warranty, gas, brands, commercial work and what happens on the day. If your question is not here, WhatsApp us — a person answers.",
+    sectionTitle: "Every question we actually get asked",
     sidebarTitle: "Question not answered?",
     sidebarBody:
       "Send a photo and a sentence about what is happening. You will get a real answer, not a template.",
@@ -33,6 +34,7 @@ const copy = {
     title: "Semua yang pelanggan tanya sebelum menempah",
     description:
       "Harga, masa, waranti, gas, jenama, kerja komersial dan apa yang berlaku pada hari itu. Jika soalan anda tiada di sini, WhatsApp kami — seorang manusia akan menjawab.",
+    sectionTitle: "Setiap soalan yang benar-benar kami terima",
     sidebarTitle: "Soalan tidak terjawab?",
     sidebarBody:
       "Hantar gambar dan satu ayat tentang apa yang berlaku. Anda akan dapat jawapan sebenar, bukan templat.",
@@ -43,6 +45,7 @@ const copy = {
     title: "客户预约前最常问的事",
     description:
       "价格、时间、保修、冷媒、品牌、商业工程，以及当天会发生什么。若您的问题不在这里，请 WhatsApp 我们 —— 由真人回复。",
+    sectionTitle: "客户真正问过我们的每个问题",
     sidebarTitle: "问题没被解答？",
     sidebarBody: "发一张照片，用一句话说明情况。您会得到真正的答案，而不是模板。",
     ask: "在 WhatsApp 询问",
@@ -59,7 +62,7 @@ export function FaqPage({ locale }: { locale: Locale }) {
       <JsonLd
         id="faq-page-schema"
         data={graph([
-          getFaqSchema(items, "faq"),
+          getFaqSchema(items, href(locale, "faq")),
           getBreadcrumbSchema([
             { name: t.nav.home, path: href(locale, "home") },
             { name: t.nav.faq, path: href(locale, "faq") },
@@ -81,14 +84,24 @@ export function FaqPage({ locale }: { locale: Locale }) {
 
       <section className="bg-white py-14 sm:py-16 lg:py-20">
         <div className="container-page grid gap-10 lg:grid-cols-[1fr_20rem] lg:gap-14">
-          <Accordion type="single" collapsible className="flex flex-col gap-2.5">
+          <div>
+            {/*
+              A visible h2 is required for heading order: accordion triggers
+              are wrapped in <h3>, so an h1 followed directly by h3 is a
+              skipped level for screen readers and Lighthouse.
+            */}
+            <h2 className="font-display text-xl font-bold text-ink-950">
+              {c.sectionTitle}
+            </h2>
+            <Accordion type="single" collapsible className="mt-4 flex flex-col gap-2.5">
             {items.map((faq, index) => (
               <AccordionItem key={faq.question} value={`faq-${index}`}>
                 <AccordionTrigger>{faq.question}</AccordionTrigger>
                 <AccordionContent>{faq.answer}</AccordionContent>
               </AccordionItem>
             ))}
-          </Accordion>
+            </Accordion>
+          </div>
 
           <aside className="lg:sticky lg:top-24 lg:self-start">
             <div className="rounded-2xl border border-border bg-muted/60 p-5">

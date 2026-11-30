@@ -8,6 +8,8 @@ const copy = {
     title: "Six promises we can actually keep",
     description:
       "We do not publish customer counts or star ratings we cannot verify. These are commitments we control, and you can hold us to every one of them.",
+    noReviewsNote:
+      "There are no customer reviews on this site yet — we would rather show nothing than show something invented. Once real jobs are completed and customers agree to be quoted, their reviews will appear here, with the area and unit type, and nothing else.",
     items: [
       {
         icon: FileText,
@@ -46,6 +48,8 @@ const copy = {
     title: "Enam janji yang benar-benar mampu kami tunaikan",
     description:
       "Kami tidak menerbitkan jumlah pelanggan atau penilaian bintang yang tidak dapat disahkan. Ini komitmen yang kami kawal, dan anda boleh tuntut setiap satunya.",
+    noReviewsNote:
+      "Belum ada ulasan pelanggan di laman ini — kami lebih suka tidak menunjukkan apa-apa daripada menunjukkan sesuatu yang direka. Sebaik sahaja kerja sebenar selesai dan pelanggan bersetuju untuk dipetik, ulasan mereka akan muncul di sini, bersama kawasan dan jenis unit, dan tiada yang lain.",
     items: [
       {
         icon: FileText,
@@ -84,6 +88,8 @@ const copy = {
     title: "六项我们确实做得到的承诺",
     description:
       "我们不发布无法核实的客户数量或星级评价。以下是我们可以掌控的承诺，每一項您都可以拿来要求我们。",
+    noReviewsNote:
+      "本站暂时还没有客户评价 —— 与其放一条编出来的，我们宁愿什么都不放。当真实工程完成、客户同意引用之后，评价会出现在这里，连同地区与机型，仅此而已。",
     items: [
       {
         icon: FileText,
@@ -132,22 +138,39 @@ export function HomePromise({ locale }: { locale: Locale }) {
           description={c.description}
         />
 
-        <ul className="mt-10 grid gap-3.5 sm:grid-cols-2 lg:grid-cols-3">
-          {c.items.map((item) => (
+        <ul className="mt-10 grid gap-px overflow-hidden rounded-3xl border border-border bg-border sm:grid-cols-2 lg:grid-cols-3">
+          {c.items.map((item, index) => (
             <li
               key={item.title}
-              className="rounded-2xl border border-border bg-white p-5 transition hover:border-brand-200 hover:shadow-soft"
+              className="group relative bg-white p-6 transition-colors hover:bg-brand-50/40 sm:p-7"
             >
-              <span className="inline-flex size-10 items-center justify-center rounded-xl bg-brand-50 text-brand-700 ring-1 ring-brand-100">
+              <span className="absolute right-5 top-5 font-display text-[11px] font-bold tabular-nums text-ink-300">
+                {String(index + 1).padStart(2, "0")}
+              </span>
+              <span className="inline-flex size-11 items-center justify-center rounded-2xl bg-gradient-to-br from-brand-50 to-teal-50 text-brand-700 ring-1 ring-inset ring-brand-100 transition-transform duration-300 group-hover:-translate-y-0.5">
                 <item.icon aria-hidden className="size-5" />
               </span>
-              <h3 className="mt-3.5 font-display text-[15px] font-bold text-ink-950">
+              <h3 className="mt-4 font-display text-[15.5px] font-bold text-ink-950">
                 {item.title}
               </h3>
-              <p className="mt-1.5 text-[13px] leading-relaxed text-ink-600">{item.body}</p>
+              <p className="mt-2 text-[13.5px] leading-relaxed text-ink-600">{item.body}</p>
             </li>
           ))}
         </ul>
+
+        {/*
+          Honest-proof note. The owner asked for reviews; there are none yet.
+          Rather than invent them, the section states plainly what is behind
+          these promises and what will appear when real evidence exists.
+        */}
+        <div className="mt-8 flex flex-col items-start gap-3 rounded-2xl border border-dashed border-ink-200 bg-muted/40 p-5 sm:flex-row sm:items-center sm:gap-4">
+          <span className="inline-flex size-9 shrink-0 items-center justify-center rounded-xl bg-white text-ink-500 ring-1 ring-border">
+            <Leaf aria-hidden className="size-4" />
+          </span>
+          <p className="text-[12.5px] leading-relaxed text-ink-500">
+            {c.noReviewsNote}
+          </p>
+        </div>
       </div>
     </section>
   );

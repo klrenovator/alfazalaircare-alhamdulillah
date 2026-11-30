@@ -61,7 +61,10 @@ export function HomeFaq({ locale }: { locale: Locale }) {
     <section className="bg-white py-16 sm:py-20 lg:py-24">
       <JsonLd
         id="home-faq-schema"
-        data={faqPageSchema(items.map((faq) => ({ question: faq.question, answer: faq.answer })))}
+        data={faqPageSchema(
+          items.map((faq) => ({ question: faq.question, answer: faq.answer })),
+          href(locale, "home"),
+        )}
       />
       <div className="container-page grid gap-10 lg:grid-cols-[0.8fr_1.2fr] lg:gap-14">
         <div className="lg:sticky lg:top-28 lg:self-start">

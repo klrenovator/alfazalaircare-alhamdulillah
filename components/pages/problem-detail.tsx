@@ -93,7 +93,7 @@ export function ProblemDetailPage({
       <JsonLd
         id="problem-schema"
         data={graph([
-          faqPageSchema(problem.faqs[locale]),
+          faqPageSchema(problem.faqs[locale], path),
           getBreadcrumbSchema([
             { name: t.nav.home, path: href(locale, "home") },
             { name: t.nav.problems, path: href(locale, "problems") },
