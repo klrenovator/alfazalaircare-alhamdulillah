@@ -1,0 +1,215 @@
+"use client";
+
+import * as React from "react";
+import Link from "next/link";
+import { usePathname } from "next/navigation";
+import { Menu, Phone, X, Clock, Star } from "lucide-react";
+import { Logo } from "@/components/brand/logo";
+import { WhatsAppIcon } from "@/components/icons/whatsapp";
+import { Button } from "@/components/ui/button";
+import {
+  Sheet,
+  SheetClose,
+  SheetContent,
+  SheetTitle,
+  SheetDescription,
+} from "@/components/ui/sheet";
+import { navLinks, siteConfig, telLink, whatsappLink } from "@/lib/site";
+import { waMessages } from "@/lib/whatsapp-messages";
+import { cn } from "@/lib/utils";
+
+export function SiteHeader() {
+  const pathname = usePathname();
+  const [open, setOpen] = React.useState(false);
+  const [scrolled, setScrolled] = React.useState(false);
+
+  React.useEffect(() => {
+    const onScroll = () => setScrolled(window.scrollY > 12);
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, []);
+
+  const isActive = (href: string) =>
+    pathname === href || pathname.startsWith(`${href}/`);
+
+  return (
+    <>
+      {/* Top utility bar — hours, response promise, phone */}
+      <div className="hidden bg-ink-950 text-white/80 lg:block">
+        <div className="container-page flex h-9 items-center justify-between text-[12.5px]">
+          <div className="flex items-center gap-6">
+            <span className="inline-flex items-center gap-1.5">
+              <Clock aria-hidden className="size-3.5 text-brand-300" />
+              Mon–Sat 9am–7pm · Sun 10am–5pm
+            </span>
+            <span className="inline-flex items-center gap-1.5">
+              <Star aria-hidden className="size-3.5 text-amber-400" />
+              Serving all of the Klang Valley · Free site inspection
+            </span>
+          </div>
+          <div className="flex items-center gap-5">
+            <a
+              href={whatsappLink(waMessages.floating)}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1.5 text-white/80 transition hover:text-white"
+            >
+              <WhatsAppIcon className="size-3.5" />
+              WhatsApp {siteConfig.phoneDisplay}
+            </a>
+            <a
+              href={telLink}
+              className="inline-flex items-center gap-1.5 font-semibold text-white transition hover:text-brand-300"
+            >
+              <Phone aria-hidden className="size-3.5" />
+              Call now
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <header
+        className={cn(
+          "sticky top-0 z-40 border-b backdrop-blur-xl transition-all duration-300",
+          scrolled
+            ? "border-border/80 bg-white/90 shadow-[0_1px_0_rgb(6_18_31/0.04),0_12px_28px_-24px_rgb(6_18_31/0.5)]"
+            : "border-transparent bg-white/75",
+        )}
+      >
+        <div className="container-page flex h-16 items-center justify-between gap-4 md:h-[4.5rem]">
+          <Logo />
+
+          <nav aria-label="Main navigation" className="hidden lg:block">
+            <ul className="flex items-center gap-1">
+              {navLinks.map((link) => (
+                <li key={link.href}>
+                  <Link
+                    href={link.href}
+                    className={cn(
+                      "relative rounded-lg px-3.5 py-2 text-sm font-semibold transition-colors",
+                      isActive(link.href)
+                        ? "text-brand-800"
+                        : "text-ink-600 hover:text-ink-950",
+                    )}
+                  >
+                    {link.label}
+                    <span
+                      className={cn(
+                        "absolute inset-x-3.5 -bottom-0.5 h-0.5 rounded-full bg-brand-600 transition-transform duration-200",
+                        isActive(link.href) ? "scale-x-100" : "scale-x-0",
+                      )}
+                    />
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </nav>
+
+          <div className="hidden items-center gap-2.5 lg:flex">
+            <Button asChild variant="outline" size="default" className="px-4">
+              <a href={telLink}>
+                <Phone aria-hidden />
+                <span className="hidden xl:inline">{siteConfig.phoneDisplay}</span>
+                <span className="xl:hidden">Call us</span>
+              </a>
+            </Button>
+            <Button asChild variant="whatsapp" size="default">
+              <Link href="/contact#quote">
+                <WhatsAppIcon className="size-4" />
+                Get free quotation
+              </Link>
+            </Button>
+          </div>
+
+          <button
+            type="button"
+            onClick={() => setOpen(true)}
+            className="inline-flex size-10 items-center justify-center rounded-xl border border-border bg-white text-ink-800 transition hover:bg-muted lg:hidden"
+            aria-label="Open menu"
+            aria-expanded={open}
+          >
+            <Menu aria-hidden className="size-5" />
+          </button>
+        </div>
+      </header>
+
+      <Sheet open={open} onOpenChange={setOpen}>
+        <SheetContent className="flex flex-col">
+          <div className="flex items-center justify-between border-b border-border px-5 py-4">
+            <Logo />
+            <SheetClose
+              className="inline-flex size-10 items-center justify-center rounded-xl border border-border text-ink-700 transition hover:bg-muted"
+              aria-label="Close menu"
+            >
+              <X aria-hidden className="size-5" />
+            </SheetClose>
+          </div>
+          <SheetTitle className="sr-only">Navigation menu</SheetTitle>
+          <SheetDescription className="sr-only">
+            Links to the main pages of the {siteConfig.name} website.
+          </SheetDescription>
+
+          <nav aria-label="Mobile navigation" className="flex-1 overflow-y-auto px-3 py-4">
+            <ul className="flex flex-col">
+              <li>
+                <SheetClose asChild>
+                  <Link
+                    href="/"
+                    className={cn(
+                      "flex items-center justify-between rounded-xl px-3 py-3.5 text-[15px] font-semibold transition",
+                      pathname === "/"
+                        ? "bg-brand-50 text-brand-800"
+                        : "text-ink-800 hover:bg-muted",
+                    )}
+                  >
+                    Home
+                  </Link>
+                </SheetClose>
+              </li>
+              {navLinks.map((link) => (
+                <li key={link.href}>
+                  <SheetClose asChild>
+                    <Link
+                      href={link.href}
+                      className={cn(
+                        "flex items-center justify-between rounded-xl px-3 py-3.5 text-[15px] font-semibold transition",
+                        isActive(link.href)
+                          ? "bg-brand-50 text-brand-800"
+                          : "text-ink-800 hover:bg-muted",
+                      )}
+                    >
+                      {link.label}
+                    </Link>
+                  </SheetClose>
+                </li>
+              ))}
+            </ul>
+          </nav>
+
+          <div className="space-y-2.5 border-t border-border p-5">
+            <Button asChild variant="whatsapp" size="lg" className="w-full">
+              <a
+                href={whatsappLink(waMessages.hero)}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <WhatsAppIcon className="size-4" />
+                WhatsApp us
+              </a>
+            </Button>
+            <Button asChild variant="outline" size="lg" className="w-full">
+              <a href={telLink}>
+                <Phone aria-hidden />
+                {siteConfig.phoneDisplay}
+              </a>
+            </Button>
+            <p className="pt-1 text-center text-xs text-ink-500">
+              Mon–Sat 9am–7pm · Sun 10am–5pm
+            </p>
+          </div>
+        </SheetContent>
+      </Sheet>
+    </>
+  );
+}
