@@ -59,7 +59,16 @@ export interface ProblemContent {
  * industrial estates and shop-lot zones. `landmark` covers places customers name
  * by destination (KLCC, Bukit Bintang).
  */
-export type AreaKind = "city" | "district" | "town" | "kampung" | "commercial" | "landmark";
+export type AreaKind =
+  | "metro"
+  | "city"
+  | "subcity"
+  | "town"
+  | "subtown"
+  | "kampung"
+  | "commercial"
+  | "district"
+  | "landmark";
 
 export interface AreaContent {
   /** URL slug — identical across all three languages (proper noun). */
@@ -96,6 +105,8 @@ export interface AreaContent {
 
 export interface BlogPost {
   slug: string;
+  /** Stable grouping key; also used for the blog index filter. */
+  categoryKey: string;
   category: Localized;
   title: Localized;
   excerpt: Localized;
@@ -104,4 +115,9 @@ export interface BlogPost {
   readingMinutes: number;
   body: Localized<{ heading: string; paragraphs: string[] }[]>;
   faqs?: Localized<Faq[]>;
+  /**
+   * The cross-links the architecture doc requires of every post: at least one
+   * service, one problem, plus `/pricing` which the template adds itself.
+   */
+  related: { services: RouteKey[]; problems: RouteKey[] };
 }
