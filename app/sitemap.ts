@@ -1,5 +1,5 @@
 import type { MetadataRoute } from "next";
-import { posts } from "@/lib/content/blog";
+import { categories, posts } from "@/lib/content/blog";
 import { problems, publishedAreas, services } from "@/lib/content";
 import { locales, localeMeta, type Locale } from "@/lib/i18n/config";
 import { routes, type RouteKey } from "@/lib/i18n/routes";
@@ -91,6 +91,35 @@ export default function sitemap(): MetadataRoute.Sitemap {
         url: `${siteUrl}${prefix}/${routes.blog[locale]}/${post.slug}`,
         lastModified: new Date(post.date),
         changeFrequency: "yearly",
+        priority: 0.6,
+        alternates: { languages },
+      });
+    }
+  }
+
+  // Blog categories — English key in every locale, localised prefix. Their
+  // lastModified is the newest article in the category, so a busy topic looks
+  // fresh to a crawler and an idle one does not pretend to be.
+  for (const category of categories) {
+    const languages: Record<string, string> = {};
+    for (const locale of locales) {
+      const prefix = locale === "en" ? "" : `/${locale}`;
+      languages[localeMeta[locale].hreflang] =
+        `${siteUrl}${prefix}/${routes.blogCategory[locale]}/${category.key}`;
+    }
+    languages["x-default"] = `${siteUrl}/blog/topic/${category.key}`;
+
+    const newest = category.posts
+      .map((post) => post.date)
+      .sort()
+      .at(-1);
+
+    for (const locale of locales) {
+      const prefix = locale === "en" ? "" : `/${locale}`;
+      entries.push({
+        url: `${siteUrl}${prefix}/${routes.blogCategory[locale]}/${category.key}`,
+        lastModified: new Date(newest ?? Date.now()),
+        changeFrequency: "weekly",
         priority: 0.6,
         alternates: { languages },
       });

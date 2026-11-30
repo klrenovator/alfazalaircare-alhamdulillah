@@ -1,7 +1,7 @@
 import { NextResponse, type NextRequest } from "next/server";
 import { defaultLocale, locales } from "@/lib/i18n/config";
 import { routes, type RouteKey } from "@/lib/i18n/routes";
-import { posts } from "@/lib/content/blog";
+import { categories, posts } from "@/lib/content/blog";
 import { problems, services } from "@/lib/content";
 
 /**
@@ -30,6 +30,8 @@ const PASSTHROUGH = [
   "/apple-icon.png",
   "/favicon.ico",
   "/og-image.png",
+  "/brand",
+  "/icon.png",
   "/images",
   "/fonts",
 ];
@@ -42,7 +44,12 @@ function englishPaths(): Set<string> {
   };
 
   for (const key of Object.keys(routes) as RouteKey[]) {
+    // `blogCategory` is a prefix; the real URLs are emitted below.
+    if (key === "blogCategory") continue;
     add(routes[key].en);
+  }
+  for (const category of categories) {
+    add(`${routes.blogCategory.en}/${category.key}`);
   }
   for (const post of posts) {
     add(`blog/${post.slug}`);
@@ -62,6 +69,22 @@ export function middleware(request: NextRequest) {
 
   if (PASSTHROUGH.some((prefix) => pathname === prefix || pathname.startsWith(`${prefix}/`))) {
     return NextResponse.next();
+  }
+
+  // A bare category prefix (`/blog/topic`) is a prefix, not a page. Send it to
+  // the blog index rather than letting it 404 — a truncated URL is a real thing
+  // people do, and a permanent redirect is the honest answer.
+  const barePrefix = (["en", "ms", "zh"] as const).find(
+    (locale) =>
+      pathname ===
+      `${locale === defaultLocale ? "" : `/${locale}`}/${routes.blogCategory[locale]}`,
+  );
+  if (barePrefix) {
+    const target = new URL(
+      `${barePrefix === defaultLocale ? "" : `/${barePrefix}`}/${routes.blog[barePrefix]}${search}`,
+      request.url,
+    );
+    return NextResponse.redirect(target, 308);
   }
 
   // ── Locale prefixes ───────────────────────────────────────────────────────

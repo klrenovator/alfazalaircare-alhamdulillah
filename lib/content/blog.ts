@@ -1565,6 +1565,1831 @@ export const posts: BlogPost[] = [
       problems: ["notCooling"],
     },
   },
+  {
+    slug: "how-often-to-service-aircond",
+    categoryKey: "maintenance",
+    category: { en: "Maintenance", ms: "Penyelenggaraan", zh: "保养" },
+    title: {
+      en: "How often should you service an air-cond in Malaysia? A schedule, not a slogan",
+      ms: "Berapa kerap aircond perlu diservis di Malaysia? Jadual, bukan slogan",
+      zh: "在马来西亚，空调该多久保养一次？要排期，不要口号",
+    },
+    excerpt: {
+      en: "\"Every three months\" and \"once a year\" are both wrong. The right interval depends on four things you can count yourself.",
+      ms: "\"Setiap tiga bulan\" dan \"setahun sekali\" kedua-duanya salah. Selang yang betul bergantung pada empat perkara yang anda boleh kira sendiri.",
+      zh: "「三个月一次」和「一年一次」都不对。正确的间隔取决于四件您自己数得清的事。",
+    },
+    date: "2026-12-01",
+    readingMinutes: 7,
+    body: {
+      en: [
+        {
+          heading: "Why the usual answers are all wrong",
+          paragraphs: [
+            "\"Every three months\" comes from commercial kitchens. \"Once a year\" comes from temperate countries where a unit runs for eight weeks of summer. Neither describes a bedroom in Kuala Lumpur that runs eight hours a night, every night, at eighty percent humidity.",
+            "The honest answer is that the interval is a function of load. Four variables drive it, and you can estimate all four without instruments: how many hours a day the unit runs, how dusty the air is where you live, whether anyone smokes or cooks beside it, and how old it is. Get those roughly right and the schedule falls out.",
+            "There is also a hard floor and a hard ceiling. Below four months you are paying for cleaning that has not accumulated yet. Above twelve months you are waiting for a problem, not preventing one.",
+          ],
+        },
+        {
+          heading: "The four variables, in order of effect",
+          paragraphs: [
+            "Run hours first. A unit that runs two hours a day accumulates roughly a quarter of what one running eight hours accumulates. This single factor outweighs the rest combined.",
+            "Dust second. A ground-floor unit facing a road, a house next to active construction, or anything within a kilometre of earthworks loads about twice as fast. So does a home with pets or a smoker, and so does a unit whose condenser sits low where road dust settles.",
+            "Cooking third. An indoor unit within a few metres of a kitchen — especially an open kitchen — pulls grease into the coil, and grease binds dust into a film that does not rinse away. That is a different cleaning job on a different interval, not a wash more often.",
+            "Age last, and it is overrated as a factor. A ten-year-old unit that has been serviced properly is cleaner than a two-year-old one that has not.",
+          ],
+        },
+        {
+          heading: "The schedule that follows from that",
+          paragraphs: [
+            "Bedroom, eight hours a night, ordinary residential area: every six months. This is the most common household case and six months is right for it.",
+            "Living room used evenings and weekends: every six to nine months, because the run hours are lower than the bedroom's even though the room is larger.",
+            "Ground floor facing a road, a home with pets or a smoker, or a unit near active construction: every four months. Do not wait for a symptom.",
+            "Shop-lot above a restaurant, salon or tuition centre: every three to four months, and the coil will still need a solvent clean rather than a rinse.",
+            "Commercial unit running ten to twelve hours a day: quarterly, minimum, with a written per-unit record because you will need it to plan replacements.",
+            "And the filter, separately: every two to four weeks, by you, not by anyone you pay.",
+          ],
+        },
+        {
+          heading: "The signs that say the schedule is already behind",
+          paragraphs: [
+            "Airflow weaker than you remember at the same fan setting. A smell on first start-up that fades after ten minutes. Water marks on the wall below the indoor unit. The unit taking longer to reach temperature than it did last year. A faint rattle that was not there before.",
+            "Any one of these means the interval you are on is not working, regardless of what the calendar says. Two or more means the coil has probably gone past what a basic service reaches and you are looking at a chemical wash instead.",
+            "One caution: do not use \"it still gets cold\" as your only measure. Cooling performance degrades slowly and people adapt to it without noticing, which is why so many units are serviced only after they have stopped cooling at all — by which point the compressor has been working harder for months.",
+          ],
+        },
+        {
+          heading: "What changes the answer for a rented property",
+          paragraphs: [
+            "In a tenanted unit nobody owns the decision. The tenant does not want to pay for maintenance on a property they will leave; the landlord does not want to pay for a property they do not live in. The result is that nothing happens until the unit fails, and then it is an emergency with a bigger bill and an unhappy tenant.",
+            "The workable answer is to make it contractual: one service every six months, recorded, with the invoice going to the landlord and the access arranged by the tenant. That sentence in a tenancy agreement costs less than any single repair it prevents.",
+            "If you are a tenant moving into a unit with an air-cond, ask when it was last serviced and get the answer in writing. If there is no record, assume eighteen months and budget for a chemical wash in your first month — before the smell arrives and you are blamed for it.",
+          ],
+        },
+        {
+          heading: "Why we do not sell a fixed annual plan in all cases",
+          paragraphs: [
+            "The tempting model in this trade is a fixed annual contract with a fixed number of visits, because it is easy to sell. It is also frequently wrong: it under-services a hard-working shop-lot unit and over-services a guest-room unit that runs twice a week.",
+            "Our default is the interval above, adjusted after the first visit. The first service tells us more than any estimate: how much has accumulated on the coil, whether the drain has biofilm, what the blower housing looks like. That is when the next date is set, and it is set from evidence rather than from a brochure.",
+            "If a company quotes you a fixed schedule before looking at the machine, they are guessing. It may be a good guess. It is still a guess.",
+          ],
+        },
+      ],
+      ms: [
+        {
+          heading: "Mengapa jawapan biasa semuanya salah",
+          paragraphs: [
+            "\"Setiap tiga bulan\" datang dari dapur komersial. \"Setahun sekali\" datang dari negara sederhana yang unitnya beroperasi lapan minggu musim panas. Kedua-duanya tidak menggambarkan bilik tidur di Kuala Lumpur yang beroperasi lapan jam semalam, setiap malam, pada kelembapan lapan puluh peratus.",
+            "Jawapan jujurnya ialah selang itu ialah fungsi beban. Empat pemboleh ubah menentukannya, dan anda boleh menganggarkan kesemuanya tanpa alat: berapa jam sehari unit beroperasi, betapa berhabuknya udara di tempat anda, sama ada sesiapa merokok atau memasak di sebelahnya, dan berapa usianya. Betulkan yang itu dan jadualnya mengikut.",
+            "Ada juga lantai dan siling yang keras. Di bawah empat bulan anda membayar untuk cucian yang belum terkumpul lagi. Melebihi dua belas bulan anda menunggu masalah, bukan menghalangnya.",
+          ],
+        },
+        {
+          heading: "Empat pemboleh ubah, mengikut kesan",
+          paragraphs: [
+            "Jam operasi dahulu. Unit yang beroperasi dua jam sehari mengumpul kira-kira satu perempat daripada apa yang dikumpul oleh yang beroperasi lapan jam. Faktor tunggal ini melebihi yang lain digabungkan.",
+            "Habuk kedua. Unit tingkat bawah menghadap jalan, rumah bersebelahan pembinaan aktif, atau apa-apa dalam satu kilometer dari kerja tanah menerima beban kira-kira dua kali lebih cepat. Begitu juga rumah dengan haiwan peliharaan atau perokok, dan unit yang kondensernya rendah di tempat habuk jalan mendap.",
+            "Memasak ketiga. Unit dalaman dalam beberapa meter dari dapur — terutamanya dapur terbuka — menarik gris ke dalam gegelung, dan gris mengikat habuk menjadi filem yang tidak hilang dibilas. Itu kerja cucian berbeza pada selang berbeza, bukan cucian lebih kerap.",
+            "Usia terakhir, dan ia dinilai terlalu tinggi sebagai faktor. Unit berusia sepuluh tahun yang diservis dengan betul lebih bersih daripada unit dua tahun yang tidak.",
+          ],
+        },
+        {
+          heading: "Jadual yang timbul daripadanya",
+          paragraphs: [
+            "Bilik tidur, lapan jam semalam, kawasan kediaman biasa: setiap enam bulan. Ini kes isi rumah paling biasa dan enam bulan tepat untuknya.",
+            "Ruang tamu digunakan petang dan hujung minggu: setiap enam hingga sembilan bulan, kerana jam operasinya lebih rendah daripada bilik tidur walaupun biliknya lebih besar.",
+            "Tingkat bawah menghadap jalan, rumah dengan haiwan peliharaan atau perokok, atau unit berhampiran pembinaan aktif: setiap empat bulan. Jangan tunggu gejala.",
+            "Kedai di atas restoran, salon atau pusat tuisyen: setiap tiga hingga empat bulan, dan gegelung tetap memerlukan cucian berpelarut dan bukan bilasan.",
+            "Unit komersial beroperasi sepuluh hingga dua belas jam sehari: setiap suku tahun, minimum, dengan rekod bertulis setiap unit kerana anda akan memerlukannya untuk merancang penggantian.",
+            "Dan penapis, berasingan: setiap dua hingga empat minggu, oleh anda, bukan oleh sesiapa yang anda bayar.",
+          ],
+        },
+        {
+          heading: "Tanda-tanda bahawa jadual sudah ketinggalan",
+          paragraphs: [
+            "Aliran udara lebih lemah daripada yang anda ingat pada tetapan kipas yang sama. Bau pada permulaan pertama yang hilang selepas sepuluh minit. Kesan air pada dinding di bawah unit dalaman. Unit mengambil masa lebih lama untuk mencapai suhu berbanding tahun lepas. Bunyi berdetar halus yang tidak ada sebelumnya.",
+            "Mana-mana satu daripadanya bermakna selang yang anda ikuti tidak berkesan, tanpa mengira apa kata kalendar. Dua atau lebih bermakna gegelung mungkin sudah melepasi apa yang dicapai servis biasa dan anda sedang melihat cucian kimia.",
+            "Satu amaran: jangan jadikan \"ia masih sejuk\" sebagai satu-satunya ukuran. Prestasi penyejukan merosot perlahan-lahan dan orang menyesuaikan diri tanpanya, itulah sebabnya begitu banyak unit hanya diservis selepas ia berhenti menyejukkan sama sekali — pada masa itu kompressor sudah bekerja lebih keras selama berbulan-bulan.",
+          ],
+        },
+        {
+          heading: "Apa yang mengubah jawapan untuk hartanah sewa",
+          paragraphs: [
+            "Dalam unit sewa tiada siapa memiliki keputusannya. Penyewa tidak mahu membayar penyelenggaraan hartanah yang akan ditinggalkannya; tuan rumah tidak mahu membayar hartanah yang tidak didiaminya. Hasilnya tiada apa berlaku sehingga unit gagal, dan kemudian ia kecemasan dengan bil lebih besar dan penyewa tidak puas hati.",
+            "Jawapan yang boleh dilaksanakan ialah menjadikannya kontrak: satu servis setiap enam bulan, direkodkan, dengan invois kepada tuan rumah dan akses diatur oleh penyewa. Ayat itu dalam perjanjian sewa berharga kurang daripada mana-mana pembaikan yang dihalangnya.",
+            "Jika anda penyewa yang berpindah ke unit dengan aircond, tanya bila ia terakhir diservis dan dapatkan jawapan secara bertulis. Jika tiada rekod, anggap lapan belas bulan dan bajetkan cucian kimia pada bulan pertama — sebelum bau tiba dan anda dipersalahkan.",
+          ],
+        },
+        {
+          heading: "Mengapa kami tidak menjual pelan tahunan tetap dalam semua kes",
+          paragraphs: [
+            "Model yang menggiurkan dalam bidang ini ialah kontrak tahunan tetap dengan bilangan lawatan tetap, kerana ia mudah dijual. Ia juga kerap salah: ia kurang servis untuk unit kedai yang bekerja keras dan lebih servis untuk unit bilik tetamu yang beroperasi dua kali seminggu.",
+            "Lalai kami ialah selang di atas, dilaraskan selepas lawatan pertama. Servis pertama memberitahu kami lebih daripada mana-mana anggaran: berapa banyak terkumpul pada gegelung, sama ada saliran ada biofilm, bagaimana rupa perumahan blower. Di situlah tarikh seterusnya ditetapkan, dan ia ditetapkan daripada bukti dan bukan risalah.",
+            "Jika sesebuah syarikat menyebut jadual tetap kepada anda sebelum melihat mesin, mereka meneka. Ia mungkin tekaan yang baik. Ia tetap tekaan.",
+          ],
+        },
+      ],
+      zh: [
+        {
+          heading: "为什么常见的答案都是错的",
+          paragraphs: [
+            "「三个月一次」来自商用厨房。「一年一次」来自温带国家 —— 那里的机器一年只跑八个星期的夏天。两者都没有描述一间在吉隆坡、每晚跑八小时、湿度八成、连跑一整年的卧室。",
+            "老实的答案是：间隔是负荷的函数。有四个变量决定它，而且您不用仪器就能全部估出来 —— 一天跑几小时、您住的地方空气有多脏、旁边有没有人抽烟或炒菜、机器多老。把这四个弄对了，排期自己就出来了。",
+            "还有一条下限和一条上限。短于四个月，您是在为还没积起来的污垢付钱。长于十二个月，您不是在预防问题，而是在等它发生。",
+          ],
+        },
+        {
+          heading: "四个变量，按影响排序",
+          paragraphs: [
+            "先说运行小时。一天跑两小时的机器，积垢大约是一天跑八小时的四分之一。这一个因素比其余三个加起来还重。",
+            "第二是灰尘。临街的底层单位、旁边在施工的房子、或者一公里内有土方工程的，积垢速度大约翻倍。有宠物、有人抽烟的家也一样；冷凝器装得低、路边灰尘沉降得到的地方也一样。",
+            "第三是烹饪。离厨房只有几米的室内机 —— 尤其是开放式厨房 —— 会把油垢吸进盘管，而油垢把灰尘粘成一层冲不掉的膜。那是另一种清洗、另一种间隔，不是「洗得更勤」。",
+            "最后才是机龄，而它作为因素被高估了。一台保养得当的十年老机，比一台没人管的两年新机更干净。",
+          ],
+        },
+        {
+          heading: "由此得出的排期",
+          paragraphs: [
+            "卧室、每晚八小时、普通住宅区：六个月一次。这是最常见的家庭情况，六个月对它是对的。",
+            "只在晚上和周末用的客厅：六到九个月一次，因为哪怕房间更大，运行小时比卧室少。",
+            "临街底层、家有宠物或抽烟的人、或机器紧邻在建工地：四个月一次。别等症状。",
+            "餐厅、美容院或补习中心楼上的店屋：三到四个月一次，而且盘管仍然需要溶剂清洗，不是冲一遍。",
+            "一天跑十到十二小时的商用机：最低一季一次，并且要逐台书面记录 —— 因为您规划换机时会需要它。",
+            "还有滤网，分开算：两到四周一次，您自己做，不是付钱让人做。",
+          ],
+        },
+        {
+          heading: "说明排期已经落后的迹象",
+          paragraphs: [
+            "同样的风速档，风量比您记忆里弱了。刚开机有一股味道，十分钟后散去。室内机下方墙面有水渍。达到设定温度比去年慢。多了一丝从前没有的轻响。",
+            "任何一条都说明您现在跟的间隔不管用了，日历怎么说都不重要。两条以上，盘管大概已经超出常规保养能触及的范围，您面对的是化学清洗而不是普通保养。",
+            "一句提醒：别把「它还凉」当成唯一的尺子。制冷能力是慢慢退的，而人会不知不觉地适应 —— 这就是为什么那么多机器，是等到完全不冷了才第一次被保养，而那时压缩机已经多干了几个月。",
+          ],
+        },
+        {
+          heading: "出租房为什么答案不一样",
+          paragraphs: [
+            "租来的单位里，没人拥有这个决定。租客不想为将要离开的房子付保养费；房东不想为一个自己不住的房子付钱。结果是没人动，直到机器坏掉 —— 然后变成一次更贵的急修，和一个不开心的租客。",
+            "可行的答案是把它写进合同：每六个月一次保养、留记录、发票开给房东、进出由租客安排。租约里这一句话，比它能避免的任何一次维修都便宜。",
+            "如果您是搬进带空调单位的租客，问一句上次保养是什么时候，并且要书面回答。如果没有记录，就按十八个月算，并在第一个月预算一次化学清洗 —— 在味道出现、而您被责怪之前。",
+          ],
+        },
+        {
+          heading: "为什么我们不总是卖固定年费方案",
+          paragraphs: [
+            "这个行业里诱人的模式是「固定年费 + 固定次数上门」，因为好卖。它也经常是错的：对一个辛苦干活的店屋机组来说它保养不足，对一台一周只开两次的客房机来说它保养过度。",
+            "我们的默认做法是上面那套间隔，第一次上门之后再调整。第一次保养告诉我们的比任何估算都多：盘管上积了多少、排水里有没有生物膜、风轮腔体长什么样。下一次的日期就在那时定下 —— 依据的是证据，不是宣传单。",
+            "如果一家公司还没看机器就给您一个固定排期，他们是在猜。那可能是个好猜测。但它仍然是猜。",
+          ],
+        },
+      ],
+    },
+    related: {
+      services: ["servicing", "maintenance"],
+      problems: ["weakAirflow", "badSmell"],
+    },
+  },
+  {
+    slug: "aircond-water-leaking-causes",
+    categoryKey: "troubleshooting",
+    category: { en: "Troubleshooting", ms: "Penyelesaian masalah", zh: "故障排查" },
+    title: {
+      en: "Air-cond water leaking: the four real causes, ranked by how often we see them",
+      ms: "Aircond bocor air: empat punca sebenar, disusun mengikut kekerapan kami melihatnya",
+      zh: "空调漏水：四个真正的原因，按我们见到的频率排序",
+    },
+    excerpt: {
+      en: "Eight out of ten leaking indoor units are a blocked drain. The other two are worth knowing, because they cost ten times as much if you assume it is the drain again.",
+      ms: "Lapan daripada sepuluh unit dalaman yang bocor ialah saliran tersumbat. Dua yang lain wajar diketahui, kerana kosnya sepuluh kali ganda jika anda menganggapnya saliran lagi.",
+      zh: "十台漏水的室内机，八台是排水堵。剩下两台值得知道 —— 因为如果您又当成排水问题，代价是十倍。",
+    },
+    date: "2026-12-01",
+    readingMinutes: 8,
+    body: {
+      en: [
+        {
+          heading: "One: blocked drain, the answer most of the time",
+          paragraphs: [
+            "Condensate forms on the coil constantly and runs into the pan, then out through a small bore hose. In Malaysian humidity a wall unit produces a surprising volume of water — several litres a day in a busy room. That hose is narrow, it runs at a shallow fall, and it ends somewhere you never look.",
+            "Biofilm grows inside it. Dust and insect debris join it. Within a year the effective bore can halve, and within two it can close. When it closes the pan fills, the water finds the nearest gap, and it comes out of the casing onto your wall.",
+            "The giveaway is where the water appears: usually along the bottom edge of the indoor unit, in a line, not a spray. If water is dripping steadily from the unit's underside while it runs, a blocked drain is the first hypothesis and the right one about eighty percent of the time.",
+          ],
+        },
+        {
+          heading: "Two: a pan or hose that has failed, not blocked",
+          paragraphs: [
+            "The pan is a moulded plastic or thin metal tray under the coil. After enough years the plastic cracks at the drain spigot — the point where the hose connects, which is also the point of greatest stress. A cracked spigot leaks exactly like a blocked drain and clearing the drain changes nothing.",
+            "Hoses fail too: UV makes the cheap clear hose brittle where it leaves the building, and it splits. Joints that were pushed together rather than properly fitted separate over time.",
+            "The test is simple. If the drain runs freely and the leak continues, the pan or spigot is the problem. Replacing a pan is a bigger job than clearing a drain, and a technician who clears and leaves without testing the flow will be back in two weeks.",
+          ],
+        },
+        {
+          heading: "Three: the unit is icing and then melting",
+          paragraphs: [
+            "A unit that freezes up produces water in a sudden rush when it defrosts — often half an hour after it was switched off, not while it was running. That timing is the clue. Water on the floor with the unit off, and a coil that was visibly frosted earlier, points at icing, not at drainage.",
+            "Icing has its own short list: a dirty coil restricting airflow, a dirty blower doing the same, low refrigerant from a leak, or a thermistor reading wrong so the unit never cycles off. Each has a different fix, and only one of them is a cleaning job.",
+            "If your unit ices, do not simply turn the temperature up. It will ice again.",
+          ],
+        },
+        {
+          heading: "Four: the drain has nowhere to go",
+          paragraphs: [
+            "This one is common in renovations and in apartments where the original discharge point was removed. A hose that was rerouted into a wall cavity, a planter, or a shared service shaft can back up when the destination fills, and the water returns to the unit.",
+            "We see it most in kitchens converted to open plan, where the wall the drain ran through no longer exists, and in condominiums where a neighbour's renovation blocked a shared discharge. Water appearing only during long heavy use, and stopping in dry weather, suggests a discharge that cannot keep up rather than a partial blockage.",
+          ],
+        },
+        {
+          heading: "What to do in the first ten minutes",
+          paragraphs: [
+            "Turn the unit off. Water plus a running electrical appliance is the only genuinely dangerous part of this problem, and switching off removes it.",
+            "Put a bucket or towel under the leak and, if you can reach it, check whether the outdoor drain outlet is dripping. If it is dripping normally while the indoor unit leaks, the blockage is downstream or the pan is the issue. If it has stopped dripping entirely, the blockage is upstream of the outlet and a flush will likely fix it.",
+            "Do not keep running the unit to \"see if it clears\". It will not, and the water will find the plasterboard, the cornice and eventually the wardrobe behind the wall.",
+          ],
+        },
+        {
+          heading: "Why we flush rather than poke",
+          paragraphs: [
+            "The quick fix in this trade is to push a wire down the hose until water moves. It restores flow for a fortnight, because it makes a hole through the blockage instead of removing it, and the biofilm closes around the hole again.",
+            "A proper clear is a pressure flush from the indoor end with the pan cleaned out, followed by a flow test that runs for several minutes. It takes longer and costs more, and it is the difference between a repair and a repeat visit.",
+          ],
+        },
+        {
+          heading: "When it is worth replacing instead of repairing",
+          paragraphs: [
+            "If the pan has cracked in more than one place, or the crack is at the spigot on an old unit whose parts are no longer made, a replacement pan may not be available or may cost a meaningful fraction of a new unit. We will tell you the number either way rather than steering you.",
+            "If the same hose has needed clearing three times in a year, the fall is wrong or the hose is undersized, and the fix is rerouting rather than another flush. That is a small job and it ends the cycle.",
+          ],
+        },
+      ],
+      ms: [
+        {
+          heading: "Satu: saliran tersumbat, jawapan kebanyakan masa",
+          paragraphs: [
+            "Kondensat terbentuk pada gegelung secara berterusan dan mengalir ke dalam dulang, kemudian keluar melalui hos berlubang kecil. Dalam kelembapan Malaysia, unit dinding menghasilkan isipadu air yang mengejutkan — beberapa liter sehari dalam bilik yang sibuk. Hos itu sempit, ia berjalan pada kecondongan cetek, dan hujungnya di tempat yang anda tidak pernah lihat.",
+            "Biofilm tumbuh di dalamnya. Habuk dan serpihan serangga menyertainya. Dalam setahun lubang berkesan boleh berkurang separuh, dan dalam dua tahun ia boleh tertutup. Apabila ia tertutup, dulang penuh, air mencari celah terdekat, dan ia keluar dari selongsong ke dinding anda.",
+            "Petandanya ialah di mana air muncul: biasanya di sepanjang tepi bawah unit dalaman, dalam satu garisan, bukan semburan. Jika air menitis dengan stabil dari bawah unit semasa ia beroperasi, saliran tersumbat ialah hipotesis pertama dan yang betul kira-kira lapan puluh peratus masa.",
+          ],
+        },
+        {
+          heading: "Dua: dulang atau hos yang gagal, bukan tersumbat",
+          paragraphs: [
+            "Dulang ialah dulang plastik acuan atau logam nipis di bawah gegelung. Selepas cukup tahun plastik itu retak pada muncung saliran — titik di mana hos bersambung, yang juga titik tekanan terbesar. Muncung yang retak bocor tepat seperti saliran tersumbat dan membersihkan saliran tidak mengubah apa-apa.",
+            "Hos juga gagal: UV menjadikan hos jernih murah rapuh di tempat ia meninggalkan bangunan, dan ia terbelah. Sambungan yang ditolak bersama dan bukan dipasang dengan betul berpisah lama-kelamaan.",
+            "Ujiannya mudah. Jika saliran mengalir dengan bebas dan kebocoran berterusan, dulang atau muncung ialah masalahnya. Menggantikan dulang ialah kerja lebih besar daripada membersihkan saliran, dan juruteknik yang membersihkan lalu pergi tanpa menguji aliran akan kembali dalam dua minggu.",
+          ],
+        },
+        {
+          heading: "Tiga: unit berais dan kemudian mencair",
+          paragraphs: [
+            "Unit yang membeku menghasilkan air dalam curahan tiba-tiba apabila ia menyahbeku — selalunya setengah jam selepas ia dimatikan, bukan semasa ia beroperasi. Masa itu petunjuknya. Air di lantai dengan unit mati, dan gegelung yang kelihatan berais lebih awal, menunjuk kepada pembekuan, bukan saliran.",
+            "Pembekuan mempunyai senarai pendeknya sendiri: gegelung kotor menyekat aliran udara, blower kotor melakukan perkara sama, refrigeran rendah akibat kebocoran, atau termistor membaca salah sehingga unit tidak pernah berkitar. Setiap satu penyelesaian berbeza, dan hanya satu daripadanya kerja mencuci.",
+            "Jika unit anda berais, jangan hanya naikkan suhu. Ia akan berais semula.",
+          ],
+        },
+        {
+          heading: "Empat: saliran tiada tempat untuk pergi",
+          paragraphs: [
+            "Yang ini biasa dalam pengubahsuaian dan dalam apartmen di mana titik pelepasan asal telah dibuang. Hos yang dialihkan ke dalam rongga dinding, pasu tanaman, atau syaf servis kongsi boleh tersekat apabila destinasinya penuh, dan air kembali ke unit.",
+            "Kami paling kerap melihatnya di dapur yang diubah menjadi pelan terbuka, di mana dinding yang dilalui saliran sudah tiada, dan dalam kondominium di mana pengubahsuaian jiran menyekat pelepasan kongsi. Air muncul hanya semasa penggunaan panjang yang berat, dan berhenti dalam cuaca kering, menunjukkan pelepasan yang tidak dapat menampung dan bukan penyumbatan separa.",
+          ],
+        },
+        {
+          heading: "Apa yang perlu dilakukan dalam sepuluh minit pertama",
+          paragraphs: [
+            "Matikan unit. Air bersama perkakas elektrik yang beroperasi ialah satu-satunya bahagian yang benar-benar berbahaya dalam masalah ini, dan mematikannya menghilangkannya.",
+            "Letakkan baldi atau tuala di bawah kebocoran dan, jika anda boleh mencapainya, periksa sama ada alur keluar saliran luar menitis. Jika ia menitis normal sementara unit dalaman bocor, penyumbatan berada di hilir atau dulang ialah isunya. Jika ia berhenti menitis sepenuhnya, penyumbatan berada di hulu alur keluar dan bilasan mungkin membaikinya.",
+            "Jangan terus menjalankan unit untuk \"lihat sama ada ia hilang\". Ia tidak akan, dan air akan mencari papan eternit, cornice dan akhirnya almari di sebalik dinding.",
+          ],
+        },
+        {
+          heading: "Mengapa kami membilas dan bukan mencucuk",
+          paragraphs: [
+            "Pembaikan pantas dalam bidang ini ialah menolak wayar ke bawah hos sehingga air bergerak. Ia memulihkan aliran selama dua minggu, kerana ia membuat lubang melalui penyumbatan dan bukan membuangnya, dan biofilm menutup semula di sekeliling lubang itu.",
+            "Pembersihan yang betul ialah bilasan tekanan dari hujung dalaman dengan dulang dicuci bersih, diikuti ujian aliran yang berjalan beberapa minit. Ia mengambil masa lebih lama dan berharga lebih, dan itulah perbezaan antara pembaikan dan lawatan ulang.",
+          ],
+        },
+        {
+          heading: "Bila wajar diganti dan bukan dibaiki",
+          paragraphs: [
+            "Jika dulang telah retak di lebih daripada satu tempat, atau retak itu pada muncung unit lama yang alat gantinya tidak lagi dikeluarkan, dulang pengganti mungkin tidak tersedia atau berharga sebahagian besar daripada unit baharu. Kami akan beritahu anda angkanya sama ada, bukan mengarahkan anda.",
+            "Jika hos yang sama perlu dibersihkan tiga kali dalam setahun, kecondongannya salah atau hosnya terlalu kecil, dan penyelesaiannya ialah laluan semula dan bukan bilasan lagi. Itu kerja kecil dan ia menamatkan kitaran.",
+          ],
+        },
+      ],
+      zh: [
+        {
+          heading: "一、排水堵了 —— 八成时候的答案",
+          paragraphs: [
+            "冷凝水不断在盘管上形成，流进接水盘，再经一根细软管排出。在马来西亚的湿度下，一台壁挂机产水量惊人 —— 一间有人活动的房间一天好几升。那根软管很细、坡度很浅，末端在您从来不看的地方。",
+            "管里会长生物膜，灰尘和虫子的碎屑也一起进去。一年之内有效内径可以少一半，两年之内可以彻底封死。封死以后接水盘满了，水就近找缝，从外壳淌到您的墙上。",
+            "判断点是水出现在哪里：通常是室内机底边一整条线，而不是喷溅。如果机器在运转、水从底下持续滴下来，排水堵塞是第一个假设，而且大约八成是对的。",
+          ],
+        },
+        {
+          heading: "二、接水盘或软管坏了，而不是堵了",
+          paragraphs: [
+            "接水盘是盘管下方一个成型塑料或薄金属的托盘。年头久了，塑料会在排水口那儿裂 —— 也就是软管接头的地方，也正是受力最大的地方。裂开的接头漏起来跟排水堵塞一模一样，而通排水一点用都没有。",
+            "软管也会坏：便宜的透明管在出墙那段被紫外线晒脆、裂开；当初只是硬套上去、没正经装配的接头，时间一长就脱开。",
+            "测试很简单。如果排水是通的、而漏还在继续，问题就在接水盘或接头。换盘比通排水是大得多的活；而一个通完不试水流就走的技师，两周后会再来一趟。",
+          ],
+        },
+        {
+          heading: "三、机器结冰，然后化",
+          paragraphs: [
+            "会结冰的机器在化霜时一下子出很多水 —— 往往是在关机半小时之后，而不是运转当中。那个时间点就是线索。机器关着、地上有水，加上刚才看得见盘管结霜，指向结冰，不是排水。",
+            "结冰有它自己那张短清单：盘管脏了挡风、风轮脏了同样挡风、漏气导致冷媒不足、或者热敏电阻读数错让机器永不停机。每一种修法都不同，而其中只有一种是清洗活。",
+            "如果您的机器结冰，别只是把温度调高。它会再结一次。",
+          ],
+        },
+        {
+          heading: "四、水没地方去",
+          paragraphs: [
+            "这一条在装修过的单位和原排水点被拆掉的公寓里很常见。软管被改到墙腔里、花池里、或者共用管井里 —— 目的端一满就倒灌，水回到机器。",
+            "我们见得最多的是改成开放式的厨房（排水原来穿过的那道墙没了），以及邻居装修把共用排水口堵掉的公寓。水只在长时间高负荷时出现、干燥天气就停 —— 那说明排水能力不够，而不是半堵。",
+          ],
+        },
+        {
+          heading: "头十分钟该做什么",
+          paragraphs: [
+            "关机。水加上一台通电运转的电器，是这个问题里唯一真正危险的部分 —— 关掉就没了。",
+            "在漏水处放个桶或毛巾；够得着的话，看看室外排水口还在不在滴。如果室内在漏而室外照常滴，堵塞在出口下游、或者问题在接水盘。如果室外完全不滴了，堵塞在出口上游，冲一次大概率能解决。",
+            "不要为了「看看会不会自己好」而继续开机。它不会好，而水会去找石膏板、找檐口、最后找墙背后那个衣柜。",
+          ],
+        },
+        {
+          heading: "为什么我们冲，而不是捅",
+          paragraphs: [
+            "这行里的快速修法，是拿一根铁丝往下捅，捅到水动了为止。它能让水流通两个星期 —— 因为它是在堵塞物上戳了个洞，而不是把堵塞物拿掉；生物膜很快又会在那个洞周围合上。",
+            "正经的疏通是从室内端加压冲洗、把接水盘洗干净，然后做一次跑几分钟的水流测试。更花时间、也更贵，但那是「修好了」和「还要再来」的区别。",
+          ],
+        },
+        {
+          heading: "什么时候该换，而不是修",
+          paragraphs: [
+            "如果接水盘裂了不止一处，或者裂口在接口处、而机器老到零件已经不生产了，替换盘可能买不到，或者价钱接近新机的一大部分。两个数字我们都会说，不会推着您走。",
+            "如果同一根软管一年要通三次，那是坡度不对或管径太小 —— 该做的是重新走管，而不是再冲一次。那是个小活，而且能把循环结束掉。",
+          ],
+        },
+      ],
+    },
+    related: {
+      services: ["repair", "servicing"],
+      problems: ["waterLeaking", "freezing"],
+    },
+  },
+  {
+    slug: "aircond-installation-cost-guide",
+    categoryKey: "pricing",
+    category: { en: "Pricing", ms: "Harga", zh: "价格" },
+    title: {
+      en: "What an air-cond installation really costs in the Klang Valley — and what the cheap quote leaves out",
+      ms: "Berapa sebenarnya kos pemasangan aircond di Lembah Klang — dan apa yang ditinggalkan oleh sebut harga murah",
+      zh: "巴生谷装一台空调到底多少钱 —— 以及低价报价里少了什么",
+    },
+    excerpt: {
+      en: "Two quotes for the same unit can differ by four hundred ringgit and both be honest. Here is the line item where they differ, and how to read it before you decide.",
+      ms: "Dua sebut harga untuk unit yang sama boleh berbeza empat ratus ringgit dan kedua-duanya jujur. Inilah item di mana ia berbeza, dan cara membacanya sebelum anda memutuskan.",
+      zh: "同一台机的两份报价可以差四百令吉，而且两份都是诚实的。差别在那个行项上 —— 以下是怎么读懂它。",
+    },
+    date: "2026-12-01",
+    readingMinutes: 8,
+    body: {
+      en: [
+        {
+          heading: "The parts of a price nobody itemises",
+          paragraphs: [
+            "An installation quote is usually one number. That number is made of six things, and only two of them are visible on the invoice: the unit, the bracket, the copper pipe run, the drain route, the electrical connection, and the labour including the vacuum and commissioning.",
+            "The unit and bracket are commodity — everybody quotes roughly the same. The variability is in the pipe run, the drain and the electrical work, because those are the parts that depend on your building rather than the box.",
+            "So when a quote is four hundred ringgit cheaper, the saving is almost never on the unit. It is on one of the three building-dependent items, and the question worth asking is which one and what happens later.",
+          ],
+        },
+        {
+          heading: "Copper pipe: length, gauge and insulation",
+          paragraphs: [
+            "Most installations include a standard run of three to five metres. Beyond that, pipe is a per-metre charge, and it varies with the gauge. Thin-walled pipe is cheaper and also thinner, which matters because the system pressure in an R32 or R410A unit is high.",
+            "Insulation is where the quiet savings happen. Good closed-cell insulation at adequate thickness costs a little more and stops the pipe sweating; the thin foam used on cheap jobs perishes in two or three years in this climate, the pipe sweats, and the wall behind it goes mouldy. Nobody notices until the wardrobe back panel is black.",
+            "Ask for the gauge and the insulation thickness in the quote. A company that can quote those two numbers does this properly.",
+          ],
+        },
+        {
+          heading: "The drain: the single most common corner cut",
+          paragraphs: [
+            "The drain is the cheapest line item and the one that causes the most callbacks. A proper job runs the hose at a continuous fall, insulated where it passes a warm space, and terminated at a discharge point that will not back up — or into a pump if gravity is impossible.",
+            "A cheap job runs it into a wall cavity, a planter, or a shared shaft and hopes. That is free on the day and costs a ceiling stain later.",
+            "If your installation is in a basement or a unit below the discharge level, it needs a condensate pump. If the quote does not mention one and the geometry demands one, the quote is not finished.",
+          ],
+        },
+        {
+          heading: "The vacuum, which is invisible and non-negotiable",
+          paragraphs: [
+            "Before charging, the system must be evacuated to remove air and moisture. Moisture in a refrigeration circuit forms acid, and acid eats compressor windings. It is the single most consequential step in an installation and it takes twenty to forty minutes with equipment nobody photographs.",
+            "Because it is invisible, it is the step most often skipped when a crew is behind schedule. The symptom appears six to eighteen months later as a compressor that fails early, and by then the installer has been paid and is not answering.",
+            "Ask directly: will you vacuum to below 500 microns and hold it for ten minutes, and will the reading be on my paperwork? A yes is a good sign. A vague answer is the answer.",
+          ],
+        },
+        {
+          heading: "The electrical connection, and why it is a separate trade",
+          paragraphs: [
+            "An air-cond point needs its own circuit and its own protection. If your house does not have one, that is electrician work, not air-cond work, and a company that does it anyway without an earth is creating a hazard.",
+            "This is often where a cheap quote is genuinely cheaper and genuinely worse: tapping an existing lighting circuit is free, and it is also the cause of lights that dim when the compressor starts, of nuisance tripping, and of a fire risk nobody thinks about until it happens.",
+            "A proper quote states whether the point already exists and, if not, whether the electrician is included.",
+          ],
+        },
+        {
+          heading: "What the price gap usually comes down to",
+          paragraphs: [
+            "Same unit, same room, two quotes four hundred apart. In our experience the difference is almost always: a shorter included pipe run, thinner insulation, a drain run into the nearest hole, no vacuum, and no commissioning readings.",
+            "None of those are visible on the day. All of them are visible in year two.",
+            "The fair way to compare two quotes is not the total. It is the included pipe length, the insulation spec, the drain route and termination, whether the vacuum and commissioning are stated, and whether the disposal of the old unit is included. Five questions, and the honest quotes will answer all five.",
+          ],
+        },
+        {
+          heading: "What we will not do to win a price",
+          paragraphs: [
+            "We will not skip the vacuum, reuse an old line set without pressure testing it, or run a drain into a cavity to save a metre. Those are the three ways installations are made cheap, and each one produces a callback we would rather not have.",
+            "What we will do is tell you when the honest answer is that a cheaper configuration is fine for your situation — a short run, an existing electrical point, a straightforward drain. That is a real saving and it does not come back to bite you.",
+          ],
+        },
+      ],
+      ms: [
+        {
+          heading: "Bahagian harga yang tiada siapa itemkan",
+          paragraphs: [
+            "Sebut harga pemasangan biasanya satu angka. Angka itu diperbuat daripada enam perkara, dan hanya dua kelihatan pada invois: unit, braket, laluan paip tembaga, laluan saliran, sambungan elektrik, dan buruh termasuk vakum dan pentauliahan.",
+            "Unit dan braket ialah komoditi — semua orang menyebut lebih kurang sama. Kebolehubahan ada pada laluan paip, saliran dan kerja elektrik, kerana itulah bahagian yang bergantung pada bangunan anda dan bukan pada kotak.",
+            "Jadi apabila sebut harga empat ratus ringgit lebih murah, penjimatannya hampir tidak pernah pada unit. Ia pada salah satu daripada tiga item bergantung bangunan itu, dan soalan yang wajar ditanya ialah yang mana dan apa yang berlaku kemudian.",
+          ],
+        },
+        {
+          heading: "Paip tembaga: panjang, tolok dan penebat",
+          paragraphs: [
+            "Kebanyakan pemasangan termasuk laluan standard tiga hingga lima meter. Melebihi itu, paip ialah caj setiap meter, dan ia berbeza mengikut tolok. Paip berdinding nipis lebih murah dan juga lebih nipis, yang penting kerana tekanan sistem dalam unit R32 atau R410A tinggi.",
+            "Penebat ialah tempat penjimatan senyap berlaku. Penebat sel tertutup yang baik pada ketebalan mencukupi berharga sedikit lebih dan menghalang paip berpeluh; busa nipis yang digunakan pada kerja murah reput dalam dua atau tiga tahun dalam iklim ini, paip berpeluh, dan dinding di belakangnya berkulat. Tiada siapa perasan sehingga panel belakang almari menjadi hitam.",
+            "Minta tolok dan ketebalan penebat dalam sebut harga. Syarikat yang boleh menyebut dua angka itu melakukan ini dengan betul.",
+          ],
+        },
+        {
+          heading: "Saliran: sudut yang paling biasa dipotong",
+          paragraphs: [
+            "Saliran ialah item termurah dan yang menyebabkan paling banyak panggilan balik. Kerja yang betul menjalankan hos pada kecondongan berterusan, berpenebat di tempat ia melalui ruang hangat, dan berakhir di titik pelepasan yang tidak akan tersekat — atau ke dalam pam jika graviti mustahil.",
+            "Kerja murah menjalankannya ke dalam rongga dinding, pasu tanaman, atau syaf kongsi dan berharap. Itu percuma pada hari itu dan berharga kesan siling kemudian.",
+            "Jika pemasangan anda di bawah tanah atau unit di bawah paras pelepasan, ia memerlukan pam kondensat. Jika sebut harga tidak menyebutnya sedangkan geometri menuntutnya, sebut harga itu belum selesai.",
+          ],
+        },
+        {
+          heading: "Vakum, yang tidak kelihatan dan tidak boleh dirunding",
+          paragraphs: [
+            "Sebelum mengisi, sistem mesti divakum untuk membuang udara dan kelembapan. Kelembapan dalam litar penyejukan membentuk asid, dan asid memakan belitan kompressor. Ia langkah paling berkesan dalam pemasangan dan ia mengambil dua puluh hingga empat puluh minit dengan peralatan yang tiada siapa bergambar.",
+            "Kerana ia tidak kelihatan, ia langkah yang paling kerap dilangkau apabila krew ketinggalan jadual. Gejalanya muncul enam hingga lapan belas bulan kemudian sebagai kompressor yang gagal awal, dan pada masa itu pemasang sudah dibayar dan tidak menjawab.",
+            "Tanya terus: adakah anda akan vakum di bawah 500 mikron dan menahannya sepuluh minit, dan adakah bacaan itu pada dokumen saya? Jawapan ya ialah tanda baik. Jawapan kabur ialah jawapannya.",
+          ],
+        },
+        {
+          heading: "Sambungan elektrik, dan mengapa ia bidang berasingan",
+          paragraphs: [
+            "Titik aircond memerlukan litar sendiri dan perlindungan sendiri. Jika rumah anda tiada, itu kerja juruelektrik, bukan kerja aircond, dan syarikat yang tetap melakukannya tanpa pembumian sedang mencipta bahaya.",
+            "Di sinilah sebut harga murah benar-benar lebih murah dan benar-benar lebih buruk: mengambil daripada litar lampu sedia ada adalah percuma, dan ia juga punca lampu malap apabila kompressor bermula, trip yang menjengkelkan, dan risiko kebakaran yang tiada siapa fikirkan sehingga ia berlaku.",
+            "Sebut harga yang betul menyatakan sama ada titik itu sudah ada dan, jika tidak, sama ada juruelektrik termasuk.",
+          ],
+        },
+        {
+          heading: "Apa yang biasanya menjadi jurang harga",
+          paragraphs: [
+            "Unit sama, bilik sama, dua sebut harga berbeza empat ratus. Pada pengalaman kami perbezaannya hampir selalu: laluan paip termasuk lebih pendek, penebat lebih nipis, saliran ke lubang terdekat, tiada vakum, dan tiada bacaan pentauliahan.",
+            "Tiada satu pun kelihatan pada hari kejadian. Semuanya kelihatan pada tahun kedua.",
+            "Cara adil membandingkan dua sebut harga bukan jumlahnya. Ia ialah panjang paip termasuk, spesifikasi penebat, laluan dan penghujung saliran, sama ada vakum dan pentauliahan dinyatakan, dan sama ada pelupusan unit lama termasuk. Lima soalan, dan sebut harga yang jujur akan menjawab kelimanya.",
+          ],
+        },
+        {
+          heading: "Apa yang kami tidak akan lakukan untuk menang harga",
+          paragraphs: [
+            "Kami tidak akan melangkau vakum, menggunakan semula set paip lama tanpa menguji tekanannya, atau menjalankan saliran ke dalam rongga untuk menjimatkan satu meter. Itu tiga cara pemasangan dijadikan murah, dan setiap satu menghasilkan panggilan balik yang kami lebih suka elakkan.",
+            "Apa yang kami akan lakukan ialah memberitahu anda apabila jawapan jujurnya ialah konfigurasi lebih murah memadai untuk keadaan anda — laluan pendek, titik elektrik sedia ada, saliran mudah. Itu penjimatan sebenar dan ia tidak kembali menggigit.",
+          ],
+        },
+      ],
+      zh: [
+        {
+          heading: "报价里没人拆开写的那些部分",
+          paragraphs: [
+            "安装报价通常就一个数。那个数由六样东西组成，而发票上看得到的只有两样：机器、支架、铜管路、排水路径、电气接线，以及含抽真空和调试的工钱。",
+            "机器和支架是大宗货 —— 大家报的差不多。变量在管路、排水和电气上，因为那三样取决于您的房子，而不取决于那个箱子。",
+            "所以当一份报价便宜四百令吉时，省下的几乎从来不是机器。省的是那三个「看房子」的项目之一 —— 而值得问的是：省的是哪一项，以后会发生什么。",
+          ],
+        },
+        {
+          heading: "铜管：长度、管径和保温",
+          paragraphs: [
+            "大多数安装含三到五米的标准长度。超出的按米计，而且随管径变价。薄壁管更便宜、也更薄 —— 这在 R32 或 R410A 系统里很重要，因为系统压力高。",
+            "保温是「安静的省钱」发生的地方。足够厚度的闭孔保温贵一点，但能防止管子冒汗；便宜活用的薄泡棉在这种气候里两三年就烂，管子开始冒汗，背后的墙发霉。等到衣柜背板发黑，才发现。",
+            "报价里让他写清管径和保温厚度。能报出这两个数的公司，是在正经做事。",
+          ],
+        },
+        {
+          heading: "排水：最常被砍的那一刀",
+          paragraphs: [
+            "排水是最便宜的行项，也是造成最多返工的一项。正经做法是让软管保持连续下坡、经过热区的地方包保温、末端接在一个不会倒灌的排放点 —— 或者如果重力做不到，就接一台排水泵。",
+            "便宜的活是把它塞进墙腔、塞进花池、塞进共用管井，然后祈祷。当天免费，日后一块天花板水渍。",
+            "如果您的车位在地下室、或者机组低于排放点，就必须有排水泵。报价没提、而实际必须有 —— 那份报价就没写完。",
+          ],
+        },
+        {
+          heading: "抽真空：看不见，也没得谈",
+          paragraphs: [
+            "充注之前，系统必须抽真空，把空气和水分抽掉。制冷回路里的水分会生成酸，酸会吃压缩机绕组。这是整个安装里后果最严重的一步，用没人会拍照的设备做二十到四十分钟。",
+            "正因为看不见，它是工期一紧最常被跳过的一步。症状在六到十八个月后才出现 —— 压缩机提前报废，而那时装机的早收了钱、也不接电话了。",
+            "直接问：你们会不会抽到 500 微米以下并保压十分钟，读数会不会写在我的单子上？回答「会」是好兆头。回答含糊，那就是回答。",
+          ],
+        },
+        {
+          heading: "电气接线，以及为什么那是另一门手艺",
+          paragraphs: [
+            "空调点要自己的回路和自己的保护。如果您家没有，那是电工的活，不是空调的活；而没有地线还照做的公司，是在制造危险。",
+            "这里恰恰是便宜报价真的便宜、也真的更糟的地方：从现有照明回路引一条支路是免费的，但它也是压缩机一启动灯就暗、无故跳闸、以及一场没人想到的火灾隐患的原因。",
+            "正经报价会写明：点位是否已存在；如果不存在，电工费是否包含。",
+          ],
+        },
+        {
+          heading: "价差通常落在哪里",
+          paragraphs: [
+            "同一台机、同一个房间，两份报价差四百。我们的经验是，差别几乎总是这几样：含的管长更短、保温更薄、排水就近找洞、不抽真空、没有调试读数。",
+            "这些当天一样都看不见。第二年全都看得见。",
+            "比较两份报价的公平方式不是总额，而是：含多少米管、保温规格、排水走向与末端、抽真空和调试是否写明、旧机清运是否包含。五个问题，诚实的报价五个都答得出来。",
+          ],
+        },
+        {
+          heading: "为了赢一个价，我们不会做的事",
+          paragraphs: [
+            "我们不会跳过抽真空、不会不试压就复用旧管路、不会为了省一米把排水塞进墙腔。那是把安装做便宜的三条路，而每一条都会带来一次我们宁可不接的返工。",
+            "我们会做的是：当老实的答案是「您这种情况，便宜配置就够了」时告诉您 —— 管路短、电气点已有、排水简单。那是真正的省钱，而且不会回头咬您。",
+          ],
+        },
+      ],
+    },
+    related: {
+      services: ["installation"],
+      problems: ["notCooling", "waterLeaking"],
+    },
+  },
+  {
+    slug: "aircond-lifespan-malaysia",
+    categoryKey: "guides",
+    category: { en: "Buying guides", ms: "Panduan pembelian", zh: "选购指南" },
+    title: {
+      en: "How long does an air-cond actually last in Malaysia? The repairs that decide it",
+      ms: "Berapa lama aircond sebenarnya bertahan di Malaysia? Pembaikan yang menentukannya",
+      zh: "在马来西亚，一台空调用得了多久？决定它的是这几次维修",
+    },
+    excerpt: {
+      en: "The compressor is not what kills a unit. Three cheaper parts and one habit are, and you can watch for all four.",
+      ms: "Kompressor bukan yang mematikan unit. Tiga alat ganti lebih murah dan satu tabiat, dan anda boleh memerhati kesemuanya.",
+      zh: "杀死一台机的不是压缩机。是三样更便宜的零件和一个习惯 —— 而这四样您都能盯住。",
+    },
+    date: "2026-12-01",
+    readingMinutes: 7,
+    body: {
+      en: [
+        {
+          heading: "The honest range, and why it is a range",
+          paragraphs: [
+            "A wall unit in a Malaysian bedroom, serviced on schedule, with a correct installation and a drain that is cleared: ten to fifteen years is normal and fifteen-plus is not rare. The same unit installed without a vacuum, in a room with a blocked drain and no filter routine, will be scrap in five.",
+            "That spread is not marketing. It is the difference between a machine being asked to do its job and a machine being asked to do its job while fighting four things at once. The four things are what this page is about.",
+            "What is genuinely true is that the compressor is rarely the first thing to fail, which is why the phrase 'the compressor is gone' is usually a symptom description rather than a diagnosis.",
+          ],
+        },
+        {
+          heading: "One: the capacitor, the cheapest thing that kills compressors",
+          paragraphs: [
+            "A run capacitor helps the compressor motor start and run. It is a small cylinder that costs very little to replace, and it drifts out of tolerance with age and heat. When it drifts, the compressor draws a higher starting current, runs hotter, and eventually refuses to start.",
+            "That last stage is when most people call, and by then the compressor may have been damaged by months of hard starting. It is the single most common avoidable failure in this trade: a cheap part, checked in thirty seconds with a meter, replaced in twenty minutes.",
+            "If your technician does not check the capacitor during a service, ask why. It is on the checklist page for a reason.",
+          ],
+        },
+        {
+          heading: "Two: the drain, and the ceiling it ruins",
+          paragraphs: [
+            "A blocked drain does not damage the compressor, but it damages the building, and in a condominium that can cost more than the unit. Water finds plasterboard, cornice, wardrobe backing and the neighbour below.",
+            "The more insidious version is a drain that is partially clear for years. The pan stays wet, the pan rusts at the seam, and the day it perforates you have a leak that no amount of clearing will fix.",
+            "Clearing the drain is a five-minute job done as part of a service. Not doing it is how a maintenance cost becomes a renovation cost.",
+          ],
+        },
+        {
+          heading: "Three: the coil coating, and what corrosive cleaners do to it",
+          paragraphs: [
+            "Modern coils carry a blue hydrophilic coating that sheds condensate and resists corrosion. Strong alkaline or acid cleaners strip it. The coil still looks clean afterwards, which is why nobody connects the two, and then it starts corroding from the fin edges inward.",
+            "This is one of the few places where a 'stronger' clean is worse than a gentler one. A coil-safe cleaner used properly does the job; an aggressive one buys you a clean coil and a shorter life.",
+            "If a company advertises 'acid wash' as a premium service, that is information.",
+          ],
+        },
+        {
+          heading: "Four: the habit — running it with a blocked filter",
+          paragraphs: [
+            "A blocked filter starves the coil of air. The coil gets colder than it should, it ices, and the unit short-cycles. The compressor runs longer per cooling hour and the oil in the system migrates away from where it needs to be.",
+            "None of this announces itself. The unit still cools — a bit less each month — and the failure, when it comes, is attributed to age.",
+            "This is why washing a filter every two to four weeks is the highest-return maintenance action available to you, and it costs nothing but time.",
+          ],
+        },
+        {
+          heading: "The repair that should make you replace instead",
+          paragraphs: [
+            "There is a threshold where repair stops making sense, and it is worth naming: when the cost of the repair exceeds roughly a third of a new installed unit, and the machine is over eight years old.",
+            "Compressor replacement on an old unit usually crosses that line. So does an inverter board on a twelve-year-old unit, because the board is expensive and the rest of the machine is not getting younger.",
+            "What does not cross it: a capacitor, a fan motor, a thermistor, a drain pan, a PCB on a newer unit. Those are all worth doing, and a company that quotes replacement for a failed capacitor is not diagnosing.",
+          ],
+        },
+        {
+          heading: "What actually extends life, in order of effect",
+          paragraphs: [
+            "Correct installation first — the vacuum, the charge by weight, the flare torqued properly. Everything else is downstream of that, and none of it is recoverable later.",
+            "Then the filter routine, because it is frequent and free. Then servicing on the schedule your usage justifies. Then fixing leaks when they are found rather than topping up. Then not running the unit with the windows open, which is not a life-extending tip so much as a bill-reducing one.",
+            "And one that is specific to this climate: keep the outdoor unit out of standing water and out of the sun where you can. A condenser in shade rejects heat more easily, and a compressor that is not fighting a 40-degree ambient lasts longer.",
+          ],
+        },
+      ],
+      ms: [
+        {
+          heading: "Julat yang jujur, dan mengapa ia julat",
+          paragraphs: [
+            "Unit dinding di bilik tidur Malaysia, diservis mengikut jadual, dengan pemasangan betul dan saliran yang dibersihkan: sepuluh hingga lima belas tahun adalah biasa dan lima belas lebih bukan jarang. Unit yang sama dipasang tanpa vakum, dalam bilik dengan saliran tersumbat dan tiada rutin penapis, akan menjadi besi buruk dalam lima tahun.",
+            "Sebaran itu bukan pemasaran. Ia perbezaan antara mesin yang diminta melakukan kerjanya dan mesin yang diminta melakukan kerjanya sambil bergelut dengan empat perkara serentak. Empat perkara itulah fokus halaman ini.",
+            "Yang benar-benar benar ialah kompressor jarang menjadi perkara pertama yang gagal, itulah sebabnya frasa 'kompressor dah rosak' biasanya penerangan gejala dan bukan diagnosis.",
+          ],
+        },
+        {
+          heading: "Satu: kapasitor, perkara termurah yang membunuh kompressor",
+          paragraphs: [
+            "Kapasitor jalan membantu motor kompressor bermula dan berjalan. Ia silinder kecil yang berharga sangat sedikit untuk diganti, dan ia melencong keluar toleransi dengan usia dan haba. Apabila ia melencong, kompressor menarik arus permulaan lebih tinggi, berjalan lebih panas, dan akhirnya enggan bermula.",
+            "Peringkat terakhir itulah apabila kebanyakan orang menelefon, dan pada masa itu kompressor mungkin sudah rosak akibat berbulan-bulan permulaan yang keras. Ia kegagalan paling biasa yang boleh dielakkan dalam bidang ini: alat ganti murah, diperiksa dalam tiga puluh saat dengan meter, diganti dalam dua puluh minit.",
+            "Jika juruteknik anda tidak memeriksa kapasitor semasa servis, tanya mengapa. Ia ada dalam senarai semak atas sebab.",
+          ],
+        },
+        {
+          heading: "Dua: saliran, dan siling yang dirosakkannya",
+          paragraphs: [
+            "Saliran tersumbat tidak merosakkan kompressor, tetapi ia merosakkan bangunan, dan dalam kondominium itu boleh berharga lebih daripada unit itu. Air mencari papan eternit, cornice, belakang almari dan jiran di bawah.",
+            "Versi lebih halus ialah saliran yang separa clear selama bertahun-tahun. Dulang kekal basah, dulang berkarat pada sambungan, dan hari ia berlubang anda ada kebocoran yang tiada berapa kali pembersihan boleh baiki.",
+            "Membersihkan saliran ialah kerja lima minit yang dilakukan sebagai sebahagian daripada servis. Tidak melakukannya ialah cara kos penyelenggaraan menjadi kos pengubahsuaian.",
+          ],
+        },
+        {
+          heading: "Tiga: salutan gegelung, dan apa yang pencuci menghakis lakukan padanya",
+          paragraphs: [
+            "Gegelung moden membawa salutan hidrofilik biru yang menumpahkan kondensat dan menahan kakisan. Pencuci alkali atau asid kuat menanggalkannya. Gegelung masih kelihatan bersih selepas itu, itulah sebabnya tiada siapa mengaitkan keduanya, dan kemudian ia mula terkakis dari tepi sirip ke dalam.",
+            "Ini salah satu daripada sedikit tempat di mana cucian 'lebih kuat' lebih buruk daripada yang lebih lembut. Pencuci selamat gegelung yang digunakan dengan betul melakukan tugasnya; yang agresif membeli anda gegelung bersih dan hayat lebih pendek.",
+            "Jika sesebuah syarikat mengiklankan 'cucian asid' sebagai perkhidmatan premium, itu maklumat.",
+          ],
+        },
+        {
+          heading: "Empat: tabiat — menjalankannya dengan penapis tersumbat",
+          paragraphs: [
+            "Penapis tersumbat melaparkan gegelung daripada udara. Gegelung menjadi lebih sejuk daripada sepatutnya, ia berais, dan unit berkitar pendek. Kompressor berjalan lebih lama bagi setiap jam penyejukan dan minyak dalam sistem berhijrah jauh dari tempat ia perlu berada.",
+            "Tiada satu pun daripada ini mengumumkan dirinya. Unit masih menyejuk — kurang sedikit setiap bulan — dan kegagalan, apabila tiba, dikaitkan dengan usia.",
+            "Inilah sebabnya membasuh penapis setiap dua hingga empat minggu ialah tindakan penyelenggaraan pulangan tertinggi yang tersedia untuk anda, dan ia tidak memerlukan kos selain masa.",
+          ],
+        },
+        {
+          heading: "Pembaikan yang sepatutnya membuat anda mengganti",
+          paragraphs: [
+            "Ada ambang di mana pembaikan berhenti masuk akal, dan ia wajar dinamakan: apabila kos pembaikan melebihi kira-kira satu pertiga daripada unit baharu yang dipasang, dan mesin berusia lebih lapan tahun.",
+            "Penggantian kompressor pada unit lama biasanya melepasi garis itu. Begitu juga papan inverter pada unit berusia dua belas tahun, kerana papannya mahal dan seluruh mesin tidak menjadi lebih muda.",
+            "Yang tidak melepasi: kapasitor, motor kipas, termistor, dulang saliran, PCB pada unit lebih baharu. Semua itu wajar dibuat, dan syarikat yang menyebut penggantian untuk kapasitor yang gagal tidak sedang mendiagnosis.",
+          ],
+        },
+        {
+          heading: "Apa yang sebenarnya memanjangkan hayat, mengikut kesan",
+          paragraphs: [
+            "Pemasangan betul dahulu — vakum, cas mengikut berat, flare diketatkan dengan tork. Segala-gala yang lain mengikut daripadanya, dan tiada satu pun daripadanya boleh dipulihkan kemudian.",
+            "Kemudian rutin penapis, kerana ia kerap dan percuma. Kemudian servis mengikut jadual yang dibenarkan penggunaan anda. Kemudian membaiki kebocoran apabila dijumpai dan bukan menambah gas. Kemudian tidak menjalankan unit dengan tingkap terbuka, yang bukan tip memanjangkan hayat tetapi tip mengurangkan bil.",
+            "Dan satu yang khusus untuk iklim ini: jauhkan unit luaran daripada air bertakung dan daripada matahari jika boleh. Kondenser di tempat teduh lebih mudah membuang haba, dan kompressor yang tidak bergelut dengan persekitaran 40 darjah bertahan lebih lama.",
+          ],
+        },
+      ],
+      zh: [
+        {
+          heading: "诚实的区间，以及为什么它是一个区间",
+          paragraphs: [
+            "马来西亚一间卧室里的壁挂机，按排期保养、安装正确、排水通着：十到十五年很正常，超过十五年也不少见。同一台机，没抽真空就装上去，房间排水堵着、滤网从不洗 —— 五年就进废铁堆。",
+            "这个跨度不是营销话术。它是「一台机器被要求干它的活」和「一台机器被要求干它的活，同时还要跟四样东西搏斗」之间的差别。这一页讲的就是那四样。",
+            "真正成立的一件事是：压缩机很少是第一个坏的东西 —— 所以「压缩机坏了」这句话，通常是在描述症状，不是在下诊断。",
+          ],
+        },
+        {
+          heading: "一、电容 —— 最便宜、却最能杀掉压缩机的零件",
+          paragraphs: [
+            "运行电容帮压缩机电机启动和运转。它是很小的一个圆柱体，换起来花不了多少钱，但会随年龄和温度漂出容差。一漂，压缩机的启动电流就更大、运行更热，最后干脆起不来。",
+            "大多数人是在最后那个阶段才打电话的，而那时压缩机可能已经被几个月的艰难启动打伤了。这是这一行里最常见的、可以避免的失效：一个便宜的零件，用万用表三十秒能测，二十分钟能换。",
+            "如果您的技师保养时不查电容，问一句为什么。它出现在那张清单上是有原因的。",
+          ],
+        },
+        {
+          heading: "二、排水 —— 以及它毁掉的那片天花板",
+          paragraphs: [
+            "排水堵不伤压缩机，但它伤房子 —— 在一套公寓里，那可能比机器本身还贵。水会去找石膏板、找檐口、找衣柜背板、找楼下的邻居。",
+            "更阴的一种是「半通了好几年」。接水盘一直湿着，在接缝处生锈，等到锈穿的那天，您得到的是一个怎么通都通不好的漏水。",
+            "通排水是保养里顺手五分钟的事。不做，就是把一笔保养费变成一笔装修费。",
+          ],
+        },
+        {
+          heading: "三、盘管涂层 —— 以及强效清洁剂对它做了什么",
+          paragraphs: [
+            "现代盘管有一层蓝色亲水涂层，用来排水、抗腐蚀。强碱或强酸清洁剂会把它洗掉。洗完盘管看起来还挺干净 —— 这就是没人把两者联系起来的原因 —— 然后它开始从翅片边缘往里锈。",
+            "这是少数几个「洗得更猛反而更糟」的地方之一。用对盘管安全的清洁剂、按规矩用，活就干完了；用猛的，您换来的是一次干净的清洗和更短的寿命。",
+            "如果一家公司把「酸洗」当高端服务来推销，那本身就是信息。",
+          ],
+        },
+        {
+          heading: "四、习惯 —— 滤网堵着还在开",
+          paragraphs: [
+            "滤网一堵，盘管就缺风。盘管变得比该有的更冷、结冰、机器开始短循环。每个制冷小时里压缩机要跑更久，而系统里的油会离开它该在的地方。",
+            "这些都不吭声。机器还在制冷 —— 只是每个月少一点 —— 而等到失效来临，账都算到「用久了」头上。",
+            "这就是为什么每两到四周洗一次滤网，是您手边回报最高的保养动作，而且除了时间不花别的。",
+          ],
+        },
+        {
+          heading: "哪种维修反而该让您换机",
+          paragraphs: [
+            "有一条线，过了修就不划算了，值得说出来：当维修费超过「新机连同安装」的大约三分之一，而机器已经八年以上。",
+            "老机换压缩机通常就越过这条线。十二年机的变频板也是 —— 板子贵，而机器其余部分并不会变年轻。",
+            "没越线的：电容、风扇电机、热敏电阻、接水盘、较新机上的电路板。这些都值得做；而给一个坏电容报换机的公司，不是在诊断。",
+          ],
+        },
+        {
+          heading: "真正延长寿命的，按效果排序",
+          paragraphs: [
+            "第一是装对 —— 抽真空、按重量充注、喇叭口按扭矩拧紧。其他一切都在这之后，而且没一样能事后补救。",
+            "然后是滤网习惯，因为频率高、又不花钱。然后是按您使用强度该有的间隔做保养。然后是发现漏点就修，而不是加气。然后是不开着窗开机 —— 那倒不算延寿建议，算省电建议。",
+            "还有一条是这个气候特有的：能让室外机不泡在积水里、不暴晒就尽量做到。阴处的冷凝器更容易排热，而一台不用跟 40 度环境搏斗的压缩机，活得更久。",
+          ],
+        },
+      ],
+    },
+    related: {
+      services: ["servicing", "repair"],
+      problems: ["notCooling", "compressor"],
+    },
+  },
+  {
+    slug: "aircond-brands-malaysia-what-matters",
+    categoryKey: "guides",
+    category: { en: "Buying guides", ms: "Panduan pembelian", zh: "选购指南" },
+    title: {
+      en: "Air-cond brands in Malaysia: what actually separates them, and what a ranking will not tell you",
+      ms: "Jenama aircond di Malaysia: apa yang sebenarnya membezakan, dan apa yang tidak diberitahu oleh senarai kedudukan",
+      zh: "马来西亚的空调品牌：真正拉开差距的是什么，以及排行榜不会告诉您的事",
+    },
+    excerpt: {
+      en: "We install these units every week and we do not sell them, so here is the honest version: no brand wins, and four things matter more than the badge.",
+      ms: "Kami memasang unit ini setiap minggu dan kami tidak menjualnya, jadi ini versi jujurnya: tiada jenama menang, dan empat perkara lebih penting daripada lencananya.",
+      zh: "我们每周都在装这些机器，但我们不卖机器 —— 所以这是老实的版本：没有哪个品牌赢，有四件事比那个标更重要。",
+    },
+    date: "2026-12-01",
+    readingMinutes: 8,
+    body: {
+      en: [
+        {
+          heading: "Why we will not publish a ranking",
+          paragraphs: [
+            "Every 'best air-cond brand 2026' list you will read is written by someone selling air-conditioners, and the winner is usually the one with the best margin or the best affiliate rate. You can find those lists anywhere. What you cannot easily find is the thing that actually determines whether your unit is still working in year eight.",
+            "We install and service units rather than stock them, so we have no inventory to move. What we do have is a view from the inside: which brands come back for the same repair, which ones are impossible to get parts for, and which ones quietly outlast their price tag.",
+            "This page is that view, stripped of the fiction that one badge is best for everyone.",
+          ],
+        },
+        {
+          heading: "The maintenance partner that makes a brand good or bad",
+          paragraphs: [
+            "The single biggest determinant of how a brand treats you is not the brand. It is who services it locally and whether the parts network is deep or shallow. A mid-priced brand with a well-stocked local distributor beats a premium brand whose board has to be ordered and takes three weeks.",
+            "Ask this before you buy: if the inverter board fails in year five, how long is the wait, and roughly what does it cost? A shop that answers in specifics is selling you something durable. One that says 'don't worry, got warranty' is answering a different question.",
+            "This is also why a brand can be excellent in the Klang Valley and frustrating in a small town. The badge is the same; the network is not.",
+          ],
+        },
+        {
+          heading: "Efficiency: read the label, not the brochure",
+          paragraphs: [
+            "Malaysia's MEPS label carries a star rating and a CSPF figure. Those are the only efficiency numbers with a regulatory basis behind them, and they are directly comparable between brands.",
+            "A five-star unit costs more up front and less to run. Whether that pays back depends on your run hours — the same arithmetic as the inverter question. High-use rooms: pay for the stars. Guest rooms: do not.",
+            "What no brochure will tell you is the efficiency at part load, which is where a bedroom spends most of its life. Ask for the rated input power in watts alongside the rated cooling capacity; the ratio is what you actually pay for.",
+          ],
+        },
+        {
+          heading: "Refrigerant, because it decides your future servicing",
+          paragraphs: [
+            "R32 is the current default for new domestic units in Malaysia. R410A is still widely installed and still supported. R22 is legacy — units using it are ageing out and the refrigerant is increasingly expensive and restricted.",
+            "R32 carries a mild flammability classification. That does not make a correctly installed unit dangerous, but it does mean the installation and the servicing should be done by someone who knows the difference. It is also mildly more efficient per kilogram, which is why the industry moved.",
+            "If you are buying, buy R32 unless there is a specific reason not to. If you are servicing, know what is in your machine before anyone opens it — it is printed on the outdoor rating plate.",
+          ],
+        },
+        {
+          heading: "Noise, and the number nobody quotes",
+          paragraphs: [
+            "Indoor sound levels vary by several decibels between brands at the same capacity, and a few decibels is a perceptible difference in a bedroom at night. It is quoted in the technical sheet and almost never in the showroom.",
+            "Outdoor unit noise matters more than people think in terrace housing, where the condenser sits near a neighbour's wall or a bedroom window two metres away. A quieter outdoor unit is worth paying for if the alternative is a complaint.",
+            "Ask for both figures. If a salesperson cannot find them, that tells you how technical the sale is going to be.",
+          ],
+        },
+        {
+          heading: "The four things that outrank the brand",
+          paragraphs: [
+            "One: correct sizing in BTU for the room, calculated rather than guessed from floor area alone. Two: an installation that includes a proper vacuum and a charge by weight. Three: a drain that goes somewhere sensible. Four: a service schedule appropriate to how hard the unit works.",
+            "Get those four right and a mid-market unit will serve you for a decade. Get them wrong and a premium unit will fail early and you will blame the badge.",
+            "We have replaced Daikins installed without a vacuum and we have watched Acsons run for twelve years on a good install and a filter routine. That sentence is the whole page.",
+          ],
+        },
+        {
+          heading: "How to actually choose",
+          paragraphs: [
+            "Set your budget, then pick two or three models within it whose rated capacity matches your room and whose MEPS stars are acceptable. Check parts availability and service turnaround for each locally. Check the indoor and outdoor noise figures. Check the warranty terms properly — what is covered, for how long, and what voids it.",
+            "Then choose the installer, because that is the decision that actually determines the outcome. Ask the five questions from our installation cost guide: pipe length, insulation spec, drain route, vacuum and commissioning, and old unit disposal.",
+            "A good installer will tell you when a cheaper unit is the right call for your room. A bad one will tell you whatever closes the sale.",
+          ],
+        },
+      ],
+      ms: [
+        {
+          heading: "Mengapa kami tidak akan menerbitkan senarai kedudukan",
+          paragraphs: [
+            "Setiap senarai 'jenama aircond terbaik 2026' yang anda baca ditulis oleh seseorang yang menjual penghawa dingin, dan pemenangnya biasanya yang mempunyai margin terbaik atau kadar afiliasi terbaik. Anda boleh mencari senarai itu di mana-mana. Apa yang sukar dicari ialah perkara yang sebenarnya menentukan sama ada unit anda masih berfungsi pada tahun kelapan.",
+            "Kami memasang dan menyelenggara unit dan bukan menyimpannya, jadi kami tiada inventori untuk dihabiskan. Apa yang kami ada ialah pandangan dari dalam: jenama mana yang kembali untuk pembaikan yang sama, yang mana mustahil untuk mendapatkan alat ganti, dan yang mana senyap-senyap melebihi harga lencananya.",
+            "Halaman ini ialah pandangan itu, tanpa fiksyen bahawa satu lencana terbaik untuk semua orang.",
+          ],
+        },
+        {
+          heading: "Rakan penyelenggaraan yang menjadikan jenama baik atau buruk",
+          paragraphs: [
+            "Penentu terbesar bagaimana sesebuah jenama melayan anda bukanlah jenamanya. Ia ialah siapa yang menyelenggarakannya secara tempatan dan sama ada rangkaian alat gantinya dalam atau cetek. Jenama harga pertengahan dengan pengedar tempatan yang menyimpan stok mengalahkan jenama premium yang papannya perlu ditempah dan mengambil tiga minggu.",
+            "Tanya ini sebelum membeli: jika papan inverter gagal pada tahun kelima, berapa lama menunggu, dan lebih kurang berapa kosnya? Kedai yang menjawab dengan spesifik sedang menjual sesuatu yang tahan lama. Yang berkata 'jangan risau, ada waranti' sedang menjawab soalan lain.",
+            "Ini juga sebabnya sesebuah jenama boleh cemerlang di Lembah Klang dan mengecewakan di bandar kecil. Lencananya sama; rangkaiannya tidak.",
+          ],
+        },
+        {
+          heading: "Kecekapan: baca label, bukan risalah",
+          paragraphs: [
+            "Label MEPS Malaysia membawa penarafan bintang dan angka CSPF. Itu satu-satunya angka kecekapan yang mempunyai asas kawal selia di belakangnya, dan ia boleh dibandingkan terus antara jenama.",
+            "Unit lima bintang berharga lebih di hadapan dan kurang untuk dijalankan. Sama ada ia berbaloi bergantung pada jam operasi anda — aritmetik yang sama seperti soalan inverter. Bilik penggunaan tinggi: bayar untuk bintangnya. Bilik tetamu: jangan.",
+            "Apa yang tiada risalah akan beritahu anda ialah kecekapan pada beban separa, iaitu tempat bilik tidur menghabiskan sebahagian besar hayatnya. Minta kuasa masukan berkadar dalam watt bersama kapasiti penyejukan berkadar; nisbahnya itulah yang anda sebenarnya bayar.",
+          ],
+        },
+        {
+          heading: "Refrigeran, kerana ia menentukan servis masa depan anda",
+          paragraphs: [
+            "R32 ialah lalai semasa untuk unit domestik baharu di Malaysia. R410A masih dipasang secara meluas dan masih disokong. R22 ialah warisan — unit yang menggunakannya semakin menua dan refrigerannya semakin mahal serta terhad.",
+            "R32 membawa klasifikasi mudah terbakar yang ringan. Itu tidak menjadikan unit yang dipasang dengan betul berbahaya, tetapi ia bermakna pemasangan dan servisnya wajar dilakukan oleh seseorang yang tahu bezanya. Ia juga sedikit lebih cekap setiap kilogram, itulah sebabnya industri beralih.",
+            "Jika anda membeli, beli R32 melainkan ada sebab khusus untuk tidak. Jika anda menyelenggara, ketahui apa yang ada dalam mesin anda sebelum sesiapa membukanya — ia tercetak pada plat penarafan unit luaran.",
+          ],
+        },
+        {
+          heading: "Bunyi, dan angka yang tiada siapa sebut",
+          paragraphs: [
+            "Tahap bunyi dalaman berbeza beberapa desibel antara jenama pada kapasiti yang sama, dan beberapa desibel ialah perbezaan yang dapat dirasai di bilik tidur pada waktu malam. Ia disebut dalam helaian teknikal dan hampir tidak pernah di bilik pameran.",
+            "Bunyi unit luaran lebih penting daripada yang difikirkan orang dalam perumahan teres, di mana kondenser duduk berhampiran dinding jiran atau tingkap bilik tidur dua meter jauhnya. Unit luaran yang lebih senyap wajar dibayar jika alternatifnya ialah aduan.",
+            "Minta kedua-dua angka. Jika jurujual tidak dapat mencarinya, itu memberitahu anda betapa teknikalnya jualan itu akan berlaku.",
+          ],
+        },
+        {
+          heading: "Empat perkara yang mengatasi jenama",
+          paragraphs: [
+            "Satu: saiz betul dalam BTU untuk bilik itu, dikira dan bukan diteka daripada keluasan lantai semata-mata. Dua: pemasangan yang termasuk vakum betul dan cas mengikut berat. Tiga: saliran yang menuju ke tempat yang wajar. Empat: jadual servis yang sesuai dengan betapa kerasnya unit itu bekerja.",
+            "Betulkan keempat-empat itu dan unit harga pertengahan akan melayani anda sedekad. Salahkannya dan unit premium akan gagal awal dan anda akan menyalahkan lencananya.",
+            "Kami telah menggantikan Daikin yang dipasang tanpa vakum dan kami telah melihat Acson beroperasi dua belas tahun dengan pemasangan yang baik dan rutin penapis. Ayat itu ialah keseluruhan halaman ini.",
+          ],
+        },
+        {
+          heading: "Cara sebenarnya memilih",
+          paragraphs: [
+            "Tetapkan bajet anda, kemudian pilih dua atau tiga model dalamnya yang kapasiti beradarnya sepadan dengan bilik anda dan bintang MEPS-nya boleh diterima. Periksa ketersediaan alat ganti dan masa pusingan servis bagi setiap satu secara tempatan. Periksa angka bunyi dalaman dan luaran. Periksa terma waranti dengan betul — apa yang dilindungi, berapa lama, dan apa yang membatalkannya.",
+            "Kemudian pilih pemasangnya, kerana itulah keputusan yang sebenarnya menentukan hasilnya. Tanya lima soalan daripada panduan kos pemasangan kami: panjang paip, spesifikasi penebat, laluan saliran, vakum dan pentauliahan, dan pelupusan unit lama.",
+            "Pemasang yang baik akan memberitahu anda apabila unit lebih murah ialah pilihan yang betul untuk bilik anda. Yang buruk akan memberitahu anda apa sahaja yang menutup jualan.",
+          ],
+        },
+      ],
+      zh: [
+        {
+          heading: "为什么我们不出一份排行榜",
+          paragraphs: [
+            "您会读到的每一份「2026 最佳空调品牌」榜单，都是卖空调的人写的，而冠军通常是毛利最好、或者返佣最高的那个。那种榜单到处都是。您不容易找到的，是真正决定「第八年这台机还转不转」的那件事。",
+            "我们是装机、修机的，不囤货，所以没有库存要清。我们有的是从里面看出去的视角：哪些品牌老是回来修同一个地方、哪些根本拿不到零件、哪些悄悄比它的价钱更耐。",
+            "这一页就是这个视角，去掉「有一个标对所有人都最好」这个虚构。",
+          ],
+        },
+        {
+          heading: "决定一个品牌好坏的，是它的维保伙伴",
+          paragraphs: [
+            "一个品牌怎么对待您，最大的决定因素不是品牌，而是本地谁在修它、零件网络是深还是浅。一个价格中等、但本地代理有现货的品牌，打赢一个变频板要订、等三周的高端品牌。",
+            "买之前问这一句：如果第五年变频板坏了，要等多久，大概多少钱？能给出具体数字的店，卖的是耐用的东西。回答「放心啦有保修」的，是在回答另一个问题。",
+            "这也是为什么一个品牌可以在巴生谷很行、在小镇很郁闷。标是一样的，网络不是。",
+          ],
+        },
+        {
+          heading: "能效：看标签，不看宣传单",
+          paragraphs: [
+            "马来西亚的 MEPS 标签上有星级和 CSPF 数值。那是唯一有法规依据撑着的能效数字，而且品牌之间可以直接比。",
+            "五星机前期贵、运行便宜。划不划算取决于您的运行小时 —— 跟变频那个算式一样。高频使用的房间：为星数付钱。客房：不用。",
+            "宣传单不会告诉您的是「部分负荷下的能效」—— 而卧室一生大部分时间都在部分负荷上。跟他要额定输入功率（瓦特）和额定制冷量放在一起；那个比值才是您真正付钱的东西。",
+          ],
+        },
+        {
+          heading: "冷媒：它决定您将来的保养",
+          paragraphs: [
+            "R32 是马来西亚新家用机的现行默认。R410A 仍大量安装、仍有支持。R22 是遗留 —— 用它机器在老化，而冷媒越来越贵、越来越受限。",
+            "R32 的易燃分类是轻微的。这不代表装对了的机器危险，但它意味着安装和保养该由懂这个区别的人来做。它每公斤的效率也略高，这就是行业转过去的原因。",
+            "要买，就买 R32，除非有具体理由不买。要保养，在任何人拆机之前先弄清里面是什么 —— 它印在室外机铭牌上。",
+          ],
+        },
+        {
+          heading: "噪音，以及没人报的那个数",
+          paragraphs: [
+            "在同样匹数下，各品牌室内机的噪音差好几个分贝，而在夜里的卧室里，几分贝是听得出来的差别。规格书里有，展厅里几乎没有。",
+            "室外机噪音在排屋里比人们以为的更重要 —— 冷凝器就在邻居墙边，或者两米外的卧室窗下。如果替代方案是一次投诉，那台更安静的室外机值得付钱。",
+            "两个数字都跟他要。如果销售找不到，那也说明了这场买卖会有多技术。",
+          ],
+        },
+        {
+          heading: "排在品牌前面的四件事",
+          paragraphs: [
+            "一、按房间算对的 BTU，而不是只按地面积猜。二、一次包含正经抽真空和按重量充注的安装。三、排水排去一个说得过去的地方。四、一份跟机器使用强度匹配的保养排期。",
+            "这四样做对，一台中端机能用十年。做坏了，一台高端机会提前报废，而您会去怪那个标。",
+            "我们换掉过没抽真空就装上的大金，也看着 Acson 靠一个好安装加一个滤网习惯跑了十二年。这一句就是整页。",
+          ],
+        },
+        {
+          heading: "到底怎么挑",
+          paragraphs: [
+            "先定预算，然后在预算里选两三款：额定制冷量与房间匹配、MEPS 星数能接受。逐个查本地的零件供应和维修周转。查室内和室外的噪音数字。把保修条款看仔细 —— 保什么、保多久、什么情况失效。",
+            "然后挑安装的人，因为那才是真正决定结果的决策。问我们那篇安装成本指南里的五个问题：管长、保温规格、排水走向、抽真空与调试、旧机清运。",
+            "好的安装师傅会在「您这个房间其实用便宜机就对了」的时候告诉您。坏的会讲任何能成交的话。",
+          ],
+        },
+      ],
+    },
+    related: {
+      services: ["installation", "servicing"],
+      problems: ["notCooling"],
+    },
+  },
+  {
+    slug: "aircond-dismantle-and-relocate",
+    categoryKey: "guides",
+    category: { en: "Installation", ms: "Pemasangan", zh: "安装" },
+    title: {
+      en: "Dismantling and relocating an air-cond: what survives the move and what does not",
+      ms: "Membuka dan memindahkan aircond: apa yang selamat dipindah dan apa yang tidak",
+      zh: "拆机与移机：什么搬得走，什么搬不走",
+    },
+    excerpt: {
+      en: "Moving house is when most units are lost — not to damage, but to refrigerant that was vented instead of recovered. Here is how to move one properly.",
+      ms: "Berpindah rumah ialah apabila kebanyakan unit hilang — bukan kerana rosak, tetapi kerana refrigeran dilepaskan dan bukan dipulihkan. Ini cara memindahkannya dengan betul.",
+      zh: "搬家是大多数机组报废的时候 —— 不是摔坏，而是冷媒被放掉、而不是回收。以下是怎么正经搬一台。",
+    },
+    date: "2026-12-01",
+    readingMinutes: 7,
+    body: {
+      en: [
+        {
+          heading: "The single mistake that decides everything",
+          paragraphs: [
+            "When a unit is disconnected, the refrigerant in it has to go somewhere. There are two ways: recovered into the outdoor unit by running the compressor with the service valves closed — a pump-down — or vented to atmosphere by simply cutting the pipes.",
+            "Venting is faster, needs no gauges, and is what happens when a mover quotes you a flat price for 'dismantle and reinstall'. The unit arrives at the new house empty. It is then charged by guesswork, or not charged at all, and it never cools as well as it did.",
+            "A pump-down takes ten minutes. It is also the difference between a unit that moves with its factory charge intact and one that has to be re-charged by someone estimating how much it lost. Ask for it by name. If the answer is 'no need one lah, small unit', that is the answer.",
+          ],
+        },
+        {
+          heading: "What is reusable and what is not",
+          paragraphs: [
+            "The indoor unit: reusable if the coil and blower are sound, and worth a chemical wash before it is reinstalled because a moved unit is already open.",
+            "The outdoor unit: reusable, and this is the part worth protecting. Keep it upright during transport — laying a compressor on its side lets oil migrate into the suction line, and an installer who does not let it stand for a few hours before running will shorten its life.",
+            "The copper pipe: almost never worth reusing. It is bent, cut and re-flared at both ends, and re-flaring a pipe that has already been flared once is where leaks start. New pipe is a modest cost against a leak you cannot find later.",
+            "The bracket and drain hose: replace them. They cost little and they are the two items most likely to fail on a second installation.",
+          ],
+        },
+        {
+          heading: "The pipe run at the new place is the real cost",
+          paragraphs: [
+            "The installation at the destination is a new installation in every way that matters. The pipe run will be a different length, so the charge will be different. The drain will go somewhere else. The electrical point is a different point.",
+            "This is where a 'relocation' price is usually understated. If the new room is further from the outdoor position than the old one was, the pipe run is longer, and a system that was charged for four metres will be wrong at seven.",
+            "Give the mover the destination layout before they quote. A price quoted without knowing the new pipe length is a price for the easy half of the job.",
+          ],
+        },
+        {
+          heading: "Timing: do not leave it to moving day",
+          paragraphs: [
+            "The worst possible schedule is dismantling on the morning of the move while the lorry is waiting. Pump-down, disassembly, wrapping and carrying take time, and pressure to hurry produces shortcuts.",
+            "Dismantle a day before if you can, and keep the outdoor unit upright and the pipe ends sealed with tape so nothing crawls in. Reinstall a day or two after you arrive, once the room is clear and the new position is decided.",
+            "If the gap has to be longer, that is fine — a correctly pumped-down unit can sit for weeks. What it cannot survive is being left with open pipe ends in a dusty store room.",
+          ],
+        },
+        {
+          heading: "When relocating is the wrong answer",
+          paragraphs: [
+            "If the unit is over eight years old, the arithmetic often does not work. Dismantle, transport, new pipe, new bracket, reinstall and commissioning add up to a meaningful fraction of a new installed unit — and you are doing all that to keep an old compressor.",
+            "The exception is an expensive or high-capacity unit in good condition, where the salvage value clearly exceeds the move. In that case it is worth doing properly, with recovery rather than venting.",
+            "The second exception is a rental move where the unit belongs to you and is under three years old. Then it is almost always worth moving rather than buying again.",
+          ],
+        },
+        {
+          heading: "The questions worth asking before you book",
+          paragraphs: [
+            "Will you pump down the refrigerant into the outdoor unit, or vent it? Will you supply new copper pipe and a new bracket, or reuse? What is the included pipe length at the destination, and what is the per-metre charge beyond it? Is the electrical point already there, and is the electrician included? Will you vacuum and commission at the new location?",
+            "A company that answers all six in a written quote is quoting a relocation. One that answers with a single price per unit is quoting a lift-and-drop, and you will find out which one it was when the unit is cold for three weeks and then is not.",
+          ],
+        },
+      ],
+      ms: [
+        {
+          heading: "Kesilapan tunggal yang menentukan segala-galanya",
+          paragraphs: [
+            "Apabila unit diputuskan, refrigeran di dalamnya mesti pergi ke suatu tempat. Ada dua cara: dipulihkan ke dalam unit luaran dengan menjalankan kompressor sementara injap servis ditutup — pump-down — atau dilepaskan ke atmosfera dengan hanya memotong paip.",
+            "Melepaskan lebih cepat, tidak perlu tolok, dan itulah yang berlaku apabila pemindah menyebut harga rata untuk 'buka dan pasang semula'. Unit tiba di rumah baharu dalam keadaan kosong. Ia kemudian diisi secara tekaan, atau tidak diisi langsung, dan ia tidak pernah menyejuk sebaik sebelumnya.",
+            "Pump-down mengambil sepuluh minit. Ia juga perbezaan antara unit yang berpindah dengan cas kilangnya utuh dan unit yang perlu diisi semula oleh seseorang yang menganggarkan berapa banyak ia hilang. Mintalah dengan namanya. Jika jawapannya 'tak perlu lah, unit kecil', itulah jawapannya.",
+          ],
+        },
+        {
+          heading: "Apa yang boleh diguna semula dan apa yang tidak",
+          paragraphs: [
+            "Unit dalaman: boleh diguna semula jika gegelung dan blower baik, dan wajar dicuci kimia sebelum dipasang semula kerana unit yang dipindah sudah terbuka.",
+            "Unit luaran: boleh diguna semula, dan inilah bahagian yang wajar dilindungi. Kekalkan ia menegak semasa pengangkutan — meletakkan kompressor mengiring membolehkan minyak berhijrah ke laluan sedutan, dan pemasang yang tidak membiarkannya berdiri beberapa jam sebelum beroperasi akan memendekkan hayatnya.",
+            "Paip tembaga: hampir tidak pernah wajar diguna semula. Ia dibengkokkan, dipotong dan di-flare semula di kedua-dua hujung, dan mem-flare semula paip yang sudah di-flare sekali ialah tempat kebocoran bermula. Paip baharu ialah kos sederhana berbanding kebocoran yang anda tidak dapat jumpa kemudian.",
+            "Braket dan hos saliran: gantikan. Ia berharga sedikit dan ia dua item yang paling mungkin gagal pada pemasangan kedua.",
+          ],
+        },
+        {
+          heading: "Laluan paip di tempat baharu ialah kos sebenar",
+          paragraphs: [
+            "Pemasangan di destinasi ialah pemasangan baharu dalam segala hal yang penting. Laluan paip akan berbeza panjangnya, jadi casnya akan berbeza. Saliran akan menuju ke tempat lain. Titik elektrik ialah titik berbeza.",
+            "Di sinilah harga 'pemindahan' biasanya dinyatakan terlalu rendah. Jika bilik baharu lebih jauh dari kedudukan luaran berbanding bilik lama, laluan paip lebih panjang, dan sistem yang dicas untuk empat meter akan salah pada tujuh meter.",
+            "Berikan susun atur destinasi kepada pemindah sebelum mereka menyebut harga. Harga yang disebut tanpa mengetahui panjang paip baharu ialah harga untuk separuh kerja yang mudah.",
+          ],
+        },
+        {
+          heading: "Masa: jangan serahkan kepada hari berpindah",
+          paragraphs: [
+            "Jadual yang paling teruk ialah membuka pada pagi hari berpindah sementara lori menunggu. Pump-down, buka, balut dan angkut mengambil masa, dan tekanan untuk mempercepat menghasilkan jalan pintas.",
+            "Buka sehari lebih awal jika boleh, dan kekalkan unit luaran menegak serta hujung paip ditaip supaya tiada apa merangkak masuk. Pasang semula sehari atau dua selepas anda tiba, setelah bilik lapang dan kedudukan baharu diputuskan.",
+            "Jika jurangnya perlu lebih panjang, itu baik — unit yang dipam-down dengan betul boleh duduk berminggu-minggu. Yang ia tidak dapat tanggung ialah dibiarkan dengan hujung paip terbuka dalam bilik simpan berhabuk.",
+          ],
+        },
+        {
+          heading: "Bila memindahkan ialah jawapan yang salah",
+          paragraphs: [
+            "Jika unit berusia lebih lapan tahun, aritmetiknya selalunya tidak berbaloi. Buka, angkut, paip baharu, braket baharu, pasang semula dan pentauliahan bertambah menjadi sebahagian bermakna daripada unit baharu yang dipasang — dan anda melakukan semua itu untuk mengekalkan kompressor lama.",
+            "Pengecualiannya ialah unit mahal atau berkapsiti tinggi dalam keadaan baik, di mana nilai sisa jelas melebihi kos pemindahan. Dalam kes itu wajar dilakukan dengan betul, dengan pemulihan dan bukan pelepasan.",
+            "Pengecualian kedua ialah pemindahan sewa di mana unit itu milik anda dan berusia bawah tiga tahun. Maka hampir selalu wajar dipindah daripada dibeli semula.",
+          ],
+        },
+        {
+          heading: "Soalan yang wajar ditanya sebelum menempah",
+          paragraphs: [
+            "Adakah anda akan pam-down refrigeran ke dalam unit luaran, atau melepaskannya? Adakah anda membekalkan paip tembaga dan braket baharu, atau guna semula? Apakah panjang paip termasuk di destinasi, dan berapakah caj setiap meter melebihi itu? Adakah titik elektrik sudah ada, dan adakah juruelektrik termasuk? Adakah anda akan vakum dan tauliahkan di lokasi baharu?",
+            "Syarikat yang menjawab keenam-enamnya dalam sebut harga bertulis sedang menyebut harga pemindahan. Yang menjawab dengan satu harga setiap unit sedang menyebut harga angkat-dan-letak, dan anda akan tahu yang mana apabila unit sejuk tiga minggu dan kemudian tidak.",
+          ],
+        },
+      ],
+      zh: [
+        {
+          heading: "决定一切的那一个错误",
+          paragraphs: [
+            "机器一拆开，里面的冷媒总得去哪。两条路：关住检修阀、让压缩机把冷媒收回室外机 —— 这叫收氟；或者干脆剪断管子，直接放掉。",
+            "放掉更快、不用表，而且当搬运工给您一个「拆装」的打包价时，通常就是这么干的。机器到了新房子是空的。然后有人凭感觉给它充，或者干脆不充 —— 从此它再也没有以前那么凉。",
+            "收氟要十分钟。它也是「一台带着出厂充注量搬过去的机器」和「一台得让别人估算损失了多少、再重新充的机器」之间的差别。把这个词说出口。如果回答是「不用啦，小机而已」—— 那就是回答。",
+          ],
+        },
+        {
+          heading: "哪些能留下，哪些留下就是坑",
+          paragraphs: [
+            "室内机：盘管和风轮没烂就能用，而且重装之前值得做一次化学清洗 —— 反正已经拆开了。",
+            "室外机：能用，而且是最值得保护的一块。运输时保持直立 —— 把压缩机侧躺会让油跑进吸气管，而装上去之前不让它立几个小时就开机的，会缩短它的寿命。",
+            "铜管：几乎永远不值得复用。它被弯过、切断过、两头重新扩口 —— 而在一根已经扩过口的管子上再扩一次，正是漏点开始的地方。新管那点钱，比起一个您后来找不到的漏点，便宜得多。",
+            "支架和排水管：换掉。它们不贵，而且是最容易在第二次安装里出问题的两样。",
+          ],
+        },
+        {
+          heading: "新地址的管路才是真成本",
+          paragraphs: [
+            "目的地那一次安装，在所有要紧的方面都是一次新安装。管长不一样，充注量就不一样。排水去另一个地方。电气点是另一个点。",
+            "「移机」的价钱通常就是在这里被报低了。如果新房间离室外机位比原来远，管路就长；一台按四米充注的系统，在七米上就是错的。",
+            "报价前把新房的布局给搬运方。不知道新管长的报价，是在给这场活里容易的那一半定价。",
+          ],
+        },
+        {
+          heading: "时间：别留给搬家那天",
+          paragraphs: [
+            "最糟的排法，是搬家当天早上、卡车在楼下等的时候才拆。收氟、拆机、包扎、搬运都要时间，而「赶一赶」的压力就是抄近路的来源。",
+            "能提前一天拆就提前一天；拆下来的室外机保持直立，管口用胶带封住，别让东西爬进去。到了新家、房间清空、位置定了，再隔一两天装。",
+            "如果中间空档必须更长，那没关系 —— 收氟收得对的机器可以放几周。它扛不住的，是管口敞着放在一间有灰的储藏室里。",
+          ],
+        },
+        {
+          heading: "什么时候移机是错的选择",
+          paragraphs: [
+            "机器超过八年，这笔账通常就不划算。拆、运、新管、新支架、重装加调试，加起来已经是「新机连装」的一大部分 —— 而您做这一切，只是为了留住一台老压缩机。",
+            "例外是昂贵或大匹数的机器、状态又好，残值明显高过搬运成本。那种情况下值得认真做，用回收而不是放掉。",
+            "第二个例外是租约到期、机器是您的、且不满三年。那时候移机几乎总是比重新买划算。",
+          ],
+        },
+        {
+          heading: "预约前值得问的六句",
+          paragraphs: [
+            "冷媒是收回室外机，还是放掉？铜管和支架是新供，还是复用？目的地含多少米管，超出每米多少钱？电气点是否已有、电工费是否包含？新地址会不会抽真空并做调试？",
+            "六个都答得出来、且写在报价里的公司，是在给移机定价。只答「一台多少钱」的，是在给「抬起来放下」定价 —— 而您会在机器凉了三周、然后不凉的那天，弄清是哪一种。",
+          ],
+        },
+      ],
+    },
+    related: {
+      services: ["installation", "repair"],
+      problems: ["notCooling", "waterLeaking"],
+    },
+  },
+  {
+    slug: "aircond-electricity-cost-malaysia",
+    categoryKey: "energy",
+    category: { en: "Energy saving", ms: "Penjimatan tenaga", zh: "省电" },
+    title: {
+      en: "What your air-cond actually costs to run, and the eight changes that move the bill",
+      ms: "Berapa sebenarnya kos menjalankan aircond anda, dan lapan perubahan yang menggerakkan bil",
+      zh: "空调到底耗多少钱，以及真正能改变账单的八个改动",
+    },
+    excerpt: {
+      en: "You do not need a calculator app. Four numbers — capacity, hours, tariff and star rating — get you within ten percent, and then the habits decide the rest.",
+      ms: "Anda tidak perlukan aplikasi kalkulator. Empat angka — kapasiti, jam, tarif dan penarafan bintang — membawa anda dalam sepuluh peratus, dan kemudian tabiat menentukan selebihnya.",
+      zh: "您不需要什么计算器 App。四个数 —— 匹数、小时、电价、星级 —— 就能算到一成以内，剩下的由习惯决定。",
+    },
+    date: "2026-12-01",
+    readingMinutes: 8,
+    body: {
+      en: [
+        {
+          heading: "The four numbers that matter",
+          paragraphs: [
+            "An air-cond's running cost is its input power in kilowatts, multiplied by the hours it runs, multiplied by your tariff. Everything else is a modifier.",
+            "Input power is on the outdoor unit's rating plate, in watts, and it is not the same as cooling capacity. A 1.5HP unit might be rated around 1,200W of input for roughly 12,000 BTU of cooling. Use the plate figure, not the horsepower.",
+            "Tariff: domestic rates are tiered, so the marginal rate matters more than the average. If you are already in the top tier, every additional kilowatt-hour costs the highest rate — which is exactly where air-conds live.",
+            "Hours is the number people get wrong most often, because they forget the hours they are asleep and the hours the unit runs in a room nobody is in.",
+          ],
+        },
+        {
+          heading: "The two changes that cost nothing",
+          paragraphs: [
+            "Raise the setpoint. Every degree you move it up reduces consumption by a meaningful few percent. 24 is comfortable for most people in this climate, and 22 is not twice as comfortable — it is a compressor that never stops.",
+            "Use the timer and the sleep function. A unit running from midnight to seven at a lower setpoint, in a room where the occupants are asleep and the outdoor temperature is falling, is doing unnecessary work. Set it to raise the temperature after two hours.",
+            "Together those two are usually the largest single reduction available, and they cost nothing but a change of habit.",
+          ],
+        },
+        {
+          heading: "The three maintenance changes",
+          paragraphs: [
+            "Clean the filter every two to four weeks. A blocked filter starves the coil, the coil ices, the unit runs longer per cooling hour, and the electricity goes into fighting itself.",
+            "Clear the drain and keep the coil clean. Biofilm on the coil acts as insulation between the air and the refrigerant — which is the opposite of what a heat exchanger is for. A fouled coil can cost a double-digit percentage of efficiency.",
+            "Clear the condenser. An outdoor unit boxed against a wall, or buried under leaves, recirculates its own hot air and loses capacity at exactly the time of day you need it.",
+          ],
+        },
+        {
+          heading: "The two equipment decisions",
+          paragraphs: [
+            "Right-size the unit. An undersized unit runs continuously and never reaches setpoint, so it consumes more than a correctly sized one while delivering less. Oversizing costs more up front and short-cycles, which wastes energy in a different way.",
+            "Choose the efficiency you will actually benefit from. The MEPS star rating and CSPF figure are the comparable numbers. Paying for five stars makes sense in a room that runs eight hours a night and not in a guest room.",
+          ],
+        },
+        {
+          heading: "What is not worth doing",
+          paragraphs: [
+            "Running the unit at 16 degrees to 'cool the room faster' does not cool it faster. It runs at full output until the thermostat is satisfied either way; you only pay for the extra hour it takes to climb back up.",
+            "Turning the unit off and on repeatedly during the day is worse than leaving it running in a room you will return to within the hour, because the restart is the expensive part and the room has to be cooled from scratch.",
+            "Buying a 'power saver' plug-in device. It does not interact with your air-cond's compressor, and there is no mechanism by which it could.",
+          ],
+        },
+        {
+          heading: "The thing nobody says about blankets",
+          paragraphs: [
+            "If your household regularly needs a blanket under a 22-degree setpoint, the unit is not the problem and neither is the tariff. Somebody has decided that cold equals comfortable, and that decision is costing the most per month of anything in this list.",
+            "The most common version of this in Malaysia is a unit in a sealed bedroom at maximum fan and minimum temperature, all night, in a house whose occupants then complain about the bill. The fix is a setpoint change and a fan on the ceiling, in that order.",
+            "It is also worth saying that a well-maintained unit at 25 degrees feels better than a fouled one at 20, because a clean coil dehumidifies properly and a fouled one just moves air around.",
+          ],
+        },
+        {
+          heading: "How to find your own biggest item",
+          paragraphs: [
+            "Take your last three bills and note the difference between the coolest and coolest-dry months. That gap is mostly air-cond. Then look at which units run the most hours: usually one bedroom, and usually the oldest unit in the house.",
+            "Replace or service that one first. The cheapest intervention is always the highest-hour unit, because every percentage of efficiency you recover is multiplied by the most hours in the house.",
+            "If you want the number rather than the direction: input watts × hours × tariff, from the rating plate. It will be within about ten percent, which is close enough to decide what to do.",
+          ],
+        },
+      ],
+      ms: [
+        {
+          heading: "Empat angka yang penting",
+          paragraphs: [
+            "Kos operasi aircond ialah kuasa masukannya dalam kilowatt, didarab dengan jam ia beroperasi, didarab dengan tarif anda. Selebihnya ialah pengubah suai.",
+            "Kuasa masukan ada pada plat penarafan unit luaran, dalam watt, dan ia tidak sama dengan kapasiti penyejukan. Unit 1.5HP mungkin dinilai sekitar 1,200W masukan untuk kira-kira 12,000 BTU penyejukan. Gunakan angka plat, bukan kuda kuasa.",
+            "Tarif: kadar domestik berperingkat, jadi kadar marginal lebih penting daripada purata. Jika anda sudah berada dalam tingkat tertinggi, setiap kilowatt-jam tambahan berharga kadar tertinggi — iaitu tepat di mana aircond berada.",
+            "Jam ialah angka yang paling kerap disalahkan orang, kerana mereka lupa jam mereka tidur dan jam unit beroperasi dalam bilik yang tiada orang.",
+          ],
+        },
+        {
+          heading: "Dua perubahan yang tidak memerlukan kos",
+          paragraphs: [
+            "Naikkan setpoint. Setiap darjah anda menaikkannya mengurangkan penggunaan beberapa peratus yang bermakna. 24 selesa bagi kebanyakan orang dalam iklim ini, dan 22 bukan dua kali lebih selesa — ia kompressor yang tidak pernah berhenti.",
+            "Gunakan pemasa dan fungsi tidur. Unit yang beroperasi dari tengah malam hingga tujuh pada setpoint lebih rendah, dalam bilik yang penghuninya tidur dan suhu luar menurun, sedang melakukan kerja yang tidak perlu. Tetapkan ia menaikkan suhu selepas dua jam.",
+            "Bersama-sama, kedua-duanya biasanya pengurangan tunggal terbesar yang tersedia, dan ia tidak memerlukan kos selain perubahan tabiat.",
+          ],
+        },
+        {
+          heading: "Tiga perubahan penyelenggaraan",
+          paragraphs: [
+            "Cuci penapis setiap dua hingga empat minggu. Penapis tersumbat melaparkan gegelung, gegelung berais, unit beroperasi lebih lama bagi setiap jam penyejukan, dan elektrik pergi untuk bergelut dengan dirinya sendiri.",
+            "Bersihkan saliran dan pastikan gegelung bersih. Biofilm pada gegelung bertindak sebagai penebat antara udara dan refrigeran — iaitu bertentangan dengan tujuan penukar haba. Gegelung kotor boleh menelan peratusan dua digit kecekapan.",
+            "Bersihkan kondenser. Unit luaran yang terkurung pada dinding, atau tertimbus di bawah daun, mengitar semula udara panasnya sendiri dan kehilangan kapasiti tepat pada waktu anda memerlukannya.",
+          ],
+        },
+        {
+          heading: "Dua keputusan peralatan",
+          paragraphs: [
+            "Saizkan unit dengan betul. Unit kurang saiz beroperasi berterusan dan tidak pernah mencapai setpoint, jadi ia menggunakan lebih daripada unit bersaiz betul sambil memberikan kurang. Terlebih saiz berharga lebih di hadapan dan berkitar pendek, yang membazir tenaga dengan cara berbeza.",
+            "Pilih kecekapan yang anda benar-benar akan nikmati. Penarafan bintang MEPS dan angka CSPF ialah angka yang boleh dibandingkan. Membayar untuk lima bintang wajar dalam bilik yang beroperasi lapan jam semalam dan tidak dalam bilik tetamu.",
+          ],
+        },
+        {
+          heading: "Apa yang tidak wajar dilakukan",
+          paragraphs: [
+            "Menjalankan unit pada 16 darjah untuk 'menyejukkan bilik lebih cepat' tidak menyejukkannya lebih cepat. Ia beroperasi pada output penuh sehingga termostat puas sama ada, anda hanya membayar untuk jam tambahan untuk naik semula.",
+            "Menghidup-matikan unit berulang kali sepanjang hari lebih buruk daripada membiarkannya beroperasi dalam bilik yang anda akan kembali dalam satu jam, kerana permulaan semula ialah bahagian mahal dan bilik perlu disejukkan dari awal.",
+            "Membeli alat 'penjimat kuasa' cucuk. Ia tidak berinteraksi dengan kompressor aircond anda, dan tiada mekanisme yang membolehkannya.",
+          ],
+        },
+        {
+          heading: "Perkara yang tiada siapa sebut tentang selimut",
+          paragraphs: [
+            "Jika isi rumah anda kerap memerlukan selimut pada setpoint 22 darjah, unit itu bukan masalahnya dan tarif juga bukan. Seseorang telah memutuskan bahawa sejuk sama dengan selesa, dan keputusan itu paling mahal sebulan daripada apa-apa dalam senarai ini.",
+            "Versi paling biasa di Malaysia ialah unit dalam bilik tertutup pada kipas maksimum dan suhu minimum, sepanjang malam, dalam rumah yang penghuninya kemudian mengeluh tentang bil. Penyelesaiannya ialah perubahan setpoint dan kipas siling, mengikut urutan itu.",
+            "Wajar juga dikatakan bahawa unit yang diselenggara dengan baik pada 25 darjah terasa lebih baik daripada yang kotor pada 20 darjah, kerana gegelung bersih menyahlembap dengan betul dan yang kotor hanya menggerakkan udara.",
+          ],
+        },
+        {
+          heading: "Cara mencari item terbesar anda sendiri",
+          paragraphs: [
+            "Ambil tiga bil terakhir anda dan catat perbezaan antara bulan paling sejuk dan paling kering. Jurang itu kebanyakannya aircond. Kemudian lihat unit mana yang beroperasi paling banyak jam: biasanya satu bilik tidur, dan biasanya unit paling lama dalam rumah.",
+            "Ganti atau servis yang itu dahulu. Intervensi termurah sentiasa unit dengan jam tertinggi, kerana setiap peratus kecekapan yang anda pulihkan didarab dengan jam terbanyak dalam rumah.",
+            "Jika anda mahukan angkanya dan bukan arah: watt masukan × jam × tarif, daripada plat penarafan. Ia akan berada dalam kira-kira sepuluh peratus, cukup dekat untuk memutuskan apa yang perlu dilakukan.",
+          ],
+        },
+      ],
+      zh: [
+        {
+          heading: "真正重要的四个数",
+          paragraphs: [
+            "一台空调的运行成本 = 输入功率（千瓦）× 运行小时 × 您的电价。其他一切都是修正项。",
+            "输入功率印在室外机铭牌上，单位是瓦特，它跟制冷量不是一回事。一台 1.5 匹的机器，大约 12,000 BTU 制冷量，输入功率可能标 1,200W 左右。用铭牌的数，不要用匹数。",
+            "电价：家用是阶梯电价，所以「边际电价」比「平均电价」更重要。如果您已经在最高那档，每多一度电都是按最高价算 —— 而空调恰恰住在那儿。",
+            "小时是最常被算错的一项，因为大家忘了自己睡着的那几个小时，也忘了机器在一个没人的房间里还开着的那几个小时。",
+          ],
+        },
+        {
+          heading: "两个不花钱的改动",
+          paragraphs: [
+            "把设定温度调高。每调高一摄氏度，能耗就减少几个百分点，实实在在。在这种气候里 24 度对大多数人是舒服的，而 22 度不是「舒服一倍」—— 是一台永不停机的压缩机。",
+            "用定时和睡眠功能。半夜到早上七点、房间里的睡着、室外温度还在往下走，机器却按更低的设定温度跑 —— 那是在做没必要做的工作。设成两小时后自动升温。",
+            "这两条加起来，通常就是您手边最大的一笔削减，而代价只是改个习惯。",
+          ],
+        },
+        {
+          heading: "三个保养层面的改动",
+          paragraphs: [
+            "每两到四周洗一次滤网。滤网一堵，盘管缺风、结冰、每个制冷小时要多跑，电就耗在跟自己较劲上。",
+            "通排水、保持盘管干净。盘管上的生物膜相当于在空气和冷媒之间加了一层保温 —— 正好和换热器该干的事相反。一个脏盘管能吃掉两位数的能效。",
+            "清冷凝器。被墙围死的、或者被落叶埋住的室外机，把自己吹出去的热风又吸回来，恰好在您最需要它的时段掉制冷量。",
+          ],
+        },
+        {
+          heading: "两个设备层面的决定",
+          paragraphs: [
+            "匹数配对。配小了会一直跑、永远达不到设定温度，于是它比一台配对的机耗得更多、给得更少。配大了更贵、还会短循环，那是另一种浪费。",
+            "选一个您真能用上的能效。MEPS 星级和 CSPF 是可以横比的数字。为五星付钱，在一间每晚跑八小时的房间里说得通，在客房说不通。",
+          ],
+        },
+        {
+          heading: "不值得做的事",
+          paragraphs: [
+            "把温度调到 16 度「让房间凉得更快」—— 并不会更快。不管设几度，它都是满输出跑到温控器满足；您只是为它爬回来多付了一小时的钱。",
+            "白天反复开开关关，比「一小时内就回来、让它开着」更费 —— 因为重启才是贵的那一段，而且房间得从头凉一遍。",
+            "买那种插座的「省电器」。它跟您空调的压缩机没有任何交互，也不存在任何机制能让它起作用。",
+          ],
+        },
+        {
+          heading: "关于「盖被子」没人说出口的那句话",
+          paragraphs: [
+            "如果您家经常在 22 度设定下还要盖被子，那问题不在机器，也不在电价。是有人认定了「冷就等于舒服」，而那个认定，是这份清单里每月最贵的一项。",
+            "在马来西亚最常见的样子是：密闭卧室、最大风速、最低温度、整夜 —— 然后住户抱怨电费。解法是先改设定温度、再加一台吊扇，就这个顺序。",
+            "还有一句值得说：一台保养良好的机器在 25 度，比一台脏机器在 20 度更舒服 —— 因为干净的盘管在正经除湿，脏的只是在搅空气。",
+          ],
+        },
+        {
+          heading: "怎么找出您自己最大的那一项",
+          paragraphs: [
+            "拿最近三张账单，记下最凉的那个月和最干的那个月差多少。那个差额大部分是空调。然后看哪几台机跑得最久：通常是一间卧室，而且通常是家里最老的那台。",
+            "先把那一台换掉或者保养好。最便宜的一步永远是「小时数最高的那台机」，因为您找回来的每一个百分点能效，都要乘以全屋最多的小时数。",
+            "如果您要一个数而不是一个方向：铭牌上的输入瓦特 × 小时 × 电价。误差大约一成以内 —— 足够用来决定该做什么了。",
+          ],
+        },
+      ],
+    },
+    related: {
+      services: ["servicing", "maintenance"],
+      problems: ["notCooling", "weakAirflow"],
+    },
+  },
+  {
+    slug: "commercial-aircond-amc-malaysia",
+    categoryKey: "commercial",
+    category: { en: "Commercial", ms: "Komersial", zh: "商用" },
+    title: {
+      en: "Air-cond maintenance contracts for Malaysian businesses: what an AMC should actually contain",
+      ms: "Kontrak penyelenggaraan aircond untuk perniagaan Malaysia: apa yang sepatutnya ada dalam AMC",
+      zh: "马来西亚商家的空调维保合同：一份 AMC 到底该包含什么",
+    },
+    excerpt: {
+      en: "Most AMCs are priced per unit per visit and say almost nothing about response times. Here is the eight-clause checklist that separates a contract from a promise.",
+      ms: "Kebanyakan AMC dihargakan setiap unit setiap lawatan dan hampir tidak menyebut tentang masa respons. Ini senarai semak lapan klausa yang membezakan kontrak daripada janji.",
+      zh: "大多数 AMC 是按「每台每次」计价，而对响应时间几乎只字不提。这是把合同和口头承诺分开的八条清单。",
+    },
+    date: "2026-12-01",
+    readingMinutes: 8,
+    body: {
+      en: [
+        {
+          heading: "Why a business needs a different contract from a house",
+          paragraphs: [
+            "A failed unit at home is an uncomfortable night. A failed unit in a shop, a clinic or an office is lost trading hours, a refund, or a customer who does not come back. The cost of the failure is not the repair — it is the downtime.",
+            "That changes what you are buying. You are not buying cleaning visits. You are buying a bound on how long a failure can last, and the cleaning visits are how that bound is achieved.",
+            "Most contracts sold in Malaysia are the reverse: a number of visits at a unit price, with the failure response left vague. That is a cleaning subscription, not maintenance.",
+          ],
+        },
+        {
+          heading: "Clause one: a unit register, not a unit count",
+          paragraphs: [
+            "The contract should list every indoor and outdoor unit by location, capacity, refrigerant and age. Without that register, 'twelve units' becomes a negotiation on the day something breaks, and nobody can say which twelve.",
+            "The register is also your replacement plan. When a unit reaches the point where repairs exceed a third of replacement, the register is what lets you budget for it in the next financial year rather than in an emergency.",
+            "If a contractor will not produce a register in the first month, they are not going to produce records later either.",
+          ],
+        },
+        {
+          heading: "Clause two: a defined visit scope per unit type",
+          paragraphs: [
+            "'General servicing' means nothing contractually. The schedule should state what happens to a wall unit, what happens to a cassette, what happens to a ducted unit, and how many of each are covered.",
+            "It should also state the exclusions explicitly: refrigerant is not included as a routine item, chemical washes are condition-based and quoted separately, and parts are extra. A contract that claims to include everything is either overpriced or will not be honoured.",
+            "The clearest version we have seen lists the twelve service items from our maintenance checklist against each unit type and ticks them off per visit.",
+          ],
+        },
+        {
+          heading: "Clause three: response times, with a number in them",
+          paragraphs: [
+            "'Priority response' is not a commitment. 'Attend within four working hours for a unit serving a public area, next working day for back-of-house' is.",
+            "Tier the units by criticality in the register — customer-facing, staff-facing, storage — and tie a response time to each tier. That is the clause that decides whether the contract was worth buying.",
+            "Also specify what counts as an emergency and what happens out of hours. A clinic at 9pm is different from an office at 9pm, and the contract should know that.",
+          ],
+        },
+        {
+          heading: "Clause four: the records you will actually receive",
+          paragraphs: [
+            "Every visit should produce a per-unit record: date, technician, what was done, temperatures measured, pressures read, and anything observed that is degrading.",
+            "Ask to see a sample report before signing. If the sample is a one-line invoice, that is what you will get for twelve months, and you will have no evidence base when you need to argue about a failing unit.",
+            "The records are also how you hold the contractor to the response clause. A log of failures with no record of attendance is a log of a contract not being delivered.",
+          ],
+        },
+        {
+          heading: "Clause five: what happens at the end",
+          paragraphs: [
+            "Two things: the handover of records, and the state the equipment is left in. A contract that ends with units in worse condition than they started has been a rental, not maintenance.",
+            "Include an end-of-term condition report, and make the records the client's property. It costs a contractor nothing to agree and tells you a lot about whether they intended to keep them.",
+          ],
+        },
+        {
+          heading: "Clause six: price escalation and what is not covered",
+          paragraphs: [
+            "A fixed price for three years on a fleet of ageing units is not a bargain — it is a contract that will be renegotiated or abandoned. State the review mechanism and the assumptions behind it.",
+            "List the exclusions plainly: refrigerant, major components, electrical works beyond the isolator, and anything caused by water ingress, power surges or building works. Getting those in writing prevents the argument that arrives with the first large bill.",
+          ],
+        },
+        {
+          heading: "Clause seven and eight: consumables and access",
+          paragraphs: [
+            "Consumables — filters, drain hoses, insulation, tape — add up across a large fleet. Decide whether they are included, capped, or reimbursed at cost, and write it down.",
+            "Access is the clause everyone forgets and every contractor loses money on. State who provides keys, lift bookings, permits, escorts and out-of-hours access, and what happens to the visit if access fails. A service that cannot happen because nobody was there to open the door is a visit you will still be billed for, unless the contract says otherwise.",
+          ],
+        },
+      ],
+      ms: [
+        {
+          heading: "Mengapa perniagaan perlukan kontrak berbeza daripada rumah",
+          paragraphs: [
+            "Unit yang gagal di rumah ialah malam yang tidak selesa. Unit yang gagal di kedai, klinik atau pejabat ialah jam perdagangan yang hilang, bayaran balik, atau pelanggan yang tidak kembali. Kos kegagalan bukan pembaikannya — ia masa henti.",
+            "Itu mengubah apa yang anda beli. Anda tidak membeli lawatan cucian. Anda membeli had berapa lama sesuatu kegagalan boleh bertahan, dan lawatan cucian ialah cara had itu dicapai.",
+            "Kebanyakan kontrak yang dijual di Malaysia sebaliknya: beberapa lawatan pada harga unit, dengan respons kegagalan dibiarkan kabur. Itu langganan cucian, bukan penyelenggaraan.",
+          ],
+        },
+        {
+          heading: "Klausa satu: daftar unit, bukan bilangan unit",
+          paragraphs: [
+            "Kontrak wajar menyenaraikan setiap unit dalaman dan luaran mengikut lokasi, kapasiti, refrigeran dan usia. Tanpanya, 'dua belas unit' menjadi perundingan pada hari sesuatu rosak, dan tiada siapa boleh menyebut dua belas yang mana.",
+            "Daftar itu juga pelan penggantian anda. Apabila unit mencapai tahap di mana pembaikan melebihi satu pertiga penggantian, daftar itulah yang membolehkan anda membajetkannya pada tahun kewangan berikutnya dan bukan dalam kecemasan.",
+            "Jika kontraktor tidak akan menghasilkan daftar pada bulan pertama, mereka juga tidak akan menghasilkan rekod kemudian.",
+          ],
+        },
+        {
+          heading: "Klausa dua: skop lawatan yang ditentukan bagi setiap jenis unit",
+          paragraphs: [
+            "'Servis am' tidak bermaksud apa-apa dari segi kontrak. Jadual wajar menyatakan apa yang berlaku pada unit dinding, apa yang berlaku pada cassette, apa yang berlaku pada unit berdukting, dan berapa banyak setiap satu diliputi.",
+            "Ia juga wajar menyatakan pengecualian secara jelas: refrigeran tidak termasuk sebagai item rutin, cucian kimia berdasarkan keadaan dan disebut harga berasingan, dan alat ganti adalah tambahan. Kontrak yang mendakwa meliputi segala-galanya sama ada terlebih harga atau tidak akan ditunaikan.",
+            "Versi paling jelas yang kami lihat menyenaraikan dua belas item servis daripada senarai semak penyelenggaraan kami terhadap setiap jenis unit dan menandakannya setiap lawatan.",
+          ],
+        },
+        {
+          heading: "Klausa tiga: masa respons, dengan angka di dalamnya",
+          paragraphs: [
+            "'Respons keutamaan' bukan komitmen. 'Hadir dalam empat jam bekerja bagi unit yang melayani kawasan awam, hari bekerja berikutnya untuk belakang rumah' ialah komitmen.",
+            "Kelompokkan unit mengikut kepentingan dalam daftar — menghadap pelanggan, menghadap kakitangan, simpanan — dan ikat masa respons pada setiap kelompok. Itulah klausa yang menentukan sama ada kontrak itu berbaloi dibeli.",
+            "Nyatakan juga apa yang dikira kecemasan dan apa yang berlaku di luar waktu. Klinik pada 9 malam berbeza daripada pejabat pada 9 malam, dan kontrak wajar tahu itu.",
+          ],
+        },
+        {
+          heading: "Klausa empat: rekod yang anda benar-benar akan terima",
+          paragraphs: [
+            "Setiap lawatan wajar menghasilkan rekod setiap unit: tarikh, juruteknik, apa yang dibuat, suhu yang diukur, tekanan yang dibaca, dan apa-apa yang diperhatikan sedang merosot.",
+            "Minta melihat contoh laporan sebelum menandatangani. Jika contohnya invois satu baris, itulah yang anda akan terima selama dua belas bulan, dan anda tiada asas bukti apabila perlu berhujah tentang unit yang gagal.",
+            "Rekod itu juga cara anda memegang kontraktor pada klausa respons. Log kegagalan tanpa rekod kehadiran ialah log kontrak yang tidak ditunaikan.",
+          ],
+        },
+        {
+          heading: "Klausa lima: apa yang berlaku pada akhirnya",
+          paragraphs: [
+            "Dua perkara: penyerahan rekod, dan keadaan peralatan ditinggalkan. Kontrak yang berakhir dengan unit dalam keadaan lebih teruk daripada permulaan ialah penyewaan, bukan penyelenggaraan.",
+            "Sertakan laporan keadaan akhir tempoh, dan jadikan rekod sebagai hak milik pelanggan. Ia tidak memerlukan kos untuk dipersetujui dan ia memberitahu anda banyak tentang sama ada mereka berniat menyimpannya.",
+          ],
+        },
+        {
+          heading: "Klausa enam: kenaikan harga dan apa yang tidak diliputi",
+          paragraphs: [
+            "Harga tetap untuk tiga tahun bagi sekumpulan unit yang menua bukan tawaran hebat — ia kontrak yang akan dirunding semula atau ditinggalkan. Nyatakan mekanisme semakan dan andaian di belakangnya.",
+            "Senaraikan pengecualian dengan jelas: refrigeran, komponen utama, kerja elektrik melebihi pengasing, dan apa-apa yang disebabkan oleh kemasukan air, lonjakan kuasa atau kerja bangunan. Mendapatkannya secara bertulis menghalang hujah yang datang bersama bil besar pertama.",
+          ],
+        },
+        {
+          heading: "Klausa tujuh dan lapan: bahan guna habis dan akses",
+          paragraphs: [
+            "Bahan guna habis — penapis, hos saliran, penebat, pita — bertambah di seluruh armada besar. Putuskan sama ada ia termasuk, dihadkan, atau dibayar balik pada kos, dan tuliskan.",
+            "Akses ialah klausa yang semua orang lupa dan setiap kontraktor kerugian. Nyatakan siapa menyediakan kunci, tempahan lif, permit, iringan dan akses luar waktu, dan apa yang berlaku pada lawatan jika akses gagal. Servis yang tidak dapat berlaku kerana tiada siapa hadir membuka pintu ialah lawatan yang anda tetap akan dibilkan, melainkan kontrak menyatakan sebaliknya.",
+          ],
+        },
+      ],
+      zh: [
+        {
+          heading: "为什么商家需要的合同跟住宅不一样",
+          paragraphs: [
+            "家里一台机坏了，是一个不舒服的晚上。店里、诊所里、办公室里一台机坏了，是损失的营业小时、是一次退款、是一个不再回来的客户。故障的代价不是修理费 —— 是停机。",
+            "这就改变了您在买什么。您买的不是清洗次数，您买的是「一次故障最长能持续多久」的那条上限；清洗，只是达成那条上限的手段。",
+            "马来西亚市面上卖的大多数合同正好相反：若干次上门、一个单价，故障响应含糊带过。那是清洗订阅，不是维保。",
+          ],
+        },
+        {
+          heading: "第一条：要有设备台账，不是「十二台」",
+          paragraphs: [
+            "合同应该按位置、匹数、冷媒、机龄逐台列出每一台室内机和室外机。没有这本台账，「十二台」在出事那天就变成一场谈判，而且没人说得出是哪十二台。",
+            "台账也是您的换机计划。当某台机到了「维修费超过换机三分之一」的那条线，台账就是让您把它排进下个财年预算、而不是排进一次急事的东西。",
+            "如果承包方第一个月拿不出台账，他们以后也不会拿得出记录。",
+          ],
+        },
+        {
+          heading: "第二条：按机组类型写清每次上门做什么",
+          paragraphs: [
+            "「常规保养」在合同上什么都不是。排期该写明：壁挂机做什么、嵌入式做什么、风管机做什么，各有多少台被覆盖。",
+            "也该明写排除项：冷媒不作为常规项、化学清洗按状况触发并另行报价、零件另计。声称「什么都包」的合同，要么贵了，要么做不到。",
+            "我们见过最清楚的一版，是把我们那份 12 项保养清单按机组类型逐条列出，每次上门逐项打勾。",
+          ],
+        },
+        {
+          heading: "第三条：响应时间，里面要有数字",
+          paragraphs: [
+            "「优先响应」不是承诺。「服务公共区域的机组四小时内到场、后场机组次个工作日到场」才是。",
+            "在台账里按紧要程度给机组分级 —— 面向顾客、面向员工、仓储 —— 然后每一级挂一个响应时间。这一条才决定这份合同买得值不值。",
+            "还要写明什么算急事、非营业时间怎么办。晚上九点的诊所和晚上九点的办公室不是一回事，合同该知道。",
+          ],
+        },
+        {
+          heading: "第四条：您实际会收到的记录",
+          paragraphs: [
+            "每次上门都该产出逐台记录：日期、技师、做了什么、测得的温度、读取的压力，以及任何观察到正在退化的地方。",
+            "签字之前先要一份样张。如果样张是一行字的发票，那您接下来十二个月拿到的就是这个；等到要为一台快坏的机器争论时，您手上没有任何证据。",
+            "记录也是您拿响应条款去约束承包方的方式。一堆故障、却没有到场记录 —— 那记录的是「合同没被执行」。",
+          ],
+        },
+        {
+          heading: "第五条：结束时怎么办",
+          paragraphs: [
+            "两件事：记录移交，和设备交回时的状态。一份合同如果结束时设备比开始时更糟，那是租赁，不是维保。",
+            "加一条期末状态报告，并把记录定为客户财产。承包方答应这两条不花一分钱，而这恰好能告诉您他原本打不打算保存记录。",
+          ],
+        },
+        {
+          heading: "第六条：调价机制，以及不含什么",
+          paragraphs: [
+            "一群老机器、锁定三年的固定价，不是捡便宜 —— 那是一份迟早要被重谈或者被放弃的合同。写明复核机制和它背后的假设。",
+            "把排除项列清楚：冷媒、主要部件、隔离开关以外的电气工程，以及进水、电涌、装修施工造成的任何问题。写进去，就能避免第一张天价账单带来的那场争吵。",
+          ],
+        },
+        {
+          heading: "第七条和第八条：耗材与进出",
+          paragraphs: [
+            "耗材 —— 滤网、排水管、保温、胶带 —— 在一个大车队上会累成一笔钱。决定是包含、封顶、还是按成本实报，然后写下来。",
+            "进出，是所有人都忘、每个承包方都亏钱的那一条。写明谁提供钥匙、电梯预约、许可、陪同、非营业时间进出；以及进场失败时那次上门怎么算。一次因为没人开门而做不成的保养，按默认您还是会被收费 —— 除非合同写了不是。",
+          ],
+        },
+      ],
+    },
+    related: {
+      services: ["commercial", "maintenance"],
+      problems: ["notCooling", "tripping"],
+    },
+  },
+  {
+    slug: "aircond-after-flood-or-renovation",
+    categoryKey: "maintenance",
+    category: { en: "Maintenance", ms: "Penyelenggaraan", zh: "保养" },
+    title: {
+      en: "Air-cond after a flood or a renovation: the two jobs that look similar and are not",
+      ms: "Aircond selepas banjir atau renovasi: dua kerja yang kelihatan serupa tetapi tidak sama",
+      zh: "水灾之后、装修之后的空调：两件看着像、其实完全不是一回事的活",
+    },
+    excerpt: {
+      en: "A flooded unit and a dust-filled unit both need urgent attention, but only one of them should be switched on at all before it is cleaned. Getting them confused costs a compressor.",
+      ms: "Unit yang dibanjiri dan unit yang penuh habuk kedua-duanya perlukan perhatian segera, tetapi hanya satu daripadanya wajar dihidupkan sebelum dicuci. Mengelirukan keduanya membebankan kompressor.",
+      zh: "被水泡过的机器和满是灰尘的机器都需要马上处理，但其中只有一种可以「洗之前先开一下」。搞混了，代价是一个压缩机。",
+    },
+    date: "2026-12-01",
+    readingMinutes: 7,
+    body: {
+      en: [
+        {
+          heading: "The rule that matters in the first five minutes",
+          paragraphs: [
+            "A unit that has been submerged or had water through its casing must not be powered on. Not to test it, not briefly, not 'just to see'. Water in the electrical compartment, in the motor windings or on the board will short, and energising it turns a cleanable machine into a replacement.",
+            "A unit in a room that has just been renovated is the opposite: it should keep running if it can, with the filter checked daily, because construction dust is the active problem and airflow through a filter is better than dust settling into a static coil.",
+            "Two opposite instructions for two events that people experience as 'the same kind of mess'. Getting them the wrong way round is the most expensive mistake in this page.",
+          ],
+        },
+        {
+          heading: "Flood: what water actually damages",
+          paragraphs: [
+            "If water reached only the indoor unit's casing and not the electrical box, the machine is often recoverable: casing, blower, coil and drain pan cleaned and dried, insulation replaced, board inspected for corrosion. That is a full strip-down, not a wash.",
+            "If water reached the outdoor unit's electrical compartment, the assessment changes. The compressor sits in oil; water in the crankcase emulsifies it, and an emulsified lubricant destroys bearings. Capacitors and contactors in a flooded compartment are usually scrap.",
+            "If the unit was submerged for more than a day in muddy water, the honest answer is usually replacement — and the insurance claim is easier to make with a written assessment than with an opinion.",
+          ],
+        },
+        {
+          heading: "Flood: the copper and the insulation",
+          paragraphs: [
+            "Water does not damage copper directly, but it destroys the insulation around it and the lagging that keeps it dry. Wet lagging on a copper line is a corrosion cell, and the pipe pits from the outside in over the following year.",
+            "Any run that was submerged should have its insulation replaced, not dried. Drying leaves moisture inside the foam where you cannot see it, and the symptoms arrive months later as a leak you cannot locate.",
+            "The same applies to the drain: a flooded drain line is full of silt, and silt sets like concrete once it dries.",
+          ],
+        },
+        {
+          heading: "Flood: what we will not do",
+          paragraphs: [
+            "We will not 'just clean it and try'. A machine that has been under water and is switched on to see whether it works may arc, and the failure is not always confined to the unit.",
+            "We will not certify a flooded unit as safe over the phone. An assessment needs the casing open and the electrical compartment inspected.",
+            "And we will not quote a repair before the insurance question is settled if the machine is a write-off — you should not pay twice.",
+          ],
+        },
+        {
+          heading: "Renovation: dust is the lesser problem",
+          paragraphs: [
+            "Construction dust is fine, abrasive and gets everywhere. It coats the coil, loads the blower, and packs into the drain pan where it combines with condensate into a paste that sets.",
+            "The bigger problem is what happens to the unit's own materials. Solvent-based paint fumes and cement dust are both corrosive to coil coatings and to aluminium fins. A unit that runs throughout a renovation ends up with a coil that looks clean at the face and is pitted underneath.",
+            "The practical answer is to cover the indoor unit during heavy work, run it as little as possible in the dusty phases, and book a full chemical wash when the work is finished rather than a basic service.",
+          ],
+        },
+        {
+          heading: "Renovation: the drain is where it fails first",
+          paragraphs: [
+            "Builders move drains. A hose that was rerouted during a renovation may now run uphill, may terminate in a wall cavity, or may have been cut and rejoined with tape. The first symptom is usually water on a newly painted wall, which is the worst possible surface to discover it on.",
+            "Ask whoever did the work where the air-cond drain now goes. If nobody can answer, that is why the wash after a renovation should include a drain trace and a flow test, not just a coil clean.",
+          ],
+        },
+        {
+          heading: "What to do, in order",
+          paragraphs: [
+            "After a flood: switch off at the isolator, photograph everything for the insurer, do not run anything, and get an assessment with the casing open. Then decide repair or replace on the written assessment.",
+            "After a renovation: keep the filters clean during the work, cover the indoor units, do not run them in the dustiest phase if you can avoid it, and book a chemical wash rather than a service when the work ends.",
+            "In both cases, the visit that matters is the first one — the one where somebody opens the machine rather than quoting from the doorway.",
+          ],
+        },
+      ],
+      ms: [
+        {
+          heading: "Peraturan yang penting dalam lima minit pertama",
+          paragraphs: [
+            "Unit yang tenggelam atau dilalui air pada selongsongnya tidak boleh dihidupkan. Bukan untuk menguji, bukan sebentar, bukan 'sekadar nak lihat'. Air dalam ruang elektrik, dalam belitan motor atau pada papan akan memintas, dan memberi tenaga menjadikan mesin yang boleh dicuci sebagai pengganti.",
+            "Unit dalam bilik yang baru direnovasi sebaliknya: ia wajar terus beroperasi jika boleh, dengan penapis diperiksa setiap hari, kerana habuk pembinaan ialah masalah aktif dan aliran udara melalui penapis lebih baik daripada habuk mendap ke dalam gegelung pegun.",
+            "Dua arahan bertentangan untuk dua peristiwa yang orang alami sebagai 'kekotoran yang sama jenis'. Terbalikkan keduanya dan itulah kesilapan paling mahal di halaman ini.",
+          ],
+        },
+        {
+          heading: "Banjir: apa yang sebenarnya dirosakkan air",
+          paragraphs: [
+            "Jika air hanya sampai ke selongsong unit dalaman dan bukan kotak elektrik, mesin itu sering boleh dipulihkan: selongsong, blower, gegelung dan dulang saliran dicuci dan dikeringkan, penebat diganti, papan diperiksa untuk kakisan. Itu buka-penuh, bukan cucian.",
+            "Jika air sampai ke petak elektrik unit luaran, penilaian berubah. Kompressor duduk dalam minyak; air dalam karter mengemulsikan minyak itu, dan pelincir beremulsi memusnahkan bearing. Kapasitor dan kontaktor dalam petak yang dibanjiri biasanya besi buruk.",
+            "Jika unit tenggelam lebih daripada sehari dalam air berlumpur, jawapan jujurnya biasanya penggantian — dan tuntutan insurans lebih mudah dibuat dengan penilaian bertulis daripada dengan pendapat.",
+          ],
+        },
+        {
+          heading: "Banjir: tembaga dan penebat",
+          paragraphs: [
+            "Air tidak merosakkan tembaga secara langsung, tetapi ia memusnahkan penebat di sekelilingnya dan lapisan yang menjaganya kering. Lapisan basah pada talian tembaga ialah sel kakisan, dan paip berlubang dari luar ke dalam sepanjang tahun berikutnya.",
+            "Mana-mana laluan yang tenggelam wajar penebatnya diganti, bukan dikeringkan. Mengeringkan meninggalkan kelembapan di dalam busa di tempat yang anda tidak nampak, dan gejalanya tiba berbulan-bulan kemudian sebagai kebocoran yang anda tidak dapat mengesan.",
+            "Perkara sama berlaku pada saliran: talian saliran yang dibanjiri penuh lumpur, dan lumpur mengeras seperti simen apabila kering.",
+          ],
+        },
+        {
+          heading: "Banjir: apa yang kami tidak akan lakukan",
+          paragraphs: [
+            "Kami tidak akan 'cucikan sahaja dan cuba'. Mesin yang telah berada di bawah air dan dihidupkan untuk melihat sama ada ia berfungsi mungkin memercik, dan kegagalan tidak selalu terbatas pada unit itu.",
+            "Kami tidak akan mengesahkan unit yang dibanjiri sebagai selamat melalui telefon. Penilaian memerlukan selongsong dibuka dan petak elektrik diperiksa.",
+            "Dan kami tidak akan menyebut harga pembaikan sebelum persoalan insurans diselesaikan jika mesin itu kerugian total — anda tidak wajar membayar dua kali.",
+          ],
+        },
+        {
+          heading: "Renovasi: habuk ialah masalah yang lebih kecil",
+          paragraphs: [
+            "Habuk pembinaan halus, melelas dan masuk ke mana-mana. Ia menyaluti gegelung, membebani blower, dan memadat ke dalam dulang saliran di mana ia bergabung dengan kondensat menjadi pes yang mengeras.",
+            "Masalah lebih besar ialah apa yang berlaku pada bahan unit itu sendiri. Wap cat berasaskan pelarut dan habuk simen kedua-duanya menghakis pada salutan gegelung dan pada sirip aluminium. Unit yang beroperasi sepanjang renovasi berakhir dengan gegelung yang kelihatan bersih di muka dan berlubang di bawahnya.",
+            "Jawapan praktikal ialah menutup unit dalaman semasa kerja berat, mengurangkan operasinya dalam fasa berhabuk, dan menempah cucian kimia penuh apabila kerja selesai dan bukan servis biasa.",
+          ],
+        },
+        {
+          heading: "Renovasi: saliran ialah tempat ia gagal dahulu",
+          paragraphs: [
+            "Pembina memindahkan saliran. Hos yang dialihkan semasa renovasi mungkin kini menaik, mungkin berakhir dalam rongga dinding, atau mungkin dipotong dan disambung semula dengan pita. Gejala pertama biasanya air pada dinding yang baru dicat, iaitu permukaan paling teruk untuk menemuinya.",
+            "Tanya sesiapa yang melakukan kerja itu ke mana saliran aircond sekarang pergi. Jika tiada siapa dapat menjawab, itulah sebabnya cucian selepas renovasi wajar termasuk jejak saliran dan ujian aliran, bukan hanya mencuci gegelung.",
+          ],
+        },
+        {
+          heading: "Apa yang perlu dilakukan, mengikut urutan",
+          paragraphs: [
+            "Selepas banjir: matikan pada pengasing, gambar semuanya untuk penanggung insurans, jangan jalankan apa-apa, dan dapatkan penilaian dengan selongsong terbuka. Kemudian putuskan baiki atau ganti berdasarkan penilaian bertulis.",
+            "Selepas renovasi: pastikan penapis bersih semasa kerja, tutup unit dalaman, jangan jalankannya dalam fasa paling berhabuk jika boleh dielakkan, dan tempah cucian kimia dan bukan servis apabila kerja tamat.",
+            "Dalam kedua-dua kes, lawatan yang penting ialah yang pertama — yang di mana seseorang membuka mesin dan bukan menyebut harga dari pintu.",
+          ],
+        },
+      ],
+      zh: [
+        {
+          heading: "头五分钟里唯一重要的一条",
+          paragraphs: [
+            "被泡过、或者水进过外壳的机器，绝对不能通电。不是为了测、不是为了试一下、不是「就看看还能不能转」。电气腔、电机绕组、电路板上的水会短路，而通电会把一台本来能洗干净的机器变成一台要换的机器。",
+            "刚装修完的房间里的机器正好相反：能开就继续开着，滤网每天查 —— 因为施工粉尘才是当下活跃的问题，让空气穿过滤网，好过让灰沉进一个不动的盘管里。",
+            "两件在人们体验上都叫「一团脏」的事，处理方向完全相反。搞反了，就是这一页里最贵的一个错误。",
+          ],
+        },
+        {
+          heading: "水灾：水到底毁了什么",
+          paragraphs: [
+            "如果水只到了室内机外壳、没进电气盒，机器通常是救得回来的：外壳、风轮、盘管、接水盘洗清吹干，保温换新，电路板查腐蚀。那是一次整体拆解，不是一次清洗。",
+            "如果水进了室外机的电气腔，评估就变了。压缩机坐在油里；曲轴箱进水会让油乳化，而乳化后的润滑油会毁掉轴承。被淹过的电气腔里的电容和接触器，基本就是废件。",
+            "如果在泥水里泡了一天以上，老实的答案通常是换新 —— 而一份书面评估比一句「我觉得」，更容易拿去理赔。",
+          ],
+        },
+        {
+          heading: "水灾：铜管与保温",
+          paragraphs: [
+            "水不直接伤铜，但它毁掉铜外面的保温，也毁掉那层让铜保持干燥的东西。湿掉的保温棉裹着铜管，就是一个腐蚀电池，接下来一年里管子从外往里被点穿。",
+            "任何被泡过的管段，保温都该换，而不是「吹干」。吹干会把水分留在泡棉里您看不见的地方，而症状会在几个月后以「一个找不到的漏点」出现。",
+            "排水也一样：被淹过的排水管里全是淤泥，而淤泥一干，硬得像水泥。",
+          ],
+        },
+        {
+          heading: "水灾：我们不会做的事",
+          paragraphs: [
+            "我们不会「先洗洗试试」。一台泡过水的机器，为了「看看能不能用」而通电，可能会打弧 —— 而失效不一定只留在那台机器里。",
+            "我们不会在电话里把一台泡过水的机器认定为安全。评估要把外壳打开、把电气腔看过。",
+            "如果这台机是报废级别，而保险还没谈妥，我们不会先报一个维修价 —— 您不该付两次钱。",
+          ],
+        },
+        {
+          heading: "装修：粉尘反而是小的那个问题",
+          paragraphs: [
+            "施工粉尘很细、有磨蚀性、无孔不入。它糊住盘管、压住风轮、挤进接水盘，在那儿跟冷凝水混成一块会硬化的浆。",
+            "更大的问题是机器自己的材料吃了什么。溶剂型油漆的挥发物和水泥粉尘，对盘管涂层和铝翅片都有腐蚀性。装修全程开着的那台机，最后会是一台「表面看着干净、底下已经点蚀」的盘管。",
+            "实际的做法是：大工程期间把室内机盖住、粉尘最大的阶段尽量别开、工程结束订一次完整的化学清洗而不是普通保养。",
+          ],
+        },
+        {
+          heading: "装修：先出问题的往往是排水",
+          paragraphs: [
+            "施工的人会挪排水。装修期间改过道的软管，现在可能在上坡、可能末端塞进了墙腔、可能被剪断又用胶带接回去。第一个症状通常是一面刚刷好的墙上出现水痕 —— 那是最糟糕的发现面。",
+            "去问做那项工程的人：空调排水现在去哪了？如果没人答得出来，那就是为什么「装修后的清洗」该包含一次排水走向追查和水流测试，而不只是洗盘管。",
+          ],
+        },
+        {
+          heading: "该做什么，按顺序",
+          paragraphs: [
+            "水灾之后：在隔离开关处断电、为保险拍照存证、什么都别开、要一次开着外壳做的评估。然后依据书面评估决定修还是换。",
+            "装修之后：施工期间保持滤网干净、把室内机盖住、粉尘最大的阶段尽量别开、工程结束时订化学清洗而不是保养。",
+            "两种情况里，最重要的都是第一次上门 —— 那次有人把机器打开看，而不是站在门口报价。",
+          ],
+        },
+      ],
+    },
+    related: {
+      services: ["chemicalWash", "chemicalOverhaul"],
+      problems: ["waterLeaking", "badSmell"],
+    },
+  },
 ];
 
 export const postBySlug = (slug: string) => posts.find((post) => post.slug === slug);
+
+/* ── Categories ──────────────────────────────────────────────────────────── */
+
+/**
+ * Category descriptors, derived from the posts themselves.
+ *
+ * The key is stable and always English (`lib/i18n/routes.ts` builds the URL
+ * from it), but the label is taken from the posts so a category can never
+ * exist without a name in all three languages. Order is editorial: the scanner
+ * reads the list by what a visitor is most likely to want next, not by size.
+ */
+const categoryOrder = [
+  "maintenance",
+  "troubleshooting",
+  "guides",
+  "pricing",
+  "energy",
+  "technical",
+  "commercial",
+];
+
+export interface BlogCategory {
+  key: string;
+  label: Record<"en" | "ms" | "zh", string>;
+  /** One line explaining what belongs in this category. */
+  blurb: Record<"en" | "ms" | "zh", string>;
+  posts: BlogPost[];
+}
+
+const categoryBlurbs: Record<string, Record<"en" | "ms" | "zh", string>> = {
+  maintenance: {
+    en: "What to clean, when, and what a service should actually include.",
+    ms: "Apa yang perlu dicuci, bila, dan apa yang sepatutnya termasuk dalam servis.",
+    zh: "该洗什么、什么时候洗，以及一次保养到底该包含什么。",
+  },
+  troubleshooting: {
+    en: "Diagnosing a fault before you book anyone — and the codes worth reading.",
+    ms: "Mendiagnosis kerosakan sebelum menempah sesiapa — dan kod yang wajar dibaca.",
+    zh: "叫人之前先自己判断故障 —— 以及那些值得读出来的码。",
+  },
+  guides: {
+    en: "Buying, sizing, installing and relocating: the decisions that last a decade.",
+    ms: "Membeli, menyaiiz, memasang dan memindahkan: keputusan yang bertahan sedekad.",
+    zh: "选购、配匹数、安装与移机：那些管用十年的决定。",
+  },
+  pricing: {
+    en: "What things cost, what the quote includes, and where cheap goes wrong.",
+    ms: "Berapa kosnya, apa yang termasuk dalam sebut harga, dan di mana murah menjadi salah.",
+    zh: "要花多少钱、报价包含什么，以及「便宜」在哪一步出错。",
+  },
+  energy: {
+    en: "Running costs and the changes that actually move the bill.",
+    ms: "Kos operasi dan perubahan yang benar-benar menggerakkan bil.",
+    zh: "运行成本，以及真正能改变账单的那些改动。",
+  },
+  technical: {
+    en: "Refrigerant, pressure, and the engineering behind the advice.",
+    ms: "Refrigeran, tekanan, dan kejuruteraan di sebalik nasihat.",
+    zh: "冷媒、压力，以及那些建议背后的工程原理。",
+  },
+  commercial: {
+    en: "Offices, shops and contracts — where downtime costs more than the repair.",
+    ms: "Pejabat, kedai dan kontrak — di mana masa henti lebih mahal daripada pembaikan.",
+    zh: "办公室、店铺与合同 —— 在那里，停机比修理更贵。",
+  },
+};
+
+export const categories: BlogCategory[] = categoryOrder
+  .map((key) => {
+    const list = posts.filter((post) => post.categoryKey === key);
+    const first = list[0];
+    if (!first) return null;
+    return {
+      key,
+      label: first.category,
+      blurb: categoryBlurbs[key] ?? first.category,
+      posts: list,
+    };
+  })
+  .filter((category): category is BlogCategory => category !== null);
+
+export const categoryByKey = Object.fromEntries(
+  categories.map((category) => [category.key, category]),
+) as Record<string, BlogCategory>;
+
+export function getCategory(key: string): BlogCategory | undefined {
+  return categoryByKey[key];
+}

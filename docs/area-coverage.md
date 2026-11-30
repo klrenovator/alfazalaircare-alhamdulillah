@@ -1,6 +1,6 @@
 # Area coverage
 
-Generated from `lib/content/areas/*.ts`. 41 published areas × 3 locales = 123 area pages.
+Generated from `lib/content/areas/*.ts`. 48 published areas × 3 locales = 144 area pages.
 
 | Tier | Count | Areas |
 | --- | --- | --- |
@@ -8,9 +8,9 @@ Generated from `lib/content/areas/*.ts`. 41 published areas × 3 locales = 123 a
 | City (`city`) | 8 | Ampang Jaya, Cyberjaya, Kajang, Klang, Petaling Jaya, Putrajaya, Shah Alam, Subang Jaya |
 | Sub-city (`subcity`) | 3 | Kota Damansara, Sentul, Titiwangsa |
 | Town (`town`) | 17 | Ampang, Bangi, Bangsar, Banting, Batu Caves, Cheras, Kepong, Kuala Selangor, Mont Kiara, Puchong, Rawang, Selayang, Semenyih, Sepang, Seri Kembangan, Setapak, Wangsa Maju |
-| Neighbourhood (`subtown`) | 2 | Kota Kemuning, Taman Tun Dr Ismail |
+| Neighbourhood (`subtown`) | 6 | Bandar Utama, Kota Kemuning, Putra Heights, Sri Petaling, Taman Desa, Taman Tun Dr Ismail |
 | Commercial area (`commercial`) | 7 | Bandar Sunway, Bukit Bintang, Damansara, KL Sentral, Port Klang, Setia Alam, SS15 Subang Jaya |
-| Kampung (`kampung`) | 3 | Kampung Baru, Kampung Melayu Ampang, Kampung Sungai Penchala |
+| Kampung (`kampung`) | 6 | Kampung Attap, Kampung Baru, Kampung Jawa, Kampung Melayu Ampang, Kampung Pandan, Kampung Sungai Penchala |
 
 ## What every area page has to satisfy
 

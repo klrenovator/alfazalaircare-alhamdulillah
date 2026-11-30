@@ -52,6 +52,15 @@ import {
   setiaAlam,
   ss15SubangJaya,
 } from "@/lib/content/areas/selangor-local";
+import {
+  bandarUtama,
+  kampungAttap,
+  kampungJawa,
+  kampungPandan,
+  putraHeights,
+  sriPetaling,
+  tamanDesa,
+} from "@/lib/content/areas/tiers-fill";
 
 /**
  * Every published area page.
@@ -78,7 +87,12 @@ export const areas: AreaContent[] = [
   sentul,
   titiwangsa,
   tamanTunDrIsmail,
+  tamanDesa,
+  sriPetaling,
   kampungSungaiPenchala,
+  kampungPandan,
+  kampungAttap,
+  kampungJawa,
   klSentral,
 
   // ── Selangor ────────────────────────────────────────────────────────────
@@ -107,6 +121,8 @@ export const areas: AreaContent[] = [
   setiaAlam,
   ss15SubangJaya,
   portKlang,
+  bandarUtama,
+  putraHeights,
 
   // ── Federal territory ───────────────────────────────────────────────────
   putrajaya,

@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef } from "react";
+import { useEffect, useRef, useState } from "react";
 
 /**
  * Decorative hero loop.
@@ -9,18 +9,19 @@ import { useEffect, useRef } from "react";
  *
  * 1. **Never the LCP.** The parent renders a `priority` still underneath and
  *    passes its URL as `poster`, so the frame is painted before any video byte
- *    is requested. The clip is `preload="none"` — no byte is fetched until we
- *    decide it is worth fetching.
+ *    is requested.
  * 2. **Respect the user's connection.** `navigator.connection.saveData` or a
- *    `2g`/`slow-2g` estimate means we skip the clip entirely. Data Saver is a
- *    promise, not a hint.
+ *    `2g`/`slow-2g` estimate means we skip the clip entirely.
  * 3. **Respect motion preferences.** `prefers-reduced-motion` means the clip is
- *    never fetched and never played.
- * 4. **Do not compete with the page.** Fetching starts on `requestIdleCallback`
- *    (with a timeout fallback), so the hero's own text and the still image are
- *    never delayed by a decorative download.
- * 5. **Fail silently.** A 404, a decode error or a blocked autoplay just leaves
- *    the poster visible. Nothing here is worth an error message to a customer.
+ *    never fetched and never played — the poster is the correct frame anyway.
+ * 4. **Fail silently — but retry once.** A 404 or a decode error should leave
+ *    the poster visible, but a transient stall should not. A watchdog re-issues
+ *    `load()` if nothing is decodable after three seconds, which is what the
+ *    first version was missing: it called `play()` once and swallowed the
+ *    rejection, so a single aborted attempt looked exactly like "no video".
+ * 5. **Show that it is a video.** The clip fades in only once it is actually
+ *    playing, so the poster is never replaced by a black rectangle, and a
+ *    static hero is indistinguishable from a broken one no longer.
  *
  * The src is assigned imperatively rather than through a conditional <source>
  * child: adding a <source> to an already-parsed video does not reliably restart
@@ -37,6 +38,7 @@ export function HeroVideo({
   src?: string;
 }) {
   const videoRef = useRef<HTMLVideoElement>(null);
+  const [playing, setPlaying] = useState(false);
 
   useEffect(() => {
     const video = videoRef.current;
@@ -57,15 +59,42 @@ export function HeroVideo({
     }
 
     let cancelled = false;
+    let watchdog: number | undefined;
+
+    const attemptPlayback = () => {
+      if (cancelled) return;
+      // `muted` must be a property, not just an attribute, before play() —
+      // Safari ignores the attribute for autoplay purposes.
+      video.muted = true;
+      // A "none" preload plus an imperative src does not always schedule a
+      // fetch outside Chromium; widen it before we ask to play.
+      video.preload = "auto";
+      const started = video.play();
+      if (started) started.catch(() => {});
+    };
 
     const load = () => {
       if (cancelled) return;
-      video.src = src;
-      video.load();
-      // Autoplay may be refused (battery saver, iOS Low Power Mode); the poster
-      // is already the correct image, so there is nothing to recover from.
-      void video.play().catch(() => {});
+
+      if (video.getAttribute("src") !== src) {
+        video.src = src;
+        video.load();
+      }
+      attemptPlayback();
+
+      // If nothing decodable has arrived, try once more. One aborted resource
+      // selection should not be the difference between a video and no video.
+      watchdog = window.setTimeout(() => {
+        if (cancelled || video.readyState >= 2) return;
+        video.load();
+        attemptPlayback();
+      }, 3000);
     };
+
+    const onPlaying = () => setPlaying(true);
+    const onError = () => setPlaying(false);
+    video.addEventListener("playing", onPlaying);
+    video.addEventListener("error", onError);
 
     // If the visitor switches to reduced motion mid-session, stop the clip.
     const onMotionChange = (event: MediaQueryListEvent) => {
@@ -73,22 +102,26 @@ export function HeroVideo({
       video.pause();
       video.removeAttribute("src");
       video.load();
+      setPlaying(false);
     };
     motionQuery.addEventListener("change", onMotionChange);
 
     let cleanup: () => void;
 
     if (typeof window.requestIdleCallback === "function") {
-      const handle = window.requestIdleCallback(load, { timeout: 2500 });
+      const handle = window.requestIdleCallback(load, { timeout: 1200 });
       cleanup = () => window.cancelIdleCallback?.(handle);
     } else {
-      const timer = window.setTimeout(load, 1200);
+      const timer = window.setTimeout(load, 300);
       cleanup = () => window.clearTimeout(timer);
     }
 
     return () => {
       cancelled = true;
       cleanup();
+      if (watchdog) window.clearTimeout(watchdog);
+      video.removeEventListener("playing", onPlaying);
+      video.removeEventListener("error", onError);
       motionQuery.removeEventListener("change", onMotionChange);
     };
   }, [src]);
@@ -97,17 +130,21 @@ export function HeroVideo({
     <>
       <video
         ref={videoRef}
-        className="absolute inset-0 size-full object-cover motion-reduce:hidden"
+        className={`absolute inset-0 z-10 size-full object-cover transition-opacity duration-700 motion-reduce:hidden ${
+          playing ? "opacity-100" : "opacity-0"
+        }`}
         poster={poster}
         muted
         loop
         playsInline
         preload="none"
+        disablePictureInPicture
         aria-hidden
         tabIndex={-1}
         data-hero-video
+        data-hero-video-state={playing ? "playing" : "idle"}
       />
-      <span className="absolute bottom-2.5 right-3 rounded-md bg-black/45 px-1.5 py-0.5 text-[10px] font-medium tracking-wide text-white/70 backdrop-blur-sm">
+      <span className="absolute bottom-2.5 right-3 z-20 rounded-md bg-black/45 px-1.5 py-0.5 text-[10px] font-medium tracking-wide text-white/70 backdrop-blur-sm">
         {label}
       </span>
     </>
