@@ -54,6 +54,13 @@ export const routes = {
 
   // ── Blog ──────────────────────────────────────────────────────────────────
   blog: { en: "blog", ms: "blog", zh: "blog" },
+  /**
+   * Blog category prefix only — never a page on its own. The full URL is
+   * `<this>/<categoryKey>`, and the key is the English key in every locale.
+   * Excluded from the generic static-params loop and given its own metadata
+   * case, because a bare `/blog/topic` would 404 while being prerendered.
+   */
+  blogCategory: { en: "blog/topic", ms: "blog/kategori", zh: "blog/topic" },
 
   // ── Legal ─────────────────────────────────────────────────────────────────
   privacy: { en: "privacy", ms: "dasar-privasi", zh: "privacy" },
@@ -68,6 +75,15 @@ export function href(locale: Locale, key: RouteKey): string {
   const slug = routes[key][locale];
   if (!slug) return locale === "en" ? "/" : `/${locale}`;
   return locale === "en" ? `/${slug}` : `/${locale}/${slug}`;
+}
+
+/**
+ * Blog category URL. The category key is always the English key — only the
+ * prefix is localised — so `/blog/topic/maintenance` becomes
+ * `/ms/blog/kategori/maintenance`.
+ */
+export function blogCategoryHref(locale: Locale, key: string): string {
+  return `${href(locale, "blogCategory")}/${key}`;
 }
 
 /** Service route keys in display order. */
@@ -125,6 +141,14 @@ export function switchLocalePath(pathname: string, target: Locale): string {
       return href(target, "serviceAreas") === "/"
         ? `/${areaSlug}`
         : `${href(target, "serviceAreas")}/${areaSlug}`;
+    }
+  }
+
+  // Blog categories: localise the prefix, keep the English category key.
+  for (const locale of ["en", "ms", "zh"] as const) {
+    const prefix = routes.blogCategory[locale];
+    if (prefix && rest.startsWith(`${prefix}/`)) {
+      return blogCategoryHref(target, rest.slice(prefix.length + 1));
     }
   }
 

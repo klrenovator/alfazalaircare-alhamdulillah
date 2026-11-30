@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { AboutPage } from "@/components/pages/about-page";
 import { BlogIndexPage } from "@/components/pages/blog-index";
+import { BlogCategoryPage } from "@/components/pages/blog-category";
 import { BlogPostPage } from "@/components/pages/blog-post";
 import { ContactPage } from "@/components/pages/contact-page";
 import { FaqPage } from "@/components/pages/faq-page";
@@ -12,7 +13,7 @@ import { ProblemsIndexPage } from "@/components/pages/problems-index";
 import { ServiceAreasPage } from "@/components/pages/service-areas-page";
 import { ServiceDetailPage } from "@/components/pages/service-detail";
 import { ServicesIndexPage } from "@/components/pages/services-index";
-import { postBySlug, posts } from "@/lib/content/blog";
+import { categories, getCategory, postBySlug, posts } from "@/lib/content/blog";
 import { getArea, publishedAreas, problemByRoute, serviceByRoute } from "@/lib/content";
 import { AreaDetailPage } from "@/components/pages/area-detail";
 import { locales, type Locale } from "@/lib/i18n/config";
@@ -53,6 +54,7 @@ type PageKind =
   | { kind: "area"; slug: string }
   | { kind: "blog" }
   | { kind: "post"; slug: string }
+  | { kind: "category"; key: string }
   | { kind: "legal"; doc: "privacy" | "terms" | "cookies" };
 
 /** Resolve a slug path (without the locale prefix) to a page descriptor. */
@@ -103,6 +105,16 @@ function resolve(locale: Locale, slug: string[]): PageKind | null {
     if (area?.confirmed && !areaSlug.includes("/")) return { kind: "area", slug: areaSlug };
   }
 
+  // Blog categories: <category-prefix>/<key> — key is always English.
+  const categoryPrefix = routes.blogCategory[locale];
+  if (categoryPrefix && path.startsWith(`${categoryPrefix}/`)) {
+    const categoryKey = path.slice(categoryPrefix.length + 1);
+    if (!categoryKey.includes("/") && getCategory(categoryKey)) {
+      return { kind: "category", key: categoryKey };
+    }
+    return null;
+  }
+
   // Blog posts: <blog-prefix>/<slug> — the slug is identical in every locale.
   const blogPrefix = routes.blog[locale];
   if (path.startsWith(`${blogPrefix}/`)) {
@@ -118,12 +130,21 @@ export function generateStaticParams() {
 
   for (const locale of locales) {
     const inner = (Object.keys(routes) as RouteKey[])
-      .filter((key) => key !== "home")
+      // `home` has no path, and `blogCategory` is a prefix that only exists
+      // with a category key appended — it is emitted below instead.
+      .filter((key) => key !== "home" && key !== "blogCategory")
       .map((key) => routes[key][locale])
       .filter(Boolean);
 
     for (const slug of inner) {
       params.push({ locale, slug: slug.split("/") });
+    }
+
+    for (const category of categories) {
+      params.push({
+        locale,
+        slug: [...routes.blogCategory[locale].split("/"), category.key],
+      });
     }
 
     for (const post of posts) {
@@ -141,7 +162,7 @@ export function generateStaticParams() {
 /* ── Metadata per page ────────────────────────────────────────────────────── */
 
 const staticMeta: Record<
-  Exclude<PageKind["kind"], "service" | "problem" | "post" | "legal" | "area">,
+  Exclude<PageKind["kind"], "service" | "problem" | "post" | "legal" | "area" | "category">,
   { key: RouteKey; copy: Record<Locale, { title: string; description: string }> }
 > = {
   about: {
@@ -364,6 +385,22 @@ export async function generateMetadata({
         slugOverride: post.slug,
       });
     }
+    case "category": {
+      const category = getCategory(page.key);
+      if (!category) return {};
+      // Own canonical per category, same reasoning as a post: a shared
+      // canonical would collapse the topic pages into one.
+      return localizedMetadata({
+        locale,
+        key: "blogCategory",
+        title: serpTitle(category.label[locale]),
+        description: serpDescription({
+          primary: category.blurb[locale],
+          fallback: serviceDescriptionFallback[locale],
+        }),
+        pathOverride: `${routes.blogCategory[locale]}/${category.key}`,
+      });
+    }
     case "area": {
       const area = getArea(page.slug);
       if (!area) return {};
@@ -490,6 +527,11 @@ export default async function InnerPage({
       const post = postBySlug(page.slug);
       if (!post) notFound();
       return <BlogPostPage locale={locale} post={post} />;
+    }
+    case "category": {
+      const category = getCategory(page.key);
+      if (!category) notFound();
+      return <BlogCategoryPage locale={locale} category={category} />;
     }
     case "legal":
       return <LegalPage locale={locale} doc={page.doc} />;

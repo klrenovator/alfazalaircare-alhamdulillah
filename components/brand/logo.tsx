@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { cn } from "@/lib/utils";
 import { siteConfig } from "@/lib/site";
@@ -5,61 +6,43 @@ import { siteConfig } from "@/lib/site";
 /**
  * Brand mark.
  *
- * An "A" formed by two airflow strokes rising into a cooling wave — the
- * monogram reads at 24 px, the wave reads at 16 px (favicon), and neither
- * depends on a gradient to survive monochrome printing.
+ * Rendered from a raster asset, not drawn inline. The artwork lives at
+ * `public/brand/logo-mark.png` and every size of it — favicon, app icon, OG
+ * card — is produced from the same master by `scripts/build-brand-assets.mjs`,
+ * so the tab icon and the header can never drift apart.
  *
- * Drawn as pure SVG paths with `currentColor`, so the same component works on
- * white, on the navy footer and inverted without a second asset.
+ * To change the logo: drop the artwork at `public/brand/logo-source.png` and
+ * re-run that script. Nothing in this file needs editing.
  */
 export function LogoMark({
   className,
   rounded = "rounded-[10px]",
+  size = 40,
 }: {
   className?: string;
   rounded?: string;
+  /** Rendered box in CSS pixels. */
+  size?: number;
 }) {
   return (
     <span
-      aria-hidden
       className={cn(
-        "logo-mark relative inline-flex size-10 shrink-0 items-center justify-center overflow-hidden text-white",
+        "logo-mark relative inline-flex shrink-0 items-center justify-center overflow-hidden",
         rounded,
         className,
       )}
+      style={{ width: size, height: size }}
     >
-      {/* Subtle inner highlight — reads as a physical badge, not a flat square */}
-      <span
+      <Image
+        src="/brand/logo-mark.png"
+        alt=""
         aria-hidden
-        className="pointer-events-none absolute inset-0 bg-[radial-gradient(120%_120%_at_20%_0%,rgba(255,255,255,0.28),transparent_58%)]"
+        width={size}
+        height={size}
+        // Above the fold and part of the brand lockup: never lazy.
+        priority
+        className="size-full object-contain"
       />
-      <svg
-        viewBox="0 0 32 32"
-        fill="none"
-        className="relative size-[22px]"
-        strokeLinecap="round"
-        strokeLinejoin="round"
-      >
-        {/* The A: two legs meeting, drawn thick so it survives at 16 px */}
-        <path
-          d="M8.6 25.4 15.2 7.4a.9.9 0 0 1 1.7 0l6.6 18"
-          stroke="currentColor"
-          strokeWidth="2.9"
-        />
-        {/*
-          Crossbar. Positioned where the two legs are ~11 units apart so the
-          bar meets both with no overhang, and drawn fully opaque — at 16 px
-          the 0.9 opacity made it disappear entirely.
-        */}
-        <path d="M11.6 20.6h8.8" stroke="currentColor" strokeWidth="2.6" />
-        {/* Cooling wave rising off the monogram */}
-        <path
-          d="M5.6 27.6c2.6-1.6 5.2-1.6 7.8 0s5.2 1.6 7.8 0 5.2-1.6 5.2-1.6"
-          stroke="currentColor"
-          strokeWidth="1.9"
-          opacity="0.55"
-        />
-      </svg>
     </span>
   );
 }

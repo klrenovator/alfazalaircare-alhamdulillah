@@ -200,9 +200,10 @@ export function HomeHero({ locale }: { locale: Locale }) {
                       : "示意画面"
                 }
               />
+              {/* z-30 keeps the scrim above the z-10 clip so the text stays legible. */}
               <div
                 aria-hidden
-                className="absolute inset-0 bg-gradient-to-t from-ink-950/70 via-transparent to-transparent"
+                className="absolute inset-0 z-30 bg-gradient-to-t from-ink-950/70 via-transparent to-transparent"
               />
             </div>
           </div>

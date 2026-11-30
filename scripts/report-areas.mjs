@@ -8,6 +8,7 @@ const files = [
   "selangor-towns",
   "selangor-tiers",
   "selangor-local",
+  "tiers-fill",
 ].map((f) => `lib/content/areas/${f}.ts`);
 
 const rows = [];
