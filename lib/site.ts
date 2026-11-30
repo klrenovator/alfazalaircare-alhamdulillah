@@ -28,6 +28,11 @@ export const siteConfig = {
   /** Digits only, used for wa.me deep links. */
   whatsapp: "60123456789",
   email: "hello@alfazalaircare.com.my",
+  /**
+   * Where data-protection (PDPA) enquiries are routed. Safe to publish —
+   * a role address is preferable to a personal one. Falls back to `email`.
+   */
+  privacyEmail: "privacy@alfazalaircare.com.my",
 
   // ── Location & hours ─────────────────────────────────────────────────────
   address: {

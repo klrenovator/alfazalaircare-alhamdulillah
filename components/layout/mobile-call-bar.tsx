@@ -1,4 +1,3 @@
-import Link from "next/link";
 import { Phone } from "lucide-react";
 import { WhatsAppIcon } from "@/components/icons/whatsapp";
 import { siteConfig, telLink, whatsappLink } from "@/lib/site";
@@ -29,10 +28,9 @@ export function MobileCallBar() {
           WhatsApp
         </a>
       </div>
-      <p className="sr-only">Call {siteConfig.name} at {siteConfig.phoneDisplay}.</p>
-      <Link href="/contact#quote" className="sr-only">
-        Request a quotation
-      </Link>
+      <p className="sr-only">
+        Call {siteConfig.name} at {siteConfig.phoneDisplay} or message us on WhatsApp.
+      </p>
     </div>
   );
 }

@@ -45,7 +45,10 @@ export function QuoteForm({ defaultService, className, compact }: QuoteFormProps
   );
   const preselected = React.useRef(false);
   const [serverMessage, setServerMessage] = React.useState("");
-  const [waFallback, setWaFallback] = React.useState("");
+  const [submitted, setSubmitted] = React.useState<{
+    values: QuoteInput;
+    reference: string;
+  } | null>(null);
 
   // Deep-link support: /contact?service=repair pre-selects the dropdown.
   // Read after hydration so the contact page can stay fully static (no
@@ -94,7 +97,11 @@ export function QuoteForm({ defaultService, className, compact }: QuoteFormProps
         return;
       }
 
-      setWaFallback(data.reference ? referenceMessage(values, data.reference) : "");
+      // Capture the details *before* the form is cleared, so the optional
+      // WhatsApp hand-off can pre-fill them without them lingering in state.
+      setSubmitted(
+        data.reference ? { values: { ...values }, reference: data.reference } : null,
+      );
       setServerMessage(data.message);
       setStatus("success");
       setValues(initialValues);
@@ -125,15 +132,24 @@ export function QuoteForm({ defaultService, className, compact }: QuoteFormProps
           </h3>
           <p className="mt-1.5 text-sm leading-relaxed text-ink-600">{serverMessage}</p>
         </div>
-        <Button asChild variant="whatsapp" size="lg" className="w-full sm:w-auto">
-          <a href={waFallback || whatsappLink()} target="_blank" rel="noopener noreferrer">
-            <WhatsAppIcon className="size-4" />
-            Continue on WhatsApp (faster)
-          </a>
-        </Button>
+        {submitted ? (
+          <Button asChild variant="whatsapp" size="lg" className="w-full sm:w-auto">
+            <a
+              href={whatsappLink(referenceMessage(submitted.values, submitted.reference))}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <WhatsAppIcon className="size-4" />
+              Continue on WhatsApp (faster)
+            </a>
+          </Button>
+        ) : null}
         <button
           type="button"
-          onClick={() => setStatus("idle")}
+          onClick={() => {
+            setSubmitted(null);
+            setStatus("idle");
+          }}
           className="text-sm font-semibold text-brand-700 underline-offset-4 hover:underline"
         >
           Submit another request
@@ -311,6 +327,7 @@ export function QuoteForm({ defaultService, className, compact }: QuoteFormProps
       {status === "error" && serverMessage ? (
         <div
           role="alert"
+          aria-live="assertive"
           className="flex items-start gap-2.5 rounded-xl border border-destructive/25 bg-destructive/[0.06] px-4 py-3 text-sm text-red-800"
         >
           <TriangleAlert aria-hidden className="mt-0.5 size-4 shrink-0" />
