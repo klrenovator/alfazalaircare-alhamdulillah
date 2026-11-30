@@ -1,0 +1,361 @@
+import Link from "next/link";
+import {
+  ArrowRight,
+  CalendarClock,
+  Check,
+  ChevronRight,
+  Info,
+  Phone,
+  Users,
+  X,
+} from "lucide-react";
+import { PageHeader } from "@/components/page-header";
+import { HomeCta } from "@/components/sections/home-cta";
+import { JsonLd } from "@/components/json-ld";
+import { WhatsAppIcon } from "@/components/icons/whatsapp";
+import { Button } from "@/components/ui/button";
+import {
+  Accordion,
+  AccordionContent,
+  AccordionItem,
+  AccordionTrigger,
+} from "@/components/ui/accordion";
+import { problems, services } from "@/lib/content";
+import { dictionaries } from "@/lib/i18n/dictionary";
+import type { Locale } from "@/lib/i18n/config";
+import { href } from "@/lib/i18n/routes";
+import type { ServiceContent } from "@/lib/content/types";
+import { siteConfig, telLink, whatsappLink } from "@/lib/site";
+import {
+  faqPageSchema,
+  getBreadcrumbSchema,
+  getServiceSchema,
+  graph,
+} from "@/lib/structured-data";
+
+const ui = {
+  en: {
+    included: "What is included",
+    excluded: "What is not included",
+    howitworks: "How the job runs",
+    bestFor: "Best for",
+    interval: "Recommended interval",
+    related: "Related problems",
+    relatedTitle: "Common problems this fixes",
+    faq: "Questions about this service",
+    book: "Book this service",
+    call: "Call us",
+    otherServices: "Other services",
+    priceNote:
+      "Starting prices are shown on the price page. Your figure is confirmed in writing after an on-site check — nothing starts without your approval.",
+    seePrice: "See the price list",
+    steps: [
+      "Message us with your area, unit type and a photo",
+      "We confirm a slot and an arrival window",
+      "On-site check, then a written fixed price",
+      "Work completed, tested and cleaned up",
+    ],
+  },
+  ms: {
+    included: "Apa yang termasuk",
+    excluded: "Apa yang tidak termasuk",
+    howitworks: "Cara kerja dijalankan",
+    bestFor: "Sesuai untuk",
+    interval: "Selang masa disyorkan",
+    relatedTitle: "Masalah biasa yang diselesaikan",
+    related: "Masalah berkaitan",
+    faq: "Soalan tentang perkhidmatan ini",
+    book: "Tempah perkhidmatan ini",
+    call: "Hubungi kami",
+    otherServices: "Perkhidmatan lain",
+    priceNote:
+      "Harga permulaan dipaparkan di halaman harga. Angka anda disahkan secara bertulis selepas pemeriksaan di lokasi — tiada kerja bermula tanpa kelulusan anda.",
+    seePrice: "Lihat senarai harga",
+    steps: [
+      "Hantar mesej dengan kawasan, jenis unit dan gambar",
+      "Kami sahkan slot dan tetingkap ketibaan",
+      "Pemeriksaan di lokasi, kemudian harga tetap bertulis",
+      "Kerja diselesaikan, diuji dan dibersihkan",
+    ],
+  },
+  zh: {
+    included: "包含内容",
+    excluded: "不包含内容",
+    howitworks: "施工流程",
+    bestFor: "适合",
+    interval: "建议周期",
+    related: "相关故障",
+    relatedTitle: "这项服务能解决哪些故障",
+    faq: "关于本服务的问题",
+    book: "预约此服务",
+    call: "致电我们",
+    otherServices: "其他服务",
+    priceNote:
+      "起价列在价格页。现场检查后，我们会以书面确认您的实际金额 —— 未经您同意，工程不会开始。",
+    seePrice: "查看价目表",
+    steps: [
+      "传讯告知地区、机型并附上照片",
+      "我们确认时段与到达时间",
+      "现场检查后给出书面固定价格",
+      "完成施工、测试并清理现场",
+    ],
+  },
+};
+
+export function ServiceDetailPage({
+  locale,
+  service,
+}: {
+  locale: Locale;
+  service: ServiceContent;
+}) {
+  const t = dictionaries[locale];
+  const u = ui[locale];
+  const path = href(locale, service.route);
+
+  const relatedProblems = problems
+    .filter((problem) => problem.primaryService === service.route)
+    .slice(0, 4);
+
+  const otherServices = services.filter((item) => item.route !== service.route).slice(0, 5);
+
+  return (
+    <>
+      <JsonLd
+        id="service-schema"
+        data={graph([
+          getServiceSchema({
+            locale,
+            name: service.name[locale],
+            description: service.summary[locale],
+            path,
+            serviceType: service.name[locale],
+          }),
+          faqPageSchema(service.faqs[locale]),
+          getBreadcrumbSchema([
+            { name: t.nav.home, path: href(locale, "home") },
+            { name: t.nav.services, path: href(locale, "services") },
+            { name: service.name[locale], path },
+          ]),
+        ])}
+      />
+
+      <PageHeader
+        eyebrow={service.shortName[locale]}
+        title={service.headline[locale]}
+        description={service.summary[locale]}
+        homeLabel={t.a11y.home}
+        breadcrumbLabel={t.a11y.breadcrumb}
+        breadcrumbs={[
+          { name: t.a11y.home, href: href(locale, "home") },
+          { name: t.nav.services, href: href(locale, "services") },
+          { name: service.name[locale] },
+        ]}
+      >
+        <div className="flex flex-col gap-2.5 sm:flex-row">
+          <Button asChild variant="light" size="lg">
+            <a
+              href={whatsappLink(`${t.whatsapp.service} ${service.name[locale]}.`)}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <WhatsAppIcon className="size-4 text-[#1faa53]" />
+              {u.book}
+            </a>
+          </Button>
+          <Button asChild variant="outline-light" size="lg">
+            <a href={telLink}>
+              <Phone aria-hidden />
+              {siteConfig.phoneDisplay}
+            </a>
+          </Button>
+        </div>
+      </PageHeader>
+
+      <section className="bg-white py-12 sm:py-14 lg:py-16">
+        <div className="container-page grid gap-10 lg:grid-cols-[1fr_20rem] lg:gap-14">
+          <div className="min-w-0">
+            {/* Body copy */}
+            <div className="space-y-4">
+              {service.description[locale].map((paragraph) => (
+                <p key={paragraph.slice(0, 40)} className="text-[15px] leading-[1.75] text-ink-700">
+                  {paragraph}
+                </p>
+              ))}
+            </div>
+
+            {/* Includes / excludes */}
+            <div className="mt-9 grid gap-4 sm:grid-cols-2">
+              <div className="rounded-2xl border border-teal-600/20 bg-teal-500/[0.05] p-5">
+                <h2 className="inline-flex items-center gap-2 font-display text-[15px] font-bold text-ink-950">
+                  <Check aria-hidden className="size-4 text-teal-600" />
+                  {u.included}
+                </h2>
+                <ul className="mt-3 space-y-2">
+                  {service.includes[locale].map((item) => (
+                    <li key={item} className="flex items-start gap-2 text-[13px] leading-relaxed text-ink-700">
+                      <Check aria-hidden className="mt-0.5 size-3.5 shrink-0 text-teal-600" />
+                      <span>{item}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+
+              <div className="rounded-2xl border border-border bg-muted/40 p-5">
+                <h2 className="inline-flex items-center gap-2 font-display text-[15px] font-bold text-ink-950">
+                  <X aria-hidden className="size-4 text-ink-400" />
+                  {u.excluded}
+                </h2>
+                <ul className="mt-3 space-y-2">
+                  {service.excludes[locale].map((item) => (
+                    <li key={item} className="flex items-start gap-2 text-[13px] leading-relaxed text-ink-600">
+                      <X aria-hidden className="mt-0.5 size-3.5 shrink-0 text-ink-300" />
+                      <span>{item}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            </div>
+
+            {/* Process */}
+            <div className="mt-9">
+              <h2 className="font-display text-xl font-bold text-ink-950">{u.howitworks}</h2>
+              <ol className="mt-4 grid gap-2.5 sm:grid-cols-2">
+                {u.steps.map((step, index) => (
+                  <li
+                    key={step}
+                    className="flex items-start gap-3 rounded-xl border border-border bg-white p-4"
+                  >
+                    <span className="inline-flex size-6 shrink-0 items-center justify-center rounded-md bg-brand-600 text-[11.5px] font-bold text-white">
+                      {index + 1}
+                    </span>
+                    <span className="text-[13px] leading-relaxed text-ink-700">{step}</span>
+                  </li>
+                ))}
+              </ol>
+            </div>
+
+            {/* Related problems */}
+            {relatedProblems.length > 0 ? (
+              <div className="mt-9">
+                <h2 className="font-display text-xl font-bold text-ink-950">{u.relatedTitle}</h2>
+                <ul className="mt-4 grid gap-2 sm:grid-cols-2">
+                  {relatedProblems.map((problem) => (
+                    <li key={problem.slug}>
+                      <Link
+                        href={href(locale, problem.route)}
+                        className="group flex items-center justify-between gap-2 rounded-xl border border-border bg-white px-4 py-3 transition hover:border-brand-200 hover:shadow-soft"
+                      >
+                        <span className="text-[13px] font-semibold text-ink-800">
+                          {problem.name[locale]}
+                        </span>
+                        <ArrowRight
+                          aria-hidden
+                          className="size-3.5 shrink-0 text-ink-300 transition group-hover:translate-x-0.5 group-hover:text-brand-700"
+                        />
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ) : null}
+
+            {/* FAQ */}
+            <div className="mt-9">
+              <h2 className="font-display text-xl font-bold text-ink-950">{u.faq}</h2>
+              <Accordion type="single" collapsible className="mt-4 flex flex-col gap-2">
+                {service.faqs[locale].map((faq, index) => (
+                  <AccordionItem key={faq.question} value={`faq-${index}`}>
+                    <AccordionTrigger>{faq.question}</AccordionTrigger>
+                    <AccordionContent>{faq.answer}</AccordionContent>
+                  </AccordionItem>
+                ))}
+              </Accordion>
+            </div>
+          </div>
+
+          {/* Sidebar */}
+          <aside className="space-y-4 lg:sticky lg:top-24 lg:self-start">
+            <div className="rounded-2xl border border-border bg-white p-5 shadow-soft">
+              <h2 className="font-display text-[15px] font-bold text-ink-950">{u.book}</h2>
+              <div className="mt-3 space-y-2">
+                <Button asChild variant="whatsapp" size="lg" className="w-full">
+                  <a
+                    href={whatsappLink(`${t.whatsapp.service} ${service.name[locale]}. ${t.header.hours}`)}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <WhatsAppIcon className="size-4" />
+                    {t.actions.whatsapp}
+                  </a>
+                </Button>
+                <Button asChild variant="outline" size="lg" className="w-full">
+                  <a href={telLink}>
+                    <Phone aria-hidden />
+                    {siteConfig.phoneDisplay}
+                  </a>
+                </Button>
+              </div>
+              <p className="mt-3 flex items-start gap-1.5 text-[11.5px] leading-relaxed text-ink-500">
+                <Info aria-hidden className="mt-0.5 size-3.5 shrink-0 text-amber-600" />
+                {u.priceNote}
+              </p>
+              <Link
+                href={href(locale, "pricing")}
+                className="mt-2 inline-flex items-center gap-1 text-[12.5px] font-semibold text-brand-700 hover:underline"
+              >
+                {u.seePrice}
+                <ArrowRight aria-hidden className="size-3" />
+              </Link>
+            </div>
+
+            <div className="rounded-2xl border border-border bg-muted/50 p-5">
+              <dl className="space-y-3 text-[12.5px]">
+                <div>
+                  <dt className="inline-flex items-center gap-1.5 font-semibold text-ink-500">
+                    <Users aria-hidden className="size-3.5" />
+                    {u.bestFor}
+                  </dt>
+                  <dd className="mt-1 leading-relaxed text-ink-700">{service.bestFor[locale]}</dd>
+                </div>
+                <div>
+                  <dt className="inline-flex items-center gap-1.5 font-semibold text-ink-500">
+                    <CalendarClock aria-hidden className="size-3.5" />
+                    {u.interval}
+                  </dt>
+                  <dd className="mt-1 leading-relaxed text-ink-700">
+                    {service.recommendedInterval[locale]}
+                  </dd>
+                </div>
+              </dl>
+            </div>
+
+            <div className="rounded-2xl border border-border bg-white p-5">
+              <h2 className="text-[11px] font-bold uppercase tracking-[0.14em] text-ink-500">
+                {u.otherServices}
+              </h2>
+              <ul className="mt-3 space-y-1.5">
+                {otherServices.map((item) => (
+                  <li key={item.slug}>
+                    <Link
+                      href={href(locale, item.route)}
+                      className="group inline-flex items-center gap-1 text-[13px] text-ink-700 transition hover:text-brand-700"
+                    >
+                      <ChevronRight
+                        aria-hidden
+                        className="size-3 text-ink-300 transition group-hover:text-brand-700"
+                      />
+                      {item.name[locale]}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <HomeCta locale={locale} />
+    </>
+  );
+}

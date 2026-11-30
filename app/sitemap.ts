@@ -1,60 +1,101 @@
 import type { MetadataRoute } from "next";
-import { services } from "@/lib/data/services";
+import { posts } from "@/lib/content/blog";
+import { problems, services } from "@/lib/content";
+import { locales, localeMeta, type Locale } from "@/lib/i18n/config";
+import { routes, type RouteKey } from "@/lib/i18n/routes";
 import { siteUrl } from "@/lib/site";
 
+/**
+ * Trilingual sitemap with `xhtml:link` alternates.
+ *
+ * Next.js emits `<xhtml:link rel="alternate" hreflang="…">` entries when an
+ * `alternates.languages` object is present, which is exactly what Google
+ * requires for a multilingual site.
+ */
 export const revalidate = 3600;
+
+const priorities: Partial<Record<RouteKey, number>> = {
+  home: 1,
+  pricing: 0.95,
+  services: 0.9,
+  problems: 0.85,
+  contact: 0.9,
+  serviceAreas: 0.8,
+  faq: 0.75,
+  blog: 0.7,
+  about: 0.65,
+  privacy: 0.3,
+  terms: 0.3,
+  cookies: 0.3,
+};
+
+function pathFor(locale: Locale, key: RouteKey): string {
+  const slug = routes[key][locale];
+  const prefix = locale === "en" ? "" : `/${locale}`;
+  return `${siteUrl}${prefix}${slug ? `/${slug}` : ""}` || siteUrl;
+}
+
+function alternatesFor(key: RouteKey): Record<string, string> {
+  const map: Record<string, string> = {};
+  for (const locale of locales) {
+    map[localeMeta[locale].hreflang] = pathFor(locale, key);
+  }
+  map["x-default"] = pathFor("en", key);
+  return map;
+}
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const now = new Date();
+  const entries: MetadataRoute.Sitemap = [];
 
-  return [
-    {
-      url: siteUrl,
-      lastModified: now,
-      changeFrequency: "weekly" as const,
-      priority: 1,
-    },
-    {
-      url: `${siteUrl}/services`,
-      lastModified: now,
-      changeFrequency: "monthly" as const,
-      priority: 0.9,
-    },
-    ...services.map((service) => ({
-      url: `${siteUrl}/services/${service.slug}`,
-      lastModified: now,
-      changeFrequency: "monthly" as const,
-      priority: service.popular ? 0.9 : 0.8,
-    })),
-    {
-      url: `${siteUrl}/service-areas`,
-      lastModified: now,
-      changeFrequency: "monthly" as const,
-      priority: 0.8,
-    },
-    {
-      url: `${siteUrl}/contact`,
-      lastModified: now,
-      changeFrequency: "yearly" as const,
-      priority: 0.9,
-    },
-    {
-      url: `${siteUrl}/faq`,
-      lastModified: now,
-      changeFrequency: "monthly" as const,
-      priority: 0.7,
-    },
-    {
-      url: `${siteUrl}/privacy`,
-      lastModified: now,
-      changeFrequency: "yearly" as const,
-      priority: 0.4,
-    },
-    {
-      url: `${siteUrl}/about`,
-      lastModified: now,
-      changeFrequency: "yearly" as const,
-      priority: 0.6,
-    },
-  ];
+  const push = (key: RouteKey, frequency: MetadataRoute.Sitemap[number]["changeFrequency"]) => {
+    for (const locale of locales) {
+      entries.push({
+        url: pathFor(locale, key),
+        lastModified: now,
+        changeFrequency: frequency,
+        priority: priorities[key] ?? 0.5,
+        alternates: { languages: alternatesFor(key) },
+      });
+    }
+  };
+
+  push("home", "weekly");
+  push("services", "monthly");
+  for (const service of services) push(service.route, "monthly");
+  push("pricing", "monthly");
+  push("problems", "monthly");
+  for (const problem of problems) push(problem.route, "monthly");
+  push("serviceAreas", "monthly");
+  push("blog", "weekly");
+  push("about", "yearly");
+  push("contact", "yearly");
+  push("faq", "monthly");
+  push("privacy", "yearly");
+  push("terms", "yearly");
+  push("cookies", "yearly");
+
+  // Blog posts — identical slug in every locale, localised prefix.
+  for (const post of posts) {
+    const languages: Record<string, string> = {};
+    for (const locale of locales) {
+      const prefix = locale === "en" ? "" : `/${locale}`;
+      languages[localeMeta[locale].hreflang] =
+        `${siteUrl}${prefix}/${routes.blog[locale]}/${post.slug}`;
+    }
+    languages["x-default"] = `${siteUrl}/blog/${post.slug}`;
+
+    for (const locale of locales) {
+      const prefix = locale === "en" ? "" : `/${locale}`;
+      entries.push({
+        url: `${siteUrl}${prefix}/${routes.blog[locale]}/${post.slug}`,
+        lastModified: new Date(post.date),
+        changeFrequency: "yearly",
+        priority: 0.6,
+        alternates: { languages },
+      });
+    }
+  }
+
+  return entries;
 }

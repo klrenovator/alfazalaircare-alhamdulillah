@@ -1,0 +1,121 @@
+import type { Locale } from "@/lib/i18n/config";
+
+/**
+ * Every public route, keyed by a stable identifier.
+ *
+ * Each key holds the slug for all three languages. English stays at the root;
+ * Malay uses localised words (Latin script); Chinese reuses the English slug
+ * because translations in the URL add no ranking value and introduce encoding
+ * and maintenance risk. See docs/phase-2-seo-architecture.md §4.2.
+ */
+export const routes = {
+  home: { en: "", ms: "", zh: "" },
+
+  // ── Company ───────────────────────────────────────────────────────────────
+  about: { en: "about", ms: "tentang-kami", zh: "about" },
+  contact: { en: "contact", ms: "hubungi", zh: "contact" },
+  faq: { en: "faq", ms: "soalan-lazim", zh: "faq" },
+  pricing: { en: "pricing", ms: "harga", zh: "pricing" },
+
+  // ── Services ──────────────────────────────────────────────────────────────
+  services: { en: "services", ms: "servis", zh: "services" },
+  installation: { en: "services/installation", ms: "servis/pemasangan", zh: "services/installation" },
+  servicing: { en: "services/servicing", ms: "servis/servis-biasa", zh: "services/servicing" },
+  chemicalWash: { en: "services/chemical-wash", ms: "servis/cuci-kimia", zh: "services/chemical-wash" },
+  chemicalOverhaul: { en: "services/chemical-overhaul", ms: "servis/overhaul-kimia", zh: "services/chemical-overhaul" },
+  repair: { en: "services/repair", ms: "servis/pembaikan", zh: "services/repair" },
+  gasTopUp: { en: "services/gas-top-up", ms: "servis/tambah-gas", zh: "services/gas-top-up" },
+  maintenance: { en: "services/maintenance", ms: "servis/penyelenggaraan", zh: "services/maintenance" },
+  residential: { en: "services/residential", ms: "servis/kediaman", zh: "services/residential" },
+  commercial: { en: "services/commercial", ms: "servis/komersial", zh: "services/commercial" },
+
+  // ── Problems ──────────────────────────────────────────────────────────────
+  problems: { en: "problems", ms: "masalah", zh: "problems" },
+  notCooling: { en: "problems/not-cooling", ms: "masalah/tidak-sejuk", zh: "problems/not-cooling" },
+  waterLeaking: { en: "problems/water-leaking", ms: "masalah/bocor-air", zh: "problems/water-leaking" },
+  notTurningOn: { en: "problems/not-turning-on", ms: "masalah/tidak-hidup", zh: "problems/not-turning-on" },
+  noisy: { en: "problems/noisy", ms: "masalah/bising", zh: "problems/noisy" },
+  badSmell: { en: "problems/bad-smell", ms: "masalah/bau", zh: "problems/bad-smell" },
+  freezing: { en: "problems/freezing", ms: "masalah/berais", zh: "problems/freezing" },
+  weakAirflow: { en: "problems/weak-airflow", ms: "masalah/angin-lemah", zh: "problems/weak-airflow" },
+  compressor: { en: "problems/compressor", ms: "masalah/kompressor", zh: "problems/compressor" },
+  pcb: { en: "problems/pcb", ms: "masalah/pcb", zh: "problems/pcb" },
+  remote: { en: "problems/remote", ms: "masalah/alat-kawalan", zh: "problems/remote" },
+  switchingOff: { en: "problems/switching-off", ms: "masalah/terpadam", zh: "problems/switching-off" },
+  tripping: { en: "problems/tripping", ms: "masalah/trip-elektrik", zh: "problems/tripping" },
+
+  // ── Areas ─────────────────────────────────────────────────────────────────
+  serviceAreas: { en: "service-areas", ms: "kawasan", zh: "service-areas" },
+
+  // ── Blog ──────────────────────────────────────────────────────────────────
+  blog: { en: "blog", ms: "blog", zh: "blog" },
+
+  // ── Legal ─────────────────────────────────────────────────────────────────
+  privacy: { en: "privacy", ms: "dasar-privasi", zh: "privacy" },
+  terms: { en: "terms", ms: "terma", zh: "terms" },
+  cookies: { en: "cookies", ms: "kuki", zh: "cookies" },
+} as const;
+
+export type RouteKey = keyof typeof routes;
+
+/** Build the localised href for a route key. */
+export function href(locale: Locale, key: RouteKey): string {
+  const slug = routes[key][locale];
+  if (!slug) return locale === "en" ? "/" : `/${locale}`;
+  return locale === "en" ? `/${slug}` : `/${locale}/${slug}`;
+}
+
+/** Service route keys in display order. */
+export const serviceRouteKeys = [
+  "installation",
+  "servicing",
+  "chemicalWash",
+  "chemicalOverhaul",
+  "repair",
+  "gasTopUp",
+  "maintenance",
+  "residential",
+  "commercial",
+] as const satisfies readonly RouteKey[];
+
+/** Problem route keys in display order. */
+export const problemRouteKeys = [
+  "notCooling",
+  "waterLeaking",
+  "notTurningOn",
+  "noisy",
+  "badSmell",
+  "freezing",
+  "weakAirflow",
+  "compressor",
+  "pcb",
+  "remote",
+  "switchingOff",
+  "tripping",
+] as const satisfies readonly RouteKey[];
+
+/**
+ * Given a pathname, find the equivalent path in another locale.
+ * Used by the language switcher so it lands on the same page, not the home page.
+ */
+export function switchLocalePath(pathname: string, target: Locale): string {
+  const segments = pathname.split("/").filter(Boolean);
+  const currentLocale = (segments[0] === "ms" || segments[0] === "zh" ? segments[0] : "en") as Locale;
+  if (currentLocale !== "en") segments.shift();
+  const rest = segments.join("/");
+
+  if (!rest) return href(target, "home");
+
+  // Find the route key whose slug in the *current* locale matches.
+  const match = (Object.keys(routes) as RouteKey[]).find(
+    (key) => routes[key][currentLocale] === rest,
+  );
+  if (match) return href(target, match);
+
+  // Blog posts and other dynamic segments share the same slug in every locale.
+  if (rest.startsWith("blog") || rest.includes("blog/")) {
+    return target === "en" ? `/${rest}` : `/${target}/${rest}`;
+  }
+
+  return target === "en" ? `/${rest}` : `/${target}/${rest}`;
+}

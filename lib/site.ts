@@ -9,9 +9,9 @@
  */
 
 export const siteConfig = {
-  name: "Al Fazal Air Care",
-  shortName: "Al Fazal",
-  tagline: "Klang Valley's air-cond care specialists",
+  name: "ALFAZAL AIR CARE",
+  shortName: "ALFAZAL",
+  tagline: "Klang Valley air-cond specialists",
   description:
     "Professional air-cond chemical wash, servicing, repair, installation and gas top-up for homes and businesses across the Klang Valley — Kuala Lumpur, Selangor, Cheras, Puchong, Shah Alam and more.",
   /**
@@ -93,7 +93,7 @@ export const siteUrl = siteConfig.url;
 export const telLink = `tel:${siteConfig.phone}`;
 
 export const DEFAULT_WHATSAPP_MESSAGE =
-  "Hi Al Fazal Air Care, I'd like a free quotation for air-cond service. My area is:";
+  "Hi ALFAZAL AIR CARE, I'd like a free quotation for air-cond service. My area is:";
 
 /** Build a wa.me deep link with an optional pre-filled message. */
 export function whatsappLink(message: string = DEFAULT_WHATSAPP_MESSAGE): string {
@@ -101,7 +101,7 @@ export function whatsappLink(message: string = DEFAULT_WHATSAPP_MESSAGE): string
 }
 
 export const quoteMessage =
-  "Hi Al Fazal Air Care, I'd like to book a free site inspection and quotation. Here are my details:";
+  "Hi ALFAZAL AIR CARE, I'd like to book a free site inspection and quotation. Here are my details:";
 
 /** Primary navigation shared by the header, footer and mobile menu. */
 export const navLinks = [

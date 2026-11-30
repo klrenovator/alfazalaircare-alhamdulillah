@@ -1,0 +1,140 @@
+import Link from "next/link";
+import { ArrowLeft, ArrowRight, CalendarDays, Clock } from "lucide-react";
+import { PageHeader } from "@/components/page-header";
+import { HomeCta } from "@/components/sections/home-cta";
+import { JsonLd } from "@/components/json-ld";
+import { posts } from "@/lib/content/blog";
+import { dictionaries } from "@/lib/i18n/dictionary";
+import type { Locale } from "@/lib/i18n/config";
+import { href } from "@/lib/i18n/routes";
+import type { BlogPost } from "@/lib/content/types";
+import {
+  getArticleSchema,
+  getBreadcrumbSchema,
+  graph,
+} from "@/lib/structured-data";
+
+export function BlogPostPage({ locale, post }: { locale: Locale; post: BlogPost }) {
+  const t = dictionaries[locale];
+  const path = `${href(locale, "blog")}/${post.slug}`;
+  const others = posts.filter((item) => item.slug !== post.slug).slice(0, 2);
+
+  const readingLabel =
+    locale === "en" ? "min read" : locale === "ms" ? "min baca" : "分钟阅读";
+  const backLabel =
+    locale === "en" ? "All guides" : locale === "ms" ? "Semua panduan" : "全部指南";
+  const moreLabel =
+    locale === "en" ? "More guides" : locale === "ms" ? "Panduan lain" : "更多指南";
+
+  return (
+    <>
+      <JsonLd
+        id="article-schema"
+        data={graph([
+          getArticleSchema({
+            locale,
+            headline: post.title[locale],
+            description: post.excerpt[locale],
+            path,
+            datePublished: post.date,
+          }),
+          getBreadcrumbSchema([
+            { name: t.nav.home, path: href(locale, "home") },
+            { name: t.nav.blog, path: href(locale, "blog") },
+            { name: post.title[locale], path },
+          ]),
+        ])}
+      />
+
+      <PageHeader
+        eyebrow={post.category[locale]}
+        title={post.title[locale]}
+        description={post.excerpt[locale]}
+        homeLabel={t.a11y.home}
+        breadcrumbLabel={t.a11y.breadcrumb}
+        breadcrumbs={[
+          { name: t.a11y.home, href: href(locale, "home") },
+          { name: t.nav.blog, href: href(locale, "blog") },
+          { name: post.title[locale] },
+        ]}
+      >
+        <div className="flex flex-wrap items-center gap-4 text-[12.5px] text-white/60">
+          <span className="inline-flex items-center gap-1.5">
+            <CalendarDays aria-hidden className="size-3.5" />
+            {new Date(post.date).toLocaleDateString(
+              locale === "en" ? "en-MY" : locale === "ms" ? "ms-MY" : "zh-CN",
+              { year: "numeric", month: "long", day: "numeric" },
+            )}
+          </span>
+          <span className="inline-flex items-center gap-1.5">
+            <Clock aria-hidden className="size-3.5" />
+            {post.readingMinutes} {readingLabel}
+          </span>
+        </div>
+      </PageHeader>
+
+      <section className="bg-white py-12 sm:py-14 lg:py-16">
+        <div className="container-page grid gap-10 lg:grid-cols-[1fr_18rem] lg:gap-14">
+          <article className="min-w-0 max-w-2xl">
+            {post.body[locale].map((section) => (
+              <section key={section.heading} className="mb-8 last:mb-0">
+                <h2 className="font-display text-[1.35rem] font-extrabold leading-snug tracking-tight text-ink-950">
+                  {section.heading}
+                </h2>
+                <div className="mt-3 space-y-3.5">
+                  {section.paragraphs.map((paragraph) => (
+                    <p key={paragraph.slice(0, 30)} className="text-[15px] leading-[1.78] text-ink-700">
+                      {paragraph}
+                    </p>
+                  ))}
+                </div>
+              </section>
+            ))}
+
+            <Link
+              href={href(locale, "blog")}
+              className="mt-10 inline-flex items-center gap-1.5 text-[13px] font-semibold text-brand-700 hover:underline"
+            >
+              <ArrowLeft aria-hidden className="size-3.5" />
+              {backLabel}
+            </Link>
+          </article>
+
+          <aside className="lg:sticky lg:top-24 lg:self-start">
+            <div className="rounded-2xl border border-border bg-muted/50 p-5">
+              <h2 className="text-[11px] font-bold uppercase tracking-[0.14em] text-ink-500">
+                {moreLabel}
+              </h2>
+              <ul className="mt-3 space-y-3">
+                {others.map((item) => (
+                  <li key={item.slug}>
+                    <Link
+                      href={`${href(locale, "blog")}/${item.slug}`}
+                      className="group block"
+                    >
+                      <span className="block text-[10.5px] font-bold uppercase tracking-[0.12em] text-brand-700">
+                        {item.category[locale]}
+                      </span>
+                      <span className="mt-0.5 block text-[13px] font-semibold leading-snug text-ink-800 transition group-hover:text-brand-700">
+                        {item.title[locale]}
+                      </span>
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+              <Link
+                href={href(locale, "contact")}
+                className="mt-4 inline-flex items-center gap-1 text-[12.5px] font-semibold text-brand-700 hover:underline"
+              >
+                {t.actions.getQuote}
+                <ArrowRight aria-hidden className="size-3" />
+              </Link>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <HomeCta locale={locale} />
+    </>
+  );
+}

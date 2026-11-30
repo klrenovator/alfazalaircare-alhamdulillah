@@ -35,11 +35,14 @@ export function Logo({
   className,
   invert = false,
   href = "/",
+  tagline,
   ...props
 }: {
   className?: string;
   invert?: boolean;
   href?: string;
+  /** Localised tagline. Falls back to the English default. */
+  tagline?: string;
 } & Omit<React.ComponentProps<typeof Link>, "href" | "className">) {
   return (
     <Link
@@ -49,7 +52,7 @@ export function Logo({
         "group flex items-center gap-2.5 rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring",
         className,
       )}
-      aria-label={`${siteConfig.name} — home`}
+      aria-label={`${siteConfig.name} — ${tagline ?? "home"}`}
     >
       <LogoMark className="transition-transform duration-300 group-hover:rotate-[8deg]" />
       <span className="flex flex-col leading-none">
@@ -59,7 +62,7 @@ export function Logo({
             invert ? "text-white" : "text-ink-950",
           )}
         >
-          Al Fazal <span className={invert ? "text-brand-300" : "text-brand-700"}>Air Care</span>
+          ALFAZAL <span className={invert ? "text-brand-300" : "text-brand-700"}>AIR CARE</span>
         </span>
         <span
           className={cn(
@@ -67,7 +70,7 @@ export function Logo({
             invert ? "text-white/55" : "text-ink-400",
           )}
         >
-          Air-cond specialists
+          {tagline ?? "Air-cond specialists"}
         </span>
       </span>
     </Link>

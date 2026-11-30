@@ -1,0 +1,109 @@
+import { NextResponse, type NextRequest } from "next/server";
+import { defaultLocale, locales } from "@/lib/i18n/config";
+import { routes, type RouteKey } from "@/lib/i18n/routes";
+import { posts } from "@/lib/content/blog";
+import { problems, services } from "@/lib/content";
+
+/**
+ * Locale routing.
+ *
+ * The whole site is statically generated under `/[locale]/…`. English is the
+ * default and must live at the root (`/`, `/services`, `/pricing`) so that we
+ * keep the existing URL equity and every English URL stays clean.
+ *
+ * This middleware does two things:
+ *  1. `/about`  → internal rewrite → `/en/about`   (URL stays `/about`)
+ *  2. `/en/about` → 308 redirect → `/about`        (one canonical form only)
+ *
+ * Everything else (assets, /api, /sitemap.xml, /robots.txt) passes through.
+ */
+
+/** Paths that must never be rewritten or redirected. */
+const PASSTHROUGH = [
+  "/api",
+  "/_next",
+  "/_vercel",
+  "/sitemap.xml",
+  "/robots.txt",
+  "/manifest.webmanifest",
+  "/icon.svg",
+  "/apple-icon.png",
+  "/favicon.ico",
+  "/og-image.png",
+  "/images",
+  "/fonts",
+];
+
+/** Every English URL that actually exists, so we do not rewrite junk. */
+function englishPaths(): Set<string> {
+  const set = new Set<string>();
+  const add = (value: string) => {
+    if (value) set.add(`/${value}`);
+  };
+
+  for (const key of Object.keys(routes) as RouteKey[]) {
+    add(routes[key].en);
+  }
+  for (const post of posts) {
+    add(`blog/${post.slug}`);
+  }
+  // Services and problems are already covered by the route dictionary, but
+  // keeping these loops makes the set resilient if data and routes drift.
+  for (const service of services) add(routes[service.route].en);
+  for (const problem of problems) add(routes[problem.route].en);
+
+  return set;
+}
+
+const EN_PATHS = englishPaths();
+
+export function middleware(request: NextRequest) {
+  const { pathname, search } = request.nextUrl;
+
+  if (PASSTHROUGH.some((prefix) => pathname === prefix || pathname.startsWith(`${prefix}/`))) {
+    return NextResponse.next();
+  }
+
+  // ── Locale prefixes ───────────────────────────────────────────────────────
+  const segments = pathname.split("/").filter(Boolean);
+  const first = segments[0];
+
+  if (first && (locales as readonly string[]).includes(first)) {
+    // `/en/...` is a duplicate of the root — redirect permanently.
+    if (first === defaultLocale) {
+      const rest = segments.slice(1).join("/");
+      const target = new URL(`/${rest}${search}`, request.url);
+      return NextResponse.redirect(target, 308);
+    }
+    return NextResponse.next();
+  }
+
+  // Non-English locales are served directly by `/[locale]` — nothing to do.
+  if (pathname === "/" || pathname === "") {
+    return NextResponse.rewrite(new URL(`/${defaultLocale}`, request.url));
+  }
+
+  // ── Root-level English URLs ───────────────────────────────────────────────
+  const normalised = pathname.replace(/\/+$/, "") || "/";
+  if (EN_PATHS.has(normalised)) {
+    return NextResponse.rewrite(new URL(`/${defaultLocale}${normalised}${search}`, request.url));
+  }
+
+  // Unknown path: let the app render the 404 (rewritten to English so the
+  // header/footer are present and the visitor can navigate away).
+  const response = NextResponse.rewrite(
+    new URL(`/${defaultLocale}${normalised}${search}`, request.url),
+  );
+  response.headers.set("x-alfazal-not-found", "1");
+  return response;
+}
+
+export const config = {
+  matcher: [
+    /*
+     * Match everything except Next internals and files with an extension.
+     * The explicit PASSTHROUGH list above still guards the important ones.
+     */
+    "/((?!_next/static|_next/image|favicon.ico).*)",
+  ],
+};

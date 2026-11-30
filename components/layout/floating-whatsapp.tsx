@@ -4,7 +4,8 @@ import * as React from "react";
 import { MessageCircle, X } from "lucide-react";
 import { WhatsAppIcon } from "@/components/icons/whatsapp";
 import { whatsappLink } from "@/lib/site";
-import { waMessages } from "@/lib/whatsapp-messages";
+import { dictionaries } from "@/lib/i18n/dictionary";
+import type { Locale } from "@/lib/i18n/config";
 import { cn } from "@/lib/utils";
 
 /**
@@ -12,7 +13,8 @@ import { cn } from "@/lib/utils";
  * Appears after the visitor scrolls, hides itself on the contact page via
  * `hideOn` (handled in the layout) and stays out of the way on small screens.
  */
-export function FloatingWhatsApp() {
+export function FloatingWhatsApp({ locale }: { locale: Locale }) {
+  const t = dictionaries[locale];
   const [visible, setVisible] = React.useState(false);
   const [nudgeOpen, setNudgeOpen] = React.useState(false);
   const [dismissed, setDismissed] = React.useState(false);
@@ -50,25 +52,25 @@ export function FloatingWhatsApp() {
             type="button"
             onClick={dismiss}
             className="absolute right-2 top-2 rounded-md p-1 text-ink-400 transition hover:bg-muted hover:text-ink-700"
-            aria-label="Dismiss chat invitation"
+            aria-label={t.whatsapp.dismiss}
           >
             <X aria-hidden className="size-3.5" />
           </button>
           <p className="font-display text-sm font-bold text-ink-900">
-            Need a quick quote?
+            {t.whatsapp.callNudgeTitle}
           </p>
           <p className="mt-1 text-xs leading-relaxed text-ink-500">
-            Send us a photo of your unit and your area — we usually reply within 15 minutes.
+            {t.whatsapp.callNudgeBody}
           </p>
         </div>
       ) : null}
 
       <a
-        href={whatsappLink(waMessages.floating)}
+        href={whatsappLink(t.whatsapp.floating)}
         target="_blank"
         rel="noopener noreferrer"
         onClick={dismiss}
-        aria-label="Chat with Al Fazal Air Care on WhatsApp"
+        aria-label={t.whatsapp.chatAria}
         className="group relative inline-flex size-14 items-center justify-center rounded-full bg-[#1faa53] text-white shadow-[0_12px_30px_-8px_rgba(18,140,67,0.7)] ring-1 ring-black/5 transition-transform duration-200 hover:scale-105 active:scale-95"
       >
         <span

@@ -5,6 +5,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Menu, Phone, X, Clock, Star } from "lucide-react";
 import { Logo } from "@/components/brand/logo";
+import { LanguageSwitcher } from "@/components/layout/language-switcher";
 import { WhatsAppIcon } from "@/components/icons/whatsapp";
 import { Button } from "@/components/ui/button";
 import {
@@ -14,14 +15,17 @@ import {
   SheetTitle,
   SheetDescription,
 } from "@/components/ui/sheet";
-import { navLinks, siteConfig, telLink, whatsappLink } from "@/lib/site";
-import { waMessages } from "@/lib/whatsapp-messages";
+import { siteConfig, telLink, whatsappLink } from "@/lib/site";
+import { dictionaries } from "@/lib/i18n/dictionary";
+import type { Locale } from "@/lib/i18n/config";
+import { href, type RouteKey } from "@/lib/i18n/routes";
 import { cn } from "@/lib/utils";
 
-export function SiteHeader() {
+export function SiteHeader({ locale }: { locale: Locale }) {
   const pathname = usePathname();
   const [open, setOpen] = React.useState(false);
   const [scrolled, setScrolled] = React.useState(false);
+  const t = dictionaries[locale];
 
   React.useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 12);
@@ -30,8 +34,19 @@ export function SiteHeader() {
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
 
-  const isActive = (href: string) =>
-    pathname === href || pathname.startsWith(`${href}/`);
+  const nav: { key: RouteKey; label: string }[] = [
+    { key: "services", label: t.nav.services },
+    { key: "problems", label: t.nav.problems },
+    { key: "pricing", label: t.nav.pricing },
+    { key: "serviceAreas", label: t.nav.areas },
+    { key: "faq", label: t.nav.faq },
+    { key: "contact", label: t.nav.contact },
+  ];
+
+  const isActive = (routeKey: RouteKey) => {
+    const target = href(locale, routeKey);
+    return pathname === target || pathname.startsWith(`${target}/`);
+  };
 
   return (
     <>
@@ -41,16 +56,16 @@ export function SiteHeader() {
           <div className="flex items-center gap-6">
             <span className="inline-flex items-center gap-1.5">
               <Clock aria-hidden className="size-3.5 text-brand-300" />
-              Mon–Sat 9am–7pm · Sun 10am–5pm
+              {t.header.hours}
             </span>
             <span className="inline-flex items-center gap-1.5">
               <Star aria-hidden className="size-3.5 text-amber-400" />
-              Serving all of the Klang Valley · Free site inspection
+              {t.header.promise}
             </span>
           </div>
           <div className="flex items-center gap-5">
             <a
-              href={whatsappLink(waMessages.floating)}
+              href={whatsappLink(t.whatsapp.floating)}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-1.5 text-white/80 transition hover:text-white"
@@ -63,7 +78,7 @@ export function SiteHeader() {
               className="inline-flex items-center gap-1.5 font-semibold text-white transition hover:text-brand-300"
             >
               <Phone aria-hidden className="size-3.5" />
-              Call now
+              {t.header.call}
             </a>
           </div>
         </div>
@@ -78,17 +93,17 @@ export function SiteHeader() {
         )}
       >
         <div className="container-page flex h-16 items-center justify-between gap-4 md:h-[4.5rem]">
-          <Logo />
+          <Logo href={href(locale, "home")} tagline={t.brand.tagline} />
 
-          <nav aria-label="Main navigation" className="hidden lg:block">
+          <nav aria-label={t.nav.mainLabel} className="hidden lg:block">
             <ul className="flex items-center gap-1">
-              {navLinks.map((link) => (
-                <li key={link.href}>
+              {nav.map((link) => (
+                <li key={link.key}>
                   <Link
-                    href={link.href}
+                    href={href(locale, link.key)}
                     className={cn(
                       "relative rounded-lg px-3.5 py-2 text-sm font-semibold transition-colors",
-                      isActive(link.href)
+                      isActive(link.key)
                         ? "text-brand-800"
                         : "text-ink-600 hover:text-ink-950",
                     )}
@@ -97,7 +112,7 @@ export function SiteHeader() {
                     <span
                       className={cn(
                         "absolute inset-x-3.5 -bottom-0.5 h-0.5 rounded-full bg-brand-600 transition-transform duration-200",
-                        isActive(link.href) ? "scale-x-100" : "scale-x-0",
+                        isActive(link.key) ? "scale-x-100" : "scale-x-0",
                       )}
                     />
                   </Link>
@@ -107,74 +122,76 @@ export function SiteHeader() {
           </nav>
 
           <div className="hidden items-center gap-2.5 lg:flex">
+            <LanguageSwitcher locale={locale} />
             <Button asChild variant="outline" size="default" className="px-4">
               <a href={telLink}>
                 <Phone aria-hidden />
                 <span className="hidden xl:inline">{siteConfig.phoneDisplay}</span>
-                <span className="xl:hidden">Call us</span>
+                <span className="xl:hidden">{t.header.callShort}</span>
               </a>
             </Button>
             <Button asChild variant="whatsapp" size="default">
-              <Link href="/contact#quote">
+              <Link href={href(locale, "contact")}>
                 <WhatsAppIcon className="size-4" />
-                Get free quotation
+                {t.header.quote}
               </Link>
             </Button>
           </div>
 
-          <button
-            type="button"
-            onClick={() => setOpen(true)}
-            className="inline-flex size-10 items-center justify-center rounded-xl border border-border bg-white text-ink-800 transition hover:bg-muted lg:hidden"
-            aria-label="Open menu"
-            aria-expanded={open}
-          >
-            <Menu aria-hidden className="size-5" />
-          </button>
+          <div className="flex items-center gap-2 lg:hidden">
+            <LanguageSwitcher locale={locale} />
+            <button
+              type="button"
+              onClick={() => setOpen(true)}
+              className="inline-flex size-10 items-center justify-center rounded-xl border border-border bg-white text-ink-800 transition hover:bg-muted"
+              aria-label={t.header.openMenu}
+              aria-expanded={open}
+            >
+              <Menu aria-hidden className="size-5" />
+            </button>
+          </div>
         </div>
       </header>
 
       <Sheet open={open} onOpenChange={setOpen}>
         <SheetContent className="flex flex-col">
           <div className="flex items-center justify-between border-b border-border px-5 py-4">
-            <Logo />
+            <Logo href={href(locale, "home")} tagline={t.brand.tagline} />
             <SheetClose
               className="inline-flex size-10 items-center justify-center rounded-xl border border-border text-ink-700 transition hover:bg-muted"
-              aria-label="Close menu"
+              aria-label={t.header.closeMenu}
             >
               <X aria-hidden className="size-5" />
             </SheetClose>
           </div>
-          <SheetTitle className="sr-only">Navigation menu</SheetTitle>
-          <SheetDescription className="sr-only">
-            Links to the main pages of the {siteConfig.name} website.
-          </SheetDescription>
+          <SheetTitle className="sr-only">{t.header.menuTitle}</SheetTitle>
+          <SheetDescription className="sr-only">{t.header.menuDescription}</SheetDescription>
 
-          <nav aria-label="Mobile navigation" className="flex-1 overflow-y-auto px-3 py-4">
+          <nav aria-label={t.nav.mobileLabel} className="flex-1 overflow-y-auto px-3 py-4">
             <ul className="flex flex-col">
               <li>
                 <SheetClose asChild>
                   <Link
-                    href="/"
+                    href={href(locale, "home")}
                     className={cn(
                       "flex items-center justify-between rounded-xl px-3 py-3.5 text-[15px] font-semibold transition",
-                      pathname === "/"
+                      pathname === href(locale, "home")
                         ? "bg-brand-50 text-brand-800"
                         : "text-ink-800 hover:bg-muted",
                     )}
                   >
-                    Home
+                    {t.nav.home}
                   </Link>
                 </SheetClose>
               </li>
-              {navLinks.map((link) => (
-                <li key={link.href}>
+              {nav.map((link) => (
+                <li key={link.key}>
                   <SheetClose asChild>
                     <Link
-                      href={link.href}
+                      href={href(locale, link.key)}
                       className={cn(
                         "flex items-center justify-between rounded-xl px-3 py-3.5 text-[15px] font-semibold transition",
-                        isActive(link.href)
+                        isActive(link.key)
                           ? "bg-brand-50 text-brand-800"
                           : "text-ink-800 hover:bg-muted",
                       )}
@@ -184,18 +201,38 @@ export function SiteHeader() {
                   </SheetClose>
                 </li>
               ))}
+              <li>
+                <SheetClose asChild>
+                  <Link
+                    href={href(locale, "blog")}
+                    className="flex items-center justify-between rounded-xl px-3 py-3.5 text-[15px] font-semibold text-ink-800 transition hover:bg-muted"
+                  >
+                    {t.nav.blog}
+                  </Link>
+                </SheetClose>
+              </li>
+              <li>
+                <SheetClose asChild>
+                  <Link
+                    href={href(locale, "about")}
+                    className="flex items-center justify-between rounded-xl px-3 py-3.5 text-[15px] font-semibold text-ink-800 transition hover:bg-muted"
+                  >
+                    {t.nav.about}
+                  </Link>
+                </SheetClose>
+              </li>
             </ul>
           </nav>
 
           <div className="space-y-2.5 border-t border-border p-5">
             <Button asChild variant="whatsapp" size="lg" className="w-full">
               <a
-                href={whatsappLink(waMessages.hero)}
+                href={whatsappLink(t.whatsapp.hero)}
                 target="_blank"
                 rel="noopener noreferrer"
               >
                 <WhatsAppIcon className="size-4" />
-                WhatsApp us
+                {t.header.whatsappUs}
               </a>
             </Button>
             <Button asChild variant="outline" size="lg" className="w-full">
@@ -204,9 +241,7 @@ export function SiteHeader() {
                 {siteConfig.phoneDisplay}
               </a>
             </Button>
-            <p className="pt-1 text-center text-xs text-ink-500">
-              Mon–Sat 9am–7pm · Sun 10am–5pm
-            </p>
+            <p className="pt-1 text-center text-xs text-ink-500">{t.header.hours}</p>
           </div>
         </SheetContent>
       </Sheet>
