@@ -106,22 +106,33 @@ export function HomeProcess({ locale }: { locale: Locale }) {
           description={c.description}
         />
 
-        <ol className="mt-10 grid gap-3.5 sm:grid-cols-2 lg:grid-cols-4">
+        {/*
+          Connected timeline rather than four floating cards: the line makes
+          the sequence read as a process, which is the whole promise of the
+          section ("you always know what happens next").
+        */}
+        <ol className="relative mt-12 grid gap-8 sm:grid-cols-2 lg:grid-cols-4 lg:gap-6">
+          {/* Horizontal rail on desktop, hidden on stacked layouts */}
+          <div
+            aria-hidden
+            className="pointer-events-none absolute left-[12.5%] right-[12.5%] top-7 hidden h-px bg-gradient-to-r from-brand-500/0 via-brand-400/35 to-brand-500/0 lg:block"
+          />
           {c.steps.map((step, index) => (
-            <li
-              key={step.title}
-              className="relative rounded-2xl border border-white/10 bg-white/[0.04] p-5 backdrop-blur-sm"
-            >
-              <span className="absolute right-4 top-4 font-display text-[2.5rem] font-extrabold leading-none text-white/[0.07]">
-                {index + 1}
-              </span>
-              <span className="inline-flex size-10 items-center justify-center rounded-xl bg-brand-600/20 text-brand-300 ring-1 ring-brand-500/25">
-                <step.icon aria-hidden className="size-5" />
-              </span>
-              <h3 className="mt-3.5 font-display text-[15px] font-bold text-white">
-                {step.title}
-              </h3>
-              <p className="mt-1.5 text-[13px] leading-relaxed text-white/60">{step.body}</p>
+            <li key={step.title} className="relative">
+              <div className="flex items-center gap-3 lg:flex-col lg:items-start">
+                <span className="relative inline-flex size-14 shrink-0 items-center justify-center rounded-2xl bg-gradient-to-br from-brand-500/25 to-teal-500/10 text-brand-200 ring-1 ring-inset ring-white/15 backdrop-blur-sm">
+                  <step.icon aria-hidden className="size-6" />
+                  <span className="absolute -right-1.5 -top-1.5 inline-flex size-5 items-center justify-center rounded-full bg-white font-display text-[10px] font-extrabold text-ink-950 shadow-sm">
+                    {index + 1}
+                  </span>
+                </span>
+                <h3 className="font-display text-[15px] font-bold text-white lg:mt-5">
+                  {step.title}
+                </h3>
+              </div>
+              <p className="mt-2 max-w-[26ch] text-[13px] leading-relaxed text-white/55 lg:mt-2.5">
+                {step.body}
+              </p>
             </li>
           ))}
         </ol>
