@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 import {
   ArrowRight,
   BadgeCheck,
@@ -13,6 +14,7 @@ import { dictionaries } from "@/lib/i18n/dictionary";
 import type { Locale } from "@/lib/i18n/config";
 import { href } from "@/lib/i18n/routes";
 import { siteConfig, telLink, whatsappLink } from "@/lib/site";
+import { heroImage } from "@/components/media/illustration";
 
 const copy = {
   en: {
@@ -146,8 +148,52 @@ export function HomeHero({ locale }: { locale: Locale }) {
           </ul>
         </div>
 
-        {/* Right-hand card cluster */}
+        {/* Right-hand column: hero image, then the quick-action card cluster */}
         <div className="relative">
+          {/*
+            Hero media. A still image is the LCP element — never the video.
+            `priority` is set so the still is preloaded; the optional looping
+            clip (public/images/hero/hero-loop.mp4) is decorative, muted and
+            disabled for reduced-motion users. If the file is absent the
+            <video> simply shows the poster and nothing breaks.
+          */}
+          <div className="relative mb-3 overflow-hidden rounded-3xl border border-white/12">
+            <div className="relative aspect-[16/10] w-full bg-ink-900">
+              <Image
+                src={heroImage.src}
+                alt={heroImage.alt[locale]}
+                fill
+                priority
+                sizes="(max-width: 1024px) 100vw, 520px"
+                className="object-cover"
+              />
+              <video
+                className="absolute inset-0 size-full object-cover motion-reduce:hidden"
+                poster={heroImage.src}
+                autoPlay
+                muted
+                loop
+                playsInline
+                preload="none"
+                aria-hidden
+                tabIndex={-1}
+              >
+                <source src="/images/hero/hero-loop.mp4" type="video/mp4" />
+              </video>
+              <div
+                aria-hidden
+                className="absolute inset-0 bg-gradient-to-t from-ink-950/70 via-transparent to-transparent"
+              />
+              <span className="absolute bottom-2.5 right-3 rounded-md bg-black/45 px-1.5 py-0.5 text-[10px] font-medium tracking-wide text-white/70 backdrop-blur-sm">
+                {locale === "en"
+                  ? "Illustrative image"
+                  : locale === "ms"
+                    ? "Imej ilustrasi"
+                    : "示意图"}
+              </span>
+            </div>
+          </div>
+
           <div className="rounded-3xl border border-white/12 bg-white/[0.04] p-5 backdrop-blur-sm sm:p-6">
             <div className="flex items-center justify-between">
               <p className="text-[11px] font-bold uppercase tracking-[0.16em] text-white/45">

@@ -50,21 +50,47 @@ export interface ProblemContent {
   faqs: Localized<Faq[]>;
 }
 
+/**
+ * What kind of place an area page describes. Drives grouping on the index page
+ * and the copy used on the detail page.
+ *
+ * `city` / `district` / `town` are administrative. `kampung` covers traditional
+ * villages and *taman*-level micro-locations. `commercial` covers business parks,
+ * industrial estates and shop-lot zones. `landmark` covers places customers name
+ * by destination (KLCC, Bukit Bintang).
+ */
+export type AreaKind = "city" | "district" | "town" | "kampung" | "commercial" | "landmark";
+
 export interface AreaContent {
-  route: RouteKey;
+  /** URL slug — identical across all three languages (proper noun). */
   slug: string;
+  kind: AreaKind;
+  /** Canonical display name in each language. */
   name: Localized;
-  /** State / territory for display. */
+  /** State or federal territory, e.g. "Kuala Lumpur" / "雪兰莪". */
   region: Localized;
+  /** Parent locality for grouping, e.g. "Petaling" for "Subang Jaya". */
+  parent?: Localized;
+  /** H1 — names the area and its dominant building type. */
   headline: Localized;
+  /** The one-sentence answer shown under the H1 and in the meta description. */
   summary: Localized;
+  /** 2–3 paragraphs that could not be swapped onto another area. */
   intro: Localized<string[]>;
-  /** Building stock and unit types typical of this area. */
+  /** Concrete property and unit types found in this area. */
   buildings: Localized<string[]>;
-  /** Faults we see most often there. */
-  localIssues: Localized<string[]>;
-  /** Nearby areas for internal linking. */
+  /** Faults genuinely more common here, and why. */
+  localIssues: Localized<{ title: string; body: string }[]>;
+  /** Parking, lift access, management-office rules, working-hour limits. */
+  access: Localized<string[]>;
+  /** Slugs of neighbouring areas for internal linking. */
   nearby: string[];
+  /** Optional: postal districts served, shown as a trust detail. */
+  postcodes?: string[];
+  /**
+   * False while the copy still needs owner confirmation of coverage.
+   * Unconfirmed areas are not generated and are not in the sitemap.
+   */
   confirmed: boolean;
 }
 

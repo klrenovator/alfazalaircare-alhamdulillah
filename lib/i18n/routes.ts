@@ -47,6 +47,11 @@ export const routes = {
   // ── Areas ─────────────────────────────────────────────────────────────────
   serviceAreas: { en: "service-areas", ms: "kawasan", zh: "service-areas" },
 
+  // ── Area detail pages ─────────────────────────────────────────────────────
+  // Area slugs are proper nouns and stay identical in every language, so the
+  // URL prefix is localised instead (`/service-areas/bangsar`,
+  // `/ms/kawasan/bangsar`, `/zh/service-areas/bangsar`). See docs/phase-3 §5.
+
   // ── Blog ──────────────────────────────────────────────────────────────────
   blog: { en: "blog", ms: "blog", zh: "blog" },
 
@@ -111,6 +116,17 @@ export function switchLocalePath(pathname: string, target: Locale): string {
     (key) => routes[key][currentLocale] === rest,
   );
   if (match) return href(target, match);
+
+  // Area detail pages: localise the prefix, keep the (proper-noun) slug.
+  for (const locale of ["en", "ms", "zh"] as const) {
+    const prefix = routes.serviceAreas[locale];
+    if (prefix && rest.startsWith(`${prefix}/`)) {
+      const areaSlug = rest.slice(prefix.length + 1);
+      return href(target, "serviceAreas") === "/"
+        ? `/${areaSlug}`
+        : `${href(target, "serviceAreas")}/${areaSlug}`;
+    }
+  }
 
   // Blog posts and other dynamic segments share the same slug in every locale.
   if (rest.startsWith("blog") || rest.includes("blog/")) {

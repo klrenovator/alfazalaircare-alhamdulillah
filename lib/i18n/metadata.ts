@@ -17,6 +17,23 @@ export function absoluteUrl(path: string): string {
 }
 
 /**
+ * hreflang map for a dynamic path whose slug is shared across languages
+ * (area pages). The slug is the same proper noun everywhere; only the parent
+ * route prefix is localised.
+ */
+export function slugLanguageAlternates(parent: RouteKey, slug: string): Record<string, string> {
+  const alternates: Record<string, string> = {};
+  for (const locale of locales) {
+    const prefix = routes[parent][locale];
+    const tail = prefix ? `${prefix}/${slug}` : slug;
+    alternates[localeMeta[locale].hreflang] = `${siteUrl}/${locale === "en" ? "" : `${locale}/`}${tail}`;
+  }
+  const enPrefix = routes[parent].en;
+  alternates["x-default"] = `${siteUrl}/${enPrefix ? `${enPrefix}/` : ""}${slug}`;
+  return alternates;
+}
+
+/**
  * hreflang map for a route key: every language variant plus x-default → English.
  */
 export function languageAlternates(key: RouteKey): Record<string, string> {
@@ -31,6 +48,14 @@ export function languageAlternates(key: RouteKey): Record<string, string> {
 interface LocalizedMetaOptions {
   locale: Locale;
   key: RouteKey;
+  /**
+   * Explicit path (no leading slash) for dynamic pages such as
+   * `<areas-prefix>/<slug>`. When set, it overrides the route-key path and the
+   * hreflang map is built from the shared slug.
+   */
+  pathOverride?: string;
+  /** Shared slug for hreflang when `pathOverride` is used. */
+  slugOverride?: string;
   title: string;
   description: string;
   /** Home page bypasses the title template. */
@@ -52,6 +77,8 @@ interface LocalizedMetaOptions {
 export function localizedMetadata({
   locale,
   key,
+  pathOverride,
+  slugOverride,
   title,
   description,
   absoluteTitle,
@@ -64,7 +91,9 @@ export function localizedMetadata({
   modifiedTime,
 }: LocalizedMetaOptions): Metadata {
   const meta = localeMeta[locale];
-  const canonical = localizedUrl(locale, key);
+  const canonical = pathOverride
+    ? `${siteUrl}/${locale === "en" ? "" : `${locale}/`}${pathOverride}`
+    : localizedUrl(locale, key);
   const ogImage = image.startsWith("http") ? image : `${siteUrl}${image}`;
   const isHome = key === "home";
   const fullTitle = isHome || absoluteTitle ? title : `${title} | ${siteConfig.name}`;
@@ -75,7 +104,10 @@ export function localizedMetadata({
     keywords,
     alternates: {
       canonical,
-      languages: languageAlternates(key),
+      languages:
+        pathOverride && slugOverride
+          ? slugLanguageAlternates(key, slugOverride)
+          : languageAlternates(key),
     },
     openGraph: {
       type,

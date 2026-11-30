@@ -3,6 +3,8 @@ import { ArrowRight, Clock, Info, MapPin } from "lucide-react";
 import { PageHeader } from "@/components/page-header";
 import { HomeCta } from "@/components/sections/home-cta";
 import { services } from "@/lib/content";
+import { groupedAreas } from "@/lib/content/areas";
+import type { AreaContent } from "@/lib/content/types";
 import { dictionaries } from "@/lib/i18n/dictionary";
 import type { Locale } from "@/lib/i18n/config";
 import { href } from "@/lib/i18n/routes";
@@ -52,47 +54,32 @@ const copy = {
   },
 };
 
-const groups: {
-  name: Record<Locale, string>;
-  blurb: Record<Locale, string>;
-  areas: { slug: string; name: Record<Locale, string> }[];
-}[] = [
-  {
-    name: { en: "Kuala Lumpur", ms: "Kuala Lumpur", zh: "吉隆坡" },
-    blurb: {
-      en: "High-rise condos, older terrace houses and shop-lot offices.",
-      ms: "Kondominium bertingkat, rumah teres lama dan pejabat kedai.",
-      zh: "高层公寓、老旧排屋与店屋办公室。",
-    },
-    areas: [
-      { slug: "mont-kiara", name: { en: "Mont Kiara", ms: "Mont Kiara", zh: "Mont Kiara" } },
-      { slug: "bangsar", name: { en: "Bangsar", ms: "Bangsar", zh: "Bangsar" } },
-      { slug: "cheras", name: { en: "Cheras", ms: "Cheras", zh: "Cheras" } },
-      { slug: "setapak", name: { en: "Setapak", ms: "Setapak", zh: "Setapak" } },
-      { slug: "wangsa-maju", name: { en: "Wangsa Maju", ms: "Wangsa Maju", zh: "Wangsa Maju" } },
-      { slug: "kepong", name: { en: "Kepong", ms: "Kepong", zh: "Kepong" } },
-      { slug: "ampang", name: { en: "Ampang", ms: "Ampang", zh: "Ampang" } },
-      { slug: "kuala-lumpur-city", name: { en: "KL City Centre", ms: "Pusat Bandar KL", zh: "吉隆坡市中心" } },
-    ],
+const kindLabel: Record<Locale, Record<AreaContent["kind"], string>> = {
+  en: {
+    city: "City",
+    district: "District",
+    town: "Town",
+    kampung: "Kampung",
+    commercial: "Commercial area",
+    landmark: "Landmark area",
   },
-  {
-    name: { en: "Selangor", ms: "Selangor", zh: "雪兰莪" },
-    blurb: {
-      en: "Suburban housing estates, commercial parks and landed properties.",
-      ms: "Taman perumahan pinggir bandar, taman komersial dan hartanah bertanah.",
-      zh: "郊区住宅花园、商业园区与有地房产。",
-    },
-    areas: [
-      { slug: "petaling-jaya", name: { en: "Petaling Jaya", ms: "Petaling Jaya", zh: "Petaling Jaya" } },
-      { slug: "shah-alam", name: { en: "Shah Alam", ms: "Shah Alam", zh: "Shah Alam" } },
-      { slug: "subang-jaya", name: { en: "Subang Jaya", ms: "Subang Jaya", zh: "Subang Jaya" } },
-      { slug: "puchong", name: { en: "Puchong", ms: "Puchong", zh: "Puchong" } },
-      { slug: "klang", name: { en: "Klang", ms: "Klang", zh: "Klang" } },
-      { slug: "batu-caves", name: { en: "Batu Caves", ms: "Batu Caves", zh: "Batu Caves" } },
-      { slug: "selayang", name: { en: "Selayang", ms: "Selayang", zh: "Selayang" } },
-    ],
+  ms: {
+    city: "Bandar",
+    district: "Daerah",
+    town: "Bandar kecil",
+    kampung: "Kampung",
+    commercial: "Kawasan komersial",
+    landmark: "Kawasan mercu tanda",
   },
-];
+  zh: {
+    city: "城市",
+    district: "行政区",
+    town: "城镇",
+    kampung: "甘榜",
+    commercial: "商业区",
+    landmark: "地标区",
+  },
+};
 
 export function ServiceAreasPage({ locale }: { locale: Locale }) {
   const t = dictionaries[locale];
@@ -115,21 +102,35 @@ export function ServiceAreasPage({ locale }: { locale: Locale }) {
       <section className="bg-white py-14 sm:py-16 lg:py-20">
         <div className="container-page">
           <div className="grid gap-3.5 sm:grid-cols-2">
-            {groups.map((group) => (
-              <div key={group.name.en} className="rounded-2xl border border-border bg-white p-5">
+            {groupedAreas().map((group) => (
+              <div key={group.region} className="rounded-2xl border border-border bg-white p-5">
                 <h2 className="inline-flex items-center gap-2 font-display text-[16px] font-bold text-ink-950">
                   <MapPin aria-hidden className="size-4 text-brand-700" />
-                  {group.name[locale]}
+                  {group.regionLabel[locale]}
                 </h2>
                 <p className="mt-1.5 text-[12.5px] leading-relaxed text-ink-500">
-                  {group.blurb[locale]}
+                  {c.detail}
                 </p>
-                <ul className="mt-3.5 grid grid-cols-2 gap-x-2 gap-y-1.5">
+                <ul className="mt-3.5 flex flex-col gap-1">
                   {group.areas.map((area) => (
                     <li key={area.slug}>
-                      <span className="rounded-md bg-muted px-2 py-1 text-[12px] font-medium text-ink-600">
-                        {area.name[locale]}
-                      </span>
+                      <Link
+                        href={`${href(locale, "serviceAreas")}/${area.slug}`}
+                        className="group flex items-center justify-between gap-2 rounded-lg px-2 py-1.5 transition hover:bg-brand-50"
+                      >
+                        <span className="flex flex-col">
+                          <span className="text-[12.5px] font-semibold text-ink-800 group-hover:text-brand-700">
+                            {area.name[locale]}
+                          </span>
+                          <span className="text-[11px] text-ink-400">
+                            {kindLabel[locale][area.kind]}
+                          </span>
+                        </span>
+                        <ArrowRight
+                          aria-hidden
+                          className="size-3 shrink-0 text-ink-300 transition group-hover:translate-x-0.5 group-hover:text-brand-600"
+                        />
+                      </Link>
                     </li>
                   ))}
                 </ul>

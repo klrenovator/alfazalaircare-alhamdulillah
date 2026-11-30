@@ -1,0 +1,948 @@
+import type { AreaContent } from "@/lib/content/types";
+
+/**
+ * Batch 2 — Selangor core.
+ *
+ * Selangor has its own local government layer (MBSJ, MBPJ, MBSA, MPK, MPS)
+ * that shapes what a contractor may do and when. Those rules are stated per
+ * area because they genuinely differ — this is one of the strongest arguments
+ * for a page per locality rather than one generic coverage page.
+ */
+
+export const petalingJaya: AreaContent = {
+  slug: "petaling-jaya",
+  kind: "city",
+  name: { en: "Petaling Jaya", ms: "Petaling Jaya", zh: "八打灵再也" },
+  region: { en: "Selangor", ms: "Selangor", zh: "雪兰莪" },
+  parent: { en: "Petaling", "ms": "Petaling", zh: "八打灵" },
+  headline: {
+    en: "Air-Cond Service in Petaling Jaya",
+    ms: "Servis Aircond di Petaling Jaya",
+    zh: "八打灵再也空调服务",
+  },
+  summary: {
+    en: "From the original PJ State terraces to SS2 shop-lots and Damansara condominiums — the widest spread of building types in the Klang Valley, on one route.",
+    ms: "Daripada rumah teres PJ State asal hingga kedai SS2 dan kondominium Damansara — julat jenis bangunan terluas di Lembah Klang, dalam satu laluan.",
+    zh: "从 PJ State 原始排屋到 SS2 店屋与 Damansara 公寓 —— 巴生谷建筑类型跨度最大的区域，同一条路线服务。",
+  },
+  intro: {
+    en: [
+      "Petaling Jaya was Malaysia's first planned satellite town, and the age spread is the story: 1960s houses in PJ Old Town and Section 5, 1980s terraces in SS2 and SS3, 1990s bungalows in Damansara Heights, and towers built this decade along the LDP. A single technician's day can cover four eras of construction before lunch.",
+      "The older sections have the problems of age — original wiring, single-pane louvre windows that leak heat, and outdoor units mounted on brackets that were installed before stainless hardware was standard. The newer towers have the problems of scale — central chilled water with fan-coil terminals, and a management office that must approve every access.",
+      "The commercial stock is its own job. SS2's shop-lots house cafés, clinics and offices in the same row, each with different running hours and different expectations of when a technician may work. We quote them differently because they are different.",
+    ],
+    ms: [
+      "Petaling Jaya ialah bandar satelit terancang pertama Malaysia, dan julat usianya ialah ceritanya: rumah 1960-an di PJ Old Town dan Seksyen 5, rumah teres 1980-an di SS2 dan SS3, bungalow 1990-an di Damansara Heights, dan menara yang dibina dekad ini di sepanjang LDP. Sehari seorang juruteknik boleh meliputi empat era pembinaan sebelum tengah hari.",
+      "Bahagian lama mempunyai masalah usia — pendawaian asal, tingkap louvre kaca tunggal yang membocorkan haba, dan unit luaran pada braket yang dipasang sebelum perkakasan keluli tahan karat menjadi standard. Menara baharu mempunyai masalah skala — air sejuk berpusat dengan terminal fan-coil, dan pejabat pengurusan yang mesti meluluskan setiap akses.",
+      "Stok komersial ialah kerja tersendiri. Kedai SS2 menempatkan kafe, klinik dan pejabat dalam barisan yang sama, masing-masing dengan waktu operasi berbeza dan jangkaan berbeza bila juruteknik boleh bekerja. Kami menyebut harga mereka secara berbeza kerana mereka memang berbeza.",
+    ],
+    zh: [
+      "八打灵再也是马来西亚第一座规划卫星市，而它的「年龄跨度」就是重点：PJ Old Town 与第 5 区的 1960 年代房屋、SS2 与 SS3 的 1980 年代排屋、Damansara Heights 的 1990 年代洋房，以及这十年沿 LDP 落成的大楼。一位技师一个上午就能跑完四个年代的建筑。",
+      "老区的问题来自年龄 —— 原始电线、会漏热的单层玻璃百叶窗，以及不锈钢配件还不是标配年代装上的支架。新大楼的问题来自规模 —— 中央冷冻水配风机盘管终端，还有每个进出都要批准的管理处。",
+      "商业物业是另一回事。SS2 店屋同一排里是咖啡馆、诊所与办公室，营业时间不同，对「技师什么时候能施工」的期待也不同。我们报价方式不同，因为它们本来就不一样。",
+    ],
+  },
+  buildings: {
+    en: [
+      "1960s single-storey terraces in PJ Old Town and Section 5",
+      "1980s double-storey terraces in SS2, SS3 and Section 17",
+      "Damansara Heights bungalows with multi-split and ducted systems",
+      "Shop-lots along SS2 and Section 14 with café and clinic tenancies",
+      "New high-rise condominiums along the LDP corridor",
+    ],
+    ms: [
+      "Rumah teres satu tingkat 1960-an di PJ Old Town dan Seksyen 5",
+      "Rumah teres dua tingkat 1980-an di SS2, SS3 dan Seksyen 17",
+      "Bungalow Damansara Heights dengan sistem multi-split dan berdukting",
+      "Kedai sepanjang SS2 dan Seksyen 14 dengan penyewaan kafe dan klinik",
+      "Kondominium bertingkat tinggi baharu di koridor LDP",
+    ],
+    zh: [
+      "PJ Old Town 与第 5 区的 1960 年代单层排屋",
+      "SS2、SS3 与第 17 区的 1980 年代双层排屋",
+      "Damansara Heights 洋房，使用多联机与风管系统",
+      "SS2 与第 14 区沿线店屋，作咖啡馆与诊所出租",
+      "LDP 走廊沿线的全新高层公寓",
+    ],
+  },
+  localIssues: {
+    en: [
+      {
+        title: "Bracket corrosion in older sections",
+        body: "Outdoor brackets fitted in the 1990s were often galvanised, not stainless. In PJ's humidity they rust through from the inside, and the unit is unsupported before anyone notices.",
+      },
+      {
+        title: "Louvre windows and cooling loss",
+        body: "PJ Old Town houses still have original louvre windows. No air-cond can keep a room cold through open louvres, and the unit is blamed for a building problem.",
+      },
+      {
+        title: "MBSJ/MBPJ work-hour rules",
+        body: "Noise restrictions differ between the two councils and between residential and commercial premises. We confirm the allowed window before dispatching.",
+      },
+      {
+        title: "Fan-coil terminals in central systems",
+        body: "In the newer towers a single failing fan coil can be mistaken for a building-wide cooling problem. We test the terminal before raising it with the management.",
+      },
+    ],
+    ms: [
+      {
+        title: "Karat braket di bahagian lama",
+        body: "Braket luaran yang dipasang pada 1990-an sering tergalvani, bukan keluli tahan karat. Dalam kelembapan PJ ia berkarat dari dalam, dan unit tidak bersokong sebelum sesiapa perasan.",
+      },
+      {
+        title: "Tingkap louvre dan kehilangan penyejukan",
+        body: "Rumah PJ Old Town masih mempunyai tingkap louvre asal. Tiada aircond boleh menyejukkan bilik melalui louvre terbuka, dan unit dipersalahkan atas masalah bangunan.",
+      },
+      {
+        title: "Peraturan waktu kerja MBSJ/MBPJ",
+        body: "Sekatan bunyi berbeza antara kedua-dua majlis dan antara premis kediaman dan komersial. Kami mengesahkan tetingkap yang dibenarkan sebelum menghantar.",
+      },
+      {
+        title: "Terminal fan-coil dalam sistem berpusat",
+        body: "Di menara baharu, satu fan coil yang gagal boleh disalah anggap sebagai masalah penyejukan seluruh bangunan. Kami menguji terminal sebelum membangkitkannya dengan pengurusan.",
+      },
+    ],
+    zh: [
+      {
+        title: "老区支架锈蚀",
+        body: "1990 年代装的室外支架常是镀锌而不是不锈钢。在 PJ 的湿度里，它们从内部锈穿，往往还没人发现，机组就已经没有支撑。",
+      },
+      {
+        title: "百叶窗与冷量流失",
+        body: "PJ Old Town 的房子还在用原始百叶窗。百叶开着，再强的空调也降不下温 —— 结果是机组替建筑的问题背锅。",
+      },
+      {
+        title: "MBSJ／MBPJ 的施工时段规定",
+        body: "两个市议会的噪音限制不同，住宅与商业场所的规定也不同。我们派工前先确认允许的时段。",
+      },
+      {
+        title: "中央系统的风机盘管终端",
+        body: "新大楼里，一个坏掉的风机盘管可能被误认成整栋楼不冷。我们先测终端，才向管理处反映。",
+      },
+    ],
+  },
+  access: {
+    en: [
+      "Landed houses: driveway parking; no council permit for routine residential work.",
+      "Condominiums: contractor registration and lift booking through the management office.",
+      "Commercial shop-lots: after-hours access needs the landlord's key holder present.",
+    ],
+    ms: [
+      "Rumah bertanah: parkir laluan kereta; tiada permit majlis untuk kerja kediaman rutin.",
+      "Kondominium: pendaftaran kontraktor dan tempahan lif melalui pejabat pengurusan.",
+      "Kedai komersial: akses selepas waktu memerlukan pemegang kunci tuan rumah hadir.",
+    ],
+    zh: [
+      "有地住宅：车道停车；例行住宅工程不需市议会许可。",
+      "公寓：须经管理处登记承包商并预约电梯。",
+      "商业店屋：打烊后施工需房东的钥匙持有人在场。",
+    ],
+  },
+  nearby: ["subang-jaya", "shah-alam", "bangsar", "puchong", "kuala-lumpur-city"],
+  postcodes: ["46000", "47300", "47400", "47800", "47810"],
+  confirmed: true,
+};
+
+export const shahAlam: AreaContent = {
+  slug: "shah-alam",
+  kind: "city",
+  name: { en: "Shah Alam", ms: "Shah Alam", zh: "莎阿南" },
+  region: { en: "Selangor", ms: "Selangor", zh: "雪兰莪" },
+  parent: { en: "Petaling", ms: "Petaling", zh: "八打灵" },
+  headline: {
+    en: "Air-Cond Service in Shah Alam",
+    ms: "Servis Aircond di Shah Alam",
+    zh: "莎阿南空调服务",
+  },
+  summary: {
+    en: "Section-by-section coverage from Seksyen 7 student housing to Bukit Jelutong bungalows and the industrial estates along Bukit Kemuning.",
+    ms: "Liputan seksyen demi seksyen daripada perumahan pelajar Seksyen 7 hingga bungalow Bukit Jelutong dan estet perindustrian sepanjang Bukit Kemuning.",
+    zh: "按区逐个覆盖 —— 从第 7 区的学生住宅，到 Bukit Jelutong 洋房与 Bukit Kemuning 沿线工业区。",
+  },
+  intro: {
+    en: [
+      "Shah Alam is organised by section number, and the sections are genuinely different places. Seksyen 7 and Seksyen 2 are near the universities and full of student rentals; Seksyen 13 and Seksyen 9 are established family terraces; Bukit Jelutong and Setia Alam are newer, larger houses with multi-split systems; and the western industrial estates have factory offices and worker accommodation with their own maintenance rhythm.",
+      "The industrial side is where most services underestimate the work. A factory office block may have thirty cassette units, all installed at the same time, all reaching end of life together. That is a planned replacement, not thirty separate repairs — and it needs someone who will write a schedule rather than sell a call-out.",
+      "For households, the local issue is the afternoon storm. Shah Alam gets intense convective rain, and a drainage line that is marginal in the dry season overflows in the wet one. We check the drain slope and the trap, not just whether water is flowing today.",
+    ],
+    ms: [
+      "Shah Alam disusun mengikut nombor seksyen, dan seksyen-seksyen itu memang tempat berbeza. Seksyen 7 dan Seksyen 2 berhampiran universiti dan penuh dengan sewaan pelajar; Seksyen 13 dan Seksyen 9 ialah rumah teres keluarga yang mapan; Bukit Jelutong dan Setia Alam ialah rumah baharu lebih besar dengan sistem multi-split; dan estet perindustrian barat mempunyai pejabat kilang serta penginapan pekerja dengan rentak penyelenggaraan tersendiri.",
+      "Bahagian perindustrian ialah tempat kebanyakan perkhidmatan memandang rendah jumlah kerja. Blok pejabat kilang mungkin mempunyai tiga puluh unit cassette, semuanya dipasang pada masa sama, semuanya mencapai penghujung usia bersama. Itu penggantian terancang, bukan tiga puluh pembaikan berasingan — dan ia memerlukan seseorang yang akan menulis jadual, bukan menjual panggilan.",
+      "Bagi isi rumah, isu tempatan ialah ribut petang. Shah Alam menerima hujan perolakan yang lebat, dan talian saliran yang marginal pada musim kering melimpah pada musim hujan. Kami memeriksa cerun saliran dan perangkap, bukan sekadar sama ada air mengalir hari ini.",
+    ],
+    zh: [
+      "莎阿南是按区号组织的，而各区确实是不同的地方。第 7 区与第 2 区靠近大学，满是学生租屋；第 13 区与第 9 区是成熟的家庭排屋；Bukit Jelutong 与 Setia Alam 是较新、较大的多联机住宅；西侧工业区则有工厂办公室与员工宿舍，保养节奏自成一格。",
+      "工业这一侧，是多数服务业低估工作量之处。一栋工厂办公楼的三十台卡式机，同时安装、同时走到寿命尽头。那是一次性计划更换，不是三十次单独维修 —— 需要的是一个会写排程的人，不是卖单次上门的人。",
+      "对住户来说，本地问题是午后雷阵雨。莎阿南的强对流雨很大，旱季勉强能用的排水管，雨季就溢出。我们检查排水坡度与存水弯，不只是看今天水通不通。",
+    ],
+  },
+  buildings: {
+    en: [
+      "Student flats and rentals in Seksyen 2 and Seksyen 7",
+      "Family terraces in Seksyen 9, 13 and 16",
+      "Bukit Jelutong and Setia Alam bungalows with multi-split systems",
+      "Factory office blocks in the Bukit Kemuning industrial area",
+      "Shop-lots in Seksyen 13 with F&B and office tenancies",
+    ],
+    ms: [
+      "Flat dan sewaan pelajar di Seksyen 2 dan Seksyen 7",
+      "Rumah teres keluarga di Seksyen 9, 13 dan 16",
+      "Bungalow Bukit Jelutong dan Setia Alam dengan sistem multi-split",
+      "Blok pejabat kilang di kawasan perindustrian Bukit Kemuning",
+      "Kedai di Seksyen 13 dengan penyewaan F&B dan pejabat",
+    ],
+    zh: [
+      "第 2 区与第 7 区的学生组屋与租屋",
+      "第 9、13、16 区的家庭排屋",
+      "Bukit Jelutong 与 Setia Alam 的多联机洋房",
+      "Bukit Kemuning 工业区的工厂办公楼",
+      "第 13 区店屋，作餐饮与办公室出租",
+    ],
+  },
+  localIssues: {
+    en: [
+      {
+        title: "Storm-season drain overflow",
+        body: "Drain lines that work in the dry season overflow in Shah Alam's afternoon storms. We check the slope and the trap, and re-route where the original run was marginal.",
+      },
+      {
+        title: "Aged cassette fleets in factory offices",
+        body: "Thirty units installed in one batch fail in one decade. A written replacement schedule spread over two years costs less than emergency repairs.",
+      },
+      {
+        title: "Student rentals between semesters",
+        body: "Seksyen 7 landlords need units serviced in the two-week gap between tenancies. We can assess a whole block in one visit.",
+      },
+      {
+        title: "Long runs in Setia Alam bungalows",
+        body: "Three-storey houses with a condenser per level often exceed the pipe length in the installation manual, which reduces capacity quietly.",
+      },
+    ],
+    ms: [
+      {
+        title: "Limpahan saliran musim ribut",
+        body: "Talian saliran yang berfungsi pada musim kering melimpah dalam ribut petang Shah Alam. Kami memeriksa cerun dan perangkap, serta laluan semula jika laluan asal marginal.",
+      },
+      {
+        title: "Armada cassette berusia di pejabat kilang",
+        body: "Tiga puluh unit dipasang dalam satu kelompok gagal dalam satu dekad. Jadual penggantian bertulis yang dipecahkan dua tahun lebih murah daripada pembaikan kecemasan.",
+      },
+      {
+        title: "Sewaan pelajar antara semester",
+        body: "Tuan rumah Seksyen 7 memerlukan unit diservis dalam jurang dua minggu antara penyewaan. Kami boleh menilai seluruh blok dalam satu lawatan.",
+      },
+      {
+        title: "Laluan panjang di bungalow Setia Alam",
+        body: "Rumah tiga tingkat dengan satu kondenser setiap tingkat kerap melebihi panjang paip dalam manual pemasangan, yang mengurangkan kapasiti secara senyap.",
+      },
+    ],
+    zh: [
+      {
+        title: "雨季排水溢出",
+        body: "旱季能用的排水管，在莎阿南的午后雷雨里就溢出。我们检查坡度与存水弯，原本就勉强的地方直接改道。",
+      },
+      {
+        title: "工厂办公楼的老旧卡式机群",
+        body: "同一批装的三十台机，同一个十年里一起坏。把它摊成两年的书面更换排程，比一次次紧急维修便宜。",
+      },
+      {
+        title: "学期之间的学生租屋",
+        body: "第 7 区房东要在两份租约之间两周的空档把机组处理好。我们可以一次上门评估整栋楼。",
+      },
+      {
+        title: "Setia Alam 洋房的长管路",
+        body: "三层楼、每层一台冷凝器，管长常超过安装手册的上限，冷量就这样悄悄地少掉。",
+      },
+    ],
+  },
+  access: {
+    en: [
+      "Residential sections: driveway parking, no MBSA permit for routine work.",
+      "Industrial estates: gate pass and safety induction may be required; allow one working day.",
+      "Shop-lots: confirm rear service-lane access for equipment.",
+    ],
+    ms: [
+      "Seksyen kediaman: parkir laluan kereta, tiada permit MBSA untuk kerja rutin.",
+      "Estet perindustrian: pas pintu dan induksi keselamatan mungkin diperlukan; sediakan satu hari bekerja.",
+      "Kedai: sahkan akses lorong servis belakang untuk peralatan.",
+    ],
+    zh: [
+      "住宅区：车道停车，例行工程不需 MBSA 许可。",
+      "工业区：可能需要通行证与安全培训，请预留一个工作日。",
+      "店屋：请确认后巷服务通道可运送设备。",
+    ],
+  },
+  nearby: ["klang", "petaling-jaya", "subang-jaya", "puchong", "batu-caves"],
+  postcodes: ["40000", "40150", "40200", "40400", "40460"],
+  confirmed: true,
+};
+
+export const subangJaya: AreaContent = {
+  slug: "subang-jaya",
+  kind: "city",
+  name: { en: "Subang Jaya", ms: "Subang Jaya", zh: "梳邦再也" },
+  region: { en: "Selangor", ms: "Selangor", zh: "雪兰莪" },
+  parent: { en: "Petaling", ms: "Petaling", zh: "八打灵" },
+  headline: {
+    en: "Air-Cond Service in Subang Jaya",
+    ms: "Servis Aircond di Subang Jaya",
+    zh: "梳邦再也空调服务",
+  },
+  summary: {
+    en: "SS15 to USJ — a student, family and university-hospital catchment where same-day service and clear pricing matter more than marketing claims.",
+    ms: "SS15 hingga USJ — kawasan pelajar, keluarga dan hospital universiti di mana servis hari sama dan harga jelas lebih penting daripada dakwaan pemasaran.",
+    zh: "从 SS15 到 USJ —— 学生、家庭与大学医院的客群，当日服务与清楚定价比营销说法更重要。",
+  },
+  intro: {
+    en: [
+      "Subang Jaya runs from the SS15 commercial grid, through USJ's phased residential sections, out to Putra Heights and the Taipan business area. It is one of the most self-contained towns in the Klang Valley: people who live here largely work, study and shop here, which makes a service business's response time unusually important.",
+      "The building stock is mostly 1990s and 2000s terraces and townhouses, with a large apartment population around USJ 1 to USJ 11. The units are usually original or one generation old, which means the faults are predictable: capacitor failures after eight to ten years, fan motor bearings drying out, and drain trays that have never been cleaned because nobody told the owner to.",
+      "SS15 is a separate problem set. The commercial grid has cafés stacked above and beside each other, and a grease-loaded coil in a café above a shop causes complaints two doors away. We treat F&B tenancies here on a six-month cycle, not twelve.",
+    ],
+    ms: [
+      "Subang Jaya bermula dari grid komersial SS15, melalui seksyen kediaman USJ yang berfasa, hingga Putra Heights dan kawasan perniagaan Taipan. Ia salah satu bandar paling berdikari di Lembah Klang: penduduk di sini sebahagian besarnya bekerja, belajar dan membeli-belah di sini, menjadikan masa tindak balas perniagaan perkhidmatan luar biasa penting.",
+      "Stok bangunan kebanyakannya rumah teres dan townhouse 1990-an dan 2000-an, dengan populasi apartmen besar di sekitar USJ 1 hingga USJ 11. Unit biasanya asal atau satu generasi, bermakna kerosakan boleh dijangka: kapasitor gagal selepas lapan hingga sepuluh tahun, bearing motor kipas kering, dan dulang saliran yang tidak pernah dicuci kerana tiada siapa memberitahu pemilik.",
+      "SS15 ialah set masalah berasingan. Grid komersial mempunyai kafe bertindan atas dan sisi, dan gegelung berminyak di kafe di atas kedai menyebabkan aduan dua pintu jauhnya. Kami melayan penyewaan F&B di sini pada kitaran enam bulan, bukan dua belas.",
+    ],
+    zh: [
+      "梳邦再也从 SS15 商业网格，穿过 USJ 分期的住宅区，一路到 Putra Heights 与 Taipan 商业区。它是巴生谷最自给自足的城镇之一：住在这里的人多半也在这里工作、读书、消费，这让服务业者的反应速度格外重要。",
+      "建筑库存多为 1990 与 2000 年代排屋与联排住宅，USJ 1 到 USJ 11 一带公寓人口庞大。机组多半是原装或换过一次，所以故障可以预测：八到十年后电容失效、风扇马达轴承干涸，以及从来没人告诉屋主要清的接水盘。",
+      "SS15 是另一组问题。商业网格里咖啡馆层层叠叠上下相邻，楼上咖啡馆的油垢盘管，会让隔壁两间的店家都来投诉。这里的餐饮租户我们按六个月周期处理，不是十二个月。",
+    ],
+  },
+  buildings: {
+    en: [
+      "SS15 shop-lots with cafés, clinics and tuition centres",
+      "USJ 1–11 terraces and townhouses with two to three units",
+      "USJ high-rise apartments with central corridors and rear ledges",
+      "Putra Heights linked houses with multi-split systems",
+      "Taipan business suites with ducted office systems",
+    ],
+    ms: [
+      "Kedai SS15 dengan kafe, klinik dan pusat tusyen",
+      "Rumah teres dan townhouse USJ 1–11 dengan dua hingga tiga unit",
+      "Apartmen bertingkat USJ dengan koridor pusat dan birai belakang",
+      "Rumah berangkai Putra Heights dengan sistem multi-split",
+      "Suite perniagaan Taipan dengan sistem pejabat berdukting",
+    ],
+    zh: [
+      "SS15 店屋，作咖啡馆、诊所与补习中心",
+      "USJ 1–11 排屋与联排住宅，装两到三台机组",
+      "USJ 高层公寓，设有中央走廊与后窗台",
+      "Putra Heights 相连房屋，使用多联机系统",
+      "Taipan 商业套房，配风管办公系统",
+    ],
+  },
+  localIssues: {
+    en: [
+      {
+        title: "Capacitor failures at eight to ten years",
+        body: "The most common single fault in Subang Jaya's terraces. The unit hums, the compressor will not start, and it looks like a dead compressor. It is usually a RM-level part, and we test it first.",
+      },
+      {
+        title: "Grease transfer between SS15 tenancies",
+        body: "A café's condenser on a rear service lane discharges into a neighbour's intake area. Cleaning both units on the same visit solves a dispute that neither tenant can fix alone.",
+      },
+      {
+        title: "Rear ledges in USJ apartments",
+        body: "Outdoor units on rear ledges with no ladder access from the corridor. We plan harness access and will not work without an anchor.",
+      },
+      {
+        title: "Never-cleaned drain trays",
+        body: "In these blocks the tray is often behind a sealed ceiling. Sludge builds for years and the first sign is a stain on the ceiling below.",
+      },
+    ],
+    ms: [
+      {
+        title: "Kapasitor gagal pada lapan hingga sepuluh tahun",
+        body: "Kerosakan tunggal paling biasa di rumah teres Subang Jaya. Unit berdengung, kompressor tidak bermula, dan kelihatan seperti kompressor mati. Biasanya ia alat berharga ringgit, dan kami mengujinya dahulu.",
+      },
+      {
+        title: "Pemindahan gris antara penyewaan SS15",
+        body: "Kondenser kafe di lorong servis belakang melepaskan ke kawasan pengambilan jiran. Mencuci kedua-dua unit pada lawatan sama menyelesaikan pertikaian yang tiada penyewa boleh selesaikan sendiri.",
+      },
+      {
+        title: "Birai belakang di apartmen USJ",
+        body: "Unit luaran di birai belakang tanpa akses tangga dari koridor. Kami merancang akses tali keselamatan dan tidak akan bekerja tanpa sauh.",
+      },
+      {
+        title: "Dulang saliran tidak pernah dicuci",
+        body: "Dalam blok ini dulang sering di sebalik siling tertutup. Enap cemar terkumpul bertahun-tahun dan tanda pertama ialah kesan pada siling di bawah.",
+      },
+    ],
+    zh: [
+      {
+        title: "八到十年电容失效",
+        body: "梳邦再也排屋最常见的单一故障。机组嗡嗡响、压缩机不启动，看起来像压缩机死了。其实通常只是个几十块钱的零件，我们先测它。",
+      },
+      {
+        title: "SS15 租户之间的油垢转移",
+        body: "咖啡馆装在后巷的冷凝器，把热与油排向邻居的进风区。同一次上门把两边都洗了，就解决了两家租户谁都没法单独解决的纠纷。",
+      },
+      {
+        title: "USJ 公寓的后窗台",
+        body: "室外机放在走廊够不到的后窗台。我们规划安全带进出，没有固定点就不施工。",
+      },
+      {
+        title: "从没清过的接水盘",
+        body: "这些楼栋的接水盘常藏在封死的天花板后。淤泥攒上好几年，第一个征兆是楼下天花板的水痕。",
+      },
+    ],
+  },
+  access: {
+    en: [
+      "Terraces: driveway parking; routine work needs no council permit.",
+      "Apartments: confirm lift access and corridor width before dispatch.",
+      "SS15 commercial: rear service lanes are narrow; tool trolleys must be carried.",
+    ],
+    ms: [
+      "Rumah teres: parkir laluan kereta; kerja rutin tiada permit majlis.",
+      "Apartmen: sahkan akses lif dan lebar koridor sebelum dihantar.",
+      "Komersial SS15: lorong servis belakang sempit; troli alat mesti diangkat.",
+    ],
+    zh: [
+      "排屋：车道停车；例行工程不需市议会许可。",
+      "公寓：派工前确认电梯进出与走廊宽度。",
+      "SS15 商业区：后巷狭窄，工具车必须人力搬运。",
+    ],
+  },
+  nearby: ["petaling-jaya", "puchong", "shah-alam", "bangsar", "klang"],
+  postcodes: ["47500", "47600", "47610", "47630", "47650"],
+  confirmed: true,
+};
+
+export const puchong: AreaContent = {
+  slug: "puchong",
+  kind: "town",
+  name: { en: "Puchong", ms: "Puchong", zh: "蒲种" },
+  region: { en: "Selangor", ms: "Selangor", zh: "雪兰莪" },
+  parent: { en: "Petaling", ms: "Petaling", zh: "八打灵" },
+  headline: {
+    en: "Air-Cond Service in Puchong",
+    ms: "Servis Aircond di Puchong",
+    zh: "蒲种空调服务",
+  },
+  summary: {
+    en: "Bandar Puteri, Kinrara and Bukit Puchong — a fast-growing corridor where most units are under ten years old and still under installer warranty.",
+    ms: "Bandar Puteri, Kinrara dan Bukit Puchong — koridor berkembang pesat di mana kebanyakan unit berusia bawah sepuluh tahun dan masih di bawah waranti pemasang.",
+    zh: "Bandar Puteri、Kinrara 与 Bukit Puchong —— 快速发展的走廊，多数机组不到十年，仍在安装商保修期内。",
+  },
+  intro: {
+    en: [
+      "Puchong grew outward from the old trunk road, and the newer the housing, the more standardised the air-cond installation. Bandar Puteri and Bukit Puchong houses typically have two to four units fitted at handover, often by the developer's appointed contractor, with a warranty that many owners never register or never claim.",
+      "That warranty matters. A unit under three years old with a failing compressor may be covered by the installer or the manufacturer, and charging for a replacement that should be free helps nobody. We ask for the installation date and check the warranty position before quoting a major part.",
+      "The local weather pattern also shows up here. Puchong sits in a basin that traps afternoon heat, and units here work harder than coastal Selangor. That shortens the interval between services — twelve months is optimistic for a west-facing bedroom unit in Bandar Puteri.",
+    ],
+    ms: [
+      "Puchong berkembang ke luar dari jalan utama lama, dan semakin baharu perumahan, semakin standard pemasangan aircond. Rumah Bandar Puteri dan Bukit Puchong biasanya mempunyai dua hingga empat unit dipasang semasa serahan, sering oleh kontraktor lantikan pemaju, dengan waranti yang ramai pemilik tidak pernah daftar atau tuntut.",
+      "Waranti itu penting. Unit berusia bawah tiga tahun dengan kompressor rosak mungkin dilindungi oleh pemasang atau pengeluar, dan mengenakan bayaran untuk penggantian yang sepatutnya percuma tidak membantu sesiapa. Kami meminta tarikh pemasangan dan memeriksa kedudukan waranti sebelum menyebut harga alat ganti utama.",
+      "Corak cuaca tempatan juga kelihatan di sini. Puchong terletak dalam lembangan yang memerangkap haba petang, dan unit di sini bekerja lebih keras daripada Selangor pesisir. Itu memendekkan selang antara servis — dua belas bulan terlalu optimistik untuk unit bilik tidur menghadap barat di Bandar Puteri.",
+    ],
+    zh: [
+      "蒲种是从旧主干道往外长出来的，房子越新，空调安装就越标准化。Bandar Puteri 与 Bukit Puchong 的房子通常在交楼时装好两到四台，多是发展商指定的承包商做的，而那份保修，很多屋主从没登记、也从没申请过。",
+      "那份保修很重要。三年内压缩机坏了，可能还在安装商或厂家的保修范围内；为一件本该免费的更换收费，对谁都没好处。我们在报大件价格前，会先问安装日期、查清保修状态。",
+      "本地气候也反映在这里。蒲种坐落在一个会困住午后热气的盆地里，机组比沿海的雪兰莪更操劳。这让保养间隔缩短 —— 对 Bandar Puteri 朝西的卧室机组来说，十二个月太乐观了。",
+    ],
+  },
+  buildings: {
+    en: [
+      "Bandar Puteri terraces with handover-installed splits",
+      "Kinrara and Bukit Puchong linked houses, mostly under ten years old",
+      "High-rise apartments along the LRT Putra corridor",
+      "Shop-lots in Bandar Puteri with F&B and office use",
+      "Newer serviced residences with concealed fan coils",
+    ],
+    ms: [
+      "Rumah teres Bandar Puteri dengan split dipasang semasa serahan",
+      "Rumah berangkai Kinrara dan Bukit Puchong, kebanyakannya bawah sepuluh tahun",
+      "Apartmen bertingkat sepanjang koridor LRT Putra",
+      "Kedai di Bandar Puteri untuk F&B dan pejabat",
+      "Kediaman berkhidmat baharu dengan fan coil tersembunyi",
+    ],
+    zh: [
+      "Bandar Puteri 排屋，交楼时已装好分体机",
+      "Kinrara 与 Bukit Puchong 相连房屋，多数不到十年",
+      "LRT Putra 走廊沿线的公寓",
+      "Bandar Puteri 店屋，作餐饮与办公用途",
+      "配隐藏式风机盘管的新服务式住宅",
+    ],
+  },
+  localIssues: {
+    en: [
+      {
+        title: "Warranty never registered",
+        body: "Handover installs often include a manufacturer warranty the owner never activates. Before quoting a compressor, we check whether the unit is still covered.",
+      },
+      {
+        title: "Basin heat load",
+        body: "Puchong traps afternoon heat, so west-facing units run longer and load faster. We recommend a shorter service interval than the generic twelve months.",
+      },
+      {
+        title: "Developer pipe routes that were never tested",
+        body: "Fast construction schedules sometimes skip a proper pressure test. A slow leak can run for two years before the cooling drops noticeably.",
+      },
+      {
+        title: "LRT-corridor apartments with rear ledges",
+        body: "Several blocks place the condenser on a ledge accessible only from a window. We confirm anchor points before booking the slot.",
+      },
+    ],
+    ms: [
+      {
+        title: "Waranti tidak pernah didaftarkan",
+        body: "Pemasangan serahan sering termasuk waranti pengeluar yang tidak diaktifkan pemilik. Sebelum menyebut harga kompressor, kami memeriksa sama ada unit masih dilindungi.",
+      },
+      {
+        title: "Beban haba lembangan",
+        body: "Puchong memerangkap haba petang, jadi unit menghadap barat beroperasi lebih lama dan lebih cepat dimuatkan. Kami mengesyorkan selang servis lebih pendek daripada dua belas bulan generik.",
+      },
+      {
+        title: "Laluan paip pemaju yang tidak pernah diuji",
+        body: "Jadual pembinaan pantas kadangkala melangkau ujian tekanan yang betul. Kebocoran perlahan boleh berjalan dua tahun sebelum penyejukan menurun dengan jelas.",
+      },
+      {
+        title: "Apartmen koridor LRT dengan birai belakang",
+        body: "Beberapa blok meletakkan kondenser di birai yang hanya boleh dicapai dari tingkap. Kami mengesahkan titik sauh sebelum menempah slot.",
+      },
+    ],
+    zh: [
+      {
+        title: "从未登记的保修",
+        body: "交楼安装常附带厂家保修，但屋主从没激活过。报压缩机价格之前，我们先查这台机还在不在保修内。",
+      },
+      {
+        title: "盆地热负荷",
+        body: "蒲种会困住午后热气，朝西的机组运转更久、积垢更快。我们建议的保养间隔比通用的十二个月更短。",
+      },
+      {
+        title: "发展商从没测过的管路",
+        body: "赶工的施工排程有时会跳过应有的压力测试。慢漏可以跑两年，才让人明显感觉到冷度下降。",
+      },
+      {
+        title: "LRT 走廊公寓的后窗台",
+        body: "几栋楼把冷凝器放在只能从窗户够到的窗台上。预约前我们先确认固定点。",
+      },
+    ],
+  },
+  access: {
+    en: [
+      "Terraces: driveway parking; no MPSJ permit for routine residential work.",
+      "Apartments: management-office registration and lift booking.",
+      "Shop-lots: confirm whether the rear lane allows a tool trolley.",
+    ],
+    ms: [
+      "Rumah teres: parkir laluan kereta; tiada permit MPSJ untuk kerja kediaman rutin.",
+      "Apartmen: pendaftaran pejabat pengurusan dan tempahan lif.",
+      "Kedai: sahkan sama ada lorong belakang membenarkan troli alat.",
+    ],
+    zh: [
+      "排屋：车道停车；例行住宅工程不需 MPSJ 许可。",
+      "公寓：须在管理处登记并预约电梯。",
+      "店屋：请确认后巷能否推工具车。",
+    ],
+  },
+  nearby: ["subang-jaya", "petaling-jaya", "seri-kembangan", "cheras", "shah-alam"],
+  postcodes: ["47100", "47110", "47120", "47130", "58200"],
+  confirmed: true,
+};
+
+export const klang: AreaContent = {
+  slug: "klang",
+  kind: "city",
+  name: { en: "Klang", ms: "Klang", zh: "巴生" },
+  region: { en: "Selangor", ms: "Selangor", zh: "雪兰莪" },
+  parent: { en: "Klang", ms: "Klang", zh: "巴生" },
+  headline: {
+    en: "Air-Cond Service in Klang",
+    ms: "Servis Aircond di Klang",
+    zh: "巴生空调服务",
+  },
+  summary: {
+    en: "Port-city air carries salt — Klang units corrode faster than anywhere else in the valley, and coastal servicing has to account for it.",
+    ms: "Udara kota pelabuhan membawa garam — unit di Klang berkarat lebih cepat daripada mana-mana tempat lain di lembah, dan servis pesisir mesti mengambil kira perkara itu.",
+    zh: "港口城市的空气带盐 —— 巴生的机组比谷内任何地方都锈得快，沿海保养必须把这一点算进去。",
+  },
+  intro: {
+    en: [
+      "Klang is a working port city, and the sea air changes the maintenance calendar. Salt-laden humidity attacks aluminium fins, copper pipe insulation and steel brackets at a rate that inland areas do not see. An outdoor unit in Port Klang or Pandamaran that is left uncleaned for two years can have fins that crumble when you touch them.",
+      "The housing reflects the city's history — old shop-houses in the town centre, substantial 1970s and 1980s terraces in Bukit Tinggi and Berkeley, newer gated communities in Setia Alam, and a large industrial belt along the North Port road. Commercial premises here often run heavy-duty equipment in humid, salty air, which is the hardest combination for a condenser.",
+      "We treat Klang as a coastal zone, not a generic Selangor address. That means recommending a shorter condenser cleaning cycle, using corrosion-resistant fixings when we replace a bracket, and being honest when a corroded coil is beyond cleaning rather than selling a wash that will not hold.",
+    ],
+    ms: [
+      "Klang ialah kota pelabuhan yang beroperasi, dan udara laut mengubah kalendar penyelenggaraan. Kelembapan berisi garam menyerang sirip aluminium, penebat paip tembaga dan braket keluli pada kadar yang tidak dialami kawasan pedalaman. Unit luaran di Pelabuhan Klang atau Pandamaran yang dibiarkan tidak dicuci selama dua tahun boleh mempunyai sirip yang hancur apabila disentuh.",
+      "Perumahan mencerminkan sejarah bandar — rumah kedai lama di pusat bandar, rumah teres 1970-an dan 1980-an yang besar di Bukit Tinggi dan Berkeley, komuniti berpagar baharu di Setia Alam, dan tali pinggang perindustrian besar di sepanjang jalan Pelabuhan Utara. Premis komersial di sini sering menjalankan peralatan tugas berat dalam udara lembap dan masin, gabungan paling sukar untuk kondenser.",
+      "Kami menganggap Klang sebagai zon pesisir, bukan alamat Selangor generik. Itu bermakna mengesyorkan kitaran cucian kondenser lebih pendek, menggunakan pengikat tahan karat apabila mengganti braket, dan jujur apabila gegelung berkarat sudah tidak boleh dicuci daripada menjual cucian yang tidak akan bertahan.",
+    ],
+    zh: [
+      "巴生是仍在运转的港口城市，海风会改写保养日历。带盐的湿气侵蚀铝翅片、铜管保温层与钢支架的速度，是内陆地区不会遇到的。巴生港或 Pandamaran 的室外机两年不清，翅片一摸就可能碎掉。",
+      "这里的住宅反映城市的历史 —— 市中心的老店屋、Bukit Tinggi 与 Berkeley 大型的 1970、1980 年代排屋、Setia Alam 的新式围篱社区，以及北港路沿线一大片工业带。这里的商业场所常在潮湿带盐的空气里运转重型设备，那是对冷凝器最不利的组合。",
+      "我们把巴生当作沿海地区处理，不是当作一个普通的雪兰莪地址。这意味着建议更短的冷凝器清洗周期、更换支架时用抗腐蚀固定件，以及在盘管锈蚀到洗不回来时老实说，而不是卖一次洗了也没用的清洗。",
+    ],
+  },
+  buildings: {
+    en: [
+      "Pre-war and 1960s shop-houses in the old town centre",
+      "1970s and 1980s terraces in Bukit Tinggi and Berkeley Gardens",
+      "Setia Alam gated-and-guarded houses with multi-split systems",
+      "Industrial offices and worker accommodation along the North Port road",
+      "Seafood restaurants and warehouse offices with heavy-duty units",
+    ],
+    ms: [
+      "Rumah kedai sebelum perang dan 1960-an di pusat bandar lama",
+      "Rumah teres 1970-an dan 1980-an di Bukit Tinggi dan Berkeley Gardens",
+      "Rumah berpagar dan berpengawal Setia Alam dengan sistem multi-split",
+      "Pejabat perindustrian dan penginapan pekerja sepanjang jalan Pelabuhan Utara",
+      "Restoran makanan laut dan pejabat gudang dengan unit tugas berat",
+    ],
+    zh: [
+      "旧市中心战前与 1960 年代店屋",
+      "Bukit Tinggi 与 Berkeley Gardens 的 1970、1980 年代排屋",
+      "Setia Alam 有围篱与保安的住宅，使用多联机系统",
+      "北港路沿线的工业办公室与员工宿舍",
+      "海鲜餐厅与仓库办公室，使用重型机组",
+    ],
+  },
+  localIssues: {
+    en: [
+      {
+        title: "Salt corrosion on aluminium fins",
+        body: "Coastal air eats fins from the edge inward. Once the fin stock is thinning, cleaning restores airflow but not heat transfer — replacement is the honest answer.",
+      },
+      {
+        title: "Corroded brackets and mountings",
+        body: "A galvanised bracket in Klang can lose most of its section in a decade. We replace with stainless fixings and check the wall behind the bracket.",
+      },
+      {
+        title: "Insulation degrading on exposed pipe",
+        body: "UV and salt destroy pipe insulation faster here, and degraded insulation causes condensate dripping along the run, not just at the indoor unit.",
+      },
+      {
+        title: "Heavy-duty units in humid commercial kitchens",
+        body: "Seafood and restaurant premises combine grease, humidity and salt. These condensers need cleaning on a four-to-six-month cycle.",
+      },
+    ],
+    ms: [
+      {
+        title: "Karat garam pada sirip aluminium",
+        body: "Udara pesisir memakan sirip dari tepi ke dalam. Setelah stok sirip menipis, cucian memulihkan aliran udara tetapi bukan pemindahan haba — penggantian ialah jawapan jujur.",
+      },
+      {
+        title: "Braket dan tapak berkarat",
+        body: "Braket tergalvani di Klang boleh kehilangan sebahagian besar keratannya dalam satu dekad. Kami mengganti dengan pengikat tahan karat dan memeriksa dinding di belakang braket.",
+      },
+      {
+        title: "Penebat merosot pada paip terdedah",
+        body: "UV dan garam memusnahkan penebat paip lebih cepat di sini, dan penebat yang merosot menyebabkan kondensat menitis sepanjang laluan, bukan hanya di unit dalaman.",
+      },
+      {
+        title: "Unit tugas berat di dapur komersial lembap",
+        body: "Premis makanan laut dan restoran menggabungkan gris, kelembapan dan garam. Kondenser ini perlu dicuci pada kitaran empat hingga enam bulan.",
+      },
+    ],
+    zh: [
+      {
+        title: "铝翅片的盐蚀",
+        body: "海风从边缘往内吃翅片。翅片一旦变薄，清洗能恢复风量，却恢复不了换热 —— 该换的时候，老实说要换。",
+      },
+      {
+        title: "支架与固定件锈蚀",
+        body: "镀锌支架在巴生十年内可能锈掉大半截面。我们改用不锈钢固定件，同时检查支架后面的墙面。",
+      },
+      {
+        title: "外露管路保温层劣化",
+        body: "紫外线和盐分让这里的管路保温更快失效，劣化的保温会让冷凝水沿管滴落，不只是滴在室内机。",
+      },
+      {
+        title: "潮湿商业厨房的重型机组",
+        body: "海鲜与餐饮场所把油垢、湿度与盐分合在一起。这类冷凝器需要四到六个月的清洗周期。",
+      },
+    ],
+  },
+  access: {
+    en: [
+      "Old town shop-houses: narrow rear lanes; confirm whether a ladder can be set up safely.",
+      "Industrial areas: gate pass and PPE requirements; allow one working day.",
+      "Setia Alam: guardhouse registration for contractor access.",
+    ],
+    ms: [
+      "Rumah kedai bandar lama: lorong belakang sempit; sahkan sama ada tangga boleh didirikan dengan selamat.",
+      "Kawasan perindustrian: pas pintu dan keperluan PPE; sediakan satu hari bekerja.",
+      "Setia Alam: pendaftaran pondok pengawal untuk akses kontraktor.",
+    ],
+    zh: [
+      "旧城店屋：后巷狭窄，请确认梯子能否安全架设。",
+      "工业区：需通行证与个人防护装备，请预留一个工作日。",
+      "Setia Alam：承包商进出须在保安亭登记。",
+    ],
+  },
+  nearby: ["shah-alam", "batu-caves", "selayang", "petaling-jaya", "subang-jaya"],
+  postcodes: ["41000", "41100", "41200", "41300", "41400", "42000"],
+  confirmed: true,
+};
+
+export const batuCaves: AreaContent = {
+  slug: "batu-caves",
+  kind: "town",
+  name: { en: "Batu Caves", ms: "Batu Caves", zh: "黑风洞" },
+  region: { en: "Selangor", ms: "Selangor", zh: "雪兰莪" },
+  parent: { en: "Gombak", ms: "Gombak", zh: "鹅唛" },
+  headline: {
+    en: "Air-Cond Service in Batu Caves",
+    ms: "Servis Aircond di Batu Caves",
+    zh: "黑风洞空调服务",
+  },
+  summary: {
+    en: "Limestone hills, dense flats and workshop lots — humid ground air and older electrical installations shape most of the work here.",
+    ms: "Bukit batu kapur, flat padat dan lot bengkel — udara tanah lembap dan pemasangan elektrik lama membentuk sebahagian besar kerja di sini.",
+    zh: "石灰岩山丘、密集组屋与工坊地块 —— 潮湿的地气与较旧的电气装置，决定了这里大部分的工程形态。",
+  },
+  intro: {
+    en: [
+      "Batu Caves sits at the foot of a limestone massif, and the ground holds moisture in a way that flat urban Selangor does not. Ground-floor units in the older flats here corrode faster, and the mould that forms on a coil has a different character — persistent, and back within months if the drainage and ventilation are not corrected, not just cleaned.",
+      "The housing is a mix of 1980s low-cost flats around Taman Batu Caves and Taman Selayang, terraces along the old Gombak road, and a large number of industrial and workshop lots. Many of the flats were built with minimal electrical provision, and today's households run air-cond, water heaters and freezers on circuits that were never designed for it.",
+      "The practical consequence is that we spend more time on electrical verification here than in most areas. Before installing a new unit in an older flat we check the circuit capacity, the earthing, and whether the isolator is the correct rating. A compressor that fails repeatedly is often a symptom of a supply problem, not a compressor problem.",
+    ],
+    ms: [
+      "Batu Caves terletak di kaki jisim batu kapur, dan tanahnya menahan kelembapan dengan cara yang tidak dialami tanah rata bandar Selangor. Unit tingkat bawah di flat lama di sini berkarat lebih cepat, dan kulat yang terbentuk pada gegelung mempunyai ciri berbeza — degil, dan kembali dalam beberapa bulan jika saliran dan pengudaraan tidak dibetulkan, bukan sekadar dicuci.",
+      "Perumahannya bercampur antara flat kos rendah 1980-an di sekitar Taman Batu Caves dan Taman Selayang, rumah teres sepanjang jalan Gombak lama, dan sejumlah besar lot perindustrian dan bengkel. Banyak flat dibina dengan bekalan elektrik minimum, dan isi rumah hari ini menjalankan aircond, pemanas air dan peti sejuk pada litar yang tidak pernah direka untuknya.",
+      "Kesan praktikalnya ialah kami menghabiskan lebih banyak masa pada pengesahan elektrik di sini berbanding kebanyakan kawasan. Sebelum memasang unit baharu di flat lama, kami memeriksa kapasiti litar, pembumian, dan sama ada pengasing adalah kadar yang betul. Kompressor yang gagal berulang sering simptom masalah bekalan, bukan masalah kompressor.",
+    ],
+    zh: [
+      "黑风洞坐落在石灰岩山体脚下，地气含水的方式和平坦的城市雪兰莪不同。这里老组屋的底层单位锈得更快，盘管上的霉也有不同的性格 —— 顽固，而且如果不去修正排水与通风，只是清洗的话，几个月内就会回来。",
+      "住宅混杂：Taman Batu Caves 与 Taman Selayang 一带的 1980 年代廉价组屋、旧鹅唛路沿线的排屋，以及大量工业与工坊地块。许多组屋当初的电力配置极少，而今天的家庭在那些从没为此设计的回路上，同时跑空调、热水器与冷冻柜。",
+      "实际后果是：我们在这里花在电气确认上的时间比多数地区多。在老组屋装新机之前，我们检查回路容量、接地，以及隔离开关的额定值对不对。反复烧掉的压缩机，往往是供电问题的症状，不是压缩机的问题。",
+    ],
+  },
+  buildings: {
+    en: [
+      "1980s low-cost flats around Taman Batu Caves",
+      "Terrace houses along the old Gombak road",
+      "Workshop and factory lots with office annexes",
+      "Low-rise apartments with rear service corridors",
+      "Temple-adjacent commercial lots with short trading hours",
+    ],
+    ms: [
+      "Flat kos rendah 1980-an di sekitar Taman Batu Caves",
+      "Rumah teres sepanjang jalan Gombak lama",
+      "Lot bengkel dan kilang dengan tambahan pejabat",
+      "Apartmen rendah dengan koridor servis belakang",
+      "Lot komersial bersebelahan kuil dengan waktu perniagaan singkat",
+    ],
+    zh: [
+      "Taman Batu Caves 周边的 1980 年代廉价组屋",
+      "旧鹅唛路沿线的排屋",
+      "附设办公室的工坊与厂房地块",
+      "带后服务走廊的低层公寓",
+      "庙宇旁营业时间较短的商业地块",
+    ],
+  },
+  localIssues: {
+    en: [
+      {
+        title: "Ground humidity and recurring mould",
+        body: "Ground-floor units near the limestone get persistent biological growth. Cleaning alone brings it back in months; correcting drainage and airflow is what stops it.",
+      },
+      {
+        title: "Undersized electrical supply",
+        body: "Original flat circuits were never designed for air-cond plus water heater plus freezer. We measure and tell you when an electrician is the right call before we install.",
+      },
+      {
+        title: "Corrosion in workshop lots",
+        body: "Cutting fluids, dust and humidity combine in workshop premises. Condensers there need cleaning on a much shorter cycle than a home unit.",
+      },
+      {
+        title: "Access in dense low-rise blocks",
+        body: "Rear service corridors are narrow and often obstructed. We confirm access before dispatch rather than arriving and turning back.",
+      },
+    ],
+    ms: [
+      {
+        title: "Kelembapan tanah dan kulat berulang",
+        body: "Unit tingkat bawah berhampiran batu kapur mendapat pertumbuhan biologi degil. Cucian sahaja membawanya kembali dalam beberapa bulan; membetulkan saliran dan aliran udara yang menghentikannya.",
+      },
+      {
+        title: "Bekalan elektrik terlalu kecil",
+        body: "Litar flat asal tidak pernah direka untuk aircond serta pemanas air serta peti sejuk. Kami mengukur dan memberitahu bila juruelektrik ialah panggilan yang betul sebelum kami memasang.",
+      },
+      {
+        title: "Karat di lot bengkel",
+        body: "Cecair pemotong, habuk dan kelembapan bergabung di premis bengkel. Kondenser di situ perlu dicuci pada kitaran jauh lebih pendek daripada unit rumah.",
+      },
+      {
+        title: "Akses dalam blok rendah padat",
+        body: "Koridor servis belakang sempit dan sering terhalang. Kami mengesahkan akses sebelum menghantar, bukan tiba kemudian berpatah balik.",
+      },
+    ],
+    zh: [
+      {
+        title: "地气潮湿与反复发霉",
+        body: "靠近石灰岩的底层单位会长出顽固的生物膜。光清洗，几个月就回来；修正排水与气流，才会真正停下来。",
+      },
+      {
+        title: "供电容量不足",
+        body: "组屋原装回路从没为空调＋热水器＋冷冻柜设计过。我们量过之后会告诉你：该找电工的时候，就得先找电工。",
+      },
+      {
+        title: "工坊地块的锈蚀",
+        body: "切削液、粉尘与湿气在工坊里合在一起。那里的冷凝器清洗周期比住宅机组短得多。",
+      },
+      {
+        title: "密集低层楼栋的进出",
+        body: "后服务走廊又窄又常被堵。我们派工前先确认能不能进，而不是到了再掉头。",
+      },
+    ],
+  },
+  access: {
+    en: [
+      "Flats: confirm floor and lift availability; several blocks have no lift.",
+      "Workshop lots: PPE and gate registration may be required.",
+      "Temple-adjacent lots: avoid peak festival periods unless pre-arranged.",
+    ],
+    ms: [
+      "Flat: sahkan tingkat dan ketersediaan lif; beberapa blok tiada lif.",
+      "Lot bengkel: PPE dan pendaftaran pintu mungkin diperlukan.",
+      "Lot bersebelahan kuil: elak tempoh perayaan puncak kecuali diatur awal.",
+    ],
+    zh: [
+      "组屋：请确认楼层与电梯状况；几栋楼没有电梯。",
+      "工坊地块：可能需要个人防护装备与入门登记。",
+      "庙宇旁地块：除非事先安排，避开节庆高峰。",
+    ],
+  },
+  nearby: ["selayang", "kepong", "shah-alam", "klang", "setapak"],
+  postcodes: ["68100", "68150"],
+  confirmed: true,
+};
+
+export const selayang: AreaContent = {
+  slug: "selayang",
+  kind: "town",
+  name: { en: "Selayang", ms: "Selayang", zh: "士拉央" },
+  region: { en: "Selangor", ms: "Selangor", zh: "雪兰莪" },
+  parent: { en: "Gombak", ms: "Gombak", zh: "鹅唛" },
+  headline: {
+    en: "Air-Cond Service in Selayang",
+    ms: "Servis Aircond di Selayang",
+    zh: "士拉央空调服务",
+  },
+  summary: {
+    en: "The wholesale market district and its surrounding housing — a heavy-use, early-hours economy where servicing has to fit around 4am starts.",
+    ms: "Daerah pasar borong dan perumahan sekitarnya — ekonomi penggunaan berat dan waktu awal di mana servis mesti sesuai dengan permulaan 4 pagi.",
+    zh: "批发市场区与周边住宅 —— 高强度使用、清晨开工的经济体，保养必须配合凌晨四点开始的作息。",
+  },
+  intro: {
+    en: [
+      "Selayang is known for its wholesale market, and the working rhythm of that market sets the rhythm of everything around it. Businesses start before dawn, cold rooms and air-cond run continuously, and a breakdown at 3am is not an inconvenience — it is product loss. Serving Selayang properly means being reachable early and understanding that commercial cold is not the same job as a bedroom split unit.",
+      "The housing around Selayang Baru, Selayang Jaya and Taman Selayang is a mix of older terraces, low-cost flats and newer medium-cost apartments. Many households here are multi-generational, running three or four units in one house, and the units are often the original installation.",
+      "The recurring technical theme is heavy continuous use. Units that run twenty hours a day accumulate oil and dust in a way that intermittent household use does not, and the compressor is doing far more work than its design duty cycle assumes. Servicing on a fixed annual calendar works less well here than servicing based on hours run.",
+    ],
+    ms: [
+      "Selayang terkenal dengan pasar borongnya, dan rentak kerja pasar itu menetapkan rentak segala-galanya di sekitarnya. Perniagaan bermula sebelum subuh, bilik sejuk dan aircond beroperasi tanpa henti, dan kerosakan pada 3 pagi bukan satu kesulitan — ia kehilangan produk. Melayani Selayang dengan betul bermakna boleh dihubungi awal dan memahami bahawa sejuk komersial bukan kerja yang sama dengan unit split bilik tidur.",
+      "Perumahan di sekitar Selayang Baru, Selayang Jaya dan Taman Selayang ialah campuran rumah teres lama, flat kos rendah dan apartmen kos sederhana baharu. Banyak isi rumah di sini berbilang generasi, menjalankan tiga atau empat unit dalam satu rumah, dan unit sering pemasangan asal.",
+      "Tema teknikal berulang ialah penggunaan berterusan yang berat. Unit yang beroperasi dua puluh jam sehari mengumpul minyak dan habuk dengan cara yang tidak dialami penggunaan isi rumah berselang, dan kompressor melakukan jauh lebih banyak kerja daripada yang diandaikan kitaran tugas reka bentuknya. Servis mengikut kalendar tahunan tetap kurang berkesan di sini berbanding servis berdasarkan jam operasi.",
+    ],
+    zh: [
+      "士拉央以批发市场闻名，而市场的作息决定了周边一切。商家天没亮就开工，冷库与空调连续运转，凌晨三点出故障不是不方便 —— 是货损。要服务好士拉央，就必须能早起接电话，并且明白商业冷藏和卧室分体机不是同一种工作。",
+      "Selayang Baru、Selayang Jaya 与 Taman Selayang 一带的住宅，混杂着旧排屋、廉价组屋与较新的中价公寓。这里不少是三代同堂的家庭，一栋房子跑三到四台机组，而且多半是原装安装。",
+      "反复出现的技术主题是长时间连续使用。一天运转二十小时的机组，积油积尘的方式和间断使用的家庭完全不同，压缩机的实际负荷也远超设计占空比的假设。在这里，按固定年度日历保养，不如按运转时数保养有效。",
+    ],
+  },
+  buildings: {
+    en: [
+      "Wholesale market premises with cold rooms and heavy-duty units",
+      "Multi-generational terraces in Selayang Baru and Selayang Jaya",
+      "Low-cost flats with original installations",
+      "Newer medium-cost apartments around Taman Selayang",
+      "Warehouse offices and transport company premises",
+    ],
+    ms: [
+      "Premis pasar borong dengan bilik sejuk dan unit tugas berat",
+      "Rumah teres berbilang generasi di Selayang Baru dan Selayang Jaya",
+      "Flat kos rendah dengan pemasangan asal",
+      "Apartmen kos sederhana baharu di sekitar Taman Selayang",
+      "Pejabat gudang dan premis syarikat pengangkutan",
+    ],
+    zh: [
+      "批发市场场所，配冷库与重型机组",
+      "Selayang Baru 与 Selayang Jaya 的多代同堂排屋",
+      "原装安装的廉价组屋",
+      "Taman Selayang 周边的较新中价公寓",
+      "仓库办公室与运输公司场所",
+    ],
+  },
+  localIssues: {
+    en: [
+      {
+        title: "Twenty-hour duty cycles",
+        body: "Continuous-use units need servicing on running hours, not calendar months. Oil and dust accumulate far faster than a household unit's annual cycle assumes.",
+      },
+      {
+        title: "Early-hours access needs",
+        body: "Market-adjacent businesses need a technician before trading, not at 10am. We schedule early where the premises operate that way.",
+      },
+      {
+        title: "Compressor overload in cold-room annexes",
+        body: "An office attached to a cold room often has its condenser in the hot discharge path. Relocating the unit can add years to its life.",
+      },
+      {
+        title: "Original installations in older flats",
+        body: "Twenty-year-old units in low-cost flats are often beyond economic repair. We compare repair cost against a new unit honestly before quoting.",
+      },
+    ],
+    ms: [
+      {
+        title: "Kitaran tugas dua puluh jam",
+        body: "Unit penggunaan berterusan perlu diservis mengikut jam operasi, bukan bulan kalendar. Minyak dan habuk terkumpul jauh lebih cepat daripada andaian kitaran tahunan unit isi rumah.",
+      },
+      {
+        title: "Keperluan akses waktu awal",
+        body: "Perniagaan bersebelahan pasar memerlukan juruteknik sebelum berniaga, bukan pada 10 pagi. Kami menjadualkan awal di mana premis beroperasi begitu.",
+      },
+      {
+        title: "Beban lampau kompressor di tambahan bilik sejuk",
+        body: "Pejabat yang bersambung dengan bilik sejuk sering meletakkan kondensernya dalam laluan pelepasan panas. Memindahkan unit boleh menambah usia bertahun-tahun.",
+      },
+      {
+        title: "Pemasangan asal di flat lama",
+        body: "Unit berusia dua puluh tahun di flat kos rendah sering melebihi nilai pembaikan ekonomi. Kami membandingkan kos pembaikan dengan unit baharu secara jujur sebelum menyebut harga.",
+      },
+    ],
+    zh: [
+      {
+        title: "每天二十小时的运转周期",
+        body: "连续使用的机组要按运转时数保养，不是按日历月份。积油积尘的速度，远超过家庭机组年度周期的假设。",
+      },
+      {
+        title: "清晨进出需求",
+        body: "市场旁商家的技师要在开市前到，不是早上十点。对于这样作息的场所，我们安排早班。",
+      },
+      {
+        title: "冷库附设办公室的压缩机过载",
+        body: "连着冷库的办公室，冷凝器往往就装在排热路径里。把机组移位，可以多撑好几年。",
+      },
+      {
+        title: "老组屋的原装机组",
+        body: "廉价组屋里二十年的机组，往往修到超过经济价值。我们报价前会老实比较：修，还是换新。",
+      },
+    ],
+  },
+  access: {
+    en: [
+      "Market-area premises: early-morning slots available; confirm loading access.",
+      "Flats: several blocks have no lift — confirm floor level.",
+      "Warehouse offices: gate registration and PPE may be required.",
+    ],
+    ms: [
+      "Premis kawasan pasar: slot awal pagi tersedia; sahkan akses memuat.",
+      "Flat: beberapa blok tiada lif — sahkan tingkat.",
+      "Pejabat gudang: pendaftaran pintu dan PPE mungkin diperlukan.",
+    ],
+    zh: [
+      "市场区场所：可安排清晨时段，请确认卸货进出。",
+      "组屋：几栋楼没有电梯，请确认楼层。",
+      "仓库办公室：可能需要入门登记与个人防护装备。",
+    ],
+  },
+  nearby: ["batu-caves", "kepong", "shah-alam", "wangsa-maju", "klang"],
+  postcodes: ["68100", "68100", "68100"],
+  confirmed: true,
+};

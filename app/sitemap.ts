@@ -1,6 +1,6 @@
 import type { MetadataRoute } from "next";
 import { posts } from "@/lib/content/blog";
-import { problems, services } from "@/lib/content";
+import { problems, publishedAreas, services } from "@/lib/content";
 import { locales, localeMeta, type Locale } from "@/lib/i18n/config";
 import { routes, type RouteKey } from "@/lib/i18n/routes";
 import { siteUrl } from "@/lib/site";
@@ -92,6 +92,27 @@ export default function sitemap(): MetadataRoute.Sitemap {
         lastModified: new Date(post.date),
         changeFrequency: "yearly",
         priority: 0.6,
+        alternates: { languages },
+      });
+    }
+  }
+
+  // Area detail pages — shared proper-noun slug, localised route prefix.
+  for (const area of publishedAreas) {
+    const languages: Record<string, string> = {};
+    for (const locale of locales) {
+      const prefix = locale === "en" ? "" : `/${locale}`;
+      languages[localeMeta[locale].hreflang] = `${siteUrl}${prefix}/${routes.serviceAreas[locale]}/${area.slug}`;
+    }
+    languages["x-default"] = `${siteUrl}/${routes.serviceAreas.en}/${area.slug}`;
+
+    for (const locale of locales) {
+      const prefix = locale === "en" ? "" : `/${locale}`;
+      entries.push({
+        url: `${siteUrl}${prefix}/${routes.serviceAreas[locale]}/${area.slug}`,
+        lastModified: now,
+        changeFrequency: "monthly",
+        priority: 0.7,
         alternates: { languages },
       });
     }

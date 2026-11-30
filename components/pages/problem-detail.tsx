@@ -10,6 +10,7 @@ import {
   Wrench,
 } from "lucide-react";
 import { PageHeader } from "@/components/page-header";
+import { Illustration, problemImages, problemImageAlt } from "@/components/media/illustration";
 import { HomeCta } from "@/components/sections/home-cta";
 import { JsonLd } from "@/components/json-ld";
 import { WhatsAppIcon } from "@/components/icons/whatsapp";
@@ -136,6 +137,18 @@ export function ProblemDetailPage({
       <section className="bg-white py-12 sm:py-14 lg:py-16">
         <div className="container-page grid gap-10 lg:grid-cols-[1fr_20rem] lg:gap-14">
           <div className="min-w-0">
+            {/* Illustration — only rendered once a file is mapped. */}
+            {problemImages[problem.route] ? (
+              <Illustration
+                src={problemImages[problem.route]}
+                alt={problemImageAlt[problem.route]?.[locale] ?? problem.name[locale]}
+                locale={locale}
+                ratio="16/9"
+                className="mb-7 border border-border"
+                sizes="(max-width: 1024px) 100vw, 720px"
+              />
+            ) : null}
+
             {/* Safety callout — always first when present */}
             {problem.safety ? (
               <div className="mb-8 rounded-2xl border border-amber-500/30 bg-amber-500/[0.07] p-5">
