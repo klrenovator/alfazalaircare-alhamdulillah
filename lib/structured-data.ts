@@ -3,6 +3,7 @@ import { flatCoverageAreas, siteConfig, siteUrl } from "@/lib/site";
 import type { Faq } from "@/lib/content/types";
 import { localeMeta, type Locale } from "@/lib/i18n/config";
 import { href } from "@/lib/i18n/routes";
+import { heroImage } from "@/components/media/illustration";
 
 const organizationId = `${siteUrl}/#organization`;
 const websiteId = `${siteUrl}/#website`;
@@ -63,7 +64,10 @@ export function getLocalBusinessSchema(locale: Locale = "en") {
     url: siteUrl,
     telephone: siteConfig.phone,
     email: siteConfig.email,
-    image: `${siteUrl}/images/team-van.jpg`,
+    // The hero photograph is the only image that actually shows the service
+    // being performed, and it is already in the build for the LCP. The old
+    // team-van.jpg was a leftover from the pre-rebuild site.
+    image: `${siteUrl}${heroImage.src}`,
     logo: `${siteUrl}/icon.svg`,
     priceRange: siteConfig.priceRange,
     currenciesAccepted: "MYR",
