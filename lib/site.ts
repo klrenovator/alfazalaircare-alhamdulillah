@@ -14,10 +14,18 @@ export const siteConfig = {
   tagline: "Klang Valley's air-cond care specialists",
   description:
     "Professional air-cond chemical wash, servicing, repair, installation and gas top-up for homes and businesses across the Klang Valley — Kuala Lumpur, Selangor, Cheras, Puchong, Shah Alam and more.",
-  /** Canonical production URL — no trailing slash. */
+  /**
+   * Canonical production URL — no trailing slash.
+   *
+   * Production domain is the `www` host: the apex `alfazalaircare.com`
+   * 308-redirects to it, and Vercel enables Deployment Protection on
+   * *.vercel.app URLs (so they are not good canonicals).
+   *
+   * Set NEXT_PUBLIC_SITE_URL in Vercel to override without a code change.
+   */
   url:
     process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/+$/, "") ??
-    "https://alfazalaircare.com.my",
+    "https://www.alfazalaircare.com",
   locale: "en_MY",
 
   // ── Contact details ──────────────────────────────────────────────────────
@@ -27,12 +35,12 @@ export const siteConfig = {
   phone: "+60123456789",
   /** Digits only, used for wa.me deep links. */
   whatsapp: "60123456789",
-  email: "hello@alfazalaircare.com.my",
+  email: "hello@alfazalaircare.com",
   /**
    * Where data-protection (PDPA) enquiries are routed. Safe to publish —
    * a role address is preferable to a personal one. Falls back to `email`.
    */
-  privacyEmail: "privacy@alfazalaircare.com.my",
+  privacyEmail: "privacy@alfazalaircare.com",
 
   // ── Location & hours ─────────────────────────────────────────────────────
   address: {

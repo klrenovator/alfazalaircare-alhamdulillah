@@ -102,8 +102,8 @@ Everything customer-facing that you will realistically change is in **`lib/site.
 phoneDisplay: "+60 12-345 6789",   // what visitors see
 phone:        "+60123456789",      // tel: links + schema.org
 whatsapp:     "60123456789",       // wa.me deep links (digits only)
-email:        "hello@alfazalaircare.com.my",
-url:          "https://your-domain.com",   // or set NEXT_PUBLIC_SITE_URL
+email:        "hello@alfazalaircare.com",
+url:          "https://www.alfazalaircare.com",  // or set NEXT_PUBLIC_SITE_URL
 ```
 
 Also worth updating:
@@ -174,7 +174,7 @@ footer, sitemap and the quote form) and a non-blocking consent strip for
 3. Framework preset is detected as **Next.js** — no build settings to change
    (`npm run build`). Node.js 20+ is picked automatically.
 4. Add environment variables:
-   - `NEXT_PUBLIC_SITE_URL=https://your-production-domain`
+   - `NEXT_PUBLIC_SITE_URL=https://www.alfazalaircare.com`
    - optional e-mail keys above.
 5. **Deploy**, then add your custom domain under **Settings → Domains** and
    update `NEXT_PUBLIC_SITE_URL` to the final domain (it drives canonical
