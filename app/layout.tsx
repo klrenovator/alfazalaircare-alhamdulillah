@@ -5,6 +5,8 @@ import { SiteHeader } from "@/components/layout/site-header";
 import { SiteFooter } from "@/components/layout/site-footer";
 import { FloatingWhatsApp } from "@/components/layout/floating-whatsapp";
 import { MobileCallBar } from "@/components/layout/mobile-call-bar";
+import { ConsentBanner } from "@/components/consent-banner";
+import { WebAnalytics } from "@/components/analytics";
 import { JsonLd } from "@/components/json-ld";
 import { siteConfig, siteUrl } from "@/lib/site";
 import {
@@ -121,6 +123,8 @@ export default function RootLayout({
         <SiteFooter />
         <FloatingWhatsApp />
         <MobileCallBar />
+        <ConsentBanner />
+        <WebAnalytics />
       </body>
     </html>
   );

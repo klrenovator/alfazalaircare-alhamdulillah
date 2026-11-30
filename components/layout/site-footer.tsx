@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { Clock, Mail, MapPin, Phone } from "lucide-react";
 import { Logo } from "@/components/brand/logo";
+import { ConsentSettingsButton } from "@/components/consent-settings-button";
 import { WhatsAppIcon } from "@/components/icons/whatsapp";
 import { Button } from "@/components/ui/button";
 import { services } from "@/lib/data/services";
@@ -20,7 +21,7 @@ const companyLinks = [
   { label: "Service areas", href: "/service-areas" },
   { label: "FAQs", href: "/faq" },
   { label: "Contact", href: "/contact" },
-  { label: "Request a quotation", href: "/contact#quote" },
+  { label: "Privacy & PDPA", href: "/privacy" },
 ];
 
 export function SiteFooter() {
@@ -204,6 +205,10 @@ export function SiteFooter() {
             <Link href="/contact" className="transition hover:text-white">
               Contact
             </Link>
+            <Link href="/privacy" className="transition hover:text-white">
+              Privacy
+            </Link>
+            <ConsentSettingsButton className="text-left transition hover:text-white" />
           </nav>
         </div>
       </div>

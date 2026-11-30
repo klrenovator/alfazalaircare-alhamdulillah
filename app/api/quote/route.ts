@@ -193,6 +193,8 @@ async function sendNotification(payload: NotificationPayload): Promise<boolean> 
   try {
     const response = await fetch("https://api.resend.com/emails", {
       method: "POST",
+      // Never let the notification hang the customer's request.
+      signal: AbortSignal.timeout(5_000),
       headers: {
         Authorization: `Bearer ${apiKey}`,
         "Content-Type": "application/json",

@@ -45,6 +45,7 @@ app/
 ├── service-areas/page.tsx     # coverage by state + area lists
 ├── faq/page.tsx               # full FAQ with FAQPage schema
 ├── contact/page.tsx           # quote form + direct contact channels
+├── privacy/page.tsx           # PDPA privacy & analytics notice
 ├── api/quote/route.ts         # quote endpoint (zod validation, honeypot, e-mail)
 ├── sitemap.ts  robots.ts  manifest.ts
 ├── icon.svg  apple-icon.png  favicon.ico
@@ -52,6 +53,9 @@ app/
 
 components/
 ├── brand/logo.tsx             # inline SVG wordmark + mark
+├── analytics.tsx              # Vercel Analytics + Speed Insights (consent-aware)
+├── consent-banner.tsx         # non-blocking analytics notice with opt-out
+├── consent-settings-button.tsx
 ├── icons/whatsapp.tsx         # brand glyph (lucide dropped brand icons)
 ├── layout/                    # site-header, site-footer, floating-whatsapp,
 │                              # mobile-call-bar
@@ -67,6 +71,8 @@ components/
 
 lib/
 ├── site.ts                    # ⭐ business config: phone, WhatsApp, e-mail, areas
+├── consent.ts                 # analytics consent state + settings event
+├── storage.ts                 # crash-safe localStorage wrapper
 ├── seo.ts                     # pageMetadata() → canonical + OG + Twitter
 ├── structured-data.ts         # Organization, WebSite, HVACBusiness, FAQ, crumbs
 ├── quote-schema.ts            # zod schema shared by form + API
@@ -145,6 +151,22 @@ To enable e-mail:
 
 ---
 
+## Privacy, consent & analytics
+
+The site includes a **privacy / PDPA notice** at `/privacy` (linked from the
+footer, sitemap and the quote form) and a non-blocking consent strip for
+**Vercel Web Analytics + Speed Insights**.
+
+- **Cookieless by design** — no advertising cookies or tracking pixels.
+- **Consent-aware** — `components/analytics.tsx` drops every event via
+  `beforeSend` when the visitor chooses “Essential only”, and no event is sent
+  while the choice is still unset. `lib/consent.ts` stores the choice safely
+  (`lib/storage.ts` guards browsers where `localStorage` throws).
+- **Change anytime** — the “Cookie settings” control in the footer re-opens the
+  strip.
+- Update the data-protection address in `lib/site.ts` → `privacyEmail` and have
+  the notice reviewed by your company secretary/legal adviser before launch.
+
 ## Deploying to Vercel
 
 1. Push this repository to GitHub (already configured: `main`).
@@ -168,6 +190,7 @@ To enable e-mail:
 | `/og-image.png`                                     | 1200×630 branded PNG                                             |
 | View source on `/`                                  | `<title>`, description, canonical, `og:*`, `twitter:*`, font preloads |
 | JSON-LD                                             | `Organization`, `WebSite`, `HVACBusiness`, `FAQPage`, `Service`, `BreadcrumbList` |
+| `/privacy`                                         | 200; PDPA notice, linked from footer + sitemap                    |
 | Quote form                                          | 200 with reference; 422 on invalid input; success screen          |
 | Lighthouse (mobile)                                 | Performance/Accessibility/SEO in the green                        |
 
