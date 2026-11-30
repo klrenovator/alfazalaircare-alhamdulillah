@@ -1,1 +1,202 @@
-# alfazalaircare-Alhamdulillah
+# Al Fazal Air Care — website
+
+Production-ready marketing website for **Al Fazal Air Care**, an air-conditioning
+service company in Malaysia (Kuala Lumpur & Selangor / Klang Valley).
+
+Built with Next.js 16 (App Router, Turbopack), React 19, Tailwind CSS v4,
+TypeScript in strict mode, Radix-based Shadcn-style UI primitives and
+`lucide-react` icons.
+
+---
+
+## Quick start
+
+```bash
+npm install
+cp .env.example .env.local   # optional: set NEXT_PUBLIC_SITE_URL
+npm run dev                  # http://localhost:3000
+```
+
+Other scripts:
+
+| Script              | What it does                                        |
+| ------------------- | --------------------------------------------------- |
+| `npm run build`     | Production build (type-checks and lints as it goes) |
+| `npm run start`     | Serve the production build                          |
+| `npm run lint`      | ESLint (flat config, Next core-web-vitals + TS)     |
+| `npm run typecheck` | `tsc --noEmit` in strict mode                       |
+
+Node.js **20.9+** is required (22 LTS recommended).
+
+---
+
+## Project structure
+
+```
+app/
+├── layout.tsx                 # fonts, metadata, header/footer, global JSON-LD
+├── page.tsx                   # home (hero, services, why-us, coverage, FAQ, quote)
+├── globals.css                # Tailwind v4 tokens (@theme), base styles, utilities
+├── fonts.ts                   # next/font/local — self-hosted variable fonts
+├── services/
+│   ├── page.tsx               # services overview with anchor sections
+│   └── [slug]/page.tsx        # SSG service detail (6 pages, generateStaticParams)
+├── about/page.tsx             # story, values, numbers
+├── service-areas/page.tsx     # coverage by state + area lists
+├── faq/page.tsx               # full FAQ with FAQPage schema
+├── contact/page.tsx           # quote form + direct contact channels
+├── api/quote/route.ts         # quote endpoint (zod validation, honeypot, e-mail)
+├── sitemap.ts  robots.ts  manifest.ts
+├── icon.svg  apple-icon.png  favicon.ico
+└── not-found.tsx              # branded 404
+
+components/
+├── brand/logo.tsx             # inline SVG wordmark + mark
+├── icons/whatsapp.tsx         # brand glyph (lucide dropped brand icons)
+├── layout/                    # site-header, site-footer, floating-whatsapp,
+│                              # mobile-call-bar
+├── sections/                  # hero, trust-bar, services-grid, why-us, process,
+│                              # coverage, testimonials, quote-section, cta-band,
+│                              # page-hero
+├── ui/                        # button, card, badge, input, textarea, label,
+│                              # select, accordion, sheet (Radix dialog)
+├── quote-form.tsx             # client form + server action wiring
+├── faq-section.tsx            # shared accordion section
+├── section-heading.tsx · reveal.tsx · breadcrumbs.tsx · logo-marquee.tsx
+└── json-ld.tsx
+
+lib/
+├── site.ts                    # ⭐ business config: phone, WhatsApp, e-mail, areas
+├── seo.ts                     # pageMetadata() → canonical + OG + Twitter
+├── structured-data.ts         # Organization, WebSite, HVACBusiness, FAQ, crumbs
+├── quote-schema.ts            # zod schema shared by form + API
+├── whatsapp-messages.ts       # pre-filled WhatsApp copy
+├── service-slugs.ts           # slug constants (dependency-free)
+├── utils.ts                   # cn(), helpers
+└── data/
+    ├── services.ts            # 6 services: copy, includes, FAQs, images
+    ├── faqs.ts  testimonials.ts  process.ts
+
+site/
+├── fonts/                     # Plus Jakarta Sans + Manrope (OFL, self-hosted)
+└── og-image.svg               # source for public/og-image.png
+
+public/
+├── images/                    # hero, team/van, chemical wash photography
+└── og-image.png               # 1200×630 social card
+```
+
+---
+
+## ✏️ What to edit before launch
+
+Everything customer-facing that you will realistically change is in **`lib/site.ts`**:
+
+```ts
+phoneDisplay: "+60 12-345 6789",   // what visitors see
+phone:        "+60123456789",      // tel: links + schema.org
+whatsapp:     "60123456789",       // wa.me deep links (digits only)
+email:        "hello@alfazalaircare.com.my",
+url:          "https://your-domain.com",   // or set NEXT_PUBLIC_SITE_URL
+```
+
+Also worth updating:
+
+- `lib/data/services.ts` — service descriptions, inclusions, FAQs.
+- `lib/data/testimonials.ts` — **replace the sample reviews with your real,
+  permissioned customer reviews** before publishing.
+- `lib/data/faqs.ts` — pricing answer once prices are finalised. Prices are
+  intentionally **not** displayed yet; the copy says prices are quoted per unit
+  and confirmed in writing. To add "from RM" pricing later, add a `priceFrom`
+  field to the `Service` interface and render it on the cards.
+- `site/socials` — Facebook / Instagram / TikTok URLs (empty values are
+  automatically dropped from `sameAs` JSON-LD).
+- `public/images/*` — swap the generated photos for real job photos
+  (same aspect ratios: 1312×816) and update the width/height in
+  `services.ts` if you change sizes.
+
+### Fonts
+
+Fonts are **self-hosted** (`site/fonts`, SIL Open Font License) and loaded with
+`next/font/local`, so builds are deterministic and visitors get zero
+third-party font requests. To use Google Fonts' CDN instead, swap the imports
+in `app/fonts.ts` for `next/font/google` (`Plus_Jakarta_Sans`, `Manrope`) —
+the CSS variables stay the same.
+
+---
+
+## Quote form & e-mail delivery
+
+`POST /api/quote` validates with zod (`lib/quote-schema.ts`), silently
+discards honeypot submissions, applies a light per-IP rate limit, and:
+
+- **With `RESEND_API_KEY` + `QUOTE_NOTIFY_EMAIL` set** → e-mails the lead
+  (HTML, reply-to set to the customer, WhatsApp deep link included).
+- **Without them** → logs the lead in the server/function logs and returns a
+  reference (`AFC-YYMMDD-XXXX`); the success screen offers a one-tap WhatsApp
+  hand-off with all details pre-filled, so no enquiry is ever lost.
+
+To enable e-mail:
+
+1. Create a key at [resend.com](https://resend.com) and verify your domain.
+2. In Vercel → Project → Settings → Environment Variables add:
+   `RESEND_API_KEY`, `QUOTE_NOTIFY_EMAIL`, `QUOTE_FROM_EMAIL`
+   (e.g. `Al Fazal Air Care <quotes@yourdomain.com>`).
+
+---
+
+## Deploying to Vercel
+
+1. Push this repository to GitHub (already configured: `main`).
+2. In Vercel: **Add New → Project → Import** `klrenovator/alfazalaircare-Alhamdulillah`.
+3. Framework preset is detected as **Next.js** — no build settings to change
+   (`npm run build`). Node.js 20+ is picked automatically.
+4. Add environment variables:
+   - `NEXT_PUBLIC_SITE_URL=https://your-production-domain`
+   - optional e-mail keys above.
+5. **Deploy**, then add your custom domain under **Settings → Domains** and
+   update `NEXT_PUBLIC_SITE_URL` to the final domain (it drives canonical
+   URLs, OpenGraph URLs, sitemap and JSON-LD).
+
+### Deployment verification checklist
+
+| Check                                               | Expected                                                        |
+| --------------------------------------------------- | --------------------------------------------------------------- |
+| `/` `/services` `/about` `/faq` `/service-areas` `/contact` | 200                                                      |
+| `/services/chemical-wash` … `/services/maintenance-plan`    | 200 (SSG)                                                |
+| `/sitemap.xml` / `/robots.txt`                      | 200, absolute production URLs                                    |
+| `/og-image.png`                                     | 1200×630 branded PNG                                             |
+| View source on `/`                                  | `<title>`, description, canonical, `og:*`, `twitter:*`, font preloads |
+| JSON-LD                                             | `Organization`, `WebSite`, `HVACBusiness`, `FAQPage`, `Service`, `BreadcrumbList` |
+| Quote form                                          | 200 with reference; 422 on invalid input; success screen          |
+| Lighthouse (mobile)                                 | Performance/Accessibility/SEO in the green                        |
+
+> Note: `/api/quote` uses a best-effort in-memory rate limit suited to
+> serverless; the honeypot is the primary bot defence.
+
+---
+
+## Design & architecture notes
+
+- **Design tokens** live in `app/globals.css` using Tailwind v4's `@theme`.
+  Shadcn-compatible names (`--primary`, `--muted`, `--border`, `--ring`, …)
+  plus a brand palette (`brand`, `ink`, `teal`, `amber`).
+- **Custom utilities**: `container-page`, `text-gradient`, `bg-grid`,
+  `no-scrollbar`. Animation keyframes (`accordion-*`, `sheet`, `marquee`) are
+  defined alongside the tokens.
+- **Components** are server components by default; only the header, mobile
+  nav sheet, accordion, quote form, floating WhatsApp and scroll-reveal are
+  client-side.
+- **Images** use `next/image` with AVIF/WebP, correct `sizes`, and priority on
+  the hero. Only three photographs are used across the site to keep payloads
+  small; LCP on the home page is the hero image plus two preloaded fonts.
+- **Accessibility**: semantic landmarks, one `<h1>` per page, skip link,
+  visible focus rings, `aria-label`s on icon-only controls, keyboard-usable
+  Radix accordion/sheet, and `prefers-reduced-motion` handling.
+- **SEO**: per-page canonical + OG/Twitter via `lib/seo.ts`, sitemap, robots,
+  manifest, and schema.org graph injected server-side.
+
+## License
+
+Private — © Al Fazal Air Care. Fonts are used under the SIL Open Font License
+(see `site/fonts/*.txt`).
