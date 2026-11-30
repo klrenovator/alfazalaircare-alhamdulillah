@@ -4,6 +4,7 @@ import { PageHeader } from "@/components/page-header";
 import { HomeCta } from "@/components/sections/home-cta";
 import { JsonLd } from "@/components/json-ld";
 import { posts } from "@/lib/content/blog";
+import { problemByRoute, serviceByRoute } from "@/lib/content";
 import { dictionaries } from "@/lib/i18n/dictionary";
 import type { Locale } from "@/lib/i18n/config";
 import { href } from "@/lib/i18n/routes";
@@ -25,6 +26,12 @@ export function BlogPostPage({ locale, post }: { locale: Locale; post: BlogPost 
     locale === "en" ? "All guides" : locale === "ms" ? "Semua panduan" : "全部指南";
   const moreLabel =
     locale === "en" ? "More guides" : locale === "ms" ? "Panduan lain" : "更多指南";
+  const relatedLabel =
+    locale === "en"
+      ? "Related services and fixes"
+      : locale === "ms"
+        ? "Perkhidmatan dan pembaikan berkaitan"
+        : "相关服务与故障处理";
 
   return (
     <>
@@ -90,6 +97,55 @@ export function BlogPostPage({ locale, post }: { locale: Locale; post: BlogPost 
                 </div>
               </section>
             ))}
+
+            {/* The architecture doc requires every post to reach at least one
+                service, one problem and /pricing. This is that block. */}
+            <div className="mt-12 rounded-2xl border border-border bg-muted/40 p-5 sm:p-6">
+              <h2 className="text-[11px] font-bold uppercase tracking-[0.14em] text-ink-500">
+                {relatedLabel}
+              </h2>
+              <ul className="mt-3 flex flex-col gap-2.5">
+                {post.related.services.map((key) => {
+                  const service = serviceByRoute[key];
+                  if (!service) return null;
+                  return (
+                    <li key={key}>
+                      <Link
+                        href={href(locale, key)}
+                        className="inline-flex items-start gap-2 text-[14px] font-semibold text-ink-800 transition hover:text-brand-700"
+                      >
+                        <ArrowRight aria-hidden className="mt-1 size-3.5 shrink-0 text-brand-600" />
+                        {service.name[locale]}
+                      </Link>
+                    </li>
+                  );
+                })}
+                {post.related.problems.map((key) => {
+                  const problem = problemByRoute[key];
+                  if (!problem) return null;
+                  return (
+                    <li key={key}>
+                      <Link
+                        href={href(locale, key)}
+                        className="inline-flex items-start gap-2 text-[14px] font-semibold text-ink-800 transition hover:text-brand-700"
+                      >
+                        <ArrowRight aria-hidden className="mt-1 size-3.5 shrink-0 text-brand-600" />
+                        {problem.name[locale]}
+                      </Link>
+                    </li>
+                  );
+                })}
+                <li>
+                  <Link
+                    href={href(locale, "pricing")}
+                    className="inline-flex items-start gap-2 text-[14px] font-semibold text-ink-800 transition hover:text-brand-700"
+                  >
+                    <ArrowRight aria-hidden className="mt-1 size-3.5 shrink-0 text-brand-600" />
+                    {t.nav.pricing}
+                  </Link>
+                </li>
+              </ul>
+            </div>
 
             <Link
               href={href(locale, "blog")}
