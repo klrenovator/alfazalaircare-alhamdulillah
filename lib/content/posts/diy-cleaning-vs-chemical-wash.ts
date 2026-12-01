@@ -15,7 +15,7 @@ const post: BlogPost = {
     zh: "滤网、外壳、看得见的接水盘，是您十五分钟就该做的事。盘管和风轮不是 —— 而市面上卖的那些喷剂，真的会弄坏东西。",
   },
   date: "2026-11-30",
-  readingMinutes: 6,
+  readingMinutes: 4,
   image: {
     src: "/blog/diy-cleaning-vs-chemical-wash.jpg",
     width: 1200,

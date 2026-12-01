@@ -66,7 +66,7 @@ Status key: **live** = shipped and indexed · **next** = approved, being written
 | `aircond-mould-prevention` | Mould prevention in Malaysian homes | **live** |
 | `post-haze-aircond-cleaning` | Post-haze cleaning · Cleaning after renovation | **live** |
 | `aircond-noise-causes` | Aircond bunyi bising · 7 causes and fixes | **live** |
-| `aircond-old-unit-disposal` | Old unit disposal and replacement | next |
+| `aircond-old-unit-disposal` | Old unit disposal and replacement | **live** |
 | `aircond-rental-airbnb-servicing` | Rental and Airbnb servicing · Tenant vs homeowner responsibility | **live** |
 
 ## Troubleshooting
@@ -92,7 +92,7 @@ Status key: **live** = shipped and indexed · **next** = approved, being written
 | Guide | Covers | Status |
 | --- | --- | --- |
 | `reduce-aircond-electricity-bill` | 12 tips that move the bill · High TNB bill | **live** |
-| `aircond-electricity-cost-per-hour` | Cost of one hour · Monthly running cost | next |
+| `aircond-electricity-cost-per-hour` | Cost of one hour · Monthly running cost | **live** |
 | `commercial-vs-residential-aircond-service` | Commercial vs residential servicing | **live** |
 | `commercial-hvac-maintenance` | Commercial HVAC maintenance KL & Selangor | **live** |
 | `office-aircond-service-kl` | Office air-cond service for businesses | **live** |

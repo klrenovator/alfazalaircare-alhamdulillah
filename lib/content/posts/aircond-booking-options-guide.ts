@@ -15,7 +15,7 @@ const post: BlogPost = {
     zh: "大多数糟糕的服务体验，都从一句糟糕的预约消息开始。该发什么、哪种问题走哪个渠道、时段窗口怎么运作，一次讲清。",
   },
   date: "2026-11-30",
-  readingMinutes: 6,
+  readingMinutes: 4,
   image: {
     src: "/blog/aircond-booking-options-guide.jpg",
     width: 1200,

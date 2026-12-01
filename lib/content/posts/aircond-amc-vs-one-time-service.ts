@@ -19,7 +19,7 @@ const post: BlogPost = {
     zh: "当替代方案是「一台被您忘掉的机器」时，合约值得。只有一台、滤网自己洗，那就不值得。",
   },
   date: "2026-11-30",
-  readingMinutes: 6,
+  readingMinutes: 4,
   image: {
     src: "/blog/aircond-amc-vs-one-time-service.jpg",
     width: 1200,

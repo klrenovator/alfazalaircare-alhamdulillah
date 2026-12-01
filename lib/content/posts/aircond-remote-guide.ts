@@ -15,7 +15,7 @@ const post: BlogPost = {
     zh: "多数遥控器有二十个键，您只需要四个。制冷、除湿、送风、自动各在做什么，除湿什么时候有用，以及为什么定时比调温度更省。",
   },
   date: "2026-11-30",
-  readingMinutes: 6,
+  readingMinutes: 4,
   image: {
     src: "/blog/aircond-remote-guide.jpg",
     width: 1200,

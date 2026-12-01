@@ -24,7 +24,17 @@ const legacyPosts: BlogPost[] = [
       zh: "多数「不够冷」的问题，源自多年前买错匹数。这是实际的算法、马来西亚的经验法则，以及它何时会出错。",
     },
     date: "2026-11-30",
-    readingMinutes: 7,
+    readingMinutes: 4,
+    image: {
+      src: "/blog/aircond-hp-btu-sizing.jpg",
+      width: 1200,
+      height: 630,
+      alt: {
+        en: "A measuring tape stretched along a bedroom wall beside a notepad sketch of the room",
+        ms: "Pita pengukur di sepanjang dinding bilik tidur di sebelah lakaran bilik pada buku nota",
+        zh: "卷尺沿着卧室墙面拉开，床上放着画有房间尺寸的笔记本",
+      },
+    },
     body: {
       en: [
         {
@@ -55,6 +65,31 @@ const legacyPosts: BlogPost[] = [
             "If you are buying, get the ceiling height and room dimensions measured before you choose. It takes five minutes and saves years of disappointment.",
           ],
         },
+        {
+          heading: "Read the model number instead of guessing",
+          paragraphs: [
+            "Almost every split unit encodes its capacity in the model code, and it is usually the two digits after the series letters: a code containing 09 is 9,000 BTU/h, 12 is 12,000, 18 is 18,000, 24 is 24,000. That maps to 1.0, 1.5, 2.0 and 2.5 HP respectively.",
+            "The outdoor unit's nameplate also states the cooling capacity in kW: 2.6 kW is about 9,000 BTU/h, 3.5 kW about 12,000, 5.3 kW about 18,000. Multiply kW by 3,412 if you want BTU.",
+            "Knowing this matters when you inherit a unit, when a landlord claims the bedroom is 1.5 HP, or when a quote names a model you have not seen. Two minutes with a phone camera settles it.",
+          ],
+        },
+        {
+          heading: "The oversizing trap, which is more common than undersizing",
+          paragraphs: [
+            "In Malaysian bedrooms the usual error is not too little cooling — it is too much. A 1.5 HP unit in a 100 sq ft room reaches the setpoint in minutes, then cycles on and off. Each short cycle removes temperature but not much humidity, so the room feels cold and clammy at the same time.",
+            "Oversized units also short-cycle the compressor, which is harder on it than running continuously, and they are louder because the fan is moving more air than the room needs.",
+            "If your unit switches on and off every few minutes, check the size before you spend money on gas or a wash. The problem may be arithmetic, not refrigerant.",
+          ],
+        },
+        {
+          heading: "When the room changes after you bought the unit",
+          paragraphs: [
+            "A new partition, a glass sliding door where there was a wall, a converted car porch, an added skylight or simply two more people living in the room can all push a correctly sized unit into undersized territory.",
+            "The honest options are to reduce the load — blinds, film on west-facing glass, sealing the door gap — or to add capacity. Adding a second smaller unit is often better than replacing with one bigger one, because two units also give you redundancy and zoning.",
+            "If you are renovating, decide the air-cond layout before the ceiling and the wiring go in. The cheapest installation is the one that was planned on paper first.",
+          ],
+        },
+
       ],
       ms: [
         {
@@ -85,6 +120,31 @@ const legacyPosts: BlogPost[] = [
             "Jika anda membeli, ukur ketinggian siling dan dimensi bilik sebelum memilih. Ia mengambil lima minit dan menjimatkan bertahun-tahun kekecewaan.",
           ],
         },
+        {
+          heading: "Baca nombor model, jangan meneka",
+          paragraphs: [
+            "Hampir setiap unit split menyandikan kapasitinya dalam kod model, biasanya dua digit selepas huruf siri: kod yang mengandungi 09 ialah 9,000 BTU/j, 12 ialah 12,000, 18 ialah 18,000, 24 ialah 24,000. Itu memetakan kepada 1.0, 1.5, 2.0 dan 2.5 HP.",
+            "Plat nama unit luaran juga menyatakan kapasiti penyejukan dalam kW: 2.6 kW kira-kira 9,000 BTU/j, 3.5 kW kira-kira 12,000, 5.3 kW kira-kira 18,000. Darab kW dengan 3,412 jika mahu BTU.",
+            "Mengetahui ini penting apabila anda mewarisi unit, apabila tuan rumah mendakwa bilik tidur itu 1.5 HP, atau apabila sebut harga menyebut model yang belum pernah anda lihat. Dua minit dengan kamera telefon menyelesaikannya.",
+          ],
+        },
+        {
+          heading: "Perangkap saiz berlebihan, lebih biasa daripada kekurangan",
+          paragraphs: [
+            "Di bilik tidur Malaysia, kesilapan biasa bukan kurang sejuk — tetapi terlalu sejuk. Unit 1.5 HP dalam bilik 100 kaki persegi mencapai suhu sasaran dalam beberapa minit, kemudian hidup-mati. Setiap kitaran pendek membuang suhu tetapi tidak banyak kelembapan, jadi bilik terasa sejuk dan lembap pada masa sama.",
+            "Unit bersaiz berlebihan juga menyebabkan pemampat berkitara pendek, yang lebih membebankan daripada berjalan berterusan, dan ia lebih bising kerana kipas menggerakkan lebih banyak udara daripada keperluan bilik.",
+            "Jika unit anda hidup dan mati setiap beberapa minit, periksa saiznya sebelum membelanjakan wang untuk gas atau cucian. Masalahnya mungkin aritmetik, bukan refrigeran.",
+          ],
+        },
+        {
+          heading: "Apabila bilik berubah selepas anda membeli",
+          paragraphs: [
+            "Sekatan baharu, pintu gelangsar kaca di tempat dinding, serambi kereta yang diubah, skylight tambahan, atau sekadar dua orang lagi tinggal di bilik itu boleh menolak unit yang bersaiz betul ke wilayah kekurangan.",
+            "Pilihan jujurnya ialah mengurangkan beban — langsir, filem pada kaca menghadap barat, menutup jurang pintu — atau menambah kapasiti. Menambah unit kedua yang lebih kecil selalunya lebih baik daripada mengganti dengan satu unit lebih besar, kerana dua unit juga memberi anda lebihan dan pengezonan.",
+            "Jika anda mengubah suai, tentukan susun atur aircond sebelum siling dan pendawaian dipasang. Pemasangan paling murah ialah yang dirancang di atas kertas dahulu.",
+          ],
+        },
+
       ],
       zh: [
         {
@@ -115,6 +175,31 @@ const legacyPosts: BlogPost[] = [
             "若您正要购买，请先量好层高与房间尺寸。只需五分钟，却能省下多年的失望。",
           ],
         },
+        {
+          heading: "看型号，不要猜",
+          paragraphs: [
+            "几乎每台挂机的型号里都编了能力，通常放在系列字母后面的两位数字：型号含 09 就是 9,000 BTU/h，12 是 12,000，18 是 18,000，24 是 24,000 —— 对应 1.0、1.5、2.0、2.5 匹。",
+            "室外机的铭牌还会用 kW 标制冷量：2.6 kW 约 9,000 BTU/h，3.5 kW 约 12,000，5.3 kW 约 18,000。想换 BTU，乘 3,412。",
+            "这在你接手二手房、房东说「这间卧室是 1.5 匹」、或者报价单写了一个你没见过的型号时特别有用。手机拍两张，两分钟就有答案。",
+          ],
+        },
+        {
+          heading: "买大了的陷阱，其实比买小了更常见",
+          paragraphs: [
+            "马来西亚的卧室里，常见的错不是不够冷，而是太够冷。1.5 匹装进 100 平方英尺的房间，几分钟就到温，然后不停开关机。每次短循环降的是温度、不是湿度，于是房间又冷又黏。",
+            "买大了还会让压缩机频繁启停，比长时间稳定运转更伤机；风量也超过房间需要，所以更吵。",
+            "机器每隔几分钟就开关一次，先查匹数，再去花钱加气或清洗。问题可能出在算术上，不是冷媒上。",
+          ],
+        },
+        {
+          heading: "买了之后房间变了怎么办",
+          paragraphs: [
+            "新加了隔间、把墙换成玻璃推拉门、车棚改成房间、加了天窗，或者只是多了两个人住 —— 都能把一台原本匹数刚好的机器推到「不够」的那一边。",
+            "老实的选项只有两个：减负荷（窗帘、西晒玻璃贴膜、封门缝），或者加能力。加一台小一点的，往往比换一台更大的好 —— 两台还多了备用和分区。",
+            "如果是装修，冷气布局要在吊顶和电线之前定下来。最便宜的安装，是先在纸上装过一遍的那种。",
+          ],
+        },
+
       ],
     },
     related: {
@@ -137,7 +222,17 @@ const legacyPosts: BlogPost[] = [
       zh: "两者不能互相替代，价差也是实打实的。以下是诚实的判断方式。",
     },
     date: "2026-11-28",
-    readingMinutes: 5,
+    readingMinutes: 4,
+    image: {
+      src: "/blog/chemical-wash-vs-overhaul.jpg",
+      width: 1200,
+      height: 630,
+      alt: {
+        en: "Two evaporator coils side by side, one lightly dusty and one clogged with matted grime",
+        ms: "Dua gegelung penyejat bersebelahan, satu berdebu ringan dan satu tersumbat kotoran berketul",
+        zh: "两片蒸发器盘管并排摆放，一片只有薄尘，另一片糊满结块的污垢",
+      },
+    },
     body: {
       en: [
         {
@@ -168,6 +263,31 @@ const legacyPosts: BlogPost[] = [
             "On a unit over about ten years old with a corroded coil, neither is good value — put the money towards a new, correctly sized unit instead. We will tell you that on site rather than sell you the bigger job.",
           ],
         },
+        {
+          heading: "What actually happens, in order",
+          paragraphs: [
+            "A wash: a cleaning bag is fixed under the indoor unit, the drain is flushed, the coil face and blower are sprayed with a foaming cleaner, everything is rinsed into the bag, the casing and filters are wiped, and the unit stays on the wall the whole time. Expect 45 to 90 minutes per unit.",
+            "An overhaul: the refrigerant is pumped down or recovered, the pipes are disconnected and capped, the indoor unit comes off its bracket and goes to the floor or a bench, the casing, blower wheel and coil are separated, the coil is cleaned in a bath or with a pressure washer, then it is reassembled, vacuumed and recharged. Expect two to four hours, and a room you cannot use while it happens.",
+            "That difference — pipes disconnected, gas handled, unit dismantled — is why the two jobs have different prices and different risks, and why one of them is a two-man job.",
+          ],
+        },
+        {
+          heading: "What each one costs, and what should be included",
+          paragraphs: [
+            "In the Klang Valley, a chemical wash is typically RM160 and a chemical overhaul RM220 per unit, with a basic service at RM99. Travel inside the covered area should be included; anything above the first floor without a lift, or a cassette in a high ceiling, legitimately costs more.",
+            "For the wash, the price should include the coil, the blower, the drain pan and the drain line. If the quote is for the coil face only, it is a basic service with a fancier name.",
+            "For the overhaul, the price must include the gas: recovery, vacuum and recharge. A quote of RM220 that then adds RM130 for gas is not an overhaul price — it is a wash price plus a top-up. Ask before you book.",
+          ],
+        },
+        {
+          heading: "How to tell what you actually received",
+          paragraphs: [
+            "A wash leaves the unit on the wall and never touches the flare connections. An overhaul requires the pipes to be opened, so ask what the pressure reading was before and after, and expect it on the invoice.",
+            "Photos are the simplest check: a proper overhaul produces before-and-after photographs of a dismantled blower and a coil that was cleaned on both faces. Ask for them and keep them.",
+            "If the technician never removed the indoor unit, you did not get an overhaul, whatever the receipt says. That is the one thing that cannot be faked.",
+          ],
+        },
+
       ],
       ms: [
         {
@@ -198,6 +318,31 @@ const legacyPosts: BlogPost[] = [
             "Pada unit melebihi kira-kira sepuluh tahun dengan gegelung berkarat, kedua-duanya tidak berbaloi — gunakan wang itu untuk unit baharu yang bersaiz betul. Kami akan beritahu di lokasi daripada menjual kerja yang lebih besar.",
           ],
         },
+        {
+          heading: "Apa yang sebenarnya berlaku, mengikut urutan",
+          paragraphs: [
+            "Cuci: beg pembersih dipasang di bawah unit dalaman, saliran disiram, muka gegelung dan blower disembur pencuci berbuih, semuanya dibilas ke dalam beg, selongsong dan penapis dilap, dan unit kekal di dinding sepanjang masa. Jangkakan 45 hingga 90 minit seunit.",
+            "Overhaul: refrigeran dipam turun atau dipulihkan, paip ditanggalkan dan ditutup, unit dalaman diturunkan dari pendakap ke lantai atau bangku, selongsong, roda blower dan gegelung diasingkan, gegelung dicuci dalam tab atau dengan pencuci tekanan, kemudian dipasang semula, divakum dan diisi semula. Jangkakan dua hingga empat jam, dan bilik yang tidak boleh digunakan sepanjang itu.",
+            "Perbezaan itulah — paip ditanggalkan, gas dikendalikan, unit dibuka — sebabnya dua kerja ini berbeza harga dan risiko, dan sebabnya salah satunya kerja dua orang.",
+          ],
+        },
+        {
+          heading: "Kos setiap satu, dan apa yang patut termasuk",
+          paragraphs: [
+            "Di Lembah Klang, cuci kimia lazimnya RM160 dan overhaul kimia RM220 seunit, dengan servis asas RM99. Perjalanan dalam kawasan liputan patut termasuk; apa-apa melebihi tingkat pertama tanpa lif, atau kaset pada siling tinggi, wajar dikenakan tambahan.",
+            "Untuk cucian, harga patut termasuk gegelung, blower, dulang saliran dan talian saliran. Jika sebut harga hanya untuk muka gegelung, itu servis asas dengan nama yang lebih mewah.",
+            "Untuk overhaul, harga mesti termasuk gas: pemulihan, vakum dan isi semula. Sebut harga RM220 yang kemudian menambah RM130 untuk gas bukan harga overhaul — itu harga cucian ditambah tambah gas. Tanya sebelum menempah.",
+          ],
+        },
+        {
+          heading: "Cara mengetahui apa yang sebenarnya anda terima",
+          paragraphs: [
+            "Cucian meninggalkan unit di dinding dan tidak pernah menyentuh sambungan flare. Overhaul memerlukan paip dibuka, jadi tanya bacaan tekanan sebelum dan selepas, dan jangkakan ia pada invois.",
+            "Gambar ialah pemeriksaan paling mudah: overhaul betul menghasilkan gambar sebelum dan selepas bagi blower yang dibuka dan gegelung yang dicuci pada kedua-dua muka. Minta dan simpan.",
+            "Jika juruteknik tidak pernah menanggalkan unit dalaman, anda tidak mendapat overhaul, walau apa pun yang tertulis pada resit. Itulah satu perkara yang tidak boleh dipalsukan.",
+          ],
+        },
+
       ],
       zh: [
         {
@@ -228,6 +373,31 @@ const legacyPosts: BlogPost[] = [
             "若机器已超过约十年且盘管锈蚀，两者都不划算 —— 把这笔钱投入到匹数正确的新机更好。我们会在现场直说，而不是把更大的工程卖给您。",
           ],
         },
+        {
+          heading: "两件事各自按什么顺序做",
+          paragraphs: [
+            "化学清洗：室内机下方挂接水袋，通排水，盘管正面和风轮喷泡沫清洁剂，全部冲进袋里，擦外壳和滤网 —— 机器始终挂在墙上。一台 45 到 90 分钟。",
+            "化学大修：先把冷媒回收或收回机内，拆管、封口，室内机从挂板卸下放到地上或工作台，外壳、风轮、盘管分离，盘管用洗槽或高压水枪清洗，再装回、抽真空、重新充填。要两到四个小时，而且这期间房间没法用。",
+            "差别就在这里 —— 拆管、动冷媒、整机分解 —— 所以两件事价钱不同、风险不同，其中一件事必须两个人做。",
+          ],
+        },
+        {
+          heading: "各自多少钱，价格里该包含什么",
+          paragraphs: [
+            "在巴生谷，化学清洗一般每台 RM160，化学大修 RM220，基本保养 RM99。覆盖范围内的车马费应该包含；一楼以上没电梯，或者高吊顶里的卡式机，加价是合理的。",
+            "清洗的价，应该包含盘管、风轮、接水盘和排水管。如果报价只写「盘管正面」，那就是基本保养换了个好听的名字。",
+            "大修的价，必须含冷媒：回收、抽真空、充填。报了 RM220 再另外收 RM130 加气的，那不叫大修价 —— 那是清洗价加一次补气。预约前先问清楚。",
+          ],
+        },
+        {
+          heading: "怎样判断你到底得到了哪一项",
+          paragraphs: [
+            "清洗不会把机器从墙上拆下来，也从不碰喇叭口接头。大修必须开管，所以要问清洗前、清洗后的压力读数，并要求写在发票上。",
+            "照片是最简单的核对：正规大修会有分解后的风轮和两面都洗过的盘管的「前后对比」照。要过来，留着。",
+            "技师从头到尾没把室内机拆下来，你就没做大修 —— 不管收据上怎么写。这一项是造不了假的。",
+          ],
+        },
+
       ],
     },
     related: {
@@ -250,7 +420,17 @@ const legacyPosts: BlogPost[] = [
       zh: "冷媒类型印在室外机上，不能随意更换。以下是每种冷媒在成本、安全与未来上的含义。",
     },
     date: "2026-11-25",
-    readingMinutes: 6,
+    readingMinutes: 5,
+    image: {
+      src: "/blog/refrigerant-r32-r410a-r22.jpg",
+      width: 1200,
+      height: 630,
+      alt: {
+        en: "Three refrigerant cylinders of different sizes beside an outdoor unit with manifold gauges",
+        ms: "Tiga silinder refrigeran berlainan saiz di sebelah unit luaran dengan tolok manifold",
+        zh: "三个不同尺寸的冷媒钢瓶，旁边是室外机和岐管压力表",
+      },
+    },
     body: {
       en: [
         {
@@ -288,6 +468,31 @@ const legacyPosts: BlogPost[] = [
             "If a technician offers to 'top up with whatever is in the van', decline. It is the clearest sign that the work will not last.",
           ],
         },
+        {
+          heading: "What a top-up really means for a blend",
+          paragraphs: [
+            "R410A is a near-azeotropic blend, which means it must leave the cylinder as a liquid and it must not be mixed with anything else. Charging gas into a system that still holds part of a charge is acceptable when the refrigerant is the same; charging a different gas into it is how systems get destroyed.",
+            "For any of the three refrigerants, a system that is low has lost gas through a leak. Topping it up restores cooling for a while and fixes nothing. The professional sequence is: find the leak, repair it, pressure test, vacuum, then charge by weight to the figure on the nameplate.",
+            "If a technician cannot tell you the weight they are charging to, they are charging by feel. On a 1.0 HP split the full charge is usually around 600 to 900 grams, and that number is written on the outdoor unit.",
+          ],
+        },
+        {
+          heading: "Why R22 servicing keeps getting more expensive",
+          paragraphs: [
+            "R22 production is being phased out globally under the Montreal Protocol, and Malaysia no longer permits new equipment using it. Existing systems can still be serviced, but the gas comes from recovered and reclaimed stock, so supply shrinks every year while demand stays roughly flat.",
+            "Practically, that means a top-up on an old R22 unit costs more than it did five years ago and will cost more again next year. On a 15-year-old machine, that rising cost is part of the case for replacement rather than repair.",
+            "Do not let anyone put R410A or R32 into an R22 system, or the reverse. The oils are incompatible — mineral oil for R22, POE for the newer gases — and the operating pressures are different. A mixed system will run, briefly, then fail expensively.",
+          ],
+        },
+        {
+          heading: "Living safely with R32",
+          paragraphs: [
+            "R32 is classified A2L: mildly flammable, not explosive, but not to be treated casually. That is why manufacturers require a minimum room volume per charge, why the outdoor unit must not sit next to a gas water heater or an open flame, and why brazing must be done with the system purged.",
+            "In a normal bedroom or living room in Malaysia, a correctly installed R32 split is safe. The risk appears when units are crammed into small enclosed spaces, when a leak goes unrepaired for months, or when someone attempts a DIY gas top-up with a can bought online.",
+            "If you ever smell gas near an indoor unit — a faint sweet chemical smell, not dust — switch the unit off at the breaker, ventilate the room, and get it checked before running it again. A refrigerant leak is also a cooling fault, so the two checks are the same visit.",
+          ],
+        },
+
       ],
       ms: [
         {
@@ -325,6 +530,31 @@ const legacyPosts: BlogPost[] = [
             "Jika juruteknik menawarkan untuk 'tambah dengan apa sahaja yang ada dalam van', tolak. Itu tanda paling jelas bahawa kerja itu tidak akan bertahan.",
           ],
         },
+        {
+          heading: "Apa maksud tambah gas untuk campuran",
+          paragraphs: [
+            "R410A ialah campuran hampir-azeotropik, bermakna ia mesti keluar dari silinder sebagai cecair dan tidak boleh dicampur dengan apa-apa lain. Menambah gas ke dalam sistem yang masih mengandungi sebahagian cas boleh diterima apabila refrigerannya sama; menambah gas berbeza ke dalamnya ialah cara sistem dimusnahkan.",
+            "Bagi ketiga-tiga refrigeran, sistem yang rendah telah kehilangan gas melalui kebocoran. Menambahnya memulihkan penyejukan untuk seketika dan tidak membaiki apa-apa. Urutan profesional ialah: cari kebocoran, baiki, uji tekanan, vakum, kemudian isi mengikut berat pada plat nama.",
+            "Jika juruteknik tidak dapat memberitahu berat yang diisi, mereka mengisi ikut rasa. Pada split 1.0 HP cas penuh biasanya sekitar 600 hingga 900 gram, dan angka itu tertulis pada unit luaran.",
+          ],
+        },
+        {
+          heading: "Mengapa servis R22 semakin mahal",
+          paragraphs: [
+            "Pengeluaran R22 sedang dihapuskan secara global di bawah Protokol Montreal, dan Malaysia tidak lagi membenarkan peralatan baharu menggunakannya. Sistem sedia ada masih boleh diservis, tetapi gasnya datang daripada stok pulih dan tebus guna, jadi bekalan menyusut setiap tahun sementara permintaan kekal hampir sama.",
+            "Secara praktikal, tambah gas pada unit R22 lama berharga lebih daripada lima tahun lalu dan akan berharga lebih lagi tahun depan. Pada mesin berusia 15 tahun, kos yang meningkat itu sebahagian daripada hujah untuk mengganti dan bukan membaiki.",
+            "Jangan biarkan sesiapa memasukkan R410A atau R32 ke dalam sistem R22, atau sebaliknya. Minyaknya tidak serasi — minyak mineral untuk R22, POE untuk gas lebih baharu — dan tekanan operasinya berbeza. Sistem bercampur akan berjalan sebentar, kemudian gagal dengan mahal.",
+          ],
+        },
+        {
+          heading: "Hidup selamat dengan R32",
+          paragraphs: [
+            "R32 dikelaskan A2L: mudah terbakar secara sederhana, bukan meletup, tetapi tidak boleh diambil mudah. Sebab itu pengeluar menetapkan isi padu bilik minimum bagi setiap cas, sebab itu unit luaran tidak boleh diletakkan bersebelahan pemanas air gas atau api terbuka, dan sebab itu pematerian mesti dilakukan dengan sistem dibersihkan.",
+            "Dalam bilik tidur atau ruang tamu biasa di Malaysia, split R32 yang dipasang betul adalah selamat. Risiko muncul apabila unit dijejalkan ke ruang tertutup kecil, apabila kebocoran tidak dibaiki berbulan-bulan, atau apabila seseorang cuba tambah gas sendiri dengan tin yang dibeli dalam talian.",
+            "Jika anda terhidu gas berhampiran unit dalaman — bau kimia manis samar, bukan habuk — matikan unit pada pemutus, sapu udara bilik, dan periksa sebelum menghidupkannya semula. Kebocoran refrigeran juga kerosakan penyejukan, jadi kedua-dua pemeriksaan itu lawatan yang sama.",
+          ],
+        },
+
       ],
       zh: [
         {
@@ -362,6 +592,31 @@ const legacyPosts: BlogPost[] = [
             "若技师说「车上有什么就加什么」，请拒绝。那是最清楚不过的信号：这份工作撑不久。",
           ],
         },
+        {
+          heading: "「补一点」对混合冷媒到底意味着什么",
+          paragraphs: [
+            "R410A 是近共沸混合制冷剂：必须从钢瓶里以液态出来，也不能跟别的冷媒混。系统里还剩一部分、用同一种冷媒补，是可以的；往里面灌另一种冷媒，就是毁机的开始。",
+            "这三种冷媒都一样：缺冷媒，就是漏了。补一点，冷度回来一阵子，什么都没修好。规范顺序是：找漏、修漏、打压、抽真空、按铭牌重量充填。",
+            "技师说不出准备充多少克，就是在凭手感加。1.0 匹挂机的完整充填量通常 600 到 900 克之间，这个数字就写在室外机上。",
+          ],
+        },
+        {
+          heading: "为什么 R22 的保养越来越贵",
+          paragraphs: [
+            "根据《蒙特利尔议定书》，R22 的生产在全球范围内正被淘汰，马来西亚也不再允许新设备使用。老机器仍可维修，但冷媒来自回收与再生库存，供给每年缩，需求几乎不变。",
+            "实际结果是：老 R22 机器加一次气，比五年前贵，明年还会更贵。对十五年的老机来说，这个不断上涨的数字，本身就是「换机比修机划算」的一部分理由。",
+            "别让任何人把 R410A 或 R32 灌进 R22 系统，反过来也不行。油不相容 —— R22 用矿物油，新冷媒用 POE —— 工作压力也不同。混过的系统会转一会儿，然后很贵地坏掉。",
+          ],
+        },
+        {
+          heading: "跟 R32 安全相处",
+          paragraphs: [
+            "R32 属于 A2L：微可燃，不是易爆，但也不能随便对待。所以厂家规定每份充填量对应的最小房间体积、室外机不能紧贴燃气热水器或明火，烧焊时必须先吹扫系统。",
+            "在马来西亚普通的卧室或客厅，装得规范的 R32 挂机是安全的。风险出现在：机器硬塞进封闭小空间、漏了几个月不修、或者有人拿网购的罐头自己加气。",
+            "如果室内机附近闻到气味 —— 淡淡的甜化学味，不是灰尘味 —— 先在断路器关掉，通风，检查过再重开。冷媒泄漏同时就是制冷故障，所以这两件事一次上门就能一起查。",
+          ],
+        },
+
       ],
     },
     related: {
@@ -384,7 +639,17 @@ const legacyPosts: BlogPost[] = [
       zh: "RM99 的活和 RM160 的活，不是同一件事的两个价钱。以下是两者各自停在哪儿，让您看得出对方报的是哪一项。",
     },
     date: "2026-12-01",
-    readingMinutes: 8,
+    readingMinutes: 7,
+    image: {
+      src: "/blog/chemical-wash-vs-basic-service.jpg",
+      width: 1200,
+      height: 630,
+      alt: {
+        en: "A dirty air-cond filter in grey water next to a disassembled indoor unit with its coil exposed",
+        ms: "Penapis aircond kotor dalam air kelabu di sebelah unit dalaman yang dibuka dengan gegelung terdedah",
+        zh: "脏滤网泡在灰水里，旁边是拆开、盘管外露的室内机",
+      },
+    },
     body: {
       en: [
         {
@@ -581,7 +846,17 @@ const legacyPosts: BlogPost[] = [
       zh: "保养是清洗，不是诊断。大多数「还是不够冷」的投诉就出在这个缺口上 —— 而且通常能在工单上看出来。",
     },
     date: "2026-12-01",
-    readingMinutes: 9,
+    readingMinutes: 7,
+    image: {
+      src: "/blog/aircond-not-cold-after-service.jpg",
+      width: 1200,
+      height: 630,
+      alt: {
+        en: "A homeowner checking the louvre of a wall-mounted air conditioner for cold air",
+        ms: "Pemilik rumah memeriksa louvre aircond dinding untuk merasai udara sejuk",
+        zh: "屋主伸手试探挂机出风口有没有冷风",
+      },
+    },
     body: {
       en: [
         {
@@ -805,7 +1080,17 @@ const legacyPosts: BlogPost[] = [
       zh: "指示灯闪烁不是故障，是讯息。以下是从机器里把码读出来的方法、常见码的含义，以及哪些可以放心先不管。",
     },
     date: "2026-12-01",
-    readingMinutes: 8,
+    readingMinutes: 7,
+    image: {
+      src: "/blog/aircond-blinking-light-error-codes.jpg",
+      width: 1200,
+      height: 630,
+      alt: {
+        en: "A small green LED blinking on the front panel of an air-cond indoor unit",
+        ms: "Lampu LED hijau kecil berkelip pada panel hadapan unit dalaman aircond",
+        zh: "室内机面板上一颗闪烁的绿色小指示灯",
+      },
+    },
     body: {
       en: [
         {
@@ -999,7 +1284,17 @@ const legacyPosts: BlogPost[] = [
       zh: "销售说变频省电。这是对的，但不是他们通常解释的那种对法 —— 而且那也不是买它的主要理由。",
     },
     date: "2026-12-01",
-    readingMinutes: 8,
+    readingMinutes: 6,
+    image: {
+      src: "/blog/inverter-vs-non-inverter-aircond.jpg",
+      width: 1200,
+      height: 630,
+      alt: {
+        en: "An older and a newer outdoor condenser unit side by side on a house wall",
+        ms: "Unit kondensor luaran lama dan baharu bersebelahan di dinding rumah",
+        zh: "墙上一旧一新两台室外冷凝器并排安装",
+      },
+    },
     body: {
       en: [
         {
@@ -1196,7 +1491,7 @@ const legacyPosts: BlogPost[] = [
       zh: "大多数保养报价只有一行字：「常规保养」。这是完整清单，让您能问清楚自己到底在为哪几项付钱。",
     },
     date: "2026-12-01",
-    readingMinutes: 7,
+    readingMinutes: 6,
     body: {
       en: [
         {
@@ -1384,7 +1679,7 @@ const legacyPosts: BlogPost[] = [
       zh: "「冷媒像汽油一样会用完」是这个行业里最贵的一句假话。这是五条、真正的说法，以及相信它们要付多少钱。",
     },
     date: "2026-12-01",
-    readingMinutes: 9,
+    readingMinutes: 6,
     body: {
       en: [
         {
@@ -1581,7 +1876,7 @@ const legacyPosts: BlogPost[] = [
       zh: "「三个月一次」和「一年一次」都不对。正确的间隔取决于四件您自己数得清的事。",
     },
     date: "2026-12-01",
-    readingMinutes: 7,
+    readingMinutes: 6,
     body: {
       en: [
         {
@@ -1766,7 +2061,7 @@ const legacyPosts: BlogPost[] = [
       zh: "十台漏水的室内机，八台是排水堵。剩下两台值得知道 —— 因为如果您又当成排水问题，代价是十倍。",
     },
     date: "2026-12-01",
-    readingMinutes: 8,
+    readingMinutes: 6,
     body: {
       en: [
         {
@@ -1954,7 +2249,7 @@ const legacyPosts: BlogPost[] = [
       zh: "同一台机的两份报价可以差四百令吉，而且两份都是诚实的。差别在那个行项上 —— 以下是怎么读懂它。",
     },
     date: "2026-12-01",
-    readingMinutes: 8,
+    readingMinutes: 6,
     body: {
       en: [
         {
@@ -2148,7 +2443,7 @@ const legacyPosts: BlogPost[] = [
       zh: "杀死一台机的不是压缩机。是三样更便宜的零件和一个习惯 —— 而这四样您都能盯住。",
     },
     date: "2026-12-01",
-    readingMinutes: 7,
+    readingMinutes: 5,
     body: {
       en: [
         {
@@ -2345,7 +2640,7 @@ const legacyPosts: BlogPost[] = [
       zh: "我们每周都在装这些机器，但我们不卖机器 —— 所以这是老实的版本：没有哪个品牌赢，有四件事比那个标更重要。",
     },
     date: "2026-12-01",
-    readingMinutes: 8,
+    readingMinutes: 6,
     body: {
       en: [
         {
@@ -2542,7 +2837,7 @@ const legacyPosts: BlogPost[] = [
       zh: "搬家是大多数机组报废的时候 —— 不是摔坏，而是冷媒被放掉、而不是回收。以下是怎么正经搬一台。",
     },
     date: "2026-12-01",
-    readingMinutes: 7,
+    readingMinutes: 5,
     body: {
       en: [
         {
@@ -2715,7 +3010,7 @@ const legacyPosts: BlogPost[] = [
       zh: "您不需要什么计算器 App。四个数 —— 匹数、小时、电价、星级 —— 就能算到一成以内，剩下的由习惯决定。",
     },
     date: "2026-12-01",
-    readingMinutes: 8,
+    readingMinutes: 5,
     body: {
       en: [
         {
@@ -2912,7 +3207,7 @@ const legacyPosts: BlogPost[] = [
       zh: "大多数 AMC 是按「每台每次」计价，而对响应时间几乎只字不提。这是把合同和口头承诺分开的八条清单。",
     },
     date: "2026-12-01",
-    readingMinutes: 8,
+    readingMinutes: 5,
     body: {
       en: [
         {
@@ -3124,7 +3419,7 @@ const legacyPosts: BlogPost[] = [
       zh: "被水泡过的机器和满是灰尘的机器都需要马上处理，但其中只有一种可以「洗之前先开一下」。搞混了，代价是一个压缩机。",
     },
     date: "2026-12-01",
-    readingMinutes: 7,
+    readingMinutes: 5,
     body: {
       en: [
         {

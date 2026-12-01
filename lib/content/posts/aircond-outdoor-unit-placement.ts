@@ -15,7 +15,7 @@ const post: BlogPost = {
     zh: "摆放位置决定了压缩机多费劲、夜里那面墙多吵，以及十年后那台机还在不在墙上。",
   },
   date: "2026-11-30",
-  readingMinutes: 6,
+  readingMinutes: 4,
   image: {
     src: "/blog/aircond-outdoor-unit-placement.jpg",
     width: 1200,

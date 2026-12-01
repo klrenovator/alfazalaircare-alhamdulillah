@@ -20,7 +20,19 @@ import {
 export function BlogPostPage({ locale, post }: { locale: Locale; post: BlogPost }) {
   const t = dictionaries[locale];
   const path = `${href(locale, "blog")}/${post.slug}`;
-  const others = posts.filter((item) => item.slug !== post.slug).slice(0, 2);
+  // Related guides: same category first, then the newest guides from elsewhere.
+  // Deterministic (date, then slug) so the same URL always renders the same
+  // links, and no post is left linked only from the index.
+  const byDate = [...posts].sort((a, b) =>
+    a.date === b.date ? a.slug.localeCompare(b.slug) : a.date < b.date ? 1 : -1,
+  );
+  const sameCategory = byDate.filter(
+    (item) => item.slug !== post.slug && item.categoryKey === post.categoryKey,
+  );
+  const elsewhere = byDate.filter(
+    (item) => item.slug !== post.slug && item.categoryKey !== post.categoryKey,
+  );
+  const others = [...sameCategory, ...elsewhere].slice(0, 3);
 
   const readingLabel =
     locale === "en" ? "min read" : locale === "ms" ? "min baca" : "分钟阅读";
@@ -94,7 +106,8 @@ export function BlogPostPage({ locale, post }: { locale: Locale; post: BlogPost 
                     alt={post.image.alt[locale]}
                     width={post.image.width}
                     height={post.image.height}
-                    priority
+                    preload
+                    fetchPriority="high"
                     sizes="(min-width: 1024px) 672px, 100vw"
                     className="h-auto w-full object-cover"
                   />

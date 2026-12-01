@@ -15,7 +15,7 @@ const post: BlogPost = {
     zh: "签之前十分钟能查的六件事 —— 以及那一件，通常代表机器已经走到尽头。",
   },
   date: "2026-11-30",
-  readingMinutes: 6,
+  readingMinutes: 4,
   image: {
     src: "/blog/aircond-used-home-checklist.jpg",
     width: 1200,

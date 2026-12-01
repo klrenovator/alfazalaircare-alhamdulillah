@@ -15,7 +15,7 @@ const post: BlogPost = {
     zh: "咔哒、嗡嗡、咕噜、咔一声 —— 是四种不同的毛病。听对了，就知道是「一把螺丝刀的事」还是「要修的事」。",
   },
   date: "2026-11-30",
-  readingMinutes: 6,
+  readingMinutes: 4,
   image: {
     src: "/blog/aircond-noise-causes.jpg",
     width: 1200,

@@ -20,7 +20,7 @@ const post: BlogPost = {
     zh: "三种保养等级各自在做什么、我们在吉隆坡与雪兰莪的收费，以及会让价格上下浮动的四件事。",
   },
   date: "2026-11-30",
-  readingMinutes: 8,
+  readingMinutes: 5,
   image: {
     src: "/blog/aircond-service-price-malaysia-2026.jpg",
     width: 1200,

@@ -19,7 +19,7 @@ const post: BlogPost = {
     zh: "多数公寓安装是被文件卡住的，不是被工程卡住的。这是工班带钻机上门前，您该先跟管理处谈妥的事。",
   },
   date: "2026-11-30",
-  readingMinutes: 7,
+  readingMinutes: 4,
   image: {
     src: "/blog/condo-aircond-installation-rules.jpg",
     width: 1200,

@@ -15,7 +15,7 @@ const post: BlogPost = {
     zh: "一张分诊表：打电话之前该试什么、什么要立刻停、哪些症状值得付上门检查费。",
   },
   date: "2026-11-30",
-  readingMinutes: 7,
+  readingMinutes: 4,
   image: {
     src: "/blog/aircond-troubleshooting-guide.jpg",
     width: 1200,

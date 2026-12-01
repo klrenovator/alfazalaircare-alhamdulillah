@@ -15,7 +15,7 @@ const post: BlogPost = {
     zh: "这不是迷信，也不是电费的事。这是压力、润滑油，以及那个换起来最贵的部件。",
   },
   date: "2026-11-30",
-  readingMinutes: 5,
+  readingMinutes: 4,
   image: {
     src: "/blog/aircond-3-minute-rule.jpg",
     width: 1200,

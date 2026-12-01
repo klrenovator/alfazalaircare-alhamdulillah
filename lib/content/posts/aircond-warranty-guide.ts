@@ -20,7 +20,7 @@ const post: BlogPost = {
     zh: "厂家保机器、安装方保施工、保养方保这次上门。多数纠纷，是把这三样混成一样。",
   },
   date: "2026-11-30",
-  readingMinutes: 6,
+  readingMinutes: 4,
   image: {
     src: "/blog/aircond-warranty-guide.jpg",
     width: 1200,

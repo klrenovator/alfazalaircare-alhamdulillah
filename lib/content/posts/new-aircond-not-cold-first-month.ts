@@ -15,7 +15,7 @@ const post: BlogPost = {
     zh: "头一个月里，几乎每一宗「不冷」投诉都是安装或匹数问题 —— 不是机器坏。这是分辨的方法。",
   },
   date: "2026-11-30",
-  readingMinutes: 6,
+  readingMinutes: 4,
   image: {
     src: "/blog/new-aircond-not-cold-first-month.jpg",
     width: 1200,

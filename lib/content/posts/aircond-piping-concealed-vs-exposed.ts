@@ -15,7 +15,7 @@ const post: BlogPost = {
     zh: "一条管路是四样东西捆在一起，而它走哪里，决定了您那面墙未来十年的样子。还有报阶段没人提的长度与落差限制。",
   },
   date: "2026-11-30",
-  readingMinutes: 7,
+  readingMinutes: 4,
   image: {
     src: "/blog/aircond-piping-concealed-vs-exposed.jpg",
     width: 1200,

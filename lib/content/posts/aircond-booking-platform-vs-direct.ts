@@ -20,7 +20,7 @@ const post: BlogPost = {
     zh: "平台卖的是选择与比价。它们不会给您那位明年还会回来的技师。这是各自适合的时机。",
   },
   date: "2026-11-30",
-  readingMinutes: 7,
+  readingMinutes: 4,
   image: {
     src: "/blog/aircond-booking-platform-vs-direct.jpg",
     width: 1200,

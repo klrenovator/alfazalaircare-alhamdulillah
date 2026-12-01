@@ -19,7 +19,7 @@ const post: BlogPost = {
     zh: "大多数提早报废的机器，是装坏的，不是造坏的。这是烂安装还没变成账单之前的模样。",
   },
   date: "2026-11-30",
-  readingMinutes: 8,
+  readingMinutes: 6,
   image: {
     src: "/blog/aircond-installation-mistakes.jpg",
     width: 1200,

@@ -15,7 +15,7 @@ const post: BlogPost = {
     zh: "在出租屋，没人去约保养；在短租房，没人知道怎么约。谁付钱、合约里该写什么，以及能保护双方的节奏。",
   },
   date: "2026-11-30",
-  readingMinutes: 6,
+  readingMinutes: 4,
   image: {
     src: "/blog/aircond-rental-airbnb-servicing.jpg",
     width: 1200,

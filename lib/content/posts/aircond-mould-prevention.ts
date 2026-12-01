@@ -15,7 +15,7 @@ const post: BlogPost = {
     zh: "霉菌只要三样：湿的表面、食物、温度。马来西亚的卧室每晚三样齐备 —— 所以解法是一套习惯，不是一瓶喷剂。",
   },
   date: "2026-11-30",
-  readingMinutes: 6,
+  readingMinutes: 4,
   image: {
     src: "/blog/aircond-mould-prevention.jpg",
     width: 1200,

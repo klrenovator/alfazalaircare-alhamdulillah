@@ -15,7 +15,7 @@ const post: BlogPost = {
     zh: "温度是最好办的部分。风往哪吹、机器多干净、湿盘管对小房间做了什么 —— 这些比遥控器上的数字更要紧。",
   },
   date: "2026-11-30",
-  readingMinutes: 6,
+  readingMinutes: 4,
   image: {
     src: "/blog/aircond-for-baby-kids-rooms.jpg",
     width: 1200,

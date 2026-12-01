@@ -15,7 +15,7 @@ const post: BlogPost = {
     zh: "店面不是放大版的卧室。玻璃门面、人流和楼高会改变负荷、设备，以及动工前必须拿到的批准。",
   },
   date: "2026-11-30",
-  readingMinutes: 7,
+  readingMinutes: 5,
   image: {
     src: "/blog/shoplot-office-aircond-installation.jpg",
     width: 1200,

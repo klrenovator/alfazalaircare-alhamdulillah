@@ -15,7 +15,7 @@ const post: BlogPost = {
     zh: "密闭系统不会「用掉」冷媒。压力低就是漏 —— 所以不查漏的加气，是替下一次上门付订金，不是维修。",
   },
   date: "2026-11-30",
-  readingMinutes: 6,
+  readingMinutes: 4,
   image: {
     src: "/blog/aircond-gas-leak-check.jpg",
     width: 1200,

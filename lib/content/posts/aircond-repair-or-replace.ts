@@ -19,7 +19,7 @@ const post: BlogPost = {
     zh: "四个问题决定：机龄、冷媒、坏的是哪个部件，以及这台机器已经修过几次。报价不在这四个里面。",
   },
   date: "2026-11-30",
-  readingMinutes: 7,
+  readingMinutes: 4,
   image: {
     src: "/blog/aircond-repair-or-replace.jpg",
     width: 1200,

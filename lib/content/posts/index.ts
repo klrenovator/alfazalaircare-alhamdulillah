@@ -6,6 +6,7 @@ import aircondAmcVsOneTimeService from "./aircond-amc-vs-one-time-service";
 import aircondBookingOptionsGuide from "./aircond-booking-options-guide";
 import aircondBookingPlatformVsDirect from "./aircond-booking-platform-vs-direct";
 import aircondElectricalRequirements from "./aircond-electrical-requirements";
+import aircondElectricityCostPerHour from "./aircond-electricity-cost-per-hour";
 import aircondEnergyLabelMeps from "./aircond-energy-label-meps";
 import aircondForBabyKidsRooms from "./aircond-for-baby-kids-rooms";
 import aircondGasLeakCheck from "./aircond-gas-leak-check";
@@ -17,6 +18,7 @@ import aircondInstallationTimeline from "./aircond-installation-timeline";
 import aircondMouldPrevention from "./aircond-mould-prevention";
 import aircondNoiseCauses from "./aircond-noise-causes";
 import aircondNotColdCauses from "./aircond-not-cold-causes";
+import aircondOldUnitDisposal from "./aircond-old-unit-disposal";
 import aircondOutdoorUnitPlacement from "./aircond-outdoor-unit-placement";
 import aircondPipingConcealedVsExposed from "./aircond-piping-concealed-vs-exposed";
 import aircondRemoteGuide from "./aircond-remote-guide";
@@ -49,6 +51,7 @@ export const posts: BlogPost[] = [
   aircondBookingOptionsGuide, // aircond-booking-options-guide
   aircondBookingPlatformVsDirect, // aircond-booking-platform-vs-direct
   aircondElectricalRequirements, // aircond-electrical-requirements
+  aircondElectricityCostPerHour, // aircond-electricity-cost-per-hour
   aircondEnergyLabelMeps, // aircond-energy-label-meps
   aircondForBabyKidsRooms, // aircond-for-baby-kids-rooms
   aircondGasLeakCheck, // aircond-gas-leak-check
@@ -60,6 +63,7 @@ export const posts: BlogPost[] = [
   aircondMouldPrevention, // aircond-mould-prevention
   aircondNoiseCauses, // aircond-noise-causes
   aircondNotColdCauses, // aircond-not-cold-causes
+  aircondOldUnitDisposal, // aircond-old-unit-disposal
   aircondOutdoorUnitPlacement, // aircond-outdoor-unit-placement
   aircondPipingConcealedVsExposed, // aircond-piping-concealed-vs-exposed
   aircondRemoteGuide, // aircond-remote-guide

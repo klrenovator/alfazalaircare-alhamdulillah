@@ -20,7 +20,7 @@ const post: BlogPost = {
     zh: "按「真的能改变 TNB 账单」排序。前三个不花钱，而两个很流行的做法几乎没有作用。",
   },
   date: "2026-11-30",
-  readingMinutes: 8,
+  readingMinutes: 4,
   image: {
     src: "/blog/reduce-aircond-electricity-bill.jpg",
     width: 1200,

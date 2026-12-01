@@ -19,7 +19,7 @@ const post: BlogPost = {
     zh: "霉味代表机器里在长东西，酸味代表有积水，化学味通常来自家里其它地方。这是分辨的办法。",
   },
   date: "2026-11-30",
-  readingMinutes: 7,
+  readingMinutes: 4,
   image: {
     src: "/blog/aircond-smelly-causes.jpg",
     width: 1200,

@@ -19,7 +19,7 @@ const post: BlogPost = {
     zh: "吹出来的风只是室温，通常跑不出七种原因。四种便宜、两种不便宜，还有一种代表压缩机已经没救了。",
   },
   date: "2026-11-30",
-  readingMinutes: 8,
+  readingMinutes: 5,
   image: {
     src: "/blog/aircond-not-cold-causes.jpg",
     width: 1200,

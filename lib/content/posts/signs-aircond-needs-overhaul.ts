@@ -15,7 +15,7 @@ const post: BlogPost = {
     zh: "清洗洗的是够得着的地方。大修是把机器拆下来，洗掉那些养了多年味道和弱风的根源。",
   },
   date: "2026-11-30",
-  readingMinutes: 6,
+  readingMinutes: 4,
   image: {
     src: "/blog/signs-aircond-needs-overhaul.jpg",
     width: 1200,

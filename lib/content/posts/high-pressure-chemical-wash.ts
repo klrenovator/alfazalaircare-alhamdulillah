@@ -15,7 +15,7 @@ const post: BlogPost = {
     zh: "多数滴水的机器没有坏，只是排不好。这是冲洗真正清掉的东西，以及它修不好的四个原因。",
   },
   date: "2026-11-30",
-  readingMinutes: 6,
+  readingMinutes: 4,
   image: {
     src: "/blog/high-pressure-chemical-wash.jpg",
     width: 1200,

@@ -15,7 +15,7 @@ const post: BlogPost = {
     zh: "有两件事，比一整年的普通灰尘更快把盘管填满。两件都不是「冲一下滤网」能解决的，其中一件还会磨损。",
   },
   date: "2026-11-30",
-  readingMinutes: 6,
+  readingMinutes: 4,
   image: {
     src: "/blog/post-haze-aircond-cleaning.jpg",
     width: 1200,

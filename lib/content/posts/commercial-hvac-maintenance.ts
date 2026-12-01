@@ -15,7 +15,7 @@ const post: BlogPost = {
     zh: "频率不是猜的：它来自使用时长、空气品质，以及停一次机要您多少钱。这是把它定下来的方法。",
   },
   date: "2026-11-30",
-  readingMinutes: 7,
+  readingMinutes: 4,
   image: {
     src: "/blog/commercial-hvac-maintenance.jpg",
     width: 1200,

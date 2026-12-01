@@ -15,7 +15,7 @@ const post: BlogPost = {
     zh: "马来西亚住家最常选的三個牌子，按维修技师看得见的东西比较：零件、维修、噪音、价格，以及什么会坏。",
   },
   date: "2026-11-30",
-  readingMinutes: 8,
+  readingMinutes: 4,
   image: {
     src: "/blog/best-aircond-brands-malaysia-2026.jpg",
     width: 1200,

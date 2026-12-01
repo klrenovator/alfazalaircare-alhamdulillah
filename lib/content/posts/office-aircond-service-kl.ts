@@ -15,7 +15,7 @@ const post: BlogPost = {
     zh: "该订什么、该坚持什么，以及怎么让工程不要压在上班时间中间。",
   },
   date: "2026-11-30",
-  readingMinutes: 6,
+  readingMinutes: 4,
   image: {
     src: "/blog/office-aircond-service-kl.jpg",
     width: 1200,

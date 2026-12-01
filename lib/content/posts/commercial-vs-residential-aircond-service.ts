@@ -15,7 +15,7 @@ const post: BlogPost = {
     zh: "同样的冷媒、同样的故障，但约束不同：作业时间、停机、记录、谁签字。价格和排期就跟着变。",
   },
   date: "2026-11-30",
-  readingMinutes: 6,
+  readingMinutes: 4,
   image: {
     src: "/blog/commercial-vs-residential-aircond-service.jpg",
     width: 1200,

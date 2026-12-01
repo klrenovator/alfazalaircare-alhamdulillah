@@ -20,7 +20,7 @@ const post: BlogPost = {
     zh: "两个牌子都做得不错。在马来西亚真正有分别的，是零件、维修可达性、噪音，以及机器老了以后的样子。",
   },
   date: "2026-11-30",
-  readingMinutes: 7,
+  readingMinutes: 4,
   image: {
     src: "/blog/daikin-vs-panasonic.jpg",
     width: 1200,

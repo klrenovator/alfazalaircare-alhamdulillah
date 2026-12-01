@@ -15,7 +15,7 @@ const post: BlogPost = {
     zh: "大部分安装缺陷当天就看得到，要到第三年才感觉得到。这份清单逐项核对，顺带回答装修、雨季和窗机那些老问题。",
   },
   date: "2026-11-30",
-  readingMinutes: 8,
+  readingMinutes: 5,
   image: {
     src: "/blog/aircond-installation-checklist.jpg",
     width: 1200,

@@ -19,7 +19,7 @@ const post: BlogPost = {
     zh: "一般壁挂机两到四小时，以及会把它拖成整整一天的四个因素。每个阶段该发生什么 —— 让您看得出有没有在赶工。",
   },
   date: "2026-11-30",
-  readingMinutes: 6,
+  readingMinutes: 4,
   image: {
     src: "/blog/aircond-installation-timeline.jpg",
     width: 1200,

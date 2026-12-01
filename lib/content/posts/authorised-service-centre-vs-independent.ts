@@ -15,7 +15,7 @@ const post: BlogPost = {
     zh: "授权中心更贵、更慢，但他们手里握着你的保用所依赖的那份记录。什么时候重要，什么时候根本不重要。",
   },
   date: "2026-11-30",
-  readingMinutes: 7,
+  readingMinutes: 4,
   image: {
     src: "/blog/authorised-service-centre-vs-independent.jpg",
     width: 1200,

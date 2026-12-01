@@ -15,7 +15,7 @@ const post: BlogPost = {
     zh: "RM99 优惠券本身不是骗局 —— 但这个价只在「什么都没坏」时才成立。预约之前，先看清细则。",
   },
   date: "2026-11-30",
-  readingMinutes: 7,
+  readingMinutes: 5,
   image: {
     src: "/blog/cheap-aircond-service-vouchers-and-ads.jpg",
     width: 1200,

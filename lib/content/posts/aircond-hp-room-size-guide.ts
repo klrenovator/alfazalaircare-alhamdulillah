@@ -15,7 +15,7 @@ const post: BlogPost = {
     zh: "同样的匹数，在不同牌子是不同的 BTU；同一个房间，朝向不同也需要不同匹数。这是第一次就选对的方法。",
   },
   date: "2026-11-30",
-  readingMinutes: 7,
+  readingMinutes: 4,
   image: {
     src: "/blog/aircond-hp-room-size-guide.jpg",
     width: 1200,

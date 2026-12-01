@@ -15,7 +15,7 @@ const post: BlogPost = {
     zh: "星数是那张贴纸上最没用的数字。制冷量、输入功率和年度耗电量，才告诉您它在马来西亚卧室里真实的花费。",
   },
   date: "2026-11-30",
-  readingMinutes: 6,
+  readingMinutes: 4,
   image: {
     src: "/blog/aircond-energy-label-meps.jpg",
     width: 1200,

@@ -15,7 +15,7 @@ const post: BlogPost = {
     zh: "独立回路、选型正确的断路器、能撑到线路末端的线径，以及接地。老房子常常四样都没有。",
   },
   date: "2026-11-30",
-  readingMinutes: 7,
+  readingMinutes: 4,
   image: {
     src: "/blog/aircond-electrical-requirements.jpg",
     width: 1200,
