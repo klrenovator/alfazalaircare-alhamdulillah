@@ -4,16 +4,21 @@ import type { BlogPost } from "@/lib/content/types";
 import aircondAmcVsOneTimeService from "./aircond-amc-vs-one-time-service";
 import aircondBookingPlatformVsDirect from "./aircond-booking-platform-vs-direct";
 import aircondElectricalRequirements from "./aircond-electrical-requirements";
+import aircondEnergyLabelMeps from "./aircond-energy-label-meps";
+import aircondForBabyKidsRooms from "./aircond-for-baby-kids-rooms";
 import aircondGasPriceMalaysia2026 from "./aircond-gas-price-malaysia-2026";
+import aircondHpRoomSizeGuide from "./aircond-hp-room-size-guide";
 import aircondInstallationMistakes from "./aircond-installation-mistakes";
 import aircondInstallationTimeline from "./aircond-installation-timeline";
 import aircondNotColdCauses from "./aircond-not-cold-causes";
 import aircondOutdoorUnitPlacement from "./aircond-outdoor-unit-placement";
 import aircondPipingConcealedVsExposed from "./aircond-piping-concealed-vs-exposed";
+import aircondRemoteGuide from "./aircond-remote-guide";
 import aircondRepairOrReplace from "./aircond-repair-or-replace";
 import aircondServicePriceMalaysia2026 from "./aircond-service-price-malaysia-2026";
 import aircondSmellyCauses from "./aircond-smelly-causes";
 import aircondWarrantyGuide from "./aircond-warranty-guide";
+import bestAircondBrandsMalaysia2026 from "./best-aircond-brands-malaysia-2026";
 import condoAircondInstallationRules from "./condo-aircond-installation-rules";
 import daikinVsPanasonic from "./daikin-vs-panasonic";
 import reduceAircondElectricityBill from "./reduce-aircond-electricity-bill";
@@ -22,16 +27,21 @@ export const posts: BlogPost[] = [
   aircondAmcVsOneTimeService, // aircond-amc-vs-one-time-service
   aircondBookingPlatformVsDirect, // aircond-booking-platform-vs-direct
   aircondElectricalRequirements, // aircond-electrical-requirements
+  aircondEnergyLabelMeps, // aircond-energy-label-meps
+  aircondForBabyKidsRooms, // aircond-for-baby-kids-rooms
   aircondGasPriceMalaysia2026, // aircond-gas-price-malaysia-2026
+  aircondHpRoomSizeGuide, // aircond-hp-room-size-guide
   aircondInstallationMistakes, // aircond-installation-mistakes
   aircondInstallationTimeline, // aircond-installation-timeline
   aircondNotColdCauses, // aircond-not-cold-causes
   aircondOutdoorUnitPlacement, // aircond-outdoor-unit-placement
   aircondPipingConcealedVsExposed, // aircond-piping-concealed-vs-exposed
+  aircondRemoteGuide, // aircond-remote-guide
   aircondRepairOrReplace, // aircond-repair-or-replace
   aircondServicePriceMalaysia2026, // aircond-service-price-malaysia-2026
   aircondSmellyCauses, // aircond-smelly-causes
   aircondWarrantyGuide, // aircond-warranty-guide
+  bestAircondBrandsMalaysia2026, // best-aircond-brands-malaysia-2026
   condoAircondInstallationRules, // condo-aircond-installation-rules
   daikinVsPanasonic, // daikin-vs-panasonic
   reduceAircondElectricityBill, // reduce-aircond-electricity-bill

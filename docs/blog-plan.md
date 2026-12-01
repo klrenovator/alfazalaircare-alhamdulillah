@@ -50,11 +50,11 @@ Status key: **live** = shipped and indexed · **next** = approved, being written
 | Guide | Covers | Status |
 | --- | --- | --- |
 | `daikin-vs-panasonic` | Daikin vs Panasonic · Service cost comparison | **live** |
-| `best-aircond-brands-malaysia-2026` | Best brands compared · Mitsubishi vs Daikin · Buyer's guide from technicians | next |
-| `aircond-hp-room-size-guide` | Is 1 HP enough for a bedroom · 1HP vs 1.5HP vs 2HP · What HP do I need | next |
-| `aircond-energy-label-meps` | How to read the energy label (MEPS) | next |
-| `aircond-remote-guide` | Remote symbols · Timer features · Dry mode vs cool mode | next |
-| `aircond-for-baby-kids-rooms` | Air-cond for baby and children's rooms | next |
+| `best-aircond-brands-malaysia-2026` | Best brands compared · Mitsubishi vs Daikin · Buyer's guide from technicians | **live** |
+| `aircond-hp-room-size-guide` | Is 1 HP enough for a bedroom · 1HP vs 1.5HP vs 2HP · What HP do I need | **live** |
+| `aircond-energy-label-meps` | How to read the energy label (MEPS) | **live** |
+| `aircond-remote-guide` | Remote symbols · Timer features · Dry mode vs cool mode | **live** |
+| `aircond-for-baby-kids-rooms` | Air-cond for baby and children's rooms | **live** |
 
 ## Maintenance
 
