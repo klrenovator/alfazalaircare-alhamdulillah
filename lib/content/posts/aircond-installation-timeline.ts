@@ -1,0 +1,194 @@
+import type { BlogPost } from "@/lib/content/types";
+
+/**
+ * "How long does it take" is usually asked so the customer knows whether to
+ * take leave. This answers it in hours, and explains what eats the hours.
+ */
+const post: BlogPost = {
+  slug: "aircond-installation-timeline",
+  categoryKey: "guides",
+  category: { en: "Installation", ms: "Pemasangan", zh: "安装" },
+  title: {
+    en: "How long does an air-cond installation take? An honest timeline",
+    ms: "Berapa lama pemasangan aircond diambil? Garis masa yang jujur",
+    zh: "装一台冷气要多久？一条诚实的时间线",
+  },
+  excerpt: {
+    en: "Two to four hours for a normal wall unit, and the four things that turn it into a full day. What should be happening at every stage, so you can tell if it is being rushed.",
+    ms: "Dua hingga empat jam untuk unit dinding biasa, dan empat perkara yang menjadikannya sehari penuh. Apa yang patut berlaku pada setiap peringkat, supaya anda tahu sama ada kerja itu dipercepatkan.",
+    zh: "一般壁挂机两到四小时，以及会把它拖成整整一天的四个因素。每个阶段该发生什么 —— 让您看得出有没有在赶工。",
+  },
+  date: "2026-11-30",
+  readingMinutes: 6,
+  image: {
+    src: "/blog/aircond-installation-timeline.jpg",
+    width: 1200,
+    height: 630,
+    alt: {
+      en: "An installer on a ladder drilling a wall for an air-cond bracket while a second installer unwinds copper pipe",
+      ms: "Pemasang di atas tangga menggerudi dinding untuk braket aircond sementara pemasang kedua menggulung paip tembaga",
+      zh: "一名安装工在梯子上为冷气支架钻孔，另一名在展开铜管",
+    },
+  },
+  body: {
+    en: [
+      {
+        heading: "The short answer",
+        paragraphs: [
+          "One standard wall-mounted unit, in a normal room, with the outdoor unit reachable: two to four hours from arrival to handover. A crew that knows the building can do two units in a day; three is a long day and usually means one of them was rushed.",
+          "Anything outside \"standard\" adds time proportionally, and the four things below are what turn a morning into a full day.",
+        ],
+      },
+      {
+        heading: "Where the hours actually go",
+        paragraphs: [
+          "Site survey and marking, about 20 minutes — where the indoor unit goes, where the outdoor unit fits, and the shortest route between them through the wall. This is the stage where a good installer asks about a wardrobe that is about to arrive, or a beam that cannot be drilled.",
+          "Mounting and drilling, 30 to 60 minutes. A concrete wall takes longer than plasterboard, and a 300 mm wall takes longer than 150 mm.",
+          "Pipe run, 30 to 90 minutes. Bending copper without kinking it, running the drain on a continuous fall, and taping the pair together neatly takes longer than running it badly.",
+          "Vacuum, 30 minutes minimum. This is the step that cannot be shortened — the pump needs time to pull the system down and hold it. A crew that is finished \"in twenty minutes\" did not vacuum.",
+          "Commissioning, 20 to 30 minutes: pressure readings, temperature difference across the coil, drain test, remote pairing, and a walkthrough of what you have.",
+        ],
+      },
+      {
+        heading: "The four things that make it a full day",
+        paragraphs: [
+          "A long pipe run. Beyond seven metres the work grows: more pipe, more brackets, more chance the outdoor unit ends up somewhere awkward. A fifteen-metre run through three rooms is a different job from a four-metre run through one wall.",
+          "Height. A high-floor unit with the outdoor unit on a ledge or a service yard means working at height, sometimes with rope access, sometimes with a permit from the building. That is not faster with more people — it is slower by design.",
+          "Concealed piping. If the pipes have to go inside a wall or a ceiling, the day includes cutting, routing and making good. Agree who patches and paints before the crew arrives.",
+          "An electrical point that does not exist. If the room has no dedicated circuit, the job becomes two trades. Sometimes that is a second visit.",
+        ],
+      },
+      {
+        heading: "What you should see, stage by stage",
+        paragraphs: [
+          "Before drilling: a discussion about position, and a check that the indoor unit will not blow directly onto a bed or a sofa. After mounting: a spirit level shown to you. During the pipe run: the drain falling continuously, with no upward section.",
+          "Before the gas is released: a vacuum pump connected and running, then held. After: gauge readings shown, and the drain tested with actual water, not a look.",
+          "If any of those is skipped, ask. A rushed installation still cools on day one — it fails in year two.",
+        ],
+      },
+      {
+        heading: "How to make the day shorter",
+        paragraphs: [
+          "Clear the room and the path to the outdoor unit. Move the furniture, take down what is on the wall, and make sure someone is home to answer questions about position.",
+          "Decide the unit positions before the crew arrives if you can. The single biggest delay in most installs is a fifteen-minute debate about which wall looks better.",
+          "Have the electrical point ready, or tell the installer in advance that it is not. That one sentence is often the difference between one visit and two.",
+        ],
+      },
+      {
+        heading: "What to expect on the invoice",
+        paragraphs: [
+          "Our standard installation is RM250 for a wall unit, which includes seven feet of pipe, wiring and drain, the vacuum, and the commissioning test. Beyond seven feet, or with a bracket, an extra electrical point or a second-storey outdoor position, those are separate line items.",
+          "Ask for those extras to be quoted before the visit, not discovered at 4 pm when the room is already drilled.",
+        ],
+      },
+    ],
+    ms: [
+      {
+        heading: "Jawapan ringkas",
+        paragraphs: [
+          "Satu unit dinding standard, dalam bilik biasa, dengan unit luar yang boleh dicapai: dua hingga empat jam dari ketibaan hingga penyerahan. Kru yang mengenali bangunan boleh siapkan dua unit dalam sehari; tiga bermakna hari yang panjang dan biasanya salah satunya dipercepatkan.",
+          "Apa-apa di luar \"standard\" menambah masa secara berkadar, dan empat perkara di bawah inilah yang mengubah pagi menjadi sehari penuh.",
+        ],
+      },
+      {
+        heading: "Ke mana jam itu sebenarnya pergi",
+        paragraphs: [
+          "Tinjauan lokasi dan penandaan, kira-kira 20 minit — di mana unit dalaman diletakkan, di mana unit luaran muat, dan laluan terpendek antara keduanya menembusi dinding. Di peringkat inilah pemasang yang baik bertanya tentang almari yang akan tiba, atau rasuk yang tidak boleh digerudi.",
+          "Pemasangan dan penggerudian, 30 hingga 60 minit. Dinding konkrit mengambil masa lebih lama daripada papan plaster, dan dinding 300 mm lebih lama daripada 150 mm.",
+          "Larian paip, 30 hingga 90 minit. Membengkokkan tembaga tanpa tersepit, mengalirkan saliran pada cerun berterusan, dan membalut kedua-duanya dengan kemas mengambil masa lebih lama daripada membuatnya secara semberono.",
+          "Vakum, sekurang-kurangnya 30 minit. Inilah langkah yang tidak boleh dipendekkan — pam memerlukan masa untuk menurunkan sistem dan menahannya. Kru yang \"siap dalam dua puluh minit\" tidak membuat vakum.",
+          "Pentauliahan, 20 hingga 30 minit: bacaan tekanan, perbezaan suhu merentasi gegelung, ujian saliran, pemasangan remote, dan penerangan tentang apa yang anda miliki.",
+        ],
+      },
+      {
+        heading: "Empat perkara yang menjadikannya sehari penuh",
+        paragraphs: [
+          "Larian paip panjang. Melebihi tujuh meter kerja bertambah: lebih banyak paip, lebih banyak braket, lebih besar kemungkinan unit luar berakhir di tempat janggal. Larian lima belas meter melalui tiga bilik ialah kerja yang berbeza daripada larian empat meter melalui satu dinding.",
+          "Ketinggian. Unit tingkat tinggi dengan unit luar di birai atau ruang servis bermakna bekerja pada ketinggian, kadangkala dengan akses tali, kadangkala dengan permit bangunan. Ia tidak menjadi lebih cepat dengan lebih ramai orang — ia lebih perlahan secara reka bentuk.",
+          "Paip tersembunyi. Jika paip perlu masuk dalam dinding atau siling, hari itu termasuk memotong, melalukan dan membaik pulih. Sepakati siapa yang menampal dan mengecat sebelum kru tiba.",
+          "Titik elektrik yang tidak ada. Jika bilik tiada litar khusus, kerja menjadi dua bidang. Kadangkala itu lawatan kedua.",
+        ],
+      },
+      {
+        heading: "Apa yang patut anda lihat, peringkat demi peringkat",
+        paragraphs: [
+          "Sebelum menggerudi: perbincangan tentang kedudukan, dan semakan bahawa unit dalaman tidak akan menghembus terus ke katil atau sofa. Selepas pemasangan: aras spirit ditunjukkan kepada anda. Semasa larian paip: saliran menurun berterusan, tanpa bahagian menaik.",
+          "Sebelum gas dilepaskan: pam vakum disambung dan berjalan, kemudian ditahan. Selepas: bacaan tolok ditunjukkan, dan saliran diuji dengan air sebenar, bukan hanya dipandang.",
+          "Jika mana-mana satu dilangkau, tanya. Pemasangan yang dipercepatkan tetap sejuk pada hari pertama — ia gagal pada tahun kedua.",
+        ],
+      },
+      {
+        heading: "Cara memendekkan hari itu",
+        paragraphs: [
+          "Kosongkan bilik dan laluan ke unit luar. Alihkan perabot, turunkan apa yang tergantung di dinding, dan pastikan ada orang di rumah untuk menjawab soalan tentang kedudukan.",
+          "Tentukan kedudukan unit sebelum kru tiba jika boleh. Kelewatan terbesar dalam kebanyakan pemasangan ialah perdebatan lima belas minit tentang dinding mana yang lebih cantik.",
+          "Sediakan titik elektrik, atau beritahu pemasang lebih awal bahawa ia tiada. Satu ayat itu selalunya perbezaan antara satu lawatan dan dua.",
+        ],
+      },
+      {
+        heading: "Apa yang dijangka pada invois",
+        paragraphs: [
+          "Pemasangan standard kami RM250 untuk unit dinding, termasuk tujuh kaki paip, pendawaian dan saliran, vakum, serta ujian pentauliahan. Melebihi tujuh kaki, atau dengan braket, titik elektrik tambahan atau kedudukan unit luar di tingkat dua, itu item berasingan.",
+          "Minta item tambahan itu disebut harga sebelum lawatan, bukan ditemui pada pukul 4 petang ketika bilik sudah digerudi.",
+        ],
+      },
+    ],
+    zh: [
+      {
+        heading: "简短的答案",
+        paragraphs: [
+          "一台标准壁挂机、普通房间、室外机够得着：从进门到交接两到四小时。熟悉这栋楼的工班，一天两台没问题；三台就是长工，通常代表其中一台在赶。",
+          "任何「不标准」都会按比例加时间，而下面这四件事，就是把一个上午变成一整天的那四件事。",
+        ],
+      },
+      {
+        heading: "时间到底花在哪里",
+        paragraphs: [
+          "看场地、定位置，约 20 分钟 —— 室内机放哪、室外机塞哪、中间穿墙的最短路线。这一步，好的师傅会问：是不是要买新衣柜？那道梁能不能钻？",
+          "打孔安装，30 到 60 分钟。混凝土墙比石膏板久，300 mm 的墙比 150 mm 的久。",
+          "走管，30 到 90 分钟。弯铜管不瘪、排水一路向下、两条管包扎整齐 —— 认真做，比随便做慢得多。",
+          "抽真空，至少 30 分钟。这一步没法缩短 —— 泵要把系统抽下去、再稳住。二十分钟就「完工」的，没抽。",
+          "调试，20 到 30 分钟：看压力、量盘管前后温差、试排水、配对遥控，再讲一遍您手上是什么。",
+        ],
+      },
+      {
+        heading: "会把它拖成整天的四件事",
+        paragraphs: [
+          "管拉得长。超过七米，活就变多：管更多、支架更多、室外机更容易落到尴尬的地方。穿三个房间拉十五米，和穿一道墙拉四米，是两份不同的工。",
+          "高度。高层、室外机在窄檐或服务阳台，就是在高处作业，有时要绳降、有时要管理处批文。多叫几个人不会更快 —— 它的慢是设计出来的。",
+          "暗管。管子要走墙里、天花板里，这一天就多了开槽、走管、收口。谁补墙、谁油漆，开工前讲好。",
+          "没有电源点。房间没有独立回路，这活就变成两个工种的事，有时就是第二次上门。",
+        ],
+      },
+      {
+        heading: "每个阶段您该看到什么",
+        paragraphs: [
+          "钻孔前：讨论位置，并确认室内机不会直接对着床或沙发吹。装好机后：把水平尺拿给您看。走管时：排管一路向下，中间没有往上的一段。",
+          "放冷媒前：真空泵接上、开动，然后保压。之后：给您看表压，排水要真的倒水试，不是看一眼。",
+          "哪一步被跳过，就问。赶出来的安装第一天照样冷 —— 它在第二年才出问题。",
+        ],
+      },
+      {
+        heading: "怎么让这一天变短",
+        paragraphs: [
+          "清空房间和通往室外机的路线。挪家具、取下墙上的东西，并确保有人在家，能回答「装哪边」的问题。",
+          "能提前定下两台机的位置就提前定。多数安装里最大的延误，是花十五分钟争论哪面墙好看。",
+          "把电源点准备好；没准备好，就提前说。这一句话，常常就是「一次上门」和「两次」的差别。",
+        ],
+      },
+      {
+        heading: "单子上该有什么",
+        paragraphs: [
+          "我们的标准安装是 RM250，壁挂机，含七英尺铜管、电线、排水、抽真空和调试。超过七英尺，或者要支架、加电源点、室外机装到二楼，都是另外列的项目。",
+          "请在上门前把这些加项问清楚价，不要等到下午四点、墙已经打了才发现。",
+        ],
+      },
+    ],
+  },
+  related: {
+    services: ["installation", "servicing"],
+    problems: ["waterLeaking", "notCooling"],
+  },
+};
+
+export default post;

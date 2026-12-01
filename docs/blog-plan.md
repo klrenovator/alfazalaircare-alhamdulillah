@@ -37,11 +37,11 @@ Status key: **live** = shipped and indexed · **next** = approved, being written
 | Guide | Covers | Status |
 | --- | --- | --- |
 | `aircond-installation-mistakes` | 10 costly installation mistakes · 5 essential rules for professional installation | **live** |
-| `aircond-installation-timeline` | How long installation takes (timeline) | next |
-| `condo-aircond-installation-rules` | Condo rules · JMB approval · High-floor installation | next |
-| `aircond-piping-concealed-vs-exposed` | Maximum piping distance · Concealed vs exposed piping | next |
-| `aircond-outdoor-unit-placement` | Where to place the outdoor unit · Outdoor bracket safety | next |
-| `aircond-electrical-requirements` | Breaker and wiring · Old house wiring · Power surge protection | next |
+| `aircond-installation-timeline` | How long installation takes (timeline) | **live** |
+| `condo-aircond-installation-rules` | Condo rules · JMB approval · High-floor installation | **live** |
+| `aircond-piping-concealed-vs-exposed` | Maximum piping distance · Concealed vs exposed piping | **live** |
+| `aircond-outdoor-unit-placement` | Where to place the outdoor unit · Outdoor bracket safety | **live** |
+| `aircond-electrical-requirements` | Breaker and wiring · Old house wiring · Power surge protection | **live** |
 | `shoplot-office-aircond-installation` | Shoplot and office installation · Ceiling cassette | next |
 | `aircond-installation-checklist` | 15-point pre-installation checklist · Before or after renovation · Rainy season · Split vs window unit | next |
 
