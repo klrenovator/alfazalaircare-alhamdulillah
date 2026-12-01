@@ -41,10 +41,23 @@ not published as pages on their own unless a page passes the quality gate.
 | Commercial | Bandar Sunway, Bukit Bintang, Damansara, KL Sentral, Port Klang, Setia Alam, SS15 Subang Jaya |
 | Kampung | Kampung Attap, Kampung Baru, Kampung Jawa, Kampung Melayu Ampang, Kampung Pandan, Kampung Sungai Penchala |
 
-## Proposed additions (not published; all `unconfirmed`)
+## Coverage decision (owner, this session)
 
-Each row needs: a real property-type difference, a real access difference, or a
-real fault pattern. If none exists, it stays a section on the parent page.
+The owner has confirmed coverage of **the entire Klang Valley plus Putrajaya**,
+including every sub-area and neighbourhood inside it. That settles the
+`confirmed: false` question for every locality below: all of them are now
+`confirmed` and are published, in batches, each with its own 3-language page.
+
+The quality rule still stands, and it is about the *copy*, not the coverage.
+Every locality below needs a real property-type difference, a real access
+difference, or a real fault pattern before its page is written. If none exists
+the locality is written as a section of its parent page instead of getting a
+thin page of its own — the anti-doorway gate is not overridden by the coverage
+decision.
+
+## Expansion queue (being published in batches)
+
+Status of each locality: `published`, `in progress`, or `queued`.
 
 ### Kuala Lumpur (districts and neighbourhoods)
 

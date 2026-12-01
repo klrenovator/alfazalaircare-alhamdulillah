@@ -53,6 +53,14 @@ import {
   ss15SubangJaya,
 } from "@/lib/content/areas/selangor-local";
 import {
+  bandarMenjalara,
+  bukitJalil,
+  desaParkcity,
+  keramat,
+  segambut,
+  sriHartamas,
+} from "@/lib/content/areas/kl-expansion";
+import {
   bandarUtama,
   kampungAttap,
   kampungJawa,
@@ -94,6 +102,12 @@ export const areas: AreaContent[] = [
   kampungAttap,
   kampungJawa,
   klSentral,
+  bukitJalil,
+  sriHartamas,
+  desaParkcity,
+  bandarMenjalara,
+  segambut,
+  keramat,
 
   // ── Selangor ────────────────────────────────────────────────────────────
   petalingJaya,

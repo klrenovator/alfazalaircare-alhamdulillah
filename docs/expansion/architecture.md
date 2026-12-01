@@ -159,12 +159,25 @@ Hard blockers regardless of score:
 | E | Location additions (top 12 by demand) | Only where the real-difference test passes |
 | F | Tier 3 brands, repair pages, commercial intents | After Search Console evidence |
 
-## Owner inputs needed before Phase B
+## Owner inputs: what is settled, what is still open
 
-1. Which brands we actually service and can name publicly.
-2. Real phone, WhatsApp, email and business address (currently placeholders).
-3. Price sign-off, so brand pages can quote the same figures.
-4. Workmanship warranty terms, so every brand page can state the same promise.
-5. Whether emergency, same-day and weekend service are genuinely offered.
+Settled by the owner in this session, and now the rule for every page:
 
-Until 1–4 land, brand pages can be drafted but must not be published.
+1. **Brands** — all 21 in `brand-database.md` are serviced and may be named.
+   Mitsubishi Heavy Industries is not serviced and never appears; "Mitsubishi"
+   means Mitsubishi Electric.
+2. **Coverage** — the whole of the Klang Valley plus Putrajaya, including every
+   sub-area and neighbourhood inside it. No locality in that footprint is
+   excluded from a page on grounds of distance.
+3. **Workmanship warranty** — **1 month** on every job. Stated the same way on
+   every service, brand and area page. Never described as longer.
+
+Still open:
+
+4. Real phone, WhatsApp, email and business address (currently placeholders).
+5. Price sign-off, so brand pages can quote the same figures as `pricing.ts`.
+6. Whether emergency, same-day and weekend service are genuinely offered. Until
+   confirmed, no page promises any of them.
+
+Brand and area pages may be published with 1–3 in place; 4–5 are placeholder
+values that must be swapped before launch, and 6 must stay unclaimed.
