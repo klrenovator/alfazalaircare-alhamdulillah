@@ -36,6 +36,16 @@ const PASSTHROUGH = [
   "/fonts",
 ];
 
+/**
+ * Anything with a file extension is an asset, not a page.
+ *
+ * No page URL on this site contains a dot, so this is unambiguous — and it is
+ * what makes `/blog/<slug>.jpg` work. Without it the rewrite sends the image to
+ * `/en/blog/<slug>.jpg`, which does not exist, and every post image 404s in
+ * production while the files sit happily in `public/`.
+ */
+const STATIC_FILE = /\.(?:jpg|jpeg|png|webp|avif|gif|svg|ico|txt|xml|json|webmanifest|woff2?|ttf|otf|mp4|webm|pdf)$/i;
+
 /** Every English URL that actually exists, so we do not rewrite junk. */
 function englishPaths(): Set<string> {
   const set = new Set<string>();
@@ -66,6 +76,8 @@ const EN_PATHS = englishPaths();
 
 export function middleware(request: NextRequest) {
   const { pathname, search } = request.nextUrl;
+
+  if (STATIC_FILE.test(pathname)) return NextResponse.next();
 
   if (PASSTHROUGH.some((prefix) => pathname === prefix || pathname.startsWith(`${prefix}/`))) {
     return NextResponse.next();

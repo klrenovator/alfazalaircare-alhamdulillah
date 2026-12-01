@@ -17,17 +17,17 @@ Status key: **live** = shipped and indexed · **next** = approved, being written
 | Guide | Covers (competitor headings) | Status |
 | --- | --- | --- |
 | `aircond-service-price-malaysia-2026` | Chemical wash price full breakdown · Basic/wash/overhaul price · Service price KL & Selangor · How much does service cost · AC service price guide | **live** |
-| `aircond-installation-price-guide-2026` | Installation cost full breakdown · Wall/cassette/window prices · Why installation is expensive · Full copper vs basic package · KL vs Selangor pricing · DIY vs RM199 install | next |
-| `aircond-gas-price-malaysia-2026` | Gas top-up price · Harga gas aircond · R32/R410A/R22 balancing · Top-up with vs without leak check | next |
-| `aircond-repair-or-replace` | Repair or replace cost guide · Inverter vs non-inverter repair cost | next |
-| `aircond-warranty-guide` | Installation warranty coverage · Service warranty comparison when hiring | next |
-| `aircond-amc-vs-one-time-service` | AMC vs one-time · Is AMC worth it (residential) · Maintenance contract | next |
+| `aircond-installation-cost-guide` *(existing)* | Installation cost full breakdown · Wall/cassette/window prices · Why installation is expensive · Full copper vs basic package · KL vs Selangor pricing · DIY vs RM199 install | **live** |
+| `aircond-gas-price-malaysia-2026` | Gas top-up price · Harga gas aircond · R32/R410A/R22 balancing · Top-up with vs without leak check | **live** |
+| `aircond-repair-or-replace` | Repair or replace cost guide · Inverter vs non-inverter repair cost | **live** |
+| `aircond-warranty-guide` | Installation warranty coverage · Service warranty comparison when hiring | **live** |
+| `aircond-amc-vs-one-time-service` | AMC vs one-time · Is AMC worth it (residential) · Maintenance contract | **live** |
 
 ## Booking and providers
 
 | Guide | Covers | Status |
 | --- | --- | --- |
-| `aircond-booking-platform-vs-direct` | Kaodim alternative · Recommend.my · ServisHero · Airtasker · "service near me" | next |
+| `aircond-booking-platform-vs-direct` | Kaodim alternative · Recommend.my · ServisHero · Airtasker · "service near me" | **live** |
 | `cheap-aircond-service-vouchers-and-ads` | Shopee voucher vs direct · Facebook/Instagram ads vs registered company · Is RM99 too cheap | next |
 | `authorised-service-centre-vs-independent` | Authorised service centre vs independent technician | next |
 | `aircond-booking-options-guide` | Same-day vs next-day · Online booking vs WhatsApp booking | next |
