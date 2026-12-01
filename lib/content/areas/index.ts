@@ -61,6 +61,12 @@ import {
   sriHartamas,
 } from "@/lib/content/areas/kl-expansion";
 import {
+  jinjang,
+  salakSouth,
+  setiawangsa,
+  sungaiBesi,
+} from "@/lib/content/areas/kl-expansion-b";
+import {
   bandarUtama,
   kampungAttap,
   kampungJawa,
@@ -108,6 +114,10 @@ export const areas: AreaContent[] = [
   bandarMenjalara,
   segambut,
   keramat,
+  setiawangsa,
+  sungaiBesi,
+  salakSouth,
+  jinjang,
 
   // ── Selangor ────────────────────────────────────────────────────────────
   petalingJaya,
