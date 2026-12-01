@@ -172,7 +172,7 @@ export function HomeHero({ locale }: { locale: Locale }) {
           {/*
             Hero media.
 
-            The still image stays the LCP element: it is `priority`-preloaded,
+            The still image stays the LCP element: it is `preload`-hinted,
             paints immediately even before the clip is fetched, and doubles as
             the poster. The clip itself is decorative — muted, looping, hidden
             from assistive tech, and skipped entirely for reduced-motion users
@@ -186,7 +186,8 @@ export function HomeHero({ locale }: { locale: Locale }) {
                 src={heroImage.src}
                 alt={heroImage.alt[locale]}
                 fill
-                priority
+                preload
+                fetchPriority="high"
                 sizes="(max-width: 1024px) 100vw, 520px"
                 className="object-cover"
               />

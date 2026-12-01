@@ -1,0 +1,187 @@
+import type { BlogPost } from "@/lib/content/types";
+
+const post: BlogPost = {
+  slug: "shoplot-office-aircond-installation",
+  categoryKey: "commercial",
+  category: { en: "Commercial", ms: "Komersial", zh: "商用" },
+  title: {
+    en: "Shoplot and office air-cond installation: cassette, ceiling or split, and what a business actually needs",
+    ms: "Pemasangan aircond kedai dan pejabat: kaset, siling atau split, dan apa yang perniagaan sebenarnya perlukan",
+    zh: "店面与办公室装冷气：卡式、天花机还是挂机，生意真正需要什么",
+  },
+  excerpt: {
+    en: "A shoplot is not a bigger bedroom. Glass frontage, foot traffic and ceiling height change the load, the equipment and the approvals you need before work starts.",
+    ms: "Kedai bukan bilik tidur yang lebih besar. Muka kaca, lalu lintas pelanggan dan ketinggian siling mengubah beban, peralatan dan kelulusan yang diperlukan sebelum kerja bermula.",
+    zh: "店面不是放大版的卧室。玻璃门面、人流和楼高会改变负荷、设备，以及动工前必须拿到的批准。",
+  },
+  date: "2026-11-30",
+  readingMinutes: 5,
+  image: {
+    src: "/blog/shoplot-office-aircond-installation.jpg",
+    width: 1200,
+    height: 630,
+    alt: {
+      en: "Technicians installing a ceiling cassette unit above a drop ceiling in a shoplot with a glass frontage",
+      ms: "Juruteknik memasang unit kaset siling di atas siling gantung di kedai bermuka kaca",
+      zh: "技师在有玻璃门面的店面里，于吊顶上方安装天花卡式机",
+    },
+  },
+  body: {
+    en: [
+      {
+        heading: "A shoplot is a different load problem",
+        paragraphs: [
+          "A 20 m² bedroom with one window needs roughly 1 to 1.5 HP. A 20 m² shoplot with a full glass frontage facing west, a door that opens every two minutes, and eight people inside can need double that. Sizing by floor area alone is how businesses end up with units that run all day and never quite cool.",
+          "Three things drive commercial heat gain: glass area and orientation, the number of people (each person is roughly 100 W of heat), and equipment — fridges, ovens, display chillers, servers, hair dryers, gym equipment.",
+          "If the shopfront is glass and unshaded, ask for a load calculation that counts it. A supplier who quotes purely on square feet is quoting a guess.",
+        ],
+      },
+      {
+        heading: "Cassette, ceiling-suspended, ducted or plain split",
+        paragraphs: [
+          "Ceiling cassette is the default for retail and offices: it sits in a 600×600 grid, distributes air in four directions, and looks intentional. It needs 250 to 300 mm of ceiling void, and it needs the void to be accessible for servicing.",
+          "Ceiling-suspended units suit long narrow spaces — a corridor, a workshop, a row of desks. Ducted systems suit rooms where you want no visible indoor unit at all, but they cost more, lose efficiency in the duct run, and hide problems where you cannot see them.",
+          "Wall-mounted splits remain the cheapest and easiest to service, and plenty of offices use them along a perimeter wall. They are a legitimate commercial choice, not a downgrade.",
+        ],
+      },
+      {
+        heading: "Approvals before anyone drills",
+        paragraphs: [
+          "If you are in a managed building or a strata shoplot, the JMB or management office controls outdoor unit placement, facade appearance, and often the hours work can happen. Get the approval in writing before the crew arrives; a bracket fixed in the wrong place can be ordered removed.",
+          "The condenser needs somewhere to reject heat. In a shoplot with a rear service yard, that yard may be shared, and blowing hot air into a neighbour's kitchen window is how disputes start.",
+          "If the shop needs three-phase power or a new sub-board, that is an electrical contractor's job and a separate approval from the supply authority. Plan it before the air-cond date, not after.",
+        ],
+      },
+      {
+        heading: "Sequence it with your fit-out",
+        paragraphs: [
+          "The correct order is: ceiling grid marked, pipe routes and drainage planned, air-cond rough-in done, then ceiling closed, then the final connection and commissioning. Doing it after the ceiling is up means cutting access panels or running surface trunking across a new paint job.",
+          "Drainage is the item that ruins shoplots. A cassette needs a fall to a discharge point, and if the ceiling void does not allow it, you need a condensate pump — which needs power, and which fails eventually. Design a gravity drain if there is any way to.",
+          "For a row of shoplots in a new development, check whether the developer provided a common condenser ledge and drainage points. Using them is cheaper and avoids a facade dispute later.",
+        ],
+      },
+      {
+        heading: "Trading hours and downtime",
+        paragraphs: [
+          "Most commercial installs happen after closing or on a Sunday, and that carries a premium of 20 to 30 per cent in labour. It is still usually cheaper than losing a day's takings.",
+          "A large install can be staged: indoor units and pipework one night, condensers and commissioning the next. Ask for a written sequence with what will and will not be working at the end of each night.",
+          "If the shop must stay open, expect containment — floor protection, dust sheets, and work zones. Say so up front; a crew that arrives without sheeting will make a mess of your stock.",
+        ],
+      },
+      {
+        heading: "What to expect afterwards",
+        paragraphs: [
+          "Commercial units run far more hours than domestic ones — 10 to 12 hours a day, six days a week. That changes the maintenance interval: filters every two to four weeks in-house, professional cleaning every three months, not every six.",
+          "Ask for a service schedule and a log book at handover, with each cassette labelled to match the schedule. Landlords and franchisors increasingly ask for that record, and a tenancy agreement may require it.",
+          "Finally, keep the as-built drawing — where the pipes run, where the drain discharges, which breaker feeds which unit. The next technician, possibly years later, will thank you, and it prevents someone drilling through a refrigerant line during a renovation.",
+        ],
+      },
+    ],
+    ms: [
+      {
+        heading: "Kedai ialah masalah beban yang berbeza",
+        paragraphs: [
+          "Bilik tidur 20 m² dengan satu tingkap memerlukan kira-kira 1 hingga 1.5 HP. Kedai 20 m² dengan muka kaca penuh menghadap barat, pintu yang terbuka setiap dua minit, dan lapan orang di dalam boleh memerlukan dua kali ganda. Menganggar mengikut keluasan lantai sahaja ialah cara perniagaan berakhir dengan unit yang berjalan sepanjang hari dan tidak cukup sejuk.",
+          "Tiga perkara mendorong penambahan haba komersial: keluasan dan orientasi kaca, bilangan orang (setiap orang kira-kira 100 W haba), dan peralatan — peti sejuk, ketuhar, pemapar sejuk, pelayan, pengering rambut, peralatan gim.",
+          "Jika muka kedai berkaca dan tidak berlindung, minta pengiraan beban yang mengambil kira perkara itu. Pembekal yang memberi sebut harga semata-mata berdasarkan kaki persegi sedang meneka.",
+        ],
+      },
+      {
+        heading: "Kaset, gantung siling, saluran atau split biasa",
+        paragraphs: [
+          "Kaset siling ialah lalai untuk runcit dan pejabat: ia masuk dalam grid 600×600, mengedar udara ke empat arah, dan kelihatan disengajakan. Ia memerlukan 250 hingga 300 mm ruang siling, dan ruang itu mesti boleh diakses untuk servis.",
+          "Unit gantung siling sesuai untuk ruang panjang dan sempit — koridor, bengkel, deretan meja. Sistem bersalur sesuai untuk bilik yang anda mahu tiada unit dalaman kelihatan langsung, tetapi lebih mahal, kehilangan kecekapan dalam laluan saluran, dan menyembunyikan masalah di tempat yang tidak dapat dilihat.",
+          "Split dinding kekal paling murah dan paling mudah diservis, dan banyak pejabat menggunakannya di sepanjang dinding perimeter. Ia pilihan komersial yang sah, bukan pengurangan.",
+        ],
+      },
+      {
+        heading: "Kelulusan sebelum sesiapa menggerudi",
+        paragraphs: [
+          "Jika anda di bangunan terurus atau kedai strata, JMB atau pejabat pengurusan mengawal kedudukan unit luaran, rupa fasad, dan sering juga waktu kerja dibenarkan. Dapatkan kelulusan bertulis sebelum krew tiba; pendakap yang dipasang di tempat salah boleh diarahkan ditanggalkan.",
+          "Kondensor perlukan tempat membuang haba. Di kedai dengan laman servis belakang, laman itu mungkin dikongsi, dan meniup udara panas ke tingkap dapur jiran ialah cara pertelingkahan bermula.",
+          "Jika kedai memerlukan kuasa tiga fasa atau papan kecil baharu, itu kerja kontraktor elektrik dan kelulusan berasingan daripada pihak bekalan. Rancangkannya sebelum tarikh aircond, bukan selepasnya.",
+        ],
+      },
+      {
+        heading: "Susun ia bersama kerja ubah suai",
+        paragraphs: [
+          "Urutan betul ialah: grid siling ditanda, laluan paip dan saliran dirancang, kerja kasar aircond siap, kemudian siling ditutup, kemudian sambungan akhir dan pentauliahan. Melakukannya selepas siling terpasang bermakna memotong panel akses atau membawa trunki permukaan merentasi cat baharu.",
+          "Saliran ialah perkara yang merosakkan kedai. Kaset perlukan kecerunan ke titik pembuangan, dan jika ruang siling tidak membenarkannya, anda perlukan pam kondensat — yang memerlukan kuasa, dan yang akhirnya rosak. Rancang saliran graviti jika ada apa-apa cara.",
+          "Untuk deretan kedai dalam pembangunan baharu, periksa sama ada pemaju menyediakan birai kondensor dan titik saliran bersama. Menggunakannya lebih murah dan mengelakkan pertikaian fasad kemudian.",
+        ],
+      },
+      {
+        heading: "Waktu perniagaan dan masa henti",
+        paragraphs: [
+          "Kebanyakan pemasangan komersial berlaku selepas tutup atau pada hari Ahad, dan itu membawa tambahan 20 hingga 30 peratus pada buruh. Ia masih selalunya lebih murah daripada kehilangan sehari jualan.",
+          "Pemasangan besar boleh dilakukan berperingkat: unit dalaman dan paip satu malam, kondensor dan pentauliahan malam berikutnya. Minta urutan bertulis dengan apa yang akan dan tidak akan berfungsi pada akhir setiap malam.",
+          "Jika kedai mesti kekal buka, jangkakan perlindungan — pelapik lantai, kain habuk, dan zon kerja. Nyatakan awal-awal; krew yang tiba tanpa penutup akan mengotorkan stok anda.",
+        ],
+      },
+      {
+        heading: "Apa yang dijangka selepas itu",
+        paragraphs: [
+          "Unit komersial berjalan jauh lebih lama daripada domestik — 10 hingga 12 jam sehari, enam hari seminggu. Itu mengubah selang penyelenggaraan: penapis setiap dua hingga empat minggu secara dalaman, pembersihan profesional setiap tiga bulan, bukan setiap enam.",
+          "Minta jadual servis dan buku log semasa serah tugas, dengan setiap kaset dilabel sepadan jadual. Tuan rumah dan francais semakin meminta rekod itu, dan perjanjian sewa mungkin mewajibkannya.",
+          "Akhir sekali, simpan lukisan sebagaimana-dibina — di mana paip berjalan, di mana saliran dibuang, pemutus mana memberi kuasa kepada unit mana. Juruteknik seterusnya, mungkin bertahun kemudian, akan berterima kasih, dan ia menghalang seseorang menggerudi menembusi talian refrigeran semasa ubah suai.",
+        ],
+      },
+    ],
+    zh: [
+      {
+        heading: "店面是另一种负荷问题",
+        paragraphs: [
+          "20 平方米、一扇窗的卧室大约 1 到 1.5 匹。20 平方米的店面、整面玻璃朝西、门每两分钟开一次、里面八个人 —— 可能要双倍。只按面积算匹数，就是商家最后得到「整天开着却总是不够冷」的原因。",
+          "商业热负荷有三个推手：玻璃面积与朝向、人数（每人约 100 W 热量）、设备 —— 冰箱、烤箱、冷藏展示柜、服务器、吹风机、健身器材。",
+          "门面是玻璃又没有遮阳的，要求对方把这块算进负荷计算里。只按平方英尺报价的供应商，是在猜。",
+        ],
+      },
+      {
+        heading: "卡式、吊顶机、风管机，还是普通挂机",
+        paragraphs: [
+          "天花卡式是零售和办公室的默认选择：嵌进 600×600 的吊顶格，四面送风，看起来是设计过的。它要 250 到 300 mm 的吊顶空间，而且这块空间必须留检修口。",
+          "吊顶机适合长而窄的空间 —— 走廊、工场、一排座位。风管机适合完全不想看到室内机的房间，但更贵、风管段损耗效率，而且把问题藏在你看不见的地方。",
+          "挂机仍然最便宜、最好修，很多办公室沿外墙一排就是挂机。这是正当的商业选择，不是降级。",
+        ],
+      },
+      {
+        heading: "动钻之前的批准",
+        paragraphs: [
+          "在有管理的建筑或分层店面里，JMB 或管理处管室外机位置、外立面观感，往往还管可以施工的时段。开工前拿到书面批准；支架装错位置，是可以被要求拆掉的。",
+          "冷凝器要有地方排热。店面后面的后勤院子可能是共用的，把热风对着邻居厨房窗吹，就是纠纷的开始。",
+          "如果店要三相电或新增分电箱，那是电气承包商的事，还要另外向供电方申请。排在装冷气之前办，不是之后。",
+        ],
+      },
+      {
+        heading: "和装修排好顺序",
+        paragraphs: [
+          "正确顺序是：吊顶网格放线、管道与排水走线定案、冷气粗装完成、封板、最后接驳与调试。等吊顶封好才做，就得开检修口，或者沿着新漆的墙走明管。",
+          "排水是毁掉店面的那一项。卡式机要有坡度通到排水点；吊顶空间做不到，就得上冷凝水泵 —— 要电，而且迟早会坏。只要有任何办法，都设计成重力排水。",
+          "新开发项目的整排店面，先确认开发商有没有留共用冷凝器平台和排水点。用了更便宜，也免掉日后外立面的争议。",
+        ],
+      },
+      {
+        heading: "营业时间与停工",
+        paragraphs: [
+          "多数商业安装排在打烊后或周日，人工要加 20 到 30%。通常还是比损失一天营业额便宜。",
+          "大工程可以分段：第一晚装室内机和管路，第二晚装冷凝器并调试。要求一份书面顺序表，写清每晚收工时什么能用、什么不能用。",
+          "店必须照常营业的，就要有防护 —— 地面保护、防尘布、施工分区。提前讲明；不带保护材料就进场的队伍，会把你的货弄脏。",
+        ],
+      },
+      {
+        heading: "之后该期待什么",
+        paragraphs: [
+          "商用机运行时间远多于家用 —— 一天 10 到 12 小时，一周六天。保养周期因此不同：滤网自己每两到四周洗，专业清洗每三个月一次，不是每半年。",
+          "交接时要一份保养排程和一本记录簿，每台卡式机贴的标签要和排程对得上。房东和连锁总部越来越会要这份记录，租约也可能写明。",
+          "最后，留着竣工图 —— 管路怎么走、排水排到哪、哪个断路器供哪台机。几年后的下一位技师会感谢你，也能防止有人在装修时一钻打通冷媒管。",
+        ],
+      },
+    ],
+  },
+  related: {
+    services: ["installation", "commercial"],
+    problems: ["notCooling", "weakAirflow"],
+  },
+};
+
+export default post;

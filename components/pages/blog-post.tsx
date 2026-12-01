@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { ArrowLeft, ArrowRight, CalendarDays, Clock } from "lucide-react";
 import { PageHeader } from "@/components/page-header";
@@ -8,6 +9,7 @@ import { problemByRoute, serviceByRoute } from "@/lib/content";
 import { dictionaries } from "@/lib/i18n/dictionary";
 import type { Locale } from "@/lib/i18n/config";
 import { href } from "@/lib/i18n/routes";
+import { siteUrl } from "@/lib/site";
 import type { BlogPost } from "@/lib/content/types";
 import {
   getArticleSchema,
@@ -18,7 +20,19 @@ import {
 export function BlogPostPage({ locale, post }: { locale: Locale; post: BlogPost }) {
   const t = dictionaries[locale];
   const path = `${href(locale, "blog")}/${post.slug}`;
-  const others = posts.filter((item) => item.slug !== post.slug).slice(0, 2);
+  // Related guides: same category first, then the newest guides from elsewhere.
+  // Deterministic (date, then slug) so the same URL always renders the same
+  // links, and no post is left linked only from the index.
+  const byDate = [...posts].sort((a, b) =>
+    a.date === b.date ? a.slug.localeCompare(b.slug) : a.date < b.date ? 1 : -1,
+  );
+  const sameCategory = byDate.filter(
+    (item) => item.slug !== post.slug && item.categoryKey === post.categoryKey,
+  );
+  const elsewhere = byDate.filter(
+    (item) => item.slug !== post.slug && item.categoryKey !== post.categoryKey,
+  );
+  const others = [...sameCategory, ...elsewhere].slice(0, 3);
 
   const readingLabel =
     locale === "en" ? "min read" : locale === "ms" ? "min baca" : "分钟阅读";
@@ -44,6 +58,7 @@ export function BlogPostPage({ locale, post }: { locale: Locale; post: BlogPost 
             description: post.excerpt[locale],
             path,
             datePublished: post.date,
+            image: post.image ? `${siteUrl}${post.image.src}` : undefined,
           }),
           getBreadcrumbSchema([
             { name: t.nav.home, path: href(locale, "home") },
@@ -83,6 +98,23 @@ export function BlogPostPage({ locale, post }: { locale: Locale; post: BlogPost 
       <section className="bg-white py-12 sm:py-14 lg:py-16">
         <div className="container-page grid gap-10 lg:grid-cols-[1fr_18rem] lg:gap-14">
           <article className="min-w-0 max-w-2xl">
+            {post.image ? (
+              <figure className="mb-8">
+                <div className="overflow-hidden rounded-2xl border border-border bg-muted">
+                  <Image
+                    src={post.image.src}
+                    alt={post.image.alt[locale]}
+                    width={post.image.width}
+                    height={post.image.height}
+                    preload
+                    fetchPriority="high"
+                    sizes="(min-width: 1024px) 672px, 100vw"
+                    className="h-auto w-full object-cover"
+                  />
+                </div>
+              </figure>
+            ) : null}
+
             {post.body[locale].map((section) => (
               <section key={section.heading} className="mb-8 last:mb-0">
                 <h2 className="font-display text-[1.35rem] font-extrabold leading-snug tracking-tight text-ink-950">
