@@ -186,6 +186,7 @@ export function getArticleSchema({
   path,
   datePublished,
   dateModified,
+  image,
 }: {
   locale: Locale;
   headline: string;
@@ -193,6 +194,8 @@ export function getArticleSchema({
   path: string;
   datePublished: string;
   dateModified?: string;
+  /** Absolute URL of the post's photograph. */
+  image?: string;
 }) {
   return {
     "@type": "Article",
@@ -205,6 +208,7 @@ export function getArticleSchema({
     author: { "@id": organizationId },
     publisher: { "@id": organizationId },
     isPartOf: { "@id": `${websiteId}-${locale}` },
+    ...(image ? { image: [image] } : {}),
   };
 }
 

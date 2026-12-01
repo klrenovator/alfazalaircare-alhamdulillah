@@ -383,6 +383,9 @@ export async function generateMetadata({
         publishedTime: post.date,
         pathOverride: `${routes.blog[locale]}/${post.slug}`,
         slugOverride: post.slug,
+        // A shared social card is a wasted card; each guide gets its own.
+        image: post.image?.src,
+        imageAlt: post.image?.alt[locale],
       });
     }
     case "category": {

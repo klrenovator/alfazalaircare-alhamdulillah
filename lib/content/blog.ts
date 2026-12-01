@@ -1,4 +1,5 @@
 import type { BlogPost } from "@/lib/content/types";
+import { posts as expansionPosts } from "./posts";
 
 /**
  * Guides. Each post is fully translated; the slug is identical across locales
@@ -7,7 +8,7 @@ import type { BlogPost } from "@/lib/content/types";
  * Only posts with genuine, verifiable substance ship. No filler, no
  * keyword-stuffed thin content.
  */
-export const posts: BlogPost[] = [
+const legacyPosts: BlogPost[] = [
   {
     slug: "aircond-hp-btu-sizing",
     categoryKey: "guides",
@@ -3303,6 +3304,16 @@ export const posts: BlogPost[] = [
     },
   },
 ];
+
+/**
+ * Every guide on the site.
+ *
+ * `legacyPosts` is the first batch (kept in this file because it was written as
+ * one coherent set); everything since lives in `lib/content/posts/<slug>.ts`,
+ * one file per post, aggregated by `lib/content/posts/index.ts`. Splitting them
+ * that way means adding a guide touches exactly one small file.
+ */
+export const posts: BlogPost[] = [...legacyPosts, ...expansionPosts];
 
 export const postBySlug = (slug: string) => posts.find((post) => post.slug === slug);
 

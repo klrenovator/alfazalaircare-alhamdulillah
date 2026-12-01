@@ -103,6 +103,20 @@ export interface AreaContent {
   confirmed: boolean;
 }
 
+/**
+ * The photograph that sits with a post.
+ *
+ * One image per post, generated for that topic, always 1200 × 675 (16:9). The
+ * alt text is translated: a screen reader in Malay should not be read English.
+ */
+export interface BlogImage {
+  /** Public path, e.g. `/blog/aircond-not-cold.jpg`. */
+  src: string;
+  width: number;
+  height: number;
+  alt: Localized;
+}
+
 export interface BlogPost {
   slug: string;
   /** Stable grouping key; also used for the blog index filter. */
@@ -114,6 +128,8 @@ export interface BlogPost {
   date: string;
   readingMinutes: number;
   body: Localized<{ heading: string; paragraphs: string[] }[]>;
+  /** Hero photograph and card thumbnail for the post. */
+  image?: BlogImage;
   faqs?: Localized<Faq[]>;
   /**
    * The cross-links the architecture doc requires of every post: at least one

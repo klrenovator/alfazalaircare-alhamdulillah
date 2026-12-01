@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight, CalendarDays, Clock } from "lucide-react";
 import { PageHeader } from "@/components/page-header";
@@ -87,8 +88,19 @@ export function BlogIndexPage({ locale }: { locale: Locale }) {
             <article key={post.slug} className="flex">
               <Link
                 href={`${href(locale, "blog")}/${post.slug}`}
-                className="group flex h-full flex-col rounded-2xl border border-border bg-white p-5 transition hover:-translate-y-0.5 hover:border-brand-200 hover:shadow-lift"
+                className="group flex h-full flex-col overflow-hidden rounded-2xl border border-border bg-white transition hover:-translate-y-0.5 hover:border-brand-200 hover:shadow-lift"
               >
+                {post.image ? (
+                  <Image
+                    src={post.image.src}
+                    alt={post.image.alt[locale]}
+                    width={post.image.width}
+                    height={post.image.height}
+                    sizes="(min-width: 1024px) 380px, (min-width: 640px) 50vw, 100vw"
+                    className="aspect-[16/9] w-full object-cover"
+                  />
+                ) : null}
+                <div className="flex flex-1 flex-col p-5">
                 <span className="text-[10.5px] font-bold uppercase tracking-[0.14em] text-brand-700">
                   {post.category[locale]}
                 </span>
@@ -118,6 +130,7 @@ export function BlogIndexPage({ locale }: { locale: Locale }) {
                     className="size-3.5 transition group-hover:translate-x-0.5"
                   />
                 </span>
+                </div>
               </Link>
             </article>
           ))}

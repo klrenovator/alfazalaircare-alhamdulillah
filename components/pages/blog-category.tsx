@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { ArrowLeft, ArrowRight, CalendarDays, Clock } from "lucide-react";
 import { PageHeader } from "@/components/page-header";
@@ -100,8 +101,19 @@ export function BlogCategoryPage({
                 <li key={post.slug}>
                   <Link
                     href={postHref(locale, post.slug)}
-                    className="group flex h-full flex-col rounded-2xl border border-border bg-white p-5 transition hover:border-brand-200 hover:shadow-sm"
+                    className="group flex h-full flex-col overflow-hidden rounded-2xl border border-border bg-white transition hover:border-brand-200 hover:shadow-sm"
                   >
+                    {post.image ? (
+                      <Image
+                        src={post.image.src}
+                        alt={post.image.alt[locale]}
+                        width={post.image.width}
+                        height={post.image.height}
+                        sizes="(min-width: 640px) 420px, 100vw"
+                        className="aspect-[16/9] w-full object-cover"
+                      />
+                    ) : null}
+                    <div className="flex flex-1 flex-col p-5">
                     <div className="flex items-center gap-3 text-[11px] text-ink-400">
                       <span className="inline-flex items-center gap-1">
                         <CalendarDays aria-hidden className="size-3" />
@@ -125,6 +137,7 @@ export function BlogCategoryPage({
                         className="size-3 transition group-hover:translate-x-0.5"
                       />
                     </span>
+                    </div>
                   </Link>
                 </li>
               ))}

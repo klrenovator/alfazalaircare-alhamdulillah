@@ -1,0 +1,107 @@
+# Blog coverage plan
+
+The owner supplied ~135 competitor headings. Many of them are the same guide
+written twice — six different "how much does air-cond service cost" titles, four
+comparisons of the same two brands, five "top service in <town>" pages. Shipping
+all of them as separate pages would make our own pages compete with each other
+for the same query, which is how a blog ends up with 135 URLs and no rankings.
+
+So every supplied heading is mapped to **one** guide, and near-duplicates become
+sections inside it. A guide is only listed if it carries genuine substance: real
+faults, real prices, real installation rules — not a rewritten competitor page.
+
+Status key: **live** = shipped and indexed · **next** = approved, being written.
+
+## Pricing
+
+| Guide | Covers (competitor headings) | Status |
+| --- | --- | --- |
+| `aircond-service-price-malaysia-2026` | Chemical wash price full breakdown · Basic/wash/overhaul price · Service price KL & Selangor · How much does service cost · AC service price guide | **live** |
+| `aircond-installation-price-guide-2026` | Installation cost full breakdown · Wall/cassette/window prices · Why installation is expensive · Full copper vs basic package · KL vs Selangor pricing · DIY vs RM199 install | next |
+| `aircond-gas-price-malaysia-2026` | Gas top-up price · Harga gas aircond · R32/R410A/R22 balancing · Top-up with vs without leak check | next |
+| `aircond-repair-or-replace` | Repair or replace cost guide · Inverter vs non-inverter repair cost | next |
+| `aircond-warranty-guide` | Installation warranty coverage · Service warranty comparison when hiring | next |
+| `aircond-amc-vs-one-time-service` | AMC vs one-time · Is AMC worth it (residential) · Maintenance contract | next |
+
+## Booking and providers
+
+| Guide | Covers | Status |
+| --- | --- | --- |
+| `aircond-booking-platform-vs-direct` | Kaodim alternative · Recommend.my · ServisHero · Airtasker · "service near me" | next |
+| `cheap-aircond-service-vouchers-and-ads` | Shopee voucher vs direct · Facebook/Instagram ads vs registered company · Is RM99 too cheap | next |
+| `authorised-service-centre-vs-independent` | Authorised service centre vs independent technician | next |
+| `aircond-booking-options-guide` | Same-day vs next-day · Online booking vs WhatsApp booking | next |
+
+## Installation
+
+| Guide | Covers | Status |
+| --- | --- | --- |
+| `aircond-installation-mistakes` | 10 costly installation mistakes · 5 essential rules for professional installation | **live** |
+| `aircond-installation-timeline` | How long installation takes (timeline) | next |
+| `condo-aircond-installation-rules` | Condo rules · JMB approval · High-floor installation | next |
+| `aircond-piping-concealed-vs-exposed` | Maximum piping distance · Concealed vs exposed piping | next |
+| `aircond-outdoor-unit-placement` | Where to place the outdoor unit · Outdoor bracket safety | next |
+| `aircond-electrical-requirements` | Breaker and wiring · Old house wiring · Power surge protection | next |
+| `shoplot-office-aircond-installation` | Shoplot and office installation · Ceiling cassette | next |
+| `aircond-installation-checklist` | 15-point pre-installation checklist · Before or after renovation · Rainy season · Split vs window unit | next |
+
+## Buying and equipment
+
+| Guide | Covers | Status |
+| --- | --- | --- |
+| `daikin-vs-panasonic` | Daikin vs Panasonic · Service cost comparison | **live** |
+| `best-aircond-brands-malaysia-2026` | Best brands compared · Mitsubishi vs Daikin · Buyer's guide from technicians | next |
+| `aircond-hp-room-size-guide` | Is 1 HP enough for a bedroom · 1HP vs 1.5HP vs 2HP · What HP do I need | next |
+| `aircond-energy-label-meps` | How to read the energy label (MEPS) | next |
+| `aircond-remote-guide` | Remote symbols · Timer features · Dry mode vs cool mode | next |
+| `aircond-for-baby-kids-rooms` | Air-cond for baby and children's rooms | next |
+
+## Maintenance
+
+| Guide | Covers | Status |
+| --- | --- | --- |
+| `aircond-smelly-causes` | Fix smelly air-cond · Kenapa aircond berbau busuk | **live** |
+| `aircond-servicing-calendar` | How often to service · 6 vs 12 months · Servicing calendar · Monsoon care | next |
+| `diy-cleaning-vs-chemical-wash` | DIY cleaning vs chemical wash · How to clean the filter | next |
+| `aircond-mould-prevention` | Mould prevention in Malaysian homes | next |
+| `post-haze-aircond-cleaning` | Post-haze cleaning · Cleaning after renovation | next |
+| `aircond-noise-causes` | Aircond bunyi bising · 7 causes and fixes | next |
+| `aircond-old-unit-disposal` | Old unit disposal and replacement | next |
+| `aircond-rental-airbnb-servicing` | Rental and Airbnb servicing · Tenant vs homeowner responsibility | next |
+
+## Troubleshooting
+
+| Guide | Covers | Status |
+| --- | --- | --- |
+| `aircond-not-cold-causes` | Running but not cold · 7 common causes | **live** |
+| `aircond-troubleshooting-guide` | Diagnose before you book · 10 common problems | next |
+| `aircond-3-minute-rule` | The 3-minute restart rule | next |
+| `new-aircond-not-cold-first-month` | New unit not cold in month one | next |
+| `aircond-used-home-checklist` | Checklist for a used home | next |
+
+## Technical
+
+| Guide | Covers | Status |
+| --- | --- | --- |
+| `signs-aircond-needs-overhaul` | 5 signs it needs an overhaul, not a wash | next |
+| `high-pressure-chemical-wash` | Why a high-pressure wash fixes a leaking unit | next |
+| `aircond-gas-leak-check` | Top-up with vs without leak check · precision balancing | next |
+
+## Energy and commercial
+
+| Guide | Covers | Status |
+| --- | --- | --- |
+| `reduce-aircond-electricity-bill` | 12 tips that move the bill · High TNB bill | **live** |
+| `aircond-electricity-cost-per-hour` | Cost of one hour · Monthly running cost | next |
+| `commercial-vs-residential-aircond-service` | Commercial vs residential servicing | next |
+| `commercial-hvac-maintenance` | Commercial HVAC maintenance KL & Selangor | next |
+| `office-aircond-service-kl` | Office air-cond service for businesses | next |
+
+## Deliberately not written
+
+- **"Top air-cond service in <town>" pages** (Klang, Shah Alam, Puchong, Subang
+  Jaya, Petaling Jaya). We already rank those places with real area pages that
+  describe access, housing type and travel time. A blog post listing ourselves
+  first is the pattern we were asked not to copy.
+- **Duplicate titles.** Where two supplied headings differ only in wording, one
+  guide carries both — see the mapping above.
