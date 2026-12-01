@@ -1492,6 +1492,16 @@ const legacyPosts: BlogPost[] = [
     },
     date: "2026-12-01",
     readingMinutes: 6,
+    image: {
+      src: "/blog/aircond-maintenance-checklist.jpg",
+      width: 1200,
+      height: 630,
+      alt: {
+        en: "A blank checklist on a clipboard beside a washed filter drying on a cloth",
+        ms: "Senarai semak kosong di atas papan klip di sebelah penapis yang dicuci sedang kering",
+        zh: "夹板上空白核对清单，旁边是洗好正在晾的滤网",
+      },
+    },
     body: {
       en: [
         {
@@ -1680,6 +1690,16 @@ const legacyPosts: BlogPost[] = [
     },
     date: "2026-12-01",
     readingMinutes: 6,
+    image: {
+      src: "/blog/aircond-gas-topup-myths.jpg",
+      width: 1200,
+      height: 630,
+      alt: {
+        en: "Manifold gauges with blue and red hoses connected to an outdoor unit service valve",
+        ms: "Tolok manifold dengan hos biru dan merah disambung ke injap servis unit luaran",
+        zh: "蓝红两条软管的岐管压力表接在室外机检修阀上",
+      },
+    },
     body: {
       en: [
         {
@@ -1877,6 +1897,16 @@ const legacyPosts: BlogPost[] = [
     },
     date: "2026-12-01",
     readingMinutes: 6,
+    image: {
+      src: "/blog/how-often-to-service-aircond.jpg",
+      width: 1200,
+      height: 630,
+      alt: {
+        en: "A wall calendar with a red marker beside a clean air-cond filter and a service logbook",
+        ms: "Kalendar dinding dengan penanda merah di sebelah penapis aircond bersih dan buku log servis",
+        zh: "挂历和红笔，旁边是洗净的滤网与一本保养记录簿",
+      },
+    },
     body: {
       en: [
         {
@@ -2062,6 +2092,16 @@ const legacyPosts: BlogPost[] = [
     },
     date: "2026-12-01",
     readingMinutes: 6,
+    image: {
+      src: "/blog/aircond-water-leaking-causes.jpg",
+      width: 1200,
+      height: 630,
+      alt: {
+        en: "Water dripping from the underside of a wall-mounted air conditioner into a basin on the floor",
+        ms: "Air menitis dari bawah unit aircond dinding ke dalam besen di lantai",
+        zh: "水从挂机底部滴进地上的塑料盆里",
+      },
+    },
     body: {
       en: [
         {
@@ -2250,6 +2290,16 @@ const legacyPosts: BlogPost[] = [
     },
     date: "2026-12-01",
     readingMinutes: 6,
+    image: {
+      src: "/blog/aircond-installation-cost-guide.jpg",
+      width: 1200,
+      height: 630,
+      alt: {
+        en: "A technician unpacking a new indoor unit beside coiled copper pipes, bracket and a quote sheet",
+        ms: "Juruteknik membuka unit dalaman baharu di sebelah paip tembaga bergulung, pendakap dan helaian sebut harga",
+        zh: "技师拆开新室内机包装，旁边是盘好的铜管、支架和报价单",
+      },
+    },
     body: {
       en: [
         {
@@ -2444,6 +2494,16 @@ const legacyPosts: BlogPost[] = [
     },
     date: "2026-12-01",
     readingMinutes: 5,
+    image: {
+      src: "/blog/aircond-lifespan-malaysia.jpg",
+      width: 1200,
+      height: 630,
+      alt: {
+        en: "A rusty, yellowed outdoor condenser unit on a weathered bracket outside a terrace house",
+        ms: "Unit kondensor luaran berkarat dan menguning pada pendakap usang di luar rumah teres",
+        zh: "排屋外墙的老旧支架上，一台生锈发黄的室外冷凝器",
+      },
+    },
     body: {
       en: [
         {
@@ -2641,6 +2701,16 @@ const legacyPosts: BlogPost[] = [
     },
     date: "2026-12-01",
     readingMinutes: 6,
+    image: {
+      src: "/blog/aircond-brands-malaysia-what-matters.jpg",
+      width: 1200,
+      height: 630,
+      alt: {
+        en: "A row of unbranded wall-mounted air conditioners on a showroom wall with a shopper looking on",
+        ms: "Deretan aircond dinding tanpa jenama di dinding bilik pameran dengan pembeli memerhati",
+        zh: "展厅墙上一排无品牌挂机，一位顾客站在前面看",
+      },
+    },
     body: {
       en: [
         {
@@ -2838,6 +2908,16 @@ const legacyPosts: BlogPost[] = [
     },
     date: "2026-12-01",
     readingMinutes: 5,
+    image: {
+      src: "/blog/aircond-dismantle-and-relocate.jpg",
+      width: 1200,
+      height: 630,
+      alt: {
+        en: "Two technicians carrying a padded indoor unit to a lorry with coiled pipes and a toolbox on the ground",
+        ms: "Dua juruteknik membawa unit dalaman berbungkus ke lori dengan paip bergulung dan kotak alat di lantai",
+        zh: "两名技师把包好的室内机抬上小货车，地上是盘管和工具箱",
+      },
+    },
     body: {
       en: [
         {
@@ -3011,6 +3091,16 @@ const legacyPosts: BlogPost[] = [
     },
     date: "2026-12-01",
     readingMinutes: 5,
+    image: {
+      src: "/blog/aircond-electricity-cost-malaysia.jpg",
+      width: 1200,
+      height: 630,
+      alt: {
+        en: "A domestic electricity meter with a paper bill and calculator on the table below",
+        ms: "Meter elektrik domestik dengan bil kertas dan kalkulator di atas meja di bawahnya",
+        zh: "墙上的家用电表，桌上有纸质账单和计算器",
+      },
+    },
     body: {
       en: [
         {
@@ -3208,6 +3298,16 @@ const legacyPosts: BlogPost[] = [
     },
     date: "2026-12-01",
     readingMinutes: 5,
+    image: {
+      src: "/blog/commercial-aircond-amc-malaysia.jpg",
+      width: 1200,
+      height: 630,
+      alt: {
+        en: "A technician on a ladder servicing a ceiling cassette in an office with a service logbook on a desk",
+        ms: "Juruteknik di atas tangga menservis kaset siling di pejabat dengan buku log servis di atas meja",
+        zh: "技师站在梯子上保养办公室的天花卡式机，桌上放着保养记录簿",
+      },
+    },
     body: {
       en: [
         {
