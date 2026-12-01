@@ -74,16 +74,16 @@ Status key: **live** = shipped and indexed · **next** = approved, being written
 | Guide | Covers | Status |
 | --- | --- | --- |
 | `aircond-not-cold-causes` | Running but not cold · 7 common causes | **live** |
-| `aircond-troubleshooting-guide` | Diagnose before you book · 10 common problems | next |
-| `aircond-3-minute-rule` | The 3-minute restart rule | next |
-| `new-aircond-not-cold-first-month` | New unit not cold in month one | next |
-| `aircond-used-home-checklist` | Checklist for a used home | next |
+| `aircond-troubleshooting-guide` | Diagnose before you book · 10 common problems | **live** |
+| `aircond-3-minute-rule` | The 3-minute restart rule | **live** |
+| `new-aircond-not-cold-first-month` | New unit not cold in month one | **live** |
+| `aircond-used-home-checklist` | Checklist for a used home | **live** |
 
 ## Technical
 
 | Guide | Covers | Status |
 | --- | --- | --- |
-| `signs-aircond-needs-overhaul` | 5 signs it needs an overhaul, not a wash | next |
+| `signs-aircond-needs-overhaul` | 5 signs it needs an overhaul, not a wash | **live** |
 | `high-pressure-chemical-wash` | Why a high-pressure wash fixes a leaking unit | next |
 | `aircond-gas-leak-check` | Top-up with vs without leak check · precision balancing | next |
 

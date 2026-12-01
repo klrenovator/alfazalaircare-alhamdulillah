@@ -1,0 +1,169 @@
+import type { BlogPost } from "@/lib/content/types";
+
+const post: BlogPost = {
+  slug: "aircond-3-minute-rule",
+  categoryKey: "troubleshooting",
+  category: { en: "Troubleshooting", ms: "Mengatasi masalah", zh: "故障排查" },
+  title: {
+    en: "The three-minute rule: why you should not restart an air-cond straight away",
+    ms: "Peraturan tiga minit: kenapa anda tidak patut menghidupkan semula aircond terus",
+    zh: "三分钟规则：为什么冷气关机后不能马上再开",
+  },
+  excerpt: {
+    en: "It is not superstition and it is not about the bill. It is pressure, oil and the single part that costs the most to replace.",
+    ms: "Ia bukan tahayul dan bukan tentang bil. Ia tentang tekanan, minyak, dan satu komponen yang paling mahal untuk diganti.",
+    zh: "这不是迷信，也不是电费的事。这是压力、润滑油，以及那个换起来最贵的部件。",
+  },
+  date: "2026-11-30",
+  readingMinutes: 5,
+  image: {
+    src: "/blog/aircond-3-minute-rule.jpg",
+    width: 1200,
+    height: 630,
+    alt: {
+      en: "A hand hovering over an air-cond remote control, with a wall clock visible in the background",
+      ms: "Tangan terhenti di atas remote aircond, jam dinding kelihatan di latar belakang",
+      zh: "一只手悬在冷气遥控器上方，背景里能看到墙上的时钟",
+    },
+  },
+  body: {
+    en: [
+      {
+        heading: "What happens in the three minutes after you switch off",
+        paragraphs: [
+          "While the compressor runs, the high side of the system is hot and pressurised and the low side is cold. When it stops, pressures equalise through the circuit, and the oil that lubricates the compressor settles back where it belongs.",
+          "That equalising takes a few minutes. Restart while the high side is still pressurised and the compressor has to start against a pressure head it was never designed to overcome — the motor draws far more current than normal and the windings take a hit each time.",
+        ],
+      },
+      {
+        heading: "The part being protected is the expensive one",
+        paragraphs: [
+          "Capacitors, boards, fan motors — all replaceable and all much cheaper than the compressor. The compressor is the single most expensive component, and it is the one that pays for every impatient restart.",
+          "On a ten-year-old machine, a compressor that dies takes the whole unit with it. That is why \"just try switching it on and off again\" is advice that costs money over years.",
+        ],
+      },
+      {
+        heading: "Your unit probably enforces it already",
+        paragraphs: [
+          "Most modern units, including most inverters, have a short-cycle protection timer: after the compressor stops, the control board refuses to restart it for about three minutes, whatever you press. If your remote seems to be \"ignoring\" you, this is often why — the display changes, but the compressor stays off.",
+          "That is not a fault. It is the machine refusing to damage itself on your behalf.",
+        ],
+      },
+      {
+        heading: "After a power cut or a trip, the same rule applies",
+        paragraphs: [
+          "When the supply comes back after an outage, leave the unit off for a few minutes rather than letting it restart instantly — especially after several quick brownouts, which is common during a thunderstorm season.",
+          "And if there is a surge protector on the board, let it do its job before you switch back on.",
+        ],
+      },
+      {
+        heading: "Where the rule does not apply",
+        paragraphs: [
+          "Switching between cooling and fan, adjusting the temperature, changing fan speed — none of those stop the compressor abruptly in a way that matters, and none needs a three-minute wait.",
+          "The rule is about the compressor stopping and restarting. If the unit has been off for ten minutes, you have waited long enough. If it has been off for thirty seconds, you have not.",
+        ],
+      },
+      {
+        heading: "The habit worth having",
+        paragraphs: [
+          "One setpoint, one mode, and patience. If the room is not cooling, changing the mode twice in a minute does not help — it restarts a cycle you just began.",
+          "Give it fifteen minutes at 24 °C before you decide something is wrong. If it is still not cool by then, the problem is worth diagnosing, and switching it on and off has only added wear while you decided.",
+        ],
+      },
+    ],
+    ms: [
+      {
+        heading: "Apa yang berlaku dalam tiga minit selepas anda mematikan",
+        paragraphs: [
+          "Semasa kompressor berjalan, bahagian tekanan tinggi sistem panas dan bertekanan manakala bahagian rendah sejuk. Apabila ia berhenti, tekanan menjadi seimbang melalui litar, dan minyak yang melincirkan kompressor kembali ke tempatnya.",
+          "Penyamaan itu mengambil beberapa minit. Mulakan semula ketika bahagian tinggi masih bertekanan dan kompressor terpaksa bermula melawan tekanan yang ia tidak direka untuk atasi — motor menarik arus jauh lebih tinggi daripada biasa dan belitan menerima kesan setiap kali.",
+        ],
+      },
+      {
+        heading: "Komponen yang dilindungi ialah yang mahal",
+        paragraphs: [
+          "Kapasitor, papan, motor kipas — semuanya boleh diganti dan jauh lebih murah daripada kompressor. Kompressor ialah komponen tunggal paling mahal, dan ia yang membayar setiap permulaan semula yang tergesa-gesa.",
+          "Pada mesin sepuluh tahun, kompressor yang mati membawa seluruh unit bersamanya. Sebab itulah \"cuba hidup-matikan semula\" ialah nasihat yang berharga wang sepanjang tahun.",
+        ],
+      },
+      {
+        heading: "Unit anda mungkin sudah melaksanakannya",
+        paragraphs: [
+          "Kebanyakan unit moden, termasuk kebanyakan inverter, mempunyai pemasa perlindungan kitaran pendek: selepas kompressor berhenti, papan kawalan enggan menghidupkannya semula selama kira-kira tiga minit, apa pun yang anda tekan. Jika remote anda kelihatan \"mengabaikan\" anda, inilah sebabnya — paparan berubah, tetapi kompressor kekal mati.",
+          "Itu bukan kerosakan. Itu mesin enggan merosakkan dirinya bagi pihak anda.",
+        ],
+      },
+      {
+        heading: "Selepas gangguan bekalan atau pelantikan, peraturan sama berlaku",
+        paragraphs: [
+          "Apabila bekalan kembali selepas gangguan, biarkan unit mati beberapa minit daripada membiarkannya bermula serta-merta — terutama selepas beberapa kejatuhan voltan pantas, yang biasa pada musim ribut.",
+          "Dan jika ada pelindung lonjakan pada papan, biarkan ia menjalankan tugasnya sebelum anda menghidupkan semula.",
+        ],
+      },
+      {
+        heading: "Di mana peraturan ini tidak terpakai",
+        paragraphs: [
+          "Menukar antara penyejukan dan kipas, melaraskan suhu, menukar kelajuan kipas — tiada satu pun menghentikan kompressor secara mendadak dengan cara yang penting, dan tiada satu pun memerlukan tunggu tiga minit.",
+          "Peraturan ini tentang kompressor berhenti dan bermula semula. Jika unit sudah mati sepuluh minit, anda sudah cukup menunggu. Jika baru tiga puluh saat, belum.",
+        ],
+      },
+      {
+        heading: "Kebiasaan yang wajar dimiliki",
+        paragraphs: [
+          "Satu setpoint, satu mod, dan kesabaran. Jika bilik tidak sejuk, menukar mod dua kali dalam satu minit tidak membantu — ia memulakan semula kitaran yang baru anda mulakan.",
+          "Beri lima belas minit pada 24 °C sebelum anda memutuskan ada sesuatu yang tidak kena. Jika masih tidak sejuk selepas itu, masalahnya wajar didiagnosis, dan menghidup-matikan unit hanya menambah kehausan semasa anda membuat keputusan.",
+        ],
+      },
+    ],
+    zh: [
+      {
+        heading: "关机后的三分钟里发生什么",
+        paragraphs: [
+          "压缩机运转时，系统高压侧又热又带压，低压侧是冷的。它一停，压力会在回路里慢慢平衡，润滑压缩机的冷冻油也回到该在的地方。",
+          "这个平衡要几分钟。高压侧还没回落就重启，压缩机就得顶着一个它本来设计上不需要顶的压力差启动 —— 电机拉走的电流比正常大得多，绕组每一次都挨一下。",
+        ],
+      },
+      {
+        heading: "被保护的是最贵的那个部件",
+        paragraphs: [
+          "电容、主板、风机马达 —— 都能换，也都比压缩机便宜得多。压缩机是整台机里最贵的零件，而每一次急躁的重启，都是它在付账。",
+          "在十年的机器上，压缩机一死，整台就跟着走。所以「关了再开试试看」这句建议，长年下来是要花钱的。",
+        ],
+      },
+      {
+        heading: "您的机器多半已经替您执行了",
+        paragraphs: [
+          "多数现代机型、包括大部分变频机，都有短循环保护：压缩机停了之后，主板大约三分钟内拒绝再启动，您按什么都没用。遥控器像在「无视」您，往往就是这个原因 —— 屏幕变了，压缩机没动。",
+          "那不是故障。那是机器不肯替您伤害自己。",
+        ],
+      },
+      {
+        heading: "停电跳闸之后，规则一样",
+        paragraphs: [
+          "供电恢复后，先让机器关几分钟，别让它立刻重启 —— 尤其是雷雨季常见的那种连续几次电压骤降之后。",
+          "如果配电箱有电涌保护器，也让它先做完它的事，再开机。",
+        ],
+      },
+      {
+        heading: "这条规则不适用的时候",
+        paragraphs: [
+          "制冷与送风之间切换、调温度、调风速 —— 这些都不会以「要紧的方式」让压缩机急停，也都不需要等三分钟。",
+          "这条规则讲的是「压缩机停、再启动」。已经关了十分钟，等够了；才关三十秒，还没够。",
+        ],
+      },
+      {
+        heading: "值得养成的习惯",
+        paragraphs: [
+          "一个温度、一个模式，然后等。房间不凉，一分钟内换两次模式帮不上忙 —— 那只是把您刚开始的循环又重开一次。",
+          "在 24 °C 下给它十五分钟，再判断有没有问题。到那时候还不凉，就值得查；而您在上面浪费的那些开关，只是多添了磨损。",
+        ],
+      },
+    ],
+  },
+  related: {
+    services: ["repair", "servicing"],
+    problems: ["switchingOff", "notTurningOn"],
+  },
+};
+
+export default post;
