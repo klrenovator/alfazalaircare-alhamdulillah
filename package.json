@@ -2,14 +2,15 @@
   "name": "alfazal-air-care",
   "version": "1.0.0",
   "private": true,
-  "description": "Official website for Al Fazal Air Care — air-conditioning service, repair and installation across the Klang Valley, Malaysia.",
+  "description": "Official website for Al Fazal Air Care \u2014 air-conditioning service, repair and installation across the Klang Valley, Malaysia.",
   "scripts": {
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
     "lint": "eslint .",
     "lint:fix": "eslint . --fix",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "brand": "node scripts/build-brand-assets.mjs"
   },
   "dependencies": {
     "@radix-ui/react-accordion": "^1.3.1",

@@ -4,24 +4,24 @@
  *
  *   node scripts/build-brand-assets.mjs
  *
- * Master priority:
- *   1. `public/brand/logo-source.png` — the artwork the owner supplies. Drop it
- *      in and re-run; nothing else needs to change.
- *   2. `public/brand/logo-source.svg` — the vector fallback, so the pipeline is
- *      never blocked on a file we do not have.
+ * Master: `public/brand/logo.png` — the owner's artwork. There is no fallback on
+ * purpose; a missing master should stop the build, not quietly regenerate the
+ * site from an older logo.
  *
- * Outputs (all regenerated, never hand-edited):
- *   public/brand/logo-mark.png     256²  square mark, transparent-ready
- *   public/brand/logo-mark.webp     256²  same, for modern browsers
- *   public/brand/logo-lockup.png   1200w  mark + wordmark, for OG/press use
- *   app/icon.png                    192²  browser tab
- *   app/apple-icon.png              180²  iOS home screen
- *   app/favicon.ico              32 + 48 multi-size ICO
- *   public/og-image.png        1200 × 630 social card
+ * The artwork is a full horizontal lockup: an emblem (roof, snowflake, wall
+ * unit, airflow swoosh) fused to a wordmark. That composition is right for a
+ * press sheet and wrong for a 40 px header, so this script derives two assets
+ * from it:
  *
- * Two constraints learned the hard way:
- *   · `sharp .extract()` fails if the region exceeds the image — resize first.
- *   · An ICO built from flattened (no-alpha) PNGs fails the Next image build,
+ *   · **the emblem**, cropped out of the left third and with its trailing
+ *     swoosh faded to transparent — the swoosh runs continuously into the
+ *     wordmark, so a hard crop would look sliced. The fade is deliberate.
+ *   · **the lockup**, trimmed but otherwise untouched, for places that have
+ *     room to show the whole design.
+ *
+ * Two sharp constraints encoded here, both learned the hard way:
+ *   · `composite()` rejects an input larger than the canvas — resize first.
+ *   · an ICO built from flattened (no-alpha) PNGs fails the Next image build,
  *     so `.ensureAlpha()` is applied to every layer.
  */
 import { mkdirSync, writeFileSync, existsSync, readFileSync } from "node:fs";
@@ -32,172 +32,253 @@ const root = process.cwd();
 const brandDir = path.join(root, "public/brand");
 mkdirSync(brandDir, { recursive: true });
 
-/** Fraction of the mark's width that the glyph occupies inside the tile. */
-const MARK_WIDTH_RATIO = 0.4;
+/**
+ * The lockup's emblem ends around here in the source; tuned by inspection.
+ * The roof's right vertex and the snowflake's outer lobes both sit just inside
+ * this column, and the wordmark's first `A` begins just outside it.
+ */
+const EMBLEM_WIDTH_RATIO = 0.438;
+/** How much of the emblem's right edge fades out, as a fraction of its width. */
+const EDGE_FADE_RATIO = 0.15;
+/**
+ * The fade only applies below this fraction of the height. Above it the crop is
+ * solid, because that is where the snowflake and the roof corner live — a
+ * full-height fade washes them out. Below it there is nothing but the swoosh,
+ * which has to be softened rather than sliced.
+ */
+const EDGE_FADE_TOP_RATIO = 0.44;
+/** Emblem size inside an app-icon tile. */
+const ICON_INSET = 0.9;
+/** Rendered height of the emblem asset, in pixels (≈6× the 40 px header use). */
+const MARK_HEIGHT = 200;
 
-const pngMaster = path.join(brandDir, "logo-source.png");
-const svgMaster = path.join(brandDir, "logo-source.svg");
-const masterPath = existsSync(pngMaster) ? pngMaster : svgMaster;
+const WHITE = "#ffffff";
 
-if (!existsSync(masterPath)) {
-  console.error("No master found. Expected public/brand/logo-source.png (or .svg).");
-  process.exit(1);
+function pickMaster() {
+  const master = path.join(brandDir, "logo.png");
+  if (!existsSync(master)) {
+    console.error(
+      "No master found. Expected public/brand/logo.png (the owner's artwork).",
+    );
+    process.exit(1);
+  }
+  return master;
 }
 
 /**
- * The wordmark is set as live text in the site header, but the lockup and the
- * OG card need it baked in. These are the only two places type is rasterised.
+ * Alpha mask for the emblem crop: opaque everywhere, then in the lower band only
+ * a horizontal white→black gradient over the last `fadePx` columns.
  */
-function lockupSvg(markBuffer, markWidth = 168) {
-  const b64 = markBuffer.toString("base64");
-  const totalW = markWidth + 34 + 700;
-  const h = markWidth + 56;
-  return Buffer.from(`
-<svg xmlns="http://www.w3.org/2000/svg" width="${totalW}" height="${h}">
-  <rect width="${totalW}" height="${h}" fill="#ffffff"/>
-  <image x="0" y="28" width="${markWidth}" height="${markWidth}"
-         href="data:image/png;base64,${b64}"/>
-  <g font-family="system-ui,-apple-system,'Segoe UI',sans-serif">
-    <text x="${markWidth + 34}" y="${28 + markWidth * 0.52}"
-          font-size="${markWidth * 0.44}" font-weight="800" fill="#06121f"
-          letter-spacing="-0.5">ALFAZAL</text>
-    <text x="${markWidth + 34}" y="${28 + markWidth * 0.52 + markWidth * 0.3}"
-          font-size="${markWidth * 0.2}" font-weight="650" fill="#1457e1"
-          letter-spacing="1.6">AIR CARE</text>
-    <text x="${markWidth + 34}" y="${28 + markWidth * 0.52 + markWidth * 0.56}"
-          font-size="${markWidth * 0.105}" font-weight="600" fill="#8294b0"
-          letter-spacing="1.8">AIR-COND SPECIALISTS · KLANG VALLEY</text>
-  </g>
-</svg>`);
-}
-
-function ogSvg(markBuffer) {
-  const b64 = markBuffer.toString("base64");
-  return Buffer.from(`
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630">
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#06121f"/>
-      <stop offset="0.55" stop-color="#0b2d4f"/>
-      <stop offset="1" stop-color="#0f766e"/>
-    </linearGradient>
-  </defs>
-  <rect width="1200" height="630" fill="url(#bg)"/>
-  <circle cx="1050" cy="90" r="260" fill="#1b6ef5" opacity="0.16"/>
-  <circle cx="180" cy="560" r="220" fill="#0f766e" opacity="0.2"/>
-  <image x="80" y="86" width="132" height="132"
-         href="data:image/png;base64,${b64}"/>
-  <g font-family="system-ui,-apple-system,'Segoe UI',sans-serif">
-    <text x="80" y="292" font-size="62" font-weight="800" fill="#ffffff"
-          letter-spacing="-1.6">ALFAZAL AIR CARE</text>
-    <text x="80" y="356" font-size="27" font-weight="500" fill="#bfe3ff">
-      Air-cond service, chemical wash, repair &amp; installation
-    </text>
-    <text x="80" y="400" font-size="25" font-weight="500" fill="#ffffff" opacity="0.62">
-      Kuala Lumpur · Selangor · Same-day slots
-    </text>
-    <text x="80" y="536" font-size="21" font-weight="600" fill="#8ecdff"
-          letter-spacing="2.4">WWW.ALFAZALAIRCARE.COM</text>
-  </g>
-</svg>`);
+function fadeMask(width, height, fadePx, topY) {
+  return Buffer.from(
+    `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}">
+       <defs>
+         <linearGradient id="f" gradientUnits="userSpaceOnUse"
+                         x1="${width - fadePx}" y1="0" x2="${width}" y2="0">
+           <stop offset="0" stop-color="#ffffff"/>
+           <stop offset="1" stop-color="#000000"/>
+         </linearGradient>
+       </defs>
+       <rect width="${width}" height="${height}" fill="#ffffff"/>
+       <rect x="${width - fadePx}" y="${topY}"
+             width="${fadePx}" height="${height - topY}" fill="url(#f)"/>
+     </svg>`,
+  );
 }
 
 async function main() {
+  const masterPath = pickMaster();
   const meta = await sharp(masterPath).metadata();
-  console.log(`master: ${path.relative(root, masterPath)} ${meta.width}×${meta.height}`);
+  console.log(`master : ${path.relative(root, masterPath)} (${meta.width}×${meta.height})`);
 
-  // ── The square mark ───────────────────────────────────────────────────────
-  // Trim to content, pad to a square, then render at 512 and downsample so the
-  // 256 and 192 versions stay crisp rather than aliased.
-  const trimmed = await sharp(masterPath).trim({ threshold: 8 }).png().toBuffer();
-  const tMeta = await sharp(trimmed).metadata();
-  const side = Math.max(tMeta.width ?? 1, tMeta.height ?? 1);
-  const square = await sharp(trimmed)
-    .resize({
-      width: Math.round(side * (1 / MARK_WIDTH_RATIO)),
-      height: Math.round(side * (1 / MARK_WIDTH_RATIO)),
-      fit: "contain",
-      background: { r: 0, g: 0, b: 0, alpha: 0 },
-    })
-    .extend({
-      top: 0,
-      bottom: 0,
-      left: 0,
-      right: 0,
-      background: { r: 0, g: 0, b: 0, alpha: 0 },
-    })
+  // ── Lockup: trim only ────────────────────────────────────────────────────
+  const lockup = await sharp(masterPath).trim({ threshold: 1 }).png().toBuffer();
+  const lockupMeta = await sharp(lockup).metadata();
+  const lw = lockupMeta.width ?? 1;
+  const lh = lockupMeta.height ?? 1;
+  console.log(`lockup : ${lw}×${lh}`);
+
+  // ── Emblem: left crop + faded trailing edge ──────────────────────────────
+  const emblemW = Math.min(Math.round(lw * EMBLEM_WIDTH_RATIO), lw);
+  const cropped = await sharp(lockup)
+    .extract({ left: 0, top: 0, width: emblemW, height: lh })
     .png()
     .toBuffer();
 
-  const mark512 = await sharp(square)
-    .resize(512, 512, { fit: "contain", background: { r: 0, g: 0, b: 0, alpha: 0 } })
+  const fadePx = Math.round(emblemW * EDGE_FADE_RATIO);
+  const faded = await sharp(cropped)
+    .composite([
+      {
+        input: fadeMask(emblemW, lh, fadePx, Math.round(lh * EDGE_FADE_TOP_RATIO)),
+        blend: "dest-in",
+      },
+    ])
     .png()
     .toBuffer();
 
-  writeFileSync(path.join(brandDir, "logo-mark.png"), await sharp(mark512).resize(256, 256).png().toBuffer());
+  // Trim the fade back to content, then scale to the shipping height.
+  const emblemTrimmed = await sharp(faded).trim({ threshold: 1 }).png().toBuffer();
+  const eMeta = await sharp(emblemTrimmed).metadata();
+  const markH = MARK_HEIGHT;
+  const markW = Math.round((markH * (eMeta.width ?? 1)) / (eMeta.height ?? 1));
+  const mark = await sharp(emblemTrimmed)
+    .resize(markW, markH, { fit: "inside" })
+    .png()
+    .toBuffer();
+  console.log(`emblem : ${markW}×${markH} (crop ${emblemW}px, fade ${fadePx}px)`);
+
+  // Palette-quantised PNG: this artwork is a 3D render, so a truecolour PNG is
+  // several hundred KB for a 40 px asset. PNG8 keeps alpha and cuts ~80 %.
+  const lean = (buf) => sharp(buf).png({ palette: true, quality: 92, effort: 10, compressionLevel: 9 });
+  writeFileSync(path.join(brandDir, "logo-mark.png"), await lean(mark).toBuffer());
   writeFileSync(
     path.join(brandDir, "logo-mark.webp"),
-    await sharp(mark512).resize(256, 256).webp({ quality: 88 }).toBuffer(),
+    await sharp(mark).webp({ quality: 82, alphaQuality: 100, effort: 6 }).toBuffer(),
   );
-  writeFileSync(path.join(root, "app/icon.png"), await sharp(mark512).resize(192, 192).png().toBuffer());
+
+  // ── Tile: the emblem on a white plate ────────────────────────────────────
+  // Used wherever the transparent emblem would disappear — the navy footer,
+  // and anywhere the mark is a standalone avatar. Same plate as the app icon,
+  // so the footer, the tab icon and a social avatar are visibly one system.
+  const tileSize = 512;
+  const tileArt = await sharp(mark)
+    .resize(Math.round(tileSize * 0.88), null, { fit: "inside" })
+    .png()
+    .toBuffer();
+  const tileArtMeta = await sharp(tileArt).metadata();
+  const tilePlate = Buffer.from(
+    `<svg xmlns="http://www.w3.org/2000/svg" width="${tileSize}" height="${tileSize}">
+       <rect width="${tileSize}" height="${tileSize}" rx="${tileSize * 0.22}" fill="${WHITE}"/>
+     </svg>`,
+  );
   writeFileSync(
-    path.join(root, "app/apple-icon.png"),
-    await sharp(mark512)
-      .resize(180, 180)
-      .flatten({ background: "#06121f" })
-      .png()
+    path.join(brandDir, "logo-mark-tile.png"),
+    await sharp(tilePlate)
+      .composite([
+        {
+          input: tileArt,
+          left: Math.round((tileSize - (tileArtMeta.width ?? 0)) / 2),
+          top: Math.round((tileSize - (tileArtMeta.height ?? 0)) / 2),
+        },
+      ])
+      .png({ palette: true, quality: 92, effort: 10, compressionLevel: 9 })
       .toBuffer(),
   );
 
-  // ── favicon.ico: 32 + 48 only, both with alpha ────────────────────────────
-  const icoPng = async (size) =>
-    sharp(mark512).resize(size, size).ensureAlpha().png({ compressionLevel: 9 }).toBuffer();
+  // ── App icon tile: a favicon has to read on a light AND a dark tab bar, so
+  //    the emblem sits on a white rounded plate rather than on transparency. ──
+  const iconBase = 1024;
+  const iconPlate = Buffer.from(
+    `<svg xmlns="http://www.w3.org/2000/svg" width="${iconBase}" height="${iconBase}">
+       <rect width="${iconBase}" height="${iconBase}" rx="${iconBase * 0.22}" fill="${WHITE}"/>
+     </svg>`,
+  );
+  const iconArt = await sharp(mark)
+    .resize(Math.round(iconBase * ICON_INSET), null, { fit: "inside" })
+    .png()
+    .toBuffer();
+  const iconArtMeta = await sharp(iconArt).metadata();
+  const iconTile = await sharp(iconPlate)
+    .composite([
+      {
+        input: iconArt,
+        left: Math.round((iconBase - (iconArtMeta.width ?? 0)) / 2),
+        top: Math.round((iconBase - (iconArtMeta.height ?? 0)) / 2),
+      },
+    ])
+    .png()
+    .toBuffer();
 
+  writeFileSync(path.join(root, "app/icon.png"), await sharp(iconTile).resize(192, 192).png({ palette: true, quality: 95, effort: 10 }).toBuffer());
+  writeFileSync(
+    path.join(root, "app/apple-icon.png"),
+    await sharp(iconTile).resize(180, 180).flatten({ background: WHITE }).png({ palette: true, quality: 95, effort: 10 }).toBuffer(),
+  );
+
+  // ── favicon.ico: 32 + 48 only, both with alpha ───────────────────────────
   const sizes = [32, 48];
-  const images = await Promise.all(sizes.map(icoPng));
+  const images = await Promise.all(
+    sizes.map((size) =>
+      sharp(iconTile).resize(size, size).ensureAlpha().png({ compressionLevel: 9 }).toBuffer(),
+    ),
+  );
   const header = Buffer.alloc(6);
-  header.writeUInt16LE(0, 0); // reserved
-  header.writeUInt16LE(1, 2); // type: icon
+  header.writeUInt16LE(0, 0);
+  header.writeUInt16LE(1, 2);
   header.writeUInt16LE(images.length, 4);
-
   const dir = Buffer.alloc(16 * images.length);
   let offset = 6 + dir.length;
   images.forEach((img, i) => {
     const at = i * 16;
     dir.writeUInt8(sizes[i] >= 256 ? 0 : sizes[i], at);
     dir.writeUInt8(sizes[i] >= 256 ? 0 : sizes[i], at + 1);
-    dir.writeUInt8(0, at + 2); // palette
-    dir.writeUInt8(0, at + 3); // reserved
-    dir.writeUInt16LE(1, at + 4); // planes
-    dir.writeUInt16LE(32, at + 6); // bpp
+    dir.writeUInt8(0, at + 2);
+    dir.writeUInt8(0, at + 3);
+    dir.writeUInt16LE(1, at + 4);
+    dir.writeUInt16LE(32, at + 6);
     dir.writeUInt32LE(img.length, at + 8);
     dir.writeUInt32LE(offset, at + 12);
     offset += img.length;
   });
   writeFileSync(path.join(root, "app/favicon.ico"), Buffer.concat([header, dir, ...images]));
 
-  // ── Lockup + OG card (type baked in, mark reused) ─────────────────────────
-  const markForLockup = await sharp(mark512).resize(336, 336).png().toBuffer();
+  // ── Press lockup: the full composition, trimmed, on white ────────────────
+  const pressW = 1000;
+  const pressH = Math.round((pressW * lh) / lw);
+  const pressArt = await sharp(lockup).resize(pressW, pressH).png().toBuffer();
   writeFileSync(
     path.join(brandDir, "logo-lockup.png"),
-    await sharp(lockupSvg(markForLockup, 168)).png().toBuffer(),
+    await sharp({ create: { width: pressW, height: pressH, channels: 4, background: WHITE } })
+      .composite([{ input: pressArt }])
+      .png({ palette: true, quality: 92, effort: 10, compressionLevel: 9 })
+      .toBuffer(),
+  );
+
+  // ── OG card: light, because this artwork's wordmark is dark navy and would
+  //    disappear on a dark card. ────────────────────────────────────────────
+  const ogW = 1200;
+  const ogH = 630;
+  const ogArtW = 980;
+  const ogArtH = Math.round((ogArtW * lh) / lw);
+  const ogArt = await sharp(lockup).resize(ogArtW, ogArtH).png().toBuffer();
+  const ogTop = Math.round((ogH - ogArtH) / 2) - 40;
+  const ogSvg = Buffer.from(
+    `<svg xmlns="http://www.w3.org/2000/svg" width="${ogW}" height="${ogH}">
+       <rect width="${ogW}" height="${ogH}" fill="#f4f8ff"/>
+       <rect width="${ogW}" height="10" fill="#1b6ef5"/>
+       <g font-family="system-ui,-apple-system,'Segoe UI',sans-serif"
+          text-anchor="middle" fill="#5a7189" font-size="23" font-weight="600">
+         <text x="${ogW / 2}" y="${ogTop + ogArtH + 62}">
+           Air-cond service · Chemical wash · Repair · Installation
+         </text>
+         <text x="${ogW / 2}" y="${ogTop + ogArtH + 100}" fill="#92a6bb" font-size="20">
+           Kuala Lumpur &amp; Selangor · www.alfazalaircare.com
+         </text>
+       </g>
+     </svg>`,
   );
   writeFileSync(
     path.join(root, "public/og-image.png"),
-    await sharp(ogSvg(markForLockup)).png({ compressionLevel: 9 }).toBuffer(),
+    await sharp(ogSvg)
+      .composite([{ input: ogArt, left: Math.round((ogW - ogArtW) / 2), top: Math.max(12, ogTop) }])
+      .png({ palette: true, quality: 92, effort: 10, compressionLevel: 9 })
+      .toBuffer(),
   );
 
-  for (const file of [
+  const outputs = [
     "public/brand/logo-mark.png",
     "public/brand/logo-mark.webp",
+    "public/brand/logo-mark-tile.png",
     "public/brand/logo-lockup.png",
     "app/icon.png",
     "app/apple-icon.png",
     "app/favicon.ico",
     "public/og-image.png",
-  ]) {
+  ];
+  console.log("");
+  for (const file of outputs) {
     const bytes = readFileSync(path.join(root, file)).length;
-    console.log(`  ${file.padEnd(34)} ${(bytes / 1024).toFixed(1)} KB`);
+    console.log(`  ${file.padEnd(32)} ${(bytes / 1024).toFixed(1)} KB`);
   }
 }
 

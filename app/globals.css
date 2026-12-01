@@ -250,10 +250,8 @@
   }
 }
 
-/* Logo mark gradient */
-.logo-mark {
-  background-image: linear-gradient(140deg, #1b6ef5 0%, #0b2d4f 62%, #0f766e 130%);
-}
+/* The mark is a transparent raster now — the old gradient tile behind it would
+   tint the artwork. Dark surfaces get /brand/logo-mark-dark.png instead. */
 
 /* Sheet (mobile nav) animations */
 @keyframes fade-in {
