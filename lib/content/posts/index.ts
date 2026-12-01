@@ -3,6 +3,7 @@
 import type { BlogPost } from "@/lib/content/types";
 import aircond3MinuteRule from "./aircond-3-minute-rule";
 import aircondAmcVsOneTimeService from "./aircond-amc-vs-one-time-service";
+import aircondBookingOptionsGuide from "./aircond-booking-options-guide";
 import aircondBookingPlatformVsDirect from "./aircond-booking-platform-vs-direct";
 import aircondElectricalRequirements from "./aircond-electrical-requirements";
 import aircondEnergyLabelMeps from "./aircond-energy-label-meps";
@@ -10,6 +11,7 @@ import aircondForBabyKidsRooms from "./aircond-for-baby-kids-rooms";
 import aircondGasLeakCheck from "./aircond-gas-leak-check";
 import aircondGasPriceMalaysia2026 from "./aircond-gas-price-malaysia-2026";
 import aircondHpRoomSizeGuide from "./aircond-hp-room-size-guide";
+import aircondInstallationChecklist from "./aircond-installation-checklist";
 import aircondInstallationMistakes from "./aircond-installation-mistakes";
 import aircondInstallationTimeline from "./aircond-installation-timeline";
 import aircondMouldPrevention from "./aircond-mould-prevention";
@@ -25,7 +27,9 @@ import aircondSmellyCauses from "./aircond-smelly-causes";
 import aircondTroubleshootingGuide from "./aircond-troubleshooting-guide";
 import aircondUsedHomeChecklist from "./aircond-used-home-checklist";
 import aircondWarrantyGuide from "./aircond-warranty-guide";
+import authorisedServiceCentreVsIndependent from "./authorised-service-centre-vs-independent";
 import bestAircondBrandsMalaysia2026 from "./best-aircond-brands-malaysia-2026";
+import cheapAircondServiceVouchersAndAds from "./cheap-aircond-service-vouchers-and-ads";
 import commercialHvacMaintenance from "./commercial-hvac-maintenance";
 import commercialVsResidentialAircondService from "./commercial-vs-residential-aircond-service";
 import condoAircondInstallationRules from "./condo-aircond-installation-rules";
@@ -36,11 +40,13 @@ import newAircondNotColdFirstMonth from "./new-aircond-not-cold-first-month";
 import officeAircondServiceKl from "./office-aircond-service-kl";
 import postHazeAircondCleaning from "./post-haze-aircond-cleaning";
 import reduceAircondElectricityBill from "./reduce-aircond-electricity-bill";
+import shoplotOfficeAircondInstallation from "./shoplot-office-aircond-installation";
 import signsAircondNeedsOverhaul from "./signs-aircond-needs-overhaul";
 
 export const posts: BlogPost[] = [
   aircond3MinuteRule, // aircond-3-minute-rule
   aircondAmcVsOneTimeService, // aircond-amc-vs-one-time-service
+  aircondBookingOptionsGuide, // aircond-booking-options-guide
   aircondBookingPlatformVsDirect, // aircond-booking-platform-vs-direct
   aircondElectricalRequirements, // aircond-electrical-requirements
   aircondEnergyLabelMeps, // aircond-energy-label-meps
@@ -48,6 +54,7 @@ export const posts: BlogPost[] = [
   aircondGasLeakCheck, // aircond-gas-leak-check
   aircondGasPriceMalaysia2026, // aircond-gas-price-malaysia-2026
   aircondHpRoomSizeGuide, // aircond-hp-room-size-guide
+  aircondInstallationChecklist, // aircond-installation-checklist
   aircondInstallationMistakes, // aircond-installation-mistakes
   aircondInstallationTimeline, // aircond-installation-timeline
   aircondMouldPrevention, // aircond-mould-prevention
@@ -63,7 +70,9 @@ export const posts: BlogPost[] = [
   aircondTroubleshootingGuide, // aircond-troubleshooting-guide
   aircondUsedHomeChecklist, // aircond-used-home-checklist
   aircondWarrantyGuide, // aircond-warranty-guide
+  authorisedServiceCentreVsIndependent, // authorised-service-centre-vs-independent
   bestAircondBrandsMalaysia2026, // best-aircond-brands-malaysia-2026
+  cheapAircondServiceVouchersAndAds, // cheap-aircond-service-vouchers-and-ads
   commercialHvacMaintenance, // commercial-hvac-maintenance
   commercialVsResidentialAircondService, // commercial-vs-residential-aircond-service
   condoAircondInstallationRules, // condo-aircond-installation-rules
@@ -74,5 +83,6 @@ export const posts: BlogPost[] = [
   officeAircondServiceKl, // office-aircond-service-kl
   postHazeAircondCleaning, // post-haze-aircond-cleaning
   reduceAircondElectricityBill, // reduce-aircond-electricity-bill
+  shoplotOfficeAircondInstallation, // shoplot-office-aircond-installation
   signsAircondNeedsOverhaul, // signs-aircond-needs-overhaul
 ];

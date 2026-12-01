@@ -28,9 +28,9 @@ Status key: **live** = shipped and indexed · **next** = approved, being written
 | Guide | Covers | Status |
 | --- | --- | --- |
 | `aircond-booking-platform-vs-direct` | Kaodim alternative · Recommend.my · ServisHero · Airtasker · "service near me" | **live** |
-| `cheap-aircond-service-vouchers-and-ads` | Shopee voucher vs direct · Facebook/Instagram ads vs registered company · Is RM99 too cheap | next |
-| `authorised-service-centre-vs-independent` | Authorised service centre vs independent technician | next |
-| `aircond-booking-options-guide` | Same-day vs next-day · Online booking vs WhatsApp booking | next |
+| `cheap-aircond-service-vouchers-and-ads` | Shopee voucher vs direct · Facebook/Instagram ads vs registered company · Is RM99 too cheap | **live** |
+| `authorised-service-centre-vs-independent` | Authorised service centre vs independent technician | **live** |
+| `aircond-booking-options-guide` | Same-day vs next-day · Online booking vs WhatsApp booking | **live** |
 
 ## Installation
 
@@ -42,8 +42,8 @@ Status key: **live** = shipped and indexed · **next** = approved, being written
 | `aircond-piping-concealed-vs-exposed` | Maximum piping distance · Concealed vs exposed piping | **live** |
 | `aircond-outdoor-unit-placement` | Where to place the outdoor unit · Outdoor bracket safety | **live** |
 | `aircond-electrical-requirements` | Breaker and wiring · Old house wiring · Power surge protection | **live** |
-| `shoplot-office-aircond-installation` | Shoplot and office installation · Ceiling cassette | next |
-| `aircond-installation-checklist` | 15-point pre-installation checklist · Before or after renovation · Rainy season · Split vs window unit | next |
+| `shoplot-office-aircond-installation` | Shoplot and office installation · Ceiling cassette | **live** |
+| `aircond-installation-checklist` | 15-point pre-installation checklist · Before or after renovation · Rainy season · Split vs window unit | **live** |
 
 ## Buying and equipment
 
