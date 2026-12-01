@@ -70,6 +70,15 @@ const post: BlogPost = {
           "Give it fifteen minutes at 24 °C before you decide something is wrong. If it is still not cool by then, the problem is worth diagnosing, and switching it on and off has only added wear while you decided.",
         ],
       },
+        {
+          heading: "If it keeps switching itself off, that is a different fault",
+          paragraphs: [
+            "A unit that restarts, runs for ninety seconds and stops again is not enforcing the three-minute rule — it is tripping a protection. Low refrigerant, a blocked coil, a failing capacitor or a fan that is not turning will all cause it.",
+            "Count how long it runs before it stops. Seconds means a protection trip; twenty minutes means a thermostat or a setpoint problem; hours of running without reaching temperature means the unit is undersized, short of gas, or fighting a hot room.",
+            "Write that number down before you call anyone. It is the single most useful piece of information you can give a technician, and it costs nothing to collect.",
+          ],
+        },
+
     ],
     ms: [
       {
@@ -114,6 +123,15 @@ const post: BlogPost = {
           "Beri lima belas minit pada 24 °C sebelum anda memutuskan ada sesuatu yang tidak kena. Jika masih tidak sejuk selepas itu, masalahnya wajar didiagnosis, dan menghidup-matikan unit hanya menambah kehausan semasa anda membuat keputusan.",
         ],
       },
+        {
+          heading: "Jika ia terus mematikan diri, itu kerosakan lain",
+          paragraphs: [
+            "Unit yang mula semula, berjalan sembilan puluh saat dan berhenti lagi tidak sedang melaksanakan peraturan tiga minit — ia trip perlindungan. Refrigeran rendah, gegelung tersumbat, kapasitor haus atau kipas yang tidak berpusing semuanya akan menyebabkannya.",
+            "Kira berapa lama ia berjalan sebelum berhenti. Saat bermaksud trip perlindungan; dua puluh minit bermaksud masalah termostat atau suhu sasaran; berjam-jam berjalan tanpa mencapai suhu bermaksud unit kurang saiz, kurang gas, atau melawan bilik yang panas.",
+            "Catat angka itu sebelum menghubungi sesiapa. Ia maklumat paling berguna yang boleh anda berikan kepada juruteknik, dan ia percuma untuk dikumpul.",
+          ],
+        },
+
     ],
     zh: [
       {
@@ -158,6 +176,15 @@ const post: BlogPost = {
           "在 24 °C 下给它十五分钟，再判断有没有问题。到那时候还不凉，就值得查；而您在上面浪费的那些开关，只是多添了磨损。",
         ],
       },
+        {
+          heading: "如果它一直自己停机，那是另一个故障",
+          paragraphs: [
+            "一台机器重启、跑九十秒又停，不是它严格执行了三分钟规则 —— 是保护跳了。冷媒不足、盘管堵塞、电容老化、风轮不转，都会造成这个。",
+            "算一下它每次能跑多久。几秒就停是保护动作；二十分钟才停是温控或设定温度的问题；连续跑几个小时都到不了温，是匹数不够、冷媒不足，或者在跟一个很热的房间硬拼。",
+            "打电话之前把这个数字记下来。这是能给技师的最有用的一条信息，而且不花一分钱。",
+          ],
+        },
+
     ],
   },
   related: {

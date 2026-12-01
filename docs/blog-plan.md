@@ -7,10 +7,31 @@ all of them as separate pages would make our own pages compete with each other
 for the same query, which is how a blog ends up with 135 URLs and no rankings.
 
 So every supplied heading is mapped to **one** guide, and near-duplicates become
-sections inside it. A guide is only listed if it carries genuine substance: real
+sections inside it. The final set is **50 new guides plus 18 earlier ones — 68
+articles**, covering every heading in the supplied list without publishing the
+same page twice under different titles. A guide is only listed if it carries genuine substance: real
 faults, real prices, real installation rules — not a rewritten competitor page.
 
 Status key: **live** = shipped and indexed · **next** = approved, being written.
+
+## Wording and search guidelines
+
+Titles and excerpts are written for a reader who is deciding something, not for a
+crawler. The rules we hold to, because they are also what Google's spam policies
+and Bing's webmaster guidelines ask for:
+
+- **One page per intent.** Near-identical headings are sections inside one guide.
+  Publishing six "air-cond service price" pages would compete with itself.
+- **No keyword stuffing.** A phrase like *air-cond service near me* appears where a
+  person would actually type it — in the near-me guide, in area pages — not
+  repeated into every paragraph of every article.
+- **Nothing generated at scale without review.** Every guide carries specific
+  prices, fault patterns and installation rules that were checked against the
+  service pages.
+- **Unique titles, descriptions and H1s**, one canonical per page, and reciprocal
+  hreflang for the English, Malay and Chinese versions.
+- **Substantive depth.** No article under ~650 words in English, six or more
+  sections, and at least one image per article.
 
 ## Pricing
 
@@ -31,6 +52,7 @@ Status key: **live** = shipped and indexed · **next** = approved, being written
 | `cheap-aircond-service-vouchers-and-ads` | Shopee voucher vs direct · Facebook/Instagram ads vs registered company · Is RM99 too cheap | **live** |
 | `authorised-service-centre-vs-independent` | Authorised service centre vs independent technician | **live** |
 | `aircond-booking-options-guide` | Same-day vs next-day · Online booking vs WhatsApp booking | **live** |
+| `aircond-service-near-me-guide` | Aircond service near me · Servis aircond berhampiran · 冷气维修 · Best air-cond service nearby · How to judge "best" lists | **live** |
 
 ## Installation
 
@@ -68,6 +90,7 @@ Status key: **live** = shipped and indexed · **next** = approved, being written
 | `aircond-noise-causes` | Aircond bunyi bising · 7 causes and fixes | **live** |
 | `aircond-old-unit-disposal` | Old unit disposal and replacement | **live** |
 | `aircond-rental-airbnb-servicing` | Rental and Airbnb servicing · Tenant vs homeowner responsibility | **live** |
+| `window-aircond-servicing` | Window unit service cost · Window aircond leaking inside · Repair or replace a window unit | **live** |
 
 ## Troubleshooting
 
@@ -78,6 +101,8 @@ Status key: **live** = shipped and indexed · **next** = approved, being written
 | `aircond-3-minute-rule` | The 3-minute restart rule | **live** |
 | `new-aircond-not-cold-first-month` | New unit not cold in month one | **live** |
 | `aircond-used-home-checklist` | Checklist for a used home | **live** |
+| `emergency-aircond-repair` | Emergency / 24-hour aircond repair · After-hours call-out cost · Water through the ceiling | **live** |
+| `aircond-tripping-breaker` | Aircond tripping the breaker · Keeps tripping after service · Compressor vs capacitor | **live** |
 
 ## Technical
 
@@ -96,6 +121,7 @@ Status key: **live** = shipped and indexed · **next** = approved, being written
 | `commercial-vs-residential-aircond-service` | Commercial vs residential servicing | **live** |
 | `commercial-hvac-maintenance` | Commercial HVAC maintenance KL & Selangor | **live** |
 | `office-aircond-service-kl` | Office air-cond service for businesses | **live** |
+| `ceiling-cassette-servicing` | Ceiling cassette service cost · Cassette drain pump · Cassette smells · Office cassette schedule | **live** |
 
 ## Deliberately not written
 

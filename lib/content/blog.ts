@@ -3520,6 +3520,16 @@ const legacyPosts: BlogPost[] = [
     },
     date: "2026-12-01",
     readingMinutes: 5,
+    image: {
+      src: "/blog/aircond-after-flood-or-renovation.jpg",
+      width: 1200,
+      height: 630,
+      alt: {
+        en: "A flood-damaged wall-mounted air conditioner with its cover open, water stains and a tideline below",
+        ms: "Unit aircond dinding rosak banjir dengan penutup terbuka, kesan air dan garis lumpur di bawahnya",
+        zh: "泡过水的挂机打开外壳，下方墙面留有水渍和泥线",
+      },
+    },
     body: {
       en: [
         {

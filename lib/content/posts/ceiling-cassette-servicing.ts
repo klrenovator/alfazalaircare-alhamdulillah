@@ -1,0 +1,187 @@
+import type { BlogPost } from "@/lib/content/types";
+
+const post: BlogPost = {
+  slug: "ceiling-cassette-servicing",
+  categoryKey: "commercial",
+  category: { en: "Commercial", ms: "Komersial", zh: "商用" },
+  title: {
+    en: "Ceiling cassette servicing: why it costs more, and what the drain pump has to do with it",
+    ms: "Servis kaset siling: mengapa lebih mahal, dan apa kaitannya pam saliran",
+    zh: "天花卡式机保养：为什么更贵，跟冷凝水泵又有什么关系",
+  },
+  excerpt: {
+    en: "A cassette is a different job from a wall unit: it lives above a ceiling, drains by pump rather than gravity, and the pan you cannot see is where the smell comes from.",
+    ms: "Kaset ialah kerja berbeza daripada unit dinding: ia tinggal di atas siling, menyalir dengan pam bukan graviti, dan dulang yang tidak kelihatan itulah sumber baunya.",
+    zh: "卡式机跟挂机不是一回事：它住在天花板上面、靠泵排水而不是靠重力，而你看不见的那个接水盘，正是味道的来源。",
+  },
+  date: "2026-11-30",
+  readingMinutes: 5,
+  image: {
+    src: "/blog/ceiling-cassette-servicing.jpg",
+    width: 1200,
+    height: 630,
+    alt: {
+      en: "A ceiling cassette opened for servicing with its filter removed and the drain pan exposed above an office desk",
+      ms: "Kaset siling dibuka untuk servis dengan penapis ditanggalkan dan dulang saliran terdedah di atas meja pejabat",
+      zh: "卡式机打开检修，滤网已拆下，接水盘暴露在办公桌上方",
+    },
+  },
+  body: {
+    en: [
+      {
+        heading: "Why a cassette is a different job",
+        paragraphs: [
+          "A wall unit hangs in front of you. A cassette sits in a 600 mm ceiling grid with 250 to 300 mm of void above it, and everything that matters — the coil, the blower, the drain pan, the pump — is above the ceiling line. Access is the job.",
+          "That is why a cassette service takes longer than a wall unit and costs more: the technician works overhead, removes the filter and often the louvre panel, and needs a sheet or a cleaning bag that catches water rather than letting it run into the ceiling.",
+          "Never let anyone pressure-wash a cassette in place without a proper bag. Water in a ceiling void soaks insulation, stains the board and starts a mould problem that costs more than the service.",
+        ],
+      },
+      {
+        heading: "The drain pump is the part to worry about",
+        paragraphs: [
+          "Most cassettes cannot drain by gravity — the pan is lower than the discharge point — so they use a small condensate pump. When it fails, water sits in the pan and then finds its way through the ceiling tile, usually directly above a desk or a display.",
+          "A proper service checks the pump by pouring water into the pan and watching it discharge, and checks the float switch that cuts the unit off before it overflows. If nobody tested the pump, the service is incomplete.",
+          "Ask when the pump was last replaced. On a unit running ten hours a day, five to seven years is a realistic life, and they are cheap compared with a stained ceiling and a closed shop.",
+        ],
+      },
+      {
+        heading: "Where the smell comes from",
+        paragraphs: [
+          "The pan is a shallow tray of standing condensate in a warm, dark void — an ideal place for biofilm. That is why cassettes smell musty long before the coil looks dirty, and why a filter wash does not fix it.",
+          "Cleaning the pan, flushing the drain line and treating it is the part of cassette servicing that customers never see and always notice. It should be in every deep clean.",
+          "If the smell returns within weeks, the drain line is probably holding water in a sag, or the pan is not draining fully because the unit is not level. Both are installation issues, not cleaning issues.",
+        ],
+      },
+      {
+        heading: "What it should cost",
+        paragraphs: [
+          "Expect RM180 to RM250 per cassette for a chemical service, against roughly RM160 for a wall unit. Height, ceiling type, and whether the unit is above furniture or a staircase all affect the price legitimately.",
+          "A basic service — filters, casing, visible coil — is typically RM120 to RM150 each, and for offices running six or more cassettes it is worth asking for a per-unit rate and a written schedule.",
+          "Be careful with the very cheap per-unit rates advertised for offices. They usually assume filters only, and the pan and pump are exactly what an office needs cleaned.",
+        ],
+      },
+      {
+        heading: "Scheduling in a working office",
+        paragraphs: [
+          "A cassette service generates dust and needs the ceiling open, so it is better done after hours or on a weekend, one zone at a time, so the office can still function.",
+          "Agree the sequence in writing: which cassettes on which night, what will be switched off, and who resets the units in the morning. Otherwise a Monday starts with half the office at 30 degrees.",
+          "Keep a log with each unit labelled on a floor plan. When a pump fails at 4 pm on a Friday, the person answering the phone needs to know which cassette is above the reception desk.",
+        ],
+      },
+      {
+        heading: "When to replace rather than service",
+        paragraphs: [
+          "Rust in the pan that keeps coming back, a coil that has been leaking refrigerant for two seasons, or a unit whose control board is no longer made — those are replacement signals, not service signals.",
+          "Also replace when the cassette is the wrong size for the zone. Offices often inherit a layout where two cassettes are fighting each other, one freezing a corner and the other never reaching it.",
+          "A new cassette is a ceiling job as well as a refrigeration job. Plan it with your fit-out contractor, not in the middle of a trading week.",
+        ],
+      },
+    ],
+    ms: [
+      {
+        heading: "Mengapa kaset ialah kerja berbeza",
+        paragraphs: [
+          "Unit dinding tergantung di hadapan anda. Kaset duduk dalam grid siling 600 mm dengan ruang 250 hingga 300 mm di atasnya, dan segala yang penting — gegelung, blower, dulang saliran, pam — berada di atas garis siling. Akses ialah kerjanya.",
+          "Sebab itu servis kaset mengambil masa lebih lama dan berharga lebih: juruteknik bekerja di atas kepala, menanggalkan penapis dan selalunya panel louvre, serta memerlukan sheet atau beg pembersih yang menadah air dan bukan membiarkannya meresap ke siling.",
+          "Jangan biarkan sesiapa menyembur air bertekanan pada kaset di tempat tanpa beg yang betul. Air dalam ruang siling membasahi penebat, mengotorkan papan dan memulakan masalah acuan yang lebih mahal daripada servis itu.",
+        ],
+      },
+      {
+        heading: "Pam saliran ialah bahagian yang perlu dibimbangkan",
+        paragraphs: [
+          "Kebanyakan kaset tidak boleh menyalir secara graviti — dulangnya lebih rendah daripada titik pembuangan — jadi ia menggunakan pam kondensat kecil. Apabila ia gagal, air terkumpul dalam dulang dan kemudian mencari jalan melalui jubin siling, biasanya tepat di atas meja atau pemapar.",
+          "Servis yang betul memeriksa pam dengan menuang air ke dalam dulang dan melihatnya keluar, serta memeriksa suis pelampung yang mematikan unit sebelum melimpah. Jika tiada siapa menguji pam, servis itu tidak lengkap.",
+          "Tanya bila pam terakhir diganti. Pada unit yang berjalan sepuluh jam sehari, lima hingga tujuh tahun ialah jangka hayat realistik, dan harganya murah berbanding siling berbekas dan kedai yang terpaksa tutup.",
+        ],
+      },
+      {
+        heading: "Dari mana bau itu datang",
+        paragraphs: [
+          "Dulang itu ialah bekas cetek kondensat bertakung dalam ruang gelap yang hangat — tempat ideal untuk biofilm. Sebab itu kaset berbau hapak jauh sebelum gegelungnya kelihatan kotor, dan sebab itu cucian penapis tidak menyelesaikannya.",
+          "Mencuci dulang, menyiram talian saliran dan merawatnya ialah bahagian servis kaset yang pelanggan tidak nampak tetapi sentiasa terasa. Ia patut ada dalam setiap cucian mendalam.",
+          "Jika bau kembali dalam beberapa minggu, talian saliran mungkin menyimpan air di bahagian melendut, atau dulang tidak mengalir sepenuhnya kerana unit tidak rata. Kedua-duanya isu pemasangan, bukan pembersihan.",
+        ],
+      },
+      {
+        heading: "Berapa kosnya",
+        paragraphs: [
+          "Jangkakan RM180 hingga RM250 sekaset untuk servis kimia, berbanding kira-kira RM160 untuk unit dinding. Ketinggian, jenis siling, dan sama ada unit berada di atas perabot atau tangga semuanya mempengaruhi harga secara wajar.",
+          "Servis asas — penapis, selongsong, gegelung kelihatan — lazimnya RM120 hingga RM150 seunit, dan untuk pejabat yang menjalankan enam kaset atau lebih, wajar meminta kadar seunit dan jadual bertulis.",
+          "Berhati-hati dengan kadar seunit yang sangat murah untuk pejabat. Ia biasanya menganggap penapis sahaja, sedangkan dulang dan pam itulah yang sebenarnya perlu dicuci di pejabat.",
+        ],
+      },
+      {
+        heading: "Menjadualkan dalam pejabat yang beroperasi",
+        paragraphs: [
+          "Servis kaset menghasilkan habuk dan memerlukan siling dibuka, jadi lebih baik dilakukan di luar waktu atau hujung minggu, satu zon pada satu masa, supaya pejabat masih berfungsi.",
+          "Persetujui urutan secara bertulis: kaset mana pada malam mana, apa yang akan dimatikan, dan siapa menghidupkan semula pada pagi. Jika tidak, Isnin bermula dengan separuh pejabat pada 30 darjah.",
+          "Simpan log dengan setiap unit dilabel pada pelan lantai. Apabila pam gagal pada 4 petang Jumaat, orang yang menjawab telefon perlu tahu kaset mana di atas meja penyambut tetamu.",
+        ],
+      },
+      {
+        heading: "Bila mengganti dan bukan menservis",
+        paragraphs: [
+          "Karat dalam dulang yang berulang, gegelung yang bocor refrigeran dua musim, atau unit yang papan kawalannya tidak lagi dikeluarkan — itu isyarat penggantian, bukan isyarat servis.",
+          "Ganti juga apabila kaset bersaiz salah untuk zon itu. Pejabat kerap mewarisi susun atur di mana dua kaset saling berlawanan, satu membekukan sudut dan satu lagi tidak pernah sampai.",
+          "Kaset baharu ialah kerja siling serta kerja penyejukan. Rancangkannya dengan kontraktor ubah suai anda, bukan di tengah minggu perniagaan.",
+        ],
+      },
+    ],
+    zh: [
+      {
+        heading: "卡式机为什么是另一回事",
+        paragraphs: [
+          "挂机就挂在眼前。卡式机嵌在 600 mm 的吊顶格子里，上面留 250 到 300 mm 空间；真正要紧的东西 —— 盘管、风轮、接水盘、水泵 —— 全在吊顶线以上。这台机器，难就难在「够得着」。",
+          "所以卡式机保养比挂机久、比挂机贵：技师要举着手干活、拆滤网、常常还要拆面板，并且需要接水布或清洗袋把水兜住，而不是让它往吊顶里跑。",
+          "绝不要让人在没有清洗袋的情况下，就地对卡式机高压冲洗。吊顶里的水会泡保温层、把石膏板泡花，然后长出一个比保养费贵得多的霉。",
+        ],
+      },
+      {
+        heading: "真正该担心的是冷凝水泵",
+        paragraphs: [
+          "多数卡式机没法靠重力排水 —— 接水盘比排水口低 —— 所以用一台小冷凝水泵。它一坏，水就积在盘里，然后从吊顶板渗出来，位置通常正好在办公桌或展示柜上方。",
+          "正规保养会把水倒进盘里看泵能不能排走，并检查高水位浮子开关（溢水前自动停机）。没人测过泵，这次保养就不算做完。",
+          "问一句泵上次是什么时候换的。一天跑十小时的机器，五到七年是合理寿命；比起泡花的天花板和停业一天，这个零件很便宜。",
+        ],
+      },
+      {
+        heading: "味道是从哪儿来的",
+        paragraphs: [
+          "那个接水盘，是一盘积在温暖黑暗吊顶里的冷凝水 —— 生物膜的理想温床。所以卡式机在盘管看起来还很干净的时候就已经有霉味，所以洗滤网救不了它。",
+          "洗盘、通排水管、做处理，是卡式机保养里客户看不见、却每次都闻得到的那一段。每一次深度清洗都该包含。",
+          "味道几周内又回来，通常是排水管有一段垂着积水，或者机器没装平导致盘里的水排不干净。这两样都是安装问题，不是清洗问题。",
+        ],
+      },
+      {
+        heading: "该收多少钱",
+        paragraphs: [
+          "卡式机化学清洗每台 RM180 到 RM250，挂机大约 RM160。高度、吊顶类型、机器下方是家具还是楼梯，都会合理影响价格。",
+          "基本保养 —— 滤网、外壳、可见盘管 —— 一般每台 RM120 到 RM150；办公室六台以上，值得谈一个单台价加一份书面排程。",
+          "办公室里那种特别便宜的单台报价要小心。它通常默认只洗滤网，而办公室真正需要洗的，恰恰是接水盘和水泵。",
+        ],
+      },
+      {
+        heading: "办公室还在营业时怎么排",
+        paragraphs: [
+          "卡式机保养会起尘、要开吊顶，所以最好排在打烊后或周末，一个区一个区做，办公室还能正常用。",
+          "把顺序写下来：哪晚做哪几台、哪些会断电、第二天早上谁负责重新开机。不然周一早上就是半个办公室 30 度。",
+          "留一本记录，把每台机器标在平面图上。周五下午四点泵坏了，接电话的人必须知道前台头顶上是哪一台。",
+        ],
+      },
+      {
+        heading: "什么时候该换，不是该洗",
+        paragraphs: [
+          "接水盘反复生锈、盘管漏冷媒漏了两季、控制板已经停产 —— 这些是换机的信号，不是保养的信号。",
+          "还有一种：卡式机的匹数对这个区根本不对。办公室常接手这种格局 —— 两台机器互相打架，一台把角落冻住，另一台永远够不到。",
+          "换卡式机既是冷气工程，也是吊顶工程。跟装修承包商一起排，不要排在营业周的中间。",
+        ],
+      },
+    ],
+  },
+  related: {
+    services: ["chemicalWash", "commercial"],
+    problems: ["waterLeaking", "badSmell"],
+  },
+};
+
+export default post;

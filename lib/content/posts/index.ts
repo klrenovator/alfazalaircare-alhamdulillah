@@ -24,19 +24,23 @@ import aircondPipingConcealedVsExposed from "./aircond-piping-concealed-vs-expos
 import aircondRemoteGuide from "./aircond-remote-guide";
 import aircondRentalAirbnbServicing from "./aircond-rental-airbnb-servicing";
 import aircondRepairOrReplace from "./aircond-repair-or-replace";
+import aircondServiceNearMeGuide from "./aircond-service-near-me-guide";
 import aircondServicePriceMalaysia2026 from "./aircond-service-price-malaysia-2026";
 import aircondSmellyCauses from "./aircond-smelly-causes";
+import aircondTrippingBreaker from "./aircond-tripping-breaker";
 import aircondTroubleshootingGuide from "./aircond-troubleshooting-guide";
 import aircondUsedHomeChecklist from "./aircond-used-home-checklist";
 import aircondWarrantyGuide from "./aircond-warranty-guide";
 import authorisedServiceCentreVsIndependent from "./authorised-service-centre-vs-independent";
 import bestAircondBrandsMalaysia2026 from "./best-aircond-brands-malaysia-2026";
+import ceilingCassetteServicing from "./ceiling-cassette-servicing";
 import cheapAircondServiceVouchersAndAds from "./cheap-aircond-service-vouchers-and-ads";
 import commercialHvacMaintenance from "./commercial-hvac-maintenance";
 import commercialVsResidentialAircondService from "./commercial-vs-residential-aircond-service";
 import condoAircondInstallationRules from "./condo-aircond-installation-rules";
 import daikinVsPanasonic from "./daikin-vs-panasonic";
 import diyCleaningVsChemicalWash from "./diy-cleaning-vs-chemical-wash";
+import emergencyAircondRepair from "./emergency-aircond-repair";
 import highPressureChemicalWash from "./high-pressure-chemical-wash";
 import newAircondNotColdFirstMonth from "./new-aircond-not-cold-first-month";
 import officeAircondServiceKl from "./office-aircond-service-kl";
@@ -44,6 +48,7 @@ import postHazeAircondCleaning from "./post-haze-aircond-cleaning";
 import reduceAircondElectricityBill from "./reduce-aircond-electricity-bill";
 import shoplotOfficeAircondInstallation from "./shoplot-office-aircond-installation";
 import signsAircondNeedsOverhaul from "./signs-aircond-needs-overhaul";
+import windowAircondServicing from "./window-aircond-servicing";
 
 export const posts: BlogPost[] = [
   aircond3MinuteRule, // aircond-3-minute-rule
@@ -69,19 +74,23 @@ export const posts: BlogPost[] = [
   aircondRemoteGuide, // aircond-remote-guide
   aircondRentalAirbnbServicing, // aircond-rental-airbnb-servicing
   aircondRepairOrReplace, // aircond-repair-or-replace
+  aircondServiceNearMeGuide, // aircond-service-near-me-guide
   aircondServicePriceMalaysia2026, // aircond-service-price-malaysia-2026
   aircondSmellyCauses, // aircond-smelly-causes
+  aircondTrippingBreaker, // aircond-tripping-breaker
   aircondTroubleshootingGuide, // aircond-troubleshooting-guide
   aircondUsedHomeChecklist, // aircond-used-home-checklist
   aircondWarrantyGuide, // aircond-warranty-guide
   authorisedServiceCentreVsIndependent, // authorised-service-centre-vs-independent
   bestAircondBrandsMalaysia2026, // best-aircond-brands-malaysia-2026
+  ceilingCassetteServicing, // ceiling-cassette-servicing
   cheapAircondServiceVouchersAndAds, // cheap-aircond-service-vouchers-and-ads
   commercialHvacMaintenance, // commercial-hvac-maintenance
   commercialVsResidentialAircondService, // commercial-vs-residential-aircond-service
   condoAircondInstallationRules, // condo-aircond-installation-rules
   daikinVsPanasonic, // daikin-vs-panasonic
   diyCleaningVsChemicalWash, // diy-cleaning-vs-chemical-wash
+  emergencyAircondRepair, // emergency-aircond-repair
   highPressureChemicalWash, // high-pressure-chemical-wash
   newAircondNotColdFirstMonth, // new-aircond-not-cold-first-month
   officeAircondServiceKl, // office-aircond-service-kl
@@ -89,4 +98,5 @@ export const posts: BlogPost[] = [
   reduceAircondElectricityBill, // reduce-aircond-electricity-bill
   shoplotOfficeAircondInstallation, // shoplot-office-aircond-installation
   signsAircondNeedsOverhaul, // signs-aircond-needs-overhaul
+  windowAircondServicing, // window-aircond-servicing
 ];
