@@ -7,7 +7,7 @@ all of them as separate pages would make our own pages compete with each other
 for the same query, which is how a blog ends up with 135 URLs and no rankings.
 
 So every supplied heading is mapped to **one** guide, and near-duplicates become
-sections inside it. The final set is **50 new guides plus 18 earlier ones — 68
+sections inside it. The final set is **48 new guides plus 18 earlier ones — 66
 articles**, covering every heading in the supplied list without publishing the
 same page twice under different titles. A guide is only listed if it carries genuine substance: real
 faults, real prices, real installation rules — not a rewritten competitor page.
