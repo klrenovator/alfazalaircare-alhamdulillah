@@ -7,6 +7,7 @@ import aircondBookingPlatformVsDirect from "./aircond-booking-platform-vs-direct
 import aircondElectricalRequirements from "./aircond-electrical-requirements";
 import aircondEnergyLabelMeps from "./aircond-energy-label-meps";
 import aircondForBabyKidsRooms from "./aircond-for-baby-kids-rooms";
+import aircondGasLeakCheck from "./aircond-gas-leak-check";
 import aircondGasPriceMalaysia2026 from "./aircond-gas-price-malaysia-2026";
 import aircondHpRoomSizeGuide from "./aircond-hp-room-size-guide";
 import aircondInstallationMistakes from "./aircond-installation-mistakes";
@@ -25,10 +26,14 @@ import aircondTroubleshootingGuide from "./aircond-troubleshooting-guide";
 import aircondUsedHomeChecklist from "./aircond-used-home-checklist";
 import aircondWarrantyGuide from "./aircond-warranty-guide";
 import bestAircondBrandsMalaysia2026 from "./best-aircond-brands-malaysia-2026";
+import commercialHvacMaintenance from "./commercial-hvac-maintenance";
+import commercialVsResidentialAircondService from "./commercial-vs-residential-aircond-service";
 import condoAircondInstallationRules from "./condo-aircond-installation-rules";
 import daikinVsPanasonic from "./daikin-vs-panasonic";
 import diyCleaningVsChemicalWash from "./diy-cleaning-vs-chemical-wash";
+import highPressureChemicalWash from "./high-pressure-chemical-wash";
 import newAircondNotColdFirstMonth from "./new-aircond-not-cold-first-month";
+import officeAircondServiceKl from "./office-aircond-service-kl";
 import postHazeAircondCleaning from "./post-haze-aircond-cleaning";
 import reduceAircondElectricityBill from "./reduce-aircond-electricity-bill";
 import signsAircondNeedsOverhaul from "./signs-aircond-needs-overhaul";
@@ -40,6 +45,7 @@ export const posts: BlogPost[] = [
   aircondElectricalRequirements, // aircond-electrical-requirements
   aircondEnergyLabelMeps, // aircond-energy-label-meps
   aircondForBabyKidsRooms, // aircond-for-baby-kids-rooms
+  aircondGasLeakCheck, // aircond-gas-leak-check
   aircondGasPriceMalaysia2026, // aircond-gas-price-malaysia-2026
   aircondHpRoomSizeGuide, // aircond-hp-room-size-guide
   aircondInstallationMistakes, // aircond-installation-mistakes
@@ -58,10 +64,14 @@ export const posts: BlogPost[] = [
   aircondUsedHomeChecklist, // aircond-used-home-checklist
   aircondWarrantyGuide, // aircond-warranty-guide
   bestAircondBrandsMalaysia2026, // best-aircond-brands-malaysia-2026
+  commercialHvacMaintenance, // commercial-hvac-maintenance
+  commercialVsResidentialAircondService, // commercial-vs-residential-aircond-service
   condoAircondInstallationRules, // condo-aircond-installation-rules
   daikinVsPanasonic, // daikin-vs-panasonic
   diyCleaningVsChemicalWash, // diy-cleaning-vs-chemical-wash
+  highPressureChemicalWash, // high-pressure-chemical-wash
   newAircondNotColdFirstMonth, // new-aircond-not-cold-first-month
+  officeAircondServiceKl, // office-aircond-service-kl
   postHazeAircondCleaning, // post-haze-aircond-cleaning
   reduceAircondElectricityBill, // reduce-aircond-electricity-bill
   signsAircondNeedsOverhaul, // signs-aircond-needs-overhaul

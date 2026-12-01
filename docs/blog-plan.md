@@ -84,8 +84,8 @@ Status key: **live** = shipped and indexed · **next** = approved, being written
 | Guide | Covers | Status |
 | --- | --- | --- |
 | `signs-aircond-needs-overhaul` | 5 signs it needs an overhaul, not a wash | **live** |
-| `high-pressure-chemical-wash` | Why a high-pressure wash fixes a leaking unit | next |
-| `aircond-gas-leak-check` | Top-up with vs without leak check · precision balancing | next |
+| `high-pressure-chemical-wash` | Why a high-pressure wash fixes a leaking unit | **live** |
+| `aircond-gas-leak-check` | Top-up with vs without leak check · precision balancing | **live** |
 
 ## Energy and commercial
 
@@ -93,9 +93,9 @@ Status key: **live** = shipped and indexed · **next** = approved, being written
 | --- | --- | --- |
 | `reduce-aircond-electricity-bill` | 12 tips that move the bill · High TNB bill | **live** |
 | `aircond-electricity-cost-per-hour` | Cost of one hour · Monthly running cost | next |
-| `commercial-vs-residential-aircond-service` | Commercial vs residential servicing | next |
-| `commercial-hvac-maintenance` | Commercial HVAC maintenance KL & Selangor | next |
-| `office-aircond-service-kl` | Office air-cond service for businesses | next |
+| `commercial-vs-residential-aircond-service` | Commercial vs residential servicing | **live** |
+| `commercial-hvac-maintenance` | Commercial HVAC maintenance KL & Selangor | **live** |
+| `office-aircond-service-kl` | Office air-cond service for businesses | **live** |
 
 ## Deliberately not written
 
