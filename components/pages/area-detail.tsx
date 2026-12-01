@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { ArrowRight, CheckCircle2, Clock, Info, MapPin, Wrench } from "lucide-react";
 import { PageHeader } from "@/components/page-header";
+import { JsonLd } from "@/components/json-ld";
 import { HomeCta } from "@/components/sections/home-cta";
 import { getNearbyAreas } from "@/lib/content/areas";
 import { services } from "@/lib/content";
@@ -9,6 +10,7 @@ import { dictionaries } from "@/lib/i18n/dictionary";
 import type { Locale } from "@/lib/i18n/config";
 import { href, routes } from "@/lib/i18n/routes";
 import type { AreaContent } from "@/lib/content/types";
+import { getBreadcrumbSchema, getServiceSchema, graph } from "@/lib/structured-data";
 
 const copy = {
   en: {
@@ -112,6 +114,25 @@ export function AreaDetailPage({
 
   return (
     <>
+      <JsonLd
+        id="area-schema"
+        data={graph([
+          getServiceSchema({
+            locale,
+            name: `${area.name[locale]} air-cond servicing and installation`,
+            description: area.summary[locale],
+            path: base,
+            serviceType: "Air-cond servicing and installation",
+            areas: [area.name.en, area.region.en].filter(Boolean),
+          }),
+          getBreadcrumbSchema([
+            { name: t.a11y.home, path: href(locale, "home") },
+            { name: t.nav.areas, path: href(locale, "serviceAreas") },
+            { name: area.name[locale], path: base },
+          ]),
+        ])}
+      />
+
       <PageHeader
         eyebrow={`${c.kindLabel[area.kind]} · ${area.region[locale]}`}
         title={area.headline[locale]}
