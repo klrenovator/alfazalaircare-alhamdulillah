@@ -6,39 +6,49 @@ import { siteConfig } from "@/lib/site";
 /**
  * Brand mark.
  *
- * Rendered from a raster asset, not drawn inline. The artwork lives at
- * `public/brand/logo-mark.png` and every size of it — favicon, app icon, OG
- * card — is produced from the same master by `scripts/build-brand-assets.mjs`,
- * so the tab icon and the header can never drift apart.
+ * The owner's artwork is a horizontal lockup — emblem fused to a wordmark — so
+ * `scripts/build-brand-assets.mjs` derives a standalone emblem from it and this
+ * component renders that emblem at a natural aspect ratio rather than forcing
+ * it into a square. The wordmark next to it is live text, which keeps the
+ * business name selectable, translatable and legible at any zoom.
  *
- * To change the logo: drop the artwork at `public/brand/logo-source.png` and
- * re-run that script. Nothing in this file needs editing.
+ * The source render is 281 × 200; the ratio is duplicated here because
+ * `next/image` wants intrinsic dimensions, and the alternative — importing from
+ * `public/` — is a build-order hazard. If the master artwork is replaced, the
+ * script prints the new size and this constant is the one line to update.
+ *
+ * On dark surfaces `tile` swaps in the same emblem on a white plate, because
+ * the roof's dark face disappears against a navy footer. The plate is the same
+ * one used for the app icon and the favicon, so footer, tab icon and any social
+ * avatar read as one system.
  */
+const MARK_RATIO = 277 / 200;
+
 export function LogoMark({
   className,
-  rounded = "rounded-[10px]",
-  size = 40,
+  height = 40,
+  tile = false,
 }: {
   className?: string;
-  rounded?: string;
-  /** Rendered box in CSS pixels. */
-  size?: number;
+  /** Rendered height in CSS pixels; width follows the artwork ratio. */
+  height?: number;
+  /** Render the plated variant, for dark surfaces. */
+  tile?: boolean;
 }) {
+  // The plated variant is square, so it keeps its own ratio.
+  const width = tile ? height : Math.round(height * MARK_RATIO);
+
   return (
     <span
-      className={cn(
-        "logo-mark relative inline-flex shrink-0 items-center justify-center overflow-hidden",
-        rounded,
-        className,
-      )}
-      style={{ width: size, height: size }}
+      className={cn("logo-mark inline-flex shrink-0 items-center", className)}
+      style={{ width, height }}
     >
       <Image
-        src="/brand/logo-mark.png"
+        src={tile ? "/brand/logo-mark-tile.png" : "/brand/logo-mark.png"}
         alt=""
         aria-hidden
-        width={size}
-        height={size}
+        width={width}
+        height={height}
         // Above the fold and part of the brand lockup: never lazy.
         priority
         className="size-full object-contain"
@@ -72,7 +82,11 @@ export function Logo({
       )}
       aria-label={`${siteConfig.name} — ${tagline ?? "home"}`}
     >
-      <LogoMark className="transition-transform duration-500 ease-out group-hover:-rotate-3 group-hover:scale-[1.04]" />
+      <LogoMark
+        tile={invert}
+        height={40}
+        className="transition-transform duration-500 ease-out group-hover:scale-[1.03]"
+      />
       <span className="flex flex-col leading-none">
         <span
           className={cn(
