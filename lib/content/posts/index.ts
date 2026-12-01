@@ -10,10 +10,13 @@ import aircondGasPriceMalaysia2026 from "./aircond-gas-price-malaysia-2026";
 import aircondHpRoomSizeGuide from "./aircond-hp-room-size-guide";
 import aircondInstallationMistakes from "./aircond-installation-mistakes";
 import aircondInstallationTimeline from "./aircond-installation-timeline";
+import aircondMouldPrevention from "./aircond-mould-prevention";
+import aircondNoiseCauses from "./aircond-noise-causes";
 import aircondNotColdCauses from "./aircond-not-cold-causes";
 import aircondOutdoorUnitPlacement from "./aircond-outdoor-unit-placement";
 import aircondPipingConcealedVsExposed from "./aircond-piping-concealed-vs-exposed";
 import aircondRemoteGuide from "./aircond-remote-guide";
+import aircondRentalAirbnbServicing from "./aircond-rental-airbnb-servicing";
 import aircondRepairOrReplace from "./aircond-repair-or-replace";
 import aircondServicePriceMalaysia2026 from "./aircond-service-price-malaysia-2026";
 import aircondSmellyCauses from "./aircond-smelly-causes";
@@ -21,6 +24,8 @@ import aircondWarrantyGuide from "./aircond-warranty-guide";
 import bestAircondBrandsMalaysia2026 from "./best-aircond-brands-malaysia-2026";
 import condoAircondInstallationRules from "./condo-aircond-installation-rules";
 import daikinVsPanasonic from "./daikin-vs-panasonic";
+import diyCleaningVsChemicalWash from "./diy-cleaning-vs-chemical-wash";
+import postHazeAircondCleaning from "./post-haze-aircond-cleaning";
 import reduceAircondElectricityBill from "./reduce-aircond-electricity-bill";
 
 export const posts: BlogPost[] = [
@@ -33,10 +38,13 @@ export const posts: BlogPost[] = [
   aircondHpRoomSizeGuide, // aircond-hp-room-size-guide
   aircondInstallationMistakes, // aircond-installation-mistakes
   aircondInstallationTimeline, // aircond-installation-timeline
+  aircondMouldPrevention, // aircond-mould-prevention
+  aircondNoiseCauses, // aircond-noise-causes
   aircondNotColdCauses, // aircond-not-cold-causes
   aircondOutdoorUnitPlacement, // aircond-outdoor-unit-placement
   aircondPipingConcealedVsExposed, // aircond-piping-concealed-vs-exposed
   aircondRemoteGuide, // aircond-remote-guide
+  aircondRentalAirbnbServicing, // aircond-rental-airbnb-servicing
   aircondRepairOrReplace, // aircond-repair-or-replace
   aircondServicePriceMalaysia2026, // aircond-service-price-malaysia-2026
   aircondSmellyCauses, // aircond-smelly-causes
@@ -44,5 +52,7 @@ export const posts: BlogPost[] = [
   bestAircondBrandsMalaysia2026, // best-aircond-brands-malaysia-2026
   condoAircondInstallationRules, // condo-aircond-installation-rules
   daikinVsPanasonic, // daikin-vs-panasonic
+  diyCleaningVsChemicalWash, // diy-cleaning-vs-chemical-wash
+  postHazeAircondCleaning, // post-haze-aircond-cleaning
   reduceAircondElectricityBill, // reduce-aircond-electricity-bill
 ];

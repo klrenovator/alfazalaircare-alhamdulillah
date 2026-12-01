@@ -61,13 +61,13 @@ Status key: **live** = shipped and indexed · **next** = approved, being written
 | Guide | Covers | Status |
 | --- | --- | --- |
 | `aircond-smelly-causes` | Fix smelly air-cond · Kenapa aircond berbau busuk | **live** |
-| `aircond-servicing-calendar` | How often to service · 6 vs 12 months · Servicing calendar · Monsoon care | next |
-| `diy-cleaning-vs-chemical-wash` | DIY cleaning vs chemical wash · How to clean the filter | next |
-| `aircond-mould-prevention` | Mould prevention in Malaysian homes | next |
-| `post-haze-aircond-cleaning` | Post-haze cleaning · Cleaning after renovation | next |
-| `aircond-noise-causes` | Aircond bunyi bising · 7 causes and fixes | next |
+| `how-often-to-service-aircond` *(existing)* | How often to service · 6 vs 12 months · Servicing calendar · Monsoon care | **live** |
+| `diy-cleaning-vs-chemical-wash` | DIY cleaning vs chemical wash · How to clean the filter | **live** |
+| `aircond-mould-prevention` | Mould prevention in Malaysian homes | **live** |
+| `post-haze-aircond-cleaning` | Post-haze cleaning · Cleaning after renovation | **live** |
+| `aircond-noise-causes` | Aircond bunyi bising · 7 causes and fixes | **live** |
 | `aircond-old-unit-disposal` | Old unit disposal and replacement | next |
-| `aircond-rental-airbnb-servicing` | Rental and Airbnb servicing · Tenant vs homeowner responsibility | next |
+| `aircond-rental-airbnb-servicing` | Rental and Airbnb servicing · Tenant vs homeowner responsibility | **live** |
 
 ## Troubleshooting
 
