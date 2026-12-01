@@ -1,0 +1,150 @@
+# Database B — Klang Valley locations and coverage
+
+Status: **draft for owner confirmation.** Geographic names are taken from
+administrative and postal usage (states → districts → mukim → towns →
+townships → neighbourhoods → kampung). Service coverage is the one field the
+site cannot invent, so every row carries a coverage status.
+
+## Coverage statuses
+
+| Status | Meaning on a page |
+|--------|-------------------|
+| `confirmed` | We take bookings for this locality; page can say so |
+| `scheduled` | Served, but only with advance booking (long drive or building rules) |
+| `assessed` | Served subject to a travel/access assessment; page says so plainly |
+| `unconfirmed` | Does not publish (`confirmed: false` in content keeps it out of the build) |
+| `not-served` | Do not create a page |
+
+The 48 published areas are built with `confirmed: true` under the site's own
+standard (see `docs/area-coverage.md`). Anything added below starts as
+`unconfirmed` until the owner ticks it.
+
+## Administrative hierarchy used
+
+- **Federal Territory**: Kuala Lumpur (11 districts/parliamentary areas), Putrajaya (20 precincts)
+- **Selangor districts in the Klang Valley**: Gombak, Petaling, Klang, Hulu Langat, Sepang, Kuala Langat, Kuala Selangor
+- **Out of scope for now**: Hulu Selangor, Sabak Bernam (outside the service radius), and every state outside Selangor/KL/Putrajaya
+
+Mukim are recorded in the database where they matter for a page (for example
+mukim Batu under Gombak, mukim Klang, mukim Cheras under Hulu Langat); they are
+not published as pages on their own unless a page passes the quality gate.
+
+## Published today (48 areas × 3 languages)
+
+| Tier | Areas |
+|------|-------|
+| Metro | Kuala Lumpur City Centre |
+| City | Ampang Jaya, Cyberjaya, Kajang, Klang, Petaling Jaya, Putrajaya, Shah Alam, Subang Jaya |
+| Sub-city | Kota Damansara, Sentul, Titiwangsa |
+| Town | Ampang, Bangi, Bangsar, Banting, Batu Caves, Cheras, Kepong, Kuala Selangor, Mont Kiara, Puchong, Rawang, Selayang, Semenyih, Sepang, Seri Kembangan, Setapak, Wangsa Maju |
+| Neighbourhood | Bandar Utama, Kota Kemuning, Putra Heights, Sri Petaling, Taman Desa, Taman Tun Dr Ismail |
+| Commercial | Bandar Sunway, Bukit Bintang, Damansara, KL Sentral, Port Klang, Setia Alam, SS15 Subang Jaya |
+| Kampung | Kampung Attap, Kampung Baru, Kampung Jawa, Kampung Melayu Ampang, Kampung Pandan, Kampung Sungai Penchala |
+
+## Proposed additions (not published; all `unconfirmed`)
+
+Each row needs: a real property-type difference, a real access difference, or a
+real fault pattern. If none exists, it stays a section on the parent page.
+
+### Kuala Lumpur (districts and neighbourhoods)
+
+| Locality | District / parent | Tier | Case for its own page |
+|----------|-------------------|------|-----------------------|
+| Segambut | KL | Town | Mixed landed and light industrial; workshops with heavy usage |
+| Jinjang | KL | Town | Dense low-rise, older wiring, high rental turnover |
+| Bandar Menjalara | KL | Neighbourhood | Condo clusters with JMB rules |
+| Desa ParkCity | KL | Neighbourhood | New high-rise, strict facade and hours rules |
+| Bukit Jalil | KL | Town | Large condo belt, student rentals, high churn |
+| Sri Hartamas | KL | Neighbourhood | Condo + serviced residence, expat tenancies |
+| Keramat | KL | Town | Older terrace stock, shared circuits |
+| Setiawangsa | KL | Town | Hillside terraces and newer condos |
+| Pandan Indah | KL | Town | Shoplot rows, commercial grease |
+| Salak South | KL | Neighbourhood | Industrial edges, warehouse offices |
+| Sungai Besi | KL | Town | Mixed commercial, heavy dust from works |
+
+### Selangor — Petaling district
+
+| Locality | Mukim / parent | Tier | Case |
+|----------|----------------|------|------|
+| USJ 1–21 | Petaling | Neighbourhood | Large suburb; UEP housing stock of one era |
+| Bandar Sri Damansara | Petaling | Town | Terraces plus shoplot rows |
+| Damansara Damai | Petaling | Neighbourhood | Dense flats, rental churn |
+| Kelana Jaya | Petaling | Neighbourhood | Mixed commercial and condo |
+| Ara Damansara | Petaling | Neighbourhood | New high-rise, JMB-controlled works |
+| Tropicana | Petaling | Neighbourhood | Gated landed + condos |
+| Mutiara Damansara | Petaling | Commercial | Retail and office blocks, after-hours work |
+| Sungai Buloh | Petaling/Gombak | Town | Landed new builds, long pipe runs |
+| Bukit Jelutong | Petaling | Neighbourhood | Large bungalows and semi-D |
+| Denai Alam | Petaling | Neighbourhood | New township, phased handovers |
+| Setia Eco Park | Petaling | Neighbourhood | Gated, strict works rules |
+| Elmina | Petaling | Township | New handovers, warranty-period faults |
+
+### Selangor — Gombak district
+
+| Locality | Mukim / parent | Tier | Case |
+|----------|----------------|------|------|
+| Gombak Setia | Gombak | Town | Terraces and flats on slope drainage |
+| Taman Melawati | Gombak | Town | Hillside, older stock, high-floor access |
+| Ulu Klang | Gombak | Town | Slope-area terraces, landslip history awareness |
+| Bukit Antarabangsa | Gombak | Neighbourhood | Hillside condos, access constraints |
+| Kuang | Gombak | Town | Small-town landed, workshop premises |
+| Kundang | Gombak | Town | New industrial and residential mix |
+
+### Selangor — Klang district
+
+| Locality | Mukim / parent | Tier | Case |
+|----------|----------------|------|------|
+| Bukit Tinggi | Klang | Neighbourhood | Dense housing, coastal humidity |
+| Bandar Botanic | Klang | Neighbourhood | Gated township |
+| Meru | Klang | Town | Industrial edges, workshop units |
+| Kapar | Klang | Town | Coastal salt-air corrosion |
+| Pandamaran | Klang | Town | Older shophouse stock |
+
+### Selangor — Hulu Langat district
+
+| Locality | Mukim / parent | Tier | Case |
+|----------|----------------|------|------|
+| Cheras Selatan / Balakong | Cheras (Hulu Langat) | Town | Industrial + condo mix |
+| Sungai Long | Cheras | Town | University rentals, high churn |
+| Bandar Mahkota Cheras | Cheras | Neighbourhood | New condo belt |
+| Serdang | Petaling/Hulu Langat | Town | Campus rentals |
+| Taman Equine | Hulu Langat | Neighbourhood | Terraces near bypass |
+| Beranang | Hulu Langat | Town | Rural landed, longer travel |
+
+### Selangor — Sepang and Kuala Langat
+
+| Locality | Tier | Case |
+|----------|------|------|
+| Dengkil | Town | Corridor housing, new handovers |
+| Salak Tinggi | Town | Airport-adjacent rentals |
+| Bandar Baru Salak Tinggi | Neighbourhood | New high-rise near KLIA |
+| Morib / Banting hinterland | Kampung | Coastal kampung, salt air |
+
+### Putrajaya
+
+| Locality | Tier | Case |
+|----------|------|------|
+| Presint 8, 9, 11, 14, 15 | Neighbourhood | Civil-service housing, uniform stock, tight JMB rules |
+
+## How a location page gets approved
+
+1. **Real difference test** — three sentences that could not be pasted onto
+   another locality: building stock, access, or fault pattern.
+2. **Coverage test** — owner confirms the status is `confirmed`, `scheduled` or
+   `assessed`. `unconfirmed` does not ship.
+3. **Demand test** — the locality appears in real searches, or the owner has
+   done work there.
+4. **Quality score ≥ 85** on the 100-point scale in `architecture.md`.
+
+## Location × service pages
+
+One page per locality that covers all services is the current model and it
+works, because every area page already carries its own building stock, fault
+patterns and access rules. Splitting each area into `/installation`,
+`/servicing`, `/repair` and `/chemical-wash` would produce four near-identical
+pages per locality — the doorway pattern the brief explicitly forbids.
+
+Exception, and only with data: a **servicing-only** page for the eight areas
+with the highest enquiry volume, where the content genuinely differs (denser
+condo stock, higher rental churn, more frequent servicing demand). That is a
+later phase and needs Search Console data, not guesswork.
