@@ -67,6 +67,14 @@ import {
   sungaiBesi,
 } from "@/lib/content/areas/kl-expansion-b";
 import {
+  araDamansara,
+  bandarSriDamansara,
+  bukitJelutong,
+  damansaraDamai,
+  kelanaJaya,
+  sungaiBuloh,
+} from "@/lib/content/areas/selangor-expansion";
+import {
   bandarUtama,
   kampungAttap,
   kampungJawa,
@@ -147,6 +155,12 @@ export const areas: AreaContent[] = [
   portKlang,
   bandarUtama,
   putraHeights,
+  kelanaJaya,
+  araDamansara,
+  bandarSriDamansara,
+  damansaraDamai,
+  bukitJelutong,
+  sungaiBuloh,
 
   // ── Federal territory ───────────────────────────────────────────────────
   putrajaya,
