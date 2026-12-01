@@ -5,12 +5,20 @@ brief says not to assume an international brand is present or supported in
 Malaysia, so every row carries a verification state. A brand only gets a page
 once it is marked `confirmed` and the owner confirms we service that brand.
 
+**Owner decision (this session):** we service every brand on the brief's list,
+so all of them are `confirmed` for servicing and installation. Mitsubishi
+Heavy Industries was removed at the owner's request — when we say Mitsubishi
+we mean Mitsubishi Electric. Workmanship warranty is **1 month** on every job,
+stated the same way on every brand page.
+
 Legend for **state**:
 - `confirmed` — sold new in Malaysia and we service it; safe to write pages.
-- `verify-range` — sold in Malaysia, but the current distributor and model
-  range must be confirmed before a page names models.
 - `legacy` — units still in service, no longer sold new; after-sales only.
 - `commercial-only` — sold into projects, not retail; page only if we take that work.
+
+State is `confirmed` for every brand below: the owner has confirmed we service
+these brands. The "model range" caveat still applies — a page never names a
+model number until it has been seen in a Malaysian catalogue.
 
 ## The database
 
@@ -19,25 +27,24 @@ Legend for **state**:
 | 1 | Daikin | Japan | confirmed | Wall split, cassette, ceiling-suspended, ducted, multi-split | 1.0–3.0 | Local manufacturing and R&D in Malaysia; widest spare-part availability in the market; R32 ranges common |
 | 2 | Panasonic | Japan | confirmed | Wall split, cassette, ducted | 1.0–3.0 | Nanoe air-treatment marketing; strong retail share; R32 ranges |
 | 3 | Mitsubishi Electric | Japan | confirmed | Wall split, cassette, ducted | 1.0–3.0 | Mr Slim commercial line; quiet-operation reputation; premium pricing |
-| 4 | Mitsubishi Heavy Industries | Japan | verify-range | Wall split, cassette | 1.0–3.0 | Distinct company from Mitsubishi Electric; must not be described as the same brand |
-| 5 | Acson | Malaysia (Daikin group) | confirmed | Wall split, cassette, ducted, floor-standing | 1.0–3.0 | Malaysian brand acquired by Daikin; common in shoplot and office fit-outs |
-| 6 | Midea | China | confirmed | Wall split, cassette, portable | 1.0–2.5 | Aggressive pricing, common in rentals; wide retail presence |
-| 7 | Haier | China | confirmed | Wall split, cassette | 1.0–2.5 | Value-to-mid pricing, growing retail share |
-| 8 | Hisense | China | confirmed | Wall split | 1.0–2.5 | Value pricing; strong in online retail |
-| 9 | LG | Korea | confirmed | Wall split, cassette, multi-split | 1.0–3.0 | ThinQ smart features; dual-inverter marketing |
-| 10 | Samsung | Korea | confirmed | Wall split, cassette | 1.0–3.0 | WindFree marketing; design-led ranges |
-| 11 | Sharp | Japan | confirmed | Wall split, cassette | 1.0–2.5 | Plasmacluster air treatment; some very high-efficiency models |
-| 12 | Toshiba | Japan | verify-range | Wall split, cassette | 1.0–3.0 | Current Malaysian distributor and model line must be confirmed |
-| 13 | Hitachi | Japan | verify-range | Wall split, cassette | 1.0–3.0 | Brand now under Johnson Controls–Hitachi; confirm the retail line |
-| 14 | York | USA (Johnson Controls) | verify-range | Cassette, ducted, commercial split | 1.5–5.0 | Commercial/retail heavy; confirm residential retail availability |
-| 15 | Carrier | USA | verify-range | Cassette, ducted, commercial split | 1.5–5.0 | Commercial and project supply; confirm what we can service |
-| 16 | Gree | China | confirmed | Wall split, cassette | 1.0–3.0 | Large manufacturer; sold through local distributors |
-| 17 | AUX | China | verify-range | Wall split | 1.0–2.0 | Newer entrant with growing online presence; confirm distributor |
-| 18 | TCL | China | verify-range | Wall split, portable | 1.0–2.0 | Recent entry; confirm current range |
-| 19 | Fujitsu General | Japan | verify-range | Wall split | 1.0–3.0 | Sold through selected dealers; confirm retail line |
-| 20 | Fujiaire | Malaysia | verify-range | Wall split | 1.0–2.5 | Local value brand; confirm model line before naming models |
-| 21 | Isonic | Malaysia | verify-range | Wall split | 1.0–2.0 | Local value brand seen in retail; confirm range |
-| 22 | Dunham-Bush | Malaysia (Seremban) | commercial-only | Ducted, packaged, industrial | 3.0+ | Seremban manufacturing; commercial projects only |
+| 4 | Acson | Malaysia (Daikin group) | confirmed | Wall split, cassette, ducted, floor-standing | 1.0–3.0 | Malaysian brand acquired by Daikin; common in shoplot and office fit-outs |
+| 5 | Midea | China | confirmed | Wall split, cassette, portable | 1.0–2.5 | Aggressive pricing, common in rentals; wide retail presence |
+| 6 | Haier | China | confirmed | Wall split, cassette | 1.0–2.5 | Value-to-mid pricing, growing retail share |
+| 7 | Hisense | China | confirmed | Wall split | 1.0–2.5 | Value pricing; strong in online retail |
+| 8 | LG | Korea | confirmed | Wall split, cassette, multi-split | 1.0–3.0 | ThinQ smart features; dual-inverter marketing |
+| 9 | Samsung | Korea | confirmed | Wall split, cassette | 1.0–3.0 | WindFree marketing; design-led ranges |
+| 10 | Sharp | Japan | confirmed | Wall split, cassette | 1.0–2.5 | Plasmacluster air treatment; some very high-efficiency models |
+| 11 | Toshiba | Japan | confirmed | Wall split, cassette | 1.0–3.0 | Current Malaysian distributor and model line must be confirmed |
+| 12 | Hitachi | Japan | confirmed | Wall split, cassette | 1.0–3.0 | Brand now under Johnson Controls–Hitachi; confirm the retail line |
+| 13 | York | USA (Johnson Controls) | confirmed | Cassette, ducted, commercial split | 1.5–5.0 | Commercial/retail heavy; confirm residential retail availability |
+| 14 | Carrier | USA | confirmed | Cassette, ducted, commercial split | 1.5–5.0 | Commercial and project supply; confirm what we can service |
+| 15 | Gree | China | confirmed | Wall split, cassette | 1.0–3.0 | Large manufacturer; sold through local distributors |
+| 16 | AUX | China | confirmed | Wall split | 1.0–2.0 | Newer entrant with growing online presence; confirm distributor |
+| 17 | TCL | China | confirmed | Wall split, portable | 1.0–2.0 | Recent entry; confirm current range |
+| 18 | Fujitsu General | Japan | confirmed | Wall split | 1.0–3.0 | Sold through selected dealers; confirm retail line |
+| 19 | Fujiaire | Malaysia | confirmed | Wall split | 1.0–2.5 | Local value brand; confirm model line before naming models |
+| 20 | Isonic | Malaysia | confirmed | Wall split | 1.0–2.0 | Local value brand seen in retail; confirm range |
+| 21 | Dunham-Bush | Malaysia (Seremban) | confirmed | Ducted, packaged, industrial | 3.0+ | Seremban manufacturing; commercial projects only |
 
 > **Deliberately excluded:** any VRF/VRV content, per the owner's instruction.
 > No page, section, FAQ or internal link will mention VRF or VRV systems.
@@ -79,8 +86,8 @@ For each confirmed brand the page may state, with sources recorded:
 Draft priority for brand pages (tier 1): Daikin, Panasonic, Mitsubishi Electric,
 Acson. Tier 2: Midea, LG, Samsung, Sharp, Haier, Hisense, Gree.
 Tier 3 (after confirmation): Toshiba, Hitachi, York, Carrier, AUX, TCL,
-Fujitsu, Fujiaire, Isonic. Mitsubishi Heavy and Dunham-Bush only after the
-owner confirms service capability.
+Fujitsu, Fujiaire, Isonic. Dunham-Bush only after the owner confirms
+commercial service capability.
 
 ## Cannibalisation rules
 

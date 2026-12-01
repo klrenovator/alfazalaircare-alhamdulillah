@@ -2,6 +2,7 @@ import Link from "next/link";
 import { ArrowRight, CheckCircle2, Clock, Info, MapPin, Wrench } from "lucide-react";
 import { PageHeader } from "@/components/page-header";
 import { JsonLd } from "@/components/json-ld";
+import { FaqList } from "@/components/faq-list";
 import { HomeCta } from "@/components/sections/home-cta";
 import { getNearbyAreas } from "@/lib/content/areas";
 import { services } from "@/lib/content";
@@ -10,7 +11,12 @@ import { dictionaries } from "@/lib/i18n/dictionary";
 import type { Locale } from "@/lib/i18n/config";
 import { href, routes } from "@/lib/i18n/routes";
 import type { AreaContent } from "@/lib/content/types";
-import { getBreadcrumbSchema, getServiceSchema, graph } from "@/lib/structured-data";
+import {
+  getBreadcrumbSchema,
+  getFaqSchema,
+  getServiceSchema,
+  graph,
+} from "@/lib/structured-data";
 
 const copy = {
   en: {
@@ -38,6 +44,7 @@ const copy = {
       commercial: "Commercial area",
       landmark: "Landmark area",
     },
+    faqTitle: "Questions we get about this area",
     browseAll: "Browse all areas",
     freshness: "Coverage and access notes reviewed for this area.",
   },
@@ -66,6 +73,7 @@ const copy = {
       commercial: "Kawasan komersial",
       landmark: "Kawasan mercu tanda",
     },
+    faqTitle: "Soalan lazim tentang kawasan ini",
     browseAll: "Lihat semua kawasan",
     freshness: "Nota liputan dan akses telah disemak untuk kawasan ini.",
   },
@@ -94,6 +102,7 @@ const copy = {
       commercial: "商业区",
       landmark: "地标区",
     },
+    faqTitle: "关于本区常见的问题",
     browseAll: "浏览所有地区",
     freshness: "本区的覆盖范围与进出条件已复核。",
   },
@@ -125,6 +134,9 @@ export function AreaDetailPage({
             serviceType: "Air-cond servicing and installation",
             areas: [area.name.en, area.region.en].filter(Boolean),
           }),
+          ...(area.faqs?.[locale]?.length
+            ? [getFaqSchema(area.faqs[locale], areaHref)]
+            : []),
           getBreadcrumbSchema([
             { name: t.a11y.home, path: href(locale, "home") },
             { name: t.nav.areas, path: href(locale, "serviceAreas") },
@@ -253,6 +265,15 @@ export function AreaDetailPage({
                   );
                 })}
               </ul>
+
+              {area.faqs?.[locale]?.length ? (
+                <>
+                  <h2 className="mt-10 font-display text-xl font-bold text-ink-950">
+                    {c.faqTitle}
+                  </h2>
+                  <FaqList items={area.faqs[locale]} />
+                </>
+              ) : null}
             </div>
 
             {/* ── Sidebar ─────────────────────────────────────────────── */}

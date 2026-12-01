@@ -232,6 +232,38 @@ export const titiwangsa: AreaContent = {
   },
   nearby: ["sentul", "setapak", "kuala-lumpur-city", "wangsa-maju", "mont-kiara"],
   postcodes: ["53200", "50400", "50586"],
+  faqs: {
+    en: [
+      {
+        question: "Do you service DBKL flats and government quarters in Titiwangsa?",
+        answer: "Yes. Titiwangsa has a lot of public housing and quarters where the unit was installed by the building, not chosen by the tenant. That matters for parts: some blocks use a standard bracket and a fixed pipe route, so we tell you before the visit whether the replacement parts are common or need ordering.",
+      },
+      {
+        question: "Some blocks here have no lift and the unit is on the fourth floor. Do you still come?",
+        answer: "We do, but book it as its own job rather than a quick stop. Carrying a vacuum, ladder and water containers up four flights changes the time, and on blocks with a shared corridor the wash has to be done without draining onto the walkway. Tell us the floor at booking and the slot is sized properly.",
+      },
+    ],
+    ms: [
+      {
+        question: "Adakah anda menservis flat DBKL dan kuarters kerajaan di Titiwangsa?",
+        answer: "Ya. Titiwangsa mempunyai banyak perumahan awam dan kuarters di mana unit dipasang oleh bangunan, bukan dipilih penyewa. Ini penting untuk alat ganti: sesetengah blok menggunakan pendakap standard dan laluan paip tetap, jadi kami beritahu sebelum lawatan sama ada alat ganti biasa atau perlu ditempah.",
+      },
+      {
+        question: "Sesetengah blok di sini tiada lif dan unit di tingkat empat. Anda masih datang?",
+        answer: "Kami datang, tetapi ia ditempah sebagai kerja tersendiri, bukan persinggahan singkat. Mengusung pembersih vakum, tangga dan bekas air naik empat tingkat mengubah tempoh, dan pada blok dengan koridor kongsi cucian mesti dibuat tanpa menitis ke laluan. Beritahu tingkat semasa menempah supaya slot disesuaikan.",
+      },
+    ],
+    zh: [
+      {
+        question: "蒂蒂旺沙的 DBKL 组屋与政府宿舍你们有服务吗？",
+        answer: "有。蒂蒂旺沙有很多公共住房与宿舍，机组是楼宇装的，不是住户自己选的。这关系到零件：有些楼栋用标准支架、管线固定，所以上门前我们会先讲清楚配件是常用件还是需要订货。",
+      },
+      {
+        question: "这里有些楼没有升降机，机组在四楼，你们还来吗？",
+        answer: "会来，但要当作单独一单预约，而不是顺路停一下。把吸尘机、梯子和水桶搬上四层会改变工时，共用走廊的楼栋还要做到不让水流到通道上。预约时报楼层，时段才会排得合适。",
+      },
+    ],
+  },
   confirmed: true,
 };
 

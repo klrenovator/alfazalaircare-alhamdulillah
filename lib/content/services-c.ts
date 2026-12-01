@@ -282,6 +282,7 @@ export const residential: ServiceContent = {
         answer:
           "Typically two to four wall-mounted units in a half-day, depending on access and condition. Larger homes are usually split across two visits so nothing is rushed.",
       },
+      { question: "Do you charge extra for a second or third unit at the same address?", answer: "No call-out is charged twice for the same visit. Each unit is priced per unit, so three bedroom units in one visit cost three unit prices and one trip — which is why booking them together is cheaper than three separate appointments." },
     ],
     ms: [
       {
@@ -299,6 +300,7 @@ export const residential: ServiceContent = {
         answer:
           "Biasanya dua hingga empat unit dinding dalam separuh hari, bergantung pada akses dan keadaan. Rumah besar biasanya dibahagikan kepada dua lawatan supaya tiada kerja tergesa-gesa.",
       },
+      { question: "Adakah anda mengenakan caj tambahan untuk unit kedua atau ketiga di alamat sama?", answer: "Tiada panggilan dikenakan dua kali untuk lawatan sama. Setiap unit dihargakan seunit, jadi tiga unit bilik tidur dalam satu lawatan berharga tiga harga unit dan satu perjalanan — sebab itu menempah bersama lebih murah daripada tiga janji berasingan." },
     ],
     zh: [
       {
@@ -316,6 +318,7 @@ export const residential: ServiceContent = {
         answer:
           "视位置与状况，半天通常可做二至四台壁挂机。大户型一般拆成两次上门，避免赶工。",
       },
+      { question: "同一个地址第二台、第三台要另外加钱吗？", answer: "同一次上门不会重复收车马费。按台计价，所以一次上门做三台卧室机，就是三个单台价加一趟车 —— 这就是为什么一起约比分开约三次便宜。" },
     ],
   },
 };
@@ -445,6 +448,7 @@ export const commercial: ServiceContent = {
         answer:
           "We can schedule multiple sites on a rolling cycle and consolidate reporting. Send us the list of locations and we will propose a plan.",
       },
+      { question: "Can you invoice a company and provide a report per visit?", answer: "Yes. We invoice to the company with its registration details, and each visit produces a written report listing the units by label, readings taken, faults found and parts recommended. Managed buildings can have reports consolidated across floors or sites." },
     ],
     ms: [
       {
@@ -467,6 +471,7 @@ export const commercial: ServiceContent = {
         answer:
           "Kami boleh menjadualkan beberapa tapak secara kitaran bergilir dan menggabungkan pelaporan. Hantar senarai lokasi dan kami akan cadangkan pelan.",
       },
+      { question: "Bolehkah anda menginvois syarikat dan menyediakan laporan setiap lawatan?", answer: "Boleh. Kami menginvois kepada syarikat dengan butiran pendaftarannya, dan setiap lawatan menghasilkan laporan bertulis yang menyenaraikan unit mengikut label, bacaan yang diambil, kerosakan ditemui dan alat ganti dicadangkan. Bangunan terurus boleh mendapat laporan disatukan merentasi tingkat atau tapak." },
     ],
     zh: [
       {
@@ -489,6 +494,7 @@ export const commercial: ServiceContent = {
         answer:
           "我们可以用滚动周期安排多个场地，并汇总报告。把地点清单发给我们，我们会提出方案。",
       },
+      { question: "可以开公司发票、每次上门给报告吗？", answer: "可以。发票开给公司、带注册资料；每次上门出一份书面报告，按标签列机器、记录读数、发现问题和建议零件。有管理的楼宇，报告可以按楼层或项目合并。" },
     ],
   },
 };

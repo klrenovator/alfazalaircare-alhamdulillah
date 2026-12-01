@@ -97,6 +97,12 @@ export interface AreaContent {
   /** Optional: postal districts served, shown as a trust detail. */
   postcodes?: string[];
   /**
+   * Two or three area-specific questions, answered in full on the page.
+   * They carry the local detail that does not fit the intro — pricing bands,
+   * what the management office asks for, which floor-level access matters.
+   */
+  faqs?: Localized<Faq[]>;
+  /**
    * False while the copy still needs owner confirmation of coverage.
    * Unconfirmed areas are not generated and are not in the sitemap.
    */

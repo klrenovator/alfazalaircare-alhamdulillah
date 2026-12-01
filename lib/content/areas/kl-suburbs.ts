@@ -1085,5 +1085,37 @@ export const kampungBaru: AreaContent = {
   },
   nearby: ["kuala-lumpur-city", "bukit-bintang", "setapak", "wangsa-maju", "mont-kiara"],
   postcodes: ["50300", "50400"],
+  faqs: {
+    en: [
+      {
+        question: "Can you service a kampung house in Kampung Baru with timber walls?",
+        answer: "Yes, with care. Timber walls and the older roofs here will not take a new wall bracket drilled blind, so where a bracket already exists we reuse it and check the fixing, and where it does not we agree the position with the owner first. The wash is done with a contained method because many of these houses have no external drain.",
+      },
+      {
+        question: "The new condominiums at the edge of Kampung Baru — is that the same booking?",
+        answer: "No. The high-rise blocks along the Jalan Ampang and Jalan Sultan Ismail edge work through a management office, with lift protection, a permit and usually a restricted hour window. Kampung houses are booked directly with the owner. Tell us which one you are in and the paperwork is right the first time.",
+      },
+    ],
+    ms: [
+      {
+        question: "Bolehkah anda menservis rumah kampung di Kampung Baru yang berdinding kayu?",
+        answer: "Boleh, dengan berhati-hati. Dinding kayu dan bumbung lama di sini tidak sesuai digerudi secara membuta untuk pendakap baharu, jadi jika pendakap sudah ada kami gunakannya semula dan periksa pengikatnya, dan jika tiada kami persetujui kedudukan dengan tuan rumah dahulu. Cucian dibuat secara terkawal kerana banyak rumah di sini tiada saliran luar.",
+      },
+      {
+        question: "Kondominium baharu di pinggir Kampung Baru — tempahan sama?",
+        answer: "Tidak. Blok tinggi di pinggir Jalan Ampang dan Jalan Sultan Ismail berurusan melalui pejabat pengurusan, dengan perlindungan lif, permit dan biasanya waktu terhad. Rumah kampung ditempah terus dengan tuan rumah. Beritahu anda di mana, supaya dokumen betul kali pertama.",
+      },
+    ],
+    zh: [
+      {
+        question: "甘榜峇鲁的木墙老屋你们能清洗吗？",
+        answer: "能，但要小心。这里的木墙与旧屋顶不能盲目钻孔装新支架，已有支架的我们沿用并检查固定件，没有的先跟屋主谈定位置。清洗采用控制水量的做法，因为很多房子没有室外排水。",
+      },
+      {
+        question: "甘榜峇鲁边缘的新公寓，预约方式一样吗？",
+        answer: "不一样。Jalan Ampang 与 Jalan Sultan Ismail 旁的高楼要经管理处安排，需要升降机保护、许可证，通常还有时段限制。甘榜房子则直接与屋主预约。告诉我们属于哪一种，文件一次就办对。",
+      },
+    ],
+  },
   confirmed: true,
 };
