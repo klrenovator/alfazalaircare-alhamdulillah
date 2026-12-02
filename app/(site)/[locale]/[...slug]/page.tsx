@@ -214,17 +214,17 @@ const staticMeta: Record<
       en: {
         title: "Contact — WhatsApp, Call or Request a Quotation",
         description:
-          "Reach ALFAZAL AIR CARE by WhatsApp or phone, or send a quotation request. Serving Kuala Lumpur and Selangor, reply within 15 minutes during working hours.",
+          "Reach ALFAZAL AIR CARE by WhatsApp or phone, or send a quotation request. Serving Kuala Lumpur and Selangor; enquiries answered during working hours, Mon–Sat 9am–7pm.",
       },
       ms: {
         title: "Hubungi — WhatsApp, Panggilan atau Permintaan Sebut Harga",
         description:
-          "Hubungi ALFAZAL AIR CARE melalui WhatsApp atau telefon, atau hantar permintaan sebut harga. Meliputi Kuala Lumpur dan Selangor, balasan dalam 15 minit pada waktu bekerja.",
+          "Hubungi ALFAZAL AIR CARE melalui WhatsApp atau telefon, atau hantar permintaan sebut harga. Meliputi Kuala Lumpur dan Selangor; pertanyaan dibalas pada waktu bekerja, Isnin–Sabtu 9 pagi–7 malam.",
       },
       zh: {
         title: "联系我们 — WhatsApp、致电或索取报价",
         description:
-          "通过 WhatsApp 或电话联系 ALFAZAL AIR CARE，或提交报价请求。服务吉隆坡与雪兰莪，工作时间内 15 分钟内回复。",
+          "通过 WhatsApp 或电话联系 ALFAZAL AIR CARE，或提交报价请求。服务吉隆坡与雪兰莪；工作时间（周一至周六 上午9点–晚上7点）内回复。",
       },
     },
   },

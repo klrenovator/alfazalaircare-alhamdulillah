@@ -13,7 +13,7 @@ import { WhatsAppIcon } from "@/components/icons/whatsapp";
 import { dictionaries } from "@/lib/i18n/dictionary";
 import type { Locale } from "@/lib/i18n/config";
 import { href } from "@/lib/i18n/routes";
-import { siteConfig, telLink, whatsappLink } from "@/lib/site";
+import { publishedPhone, telLink, whatsappLink } from "@/lib/site";
 import { heroImage } from "@/components/media/illustration";
 import { HeroVideo } from "@/components/media/hero-video";
 
@@ -26,23 +26,23 @@ const copy = {
     primary: "Get a free quote",
     secondary: "See prices",
     points: [
-      { icon: BadgeCheck, label: "Free on-site quotation" },
+      { icon: BadgeCheck, label: "Written quotation before work" },
       { icon: CheckCircle2, label: "Fixed price agreed before we start" },
       { icon: CalendarClock, label: "Slot confirmed on WhatsApp before we set out" },
     ],
-    trust: "Free site inspection · Written quote before work · No hidden charges",
+    trust: "Written quote before work · Price agreed before we start · One-month workmanship warranty",
     cardTitle: "What we do most",
     cards: [
       { label: "Chemical wash", detail: "Deep coil clean", route: "chemicalWash" as const },
       { label: "Repair & gas", detail: "Diagnosed properly", route: "repair" as const },
       { label: "Installation", detail: "Done to spec", route: "installation" as const },
     ],
-    responseLabel: "Typical WhatsApp reply",
-    responseValue: "within 15 min",
+    responseLabel: "Working hours",
+    responseValue: "Mon–Sat 9am–7pm",
     strip: [
       { value: "RM 99", label: "Service from" },
       { value: "RM 160", label: "Chemical wash from" },
-      { value: "15 min", label: "Typical WhatsApp reply" },
+      { value: "Mon–Sat", label: "Working hours" },
       { value: "KL + Selangor", label: "Coverage, confirmed per booking" },
     ],
   },
@@ -54,23 +54,23 @@ const copy = {
     primary: "Dapatkan sebut harga percuma",
     secondary: "Lihat harga",
     points: [
-      { icon: BadgeCheck, label: "Sebut harga tapak percuma" },
+      { icon: BadgeCheck, label: "Sebut harga bertulis sebelum kerja" },
       { icon: CheckCircle2, label: "Harga tetap dipersetujui sebelum bermula" },
       { icon: CalendarClock, label: "Slot disahkan di WhatsApp sebelum kami bertolak" },
     ],
-    trust: "Pemeriksaan tapak percuma · Sebut harga bertulis sebelum kerja · Tiada caj tersembunyi",
+    trust: "Sebut harga bertulis sebelum kerja · Harga dipersetujui sebelum bermula · Waranti kerja tangan satu bulan",
     cardTitle: "Yang paling kerap kami buat",
     cards: [
       { label: "Cuci kimia", detail: "Cucian gegelung mendalam", route: "chemicalWash" as const },
       { label: "Baiki & gas", detail: "Didiagnosis dengan betul", route: "repair" as const },
       { label: "Pemasangan", detail: "Ikut spesifikasi", route: "installation" as const },
     ],
-    responseLabel: "Balasan WhatsApp biasa",
-    responseValue: "dalam 15 minit",
+    responseLabel: "Waktu bekerja",
+    responseValue: "Isnin–Sabtu 9 pagi–7 malam",
     strip: [
       { value: "RM 99", label: "Servis dari" },
       { value: "RM 160", label: "Cuci kimia dari" },
-      { value: "15 minit", label: "Balasan WhatsApp biasa" },
+      { value: "Isnin–Sabtu", label: "Waktu bekerja" },
       { value: "KL + Selangor", label: "Liputan, disahkan setiap tempahan" },
     ],
   },
@@ -82,23 +82,23 @@ const copy = {
     primary: "免费获取报价",
     secondary: "查看价格",
     points: [
-      { icon: BadgeCheck, label: "免费上门报价" },
+      { icon: BadgeCheck, label: "开工前书面报价" },
       { icon: CheckCircle2, label: "动工前先敲定固定价格" },
       { icon: CalendarClock, label: "出发前在 WhatsApp 确认时段" },
     ],
-    trust: "免费上门检查 · 动工前书面报价 · 绝无隐藏收费",
+    trust: "开工前书面报价 · 动工前先敲定价格 · 一个月工艺保修",
     cardTitle: "我们最常做的",
     cards: [
       { label: "化学清洗", detail: "深入清洗盘管", route: "chemicalWash" as const },
       { label: "维修与冷媒", detail: "正规诊断", route: "repair" as const },
       { label: "安装", detail: "按规范施工", route: "installation" as const },
     ],
-    responseLabel: "WhatsApp 平均回复",
-    responseValue: "15 分钟内",
+    responseLabel: "工作时间",
+    responseValue: "周一至周六 9am–7pm",
     strip: [
       { value: "RM 99", label: "保养起价" },
       { value: "RM 160", label: "化学清洗起价" },
-      { value: "15 分钟", label: "WhatsApp 平均回复" },
+      { value: "周一至周六", label: "工作时间" },
       { value: "KL + Selangor", label: "覆盖范围，每次预约确认" },
     ],
   },
@@ -244,10 +244,6 @@ export function HomeHero({ locale }: { locale: Locale }) {
                 {c.responseLabel}
               </span>
               <span className="inline-flex items-center gap-1.5 text-[12.5px] font-bold text-teal-300">
-                <span className="relative flex size-1.5">
-                  <span className="absolute inline-flex size-full animate-ping rounded-full bg-teal-300 opacity-75 motion-reduce:hidden" />
-                  <span className="relative inline-flex size-1.5 rounded-full bg-teal-300" />
-                </span>
                 {c.responseValue}
               </span>
             </div>
@@ -256,19 +252,22 @@ export function HomeHero({ locale }: { locale: Locale }) {
           <div className="mt-3 flex flex-col gap-2 sm:flex-row">
             <a
               href={whatsappLink(t.whatsapp.hero)}
-              target="_blank"
-              rel="noopener noreferrer"
+              {...(publishedPhone ? { target: "_blank", rel: "noopener noreferrer" } : {})}
               className="inline-flex flex-1 items-center justify-center gap-2 rounded-xl bg-[#1faa53] px-4 py-3 text-[13.5px] font-semibold text-white transition hover:bg-[#178f46]"
             >
-              <WhatsAppIcon className="size-4" />
-              {t.header.whatsappUs}
+              {publishedPhone ? (
+                <WhatsAppIcon className="size-4" />
+              ) : (
+                <ArrowRight aria-hidden className="size-4" />
+              )}
+              {publishedPhone ? t.header.whatsappUs : t.actions.getQuote}
             </a>
             <a
               href={telLink}
               className="inline-flex flex-1 items-center justify-center gap-2 rounded-xl border border-white/20 bg-white/5 px-4 py-3 text-[13.5px] font-semibold text-white transition hover:bg-white/10"
             >
               <Phone aria-hidden className="size-4" />
-              {siteConfig.phoneDisplay}
+              {publishedPhone || t.nav.contact}
             </a>
           </div>
 

@@ -34,6 +34,28 @@ function isRateLimited(ip: string): boolean {
   return timestamps.length > MAX_REQUESTS;
 }
 
+/** Visitor-facing fallback for fields that were missing or of the wrong type. */
+function genericFieldMessage(field: string): string {
+  switch (field) {
+    case "name":
+      return "Please enter your name.";
+    case "phone":
+      return "Enter a valid phone number, e.g. 012-345 6789.";
+    case "email":
+      return "Enter a valid e-mail address.";
+    case "service":
+      return "Please choose the service you need.";
+    case "propertyType":
+      return "Please choose a property type.";
+    case "area":
+      return "Please tell us your area.";
+    case "consent":
+      return "Please accept the privacy notice to continue.";
+    default:
+      return "Please check this field.";
+  }
+}
+
 function buildReference(): string {
   const date = new Date();
   const stamp = [
@@ -87,7 +109,11 @@ export async function POST(request: Request) {
     for (const issue of parsed.error.issues) {
       const key = issue.path[0];
       if (typeof key === "string" && !fieldErrors[key]) {
-        fieldErrors[key] = issue.message;
+        // zod's built-in type errors are developer-facing ("Invalid input:
+        // expected string, received undefined"); never show those to a visitor.
+        fieldErrors[key] = issue.message.startsWith("Invalid input")
+          ? genericFieldMessage(key)
+          : issue.message;
       }
     }
     return NextResponse.json<QuoteApiResponse>(
@@ -140,7 +166,7 @@ export async function POST(request: Request) {
     reference,
     emailed,
     message: emailed
-      ? `Thanks ${data.name.split(" ")[0]}! Your request (${reference}) is with our team — we'll reply on WhatsApp within 15 minutes during working hours.`
+      ? `Thanks ${data.name.split(" ")[0]}! Your request (${reference}) is with our team — we'll reply during working hours (Mon–Sat 9am–7pm).`
       : `Thanks ${data.name.split(" ")[0]}! Your request is logged as ${reference}. For the fastest reply, tap "Continue on WhatsApp" — your details are pre-filled.`,
   });
 }

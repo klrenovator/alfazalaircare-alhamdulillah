@@ -29,7 +29,7 @@ export const faqs: Localized<Faq[]> = {
     {
       question: "How quickly can you come?",
       answer:
-        "We book by area and route, so the honest answer is a date rather than a promise: send your area and the number of units on WhatsApp and we will reply with the earliest slot we can actually hold. Typical replies are within 15 minutes during working hours, and we confirm the date and the price before we set out.",
+        "We book by area and route, so the honest answer is a date rather than a promise: send your area and the number of units on WhatsApp and we will reply with the earliest slot we can actually hold. We answer during working hours, Mon–Sat 9am–7pm, and we confirm the date and the price before we set out.",
     },
     {
       question: "Is there a call-out or diagnostic fee?",
@@ -91,7 +91,7 @@ export const faqs: Localized<Faq[]> = {
     {
       question: "Berapa cepat anda boleh datang?",
       answer:
-        "Kami menempah mengikut kawasan dan laluan, jadi jawapan yang jujur ialah tarikh dan bukan janji: hantar kawasan anda dan bilangan unit melalui WhatsApp, dan kami akan balas dengan slot terawal yang benar-benar boleh kami pegang. Balasan biasa dalam 15 minit pada waktu bekerja, dan kami sahkan tarikh serta harga sebelum bertolak.",
+        "Kami menempah mengikut kawasan dan laluan, jadi jawapan yang jujur ialah tarikh dan bukan janji: hantar kawasan anda dan bilangan unit melalui WhatsApp, dan kami akan balas dengan slot terawal yang benar-benar boleh kami pegang. Kami membalas pada waktu bekerja, Isnin–Sabtu 9 pagi–7 malam, dan kami sahkan tarikh serta harga sebelum bertolak.",
     },
     {
       question: "Adakah bayaran panggilan atau diagnostik?",
@@ -153,7 +153,7 @@ export const faqs: Localized<Faq[]> = {
     {
       question: "你们多快能上门？",
       answer:
-        "我们按地区和路线排期，所以老实的回答是一个日期，不是一句保证：把地区与数量用 WhatsApp 发来，我们会回复真的能留住的最近时段。工作时间内平均 15 分钟内回复；出发前会把日期和价格确认清楚。",
+        "我们按地区和路线排期，所以老实的回答是一个日期，不是一句保证：把地区与数量用 WhatsApp 发来，我们会回复真的能留住的最近时段。我们在工作时间（周一至周六 上午9点–晚上7点）内回复；出发前会把日期和价格确认清楚。",
     },
     {
       question: "有上门费或诊断费吗？",

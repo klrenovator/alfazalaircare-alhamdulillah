@@ -23,8 +23,8 @@ const copy = {
       },
       {
         icon: Timer,
-        title: "Reply within 15 minutes",
-        body: "During working hours, WhatsApp enquiries get a real answer — not an automated reply and a wait.",
+        title: "Answer during working hours",
+        body: "Mon–Sat, 9am–7pm. Every enquiry gets a real answer from a person — not an automated reply and a wait. Messages that arrive after hours are answered the next working morning.",
       },
       {
         icon: Wrench,
@@ -63,8 +63,8 @@ const copy = {
       },
       {
         icon: Timer,
-        title: "Balas dalam 15 minit",
-        body: "Pada waktu bekerja, pertanyaan WhatsApp mendapat jawapan sebenar — bukan balasan automatik dan menunggu.",
+        title: "Dijawab pada waktu bekerja",
+        body: "Isnin–Sabtu, 9 pagi–7 malam. Setiap pertanyaan dijawab oleh manusia — bukan balasan automatik kemudian menunggu. Mesej selepas waktu bekerja dijawab pada pagi bekerja berikutnya.",
       },
       {
         icon: Wrench,
@@ -103,8 +103,8 @@ const copy = {
       },
       {
         icon: Timer,
-        title: "15 分钟内回复",
-        body: "工作时间内，WhatsApp 询问会得到真实答复 —— 不是自动回复后再让您干等。",
+        title: "工作时间内回复",
+        body: "周一至周六 上午9点–晚上7点。每个询问都由真人回复 —— 不是自动回复后再让您干等。非工作时间的讯息会在下一个工作日上午回复。",
       },
       {
         icon: Wrench,

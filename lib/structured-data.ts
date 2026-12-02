@@ -1,5 +1,5 @@
 import { services } from "@/lib/content";
-import { flatCoverageAreas, siteConfig, siteUrl } from "@/lib/site";
+import { flatCoverageAreas, phoneIsPlaceholder, siteConfig, siteUrl } from "@/lib/site";
 import type { Faq } from "@/lib/content/types";
 import { localeMeta, type Locale } from "@/lib/i18n/config";
 import { href } from "@/lib/i18n/routes";
@@ -38,7 +38,8 @@ export function getOrganizationSchema() {
       height: 512,
     },
     email: siteConfig.email,
-    telephone: siteConfig.phone,
+    // Omitted while the number is unconfirmed; see lib/site.ts.
+    ...(phoneIsPlaceholder ? {} : { telephone: siteConfig.phone }),
     sameAs: Object.values(siteConfig.socials).filter(Boolean),
   };
 }
@@ -62,7 +63,7 @@ export function getLocalBusinessSchema(locale: Locale = "en") {
     name: siteConfig.name,
     description: localizedDescriptions[locale],
     url: siteUrl,
-    telephone: siteConfig.phone,
+    ...(phoneIsPlaceholder ? {} : { telephone: siteConfig.phone }),
     email: siteConfig.email,
     // The hero photograph is the only image that actually shows the service
     // being performed, and it is already in the build for the LCP. The old

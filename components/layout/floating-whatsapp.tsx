@@ -3,7 +3,7 @@
 import * as React from "react";
 import { MessageCircle, X } from "lucide-react";
 import { WhatsAppIcon } from "@/components/icons/whatsapp";
-import { whatsappLink } from "@/lib/site";
+import { publishedPhone, whatsappLink } from "@/lib/site";
 import { dictionaries } from "@/lib/i18n/dictionary";
 import type { Locale } from "@/lib/i18n/config";
 import { cn } from "@/lib/utils";
@@ -33,6 +33,10 @@ export function FloatingWhatsApp({ locale }: { locale: Locale }) {
     }, 2400);
     return () => window.clearTimeout(timer);
   }, [visible, dismissed]);
+
+  // No confirmed number yet, so there is no chat to open. Rendering a bubble
+  // that leads to the enquiry form would just be a slower form link.
+  if (!publishedPhone) return null;
 
   const dismiss = () => {
     setNudgeOpen(false);

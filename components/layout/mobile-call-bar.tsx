@@ -2,7 +2,7 @@ import { Phone } from "lucide-react";
 import { WhatsAppIcon } from "@/components/icons/whatsapp";
 import { dictionaries } from "@/lib/i18n/dictionary";
 import type { Locale } from "@/lib/i18n/config";
-import { siteConfig, telLink, whatsappLink } from "@/lib/site";
+import { publishedPhone, siteConfig, telLink, whatsappLink } from "@/lib/site";
 
 /**
  * Sticky action bar for phones — the highest-converting element on mobile
@@ -13,14 +13,15 @@ export function MobileCallBar({ locale }: { locale: Locale }) {
 
   return (
     <div className="fixed inset-x-0 bottom-0 z-40 border-t border-ink-200/70 bg-white/95 pb-[env(safe-area-inset-bottom)] backdrop-blur-lg sm:hidden">
-      <div className="grid grid-cols-2 gap-2 p-2.5">
+      <div className={publishedPhone ? "grid grid-cols-2 gap-2 p-2.5" : "p-2.5"}>
         <a
           href={telLink}
           className="inline-flex h-11 items-center justify-center gap-2 rounded-xl border border-border bg-white text-sm font-semibold text-ink-900 active:bg-muted"
         >
           <Phone aria-hidden className="size-4" />
-          {t.actions.call}
+          {publishedPhone ? t.actions.call : t.nav.contact}
         </a>
+{publishedPhone && (
         <a
           href={whatsappLink(t.whatsapp.hero)}
           target="_blank"
@@ -30,9 +31,10 @@ export function MobileCallBar({ locale }: { locale: Locale }) {
           <WhatsAppIcon className="size-4" />
           {t.actions.whatsapp}
         </a>
+        )}
       </div>
       <p className="sr-only">
-        {t.actions.call} {siteConfig.name} {siteConfig.phoneDisplay} — {t.actions.whatsapp}
+        {publishedPhone ? `${t.actions.call} ${siteConfig.name} ${publishedPhone} — ${t.actions.whatsapp}` : `${t.nav.contact} — ${siteConfig.name}`}
       </p>
     </div>
   );

@@ -9,7 +9,7 @@ import { faqs } from "@/lib/content/faqs";
 import { dictionaries } from "@/lib/i18n/dictionary";
 import type { Locale } from "@/lib/i18n/config";
 import { href } from "@/lib/i18n/routes";
-import { siteConfig, telLink, whatsappLink } from "@/lib/site";
+import { publishedPhone, telLink, whatsappLink } from "@/lib/site";
 import { graph, getFaqSchema, getBreadcrumbSchema } from "@/lib/structured-data";
 
 const copy = {
@@ -138,7 +138,7 @@ export function FaqPage({ locale }: { locale: Locale }) {
                 <Button asChild variant="outline" size="sm" className="h-10 bg-white">
                   <a href={telLink}>
                     <Phone aria-hidden />
-                    {siteConfig.phoneDisplay}
+                    {publishedPhone || t.nav.contact}
                   </a>
                 </Button>
               </div>

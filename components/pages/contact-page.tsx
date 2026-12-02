@@ -7,16 +7,16 @@ import { Button } from "@/components/ui/button";
 import { dictionaries } from "@/lib/i18n/dictionary";
 import type { Locale } from "@/lib/i18n/config";
 import { href } from "@/lib/i18n/routes";
-import { siteConfig, telLink, whatsappLink } from "@/lib/site";
+import { publishedPhone, siteConfig, telLink, whatsappLink } from "@/lib/site";
 
 const copy = {
   en: {
     eyebrow: "Contact",
     title: "Tell us what is wrong — we will tell you what it takes",
     description:
-      "WhatsApp is the fastest way to reach us. Send your area, the number of units and a photo if you have one. A form is below if you prefer.",
+      "Send us the area, the number of units and a photo if you have one — that is usually all we need to price the job. Use the form below, or email us.",
     whatsappTitle: "WhatsApp",
-    whatsappBody: "Fastest reply, usually within 15 minutes during working hours.",
+    whatsappBody: "Messages are answered during working hours, Mon–Sat 9am–7pm.",
     callTitle: "Call",
     callBody: "Speak to us directly during opening hours.",
     emailTitle: "Email",
@@ -28,15 +28,15 @@ const copy = {
     formTitle: "Request a quotation",
     formBody:
       "Fill this in and we will reply with availability and a starting price. The final figure is confirmed on site, in writing, before any work begins.",
-    formNote: "Prefer to talk? WhatsApp is faster than the form.",
+    formNote: "Prefer to talk? Leave your number in the form and note a good time to call.",
   },
   ms: {
     eyebrow: "Hubungi",
     title: "Beritahu kami masalahnya — kami beritahu apa yang diperlukan",
     description:
-      "WhatsApp ialah cara terpantas untuk menghubungi kami. Hantar kawasan anda, bilangan unit dan gambar jika ada. Borang disediakan di bawah jika anda lebih suka.",
+      "Hantar kawasan anda, bilangan unit dan gambar jika ada — biasanya itu sahaja yang kami perlukan untuk memberi harga. Gunakan borang di bawah, atau e-mel kami.",
     whatsappTitle: "WhatsApp",
-    whatsappBody: "Balasan terpantas, biasanya dalam 15 minit pada waktu bekerja.",
+    whatsappBody: "Mesej dibalas pada waktu bekerja, Isnin–Sabtu 9 pagi–7 malam.",
     callTitle: "Hubungi",
     callBody: "Bercakap dengan kami terus pada waktu operasi.",
     emailTitle: "E-mel",
@@ -48,15 +48,15 @@ const copy = {
     formTitle: "Minta sebut harga",
     formBody:
       "Isi borang ini dan kami akan membalas dengan ketersediaan dan harga permulaan. Angka akhir disahkan di lokasi, secara bertulis, sebelum apa-apa kerja bermula.",
-    formNote: "Lebih suka bercakap? WhatsApp lebih pantas daripada borang.",
+    formNote: "Lebih suka bercakap? Masukkan nombor anda dalam borang dan nyatakan waktu yang sesuai untuk dihubungi.",
   },
   zh: {
     eyebrow: "联系我们",
     title: "告诉我们哪里出问题 —— 我们告诉您该怎么处理",
     description:
-      "WhatsApp 是最快的联系方式。请告知地区、机器数量，若有照片也一并发来。偏好填表的话，下方有表单。",
+      "把地区、机器数量，以及若有照片一并发来 —— 通常这样就够我们给您报价。请使用下方表单，或电邮我们。",
     whatsappTitle: "WhatsApp",
-    whatsappBody: "回复最快，工作时间内平均 15 分钟。",
+    whatsappBody: "工作时间（周一至周六 上午9点–晚上7点）内回复。",
     callTitle: "致电",
     callBody: "营业时间内可直接通话。",
     emailTitle: "电邮",
@@ -68,7 +68,7 @@ const copy = {
     formTitle: "索取报价",
     formBody:
       "填写以下表单，我们会回复可预约时段与起价。最终金额会在现场、动工前以书面确认。",
-    formNote: "想直接谈？WhatsApp 比表单更快。",
+    formNote: "想直接谈？在表单留下号码，并注明方便通话的时间。",
   },
 };
 
@@ -100,6 +100,9 @@ export function ContactPage({
         <div className="container-page grid gap-8 lg:grid-cols-[22rem_1fr] lg:gap-12">
           {/* Contact channels */}
           <div className="space-y-2.5">
+            {/* Phone and WhatsApp cards appear only once the owner confirms the number. */}
+            {publishedPhone && (
+              <>
             <a
               href={whatsappLink(t.whatsapp.general)}
               target="_blank"
@@ -117,7 +120,7 @@ export function ContactPage({
                   {c.whatsappBody}
                 </span>
                 <span className="mt-1 block text-[13px] font-semibold text-[#128c43]">
-                  {siteConfig.phoneDisplay}
+                  {publishedPhone}
                 </span>
               </span>
             </a>
@@ -137,10 +140,12 @@ export function ContactPage({
                   {c.callBody}
                 </span>
                 <span className="mt-1 block text-[13px] font-semibold text-brand-700">
-                  {siteConfig.phoneDisplay}
+                  {publishedPhone}
                 </span>
               </span>
             </a>
+              </>
+            )}
 
             <a
               href={`mailto:${siteConfig.email}`}

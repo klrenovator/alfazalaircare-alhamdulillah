@@ -21,7 +21,7 @@ import { dictionaries } from "@/lib/i18n/dictionary";
 import type { Locale } from "@/lib/i18n/config";
 import { href } from "@/lib/i18n/routes";
 import type { ProblemContent } from "@/lib/content/types";
-import { siteConfig, telLink, whatsappLink } from "@/lib/site";
+import { publishedPhone, telLink, whatsappLink } from "@/lib/site";
 import {
   faqPageSchema,
   getBreadcrumbSchema,
@@ -123,7 +123,7 @@ export function ProblemDetailPage({
           <Button asChild variant="outline-light" size="lg">
             <a href={telLink}>
               <Phone aria-hidden />
-              {siteConfig.phoneDisplay}
+              {publishedPhone || t.nav.contact}
             </a>
           </Button>
         </div>
@@ -295,7 +295,7 @@ export function ProblemDetailPage({
                 <Button asChild variant="outline" size="lg" className="w-full">
                   <a href={telLink}>
                     <Phone aria-hidden />
-                    {siteConfig.phoneDisplay}
+                    {publishedPhone || t.nav.contact}
                   </a>
                 </Button>
               </div>
