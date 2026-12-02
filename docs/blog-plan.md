@@ -131,3 +131,158 @@ and Bing's webmaster guidelines ask for:
   first is the pattern we were asked not to copy.
 - **Duplicate titles.** Where two supplied headings differ only in wording, one
   guide carries both — see the mapping above.
+
+---
+
+## Depth programme (started 30 Nov 2026)
+
+The 30 Nov audit found 63 of 66 posts below the brief's 1,200-word floor.
+The owner's decision was to keep 1,200 and write, rather than lower the floor.
+Work proceeds in batches of six, each post expanded with new material — not
+padding — in all three languages, and each gaining a three-question FAQ block
+that emits `FAQPage` schema alongside the existing `Article` schema.
+
+Rules for every expansion:
+
+- New sections only where there is something to say (a table, a checklist, a
+  cost breakdown, a diagnosis sequence). No restating of what the post already
+  says in longer words.
+- At least one table or checklist per post, in every language.
+- Exactly three FAQs, answered with the same specificity as the body copy.
+- No claim the owner has not confirmed: no same-day, no Sunday, no 24-hour
+  dispatch, warranty always one month.
+- Every figure must already exist in `docs/phase-1-discovery-research.md` or
+  `lib/content/pricing.ts`. Nothing invented for a table.
+
+### Batch 1 — complete
+
+| Post | Words (EN) | Added | Table / checklist |
+| --- | --- | --- | --- |
+| `aircond-service-price-malaysia-2026` | 780 → 1,471 | price by unit type and HP; what to send for a firm quote | price table + 5-point checklist |
+| `aircond-gas-price-malaysia-2026` | 597 → 1,233 | cost per refrigerant by HP; how to spot unnecessary gas | refrigerant table + 4-point evidence list |
+| `aircond-not-cold-causes` | 815 → 1,494 | five checks before calling; symptom-to-cost mapping | 5-point checklist + symptom table |
+| `daikin-vs-panasonic` | 521 → 1,273 | one-table comparison; costs the comparison omits | comparison table + 5-point list |
+| `aircond-installation-mistakes` | 873 → 1,592 | six questions before signing; what each mistake costs to correct | 6-point checklist + correction table |
+| `aircond-smelly-causes` | 535 → 1,242 | the smell chart; why sprays and anti-bacterial modes fail | smell table + 4-point list |
+
+Also corrected in this batch: `aircond-warranty-guide` promised a fourteen-day
+service warranty in all three languages, which contradicted the one-month
+workmanship warranty stated everywhere else. The Acson brand page said a
+technician can "usually get one running again the same day"; it now says most
+repairs finish in a single visit.
+
+### Batch 2 — complete
+
+| Post | Words (EN) | Added | Table / checklist |
+| --- | --- | --- | --- |
+| `aircond-inverter-vs-non-inverter` | 1,191 → 1,508 | the thirty-second showroom test; 3 FAQs | 4-point checklist |
+| `aircond-maintenance-checklist` | 1,036 → 1,361 | the schedule written down as a dated table | frequency table |
+| `refrigerant-r32-r410a-r22` | 922 → 1,227 | three gases side by side, with composition and GWP | comparison table |
+| `aircond-hp-btu-sizing` | 848 → 1,349 | sizing table for real rooms; five things to measure | sizing table + checklist |
+| `chemical-wash-vs-overhaul` | 812 → 1,275 | symptom-to-service table; what an overhaul must never involve | decision table + 4-point list |
+| `aircond-service-near-me-guide` | 707 → 1,446 | operator vs lead-site questions; why we publish areas, not near-me pages | 5-point checklist + signal table |
+
+Also corrected: the near-me guide said being able to reach you "on the same
+day is everything" — it now says "on the day you booked", in all three
+languages, so the page cannot be read as a same-day promise.
+
+### Batch 3 — complete
+
+| Post | Words (EN) | Added | Table / checklist |
+| --- | --- | --- | --- |
+| `commercial-vs-residential-aircond-service` | 647 → 1,222 | home vs commercial clocks; quotation contents; what we refuse on site | comparison table + 2 checklists |
+| `aircond-gas-leak-check` | 662 → 1,244 | leak locations and detection methods; what a real test includes | location table + 5-point list |
+| `signs-aircond-needs-overhaul` | 674 → 1,293 | the five signs translated into what is happening inside; self-check | decision table + 4-point checklist |
+| `office-aircond-service-kl` | 676 → 1,210 | four office unit types and their failure patterns; walk-through list | interval table + 2 checklists |
+| `high-pressure-chemical-wash` | 683 → 1,247 | where pressure helps and where it damages; safety conditions | risk table + 4-point checklist |
+| `aircond-hp-room-size-guide` | 685 → 1,209 | typical Malaysian rooms with corrections applied; if you bought wrong | room table + 2 checklists |
+
+### Batch 4 — complete
+
+| Post | Words (EN) | Added | Table / checklist |
+| --- | --- | --- | --- |
+| `aircond-amc-vs-one-time-service` | 687 → 1,204 | contract line by line; five questions before signing; what a visit should look like | clause table + 3 checklists |
+| `new-aircond-not-cold-first-month` | 692 → 1,240 | symptom-to-obligation split; what to send when complaining; seven-day diary | fault table + 2 checklists |
+| `aircond-energy-label-meps` | 701 → 1,203 | label read in order; three shop checks; where the label stops | label table + 2 checklists |
+| `aircond-repair-or-replace` | 719 → 1,212 | part-failure table; four-question test; second opinion without paying twice | part table + 2 checklists |
+| `diy-cleaning-vs-chemical-wash` | 724 → 1,245 | what DIY reaches; four safety rules; what we find after a home clean | reach table + 2 checklists |
+| `aircond-mould-prevention` | 725 → 1,253 | five mould surfaces and what dries them; habits; the two-month test | surface table + 2 checklists |
+| `aircond-warranty-guide` | 729 → 1,267 | workmanship vs brand warranty split; documents to keep; what a comeback visit looks like | warranty table + 2 checklists |
+| `aircond-outdoor-unit-placement` | 741 → 1,299 | six placements and their cost; clearance check; when the ledge is not yours | placement table + 2 checklists |
+
+The warranty guide now carries the one-month workmanship figure in a table
+rather than only in prose, so the term cannot be misread from either side.
+
+### Batch 5 — complete
+
+| Post | Words (EN) | Added | Table / checklist |
+| --- | --- | --- | --- |
+| `aircond-troubleshooting-guide` | 742 → 1,203 | the five readings that end guessing; what to hand over at the door | reading table + 2 checklists |
+| `aircond-used-home-checklist` | 749 → 1,210 | finding-to-question table; documents to ask the seller for | finding table + 2 lists |
+| `aircond-3-minute-rule` | 750 → 1,202 | when the rule applies and when it is irrelevant; signs it is not the protection | situation table + 2 lists |
+| `aircond-piping-concealed-vs-exposed` | 753 → 1,202 | four conditions that decide the routing; photographs before the ceiling closes | condition table + 2 lists |
+| `aircond-noise-causes` | 761 → 1,236 | sound-to-part table with an urgency column; how to record it | sound table + 2 lists |
+| `aircond-rental-airbnb-servicing` | 762 → 1,201 | landlord/tenant split line by line; four clauses | who-pays table + 2 lists |
+| `post-haze-aircond-cleaning` | 762 → 1,217 | three kinds of dust, three jobs; the week the air clears | dust table + 2 lists |
+| `best-aircond-brands-malaysia-2026` | 780 → 1,246 | six quotation lines that apply to any brand; dealer vs box-mover | quote table + 2 lists |
+
+### Batch 6 — complete
+
+| Post | Words (EN) | Added | Table / checklist |
+| --- | --- | --- | --- |
+| `commercial-hvac-maintenance` | 781 → 1,209 | who signs off and what happens when they are on leave; three numbers to track | approval table + 2 lists |
+| `aircond-booking-platform-vs-direct` | 786 → 1,201 | five checks before paying a platform; what direct booking cannot give you | question table + 2 lists |
+| `condo-aircond-installation-rules` | 812 → 1,208 | who to ask, in what order; four documents the office keeps | approval-path table + 2 lists |
+| `aircond-for-baby-kids-rooms` | 813 → 1,237 | the four settings that matter at 2am; five-minute check before the first night | settings table + 2 lists |
+| `aircond-remote-guide` | 822 → 1,245 | display symbols decoded; remote-not-working order | symbol table + 2 lists |
+| `aircond-electrical-requirements` | 824 → 1,249 | what must be confirmed, not guessed; photographs for the electrician | check table + 2 lists |
+| `aircond-tripping-breaker` | 824 → 1,254 | timing of the trip as a clue; what to tell the person who comes | timing table + 2 lists |
+| `aircond-installation-timeline` | 825 → 1,254 | a normal day hour by hour; what actually delays a job | stage table + 2 lists |
+
+### Batch 7 — complete
+
+| Post | Words (EN) | Added | Table / checklist |
+| --- | --- | --- | --- |
+| `aircond-booking-options-guide` | 846 → 1,219 | what a confirmation must contain; questions to ask on the phone | confirmation table + 2 lists |
+| `reduce-aircond-electricity-bill` | 849 → 1,270 | every change and which input it moves; one-month baseline | change table + 2 lists |
+| `authorised-service-centre-vs-independent` | 861 → 1,248 | which route fits which situation; paperwork to check | route table + 2 lists |
+| `ceiling-cassette-servicing` | 864 → 1,299 | parts and how each fails; what a cassette service must include | part table + 2 lists |
+| `window-aircond-servicing` | 870 → 1,293 | six things that decide lifespan; ten-minute monthly upkeep | part table + 2 lists |
+| `shoplot-office-aircond-installation` | 887 → 1,314 | load by zone; sequencing with the fit-out | zone table + 2 lists |
+| `aircond-electricity-cost-per-hour` | 900 → 1,303 | what moves the hourly figure; three readings before trusting an estimate | factor table + 2 lists |
+| `cheap-aircond-service-vouchers-and-ads` | 905 → 1,273 | what a cheap offer leaves out; four questions before paying | exclusion table + 2 lists |
+
+### Batch 8 — complete
+
+The final thirteen needed one new section each rather than two, because they
+were already between 921 and 1,102 words.
+
+| Post | Words (EN) | Added |
+| --- | --- | --- |
+| `aircond-installation-checklist` | 921 → 1,276 | what a good install looks like from three metres; 3 FAQs |
+| `aircond-old-unit-disposal` | 949 → 1,268 | what happens to each part after removal; 3 FAQs |
+| `emergency-aircond-repair` | 975 → 1,301 | which trade you actually need at 11pm; 3 FAQs |
+| `commercial-aircond-amc-malaysia` | 954 → 1,282 | the register, field by field; 3 FAQs |
+| `aircond-dismantle-and-relocate` | 958 → 1,290 | the day, in the order it has to happen; 3 FAQs |
+| `aircond-after-flood-or-renovation` | 967 → 1,281 | what water reaches and what survives; 3 FAQs |
+| `aircond-electricity-cost-malaysia` | 972 → 1,271 | four lines on the bill, and what to do with them; 3 FAQs |
+| `aircond-lifespan-malaysia` | 1,006 → 1,344 | signs of an ending, sorted by cost of ignoring them; 3 FAQs |
+| `aircond-installation-cost-guide` | 1,026 → 1,376 | what pushes a quote up, and the question to ask; 3 FAQs |
+| `aircond-brands-malaysia-what-matters` | 1,048 → 1,368 | five questions that change ownership cost; 3 FAQs |
+| `aircond-water-leaking-causes` | 1,048 → 1,393 | where the water appears tells you what it is; 3 FAQs |
+| `how-often-to-service-aircond` | 1,091 → 1,410 | the interval by how the room is actually used; 3 FAQs |
+| `aircond-gas-topup-myths` | 1,102 → 1,426 | gas or not gas: the test that decides; 3 FAQs |
+
+Also closed out in this batch: `chemical-wash-vs-basic-service`,
+`aircond-not-cold-after-service` and `aircond-blinking-light-error-codes` were
+the last three posts without a FAQ block, and now carry three each.
+
+### Programme complete
+
+All 66 posts now meet the 1,200-word floor and carry three FAQs written
+against their own page. Floor failures: 63 → 0. Posts without FAQs: 60 → 0.
+Full audit: 657 URLs, 0 issues, parity and canonical clean in all three locales.
+
+Nothing in this programme introduced a new price, phone number, address,
+certificate, review, or an availability promise wider than Monday to Saturday
+09:00–19:00 with a one-month workmanship warranty.

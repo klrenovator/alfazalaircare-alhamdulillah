@@ -79,6 +79,36 @@ const post: BlogPost = {
           "If the bill jumped in one month with no change in habits, the problem is usually a fault, not a habit: a compressor running continuously because of a low charge, a fan that has stopped outdoors, or a thermostat that is no longer reading the room. That is a diagnostic visit, not a new machine.",
         ],
       },
+      {
+        heading: "Every change, and what it actually moves",
+        paragraphs: [
+          "A bill is a product of hours, watts and a rate. Anything that does not change one of those three is a placebo, however popular it is. This table sorts the usual advice by which of the three it touches.",
+        ],
+        table: {
+          head: ["Change", "What it moves", "Worth doing?"],
+          rows: [
+            ["Setpoint up by 1 degree", "Hours the compressor runs", "Yes, the cheapest change there is"],
+            ["Coil and filter cleaned", "Watts drawn for the same cooling", "Yes, and it costs one wash a year"],
+            ["Fan on medium with a higher setpoint", "Air movement at lower compressor load", "Yes, if the room is occupied"],
+            ["West-facing glass shaded", "Heat gain, so runtime", "Yes, and it lasts for years"],
+            ["Timer to switch off at 3am", "Hours, though the room warms by morning", "Yes, if nobody is awake to notice"],
+            ["Old non-inverter replaced", "Watts, substantially", "Only when the unit is near the end anyway"],
+            ["Covering the outdoor unit", "Nothing good — it traps heat", "No"],
+            ["Switching off at the wall between uses", "Almost nothing; standby is small", "Not for the saving"],
+          ],
+        },
+      },
+      {
+        heading: "Measure these three things for one month",
+        paragraphs: [
+          "Before spending on anything, get a baseline, or you will never know which change worked. A phone, a thermometer and your electricity bill are enough.",
+        ],
+        bullets: [
+          "Nightly kWh from your meter or app, if you have one, for the same eight hours each night.",
+          "The setpoint you actually use, written down rather than remembered.",
+          "The vent temperature after twenty minutes, which tells you whether the unit is working efficiently or just working.",
+        ],
+      },
     ],
     ms: [
       {
@@ -125,6 +155,36 @@ const post: BlogPost = {
         paragraphs: [
           "Baca meter anda pada waktu yang sama dua hari berturut-turut dengan tabiat biasa, kemudian ubah satu perkara dan baca semula seminggu kemudian. Tanpanya, setiap petua hanyalah tekaan — termasuk yang di sini.",
           "Jika bil melonjak dalam satu bulan tanpa perubahan tabiat, masalahnya biasanya kerosakan, bukan tabiat: kompressor berjalan berterusan kerana cas rendah, kipas luar berhenti, atau termostat tidak lagi membaca bilik. Itu lawatan diagnostik, bukan mesin baharu.",
+        ],
+      },
+      {
+        heading: "Setiap perubahan, dan apa yang sebenarnya ia gerakkan",
+        paragraphs: [
+          "Bil ialah hasil darab jam, watt dan kadar. Apa sahaja yang tidak mengubah salah satu daripada tiga itu ialah plasebo, walau sepopular mana pun. Jadual ini menyusun nasihat biasa mengikut yang mana satu ia sentuh.",
+        ],
+        table: {
+          head: ["Perubahan", "Apa yang ia gerakkan", "Berbaloi?"],
+          rows: [
+            ["Naikkan suhu 1 darjah", "Jam kompressor berjalan", "Ya, perubahan paling murah yang ada"],
+            ["Gegelung dan penapis dicuci", "Watt digunakan untuk penyejukan sama", "Ya, dan kosnya satu cucian setahun"],
+            ["Kipas sederhana dengan suhu lebih tinggi", "Pergerakan udara pada beban kompressor lebih rendah", "Ya, jika bilik didiami"],
+            ["Kaca menghadap barat dilindungi", "Haba masuk, jadi masa berjalan", "Ya, dan ia bertahan bertahun-tahun"],
+            ["Pemasa mati pada 3 pagi", "Jam, walaupun bilik menjadi panas menjelang pagi", "Ya, jika tiada siapa terjaga untuk perasannya"],
+            ["Ganti unit bukan inverter lama", "Watt, dengan banyak", "Hanya apabila unit hampir ke hujung hayat"],
+            ["Menutup unit luaran", "Tiada yang baik — ia memerangkap haba", "Tidak"],
+            ["Mematikan suis dinding antara penggunaan", "Hampir tiada; standby kecil", "Bukan untuk penjimatan"],
+          ],
+        },
+      },
+      {
+        heading: "Ukur tiga perkara ini selama sebulan",
+        paragraphs: [
+          "Sebelum berbelanja apa-apa, dapatkan garis dasar, jika tidak anda tidak akan tahu perubahan mana yang berkesan. Telefon, termometer dan bil elektrik sudah cukup.",
+        ],
+        bullets: [
+          "kWj malam daripada meter atau aplikasi anda, jika ada, untuk lapan jam yang sama setiap malam.",
+          "Suhu yang anda benar-benar gunakan, ditulis dan bukan diingat.",
+          "Suhu lubang angin selepas dua puluh minit, yang memberitahu sama ada unit bekerja dengan cekap atau sekadar bekerja.",
         ],
       },
     ],
@@ -175,12 +235,86 @@ const post: BlogPost = {
           "如果习惯没变、账单某个月突然跳上去，通常是故障不是习惯：冷媒不足让压缩机一直跑、室外风扇停了，或者感温头读不到房间温度。那是上门检查的事，不是换新机的事。",
         ],
       },
+      {
+        heading: "每一项改变，到底动了哪个数字",
+        paragraphs: [
+          "账单是「小时 × 瓦数 × 单价」的乘积。动不到这三样里任何一样的，都是安慰剂，不管它多流行。这张表按「它动的是哪一个」来分类。",
+        ],
+        table: {
+          head: ["改变", "它动的数字", "值得做吗"],
+          rows: [
+            ["设定温度调高 1 度", "压缩机运转的小时数", "值得，最便宜的一项"],
+            ["洗盘管和滤网", "同样冷量下的瓦数", "值得，成本就是一年一次清洗"],
+            ["中速风 + 较高温度", "低压缩机负荷下的空气流动", "值得，如果房间有人在"],
+            ["朝西的玻璃遮起来", "进热，也就是运转时间", "值得，而且一遮管好几年"],
+            ["定时凌晨三点关机", "小时数，代价是早上房间偏暖", "值得，如果没人半夜醒来感觉得到"],
+            ["换掉老的非变频机", "瓦数，降得不少", "只在机器本来就要到寿命时"],
+            ["给室外机加罩", "没有任何好处 —— 它把热闷回去", "不值得"],
+            ["不用时拉墙开关", "几乎为零，待机很小", "不是为了省钱"],
+          ],
+        },
+      },
+      {
+        heading: "先量一个月这三样",
+        paragraphs: [
+          "花钱之前先要一条基线，否则您永远分不清哪项改变起了作用。手机、温度计和一张电费单就够了。",
+        ],
+        bullets: [
+          "如果有电表或 App，每晚同样八小时的用电量（kWh）。",
+          "您实际在用的那个温度 —— 写下来，不要凭记忆。",
+          "开机二十分钟后的出风温度，它告诉您机器是「有效工作」还是「只是在工作」。",
+        ],
+      },
     ],
   },
   related: {
     services: ["servicing", "chemicalWash", "installation"],
     problems: ["notCooling", "weakAirflow"],
   },
-};
+  faqs: {
+    en: [
+      {
+        question: "Is 26 degrees with a fan really as comfortable as 23 without one?",
+        answer: "For most people sitting still, yes, and the meter will confirm it. A fan moves air across the skin, which is what the body reads as cooling. The saving comes from the compressor running less, not from the fan, which uses a fraction of the power.",
+      },
+      {
+        question: "Does switching the unit off at the wall every night save anything?",
+        answer: "Almost nothing. The standby draw on a split unit is small, and cycling the power daily does not change what the compressor uses when it runs. Do it for safety when you are away, not for the bill.",
+      },
+      {
+        question: "Will servicing alone reduce my bill noticeably?",
+        answer: "On a unit with a blocked coil, yes — the compressor draws more current for the same cooling, and a wash restores both. On a clean unit, a wash changes very little, which is why the first step is to check whether the coil is actually blocked.",
+      },
+    ],
+    ms: [
+      {
+        question: "Adakah 26 darjah dengan kipas benar-benar selesa seperti 23 tanpa kipas?",
+        answer: "Bagi kebanyakan orang yang duduk diam, ya, dan meter akan mengesahkannya. Kipas menggerakkan udara pada kulit, dan itulah yang dibaca badan sebagai penyejukan. Penjimatan datang daripada kompressor berjalan kurang, bukan daripada kipas, yang menggunakan sebahagian kecil kuasa.",
+      },
+      {
+        question: "Adakah mematikan unit pada suis dinding setiap malam menjimatkan apa-apa?",
+        answer: "Hampir tiada. Penggunaan standby pada unit split kecil, dan mengitar kuasa setiap hari tidak mengubah apa yang kompressor gunakan ketika ia berjalan. Buat untuk keselamatan apabila anda keluar rumah, bukan untuk bil.",
+      },
+      {
+        question: "Adakah servis sahaja mengurangkan bil saya dengan ketara?",
+        answer: "Pada unit dengan gegelung tersumbat, ya — kompressor menarik arus lebih untuk penyejukan sama, dan cucian memulihkan kedua-duanya. Pada unit yang bersih, cucian mengubah sedikit sahaja, sebab itulah langkah pertama ialah memeriksa sama ada gegelung benar-benar tersumbat.",
+      },
+    ],
+    zh: [
+      {
+        question: "26 度加风扇，真的跟 23 度不用风扇一样舒服吗？",
+        answer: "对多数坐着不动的人来说，是；电表也会证实。风扇让空气流过皮肤，身体把这个读作「凉」。省下来的电来自压缩机少跑，不是来自风扇 —— 风扇只用很小一部分电。",
+      },
+      {
+        question: "每晚在墙开关关机，能省电吗？",
+        answer: "几乎没有。分体机的待机功耗很小，每天断一次电，也改变不了压缩机运转时的耗电。外出时为了安全可以关，不是为了账单。",
+      },
+      {
+        question: "只做保养，账单会明显降吗？",
+        answer: "盘管堵住的机器，会 —— 同样的冷量，压缩机要拉更多电流，洗一次两头都恢复。本来就干净的机器，洗了变化很小 —— 所以第一步是确认盘管到底有没有堵。",
+      },
+    ],
+  },
+  };
 
 export default post;

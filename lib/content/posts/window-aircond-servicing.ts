@@ -76,6 +76,36 @@ const post: BlogPost = {
           "If the unit is in a kitchen or a workshop, shorten the service interval to every six months. Grease and dust together set like a shell on the coil, and once that happens a normal clean will not remove it.",
         ],
       },
+      {
+        heading: "The six things that decide whether it lasts",
+        paragraphs: [
+          "A window unit has fewer parts than a split, which means each one carries more of the outcome. Six checks cover almost every failure these units actually have.",
+        ],
+        table: {
+          head: ["Part", "What goes wrong", "How you notice"],
+          rows: [
+            ["Chassis and drain hole", "Water sits, the base rusts through", "Rust streaks on the wall below, water inside the room"],
+            ["Coil, both sides", "Dust bridges the fins, airflow halves", "Weak air, long runtime, warm draught"],
+            ["Blower wheel", "Felt-like dust mat on the blades", "Hum, less air, smell at start-up"],
+            ["Filter", "Torn or clogged flat", "Visible, and cheap to replace"],
+            ["Seals around the chassis", "Gaps let hot air straight back in", "The room never quite reaches its setpoint"],
+            ["Drain pan slope", "Wrong tilt, so water goes inward", "Damp carpet or sill, not an overflow outside"],
+          ],
+        },
+      },
+      {
+        heading: "Upkeep you can do in ten minutes a month",
+        paragraphs: [
+          "Window units are the only air-cond most people can genuinely look after without tools, which is why the neglected ones look so bad.",
+        ],
+        bullets: [
+          "Slide the filter out, rinse it, and let it dry fully before it goes back.",
+          "Wipe the front grille with a damp cloth — grease on the louvres is what yellows them.",
+          "Check the drain hole at the back with a torch; a clear hole drains silently.",
+          "Look at the seal strip around the chassis; replace it if it has gone hard or dropped off.",
+          "Once a year, have the coil washed properly; the rest of the list will not fix a bridged coil.",
+        ],
+      },
     ],
     ms: [
       {
@@ -124,6 +154,36 @@ const post: BlogPost = {
           "Cuci penapis setiap dua hingga empat minggu — pada unit tingkap ia tercabut terus dari gril hadapan dan dibilas di bawah paip. Tabiat tunggal ini ialah sebahagian besar perbezaan antara mesin yang tahan sepuluh tahun dan yang tahan lima.",
           "Vakum gril hadapan dan muka gegelung yang terdedah dengan lembut, dan pastikan bahagian luar unit bebas daripada langsir, kotak dan pokok supaya ia boleh membuang haba.",
           "Jika unit berada di dapur atau bengkel, pendekkan selang servis kepada setiap enam bulan. Gris dan habuk bersama mengeras seperti cangkerang pada gegelung, dan apabila itu berlaku cucian biasa tidak akan menanggalkannya.",
+        ],
+      },
+      {
+        heading: "Enam perkara yang menentukan sama ada ia bertahan",
+        paragraphs: [
+          "Unit tingkap ada lebih sedikit bahagian daripada split, bermakna setiap satu membawa lebih banyak hasil. Enam pemeriksaan meliputi hampir setiap kegagalan yang unit ini benar-benar alami.",
+        ],
+        table: {
+          head: ["Bahagian", "Apa yang rosak", "Bagaimana anda perasan"],
+          rows: [
+            ["Casis dan lubang saliran", "Air bertakung, tapak berkarat menembusi", "Kesan karat pada dinding bawah, air dalam bilik"],
+            ["Gegelung, kedua-dua sisi", "Habuk menjembatani sirip, aliran udara separuh", "Udara lemah, masa berjalan panjang, angin suam"],
+            ["Roda blower", "Habus seperti felt pada bilah", "Dengung, kurang udara, bau semasa mula"],
+            ["Penapis", "Koyak atau tersumbat rata", "Kelihatan, dan murah diganti"],
+            ["Kedap di sekeliling casis", "Jurang membiarkan udara panas masuk semula", "Bilik tidak pernah cukup mencapai suhu ditetapkan"],
+            ["Cerun dulang saliran", "Kecondongan salah, jadi air masuk ke dalam", "Karpet atau ambang lembap, bukan limpahan di luar"],
+          ],
+        },
+      },
+      {
+        heading: "Penjagaan sepuluh minit sebulan",
+        paragraphs: [
+          "Unit tingkap ialah satu-satunya aircond yang benar-benar boleh dijaga tanpa alat oleh kebanyakan orang, sebab itulah yang diabaikan kelihatan begitu teruk.",
+        ],
+        bullets: [
+          "Tarik penapis keluar, bilas, dan biarkan kering sepenuhnya sebelum dipasang semula.",
+          "Lap gril hadapan dengan kain lembap — gris pada louvre itulah yang menguningkannya.",
+          "Periksa lubang saliran di belakang dengan lampu; lubang yang jelas mengalir tanpa bunyi.",
+          "Lihat jalur kedap di sekeliling casis; ganti jika ia mengeras atau tercabut.",
+          "Setahun sekali, minta gegelung dicuci dengan betul; senarai selebihnya tidak akan membaiki gegelung yang tersumbat.",
         ],
       },
     ],
@@ -176,12 +236,86 @@ const post: BlogPost = {
           "机器在厨房或工场里的，把保养周期缩到半年一次。油和灰混在一起，会在盘管上结成壳，那时候普通清洗已经洗不掉了。",
         ],
       },
+      {
+        heading: "决定它能撑多久的六件事",
+        paragraphs: [
+          "窗式机的部件比分体机少，所以每一个部件对结果的影响更大。六项检查，基本覆盖这类机器真正会出的毛病。",
+        ],
+        table: {
+          head: ["部件", "会坏成什么样", "你怎么发现"],
+          rows: [
+            ["机壳与排水孔", "水积在里面，底盘锈穿", "墙下方有锈痕，房间里有水"],
+            ["盘管，两侧", "灰尘把翅片连成片，风量减半", "风弱、运行时间长、吹出来是温的"],
+            ["风轮", "叶片上糊出像毛毡的一层灰", "嗡嗡声、风小、开机有味道"],
+            ["滤网", "破了，或被灰糊平", "看得见，而且换起来便宜"],
+            ["机壳周围的密封", "缝隙把热风直接放回来", "房间永远差一点到不了设定"],
+            ["接水盘坡度", "角度反了，水往屋里走", "地毯或窗台潮，外面反而不见水"],
+          ],
+        },
+      },
+      {
+        heading: "每月十分钟的照看",
+        paragraphs: [
+          "窗式机是大多数人真正能自己照看、不用工具的冷气 —— 也正因为这样，被放着的那些看起来特别惨。",
+        ],
+        bullets: [
+          "抽出滤网、冲洗，完全晾干再装回去。",
+          "用湿布擦面板；导风片上那层油，才是让它发黄的东西。",
+          "用手电看后面的排水孔；孔是通的，排水是安静的。",
+          "检查机壳周围的密封条，硬了或掉了就换。",
+          "每年请人把盘管认真洗一次；这份单子其余的部分，救不了一台糊住的盘管。",
+        ],
+      },
     ],
   },
   related: {
     services: ["servicing", "repair"],
     problems: ["waterLeaking", "noisy"],
   },
-};
+  faqs: {
+    en: [
+      {
+        question: "Can a window unit be washed properly without taking it out?",
+        answer: "The coil and blower can be washed in place with the unit still in the wall, provided the water is contained and the electrics are covered. What cannot be done in place is rust treatment on the chassis, which is the part that decides whether the unit lasts.",
+      },
+      {
+        question: "How long should a window unit last?",
+        answer: "There is no fixed number, and the ones that last are the ones whose chassis stays dry. A unit that sits in a wall with a clear drain and a sealed chassis will outlive one that is newer but leaks into its own base.",
+      },
+      {
+        question: "Is a window unit worth servicing when a new split costs what it does?",
+        answer: "For a bedroom unit that still cools well, a service is the cheaper answer by a wide margin. The moment to replace is when the chassis is rusted through or the compressor has failed, not when the coil is merely dirty.",
+      },
+    ],
+    ms: [
+      {
+        question: "Bolehkah unit tingkap dicuci dengan betul tanpa mengeluarkannya?",
+        answer: "Gegelung dan blower boleh dicuci di tempat dengan unit masih di dinding, asalkan air dikawal dan bahagian elektrik ditutup. Yang tidak boleh dibuat di tempat ialah rawatan karat pada casis, iaitu bahagian yang menentukan sama ada unit bertahan.",
+      },
+      {
+        question: "Berapa lama unit tingkap patut bertahan?",
+        answer: "Tiada angka tetap, dan yang bertahan ialah yang casisnya kekal kering. Unit yang duduk di dinding dengan saliran jelas dan casis kedap akan hidup lebih lama daripada unit yang lebih baharu tetapi bocor ke tapaknya sendiri.",
+      },
+      {
+        question: "Adakah unit tingkap berbaloi diservis sedangkan split baharu berharga begitu?",
+        answer: "Untuk unit bilik tidur yang masih menyejuk dengan baik, servis ialah jawapan lebih murah dengan jurang yang lebar. Masa untuk mengganti ialah apabila casis berkarat menembusi atau kompressor gagal, bukan apabila gegelung hanya kotor.",
+      },
+    ],
+    zh: [
+      {
+        question: "窗式机不拆下来，能洗干净吗？",
+        answer: "可以，机器留在墙上，盘管和风轮都能就位清洗，前提是控住水、盖住电气部分。就位做不到的是机壳除锈 —— 而那恰恰决定它能撑多久。",
+      },
+      {
+        question: "窗式机一般能用多久？",
+        answer: "没有固定数字。能撑的那些，机壳一直是干的。一台装在墙上、排水通畅、机壳密封的机器，会比一台更新、但往自己底盘里漏水的机器活得更久。",
+      },
+      {
+        question: "换一台分体机也就那个价钱，还值得洗窗式机吗？",
+        answer: "对一台制冷还正常的卧室机，洗是便宜得多。该换的时候是机壳锈穿或压缩机坏了，不是盘管脏了。",
+      },
+    ],
+  },
+  };
 
 export default post;

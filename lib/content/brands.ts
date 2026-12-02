@@ -409,7 +409,7 @@ export const acson: BrandContent = {
   },
   overview: {
     en: [
-      "Acson is the brand we meet most often in commercial premises: shop-lots, small offices, clinics and restaurants, usually as a ceiling cassette or a ducted unit rather than a wall split. It is priced for volume work, parts are held locally, and a technician can usually get one running again the same day.",
+      "Acson is the brand we meet most often in commercial premises: shop-lots, small offices, clinics and restaurants, usually as a ceiling cassette or a ducted unit rather than a wall split. It is priced for volume work, parts are held locally, and most repairs are finished in a single visit rather than split across two.",
       "The jobs are different from a bedroom split. A cassette in a shop has to be serviced with the ceiling void opened, the drain pan cleaned properly and the four-way louvres checked, and that takes longer than most customers expect. A ducted unit brings its own issues: filter access, duct leaks and a drain that runs across a ceiling.",
       "In homes, Acson splits are usually bought on price and installed on price, which is where the trouble starts. We see more short cuts on cheap installs than on any brand-specific fault: no vacuum, no pressure test, a drain with no fall. The machine is usually fine; the installation is what fails.",
     ],

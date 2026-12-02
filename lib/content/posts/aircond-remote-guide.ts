@@ -75,6 +75,36 @@ const post: BlogPost = {
           "If a second remote or a phone camera test (the IR LED shows as a purple dot) proves the remote is transmitting, the fault is the receiver board in the unit. That is a repair, not a remote problem.",
         ],
       },
+      {
+        heading: "The symbols on the display, decoded",
+        paragraphs: [
+          "Most remotes show the same five things in different fonts, and one of them is the reason people think the unit is broken. Read the display before pressing anything.",
+        ],
+        table: {
+          head: ["What you see", "What it means", "What to do"],
+          rows: [
+            ["A snowflake", "Cooling mode", "Normal, nothing to change"],
+            ["A water drop", "Dry mode, cooling gently to remove moisture", "Fine in a humid room, slower to cool"],
+            ["A sun", "Heating, which most Malaysian units do not have", "Switch back before assuming a fault"],
+            ["A fan blade alone", "Fan only, compressor off", "Useful for drying, not for cooling"],
+            ["A clock or a moon", "Timer or sleep, already running", "Check the timer before blaming the machine"],
+            ["A triangle or a code", "Fault, stored by the board", "Note it, and photograph it before power is cut"],
+          ],
+        },
+      },
+      {
+        heading: "When the remote stops working, in order",
+        paragraphs: [
+          "Nine out of ten dead remotes are batteries, and the tenth is usually the receiver on the unit rather than the handset. Work down this list before buying a replacement.",
+        ],
+        bullets: [
+          "Point it at a phone camera and press a button: a faint purple flash means it is transmitting.",
+          "Replace both batteries, not one, and check the contacts for corrosion.",
+          "Look for the reset pinhole on the back, and press it with a pin.",
+          "Check that the unit is on at the breaker and that the display lights when you press the manual button on the indoor unit.",
+          "If the handset transmits but the unit ignores it, the receiver or the board is the problem, not the remote.",
+        ],
+      },
     ],
     ms: [
       {
@@ -122,6 +152,36 @@ const post: BlogPost = {
         paragraphs: [
           "Periksa bateri dahulu, kemudian sama ada paparan remote menyala apabila anda tekan butang. Jika ia menyala tetapi tiada apa berlaku, halakan ke penerima unit dalaman dan perhatikan bunyi bip — sesetengah penerima tersembunyi di sebalik louvre dan sudut yang salah sudah cukup untuk terlepas.",
           "Jika remote kedua atau ujian kamera telefon (LED IR kelihatan sebagai titik ungu) membuktikan remote menghantar, kerosakan ada pada papan penerima dalam unit. Itu pembaikan, bukan masalah remote.",
+        ],
+      },
+      {
+        heading: "Simbol pada paparan, diterjemahkan",
+        paragraphs: [
+          "Kebanyakan remote menunjukkan lima perkara yang sama dalam fon berbeza, dan salah satunya ialah sebab orang menyangka unit rosak. Baca paparan sebelum menekan apa-apa.",
+        ],
+        table: {
+          head: ["Apa yang anda lihat", "Apa maksudnya", "Apa yang perlu dibuat"],
+          rows: [
+            ["Kepingan salji", "Mod penyejukan", "Normal, tiada apa perlu diubah"],
+            ["Titisan air", "Mod kering, menyejukkan perlahan untuk membuang kelembapan", "Baik di bilik lembap, lebih lambat menyejukkan"],
+            ["Matahari", "Pemanasan, yang kebanyakan unit Malaysia tiada", "Tukar semula sebelum menganggap kerosakan"],
+            ["Bilah kipas sahaja", "Kipas sahaja, kompressor mati", "Berguna untuk mengeringkan, bukan menyejukkan"],
+            ["Jam atau bulan", "Pemasa atau mod tidur, sudah berjalan", "Periksa pemasa sebelum menyalahkan mesin"],
+            ["Segi tiga atau kod", "Kerosakan, disimpan papan", "Catat, dan gambar sebelum kuasa dipotong"],
+          ],
+        },
+      },
+      {
+        heading: "Bila remote berhenti berfungsi, mengikut urutan",
+        paragraphs: [
+          "Sembilan daripada sepuluh remote mati ialah bateri, dan yang kesepuluh biasanya penerima pada unit dan bukan alat itu. Turun senarai ini sebelum membeli pengganti.",
+        ],
+        bullets: [
+          "Halakan ke kamera telefon dan tekan butang: kilauan ungu samar bermakna ia menghantar.",
+          "Tukar kedua-dua bateri, bukan satu, dan periksa kenalan daripada karat.",
+          "Cari lubang reset di belakang, dan tekan dengan pin.",
+          "Pastikan unit hidup pada pemutus dan paparan menyala apabila anda tekan butang manual pada unit dalaman.",
+          "Jika alat itu menghantar tetapi unit mengabaikannya, penerima atau papan ialah masalahnya, bukan remote.",
         ],
       },
     ],
@@ -173,12 +233,86 @@ const post: BlogPost = {
           "如果第二个遥控器、或用手机摄像头测（红外灯会显示成一个紫点）证明遥控器在发信号，那问题在机器里的接收板。那是维修，不是遥控器的问题。",
         ],
       },
+      {
+        heading: "显示屏上的符号，逐个翻译",
+        paragraphs: [
+          "大多数遥控用不同字体显示同样五样东西，其中一样，就是让人以为机器坏了的原因。按任何键之前，先读屏。",
+        ],
+        table: {
+          head: ["你看到的", "它的意思", "该怎么做"],
+          rows: [
+            ["雪花", "制冷模式", "正常，不用改"],
+            ["水滴", "除湿模式，温和制冷去湿", "潮湿房间很好用，但降温慢"],
+            ["太阳", "制热，马来西亚多数机器没有", "先切回来，再判断是不是故障"],
+            ["只有风叶", "纯送风，压缩机不工作", "适合吹干，不适合制冷"],
+            ["时钟或月亮", "定时或睡眠已在运行", "先查定时，再怪机器"],
+            ["三角形或代码", "故障，已被电板记住", "记下，断电前先拍照"],
+          ],
+        },
+      },
+      {
+        heading: "遥控失灵，按这个顺序查",
+        paragraphs: [
+          "十个失灵的遥控，九个是电池；第十个通常是机器上的接收端，而不是遥控本身。买新的之前，先把这张单子走完。",
+        ],
+        bullets: [
+          "对着手机摄像头按键：出现微弱紫光，说明它在发射。",
+          "两节电池一起换，不要只换一节，并检查触点有没有锈。",
+          "找背面的复位小孔，用针按一下。",
+          "确认电闸是开的，并按室内机上的手动键，看显示屏亮不亮。",
+          "遥控能发射但机器不理，问题在接收端或电板，不在遥控。",
+        ],
+      },
     ],
   },
   related: {
     services: ["servicing", "repair"],
     problems: ["remote", "notTurningOn"],
   },
-};
+  faqs: {
+    en: [
+      {
+        question: "Can I use a universal remote on any air-cond?",
+        answer: "On most units, yes, and the manual usually lists the code, but you lose the functions that are not on the universal keypad — swing positions, some timers and error-code display. It is a workable stopgap, not a replacement for a branded handset.",
+      },
+      {
+        question: "Why does the unit beep but not respond?",
+        answer: "A beep means the receiver heard the command and the board rejected it — often because the mode or setpoint is outside what the unit allows in that state, or because a timer is holding it. Try a mode change before assuming a board fault.",
+      },
+      {
+        question: "The display is blank but the unit runs. Is that a fault?",
+        answer: "Many units have a display-off button, and some switch it off automatically at night. If the unit cools normally and the remote still reaches it, nothing is wrong; if the remote is also ignored, treat it as a receiver or power issue.",
+      },
+    ],
+    ms: [
+      {
+        question: "Bolehkah saya guna remote universal pada mana-mana aircond?",
+        answer: "Pada kebanyakan unit, ya, dan manual biasanya menyenaraikan kodnya, tetapi anda kehilangan fungsi yang tiada pada papan kekunci universal — kedudukan swing, sesetengah pemasa dan paparan kod ralat. Ia penyelesaian sementara yang boleh diguna, bukan pengganti remote berjenama.",
+      },
+      {
+        question: "Kenapa unit berbunyi bip tetapi tidak bertindak?",
+        answer: "Bip bermakna penerima mendengar arahan dan papan menolaknya — selalunya kerana mod atau suhu di luar apa yang dibenarkan dalam keadaan itu, atau kerana pemasa menahannya. Cuba tukar mod sebelum menganggap kerosakan papan.",
+      },
+      {
+        question: "Paparan kosong tetapi unit berjalan. Adakah itu kerosakan?",
+        answer: "Banyak unit ada butang matikan paparan, dan sesetengah mematikannya sendiri pada waktu malam. Jika unit menyejuk normal dan remote masih sampai, tiada apa salah; jika remote juga diabaikan, anggap ia masalah penerima atau kuasa.",
+      },
+    ],
+    zh: [
+      {
+        question: "万能遥控能用在任何冷气上吗？",
+        answer: "多数机器可以，说明书通常会列代码，但万能键盘上没有的功能就没了 —— 摆风角度、部分定时、错误码显示。它能顶一阵，不能替代原厂遥控。",
+      },
+      {
+        question: "为什么机器会「哔」一声却不动作？",
+        answer: "有哔声，说明接收端听到了、电板拒绝了 —— 常见原因是那个状态下不允许该模式或该温度，或者定时器压着它。先试换个模式，再判断是电板坏。",
+      },
+      {
+        question: "显示屏黑着但机器在跑，是坏了吗？",
+        answer: "很多机器有「关显示」键，有些夜里还会自动关。如果制冷正常、遥控也还指挥得动，那就没问题；如果遥控也叫不动，就按接收端或电源问题处理。",
+      },
+    ],
+  },
+  };
 
 export default post;

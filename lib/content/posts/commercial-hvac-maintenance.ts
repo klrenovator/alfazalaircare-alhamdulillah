@@ -79,6 +79,33 @@ const post: BlogPost = {
           "Replace in the low season, zone by zone, not in the week the system fails. Planned replacement costs the price of the equipment; emergency replacement costs the equipment plus a week of lost business.",
         ],
       },
+      {
+        heading: "Who signs off, and what happens when they are on leave",
+        paragraphs: [
+          "A commercial contract fails more often on approvals than on the technical work. The unit is ready, the technician is at the gate, and nobody who can sign the access form is in the building. Write the chain down before the first visit, not during it.",
+        ],
+        table: {
+          head: ["Role", "What they decide", "What happens if it is missing"],
+          rows: [
+            ["Facilities executive", "Access, escort, which rooms are done when", "The crew waits, and the slot is lost"],
+            ["Finance or admin", "Purchase order, payment terms", "The job is done and the invoice sits for months"],
+            ["Building management", "Ledge access, lift booking, after-hours entry", "Outdoor work is refused on the day"],
+            ["Landlord or owner", "Any work beyond the agreed scope", "A repair is deferred and becomes a breakdown"],
+            ["Tenant contact", "Which unit is urgent, which can wait", "Everything is treated as urgent, or nothing is"],
+          ],
+        },
+      },
+      {
+        heading: "Three numbers worth tracking, and none of them are cost",
+        paragraphs: [
+          "Facilities teams usually report spend, which is the least useful figure. These three tell you whether next quarter will be cheaper or more expensive, and all of them come from records you already have.",
+        ],
+        bullets: [
+          "Breakdowns per unit per year — a rising number means the plan is not working, whatever the plan says.",
+          "Reactive visits as a share of all visits; above a third, you are paying for emergencies instead of maintenance.",
+          "The age of the oldest unit still in daily use, because that is where next year budget will go.",
+        ],
+      },
     ],
     ms: [
       {
@@ -130,6 +157,33 @@ const post: BlogPost = {
         paragraphs: [
           "Melebihi kira-kira sepuluh tahun, dengan refrigeran yang sedang dihapuskan, dan alat ganti mengambil minggu untuk tiba, penyelenggaraan menjadi langganan kerosakan. Nilai penggantian berbanding dua tahun pembaikan reaktif — kiraannya selalunya lebih jelas daripada yang terasa.",
           "Ganti pada musim rendah, zon demi zon, bukan pada minggu sistem gagal. Penggantian terancang berharga harga peralatan; penggantian kecemasan berharga peralatan ditambah seminggu perniagaan yang hilang.",
+        ],
+      },
+      {
+        heading: "Siapa yang meluluskan, dan apa berlaku bila mereka bercuti",
+        paragraphs: [
+          "Kontrak komersial lebih kerap gagal pada kelulusan daripada pada kerja teknikal. Unit sudah sedia, juruteknik sudah di pintu pagar, dan tiada siapa yang boleh menandatangani borang akses berada di dalam bangunan. Tulis rantaian itu sebelum lawatan pertama, bukan semasa ia berlaku.",
+        ],
+        table: {
+          head: ["Peranan", "Apa yang mereka putuskan", "Apa berlaku jika tiada"],
+          rows: [
+            ["Eksekutif fasiliti", "Akses, pengiring, bilik mana dibuat bila", "Krew menunggu, dan slot itu hilang"],
+            ["Kewangan atau admin", "Pesanan belian, terma bayaran", "Kerja siap dan invois tertunggak berbulan-bulan"],
+            ["Pengurusan bangunan", "Akses birai, tempahan lif, masuk luar waktu", "Kerja luaran ditolak pada hari itu"],
+            ["Tuan tanah atau pemilik", "Sebarang kerja melebihi skop yang dipersetujui", "Pembaikan ditangguh dan menjadi kerosakan"],
+            ["Kenalan penyewa", "Unit mana mendesak, mana boleh tunggu", "Semua dianggap mendesak, atau tiada satu pun"],
+          ],
+        },
+      },
+      {
+        heading: "Tiga angka wajar dipantau, dan tiada satu pun kos",
+        paragraphs: [
+          "Pasukan fasiliti biasanya melaporkan perbelanjaan, iaitu angka paling kurang berguna. Tiga ini memberitahu sama ada suku tahun depan akan lebih murah atau lebih mahal, dan semuanya datang dari rekod yang anda sudah ada.",
+        ],
+        bullets: [
+          "Kerosakan seunit setahun — angka yang menaik bermakna pelan tidak berkesan, walau apa pun pelan itu kata.",
+          "Lawatan reaktif sebagai bahagian daripada semua lawatan; melebihi satu pertiga, anda membayar untuk kecemasan dan bukan penyelenggaraan.",
+          "Usia unit paling tua yang masih digunakan setiap hari, kerana di situlah bajet tahun depan akan pergi.",
         ],
       },
     ],
@@ -185,12 +239,83 @@ const post: BlogPost = {
           "在淡季换、一个区一个区换，不要等系统瘫的那一周。计划好的更换是设备钱；紧急更换是设备钱加一周没生意。",
         ],
       },
+      {
+        heading: "谁签字，以及他去休假时会发生什么",
+        paragraphs: [
+          "商用合约失败在审批上，比失败在技术上更多。机器准备好了、技师到了门口，而能签进场表的人不在楼里。把这条链条在第一次上门之前写下来，不要等它发生。",
+        ],
+        table: {
+          head: ["角色", "他决定什么", "缺失时会发生什么"],
+          rows: [
+            ["设施执行员", "进场、陪同、哪个房间什么时候做", "班组在等，档期就没了"],
+            ["财务或行政", "采购单、付款条件", "活干完了，账单压几个月"],
+            ["物业管理处", "机位作业、电梯预约、非办公时段进场", "室外作业当天被拒"],
+            ["业主或房东", "超出约定范围的任何工程", "维修被拖，然后变成故障"],
+            ["租户联络人", "哪台急、哪台可以等", "全部当急件，或者全都不是"],
+          ],
+        },
+      },
+      {
+        heading: "值得盯的三个数字，没有一个是花费",
+        paragraphs: [
+          "设施团队通常报的是支出，那是最没用的一个数。下面三个能告诉您下个季度会更便宜还是更贵，而且全部来自您已经有的记录。",
+        ],
+        bullets: [
+          "每台每年故障次数 —— 这个数在涨，说明计划没起作用，不管计划怎么写。",
+          "临时上门占总上门的比例；超过三分之一，您付的是救火，不是保养。",
+          "仍在天天使用的最老那台机器的机龄，因为明年的预算会花在那里。",
+        ],
+      },
     ],
   },
   related: {
     services: ["commercial", "maintenance", "chemicalWash"],
     problems: ["waterLeaking", "notCooling"],
   },
-};
+  faqs: {
+    en: [
+      {
+        question: "Can this be done outside office hours so the staff are not disturbed?",
+        answer: "Our hours are Monday to Saturday, 09:00 to 19:00, and a site that can only give access outside that window needs a different arrangement — which we will state up front rather than promise and then miss. Most offices solve it by doing one floor at a time during the working day.",
+      },
+      {
+        question: "Do we need a purchase order before the first visit?",
+        answer: "For a contract, yes, and getting it issued before the schedule is agreed saves everyone a month later. For a one-off breakdown visit, the usual practice is a written quotation with a work order number your finance team accepts as the commitment.",
+      },
+      {
+        question: "How many units can one crew cover in a day?",
+        answer: "For a standard chemical wash on wall units, a two-person crew plans around four to six, and fewer if the units are cassettes with ceiling access or the rooms need to be cleared first. A schedule that assumes more than that is a schedule that will run late.",
+      },
+    ],
+    ms: [
+      {
+        question: "Bolehkah kerja dibuat di luar waktu pejabat supaya kakitangan tidak terganggu?",
+        answer: "Waktu kami ialah Isnin hingga Sabtu, 09:00 hingga 19:00, dan tapak yang hanya boleh memberi akses di luar waktu itu memerlukan pengaturan lain — yang akan kami nyatakan di hadapan dan bukan janjikan kemudian terlepas. Kebanyakan pejabat menyelesaikannya dengan membuat satu tingkat pada satu masa dalam waktu bekerja.",
+      },
+      {
+        question: "Perlukah pesanan belian sebelum lawatan pertama?",
+        answer: "Untuk kontrak, ya, dan mengeluarkannya sebelum jadual dipersetujui menjimatkan sebulan kemudian. Untuk lawatan kerosakan sekali, amalannya ialah sebut harga bertulis dengan nombor pesanan kerja yang diterima pasukan kewangan anda sebagai komitmen.",
+      },
+      {
+        question: "Berapa unit boleh diliputi satu krew sehari?",
+        answer: "Untuk cucian kimia standard pada unit dinding, krew dua orang merancang sekitar empat hingga enam, dan kurang jika unit ialah cassette dengan akses siling atau bilik perlu dikosongkan dahulu. Jadual yang menganggap lebih daripada itu ialah jadual yang akan lewat.",
+      },
+    ],
+    zh: [
+      {
+        question: "可以安排在非办公时间做，不打扰员工吗？",
+        answer: "我们的时间是周一至周六 09:00–19:00。只能在这个时段之外进场的工地，需要另一种安排 —— 我们会事先讲清楚，而不是先答应、到时候做不到。多数办公室的做法是工作日里一层一层地做。",
+      },
+      {
+        question: "第一次上门之前需要采购单吗？",
+        answer: "签合约的话需要，而且在对排期之前先开出来，一个月后能省很多麻烦。单次故障上门，通常的做法是书面报价加一个财务部认可的工单号，作为承诺。",
+      },
+      {
+        question: "一组人一天能做几台？",
+        answer: "挂壁机的标准化学清洗，两人一组大约四到六台；如果是带天花检修口的卡式机，或者房间要先清空，就更少。按更多的量排出来的工期，注定会延误。",
+      },
+    ],
+  },
+  };
 
 export default post;

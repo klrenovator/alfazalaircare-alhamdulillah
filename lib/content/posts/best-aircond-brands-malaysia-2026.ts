@@ -77,6 +77,35 @@ const post: BlogPost = {
           "And whichever you buy, spend the difference on a good installation. A premium unit installed badly is a worse machine than an ordinary one installed properly.",
         ],
       },
+      {
+        heading: "Six lines a quotation must have, for any brand",
+        paragraphs: [
+          "The brand on the box decides what the machine can do; the quotation decides what you actually get. A quote missing any of these six lines is a quote that will be adjusted upward on the day, and the adjustment usually costs more than the difference between two brands.",
+        ],
+        table: {
+          head: ["On the quotation", "Why it matters", "Missing it means"],
+          rows: [
+            ["Full model number, not the series", "The same series ships in several capacities", "You cannot check efficiency or price afterwards"],
+            ["Capacity in HP and BTU", "The room is being matched, or it is not", "Undersized unit, and a compressor that never rests"],
+            ["Refrigerant type", "R32 and R410A use different gas and pressures", "A top-up later at the wrong price"],
+            ["Pipe run included, in metres", "The commonest line item added on site", "A second invoice for pipe you assumed was included"],
+            ["Installation kit: bracket, drain, insulation", "These are the parts that fail first", "Cheap bracket, thin insulation, a drain that sags"],
+            ["Warranty registration in writing", "The manufacturer warranty needs a registered unit", "A warranty that cannot be claimed"],
+          ],
+        },
+      },
+      {
+        heading: "Four questions that separate a dealer from a box-mover",
+        paragraphs: [
+          "The brand choice narrows itself once you have walked two showrooms. What does not narrow is the difference between the shop that installs well and the one that hands you a carton.",
+        ],
+        bullets: [
+          "How many crews do you have, and who will be at my flat — your staff or a subcontractor?",
+          "What is the maximum pipe run you will install without telling me it needs extra gas?",
+          "Do you vacuum the line set, and for how long?",
+          "If the drain drips in the first month, who comes, and how quickly?",
+        ],
+      },
     ],
     ms: [
       {
@@ -126,6 +155,35 @@ const post: BlogPost = {
         paragraphs: [
           "Bagi kebanyakan rumah Malaysia, inverter pertengahan daripada Daikin atau Panasonic, disaizkan dengan betul dan dipasang dengan betul, ialah pembelian yang rasional. Mitsubishi jika kesenyapan dan kualiti binaan lebih penting bagi anda daripada kos pembaikan pada tahun kelapan.",
           "Dan apa pun yang anda beli, belanjakan perbezaan itu pada pemasangan yang baik. Unit premium yang dipasang teruk ialah mesin yang lebih buruk daripada unit biasa yang dipasang dengan betul.",
+        ],
+      },
+      {
+        heading: "Enam baris yang mesti ada pada sebut harga, bagi mana-mana jenama",
+        paragraphs: [
+          "Jenama pada kotak menentukan apa mesin itu boleh buat; sebut harga menentukan apa yang anda benar-benar dapat. Sebut harga yang tiada mana-mana daripada enam baris ini ialah sebut harga yang akan dinaikkan pada hari itu, dan penambahannya biasanya lebih mahal daripada perbezaan antara dua jenama.",
+        ],
+        table: {
+          head: ["Pada sebut harga", "Kenapa penting", "Jika tiada"],
+          rows: [
+            ["Nombor model penuh, bukan siri", "Siri yang sama dijual dalam beberapa kapasiti", "Anda tidak boleh semak kecekapan atau harga kemudian"],
+            ["Kapasiti dalam HP dan BTU", "Bilik dipadankan, atau tidak", "Unit terlalu kecil, dan kompressor yang tidak pernah berehat"],
+            ["Jenis refrigeran", "R32 dan R410A guna gas serta tekanan berbeza", "Tambah gas kemudian pada harga yang salah"],
+            ["Laluan paip termasuk, dalam meter", "Item paling kerap ditambah di tapak", "Invois kedua untuk paip yang anda sangka termasuk"],
+            ["Kit pemasangan: braket, saliran, penebat", "Ini bahagian yang gagal dahulu", "Braket murah, penebat nipis, saliran melendut"],
+            ["Pendaftaran waranti secara bertulis", "Waranti pengeluar memerlukan unit berdaftar", "Waranti yang tidak boleh dituntut"],
+          ],
+        },
+      },
+      {
+        heading: "Empat soalan yang memisahkan peniaga daripada penjual kotak",
+        paragraphs: [
+          "Pilihan jenama menyempit sendiri setelah anda melawat dua bilik pameran. Yang tidak menyempit ialah perbezaan antara kedai yang memasang dengan baik dan kedai yang menyerahkan karton kepada anda.",
+        ],
+        bullets: [
+          "Berapa krew yang anda ada, dan siapa yang akan datang ke flat saya — staf anda atau subkontraktor?",
+          "Berapa panjang paip maksimum yang anda pasang tanpa memberitahu saya ia perlu gas tambahan?",
+          "Adakah anda memvakum set paip, dan berapa lama?",
+          "Jika saliran menitis pada bulan pertama, siapa datang, dan berapa cepat?",
         ],
       },
     ],
@@ -179,12 +237,85 @@ const post: BlogPost = {
           "不管买哪个，把差价花在安装上。好机器装坏了，比普通机器装对了还差。",
         ],
       },
+      {
+        heading: "不管什么品牌，报价单上必须有这六行",
+        paragraphs: [
+          "盒子上的品牌决定机器能做什么；报价单决定您实际拿到什么。少任何一行，就是一份「当天会往上加」的报价，而加上去的钱，往往比两个品牌的差价还多。",
+        ],
+        table: {
+          head: ["报价单上", "为什么重要", "少了的后果"],
+          rows: [
+            ["完整型号，不是系列名", "同一个系列有好几个匹数在卖", "事后既查不了能效，也比不了价"],
+            ["匹数，同时写 BTU", "房间到底有没有对上", "机器偏小，压缩机永远不休息"],
+            ["冷媒种类", "R32 和 R410A 的气和压力都不同", "以后加气，价钱加错"],
+            ["含多少米管路", "最容易在现场加钱的一项", "收到第二张单，为「以为包含」的管"],
+            ["安装配件：支架、排水、保温", "这些是最先坏的部分", "薄支架、薄保温、下垂的排水"],
+            ["书面保修登记", "原厂保修要求机器登记过", "一张索赔不了的保修"],
+          ],
+        },
+      },
+      {
+        heading: "四个问题，分清「做安装的」和「卖箱子的」",
+        paragraphs: [
+          "走完两间展厅，品牌的选择自己会收窄。收不窄的，是「装得好」和「把纸箱交给你」这两家店之间的差别。",
+        ],
+        bullets: [
+          "你们有几组人？来我家的，是你们自己的员工还是外包？",
+          "最长多少米的管路你们会装，而不告诉我需要另外加气？",
+          "管线抽不抽真空？抽多久？",
+          "第一个月排水滴了，谁回来，多快回来？",
+        ],
+      },
     ],
   },
   related: {
     services: ["installation", "servicing", "repair"],
     problems: ["notCooling", "noisy"],
   },
-};
+  faqs: {
+    en: [
+      {
+        question: "Is a cheaper brand a bad choice?",
+        answer: "Not automatically, but the cheap unit usually sits in a range where parts are less available and boards are not stocked locally. On a rental flat that is a fair trade. In a room you sleep in every night for ten years, the difference between brands is small next to the difference between installers.",
+      },
+      {
+        question: "Do parallel imports still make sense?",
+        answer: "They can save money and they complicate everything else: the local distributor may decline to honour a warranty on a unit it did not import, and parts for that exact model may not be stocked here. If the saving is small, the warranty and the parts shelf are worth more than the difference.",
+      },
+      {
+        question: "Which matters more, brand or installer?",
+        answer: "The installer, by a wide margin, and this is the one claim in this article we would defend with our own money. The same model installed with a vacuumed line set, a correct drain fall and a bracket that does not sag will outlast a premium unit installed in an afternoon.",
+      },
+    ],
+    ms: [
+      {
+        question: "Adakah jenama murah pilihan yang buruk?",
+        answer: "Tidak secara automatik, tetapi unit murah biasanya berada dalam julat yang alat gantinya kurang tersedia dan papan tidak disimpan secara tempatan. Pada flat sewa, itu pertukaran yang wajar. Di bilik yang anda tidur setiap malam selama sepuluh tahun, perbezaan antara jenama kecil berbanding perbezaan antara pemasang.",
+      },
+      {
+        question: "Adakah import selari masih berbaloi?",
+        answer: "Ia boleh menjimatkan wang dan ia merumitkan semua yang lain: pengedar tempatan mungkin menolak menghormati waranti bagi unit yang tidak diimportnya, dan alat untuk model tepat itu mungkin tidak disimpan di sini. Jika penjimatannya kecil, waranti dan rak alat ganti lebih bernilai daripada bezanya.",
+      },
+      {
+        question: "Mana lebih penting, jenama atau pemasang?",
+        answer: "Pemasang, dengan jurang yang lebar, dan ini satu-satunya dakwaan dalam artikel ini yang kami sanggup pertahankan dengan wang sendiri. Model yang sama dipasang dengan set paip divakum, cerun saliran betul dan braket yang tidak melendut akan bertahan lebih lama daripada unit premium yang dipasang dalam satu petang.",
+      },
+    ],
+    zh: [
+      {
+        question: "便宜品牌就是坏选择吗？",
+        answer: "不一定，但便宜机型通常落在「零件不好找、本地不备电板」的那一档。租屋用，这是个合理的取舍。在您每晚都睡的房间里用十年，品牌之间的差别，比起安装师傅之间的差别，小得多。",
+      },
+      {
+        question: "平行进口还值得吗？",
+        answer: "能省钱，但会把其他一切都变复杂：本地总代理可能拒绝对不是它进口的机器负责保修，那个具体型号的零件本地也未必有。如果省下的钱不多，保修和零件货架比那点差价更值钱。",
+      },
+      {
+        question: "品牌和安装师傅，哪个更重要？",
+        answer: "师傅，而且差距很大 —— 这是本文里我们愿意用自己的钱去担保的一句话。同一台机器，抽过真空、排水坡度对、支架不下垂，会比一台「装了一个下午」的高级机活得更久。",
+      },
+    ],
+  },
+  };
 
 export default post;

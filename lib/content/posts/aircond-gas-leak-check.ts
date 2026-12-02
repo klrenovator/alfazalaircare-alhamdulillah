@@ -70,6 +70,46 @@ const post: BlogPost = {
           "In that case, ask for the finding in writing — pressure held or not, where it dropped — and put the repair money towards a replacement. A technician who tells you this is being straight with you, not lazy.",
         ],
       },
+      {
+        heading: "Where leaks actually are, and how each is found",
+        paragraphs: [
+          "A leak is not evenly distributed around a system. In residential splits in Malaysia, most of them are in four places, and each one is found with a different method — which is why a technician who only carries a soap bottle will miss two of them.",
+        ],
+        table: {
+          head: ["Where", "How it is found", "What the repair is"],
+          rows: [
+            ["Flare joints at the indoor unit", "Soap solution, or an electronic sniffer with the joint exposed", "Re-flare and re-torque, then vacuum and recharge"],
+            ["Coil pinholes (formicary corrosion)", "Nitrogen pressure hold, then a dye or sniffer on the coil face", "Coil replacement — a patched coil fails again"],
+            ["Pipe under insulation, in a wall or ceiling", "Section isolation: pressure-test each run separately", "Cut and re-braze, or re-route the run"],
+            ["Service valve stems on the outdoor unit", "Sniffer at the caps; look for oil staining", "Replace the valve core and cap seals"],
+            ["Brazed joints made on site", "Nitrogen hold test after the repair, before charging", "Re-braze with a nitrogen purge"],
+          ],
+        },
+      },
+      {
+        heading: "What a real leak test includes",
+        paragraphs: [
+          "Anyone can spray soap on two joints and call it a leak test. A test that will still be true in six months looks like this, and you are entitled to ask for each item on the invoice.",
+        ],
+        bullets: [
+          "The system pressure recorded before anything is added, and the pressure it was held at.",
+          "Nitrogen used for the hold test, not refrigerant — refrigerant alone tells you almost nothing about where the gas went.",
+          "A minimum hold time stated in the report; fifteen minutes is a check, an hour is a test.",
+          "The location of every leak found, written down, not pointed at.",
+          "A vacuum and a leak check after the repair, before the system is charged again.",
+        ],
+      },
+      {
+        heading: "Three things that are not a leak",
+        paragraphs: [
+          "Half the units sent for a leak test do not have one. Before anyone opens a circuit, three ordinary explanations are worth ruling out, and all three are free to check.",
+        ],
+        bullets: [
+          "A system that was never charged correctly at installation, so it has been slightly low since day one.",
+          "A service valve cap left loose after the last visit, letting a tiny amount escape over months.",
+          "A unit that was installed without extra gas for a long pipe run, which behaves like a slow leak forever.",
+        ],
+      },
     ],
     ms: [
       {
@@ -112,6 +152,46 @@ const post: BlogPost = {
         paragraphs: [
           "Kebocoran di tengah gegelung penyejat pada mesin R22 berusia dua belas tahun selalunya tidak wajar dibaiki: gegelung itu sebahagian besar nilai unit, dan gas itu sedang dihapuskan.",
           "Dalam kes itu, minta penemuan itu secara bertulis — tekanan bertahan atau tidak, di mana ia turun — dan gunakan wang pembaikan untuk penggantian. Juruteknik yang memberitahu anda perkara ini sedang berterus terang, bukan malas.",
+        ],
+      },
+      {
+        heading: "Di mana kebocoran sebenarnya, dan cara setiap satu ditemui",
+        paragraphs: [
+          "Kebocoran tidak bertaburan sama rata di seluruh sistem. Dalam unit split kediaman di Malaysia, kebanyakannya ada di empat tempat, dan setiap satu ditemui dengan kaedah berbeza — sebab itulah juruteknik yang hanya membawa botol sabun akan terlepas dua daripadanya.",
+        ],
+        table: {
+          head: ["Di mana", "Cara menemuinya", "Apa pembaikannya"],
+          rows: [
+            ["Sambungan flare di unit dalaman", "Larutan sabun, atau pengesan elektronik dengan sambungan terdedah", "Flare semula dan ketatkan ikut tork, kemudian vakum dan isi semula"],
+            ["Lubang halus gegelung (kakis formikari)", "Ujian tahan tekanan nitrogen, kemudian pewarna atau pengesan pada muka gegelung", "Ganti gegelung — gegelung yang ditampal akan bocor lagi"],
+            ["Paip di bawah penebat, dalam dinding atau siling", "Pengasingan seksyen: uji tekanan setiap laluan secara berasingan", "Potong dan pateri semula, atau ubah laluan"],
+            ["Batang injap servis pada unit luaran", "Pengesan pada penutup; cari kesan minyak", "Ganti teras injap dan kedap penutup"],
+            ["Sambungan pateri yang dibuat di tapak", "Ujian tahan nitrogen selepas pembaikan, sebelum diisi", "Pateri semula dengan semburan nitrogen"],
+          ],
+        },
+      },
+      {
+        heading: "Apa yang termasuk dalam ujian kebocoran sebenar",
+        paragraphs: [
+          "Sesiapa boleh menyembur sabun pada dua sambungan dan memanggilnya ujian kebocoran. Ujian yang masih benar enam bulan kemudian kelihatan seperti ini, dan anda berhak meminta setiap item pada invois.",
+        ],
+        bullets: [
+          "Tekanan sistem direkod sebelum apa-apa ditambah, dan tekanan ia ditahan.",
+          "Nitrogen digunakan untuk ujian tahan, bukan refrigeran — refrigeran sahaja tidak memberitahu hampir apa-apa tentang ke mana gas itu pergi.",
+          "Tempoh tahan minimum dinyatakan dalam laporan; lima belas minit ialah pemeriksaan, sejam ialah ujian.",
+          "Lokasi setiap kebocoran yang ditemui, ditulis, bukan ditunjuk.",
+          "Vakum dan pemeriksaan kebocoran selepas pembaikan, sebelum sistem diisi semula.",
+        ],
+      },
+      {
+        heading: "Tiga perkara yang bukan kebocoran",
+        paragraphs: [
+          "Separuh daripada unit yang dihantar untuk ujian kebocoran sebenarnya tidak bocor. Sebelum sesiapa membuka litar, tiga penjelasan biasa patut disingkirkan, dan ketiga-tiganya percuma untuk diperiksa.",
+        ],
+        bullets: [
+          "Sistem yang tidak pernah diisi dengan betul semasa pemasangan, jadi ia sedikit rendah sejak hari pertama.",
+          "Penutup injap servis yang ditinggalkan longgar selepas lawatan terakhir, membenarkan sedikit gas keluar selama berbulan-bulan.",
+          "Unit yang dipasang tanpa gas tambahan untuk laluan paip panjang, yang berkelakuan seperti kebocoran perlahan selamanya.",
         ],
       },
     ],
@@ -158,12 +238,96 @@ const post: BlogPost = {
           "这种时候，请师傅把结论写在纸上 —— 保压有没有守住、在哪里掉 —— 然后把维修的钱留给换机。会这样告诉您的师傅是在说实话，不是在偷懒。",
         ],
       },
+      {
+        heading: "漏到底漏在哪里，每一处怎么找",
+        paragraphs: [
+          "漏点并不是均匀分布在系统各处的。在马来西亚的家用分体机里，大多数集中在四个位置，而每一处要用不同方法才找得到 —— 这也是只带一瓶肥皂水的师傅会漏掉其中两处的原因。",
+        ],
+        table: {
+          head: ["位置", "怎么找", "怎么修"],
+          rows: [
+            ["室内机喇叭口", "肥皂水，或露出接头后用电子检漏仪", "重新做喇叭口并按扭力锁紧，再抽真空充注"],
+            ["盘管沙眼（蚁穴腐蚀）", "氮气保压，再用显色剂或检漏仪扫盘管表面", "换盘管 —— 补过的盘管还会再漏"],
+            ["保温层下的管路、墙内或天花内", "分段隔离：每段管路单独做压力测试", "切掉重新烧焊，或改走线"],
+            ["室外机检修阀阀杆", "在阀帽处检漏；看有没有油渍", "换阀芯和阀帽密封"],
+            ["现场烧的焊接头", "修好后、充注前做氮气保压", "带氮气保护重新烧焊"],
+          ],
+        },
+      },
+      {
+        heading: "一次真正的检漏包含什么",
+        paragraphs: [
+          "谁都能在两个接头上喷点肥皂水，然后叫它检漏。半年后依然成立的测试长这样，而上面每一条，您都有权要求在单据上看到。",
+        ],
+        bullets: [
+          "加任何冷媒之前记录的系统压力，以及保压时用的压力。",
+          "保压用氮气，不用冷媒 —— 光靠冷媒几乎说明不了气跑到哪里去。",
+          "报告里写明最短保压时间；十五分钟是看一眼，一小时才叫测试。",
+          "找到的每个漏点都写下来，而不是用手指一下。",
+          "修完之后、重新充注之前，抽真空并再做一次检漏。",
+        ],
+      },
+      {
+        heading: "三种情况根本不是漏",
+        paragraphs: [
+          "送去检漏的机器里，有一半其实没漏。在任何人打开回路之前，三种常见解释值得先排除，而且三种都是免费就能查的。",
+        ],
+        bullets: [
+          "安装时本来就没充够，所以从第一天起就偏少。",
+          "上一次上门之后检修阀阀帽没锁紧，几个月里慢慢跑掉一点。",
+          "长管路安装时没有补足冷媒，表现就像永远在慢性漏气。",
+        ],
+      },
     ],
   },
   related: {
     services: ["gasTopUp", "repair"],
     problems: ["notCooling", "freezing"],
   },
-};
+  faqs: {
+    en: [
+      {
+        question: "Why can a leak test not be done with refrigerant alone?",
+        answer: "Because refrigerant only tells you the system is low, not where it left from. Nitrogen is used because it is cheap, dry, and holds a stable pressure that shows a slow leak over an hour; a refrigerant charge would have to be recovered and weighed to say the same thing, and it still would not point at a joint.",
+      },
+      {
+        question: "My unit was topped up last year and is low again. Is it worth finding the leak?",
+        answer: "Financially, yes — two top-ups usually cost more than one leak repair, and every recharge without a proper vacuum pulls moisture into the circuit that shortens the compressor life. The exception is a unit already past ten years on R22, where the honest advice is to put the money towards a replacement.",
+      },
+      {
+        question: "How long should the repair itself take?",
+        answer: "A flare joint is an hour to an hour and a half including the vacuum and recharge. A coil replacement is a four-to-six-hour job on a wall unit, because the coil comes out, the circuit is opened, brazed and then tested before anything is charged.",
+      },
+    ],
+    ms: [
+      {
+        question: "Kenapa ujian kebocoran tidak boleh dibuat dengan refrigeran sahaja?",
+        answer: "Kerana refrigeran hanya memberitahu sistem itu rendah, bukan dari mana ia keluar. Nitrogen digunakan kerana ia murah, kering dan mengekalkan tekanan stabil yang menunjukkan kebocoran perlahan dalam sejam; cas refrigeran perlu dikeluarkan dan ditimbang untuk menyatakan perkara yang sama, dan ia tetap tidak menunjuk kepada sambungan tertentu.",
+      },
+      {
+        question: "Unit saya ditambah gas tahun lepas dan rendah semula. Berbaloikah mencari kebocoran?",
+        answer: "Dari segi kewangan, ya — dua kali tambah gas biasanya lebih mahal daripada satu pembaikan kebocoran, dan setiap pengisian semula tanpa vakum yang betul menarik kelembapan ke dalam litar yang memendekkan hayat kompressor. Pengecualiannya unit R22 yang sudah melebihi sepuluh tahun, di mana nasihat jujur ialah simpan wang itu untuk penggantian.",
+      },
+      {
+        question: "Berapa lama pembaikan itu sendiri?",
+        answer: "Sambungan flare ialah sejam hingga sejam setengah termasuk vakum dan pengisian semula. Penggantian gegelung ialah kerja empat hingga enam jam pada unit dinding, kerana gegelung dikeluarkan, litar dibuka, dipateri dan kemudian diuji sebelum apa-apa diisi.",
+      },
+    ],
+    zh: [
+      {
+        question: "为什么不能只用冷媒做检漏？",
+        answer: "因为冷媒只能告诉你系统少了气，不会告诉你从哪里跑掉。用氮气是因为它便宜、干燥，而且能稳定保压，一小时内就能看出慢漏；用冷媒则必须回收称重才能说出同样的话，而且仍然指不出是哪一个接头。",
+      },
+      {
+        question: "去年加过气，今年又少了，值得去找漏点吗？",
+        answer: "从钱的角度值得 —— 加两次气通常比修一次漏更贵，而且每次没有好好抽真空的补充，都会把水汽带进回路，缩短压缩机寿命。例外是已经超过十年的 R22 机器，那时诚实的建议是把钱留给换新。",
+      },
+      {
+        question: "修理本身要多久？",
+        answer: "喇叭口接头连同抽真空和充注，一到一小时半。壁挂机换盘管是四到六小时的工程，因为盘管要取出、回路要打开、烧焊后还要测试，才能充注。",
+      },
+    ],
+  },
+  };
 
 export default post;

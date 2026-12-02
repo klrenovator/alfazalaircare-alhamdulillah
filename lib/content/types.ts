@@ -165,7 +165,18 @@ export interface BlogPost {
   /** ISO date. */
   date: string;
   readingMinutes: number;
-  body: Localized<{ heading: string; paragraphs: string[] }[]>;
+  /**
+   * Body sections. `bullets` renders as a checklist, `table` as a simple
+   * two-to-four column table — the architecture doc asks every post for at
+   * least one table or checklist, and both are plain text so they stay
+   * translatable and crawlable.
+   */
+  body: Localized<{
+    heading: string;
+    paragraphs: string[];
+    bullets?: string[];
+    table?: { head: string[]; rows: string[][] };
+  }[]>;
   /** Hero photograph and card thumbnail for the post. */
   image?: BlogImage;
   faqs?: Localized<Faq[]>;

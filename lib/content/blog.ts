@@ -90,6 +90,37 @@ const legacyPosts: BlogPost[] = [
           ],
         },
 
+        {
+          heading: "The sizing table, for the rooms people actually have",
+          paragraphs: [
+            "The rule of thumb is easy to state and hard to apply at the shop counter with a salesman waiting. This table turns it into a starting point you can argue with. Read the room size off your floor plan, take the middle figure, then apply the adjustments in the next section before you decide.",
+              "Every figure here assumes a closed room, a ceiling around 2.7 m, ordinary glazing and two occupants. It is a starting point, not a guarantee — and on a west-facing top-floor unit it is the floor, not the answer.",
+          ],
+          table: {
+            head: ["Room", "Floor area", "Cooling needed", "Unit to buy"],
+            rows: [
+              ["Small bedroom or study", "90–120 sq ft", "6,000–7,500 BTU/h", "0.75–1.0 HP"],
+              ["Standard bedroom", "130–170 sq ft", "9,000–10,500 BTU/h", "1.0 HP"],
+              ["Master bedroom", "180–230 sq ft", "12,000–13,500 BTU/h", "1.5 HP"],
+              ["Small living room", "250–320 sq ft", "12,000–15,000 BTU/h", "1.5 HP"],
+              ["Living and dining combined", "350–450 sq ft", "18,000–21,000 BTU/h", "2.0 HP"],
+              ["Shop-lot or small office room", "500–700 sq ft", "24,000–30,000 BTU/h", "2.5–3.0 HP"],
+            ],
+          },
+        },
+        {
+          heading: "Measure these five things before you buy",
+          paragraphs: [
+            "Two of the five decide the size; the other three decide whether the number on the box is achievable in your room. Write them down — a photo of a tape measure against the wall is enough, and it is the difference between a correct purchase and a unit that never quite keeps up.",
+          ],
+          bullets: [
+            "The floor area: length times width, in feet, for the room as it is, not as the plan says.",
+            "The ceiling height if it is not standard — a 3.5 m condo living room carries roughly a third more air.",
+            "Which walls face west or take direct afternoon sun, and how much of that wall is glass.",
+            "Whether the room is on the top floor, under a metal roof, or above a kitchen.",
+            "How many people normally occupy it, and whether a door to a corridor or another room stays open.",
+          ],
+        },
       ],
       ms: [
         {
@@ -145,6 +176,37 @@ const legacyPosts: BlogPost[] = [
           ],
         },
 
+        {
+          heading: "Jadual saiz, untuk bilik yang orang sebenarnya ada",
+          paragraphs: [
+            "Petua mudah disebut tetapi sukar digunakan di kaunter kedai sementara jurujual menunggu. Jadual ini menukarnya menjadi titik permulaan yang boleh anda pertikaikan. Baca saiz bilik daripada pelan lantai anda, ambil angka tengah, kemudian gunakan pelarasan di bahagian seterusnya sebelum memutuskan.",
+            "Setiap angka di sini mengandaikan bilik tertutup, siling kira-kira 2.7 m, kaca biasa dan dua penghuni. Ia titik permulaan, bukan jaminan — dan pada unit tingkat atas yang menghadap barat, ia lantai, bukan jawapan.",
+          ],
+          table: {
+            head: ["Bilik", "Luas lantai", "Penyejukan diperlukan", "Unit untuk dibeli"],
+            rows: [
+              ["Bilik kecil atau bilik belajar", "90–120 kaki persegi", "6,000–7,500 BTU/j", "0.75–1.0 HP"],
+              ["Bilik tidur standard", "130–170 kaki persegi", "9,000–10,500 BTU/j", "1.0 HP"],
+              ["Bilik tidur utama", "180–230 kaki persegi", "12,000–13,500 BTU/j", "1.5 HP"],
+              ["Ruang tamu kecil", "250–320 kaki persegi", "12,000–15,000 BTU/j", "1.5 HP"],
+              ["Ruang tamu dan makan bergabung", "350–450 kaki persegi", "18,000–21,000 BTU/j", "2.0 HP"],
+              ["Kedai atau bilik pejabat kecil", "500–700 kaki persegi", "24,000–30,000 BTU/j", "2.5–3.0 HP"],
+            ],
+          },
+        },
+        {
+          heading: "Ukur lima perkara ini sebelum membeli",
+          paragraphs: [
+            "Dua daripada lima menentukan saiz; tiga lagi menentukan sama ada angka pada kotak itu boleh dicapai dalam bilik anda. Catatkannya — gambar pita pengukur pada dinding sudah cukup, dan ia perbezaan antara pembelian yang betul dan unit yang tidak pernah cukup sejuk.",
+          ],
+          bullets: [
+            "Luas lantai: panjang kali lebar, dalam kaki, untuk bilik sebagaimana adanya, bukan seperti dalam pelan.",
+            "Tinggi siling jika ia bukan standard — ruang tamu kondominium 3.5 m membawa kira-kira satu pertiga lebih banyak udara.",
+            "Dinding mana yang menghadap barat atau menerima matahari petang, dan berapa banyak bahagian itu kaca.",
+            "Sama ada bilik di tingkat atas, di bawah bumbung logam, atau di atas dapur.",
+            "Berapa ramai yang biasanya menggunakannya, dan sama ada pintu ke koridor atau bilik lain selalu terbuka.",
+          ],
+        },
       ],
       zh: [
         {
@@ -200,12 +262,87 @@ const legacyPosts: BlogPost[] = [
           ],
         },
 
+        {
+          heading: "按实际房间算的匹数表",
+          paragraphs: [
+            "经验法则说起来容易，站在店柜台前、销售在旁边等着的时候却很难用。这张表把它变成一个可以争论的起点。先从平面图读出面积，取中间那个数字，再按下一节的调整项修正，最后才决定。",
+            "这里每个数字都假设房间是关闭的、层高约 2.7 米、普通玻璃、两个人。它是起点，不是保证 —— 对于朝西的顶楼单位，它是下限，不是答案。",
+          ],
+          table: {
+            head: ["房间", "面积", "所需制冷量", "该买的匹数"],
+            rows: [
+              ["小卧室或书房", "90–120 平方英尺", "6,000–7,500 BTU/h", "0.75–1.0 匹"],
+              ["标准卧室", "130–170 平方英尺", "9,000–10,500 BTU/h", "1.0 匹"],
+              ["主卧室", "180–230 平方英尺", "12,000–13,500 BTU/h", "1.5 匹"],
+              ["小客厅", "250–320 平方英尺", "12,000–15,000 BTU/h", "1.5 匹"],
+              ["客厅连饭厅", "350–450 平方英尺", "18,000–21,000 BTU/h", "2.0 匹"],
+              ["店屋或小办公室", "500–700 平方英尺", "24,000–30,000 BTU/h", "2.5–3.0 匹"],
+            ],
+          },
+        },
+        {
+          heading: "买之前先量这五样",
+          paragraphs: [
+            "五样里有两样决定匹数，另外三样决定盒子上那个数字在你的房间里做不做得到。把它们写下来 —— 拍一张卷尺靠着墙的照片就够了，这就是「买对」和「永远差一点」之间的差别。",
+          ],
+          bullets: [
+            "面积：长乘宽，以英尺算，按房间现在的样子，不按平面图的样子。",
+            "层高，如果不是标准高度 —— 3.5 米的公寓客厅，空气量多出约三分之一。",
+            "哪面墙朝西或吃下午的西晒，其中有多少是玻璃。",
+            "房间是否在顶楼、铁皮屋顶下，或厨房上方。",
+            "平时几个人用，以及通往走廊或另一间房的门是不是常开。",
+          ],
+        },
       ],
     },
     related: {
       services: ["installation"],
       problems: ["notCooling"],
     },
+  faqs: {
+    en: [
+      {
+        question: "My room is 200 sq ft with afternoon sun. Is 1.5 HP enough?",
+        answer: "On paper, 200 sq ft is 12,000 BTU/h, which is a 1.5 HP unit exactly. With a west-facing wall and single glazing, add 10 to 20 per cent, and the honest answer becomes a 1.5 HP unit that works hard rather than a comfortable one. If the room is also on the top floor, go to 2.0 HP or accept that it will lag until sunset.",
+      },
+      {
+        question: "Is a 0.75 HP unit worth buying for a small room?",
+        answer: "For a 90 to 110 sq ft study or box room, yes — and it will run more efficiently than a 1.0 HP unit short-cycling in the same space. The catch is choice: fewer models and fewer spare parts are held locally, so check parts availability before you buy, not after.",
+      },
+      {
+        question: "Does ceiling height really matter, or is that exaggerated?",
+        answer: "It matters because an air-cond cools a volume, not a floor area. Going from 2.7 m to 3.5 m adds about 30 per cent more air to cool and more warm air stratifying above the occupants. In a high-ceilinged condo living room, size up one step or expect the setpoint to be decoration.",
+      },
+    ],
+    ms: [
+      {
+        question: "Bilik saya 200 kaki persegi dengan matahari petang. Cukupkah 1.5 HP?",
+        answer: "Di atas kertas, 200 kaki persegi ialah 12,000 BTU/j, iaitu tepat unit 1.5 HP. Dengan dinding menghadap barat dan kaca tunggal, tambah 10 hingga 20 peratus, dan jawapan jujurnya ialah unit 1.5 HP yang bekerja keras dan bukan yang selesa. Jika bilik itu juga di tingkat atas, naik ke 2.0 HP atau terima bahawa ia akan ketinggalan sehingga matahari terbenam.",
+      },
+      {
+        question: "Adakah unit 0.75 HP berbaloi untuk bilik kecil?",
+        answer: "Untuk bilik belajar atau bilik kecil 90 hingga 110 kaki persegi, ya — dan ia akan berjalan lebih cekap daripada unit 1.0 HP yang berulang-alik dalam ruang yang sama. Cuma pilihannya terhad: lebih sedikit model dan alat ganti tempatan, jadi semak ketersediaan alat ganti sebelum membeli, bukan selepas.",
+      },
+      {
+        question: "Adakah tinggi siling benar-benar penting, atau ia dilebih-lebihkan?",
+        answer: "Ia penting kerana aircond menyejukkan isipadu, bukan luas lantai. Naik dari 2.7 m ke 3.5 m menambah kira-kira 30 peratus lebih banyak udara untuk disejukkan dan lebih banyak udara panas terkumpul di atas penghuni. Di ruang tamu kondominium bersiling tinggi, naik satu tahap atau terima bahawa suhu yang ditetapkan itu hanya hiasan.",
+      },
+    ],
+    zh: [
+      {
+        question: "我的房间 200 平方英尺、有西晒，1.5 匹够吗？",
+        answer: "纸面上 200 平方英尺是 12,000 BTU/h，正好是一台 1.5 匹。加上朝西的墙和单层玻璃，要再加 10% 到 20%，诚实的答案是「一台很吃力的 1.5 匹」，而不是「一台舒服的」。如果还在顶楼，就上到 2.0 匹，或者接受它要等太阳下山才追得上。",
+      },
+      {
+        question: "小房间买 0.75 匹值得吗？",
+        answer: "90 到 110 平方英尺的书房或小房间，值得 —— 而且比同空间里反复启停的 1.0 匹更省。代价是选择少：本地备货的型号和零件都少，所以买之前先确认零件，而不是买了才问。",
+      },
+      {
+        question: "层高真的重要，还是被夸大了？",
+        answer: "重要，因为冷气冷却的是体积，不是地面积。从 2.7 米升到 3.5 米，要多冷却约 30% 的空气，而且更多热气会积在人头顶。层高很高的公寓客厅，往上加一档，否则设定温度只是装饰。",
+      },
+    ],
+  },
   },
   {
     slug: "chemical-wash-vs-overhaul",
@@ -288,6 +425,35 @@ const legacyPosts: BlogPost[] = [
           ],
         },
 
+        {
+          heading: "Which one your symptom actually needs",
+          paragraphs: [
+            "The decision is rarely a matter of taste. Each symptom below points at one of the two services, and the third column is the mistake to watch for — because an overhaul sold on a unit that needed a wash is the most common overcharge in this trade.",
+          ],
+          table: {
+            head: ["What you notice", "What it needs", "The trap"],
+            rows: [
+              ["Musty smell, weak airflow", "Chemical wash", "Being sold an overhaul for a smell"],
+              ["Water dripping from the casing", "Chemical wash plus a drain flush", "Being told the whole coil must come out"],
+              ["Coil front grey and matted", "Chemical wash", "A high-pressure blast that bends the fins"],
+              ["Cooling weak after one wash", "Overhaul", "A second wash at full price with no improvement"],
+              ["Water pours out when the fan starts", "Overhaul — the pan is blocked", "Washing again and calling it fixed"],
+              ["Unit ices up, then cools fine", "Diagnose the leak first", "Either service sold before the leak is found"],
+            ],
+          },
+        },
+        {
+          heading: "What an overhaul should never involve",
+          paragraphs: [
+            "Because the unit comes off the wall, an overhaul is where corner-cutting does the most damage — and where a customer is least able to see it. These four are not negotiable, whatever the price quoted.",
+          ],
+          bullets: [
+            "No flushing of the coil with acid that is not neutralised afterwards; the residue eats the fins from the inside.",
+            "No bending the coil back into shape by hand — a flattened fin block never passes air properly again.",
+            "No reusing a drain hose that has gone hard or is full of slime; it is the cheapest part of the job and the first to fail.",
+            "No reassembly without a vacuum and a leak check, and no handover without the unit running and the drain tested in front of you.",
+          ],
+        },
       ],
       ms: [
         {
@@ -343,6 +509,35 @@ const legacyPosts: BlogPost[] = [
           ],
         },
 
+        {
+          heading: "Simptom anda sebenarnya perlukan yang mana",
+          paragraphs: [
+            "Keputusan ini jarang soal citarasa. Setiap simptom di bawah menunjuk kepada salah satu daripada dua servis, dan lajur ketiga ialah kesilapan yang perlu diperhatikan — kerana overhaul yang dijual pada unit yang hanya perlukan cucian ialah caj berlebihan paling biasa dalam bidang ini.",
+          ],
+          table: {
+            head: ["Apa yang anda perasan", "Apa yang diperlukan", "Perangkapnya"],
+            rows: [
+              ["Bau hapak, aliran udara lemah", "Cucian kimia", "Dijual overhaul untuk sekadar bau"],
+              ["Air menitis dari selongsong", "Cucian kimia serta kumbahan saliran", "Diberitahu seluruh gegelung perlu ditanggalkan"],
+              ["Muka gegelung kelabu dan padat", "Cucian kimia", "Semburan tekanan tinggi yang membengkokkan sirip"],
+              ["Sejuk lemah selepas satu cucian", "Overhaul", "Cucian kedua pada harga penuh tanpa perubahan"],
+              ["Air mencurah apabila kipas mula", "Overhaul — dulang tersumbat", "Dicuci lagi dan dikatakan selesai"],
+              ["Unit berais, kemudian sejuk semula", "Diagnosis kebocoran dahulu", "Mana-mana servis dijual sebelum kebocoran ditemui"],
+            ],
+          },
+        },
+        {
+          heading: "Apa yang overhaul tidak sepatutnya libatkan",
+          paragraphs: [
+            "Kerana unit diturunkan dari dinding, overhaul ialah tempat kerja semberono menyebabkan kerosakan paling besar — dan tempat pelanggan paling sukar melihatnya. Empat perkara ini tidak boleh dirunding, walau apa pun harga yang disebut.",
+          ],
+          bullets: [
+            "Tiada pembilasan gegelung dengan asid yang tidak dineutralkan selepasnya; sisa itu memakan sirip dari dalam.",
+            "Tiada membengkokkan gegelung kembali dengan tangan — blok sirip yang penyek tidak akan membenarkan udara melaluinya dengan betul.",
+            "Tiada penggunaan semula hos saliran yang sudah keras atau penuh lendir; ia bahagian paling murah dan yang pertama gagal.",
+            "Tiada pemasangan semula tanpa vakum dan pemeriksaan kebocoran, dan tiada penyerahan tanpa unit berjalan serta saliran diuji di hadapan anda.",
+          ],
+        },
       ],
       zh: [
         {
@@ -398,12 +593,85 @@ const legacyPosts: BlogPost[] = [
           ],
         },
 
+        {
+          heading: "你的症状到底需要哪一种",
+          paragraphs: [
+            "这个决定很少是口味问题。下面每个症状都指向两种服务中的一种，而第三栏是值得留意的坑 —— 因为对一台只需要清洗的机器卖大修，是这一行最常见的多收钱方式。",
+          ],
+          table: {
+            head: ["你注意到的", "它需要什么", "坑在哪里"],
+            rows: [
+              ["霉味、风量变弱", "化学清洗", "为了一个味道被卖了大修"],
+              ["机壳滴水", "化学清洗 ＋ 疏通排水", "被告知整个盘管必须拆下来"],
+              ["盘管正面灰白发板", "化学清洗", "高压乱冲，把翅片打歪"],
+              ["洗过一次还是不冷", "大修", "原价再洗一次，毫无改善"],
+              ["风扇一开就涌水", "大修 —— 接水盘堵了", "再洗一次，然后说修好了"],
+              ["结冰后又恢复正常", "先查漏", "漏还没找到就先卖服务"],
+            ],
+          },
+        },
+        {
+          heading: "大修绝对不该包括的事",
+          paragraphs: [
+            "因为机器要下墙，大修是最容易偷工、也最难被客人看见的地方。下面四条，无论报价多少都没有商量余地。",
+          ],
+          bullets: [
+            "不可以用酸洗盘管却不做中和 —— 残酸会从里面把翅片吃掉。",
+            "不可以用手把盘管掰回去 —— 压扁的翅片组再也过不好风。",
+            "不可以沿用已经发硬或塞满黏液的排水管；它是整份工里最便宜的件，也是最先坏的。",
+            "不可以不抽真空、不检漏就装回去，也不可以在没有当着你面开机、试排水的情况下交机。",
+          ],
+        },
       ],
     },
     related: {
       services: ["chemicalWash", "chemicalOverhaul"],
       problems: ["badSmell"],
     },
+  faqs: {
+    en: [
+      {
+        question: "How much longer does an overhaul take than a wash?",
+        answer: "Two to three hours for one wall unit, against about an hour for a wash, because the indoor unit comes off the wall, the coil comes out of the casing and the parts are washed separately. If someone claims a full overhaul in forty minutes, ask what exactly was removed.",
+      },
+      {
+        question: "Does an overhaul include new gas?",
+        answer: "It includes recovering the charge and putting the same gas back, and a leak test before that. It does not include a free top-up of gas you lost to a leak — that is a separate line, and if the leak is not repaired first, the gas is wasted either way.",
+      },
+      {
+        question: "Will an overhaul damage an old coil?",
+        answer: "It can, if it is done carelessly. Old aluminium fins are brittle and a coil that has been eaten thin by years of unneutralised chemical can fail during handling. That is one of the reasons we inspect and pressure-test before quoting an overhaul rather than after.",
+      },
+    ],
+    ms: [
+      {
+        question: "Berapa lama overhaul berbanding cucian?",
+        answer: "Dua hingga tiga jam untuk satu unit dinding, berbanding kira-kira sejam untuk cucian, kerana unit dalaman diturunkan dari dinding, gegelung dikeluarkan dari selongsong dan bahagian-bahagiannya dicuci berasingan. Jika seseorang mendakwa overhaul penuh dalam empat puluh minit, tanya apa sebenarnya yang ditanggalkan.",
+      },
+      {
+        question: "Adakah overhaul termasuk gas baharu?",
+        answer: "Ia termasuk mengeluarkan cas dan memasukkan gas yang sama semula, serta ujian kebocoran sebelum itu. Ia tidak termasuk tambahan gas percuma yang hilang akibat kebocoran — itu item berasingan, dan jika kebocoran tidak dibaiki dahulu, gas itu tetap terbuang.",
+      },
+      {
+        question: "Adakah overhaul merosakkan gegelung lama?",
+        answer: "Boleh, jika dilakukan dengan cuai. Sirip aluminium lama rapuh dan gegelung yang telah menipis akibat bahan kimia tidak dineutralkan selama bertahun-tahun boleh gagal semasa dikendalikan. Itulah salah satu sebab kami memeriksa dan menguji tekanan sebelum menyebut harga overhaul, bukan selepas.",
+      },
+    ],
+    zh: [
+      {
+        question: "大修比清洗多花多久？",
+        answer: "一台壁挂机两到三个小时，清洗大约一小时，因为室内机要下墙、盘管要取出机壳、部件分开洗。若有人声称四十分钟做完一次完整大修，请问他到底拆了什么。",
+      },
+      {
+        question: "大修含新冷媒吗？",
+        answer: "含的是把原来的冷媒回收、洗干净后再装回去，以及之前的一次检漏。不含因为漏掉而免费补的那部分 —— 那是单独一项；而且如果漏没先修，补进去的冷媒怎么都是浪费。",
+      },
+      {
+        question: "大修会弄坏旧盘管吗？",
+        answer: "手法粗就会。老旧铝翅片变脆，被多年未中和的药水吃薄的盘管，在搬动时确实可能坏掉。这也是我们先检查、先做压力测试、再报大修价的原因。",
+      },
+    ],
+  },
   },
   {
     slug: "refrigerant-r32-r410a-r22",
@@ -493,6 +761,20 @@ const legacyPosts: BlogPost[] = [
           ],
         },
 
+        {
+          heading: "The three gases side by side",
+          paragraphs: [
+            "Most of what you need to know fits in one table. The column that surprises people is the second one: R410A is not a substance, it is a mixture of two, and that single fact decides how it must be charged.",
+          ],
+          table: {
+            head: ["Gas", "What it is", "Global warming potential", "Where you meet it"],
+            rows: [
+              ["R22", "HCFC, single component", "About 1,810, and ozone-depleting", "Units installed before roughly 2015"],
+              ["R410A", "50/50 blend of R32 and R125", "About 2,088", "Most units sold through the 2010s"],
+              ["R32", "Single component, A2L", "About 675", "Almost every new household unit"],
+            ],
+          },
+        },
       ],
       ms: [
         {
@@ -555,6 +837,20 @@ const legacyPosts: BlogPost[] = [
           ],
         },
 
+        {
+          heading: "Tiga gas bersebelahan",
+          paragraphs: [
+            "Sebahagian besar yang perlu anda tahu muat dalam satu jadual. Lajur yang mengejutkan orang ialah yang kedua: R410A bukan bahan tunggal, ia campuran dua bahan, dan fakta tunggal itu menentukan cara ia mesti diisi.",
+          ],
+          table: {
+            head: ["Gas", "Apa ia", "Potensi pemanasan global", "Di mana anda jumpa"],
+            rows: [
+              ["R22", "HCFC, komponen tunggal", "Kira-kira 1,810, dan merosakkan ozon", "Unit dipasang sebelum sekitar 2015"],
+              ["R410A", "Campuran 50/50 R32 dan R125", "Kira-kira 2,088", "Kebanyakan unit dijual sepanjang 2010-an"],
+              ["R32", "Komponen tunggal, A2L", "Kira-kira 675", "Hampir setiap unit rumah baharu"],
+            ],
+          },
+        },
       ],
       zh: [
         {
@@ -617,12 +913,70 @@ const legacyPosts: BlogPost[] = [
           ],
         },
 
+        {
+          heading: "三种冷媒并排看",
+          paragraphs: [
+            "要知道的事大部分都能放进一张表。最让人意外的是第二栏：R410A 不是一种物质，而是两种的混合物 —— 而正是这一点决定了它必须怎么充注。",
+          ],
+          table: {
+            head: ["冷媒", "是什么", "全球暖化潜势", "在哪里遇到它"],
+            rows: [
+              ["R22", "HCFC，单一成分", "约 1,810，且破坏臭氧层", "约 2015 年前安装的机器"],
+              ["R410A", "R32 与 R125 各半的混合物", "约 2,088", "2010 年代售出的多数机器"],
+              ["R32", "单一成分，A2L", "约 675", "几乎所有新的家用机"],
+            ],
+          },
+        },
       ],
     },
     related: {
       services: ["gasTopUp", "repair"],
       problems: ["notCooling"],
     },
+  faqs: {
+    en: [
+      {
+        question: "Is R32 dangerous because it is flammable?",
+        answer: "It is classified A2L — mildly flammable, meaning it will burn but needs a concentrated cloud and an ignition source to do so. A household split holds a few hundred grams in a sealed circuit, and the standard installation practice is exactly what keeps it safe: no ignition source at the indoor unit, no brazing near a charged circuit, and a proper vacuum and leak test.",
+      },
+      {
+        question: "Can a technician top up R410A as a gas, like R22?",
+        answer: "No, and this is the mistake worth knowing about. R410A is a blend, and if it leaks the components escape at slightly different rates, so the remaining charge is no longer 50/50. It must be recovered completely and recharged as liquid by weight — a top-up on a blend is an approximation that quietly costs efficiency.",
+      },
+      {
+        question: "My unit is R22 — will parts and gas still be available in five years?",
+        answer: "Gas, increasingly expensive and increasingly restricted; parts, thinning every year. That is the honest outlook, and it is why we advise against spending heavily on an R22 machine that is already past ten years. A repair that costs half a new unit on R22 usually is not money well spent.",
+      },
+    ],
+    ms: [
+      {
+        question: "Adakah R32 berbahaya kerana ia mudah terbakar?",
+        answer: "Ia dikelaskan A2L — mudah terbakar secara sederhana, bermaksud ia boleh terbakar tetapi memerlukan awan pekat dan sumber pencucuhan. Unit split rumah memuatkan beberapa ratus gram dalam litar tertutup, dan amalan pemasangan standard itulah yang memastikannya selamat: tiada sumber pencucuhan di unit dalaman, tiada pateri berhampiran litar bercas, serta vakum dan ujian kebocoran yang betul.",
+      },
+      {
+        question: "Bolehkah juruteknik menambah R410A sebagai gas, seperti R22?",
+        answer: "Tidak, dan inilah kesilapan yang patut anda ketahui. R410A ialah campuran, dan jika ia bocor komponennya keluar pada kadar sedikit berbeza, jadi baki cas itu bukan lagi 50/50. Ia mesti dikeluarkan sepenuhnya dan diisi semula sebagai cecair mengikut berat — tambah sedikit pada campuran ialah penghampiran yang senyap-senyap merugikan kecekapan.",
+      },
+      {
+        question: "Unit saya R22 — adakah gas dan alat ganti masih ada dalam lima tahun?",
+        answer: "Gas, semakin mahal dan semakin terhad; alat ganti, semakin nipis setiap tahun. Itulah gambaran jujur, dan sebabnya kami menasihatkan supaya tidak berbelanja besar pada mesin R22 yang sudah melebihi sepuluh tahun. Pembaikan yang menelan separuh harga unit baharu pada R22 biasanya bukan wang yang berbaloi.",
+      },
+    ],
+    zh: [
+      {
+        question: "R32 可燃，是不是很危险？",
+        answer: "它属于 A2L —— 轻度可燃，意思是能烧，但需要浓聚的气团加上火源。家用分体机在密闭回路里只装几百克，而标准安装做法正是让它安全的原因：室内机旁没有火源、带电回路附近不烧焊、抽真空与检漏做到位。",
+      },
+      {
+        question: "技师可以像 R22 那样给 R410A 补气吗？",
+        answer: "不行，而这正是值得知道的那个错误。R410A 是混合物，泄漏时各成分跑掉的比例略有不同，剩下的就不再是 50/50。必须全部回收、按重量以液态重新充注 —— 在混合物上「补一点」，是一种悄悄吃掉效率的将就。",
+      },
+      {
+        question: "我的机器是 R22，五年后还有冷媒和零件吗？",
+        answer: "冷媒会越来越贵、越来越受限；零件会一年比一年薄。这是诚实的判断，也是我们不建议在已经超过十年的 R22 机器上大把花钱的原因。花掉半台新机价钱的 R22 维修，通常不划算。",
+      },
+    ],
+  },
   },
   {
     slug: "chemical-wash-vs-basic-service",
@@ -830,6 +1184,50 @@ const legacyPosts: BlogPost[] = [
       services: ["chemicalWash", "servicing"],
       problems: ["badSmell", "weakAirflow"],
     },
+  faqs: {
+    en: [
+      {
+        question: "Is a chemical wash always better than a basic service?",
+        answer: "No. A basic service — filter, casing, drain flush and a coil rinse — is the right answer for a unit washed within the last year that has no smell and no airflow loss. A chemical wash earns its price when the blower or the back of the coil has a film that water alone will not lift.",
+      },
+      {
+        question: "Can I tell from the price which one I am being quoted?",
+        answer: "Not reliably. The access is what changes the price, and the same words are used for two different jobs. Ask what happens to the blower wheel and whether the drain is flushed from the outlet; the answer tells you which job you are buying.",
+      },
+      {
+        question: "How often does a unit need the chemical wash rather than the basic one?",
+        answer: "On most Malaysian homes, once a year for the home wash and a basic rinse in between if the unit runs hard. A unit near a road or a site, or one that smells within months of a wash, tends to need the deeper job each time.",
+      },
+    ],
+    ms: [
+      {
+        question: "Adakah cucian kimia selalu lebih baik daripada servis asas?",
+        answer: "Tidak. Servis asas — penapis, selongsong, kumbahan saliran dan bilasan gegelung — ialah jawapan betul untuk unit yang dicuci dalam tahun lepas tanpa bau dan tanpa kehilangan aliran udara. Cucian kimia berbaloi apabila blower atau belakang gegelung ada filem yang air sahaja tidak dapat angkat.",
+      },
+      {
+        question: "Bolehkah saya tahu daripada harga yang mana satu sedang disebut?",
+        answer: "Tidak boleh dipercayai. Akses itulah yang mengubah harga, dan perkataan yang sama digunakan untuk dua kerja berbeza. Tanya apa yang berlaku pada roda blower dan sama ada saliran dikumbah dari alur keluar; jawapannya memberitahu kerja mana yang anda beli.",
+      },
+      {
+        question: "Berapa kerap unit perlukan cucian kimia dan bukan yang asas?",
+        answer: "Pada kebanyakan rumah di Malaysia, sekali setahun untuk cucian rumah dan bilasan asas di antaranya jika unit berjalan kuat. Unit berhampiran jalan atau tapak, atau yang berbau dalam beberapa bulan selepas cucian, cenderung perlukan kerja lebih mendalam setiap kali.",
+      },
+    ],
+    zh: [
+      {
+        question: "化学清洗一定比基本保养好吗？",
+        answer: "不一定。基本保养 —— 滤网、机壳、疏通排水、冲盘管 —— 对一年内洗过、不臭、风量没掉的机器就是正确选择。当风轮或盘管背面结了一层「光用水带不走」的膜，化学清洗才对得起它的价。",
+      },
+      {
+        question: "从价格能看出报的是哪一种吗？",
+        answer: "不可靠。价格差别来自「够不够得着」，而同一个词被用在两件不同的活上。问风轮怎么处理、排水是否从出口疏通 —— 答案会告诉您买的是哪一件。",
+      },
+      {
+        question: "多久需要化学清洗，而不是基本保养？",
+        answer: "马来西亚多数家庭：一年一次化学清洗，中间加一次基本冲洗（如果开得凶）。靠马路或工地的、或者洗完几个月又有味道的，往往每次都该做深的那一件。",
+      },
+    ],
+  },
   },
   {
     slug: "aircond-not-cold-after-service",
@@ -1064,6 +1462,50 @@ const legacyPosts: BlogPost[] = [
       services: ["repair", "chemicalWash"],
       problems: ["notCooling", "weakAirflow"],
     },
+  faqs: {
+    en: [
+      {
+        question: "The unit was washed yesterday and it is still not cold. What first?",
+        answer: "Check that the filters went back dry and that the unit is on the mode you think it is. If the vent air is barely below room temperature, the fault was never a cleaning problem — the next step is a pressure reading, not another wash.",
+      },
+      {
+        question: "Can a service make the cooling worse?",
+        answer: "It can look that way for an hour if the filters went back damp, or if the coil was so fouled that a partial clean changed the airflow pattern without clearing the block. Neither is a reason to book a second wash; both are reasons to measure the vent temperature.",
+      },
+      {
+        question: "Should the workshop come back for free?",
+        answer: "If the visit was for a no-cooling complaint and nothing was measured, yes — a wash was sold as a diagnosis. If you booked a wash and the problem is gas or a failing part, the return is a new job, and the quotation should have said so at booking.",
+      },
+    ],
+    ms: [
+      {
+        question: "Unit dicuci semalam dan masih tidak sejuk. Apa dahulu?",
+        answer: "Periksa bahawa penapis dipasang semula kering dan unit berada pada mod yang anda sangka. Jika udara lubang angin hampir tidak lebih sejuk daripada bilik, kerosakan itu tidak pernah masalah cucian — langkah seterusnya ialah bacaan tekanan, bukan cucian lagi.",
+      },
+      {
+        question: "Bolehkah servis menjadikan penyejukan lebih teruk?",
+        answer: "Ia boleh kelihatan begitu untuk sejam jika penapis dipasang semula lembap, atau jika gegelung begitu kotor sehingga cucian separa mengubah corak aliran udara tanpa membuang sekatan. Kedua-duanya bukan sebab menempah cucian kedua; kedua-duanya sebab mengukur suhu lubang angin.",
+      },
+      {
+        question: "Patutkah bengkel kembali secara percuma?",
+        answer: "Jika lawatan itu untuk aduan tidak sejuk dan tiada apa diukur, ya — cucian dijual sebagai diagnosis. Jika anda menempah cucian dan masalahnya gas atau alat yang gagal, kepulangan itu kerja baharu, dan sebut harga sepatutnya menyatakannya semasa tempahan.",
+      },
+    ],
+    zh: [
+      {
+        question: "昨天刚洗，还是不冷。先看什么？",
+        answer: "先确认滤网是干着装回去的、机器在您以为的那个模式上。如果出风几乎不比室温低，那问题从来不是「洗不洗」的问题 —— 下一步是测压力，不是再洗一次。",
+      },
+      {
+        question: "保养会让制冷变差吗？",
+        answer: "如果滤网湿着装回去，或者盘管脏得太厉害、只洗了一部分反而改变了风路却没有清掉堵塞，看起来会「变差」一个小时。这两种都不是「再约一次清洗」的理由，都是「量一下出风温度」的理由。",
+      },
+      {
+        question: "工场该免费回来吗？",
+        answer: "如果这趟是为了「不冷」而来、又什么数据都没量，那该 —— 他们把洗机当诊断卖了。如果您约的就是洗机，而问题是冷媒或零件，那就是新的一单；报价在预约时就该讲清楚。",
+      },
+    ],
+  },
   },
   {
     slug: "aircond-blinking-light-error-codes",
@@ -1268,6 +1710,50 @@ const legacyPosts: BlogPost[] = [
       services: ["repair"],
       problems: ["pcb", "notTurningOn"],
     },
+  faqs: {
+    en: [
+      {
+        question: "Can I look up the code online and fix it myself?",
+        answer: "You can look it up, and it will tell you which circuit the board is unhappy about — not which component has failed. Use it to describe the fault accurately on the phone, and leave the diagnosis to a meter. The code narrows the search; it does not do the work.",
+      },
+      {
+        question: "How do I read a code that blinks in a pattern rather than a number?",
+        answer: "Count the long and short flashes separately and write them down, then repeat the count twice to be sure. A timer light that blinks three long and two short is a two-part code, and the model manual lists it far more reliably than a forum post.",
+      },
+      {
+        question: "Does clearing the code fix anything?",
+        answer: "It clears the display and lets you try again, which is useful once. If the same code returns within a day or two, nothing was fixed, and repeatedly resetting a protection can cost a compressor — the code is telling you which protection tripped, not asking to be silenced.",
+      },
+    ],
+    ms: [
+      {
+        question: "Bolehkah saya cari kod dalam talian dan baiki sendiri?",
+        answer: "Anda boleh cari, dan ia akan memberitahu litar mana yang tidak disenangi papan — bukan komponen mana yang rosak. Gunakannya untuk menerangkan kerosakan dengan tepat di telefon, dan biarkan diagnosis kepada meter. Kod menyempitkan carian; ia tidak membuat kerja itu.",
+      },
+      {
+        question: "Bagaimana saya membaca kod yang berkelip mengikut corak dan bukan nombor?",
+        answer: "Kira kilauan panjang dan pendek secara berasingan dan catat, kemudian ulang kiraan dua kali untuk pasti. Lampu pemasa yang berkelip tiga panjang dan dua pendek ialah kod dua bahagian, dan manual model menyenaraikannya jauh lebih boleh dipercayai daripada catatan forum.",
+      },
+      {
+        question: "Adakah menghapuskan kod membaiki apa-apa?",
+        answer: "Ia menghapuskan paparan dan membolehkan anda cuba sekali lagi, yang berguna sekali. Jika kod sama kembali dalam sehari dua, tiada apa diperbaiki, dan mereset perlindungan berulang boleh merugikan kompressor — kod itu memberitahu perlindungan mana yang melantik, bukan meminta didiamkan.",
+      },
+    ],
+    zh: [
+      {
+        question: "能在网上查到代码，自己修吗？",
+        answer: "能查，它会告诉您电板对哪个回路不满意 —— 不是哪个元件坏了。拿它在电话里把故障讲准，诊断留给表去做。代码只是把搜索范围缩小，它不干活。",
+      },
+      {
+        question: "代码是闪灯次数而不是数字，怎么读？",
+        answer: "把长闪和短闪分开数、写下来，然后重复数两次确认。定时灯「三长两短」，那是一个两段式代码；说明书上列的，比论坛帖子可靠得多。",
+      },
+      {
+        question: "把代码清掉，能修好吗？",
+        answer: "能清掉显示、让您再试一次，一次有用。如果同一个代码一两天内回来，那什么都没修好；反复复位一个保护，代价可能是一台压缩机 —— 代码是在告诉您哪个保护跳了，不是在求您把它静音。",
+      },
+    ],
+  },
   },
   {
     slug: "inverter-vs-non-inverter-aircond",
@@ -1353,6 +1839,18 @@ const legacyPosts: BlogPost[] = [
             "And check who is installing it. None of the figures on the box survive an installation that skipped the vacuum, reused a corroded line set, or sized the pipe wrongly. The badge is the last thing to decide, not the first.",
           ],
         },
+        {
+          heading: "The thirty-second showroom test",
+          paragraphs: [
+            "You do not need the manual to tell an inverter from a fixed-speed unit, and you do not need to trust the sticker on the display model either. These four checks take half a minute and one of them is decisive.",
+          ],
+          bullets: [
+            "The rated input on the label is written as a range, for example 0.30–1.20 kW. A fixed-speed unit states one figure.",
+            "The model code usually carries the letters IN, INV or a series name the brand uses for inverter ranges.",
+            "Ask for the annual energy consumption figure in kWh; inverter models publish one, fixed-speed models often do not.",
+            "The price difference is real — a fixed-speed unit is typically a few hundred ringgit cheaper for the same capacity, which is the honest way to frame the decision.",
+          ],
+        },
       ],
       ms: [
         {
@@ -1409,6 +1907,18 @@ const legacyPosts: BlogPost[] = [
             "Soalan inverter/bukan inverter ialah yang paling bising dan bukan yang paling penting. Angka yang penting ialah angka kecekapan tenaga pada label MEPS — penarafan bintang dan nilai CSPF. Bukan inverter lima bintang boleh mengalahkan inverter dua bintang dari segi kos operasi dalam bilik yang jarang digunakan.",
             "Periksa kapasiti berkadar dalam BTU sejam berbanding bilik anda, bukan label kuda kuasa. Periksa kuasa masukan dalam watt, kerana itulah yang anda bayar. Periksa jenis refrigeran, kerana ia menentukan apa yang melibatkan servis masa depan.",
             "Dan periksa siapa yang memasangnya. Tiada satu pun angka pada kotak itu terselamat daripada pemasangan yang melangkau vakum, menggunakan semula paip terhakis, atau menyalah saizkan paip. Lencana ialah perkara terakhir untuk diputuskan, bukan yang pertama.",
+          ],
+        },
+        {
+          heading: "Ujian tiga puluh saat di bilik pameran",
+          paragraphs: [
+            "Anda tidak perlu manual untuk membezakan inverter daripada unit kelajuan tetap, dan anda juga tidak perlu mempercayai pelekat pada model pameran. Empat pemeriksaan ini mengambil setengah minit dan salah satunya muktamad.",
+          ],
+          bullets: [
+            "Input berkadar pada label ditulis sebagai julat, contohnya 0.30–1.20 kW. Unit kelajuan tetap menyatakan satu angka.",
+            "Kod model biasanya membawa huruf IN, INV atau nama siri yang digunakan jenama untuk rangkaian inverter.",
+            "Minta angka penggunaan tenaga tahunan dalam kWj; model inverter menerbitkannya, model kelajuan tetap selalunya tidak.",
+            "Perbezaan harga itu nyata — unit kelajuan tetap biasanya beberapa ratus ringgit lebih murah untuk kapasiti yang sama, dan itulah cara jujur untuk membingkai keputusan ini.",
           ],
         },
       ],
@@ -1469,12 +1979,68 @@ const legacyPosts: BlogPost[] = [
             "还要核对是谁来装。箱子上的任何一个数字，都扛不住一次跳过抽真空、复用腐蚀管路、或者管径配错的安装。那个标是该最后决定的事，不是第一件。",
           ],
         },
+        {
+          heading: "在展示厅花三十秒就能分辨",
+          paragraphs: [
+            "分辨变频和定频，不需要翻说明书，也不需要相信展示机上的贴纸。下面四项检查半分钟就够，其中任何一项都能定案。",
+          ],
+          bullets: [
+            "铭牌上的额定输入写成一个区间，例如 0.30–1.20 kW；定频机只写一个数字。",
+            "型号代码里通常带 IN、INV，或该品牌用于变频系列的系列名。",
+            "请对方给出年耗电量（kWh）：变频机会公布，定频机通常没有。",
+            "价差是真的 —— 同匹数下定频机通常便宜几百令吉，这才是诚实的比较方式。",
+          ],
+        },
       ],
     },
     related: {
       services: ["installation", "servicing"],
       problems: ["notCooling"],
     },
+  faqs: {
+    en: [
+      {
+        question: "Will an inverter pay for itself in a bedroom used eight hours a night?",
+        answer: "On eight hours a night, the difference is usually a few ringgit a month — real, but not a reason on its own. The stronger case is comfort: an inverter holds the setpoint instead of cycling, so the room stays at temperature instead of drifting between cool and warm.",
+      },
+      {
+        question: "Do inverters fail more often than fixed-speed units?",
+        answer: "Their control boards are the part that fails, and a board costs more than a capacitor. Set against that, fixed-speed units draw higher starting current and run the compressor flat out, which is its own wear. Neither is fragile; both die early from a coil that is never washed.",
+      },
+      {
+        question: "Can I put an inverter unit on the old wiring and old pipework?",
+        answer: "Usually yes on the wiring if the circuit is sound and dedicated, but the pipework matters more: an inverter system is more sensitive to moisture and to the wrong charge for the run length. If the old line set has been open, replace it rather than flush and hope.",
+      },
+    ],
+    ms: [
+      {
+        question: "Adakah inverter akan berbaloi di bilik tidur yang digunakan lapan jam semalam?",
+        answer: "Pada lapan jam semalam, perbezaannya biasanya beberapa ringgit sebulan — nyata, tetapi bukan alasan tersendiri. Hujah yang lebih kuat ialah keselesaan: inverter mengekalkan suhu yang ditetapkan dan bukan berulang-alik, jadi bilik kekal pada suhu itu dan tidak terapung antara sejuk dan suam.",
+      },
+      {
+        question: "Adakah inverter lebih kerap rosak daripada unit kelajuan tetap?",
+        answer: "Papan kawalannya ialah bahagian yang rosak, dan papan lebih mahal daripada kapasitor. Sebaliknya, unit kelajuan tetap menarik arus mula lebih tinggi dan menjalankan kompressor pada tahap penuh, yang juga satu bentuk kehausan. Kedua-duanya tidak rapuh; kedua-duanya mati awal kerana gegelung yang tidak pernah dicuci.",
+      },
+      {
+        question: "Bolehkah saya pasang unit inverter pada pendawaian dan paip lama?",
+        answer: "Selalunya boleh pada pendawaian jika litar itu sihat dan khusus, tetapi paip lebih penting: sistem inverter lebih sensitif terhadap kelembapan dan terhadap cas yang salah untuk panjang laluan. Jika set paip lama pernah terdedah, gantikan dan bukan bilas lalu berharap.",
+      },
+    ],
+    zh: [
+      {
+        question: "卧室每晚开八小时，变频机回得了本吗？",
+        answer: "每晚八小时，差额通常是一个月几令吉 —— 真实，但不足以单独成为理由。更站得住脚的是舒适度：变频机是维持设定温度，而不是反复启停，房间不会在「冷」和「温」之间来回漂。",
+      },
+      {
+        question: "变频机比定频机更容易坏吗？",
+        answer: "坏的是控制板，而电板比电容贵。反过来，定频机启动电流更大、压缩机全速运转，本身也是一种磨损。两者都不脆弱；两者的早死原因都是从来不洗的盘管。",
+      },
+      {
+        question: "旧的线路和旧管路能装变频机吗？",
+        answer: "线路只要回路健康且独立，通常可以；管路更关键：变频系统对水汽和「按管长该有的冷媒量」更敏感。旧管路如果曾经敞开过，换掉，不要冲一冲然后指望它。",
+      },
+    ],
+  },
   },
   {
     slug: "aircond-maintenance-checklist",
@@ -1557,6 +2123,23 @@ const legacyPosts: BlogPost[] = [
             "And the filter cleaning sits inside it every two to four weeks, because it is the one item that changes how fast everything else degrades.",
           ],
         },
+        {
+          heading: "The schedule, written down",
+          paragraphs: [
+            "A checklist with no dates is a wish. This is the same list arranged by when it happens, for an ordinary Klang Valley home with two or three units running overnight. Print it, stick it inside a cupboard door, and the argument about whether the unit is due disappears.",
+          ],
+          table: {
+            head: ["When", "What", "Who does it"],
+            rows: [
+              ["Every 3–4 weeks", "Take out and rinse the two filter screens", "You"],
+              ["Every month", "Wipe the louvre and check for water in the drain pan", "You"],
+              ["Every 4–6 months", "Basic service: blower, pan, drain flush, airflow check", "Technician"],
+              ["Once a year", "Chemical wash of the coil, including the blower wheel", "Technician"],
+              ["Once a year", "Rinse the outdoor condenser coil and clear the fins", "Technician"],
+              ["On moving in", "Full wash and a drain test before you use the unit", "Technician"],
+            ],
+          },
+        },
       ],
       ms: [
         {
@@ -1611,6 +2194,23 @@ const legacyPosts: BlogPost[] = [
             "Cucian kimia berada di luar jadual itu sepenuhnya kerana ia bergantung pada keadaan, bukan masa. Unit yang dicuci dua belas bulan lalu dan masih berbau bersih tidak perlu cucian lagi; yang dicuci enam bulan lalu dan sudah berbau, perlu.",
             "Dan pembersihan penapis berada di dalamnya setiap dua hingga empat minggu, kerana ia satu-satunya item yang mengubah berapa cepat segala-gala yang lain merosot.",
           ],
+        },
+        {
+          heading: "Jadualnya, ditulis dengan jelas",
+          paragraphs: [
+            "Senarai semak tanpa tarikh hanyalah harapan. Ini senarai yang sama, disusun mengikut bila ia berlaku, untuk rumah biasa di Lembah Klang dengan dua atau tiga unit berjalan sepanjang malam. Cetak, lekatkan di dalam pintu almari, dan pertengkaran tentang sama ada unit sudah tiba masanya akan hilang.",
+          ],
+          table: {
+            head: ["Bila", "Apa", "Siapa buat"],
+            rows: [
+              ["Setiap 3–4 minggu", "Tanggalkan dan bilas dua penapis", "Anda"],
+              ["Setiap bulan", "Lap louvre dan periksa air dalam dulang saliran", "Anda"],
+              ["Setiap 4–6 bulan", "Servis asas: blower, dulang, kumbahan saliran, semakan aliran udara", "Juruteknik"],
+              ["Sekali setahun", "Cucian kimia gegelung, termasuk roda blower", "Juruteknik"],
+              ["Sekali setahun", "Bilas gegelung kondenser luar dan bersihkan sirip", "Juruteknik"],
+              ["Semasa masuk rumah baharu", "Cucian penuh dan ujian saliran sebelum digunakan", "Juruteknik"],
+            ],
+          },
         },
       ],
       zh: [
@@ -1667,12 +2267,73 @@ const legacyPosts: BlogPost[] = [
             "而滤网清洁每两到四周就在这个排期之内，因为它是唯一一项会改变「其他一切退化得多快」的动作。",
           ],
         },
+        {
+          heading: "把时间表写下来",
+          paragraphs: [
+            "没有日期的清单只是愿望。这是同一份清单，按「什么时候做」排好，对象是巴生谷一户普通人家，两台到三台机器整夜运转。印出来贴在柜门内侧，关于「该不该洗了」的争论就消失了。",
+          ],
+          table: {
+            head: ["什么时候", "做什么", "谁做"],
+            rows: [
+              ["每 3–4 周", "拆下两张滤网冲洗", "您自己"],
+              ["每月", "擦导风板，看接水盘有没有积水", "您自己"],
+              ["每 4–6 个月", "基本保养：风轮、接水盘、疏通排水、检查风量", "技师"],
+              ["每年一次", "盘管化学清洗，含风轮", "技师"],
+              ["每年一次", "冲洗室外冷凝器盘管、清理翅片", "技师"],
+              ["入伙时", "全面清洗并做排水测试，之后才开始使用", "技师"],
+            ],
+          },
+        },
       ],
     },
     related: {
       services: ["servicing", "maintenance"],
       problems: ["weakAirflow", "badSmell"],
     },
+  faqs: {
+    en: [
+      {
+        question: "If I clean the filters diligently, can I skip the yearly wash?",
+        answer: "No, and this is the most expensive misunderstanding on the page. Filters catch the coarse dust; the coil and the blower wheel collect the fine film that passes through them. A unit with spotless filters and a never-washed coil is exactly the unit that fails at year six.",
+      },
+      {
+        question: "Do I need a chemical wash if I have a contract that services every quarter?",
+        answer: "Servicing and washing are different jobs, so yes. A quarterly basic service keeps the drain and the blower clean and the airflow honest; the yearly wash removes the bonded film from the coil that a service does not touch. If your contract says the wash is included, check that it names the blower wheel too.",
+      },
+      {
+        question: "What should I do before moving into a second-hand home?",
+        answer: "Wash both units before you sleep in the room — smell is the usual inheritance, not just dust — and ask for a drain test while the technician is there. It costs one visit and settles whether the drainage was done properly by whoever installed it.",
+      },
+    ],
+    ms: [
+      {
+        question: "Jika saya rajin mencuci penapis, bolehkah saya langkau cucian tahunan?",
+        answer: "Tidak, dan inilah salah faham paling mahal di halaman ini. Penapis menangkap habuk kasar; gegelung dan roda blower mengumpul filem halus yang melepasinya. Unit dengan penapis bersih tetapi gegelung yang tidak pernah dicuci ialah unit yang gagal pada tahun keenam.",
+      },
+      {
+        question: "Perlukah cucian kimia jika saya ada kontrak servis setiap suku tahun?",
+        answer: "Servis dan cucian ialah kerja berbeza, jadi ya. Servis asas setiap suku tahun menjaga saliran dan blower serta aliran udara yang jujur; cucian tahunan membuang filem yang melekat pada gegelung dan tidak disentuh oleh servis. Jika kontrak anda menyatakan cucian termasuk, pastikan ia menyebut roda blower juga.",
+      },
+      {
+        question: "Apa yang perlu saya buat sebelum masuk rumah terpakai?",
+        answer: "Cuci kedua-dua unit sebelum anda tidur di bilik itu — bau ialah warisan biasa, bukan sekadar habuk — dan minta ujian saliran semasa juruteknik ada. Ia berharga satu lawatan dan menyelesaikan persoalan sama ada saliran dibuat dengan betul oleh pemasang asal.",
+      },
+    ],
+    zh: [
+      {
+        question: "滤网洗得勤，可以省掉一年一次的清洗吗？",
+        answer: "不行，这也是本页最贵的误解。滤网拦的是粗尘；盘管和风轮积的是穿过滤网的细微黏膜。滤网崭新、盘管从没洗过的机器，正是第六年出问题的机器。",
+      },
+      {
+        question: "我签了每季保养的合约，还需要化学清洗吗？",
+        answer: "保养和清洗是两份不同的工，所以需要。每季的基本保养让排水、风轮和风量保持正常；年度清洗清掉的是黏在盘管上、保养碰不到的那层膜。如果合约写着含清洗，请确认它有没有写明含风轮。",
+      },
+      {
+        question: "搬进二手屋之前该做什么？",
+        answer: "先洗再睡 —— 二手屋继承下来的通常是气味，不只是灰尘 —— 并趁技师在场做一次排水测试。这只是一趟上门的钱，却能一次弄清楚上一手到底有没有把排水做好。",
+      },
+    ],
+  },
   },
   {
     slug: "aircond-gas-topup-myths",
@@ -1758,6 +2419,23 @@ const legacyPosts: BlogPost[] = [
             "What you should not accept is a top-up with no diagnosis and no record of the reading. That is not gas maintenance. It is a payment for a problem to come back.",
           ],
         },
+      {
+        heading: "Gas, or not gas: the test that decides",
+        paragraphs: [
+          "Every conversation about a top-up comes down to one question — is the system short of refrigerant, or is it short of airflow? This table is how the two are told apart, and none of it requires guessing.",
+        ],
+        table: {
+          head: ["What you notice", "Gas is likely?", "The test that decides"],
+          rows: [
+            ["Weak cooling that has faded over months", "Possibly", "Pressure reading, plus a leak search at the joints"],
+            ["Ice on the indoor coil, then a puddle", "Sometimes", "Airflow first — filter and coil — then pressure"],
+            ["Cooling fine in the morning, poor at 3pm", "No", "Outdoor unit in sun, or a coil that cannot reject heat"],
+            ["Hissing at the flare joints", "Yes", "Soap test or an electronic detector, then a pressure hold"],
+            ["One room cold, another warm on one system", "Not usually", "Airflow balance and zone dampers, not gas"],
+            ["Never topped up since installation, five years ago", "No", "A sealed system does not consume gas; leave it alone"],
+          ],
+        },
+      },
       ],
       ms: [
         {
@@ -1816,6 +2494,23 @@ const legacyPosts: BlogPost[] = [
             "Apa yang tidak patut anda terima ialah tambahan gas tanpa diagnosis dan tanpa rekod bacaan. Itu bukan penyelenggaraan gas. Itu bayaran untuk masalah yang akan kembali.",
           ],
         },
+      {
+        heading: "Gas, atau bukan gas: ujian yang menentukan",
+        paragraphs: [
+          "Setiap perbualan tentang tambah gas berakhir pada satu soalan — sistem kekurangan refrigeran, atau kekurangan aliran udara? Jadual ini cara membezakan keduanya, dan tiada satu pun memerlukan tekaan.",
+        ],
+        table: {
+          head: ["Apa yang anda perasan", "Gas berkemungkinan?", "Ujian yang menentukan"],
+          rows: [
+            ["Penyejukan lemah yang merosot berbulan-bulan", "Mungkin", "Bacaan tekanan, ditambah carian kebocoran pada sambungan"],
+            ["Ais pada gegelung dalaman, kemudian lopak", "Kadangkala", "Aliran udara dahulu — penapis dan gegelung — kemudian tekanan"],
+            ["Sejuk baik pagi, lemah pada 3 petang", "Tidak", "Unit luaran di bawah matahari, atau gegelung yang tidak boleh menolak haba"],
+            ["Desis pada sambungan flare", "Ya", "Ujian sabun atau pengesan elektronik, kemudian tahanan tekanan"],
+            ["Satu bilik sejuk, satu lagi hangat pada satu sistem", "Biasanya tidak", "Imbangan aliran udara dan damper zon, bukan gas"],
+            ["Tidak pernah ditambah sejak pemasangan, lima tahun lalu", "Tidak", "Sistem tertutup tidak menggunakan gas; biarkan"],
+          ],
+        },
+      },
       ],
       zh: [
         {
@@ -1874,12 +2569,73 @@ const legacyPosts: BlogPost[] = [
             "您不该接受的，是一次没有诊断、没有读数的补气。那不是冷媒保养，那是为一颗迟早回来的问题先付一笔钱。",
           ],
         },
+      {
+        heading: "是缺气，还是不是：决定性的那个测试",
+        paragraphs: [
+          "每一场关于「加气」的对话，最后都落到同一个问题：系统缺的是冷媒，还是缺风？这张表就是分辨两者的方法，全程不需要猜。",
+        ],
+        table: {
+          head: ["你注意到的", "可能缺气吗", "决定性的测试"],
+          rows: [
+            ["制冷慢慢变弱，几个月越来越差", "有可能", "测压力，同时在接头处查漏"],
+            ["室内盘管结冰，然后化成一汪水", "有时是", "先查风量（滤网和盘管），再测压力"],
+            ["早上够冷，下午三点不行", "不是", "室外机被晒，或者盘管排不出热"],
+            ["喇叭口接头有嘶声", "是", "皂液或电子检漏，再做保压"],
+            ["同一套系统，一间冷一间温", "通常不是", "查风量平衡和分区风阀，不是加气"],
+            ["装好五年，从没加过气", "不是", "封闭系统不「消耗」冷媒，别动它"],
+          ],
+        },
+      },
       ],
     },
     related: {
       services: ["gasTopUp", "repair"],
       problems: ["notCooling"],
     },
+  faqs: {
+    en: [
+      {
+        question: "If the system is sealed, why does anyone ever need gas?",
+        answer: "Because a sealed system can still lose it: a flare that was never tight, a pinhole in a coil, vibration wearing a joint. The gas did not get used up — it escaped. That is why a top-up without a leak search is a payment on account for next year.",
+      },
+      {
+        question: "How can I tell whether the gas was actually low?",
+        answer: "Ask for the pressure before and after, written down, and the ambient temperature at the time. A reading without those two numbers is not evidence, and a workshop that will not write them is asking you to take the whole story on trust.",
+      },
+      {
+        question: "Will a top-up make my bill go up or down?",
+        answer: "Down, slightly, if the unit was genuinely undercharged — it runs shorter for the same cooling. If the unit was already correctly charged, a top-up changes nothing except the pressure, and overcharging is its own fault.",
+      },
+    ],
+    ms: [
+      {
+        question: "Jika sistem tertutup, kenapa ada yang perlu gas?",
+        answer: "Kerana sistem tertutup masih boleh kehilangannya: flare yang tidak pernah ketat, lubang halus pada gegelung, getaran yang menghauskan sambungan. Gas itu tidak digunakan — ia terlepas. Itulah sebabnya tambah gas tanpa carian kebocoran ialah bayaran pendahuluan untuk tahun depan.",
+      },
+      {
+        question: "Bagaimana saya tahu sama ada gas benar-benar rendah?",
+        answer: "Minta tekanan sebelum dan selepas, ditulis, dan suhu persekitaran pada masa itu. Bacaan tanpa dua angka itu bukan bukti, dan bengkel yang enggan menulisnya meminta anda mempercayai seluruh cerita.",
+      },
+      {
+        question: "Adakah tambah gas menaikkan atau menurunkan bil saya?",
+        answer: "Menurun, sedikit, jika unit benar-benar kurang cas — ia berjalan lebih singkat untuk penyejukan sama. Jika unit sudah cukup cas, tambah gas tidak mengubah apa-apa selain tekanan, dan cas berlebihan ialah kerosakan tersendiri.",
+      },
+    ],
+    zh: [
+      {
+        question: "封闭系统，为什么还会需要加气？",
+        answer: "因为封闭的系统照样会漏：从没拧紧的喇叭口、盘管上的针孔、振动磨松的接头。冷媒不是被「用掉」，是跑掉了。这也是为什么「不加检漏就加气」，是在为明年预付一笔钱。",
+      },
+      {
+        question: "怎么知道气是不是真的少了？",
+        answer: "要「加之前」和「加之后」的压力读数，写在纸上，并注明当时的环境温度。没有这两个数的读数不算证据；不肯写的工场，是在请您把整个故事都信下来。",
+      },
+      {
+        question: "加气会让电费上升还是下降？",
+        answer: "如果确实欠注，会略微下降 —— 同样的冷量，机器跑得更短。本来充注正常的，加气除了压力变化什么都不会改变，而充注过量本身就是一种故障。",
+      },
+    ],
+  },
   },
   {
     slug: "how-often-to-service-aircond",
@@ -1961,6 +2717,24 @@ const legacyPosts: BlogPost[] = [
             "If a company quotes you a fixed schedule before looking at the machine, they are guessing. It may be a good guess. It is still a guess.",
           ],
         },
+      {
+        heading: "The interval, by how the room is actually used",
+        paragraphs: [
+          "The honest answer is a range, and the range narrows once you describe the room rather than the machine. These are the intervals we work to, before any adjustment for dust, pets or a building site next door.",
+        ],
+        table: {
+          head: ["Where the unit is", "How it is used", "Interval"],
+          rows: [
+            ["Bedroom", "Eight hours a night, most nights", "Once a year"],
+            ["Living room", "Twelve hours a day, doors opening", "Twice a year"],
+            ["Office floor", "Ten hours a day, weekdays", "Every three to six months"],
+            ["Shop or restaurant", "All day, heavy foot traffic", "Every three to four months"],
+            ["Short-stay unit", "Guests changing weekly", "Twice a year, filters by the cleaner"],
+            ["Spare room", "A few hours a week", "Every twelve to eighteen months"],
+            ["Near a site or a main road", "Any of the above", "Shorten by half"],
+          ],
+        },
+      },
       ],
       ms: [
         {
@@ -2015,6 +2789,24 @@ const legacyPosts: BlogPost[] = [
             "Jika sesebuah syarikat menyebut jadual tetap kepada anda sebelum melihat mesin, mereka meneka. Ia mungkin tekaan yang baik. Ia tetap tekaan.",
           ],
         },
+      {
+        heading: "Selang, mengikut bagaimana bilik itu benar-benar digunakan",
+        paragraphs: [
+          "Jawapan jujurnya ialah julat, dan julat itu menyempit setelah anda menerangkan bilik dan bukan mesin. Ini selang yang kami gunakan, sebelum sebarang pelarasan untuk habuk, binatang peliharaan atau tapak pembinaan di sebelah.",
+        ],
+        table: {
+          head: ["Di mana unit itu", "Bagaimana ia digunakan", "Selang"],
+          rows: [
+            ["Bilik tidur", "Lapan jam semalam, kebanyakan malam", "Setahun sekali"],
+            ["Ruang tamu", "Dua belas jam sehari, pintu dibuka", "Dua kali setahun"],
+            ["Lantai pejabat", "Sepuluh jam sehari, hari bekerja", "Setiap tiga hingga enam bulan"],
+            ["Kedai atau restoran", "Sepanjang hari, lalu lintas padat", "Setiap tiga hingga empat bulan"],
+            ["Unit penginapan jangka pendek", "Tetamu bertukar setiap minggu", "Dua kali setahun, penapis oleh pembersih"],
+            ["Bilik simpanan", "Beberapa jam seminggu", "Setiap dua belas hingga lapan belas bulan"],
+            ["Berhampiran tapak atau jalan utama", "Mana-mana di atas", "Pendekkan separuh"],
+          ],
+        },
+      },
       ],
       zh: [
         {
@@ -2069,12 +2861,74 @@ const legacyPosts: BlogPost[] = [
             "如果一家公司还没看机器就给您一个固定排期，他们是在猜。那可能是个好猜测。但它仍然是猜。",
           ],
         },
+      {
+        heading: "按房间真正怎么用来定间隔",
+        paragraphs: [
+          "诚实的答案是「一个范围」，而这个范围在您描述房间、而不是描述机器之后会收窄。下面是我们实际照着的间隔，还没算上灰尘、宠物或隔壁工地要做的调整。",
+        ],
+        table: {
+          head: ["机器在哪里", "怎么用", "间隔"],
+          rows: [
+            ["卧室", "每晚八小时，多数晚上", "一年一次"],
+            ["客厅", "每天十二小时，门开开关关", "一年两次"],
+            ["办公室楼层", "工作日每天十小时", "每三到六个月"],
+            ["店铺或餐厅", "整天，人流密集", "每三到四个月"],
+            ["短租单位", "每周换客人", "一年两次，滤网由清洁员洗"],
+            ["客房", "每周几小时", "每十二到十八个月"],
+            ["靠工地或大马路", "以上任何一种", "间隔减半"],
+          ],
+        },
+      },
       ],
     },
     related: {
       services: ["servicing", "maintenance"],
       problems: ["weakAirflow", "badSmell"],
     },
+  faqs: {
+    en: [
+      {
+        question: "Is twice a year too much for a bedroom unit?",
+        answer: "If the room is closed, the filter is rinsed monthly and nobody smokes in it, twice a year is more than the unit needs. The coat is what matters: a wash is only worth it when the coil has a film, and on a well-kept bedroom that takes about a year.",
+      },
+      {
+        question: "Does servicing more often make the unit last longer?",
+        answer: "Up to a point, and then it stops. Cleaning a clean coil does not extend anything, and every time a casing is opened there is a small chance of a clip broken or a wire disturbed. The gain is in removing the film, not in the frequency itself.",
+      },
+      {
+        question: "What if I skip a year entirely?",
+        answer: "On a bedroom unit, you will notice weaker airflow and a mustier smell before anything fails. On an office unit running ten hours a day, a skipped year is how a drain blocks and a ceiling tile is lost — the failures there are more expensive than the service.",
+      },
+    ],
+    ms: [
+      {
+        question: "Adakah dua kali setahun terlalu kerap untuk unit bilik tidur?",
+        answer: "Jika bilik tertutup, penapis dibilas setiap bulan dan tiada siapa merokok di dalamnya, dua kali setahun lebih daripada keperluan unit itu. Lapisan itulah yang penting: cucian hanya berbaloi apabila gegelung ada filem, dan pada bilik tidur yang terjaga ia mengambil masa sekitar setahun.",
+      },
+      {
+        question: "Adakah servis lebih kerap memanjangkan hayat unit?",
+        answer: "Sehingga satu tahap, kemudian ia berhenti. Mencuci gegelung yang bersih tidak memanjangkan apa-apa, dan setiap kali selongsong dibuka ada peluang kecil klip patah atau wayar terganggu. Faedahnya pada membuang filem, bukan pada kekerapan itu sendiri.",
+      },
+      {
+        question: "Bagaimana jika saya langkau setahun terus?",
+        answer: "Pada unit bilik tidur, anda akan perasan aliran udara lebih lemah dan bau hapak sebelum apa-apa gagal. Pada unit pejabat yang berjalan sepuluh jam sehari, setahun yang dilangkau ialah cara saliran tersumbat dan jubin siling hilang — kegagalan di situ lebih mahal daripada servisnya.",
+      },
+    ],
+    zh: [
+      {
+        question: "卧室机一年两次，是不是太频繁？",
+        answer: "如果房间是关着的、滤网每月冲、没人在里面抽烟，那一年两次超过机器需要。关键是那层膜：只有盘管上结了膜，洗才值得；养得好的卧室机，大概一年才结一次。",
+      },
+      {
+        question: "洗得越勤，机器越耐用吗？",
+        answer: "到一个点就停了。洗一块干净的盘管，不会延长任何东西；而每次拆机壳，都有一点机会弄断卡扣、碰到线。收益来自「把膜去掉」，不来自「次数本身」。",
+      },
+      {
+        question: "整年不保养会怎样？",
+        answer: "卧室机，您会先感觉到风变弱、有霉味，然后才是坏。办公室一天十小时的机器，漏掉一年，就是排水堵、掉一块天花板的路径 —— 那种坏的代价，比保养贵。",
+      },
+    ],
+  },
   },
   {
     slug: "aircond-water-leaking-causes",
@@ -2157,6 +3011,23 @@ const legacyPosts: BlogPost[] = [
             "If the same hose has needed clearing three times in a year, the fall is wrong or the hose is undersized, and the fix is rerouting rather than another flush. That is a small job and it ends the cycle.",
           ],
         },
+      {
+        heading: "Where the water appears tells you what it is",
+        paragraphs: [
+          "The same fault looks different depending on where the water comes out, and the location is the fastest diagnostic you have — faster than anyone can arrive.",
+        ],
+        table: {
+          head: ["Where you see it", "Most likely cause", "What it needs"],
+          rows: [
+            ["Dripping from the vent, onto the floor in front", "Pan overflow, usually a blocked drain", "A flush from the outlet, not a poke from inside"],
+            ["Running down the wall behind the unit", "Drain disconnected, or the pan has cracked", "The casing opened and the joint remade"],
+            ["Water along the pipe lagging", "Condensation on an uninsulated or split section", "New lagging on the whole run"],
+            ["A wet patch on the ceiling", "Drain discharging into the ceiling void", "Reroute the drain, then repair the board"],
+            ["Ice on the indoor unit, then a puddle", "Airflow restriction, or a slow gas leak", "Filter, then coil, then pressure test"],
+            ["Water at the outdoor unit", "Normal condensate, or a drain that ends where it should not", "Reroute the outlet away from walls and walkways"],
+          ],
+        },
+      },
       ],
       ms: [
         {
@@ -2212,6 +3083,23 @@ const legacyPosts: BlogPost[] = [
             "Jika hos yang sama perlu dibersihkan tiga kali dalam setahun, kecondongannya salah atau hosnya terlalu kecil, dan penyelesaiannya ialah laluan semula dan bukan bilasan lagi. Itu kerja kecil dan ia menamatkan kitaran.",
           ],
         },
+      {
+        heading: "Di mana air muncul memberitahu anda apa masalahnya",
+        paragraphs: [
+          "Kerosakan yang sama kelihatan berbeza bergantung pada tempat air keluar, dan lokasi itu ialah diagnosis terpantas yang anda ada — lebih pantas daripada sesiapa boleh tiba.",
+        ],
+        table: {
+          head: ["Di mana anda lihatnya", "Punca paling mungkin", "Apa yang diperlukannya"],
+          rows: [
+            ["Menitis dari lubang angin, ke lantai di hadapan", "Dulang melimpah, biasanya saliran tersumbat", "Kumbahan dari alur keluar, bukan cucuk dari dalam"],
+            ["Mengalir di dinding di belakang unit", "Saliran tercabut, atau dulang retak", "Selongsong dibuka dan sambungan dibuat semula"],
+            ["Air di sepanjang penebat paip", "Kondensat pada bahagian tidak bertebat atau terbelah", "Penebat baharu pada seluruh laluan"],
+            ["Tompok basah pada siling", "Saliran dilepaskan ke ruang siling", "Ubah laluan saliran, kemudian baiki papan"],
+            ["Ais pada unit dalaman, kemudian lopak", "Aliran udara terhad, atau kebocoran gas perlahan", "Penapis, kemudian gegelung, kemudian ujian tekanan"],
+            ["Air pada unit luaran", "Kondensat normal, atau saliran yang berakhir di tempat salah", "Alihkan alur keluar dari dinding dan laluan"],
+          ],
+        },
+      },
       ],
       zh: [
         {
@@ -2267,12 +3155,73 @@ const legacyPosts: BlogPost[] = [
             "如果同一根软管一年要通三次，那是坡度不对或管径太小 —— 该做的是重新走管，而不是再冲一次。那是个小活，而且能把循环结束掉。",
           ],
         },
+      {
+        heading: "水从哪里出来，就说明了是什么问题",
+        paragraphs: [
+          "同一个故障，水从不同地方出来，看起来完全不一样；而「位置」是您手上最快的诊断 —— 比任何人赶到都快。",
+        ],
+        table: {
+          head: ["在哪里看到", "最可能的原因", "它需要什么"],
+          rows: [
+            ["从出风口滴到前面地板上", "接水盘溢出，通常是排水堵了", "从出口端疏通，不是从里面戳"],
+            ["顺着机器后面的墙流下来", "排水管脱落，或接水盘裂了", "拆机壳，把接头重做"],
+            ["水沿着管子的保温走", "没包保温、或保温破开的地方结露", "整段重包保温"],
+            ["天花上一块湿斑", "排水排进了天花夹层", "改排水走向，再修板"],
+            ["室内机结冰，然后一汪水", "风量不足，或慢性漏气", "先滤网，再盘管，再打压"],
+            ["室外机旁边有水", "正常冷凝水，或排水末端位置不对", "把出水口改离墙面和走道"],
+          ],
+        },
+      },
       ],
     },
     related: {
       services: ["repair", "servicing"],
       problems: ["waterLeaking", "freezing"],
     },
+  faqs: {
+    en: [
+      {
+        question: "Can a dripping unit be fixed without opening the casing?",
+        answer: "Sometimes, and only in the blocked-drain case: a wet vacuum at the outlet clears the biofilm and is genuinely the whole fix. What cannot be fixed from outside is a cracked pan, a disconnected hose or a drain with the wrong fall, and a crew that only pokes the outlet will be back.",
+      },
+      {
+        question: "Why does it drip only when the weather is very humid?",
+        answer: "Because the coil is producing more condensate than the drain can move, or because a joint that is only just sealed lets go under load. Both point to the same first step: flush the drain and check the pan before anything is replaced.",
+      },
+      {
+        question: "Is a ceiling stain always a drain problem?",
+        answer: "Almost always, unless there is a roof or a pipe above. A unit that discharges into the ceiling void stains slowly and is easy to mistake for a roof leak, so ask whether the drain outlet goes somewhere you can see.",
+      },
+    ],
+    ms: [
+      {
+        question: "Bolehkah unit yang menitis dibaiki tanpa membuka selongsong?",
+        answer: "Kadangkala, dan hanya dalam kes saliran tersumbat: vakum basah di alur keluar membersihkan biofilem dan benar-benar penyelesaian penuh. Yang tidak boleh dibaiki dari luar ialah dulang retak, hos tercabut atau saliran dengan cerun salah, dan krew yang hanya mencucuk alur keluar akan kembali.",
+      },
+      {
+        question: "Kenapa ia menitis hanya bila cuaca sangat lembap?",
+        answer: "Kerana gegelung menghasilkan lebih banyak kondensat daripada yang boleh dialirkan saliran, atau kerana sambungan yang baru cukup kedap gagal di bawah beban. Kedua-duanya menunjuk kepada langkah pertama yang sama: kumbah saliran dan periksa dulang sebelum apa-apa diganti.",
+      },
+      {
+        question: "Adakah kesan siling selalu masalah saliran?",
+        answer: "Hampir selalu, kecuali ada bumbung atau paip di atas. Unit yang melepaskan ke ruang siling mengotorkan perlahan dan mudah disalah anggap sebagai kebocoran bumbung, jadi tanya sama ada alur keluar saliran pergi ke tempat yang anda boleh lihat.",
+      },
+    ],
+    zh: [
+      {
+        question: "不拆机壳，滴水能修好吗？",
+        answer: "有时能，而且只限「排水堵了」这种：在出口用湿式吸尘器把生物膜抽掉，那确实就是完整的修法。外面修不了的，是接水盘裂了、软管脱落、或者坡度做反 —— 只在出口戳一戳的班组，一定还会回来。",
+      },
+      {
+        question: "为什么只在很潮湿的天气才滴？",
+        answer: "因为盘管产生的冷凝水超过了排水能带走量；或者一个「勉强算密封」的接头在负荷下失守。两者都指向同一个第一步：先疏通排水、检查接水盘，再谈换东西。",
+      },
+      {
+        question: "天花上的水痕一定都是排水问题吗？",
+        answer: "几乎总是，除非上面有屋顶或水管。把排水排进天花夹层的机器，是慢慢染上去的，很容易被当成屋顶漏水 —— 所以问一句：排水出口去了一个您看得见的地方吗？",
+      },
+    ],
+  },
   },
   {
     slug: "aircond-installation-cost-guide",
@@ -2357,6 +3306,23 @@ const legacyPosts: BlogPost[] = [
             "What we will do is tell you when the honest answer is that a cheaper configuration is fine for your situation — a short run, an existing electrical point, a straightforward drain. That is a real saving and it does not come back to bite you.",
           ],
         },
+      {
+        heading: "What pushes a quote up, and the question to ask each time",
+        paragraphs: [
+          "Two quotes for the same unit can differ by a lot without either being dishonest. These six lines are where the difference usually sits, and each has a question that makes it visible before you pay.",
+        ],
+        table: {
+          head: ["Line", "Why it appears", "Ask this"],
+          rows: [
+            ["Pipe run beyond the included length", "Copper, insulation and labour are charged per metre", "How many metres are included, and how long is my run?"],
+            ["High floor or no lift access", "Carrying a condenser up stairs is time and risk", "Is the floor charge in this figure?"],
+            ["Ledge or external work", "Fall protection and a second person", "Who provides the anchor, and is it in the price?"],
+            ["Concealed route or ceiling access", "Cutting and making good is a different trade", "Does this include patching, or only the hole?"],
+            ["Removing the old unit", "Gas recovery, dismantling, disposal", "Is removal and disposal both included?"],
+            ["Electrical work", "A new point or a longer circuit", "Is that your electrician or mine?"],
+          ],
+        },
+      },
       ],
       ms: [
         {
@@ -2414,6 +3380,23 @@ const legacyPosts: BlogPost[] = [
             "Apa yang kami akan lakukan ialah memberitahu anda apabila jawapan jujurnya ialah konfigurasi lebih murah memadai untuk keadaan anda — laluan pendek, titik elektrik sedia ada, saliran mudah. Itu penjimatan sebenar dan ia tidak kembali menggigit.",
           ],
         },
+      {
+        heading: "Apa yang menaikkan sebut harga, dan soalan untuk setiap satu",
+        paragraphs: [
+          "Dua sebut harga untuk unit yang sama boleh berbeza jauh tanpa mana-mana tidak jujur. Enam baris ini tempat perbezaannya biasanya berada, dan setiap satu ada soalan yang menjadikannya kelihatan sebelum anda membayar.",
+        ],
+        table: {
+          head: ["Baris", "Kenapa ia muncul", "Tanya ini"],
+          rows: [
+            ["Laluan paip melebihi panjang termasuk", "Tembaga, penebat dan buruh dicaj per meter", "Berapa meter termasuk, dan berapa panjang laluan saya?"],
+            ["Tingkat tinggi atau tiada akses lif", "Membawa kondenser naik tangga ialah masa dan risiko", "Adakah caj tingkat dalam angka ini?"],
+            ["Kerja birai atau luaran", "Perlindungan jatuh dan orang kedua", "Siapa menyediakan sauh, dan adakah ia dalam harga?"],
+            ["Laluan tersembunyi atau akses siling", "Memotong dan menampal ialah kerja tukang lain", "Adakah ini termasuk menampal, atau lubang sahaja?"],
+            ["Menanggalkan unit lama", "Pemulihan gas, penanggalan, pelupusan", "Adakah penanggalan dan pelupusan kedua-duanya termasuk?"],
+            ["Kerja elektrik", "Titik baharu atau litar lebih panjang", "Adakah itu juruelektrik anda atau saya?"],
+          ],
+        },
+      },
       ],
       zh: [
         {
@@ -2471,12 +3454,73 @@ const legacyPosts: BlogPost[] = [
             "我们会做的是：当老实的答案是「您这种情况，便宜配置就够了」时告诉您 —— 管路短、电气点已有、排水简单。那是真正的省钱，而且不会回头咬您。",
           ],
         },
+      {
+        heading: "什么在推高报价，以及每一项该问的那句话",
+        paragraphs: [
+          "同一台机器的两份报价可以差很远，而两边都不算不老实。差别通常就在这六行上，每一行都有一个问法，让它在您付钱之前现形。",
+        ],
+        table: {
+          head: ["项目", "它为什么出现", "这样问"],
+          rows: [
+            ["管路超出包含长度", "铜管、保温、工钱都按米算", "含几米？我家这段有多长？"],
+            ["高楼层或没电梯", "把外机扛上楼是时间和风险", "楼层费算在这个数里了吗？"],
+            ["机位或外墙作业", "防坠和第二个人", "锚点谁出？算在价里吗？"],
+            ["暗管或天花检修", "开孔和修补是另一个工种", "这个价含修补，还是只含开洞？"],
+            ["拆走旧机", "回收冷媒、拆卸、清运", "拆和清运都含吗？"],
+            ["电力工程", "新点位或更长的回路", "这是你们的电工，还是我要另找？"],
+          ],
+        },
+      },
       ],
     },
     related: {
       services: ["installation"],
       problems: ["notCooling", "waterLeaking"],
     },
+  faqs: {
+    en: [
+      {
+        question: "Why is the cheapest quote usually the one that grows?",
+        answer: "Because the cheapest quote is written against the smallest scope: the included pipe length is short, the bracket is the basic one, the drain is wiped rather than flushed, and the vacuum is skipped. The growth is not a scam; it is the missing work arriving later, at on-site prices.",
+      },
+      {
+        question: "Should I pay a deposit for an installation?",
+        answer: "For a job that needs a unit ordered, a deposit is normal and protects both sides. What matters is that it is paid to a company account, with a written note of what happens if you cancel or the date moves — not to a personal account with no paper.",
+      },
+      {
+        question: "Does a higher price guarantee a better installation?",
+        answer: "No, and this is where the guide matters more than the number. What guarantees a better installation is a scope that names the vacuum, the pipe length, the bracket and the drain flush — and a crew that will let you watch the vacuum stage without hurrying you away.",
+      },
+    ],
+    ms: [
+      {
+        question: "Kenapa sebut harga termurah biasanya yang membesar?",
+        answer: "Kerana sebut harga termurah ditulis terhadap skop terkecil: panjang paip termasuk pendek, braket ialah yang asas, saliran dilap dan bukan dikumbah, dan vakum dilangkau. Pertumbuhan itu bukan penipuan; ia kerja yang tertinggal tiba kemudian, pada harga di tapak.",
+      },
+      {
+        question: "Patutkah saya membayar deposit untuk pemasangan?",
+        answer: "Untuk kerja yang memerlukan unit ditempah, deposit itu normal dan melindungi kedua-dua pihak. Yang penting ialah ia dibayar ke akaun syarikat, dengan catatan bertulis tentang apa berlaku jika anda membatalkan atau tarikh berubah — bukan ke akaun peribadi tanpa kertas.",
+      },
+      {
+        question: "Adakah harga lebih tinggi menjamin pemasangan lebih baik?",
+        answer: "Tidak, dan di sinilah panduan ini lebih penting daripada angkanya. Yang menjamin pemasangan lebih baik ialah skop yang menyebut vakum, panjang paip, braket dan kumbahan saliran — dan krew yang membiarkan anda melihat peringkat vakum tanpa menyuruh anda beredar.",
+      },
+    ],
+    zh: [
+      {
+        question: "为什么最便宜的报价，往往就是会长大的那份？",
+        answer: "因为最便宜的报价是照着最小的范围写的：含的管短、支架是最基本的、排水只擦不疏通、真空跳过。多出来的钱不是骗，是「漏掉的活」迟到，而且按现场价收。",
+      },
+      {
+        question: "安装该付定金吗？",
+        answer: "要订机的活，定金很正常，也保护双方。要紧的是：付到公司账户、写明取消或改期怎么办 —— 不是付到私人账户、连张纸都没有。",
+      },
+      {
+        question: "贵的一定装得更好吗？",
+        answer: "不一定，而这正是这份指南比数字更重要的地方。能保证装得更好的，是那份写明真空、管长、支架、疏通排水的范围 —— 以及一组愿意让您看着抽真空、不催您走开的师傅。",
+      },
+    ],
+  },
   },
   {
     slug: "aircond-lifespan-malaysia",
@@ -2562,6 +3606,23 @@ const legacyPosts: BlogPost[] = [
             "And one that is specific to this climate: keep the outdoor unit out of standing water and out of the sun where you can. A condenser in shade rejects heat more easily, and a compressor that is not fighting a 40-degree ambient lasts longer.",
           ],
         },
+      {
+        heading: "The signs of an ending, sorted by what they cost to ignore",
+        paragraphs: [
+          "Not every symptom is a death notice, but they are not equal either. Sorted by what happens if you do nothing, the list becomes a decisions table rather than a worry list.",
+        ],
+        table: {
+          head: ["Sign", "What it means", "If you ignore it"],
+          rows: [
+            ["Rust through the casing or the drain pan", "The chassis is finished, whatever the compressor does", "Water in the wall, then a ceiling repair"],
+            ["Compressor drawing high current", "It is failing, and it takes the breaker with it", "A trip that becomes a fire risk"],
+            ["A third repair in two years", "The unit is now a monthly cost", "You pay for the fourth and the fifth"],
+            ["Gas that disappears twice a season", "An unrepaired leak, not a topping-up habit", "Compressor damage from low charge"],
+            ["Cooling fine, noise new", "Wear in a bearing or a loose mount", "A seized fan, and a bigger bill"],
+            ["Yellowed, brittle casing", "Sun and age, cosmetic only", "Nothing — but it tells you the rest is old too"],
+          ],
+        },
+      },
       ],
       ms: [
         {
@@ -2620,6 +3681,23 @@ const legacyPosts: BlogPost[] = [
             "Dan satu yang khusus untuk iklim ini: jauhkan unit luaran daripada air bertakung dan daripada matahari jika boleh. Kondenser di tempat teduh lebih mudah membuang haba, dan kompressor yang tidak bergelut dengan persekitaran 40 darjah bertahan lebih lama.",
           ],
         },
+      {
+        heading: "Tanda-tanda penghujung, disusun mengikut kos mengabaikannya",
+        paragraphs: [
+          "Bukan setiap simptom ialah notis kematian, tetapi ia juga tidak sama berat. Disusun mengikut apa yang berlaku jika anda tidak berbuat apa-apa, senarai ini menjadi jadual keputusan dan bukan senarai kebimbangan.",
+        ],
+        table: {
+          head: ["Tanda", "Apa maksudnya", "Jika diabaikan"],
+          rows: [
+            ["Karat menembusi selongsong atau dulang saliran", "Casis sudah tamat, apa pun kompressor buat", "Air dalam dinding, kemudian pembaikan siling"],
+            ["Kompressor menarik arus tinggi", "Ia sedang gagal, dan ia membawa pemutus bersama", "Trip yang menjadi risiko kebakaran"],
+            ["Pembaikan ketiga dalam dua tahun", "Unit kini kos bulanan", "Anda membayar yang keempat dan kelima"],
+            ["Gas hilang dua kali semusim", "Kebocoran yang tidak dibaiki, bukan tabiat tambah gas", "Kerosakan kompressor akibat cas rendah"],
+            ["Sejuk baik, bunyi baharu", "Haus pada galas atau tapak longgar", "Kipas tersekat, dan bil lebih besar"],
+            ["Selongsong menguning dan rapuh", "Matahari dan usia, kosmetik sahaja", "Tiada — tetapi ia memberitahu bahawa yang lain juga tua"],
+          ],
+        },
+      },
       ],
       zh: [
         {
@@ -2678,12 +3756,73 @@ const legacyPosts: BlogPost[] = [
             "还有一条是这个气候特有的：能让室外机不泡在积水里、不暴晒就尽量做到。阴处的冷凝器更容易排热，而一台不用跟 40 度环境搏斗的压缩机，活得更久。",
           ],
         },
+      {
+        heading: "「快到头了」的信号，按「不理它要付什么」排序",
+        paragraphs: [
+          "不是每个症状都是判决书，但它们也不等重。按「放着不管会怎样」来排，这张单就从「担心清单」变成「决策表」。",
+        ],
+        table: {
+          head: ["信号", "它意味着", "放着不管"],
+          rows: [
+            ["机壳或接水盘锈穿", "底盘已经完了，压缩机再好也没用", "水进墙，然后修天花"],
+            ["压缩机电流偏高", "它正在坏，而且会把电闸一起带走", "跳闸变成火灾风险"],
+            ["两年内第三次维修", "这台机器已经是每月支出", "您会付第四次和第五次"],
+            ["一季漏两次气", "是没修的漏，不是「习惯性加气」", "低压运转把压缩机弄坏"],
+            ["制冷还好，多了个声音", "轴承磨损或脚垫松了", "风机卡死，账单更大"],
+            ["机壳发黄变脆", "日晒和年纪，只是外观", "没什么 —— 但它说明其他部分也老了"],
+          ],
+        },
+      },
       ],
     },
     related: {
       services: ["servicing", "repair"],
       problems: ["notCooling", "compressor"],
     },
+  faqs: {
+    en: [
+      {
+        question: "How long does a split unit actually last in Malaysia?",
+        answer: "There is no honest single number, and any page that prints one is guessing. What decides it is the drain staying clear, the coil being washed, the outdoor unit having airflow, and whether the unit is ever run with a blocked filter. A well-kept unit outlives a newer neglected one.",
+      },
+      {
+        question: "Should I replace before it fails?",
+        answer: "Only when a sign on the list above is already present — rust through the chassis, a compressor drawing high current, or a third repair in two years. Replacing a healthy eight-year-old unit because a calendar says so is spending money to feel organised.",
+      },
+      {
+        question: "Does a wash extend life, or just comfort?",
+        answer: "Both, and the life part is the less obvious one. A blocked coil raises the compressor current and its running temperature, which is exactly what shortens a compressor life. The comfort is what you notice; the years are what you do not.",
+      },
+    ],
+    ms: [
+      {
+        question: "Berapa lama unit split sebenarnya bertahan di Malaysia?",
+        answer: "Tiada satu angka yang jujur, dan mana-mana halaman yang mencetak satu angka sedang meneka. Yang menentukannya ialah saliran kekal jelas, gegelung dicuci, unit luaran mendapat aliran udara, dan sama ada unit pernah dijalankan dengan penapis tersumbat. Unit terjaga mengatasi unit lebih baharu yang diabaikan.",
+      },
+      {
+        question: "Patutkah saya mengganti sebelum ia gagal?",
+        answer: "Hanya apabila tanda dalam senarai di atas sudah ada — karat menembusi casis, kompressor menarik arus tinggi, atau pembaikan ketiga dalam dua tahun. Mengganti unit lapan tahun yang sihat kerana kalendar berkata begitu ialah membelanjakan wang untuk rasa teratur.",
+      },
+      {
+        question: "Adakah cucian memanjangkan hayat, atau hanya keselesaan?",
+        answer: "Kedua-duanya, dan bahagian hayat itu yang kurang jelas. Gegelung tersumbat menaikkan arus kompressor dan suhu operasinya, iaitu tepat apa yang memendekkan hayat kompressor. Keselesaan ialah apa yang anda perasan; tahun-tahunnya ialah apa yang anda tidak perasan.",
+      },
+    ],
+    zh: [
+      {
+        question: "马来西亚的分体机到底能用多久？",
+        answer: "没有一个诚实的单一数字，任何印出一个数字的页面都在猜。决定它的是：排水是否一直通畅、盘管是否在洗、室外机有没有风、以及有没有人带着堵住的滤网在开机。养得好的旧机，会赢过被放着的新机。",
+      },
+      {
+        question: "该不该在它坏之前就换？",
+        answer: "只有上面那张表里的信号已经出现时才该 —— 机壳锈穿、压缩机电流偏高、两年内第三次维修。因为「日历说该换了」而换掉一台健康的八年机，是花钱买一种「有条理」的感觉。",
+      },
+      {
+        question: "洗机是延长寿命，还是只是舒服？",
+        answer: "两者都是，而「寿命」这半边不太明显。盘管堵住会推高压缩机电流和运转温度 —— 那正是缩短压缩机寿命的东西。舒服是您感觉得到的，那些年数是您感觉不到的。",
+      },
+    ],
+  },
   },
   {
     slug: "aircond-brands-malaysia-what-matters",
@@ -2769,6 +3908,22 @@ const legacyPosts: BlogPost[] = [
             "A good installer will tell you when a cheaper unit is the right call for your room. A bad one will tell you whatever closes the sale.",
           ],
         },
+      {
+        heading: "Five questions that change what the brand costs you",
+        paragraphs: [
+          "Two brands at the same price can cost very different amounts over eight years. These are the questions that reveal the difference, and all five can be asked in a showroom without any technical knowledge.",
+        ],
+        table: {
+          head: ["Question", "The answer that costs you less", "The answer that costs more later"],
+          rows: [
+            ["Does this workshop stock the board for this model?", "Yes, or it can name the lead time", "We order it when needed"],
+            ["How many technicians are trained on this brand?", "More than one crew", "One person, who may be on leave"],
+            ["Which refrigerant, and is it available here?", "R32 or R410A, stocked locally", "A gas that has to be ordered in"],
+            ["Who registers the warranty, and when?", "They do, on the day, with a copy", "You post it in, and find out later you did not"],
+            ["Which parts fail most on this model?", "A named part, and its price", "They all fail sometimes"],
+          ],
+        },
+      },
       ],
       ms: [
         {
@@ -2827,6 +3982,22 @@ const legacyPosts: BlogPost[] = [
             "Pemasang yang baik akan memberitahu anda apabila unit lebih murah ialah pilihan yang betul untuk bilik anda. Yang buruk akan memberitahu anda apa sahaja yang menutup jualan.",
           ],
         },
+      {
+        heading: "Lima soalan yang mengubah kos jenama untuk anda",
+        paragraphs: [
+          "Dua jenama pada harga sama boleh berharga sangat berbeza sepanjang lapan tahun. Ini soalan yang mendedahkan perbezaannya, dan kelima-limanya boleh ditanya di bilik pameran tanpa pengetahuan teknikal.",
+        ],
+        table: {
+          head: ["Soalan", "Jawapan yang lebih murah untuk anda", "Jawapan yang lebih mahal kemudian"],
+          rows: [
+            ["Adakah bengkel ini menyimpan papan untuk model ini?", "Ya, atau ia boleh menyebut masa pesanan", "Kami pesan apabila perlu"],
+            ["Berapa juruteknik dilatih untuk jenama ini?", "Lebih daripada satu krew", "Seorang, yang mungkin bercuti"],
+            ["Refrigeran mana, dan adakah ia tersedia di sini?", "R32 atau R410A, disimpan secara tempatan", "Gas yang perlu dipesan masuk"],
+            ["Siapa mendaftar waranti, dan bila?", "Mereka, pada hari itu, dengan salinan", "Anda pos sendiri, dan tahu kemudian ia tidak dibuat"],
+            ["Bahagian mana paling kerap gagal pada model ini?", "Bahagian yang dinamakan, dan harganya", "Semuanya gagal kadang-kadang"],
+          ],
+        },
+      },
       ],
       zh: [
         {
@@ -2885,12 +4056,72 @@ const legacyPosts: BlogPost[] = [
             "好的安装师傅会在「您这个房间其实用便宜机就对了」的时候告诉您。坏的会讲任何能成交的话。",
           ],
         },
+      {
+        heading: "五个问题，改变这个品牌最终让您花多少钱",
+        paragraphs: [
+          "同样价钱的两个品牌，八年下来花费可以差很远。这五个问题能把差别问出来，而且全部不需要技术知识，在展厅里就能问。",
+        ],
+        table: {
+          head: ["问题", "让您花更少的回答", "以后让您花更多的回答"],
+          rows: [
+            ["你们备这个型号的电板吗？", "备，或者能说出订货周期", "要用的时候再订"],
+            ["有几个技师受过这个品牌的培训？", "不止一组人", "就一个，而他在休假"],
+            ["用哪种冷媒？本地有货吗？", "R32 或 R410A，本地有库存", "要另外订进来的那种气"],
+            ["保修谁去登记？什么时候？", "他们当天登记，给您一份", "您自己寄，后来才发现没寄成"],
+            ["这个型号最常坏哪个部件？", "说得出具体部件和价钱", "什么都有可能坏"],
+          ],
+        },
+      },
       ],
     },
     related: {
       services: ["installation", "servicing"],
       problems: ["notCooling"],
     },
+  faqs: {
+    en: [
+      {
+        question: "Do the big three brands really differ that much?",
+        answer: "Less than the marketing suggests, and more than the price list suggests. What differs most is the dealer and the parts shelf behind it — which is why two identical units can have very different eight-year costs depending on who sold them.",
+      },
+      {
+        question: "Is a brand with fewer dealers a risk?",
+        answer: "Not a risk in quality, but a risk in time: a board that takes two weeks to arrive means two weeks without cooling. On a single unit in a bedroom that is an inconvenience; across forty units in an office it is a business decision.",
+      },
+      {
+        question: "Should the warranty length decide the purchase?",
+        answer: "It should be one of four things you compare, not the first. Length means little if the claim needs a board that is not stocked, and much if the brand replaces parts without argument. Ask what actually happens when a claim is made.",
+      },
+    ],
+    ms: [
+      {
+        question: "Adakah tiga jenama besar benar-benar berbeza sebanyak itu?",
+        answer: "Kurang daripada yang pemasaran cadangkan, dan lebih daripada yang senarai harga cadangkan. Yang paling berbeza ialah peniaga dan rak alat ganti di belakangnya — sebab itulah dua unit yang serupa boleh ada kos lapan tahun yang sangat berbeza bergantung pada siapa yang menjualnya.",
+      },
+      {
+        question: "Adakah jenama dengan peniaga lebih sedikit satu risiko?",
+        answer: "Bukan risiko pada kualiti, tetapi risiko pada masa: papan yang mengambil dua minggu untuk tiba bermakna dua minggu tanpa penyejukan. Pada satu unit di bilik tidur itu menyusahkan; pada empat puluh unit di pejabat ia keputusan perniagaan.",
+      },
+      {
+        question: "Patutkah tempoh waranti menentukan pembelian?",
+        answer: "Ia patut menjadi satu daripada empat perkara yang anda bandingkan, bukan yang pertama. Tempoh tidak bermakna jika tuntutan memerlukan papan yang tidak disimpan, dan sangat bermakna jika jenama mengganti alat tanpa berhujah. Tanya apa yang benar-benar berlaku apabila tuntutan dibuat.",
+      },
+    ],
+    zh: [
+      {
+        question: "三大品牌真的有差那么多吗？",
+        answer: "比宣传说的少，比价目表说的多。差别最大的其实是经销商和它背后的零件货架 —— 这也是为什么两台一模一样的机器，八年花费可以因为「谁卖的」而差很远。",
+      },
+      {
+        question: "经销商少的品牌是不是风险？",
+        answer: "不是质量风险，是时间风险：一块电板要等两周，就是两周没冷气。卧室里一台，那是麻烦；办公室里四十台，那就是经营决策。",
+      },
+      {
+        question: "该让保修期长短决定买哪台吗？",
+        answer: "它该是比较的四件事之一，不是第一件。索赔时要等一块没备货的电板，期限长短意义不大；品牌换件不啰嗦，期限就很有意义。问清楚「真的索赔起来会发生什么」。",
+      },
+    ],
+  },
   },
   {
     slug: "aircond-dismantle-and-relocate",
@@ -2968,6 +4199,23 @@ const legacyPosts: BlogPost[] = [
             "A company that answers all six in a written quote is quoting a relocation. One that answers with a single price per unit is quoting a lift-and-drop, and you will find out which one it was when the unit is cold for three weeks and then is not.",
           ],
         },
+      {
+        heading: "The day, in the order it has to happen",
+        paragraphs: [
+          "A relocation is not a removal followed by an installation; it is one job with a sequence, and the gas is the thing that makes the sequence non-negotiable. Six stages, and the third one is where cheap jobs go wrong.",
+        ],
+        table: {
+          head: ["Stage", "What is done", "What skipping it costs"],
+          rows: [
+            ["Gas recovery", "Refrigerant pumped back or recovered into a cylinder", "A full charge at the new place, and a vented system"],
+            ["Isolation and capping", "Power off, pipe ends sealed immediately", "Moisture in the line set, which becomes acid"],
+            ["Pipe removal", "Bent, not kinked, and coiled to a radius", "A kinked line is a restriction nobody can see"],
+            ["Transport", "Upright, strapped, oil left settled", "Compressor oil in the wrong place, then a seized unit"],
+            ["Reinstall", "New flare joints, bracket checked, drain re-run", "Reused flares leak, usually within weeks"],
+            ["Vacuum and test", "Evacuated, charged to length, run and watched", "An unexplained shortfall in cooling that nobody owns"],
+          ],
+        },
+      },
       ],
       ms: [
         {
@@ -3018,6 +4266,23 @@ const legacyPosts: BlogPost[] = [
             "Syarikat yang menjawab keenam-enamnya dalam sebut harga bertulis sedang menyebut harga pemindahan. Yang menjawab dengan satu harga setiap unit sedang menyebut harga angkat-dan-letak, dan anda akan tahu yang mana apabila unit sejuk tiga minggu dan kemudian tidak.",
           ],
         },
+      {
+        heading: "Hari itu, mengikut urutan yang mesti berlaku",
+        paragraphs: [
+          "Pemindahan bukan penanggalan diikuti pemasangan; ia satu kerja dengan urutan, dan gas ialah perkara yang menjadikan urutan itu tidak boleh dirunding. Enam peringkat, dan yang ketiga ialah tempat kerja murah silap.",
+        ],
+        table: {
+          head: ["Peringkat", "Apa yang dibuat", "Kos melangkaunya"],
+          rows: [
+            ["Pemulihan gas", "Refrigeran dipam balik atau dipulihkan ke silinder", "Cas penuh di tempat baharu, dan sistem yang dilepaskan"],
+            ["Pengasingan dan penutupan", "Kuasa dimatikan, hujung paip ditutup serta-merta", "Kelembapan dalam set paip, yang menjadi asid"],
+            ["Penanggalan paip", "Dibengkokkan, bukan dipatah, dan digulung pada jejari", "Paip terpatah ialah sekatan yang tiada siapa nampak"],
+            ["Pengangkutan", "Menegak, diikat, minyak dibiarkan mendap", "Minyak kompressor di tempat salah, kemudian unit tersekat"],
+            ["Pemasangan semula", "Sambungan flare baharu, braket diperiksa, saliran dijalankan semula", "Flare guna semula bocor, biasanya dalam beberapa minggu"],
+            ["Vakum dan ujian", "Divakum, dicas mengikut panjang, dijalankan dan diperhati", "Kekurangan penyejukan yang tiada siapa bertanggungjawab"],
+          ],
+        },
+      },
       ],
       zh: [
         {
@@ -3068,12 +4333,73 @@ const legacyPosts: BlogPost[] = [
             "六个都答得出来、且写在报价里的公司，是在给移机定价。只答「一台多少钱」的，是在给「抬起来放下」定价 —— 而您会在机器凉了三周、然后不凉的那天，弄清是哪一种。",
           ],
         },
+      {
+        heading: "那一天，必须按这个顺序来",
+        paragraphs: [
+          "移机不是「先拆，再装」，而是一件有顺序的活，而冷媒正是让这个顺序不能随便改的东西。六个阶段，第三阶段就是便宜工程翻车的地方。",
+        ],
+        table: {
+          head: ["阶段", "做什么", "跳过它的代价"],
+          rows: [
+            ["回收冷媒", "把冷媒泵回或回收进钢瓶", "到新地方要整机充注，而且系统被放空了"],
+            ["断电与封口", "断电，管口马上封住", "管里进水汽，最后变成酸"],
+            ["拆管", "弯，不能折，按半径盘好", "折了的管是一处没人看得见的节流"],
+            ["运输", "直立、绑好，让机油沉回去", "压缩机油跑到不该去的地方，然后卡死"],
+            ["重装", "新做喇叭口、检查支架、重走排水", "沿用旧喇叭口会漏，通常几周内"],
+            ["抽真空与试机", "抽空、按长度充注、开机盯着看", "冷量不足，谁都不认"],
+          ],
+        },
+      },
       ],
     },
     related: {
       services: ["installation", "repair"],
       problems: ["notCooling", "waterLeaking"],
     },
+  faqs: {
+    en: [
+      {
+        question: "Can the same gas be reused after a move?",
+        answer: "Yes, and that is the point of recovering it: the refrigerant goes back into the same system at the new place, topped up for the new pipe length. A crew that cuts the pipes and says it will be recharged later has already lost the gas you paid for.",
+      },
+      {
+        question: "Does a relocation ever cost more than a new installation?",
+        answer: "It can, when the new pipe run is longer, the old bracket does not suit the new wall, or the unit is being moved twice in a year. The honest comparison is the relocation quote against a new unit at the new place — and the age of the unit settles most of those.",
+      },
+      {
+        question: "How long can a dismantled unit sit before it is reinstalled?",
+        answer: "Weeks, if the ends are sealed and it is stored upright and dry. Months, in a humid store room with open pipe ends, is how a working unit becomes a compressor replacement.",
+      },
+    ],
+    ms: [
+      {
+        question: "Bolehkah gas yang sama digunakan semula selepas berpindah?",
+        answer: "Boleh, dan itulah tujuan pemulihannya: refrigeran kembali ke sistem yang sama di tempat baharu, ditambah mengikut panjang paip baharu. Krew yang memotong paip dan berkata ia akan dicas kemudian sudah kehilangan gas yang anda bayar.",
+      },
+      {
+        question: "Adakah pemindahan pernah lebih mahal daripada pemasangan baharu?",
+        answer: "Boleh, apabila laluan paip baharu lebih panjang, braket lama tidak sesuai dengan dinding baharu, atau unit dipindahkan dua kali dalam setahun. Perbandingan jujur ialah sebut harga pemindahan berbanding unit baharu di tempat baharu — dan usia unit menyelesaikan kebanyakannya.",
+      },
+      {
+        question: "Berapa lama unit yang ditanggalkan boleh disimpan sebelum dipasang semula?",
+        answer: "Beberapa minggu, jika hujungnya ditutup dan disimpan menegak serta kering. Berbulan-bulan, di stor lembap dengan hujung paip terbuka, ialah cara unit yang berfungsi menjadi penggantian kompressor.",
+      },
+    ],
+    zh: [
+      {
+        question: "移机之后，冷媒还能再用吗？",
+        answer: "能，这正是回收的意义：冷媒回到新址的同一套系统里，按新的管长补足。上来就剪管、说「到时候再加」的班组，已经把您付过钱的冷媒放掉了。",
+      },
+      {
+        question: "移机会不会比新装还贵？",
+        answer: "会 —— 新管更长、旧支架不适合新墙、或者一年内要搬两次的时候。诚实的比较是「移机报价」对「新址装一台新机」，而多数情况下，机龄会把这个问题定了。",
+      },
+      {
+        question: "拆下来的机器能放多久再装？",
+        answer: "几周没问题，前提是管口封好、直立、干燥存放。在潮湿的储藏室里、管口敞着放几个月，就是把一台还能用的机器变成一次压缩机更换。",
+      },
+    ],
+  },
   },
   {
     slug: "aircond-electricity-cost-malaysia",
@@ -3159,6 +4485,21 @@ const legacyPosts: BlogPost[] = [
             "If you want the number rather than the direction: input watts × hours × tariff, from the rating plate. It will be within about ten percent, which is close enough to decide what to do.",
           ],
         },
+      {
+        heading: "Four lines on your bill, and what to do with them",
+        paragraphs: [
+          "You do not need to learn the tariff structure to control a bill. Four lines carry almost all the information, and three of them are on the page you already have.",
+        ],
+        table: {
+          head: ["Line", "What it tells you", "What to do with it"],
+          rows: [
+            ["Total kWh for the month", "Whether anything changed at all", "Compare with the same month last year, not last month"],
+            ["Total amount divided by kWh", "Your blended rate, the only rate worth using", "Put that figure into any estimate you make"],
+            ["The change against last month", "Whether a change you made had an effect", "Wait two full months before judging"],
+            ["The block your usage sits in", "How much each extra kWh costs you now", "This is why the last hour of the night is the expensive one"],
+          ],
+        },
+      },
       ],
       ms: [
         {
@@ -3217,6 +4558,21 @@ const legacyPosts: BlogPost[] = [
             "Jika anda mahukan angkanya dan bukan arah: watt masukan × jam × tarif, daripada plat penarafan. Ia akan berada dalam kira-kira sepuluh peratus, cukup dekat untuk memutuskan apa yang perlu dilakukan.",
           ],
         },
+      {
+        heading: "Empat baris pada bil anda, dan apa yang perlu dibuat dengannya",
+        paragraphs: [
+          "Anda tidak perlu mempelajari struktur tarif untuk mengawal bil. Empat baris membawa hampir semua maklumat, dan tiga daripadanya ada pada halaman yang anda sudah pegang.",
+        ],
+        table: {
+          head: ["Baris", "Apa yang ia beritahu", "Apa yang perlu dibuat"],
+          rows: [
+            ["Jumlah kWj bulan itu", "Sama ada apa-apa berubah langsung", "Bandingkan dengan bulan sama tahun lepas, bukan bulan lepas"],
+            ["Jumlah amaun dibahagi kWj", "Kadar campuran anda, satu-satunya kadar yang wajar digunakan", "Masukkan angka itu ke dalam mana-mana anggaran anda"],
+            ["Perubahan berbanding bulan lepas", "Sama ada perubahan anda berkesan", "Tunggu dua bulan penuh sebelum menilai"],
+            ["Blok penggunaan anda berada", "Berapa kos setiap kWj tambahan sekarang", "Inilah sebabnya jam terakhir pada malam itu yang paling mahal"],
+          ],
+        },
+      },
       ],
       zh: [
         {
@@ -3275,12 +4631,71 @@ const legacyPosts: BlogPost[] = [
             "如果您要一个数而不是一个方向：铭牌上的输入瓦特 × 小时 × 电价。误差大约一成以内 —— 足够用来决定该做什么了。",
           ],
         },
+      {
+        heading: "账单上的四行，各自拿来做什么",
+        paragraphs: [
+          "控制账单，不需要先学会电价结构。四行就装了几乎全部信息，其中三行就在您手上这张单里。",
+        ],
+        table: {
+          head: ["那一行", "它告诉您什么", "拿它做什么"],
+          rows: [
+            ["当月总千瓦时", "到底有没有变化", "跟去年同月比，不是跟上个月比"],
+            ["总金额 ÷ 千瓦时", "您的混合电价 —— 唯一值得用的那个价", "把这个数放进您做的任何估算里"],
+            ["跟上月的变化", "您做的改变有没有见效", "等满两个月再判断"],
+            ["您落在哪一档用量", "现在每多用一度电要多少钱", "这就是「夜里最后一小时最贵」的原因"],
+          ],
+        },
+      },
       ],
     },
     related: {
       services: ["servicing", "maintenance"],
       problems: ["notCooling", "weakAirflow"],
     },
+  faqs: {
+    en: [
+      {
+        question: "Why compare with the same month last year?",
+        answer: "Because weather, school holidays and occupancy move a bill more than most changes you can make. Twelve months is the only comparison that holds the season still, and even then a new fridge or a new baby will show up in it.",
+      },
+      {
+        question: "Is my bill calculated at one rate for everything?",
+        answer: "For most domestic accounts it is a stepped structure, so the rate on the last block is higher than the first. That is why an extra hour of air-cond at night costs more than the same hour in a low-usage month, and why a blended rate is the honest figure to estimate with.",
+      },
+      {
+        question: "Does the tariff change often enough to matter?",
+        answer: "It changes when the regulator announces it, which is not often, but your blended rate changes every month with your usage. Read it off the bill each time rather than using last year number.",
+      },
+    ],
+    ms: [
+      {
+        question: "Kenapa bandingkan dengan bulan sama tahun lepas?",
+        answer: "Kerana cuaca, cuti sekolah dan penghunian menggerakkan bil lebih daripada kebanyakan perubahan yang anda boleh buat. Dua belas bulan ialah satu-satunya perbandingan yang menahan musim, dan walaupun begitu peti sejuk baharu atau bayi baharu akan muncul di dalamnya.",
+      },
+      {
+        question: "Adakah bil saya dikira pada satu kadar untuk semuanya?",
+        answer: "Bagi kebanyakan akaun domestik ia struktur berperingkat, jadi kadar pada blok terakhir lebih tinggi daripada yang pertama. Itulah sebabnya sejam tambahan aircond pada malam berharga lebih daripada jam sama pada bulan penggunaan rendah, dan sebabnya kadar campuran ialah angka jujur untuk membuat anggaran.",
+      },
+      {
+        question: "Adakah tarif berubah cukup kerap untuk penting?",
+        answer: "Ia berubah apabila pengawal selia mengumumkannya, yang tidak kerap, tetapi kadar campuran anda berubah setiap bulan dengan penggunaan anda. Bacalah daripada bil setiap kali dan bukan daripada angka tahun lepas.",
+      },
+    ],
+    zh: [
+      {
+        question: "为什么要跟去年同月比？",
+        answer: "因为天气、学校假期和入住情况对账单的影响，比您能做的大多数改变都大。十二个月是唯一能把季节「按住」的比较方式；即便这样，新买的冰箱或新生的宝宝也会出现在里面。",
+      },
+      {
+        question: "我的电费是不是全部按同一个价算？",
+        answer: "多数家用账户是阶梯结构，最后一档的单价高于第一档。这就是为什么夜里多开一小时，比在低用量月份开同一小时贵；也是为什么做估算该用混合电价。",
+      },
+      {
+        question: "电价会不会常变到值得关注？",
+        answer: "监管宣布时才会变，不算频繁；但您的混合电价每个月都随用量在变。每次都从账单上读，不要用去年的数字。",
+      },
+    ],
+  },
   },
   {
     slug: "commercial-aircond-amc-malaysia",
@@ -3371,6 +4786,23 @@ const legacyPosts: BlogPost[] = [
             "Access is the clause everyone forgets and every contractor loses money on. State who provides keys, lift bookings, permits, escorts and out-of-hours access, and what happens to the visit if access fails. A service that cannot happen because nobody was there to open the door is a visit you will still be billed for, unless the contract says otherwise.",
           ],
         },
+      {
+        heading: "The register, field by field",
+        paragraphs: [
+          "Every commercial contract we have seen fail, failed on a register that was really just a count. A count tells you forty units exist. A register tells you which one is due, which one has already had two repairs this year, and which one is being kept alive out of habit.",
+        ],
+        table: {
+          head: ["Field", "Why it earns its place", "Without it"],
+          rows: [
+            ["Unit ID and location", "A fault is reported by room, not by a nameplate nobody can see", "The crew walks the floor looking for the unit"],
+            ["Model and capacity", "Parts are ordered before the visit", "One visit to diagnose, another to fit"],
+            ["Install date", "Age drives the replace-or-repair call", "Old units are repaired until the budget surprises someone"],
+            ["Refrigerant type", "Correct gas, correct pressure, no mixing", "A top-up with whatever is in the van"],
+            ["Last wash and next due", "The schedule runs itself", "Servicing happens when somebody complains"],
+            ["Repair history", "Three repairs in a year is a replacement case", "The same unit is patched a fourth time"],
+          ],
+        },
+      },
       ],
       ms: [
         {
@@ -3434,6 +4866,23 @@ const legacyPosts: BlogPost[] = [
             "Akses ialah klausa yang semua orang lupa dan setiap kontraktor kerugian. Nyatakan siapa menyediakan kunci, tempahan lif, permit, iringan dan akses luar waktu, dan apa yang berlaku pada lawatan jika akses gagal. Servis yang tidak dapat berlaku kerana tiada siapa hadir membuka pintu ialah lawatan yang anda tetap akan dibilkan, melainkan kontrak menyatakan sebaliknya.",
           ],
         },
+      {
+        heading: "Daftar unit, medan demi medan",
+        paragraphs: [
+          "Setiap kontrak komersial yang kami lihat gagal, gagal pada daftar yang sebenarnya hanya kiraan. Kiraan memberitahu anda empat puluh unit wujud. Daftar memberitahu anda yang mana satu hampir tiba masanya, yang mana sudah dua pembaikan tahun ini, dan yang mana dikekalkan kerana kebiasaan.",
+        ],
+        table: {
+          head: ["Medan", "Kenapa ia wajar ada", "Tanpanya"],
+          rows: [
+            ["ID unit dan lokasi", "Kerosakan dilaporkan mengikut bilik, bukan pelekat yang tiada siapa nampak", "Krew berjalan seluruh lantai mencari unit itu"],
+            ["Model dan kapasiti", "Alat dipesan sebelum lawatan", "Satu lawatan mendiagnosis, satu lagi memasang"],
+            ["Tarikh pemasangan", "Usia menentukan keputusan ganti atau baiki", "Unit lama dibaiki sehingga bajet mengejutkan seseorang"],
+            ["Jenis refrigeran", "Gas betul, tekanan betul, tiada pencampuran", "Tambah dengan apa sahaja yang ada dalam van"],
+            ["Cucian terakhir dan seterusnya", "Jadual berjalan sendiri", "Servis berlaku apabila ada yang mengadu"],
+            ["Sejarah pembaikan", "Tiga pembaikan setahun ialah kes penggantian", "Unit sama ditampal kali keempat"],
+          ],
+        },
+      },
       ],
       zh: [
         {
@@ -3497,12 +4946,73 @@ const legacyPosts: BlogPost[] = [
             "进出，是所有人都忘、每个承包方都亏钱的那一条。写明谁提供钥匙、电梯预约、许可、陪同、非营业时间进出；以及进场失败时那次上门怎么算。一次因为没人开门而做不成的保养，按默认您还是会被收费 —— 除非合同写了不是。",
           ],
         },
+      {
+        heading: "把台账一格一格写清楚",
+        paragraphs: [
+          "我们见过的商用合约失败，全都败在「台账其实只是一个数量」上。数量只告诉你有四十台；台账告诉您哪一台该做了、哪一台今年已经修了两次、哪一台只是被习惯养着。",
+        ],
+        table: {
+          head: ["字段", "它凭什么占一格", "没有它的后果"],
+          rows: [
+            ["机号与位置", "故障是按房间报的，不是按没人看得见的铭牌", "班组满层楼找那台机器"],
+            ["型号与匹数", "零件在上门之前就能订", "一趟来诊断，另一趟来装"],
+            ["安装日期", "机龄决定「修还是换」", "旧机修到预算突然爆掉为止"],
+            ["冷媒种类", "对的气、对的压力、不混用", "车里有什么就加什么"],
+            ["上次清洗与下次到期", "排期自己跑起来", "有人投诉了才做保养"],
+            ["维修记录", "一年修三次就是换机案", "同一台机器被补第四次"],
+          ],
+        },
+      },
       ],
     },
     related: {
       services: ["commercial", "maintenance"],
       problems: ["notCooling", "tripping"],
     },
+  faqs: {
+    en: [
+      {
+        question: "Do we need one register per building or one per tenancy?",
+        answer: "Per building, with the tenancy named in the location field. That way a unit that changes hands keeps its history, and the incoming tenant inherits a machine with a record rather than a mystery. It also settles the argument about who broke what.",
+      },
+      {
+        question: "Who keeps the register up to date?",
+        answer: "The contractor should, as part of the contract, and it should be handed over as a file you own — not a system you can only read while the contract is active. If the register disappears when the contractor does, it was never yours.",
+      },
+      {
+        question: "Is a register overkill for twelve units?",
+        answer: "Twelve units is where it starts paying: at that size, one failed compressor is a visible line in the year, and the difference between repairing and replacing is usually decided by the history rather than the fault of the day.",
+      },
+    ],
+    ms: [
+      {
+        question: "Perlukah satu daftar bagi setiap bangunan atau setiap penyewaan?",
+        answer: "Setiap bangunan, dengan penyewaan dinamakan dalam medan lokasi. Dengan cara itu unit yang bertukar tangan mengekalkan sejarahnya, dan penyewa baharu mewarisi mesin dengan rekod dan bukan misteri. Ia juga menyelesaikan pertikaian tentang siapa merosakkan apa.",
+      },
+      {
+        question: "Siapa yang mengemas kini daftar itu?",
+        answer: "Kontraktor patut, sebagai sebahagian kontrak, dan ia mesti diserahkan sebagai fail yang anda miliki — bukan sistem yang hanya boleh dibaca semasa kontrak aktif. Jika daftar hilang apabila kontraktor pergi, ia tidak pernah menjadi milik anda.",
+      },
+      {
+        question: "Adakah daftar berlebihan untuk dua belas unit?",
+        answer: "Dua belas unit ialah saiz ia mula berbaloi: pada saiz itu, satu kompressor gagal ialah baris yang kelihatan dalam tahun itu, dan perbezaan antara membaiki dan mengganti biasanya ditentukan sejarah dan bukan kerosakan hari itu.",
+      },
+    ],
+    zh: [
+      {
+        question: "台账该按楼建一份，还是按租户各一份？",
+        answer: "按楼建一份，把租户写在「位置」字段里。这样换租户时机器保留历史，新租户接手的是有记录的机器，不是一台谜。它也顺手解决了「是谁弄坏的」这场争论。",
+      },
+      {
+        question: "谁来更新台账？",
+        answer: "该是承包方，而且写进合约；交付时它必须是一份您拥有的文件，而不是「合约在才读得到」的系统。如果承包方一走台账就消失，那它从来不是您的。",
+      },
+      {
+        question: "十二台机器，做台账是不是过度了？",
+        answer: "十二台正是它开始回本的地方：这个规模上，一台压缩机坏掉在整年里是显眼的一笔，而「修还是换」通常由历史决定，不由当天那个故障决定。",
+      },
+    ],
+  },
   },
   {
     slug: "aircond-after-flood-or-renovation",
@@ -3587,6 +5097,23 @@ const legacyPosts: BlogPost[] = [
             "In both cases, the visit that matters is the first one — the one where somebody opens the machine rather than quoting from the doorway.",
           ],
         },
+      {
+        heading: "What water reaches, and what survives it",
+        paragraphs: [
+          "A flooded unit is not one decision. Water ruins some parts in hours and leaves others untouched, and the difference decides whether the unit is dried, rebuilt or replaced.",
+        ],
+        table: {
+          head: ["Part", "What water does", "Verdict"],
+          rows: [
+            ["Control board", "Corrosion on the tracks, sometimes hidden under lacquer", "Replace if it was submerged, not just splashed"],
+            ["Fan motor", "Water in the bearing, rust starting within days", "Dry and test; replace if it grumbles"],
+            ["Insulation on the copper", "Soggy lagging holds water against the pipe", "Replace the lagging, always"],
+            ["Copper and flares", "Mud in the joints, then a leak", "Flush and re-flare, do not just wipe"],
+            ["Compressor", "Water in the oil if the casing was submerged", "Replace — an oil change is not possible on a sealed unit"],
+            ["Casing and bracket", "Rust that starts at the seams and the bolt holes", "Clean, treat, and check the bracket before reuse"],
+          ],
+        },
+      },
       ],
       ms: [
         {
@@ -3644,6 +5171,23 @@ const legacyPosts: BlogPost[] = [
             "Dalam kedua-dua kes, lawatan yang penting ialah yang pertama — yang di mana seseorang membuka mesin dan bukan menyebut harga dari pintu.",
           ],
         },
+      {
+        heading: "Apa yang air sampai, dan apa yang terselamat",
+        paragraphs: [
+          "Unit yang dibanjiri bukan satu keputusan. Air merosakkan sesetengah bahagian dalam beberapa jam dan membiarkan yang lain tidak tersentuh, dan perbezaan itu menentukan sama ada unit dikeringkan, dibina semula atau diganti.",
+        ],
+        table: {
+          head: ["Bahagian", "Apa yang air lakukan", "Keputusan"],
+          rows: [
+            ["Papan kawalan", "Karat pada trek, kadangkala tersembunyi di bawah lakuer", "Ganti jika ia tenggelam, bukan hanya terpercik"],
+            ["Motor kipas", "Air dalam galas, karat bermula dalam beberapa hari", "Keringkan dan uji; ganti jika berbunyi"],
+            ["Penebat pada tembaga", "Lapisan basah menahan air pada paip", "Ganti lapisan itu, selalu"],
+            ["Tembaga dan flare", "Lumpur dalam sambungan, kemudian kebocoran", "Kumbah dan flare semula, jangan hanya dilap"],
+            ["Kompressor", "Air dalam minyak jika casis tenggelam", "Ganti — tukar minyak tidak mungkin pada unit tertutup"],
+            ["Selongsong dan braket", "Karat bermula pada sambungan dan lubang bolt", "Cuci, rawat, dan periksa braket sebelum guna semula"],
+          ],
+        },
+      },
       ],
       zh: [
         {
@@ -3701,12 +5245,73 @@ const legacyPosts: BlogPost[] = [
             "两种情况里，最重要的都是第一次上门 —— 那次有人把机器打开看，而不是站在门口报价。",
           ],
         },
+      {
+        heading: "水能到哪儿，什么能活下来",
+        paragraphs: [
+          "泡过水的机器不是一个决定，而是一串决定。水几小时内毁掉某些部件，又完全碰不到另一些；这个差别决定机器是「吹干」、「重建」还是「换掉」。",
+        ],
+        table: {
+          head: ["部件", "水对它做了什么", "结论"],
+          rows: [
+            ["控制电板", "线路锈蚀，有时藏在三防漆底下", "泡过水就换，不能只是溅到"],
+            ["风扇马达", "轴承进水，几天内开始生锈", "吹干再测；响就换"],
+            ["铜管上的保温", "吸了水的保温贴着管子不放", "一定换掉"],
+            ["铜管与喇叭口", "接头里进泥，然后漏", "冲洗并重做喇叭口，不是擦一擦"],
+            ["压缩机", "机壳泡过，油里进水", "换 —— 封闭式机组没法换油"],
+            ["机壳与支架", "锈从接缝和螺栓孔开始", "清洗、处理，再用前检查支架"],
+          ],
+        },
+      },
       ],
     },
     related: {
       services: ["chemicalWash", "chemicalOverhaul"],
       problems: ["waterLeaking", "badSmell"],
     },
+  faqs: {
+    en: [
+      {
+        question: "Our unit was only splashed, not submerged. Can we just run it?",
+        answer: "Not before it is opened and dried. A splash reaches the board and the terminals, and running it wet is how a cheap drying job becomes a board replacement. Isolate, open, dry, then test — in that order, on the same visit.",
+      },
+      {
+        question: "The ceiling was wet above the unit. Who checks that?",
+        answer: "The air-cond technician checks the unit; the ceiling board, the wiring above it and the plaster are a separate job, usually the management office or a contractor. Photograph both before either is touched, because an insurer will ask which caused which.",
+      },
+      {
+        question: "Is a flooded unit worth repairing at all?",
+        answer: "If the compressor casing was submerged, no — the oil is contaminated and cannot be changed on a sealed unit. If only the indoor unit got wet, often yes: a board, a motor and new lagging is cheaper than a replacement, and the copper can be saved.",
+      },
+    ],
+    ms: [
+      {
+        question: "Unit kami hanya terpercik, bukan tenggelam. Bolehkah kami terus jalankannya?",
+        answer: "Tidak sebelum ia dibuka dan dikeringkan. Percikan sampai ke papan dan terminal, dan menjalankannya basah ialah cara kerja pengeringan murah menjadi penggantian papan. Asingkan, buka, keringkan, kemudian uji — mengikut urutan itu, dalam lawatan yang sama.",
+      },
+      {
+        question: "Siling di atas unit basah. Siapa yang memeriksanya?",
+        answer: "Juruteknik aircond memeriksa unit; papan siling, pendawaian di atasnya dan lepa ialah kerja berasingan, biasanya pejabat pengurusan atau kontraktor. Gambar kedua-duanya sebelum mana-mana disentuh, kerana penanggung insurans akan bertanya mana menyebabkan mana.",
+      },
+      {
+        question: "Adakah unit yang dibanjiri berbaloi dibaiki langsung?",
+        answer: "Jika casis kompressor tenggelam, tidak — minyaknya tercemar dan tidak boleh ditukar pada unit tertutup. Jika hanya unit dalaman basah, selalunya ya: papan, motor dan lapisan baharu lebih murah daripada penggantian, dan tembaganya boleh diselamatkan.",
+      },
+    ],
+    zh: [
+      {
+        question: "我们的机器只是被水溅到，没泡水，能直接开吗？",
+        answer: "打开、吹干之前不行。水花会到电板和端子，带电湿着跑，就是「便宜吹干」升级成「换电板」的路径。断电、打开、吹干、再测 —— 顺序如此，最好同一趟做完。",
+      },
+      {
+        question: "机器上方的天花湿了，谁来看？",
+        answer: "冷气技师看机器；天花板块、上面的电线和灰泥是另一件事，通常归管理处或装修承包。两边都动之前先拍照，因为保险会问「哪个导致哪个」。",
+      },
+      {
+        question: "泡过水的机器还值得修吗？",
+        answer: "压缩机壳泡过水，不值得 —— 油被污染，封闭机组换不了油。只有室内机进水，往往值得：一块电板、一个马达、新保温，比换机便宜，铜管还能救。",
+      },
+    ],
+  },
   },
 ];
 

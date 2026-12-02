@@ -84,6 +84,35 @@ const post: BlogPost = {
           "If the seller agrees to service everything before handover, get it in writing with the invoice attached. \"Will service it\" is not the same as a dated invoice from a company whose number you have.",
         ],
       },
+      {
+        heading: "Turning each finding into a question, not a discount",
+        paragraphs: [
+          "A used unit is not worth a number on its own; it is worth what it will cost to make right. For every finding, ask what the correction costs and put that next to the price, rather than arguing about the price itself.",
+        ],
+        table: {
+          head: ["Finding", "What it means for you", "What to ask for"],
+          rows: [
+            ["Nameplate says R22", "Gas is expensive and being phased out", "The cost of a new unit of the same capacity, before you agree a price"],
+            ["Rust on the bracket or the casing seam", "The mounting, not the machine, is the risk", "A bracket replacement in the deal, or walk away"],
+            ["Stain under the indoor unit", "A drain that has been overflowing for a while", "A wash and drain flush before handover, in writing"],
+            ["Grille full of grey dust, filter missing", "Nobody has opened it in years", "Proof of a recent service, or price the wash in"],
+            ["Unit older than eight years and quiet", "Age, not condition, is the issue", "Nothing — but expect to replace within two years"],
+            ["No remote, no manual, no nameplate photo", "You cannot verify anything later", "The model number in the agreement"],
+          ],
+        },
+      },
+      {
+        heading: "Three documents to ask the seller for",
+        paragraphs: [
+          "In a subsale purchase, the air-cond is inventory, and inventory comes with paper. Ask before the offer, not after the keys.",
+        ],
+        bullets: [
+          "The original installation invoice, which shows the date and who did the work.",
+          "The brand warranty registration, if the unit was installed inside its warranty term.",
+          "Any service record for the last two years — even a WhatsApp thread with a technician is better than nothing.",
+          "The name of whoever serviced it last, and whether they are still answering their phone.",
+        ],
+      },
     ],
     ms: [
       {
@@ -140,6 +169,35 @@ const post: BlogPost = {
         paragraphs: [
           "Jumlahkan: satu cucian kimia setiap unit, tambah satu pembaikan kebocoran gas yang mungkin pada unit paling lama, tambah penggantian jika mesin melebihi sepuluh tahun dan menggunakan R22. Itulah kedudukan rundingan anda, dan ia boleh dipertahankan.",
           "Jika penjual bersetuju menservis semuanya sebelum serah kunci, dapatkan secara bertulis dengan invois dilampirkan. \"Akan servis\" tidak sama dengan invois bertarikh daripada syarikat yang nombornya anda pegang.",
+        ],
+      },
+      {
+        heading: "Menukar setiap penemuan menjadi soalan, bukan diskaun",
+        paragraphs: [
+          "Unit terpakai tidak bernilai satu angka dengan sendirinya; ia bernilai apa yang diperlukan untuk membetulkannya. Bagi setiap penemuan, tanya berapa kos pembetulannya dan letakkan di sebelah harga, bukan berbalah tentang harga itu sendiri.",
+        ],
+        table: {
+          head: ["Penemuan", "Apa maksudnya bagi anda", "Apa yang perlu diminta"],
+          rows: [
+            ["Pelekat menyebut R22", "Gas mahal dan sedang dihentikan", "Kos unit baharu kapasiti sama, sebelum anda bersetuju harga"],
+            ["Karat pada braket atau sambungan selongsong", "Pemasangan, bukan mesin, yang berisiko", "Penggantian braket dalam tawaran, atau tinggalkan"],
+            ["Kesan di bawah unit dalaman", "Saliran yang melimpah untuk satu tempoh", "Cucian dan kumbahan saliran sebelum serah, secara bertulis"],
+            ["Gril penuh habuk kelabu, penapis hilang", "Tiada siapa membukanya bertahun-tahun", "Bukti servis terkini, atau masukkan kos cucian"],
+            ["Unit melebihi lapan tahun dan senyap", "Usia, bukan keadaan, isunya", "Tiada — tetapi jangkakan penggantian dalam dua tahun"],
+            ["Tiada remote, tiada manual, tiada gambar pelekat", "Anda tidak boleh mengesahkan apa-apa kemudian", "Nombor model dalam perjanjian"],
+          ],
+        },
+      },
+      {
+        heading: "Tiga dokumen untuk diminta daripada penjual",
+        paragraphs: [
+          "Dalam pembelian subsale, aircond ialah inventori, dan inventori ada kertasnya. Minta sebelum tawaran, bukan selepas kunci.",
+        ],
+        bullets: [
+          "Invois pemasangan asal, yang menunjukkan tarikh dan siapa membuat kerja.",
+          "Pendaftaran waranti jenama, jika unit dipasang dalam tempoh warantinya.",
+          "Sebarang rekod servis dua tahun lepas — walaupun catatan WhatsApp dengan juruteknik lebih baik daripada tiada.",
+          "Nama orang yang menservisnya kali terakhir, dan sama ada dia masih menjawab telefon.",
         ],
       },
     ],
@@ -200,12 +258,85 @@ const post: BlogPost = {
           "如果卖家答应交屋前全部保养好，请写下来、把发票附上。「会保养的」和「一家您有电话的公司开出的、写着日期的发票」，不是同一件事。",
         ],
       },
+      {
+        heading: "把每个发现变成一个「问题」，而不是一个折扣",
+        paragraphs: [
+          "二手机器本身不值一个价，它值的是「把它弄好要花多少」。每一项发现，都去问修正它的代价，再把那个数字放在售价旁边，而不是就售价本身讨价还价。",
+        ],
+        table: {
+          head: ["发现", "对您意味着什么", "该要求什么"],
+          rows: [
+            ["铭牌写着 R22", "冷媒贵，而且在被淘汰", "先问同匹数新机的价钱，再谈这台的价格"],
+            ["支架或机壳接缝生锈", "风险在安装，不在机器", "交易里包含换支架，不然就走"],
+            ["室内机下面有痕迹", "排水已经溢了一段时间", "交楼前洗机并疏通排水，写进协议"],
+            ["格栅一层灰、滤网不见了", "好几年没人打开过", "要最近的保养证明，或者把清洗算进价里"],
+            ["超过八年、还算安静", "问题在年龄，不在状态", "不用要求什么 —— 但两年内要有换机的准备"],
+            ["没遥控、没说明书、没铭牌照片", "以后什么都核实不了", "把型号写进协议"],
+          ],
+        },
+      },
+      {
+        heading: "向卖家要三份文件",
+        paragraphs: [
+          "买二手房时，冷气属于「附带的设备」，而设备是有纸的。在出价之前要，不是拿钥匙之后。",
+        ],
+        bullets: [
+          "当年的安装单据，能看出日期和是谁做的。",
+          "如果机器还在保修期内，要品牌的保修登记。",
+          "近两年的任何保养记录 —— 哪怕只是和师傅的一段 WhatsApp，也比没有好。",
+          "上一次是谁来保养的，那个人现在还接不接电话。",
+        ],
+      },
     ],
   },
   related: {
     services: ["servicing", "chemicalWash", "installation"],
     problems: ["notCooling", "waterLeaking"],
   },
-};
+  faqs: {
+    en: [
+      {
+        question: "Is a ten-year-old air-cond worth keeping in a house I am buying?",
+        answer: "Keep it only as a bridge: it will cool for a year or two, and it may need gas, a wash and a bracket in that time. Budget for a replacement rather than a repair, because R22 gas and board availability both get worse every year.",
+      },
+      {
+        question: "Will a chemical wash fix a used unit that smells?",
+        answer: "Usually, if the smell is in the unit. If the flat has been closed up for months, the smell may also be in the room, the curtains and the ceiling — and it will come back into a freshly washed coil within weeks.",
+      },
+      {
+        question: "Can a used unit be taken down and reinstalled elsewhere?",
+        answer: "Yes, but it is a dismantle-and-relocate job rather than a move: the gas is recovered, the flare joints are remade, and a fresh vacuum is pulled. Ask what happens to the gas before agreeing a price, because a unit that is simply cut and moved will need a full charge.",
+      },
+    ],
+    ms: [
+      {
+        question: "Adakah aircond sepuluh tahun berbaloi dikekalkan di rumah yang saya beli?",
+        answer: "Kekalkan hanya sebagai jambatan: ia akan menyejukkan untuk setahun dua, dan dalam tempoh itu mungkin perlukan gas, cucian dan braket. Bajet untuk penggantian, bukan pembaikan, kerana gas R22 dan ketersediaan papan kedua-duanya makin buruk setiap tahun.",
+      },
+      {
+        question: "Adakah cucian kimia membaiki unit terpakai yang berbau?",
+        answer: "Biasanya ya, jika bau itu ada dalam unit. Jika rumah itu ditutup berbulan-bulan, bau mungkin juga ada pada bilik, langsir dan siling — dan ia akan masuk semula ke gegelung yang baru dicuci dalam beberapa minggu.",
+      },
+      {
+        question: "Bolehkah unit terpakai ditanggalkan dan dipasang di tempat lain?",
+        answer: "Boleh, tetapi ia kerja tanggal-dan-pindah, bukan sekadar mengalih: gas dipulihkan, sambungan flare dibuat semula, dan vakum baharu ditarik. Tanya apa berlaku pada gas sebelum bersetuju harga, kerana unit yang hanya dipotong dan dialih akan perlukan cas penuh.",
+      },
+    ],
+    zh: [
+      {
+        question: "买下的房子里那台十年机，值得留下吗？",
+        answer: "只当过渡可以：它还能撑一两年，而这期间可能要加气、洗机、换支架。预算请按「换机」准备，不要按「修」准备 —— R22 冷媒和电板的供应，每年都更难。",
+      },
+      {
+        question: "二手机会有味道，化学清洗能解决吗？",
+        answer: "如果味道在机器里，通常能。如果房子空关了好几个月，味道也可能在房间、窗帘和天花里 —— 那样它几周内就会重新进到刚洗干净的盘管里。",
+      },
+      {
+        question: "二手机器能拆下来装到别处吗？",
+        answer: "能，但那是「拆机搬运」，不是「搬一台机器」：冷媒要回收、喇叭口要重做、要重新抽真空。谈价之前先问冷媒怎么处理，因为直接剪管搬走的机器，得整机重新充注。",
+      },
+    ],
+  },
+  };
 
 export default post;

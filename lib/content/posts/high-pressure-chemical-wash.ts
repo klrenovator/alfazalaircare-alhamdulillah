@@ -72,6 +72,45 @@ const post: BlogPost = {
           "If the drip returns, the same technician should come back inside the service warranty. That is the test of whether the first visit was done properly.",
         ],
       },
+      {
+        heading: "Where pressure helps, and where it does damage",
+        paragraphs: [
+          "Pressure is not a setting you turn up when a unit is very dirty. It is a tool with a correct use and three wrong ones, and the wrong ones are all invisible until the following year — which is why the damage is so often blamed on the machine.",
+        ],
+        table: {
+          head: ["What is being cleaned", "Is pressure right?", "Why"],
+          rows: [
+            ["Drain line, flushed from the pan end", "Yes, low pressure", "It clears slime plugs that a wire cannot reach"],
+            ["Coil front face, from 30 cm", "Yes, with a fan pattern", "Fins bend at close range with a straight jet"],
+            ["Coil from the back, without removing it", "No", "The dirt goes into the fins and stays there"],
+            ["Blower wheel while still fitted", "No", "Water and debris go into the housing and the motor"],
+            ["Electrical box, sensors, PCB area", "Never", "A single direct jet writes off the board"],
+          ],
+        },
+      },
+      {
+        heading: "What a safe pressure wash requires",
+        paragraphs: [
+          "If a technician is going to use pressure at all, four conditions separate a flush from a flood. You do not need to watch the whole job, but these four are visible from the doorway.",
+        ],
+        bullets: [
+          "The power is isolated at the breaker, not just switched off on the remote.",
+          "The area around the unit is sheeted — a wet ceiling and a wet sofa are the usual collateral damage.",
+          "The drain is tested with a bucket at the outlet before the wash starts, so the pan cannot overflow unnoticed.",
+          "The electronics are covered, and the technician puts the covers back before testing the unit.",
+        ],
+      },
+      {
+        heading: "When we will not use pressure at all",
+        paragraphs: [
+          "There are units where the correct tools are a pump sprayer, a soft brush and patience. Using pressure on them is not faster, it is just more expensive later.",
+        ],
+        bullets: [
+          "A coil whose fins have already been bent by a previous wash — clean it gently or replace it.",
+          "A unit in a ceiling void with no room to sheet properly, where water damage is guaranteed.",
+          "A cassette above a counter or a bed that cannot be moved, where a fan-pattern spray from distance is the only safe option.",
+        ],
+      },
     ],
     ms: [
       {
@@ -116,6 +155,45 @@ const post: BlogPost = {
         paragraphs: [
           "Minta saliran dikumbah di bawah tekanan, dulang dicuci, dan aliran diuji di titik pelepasan. Tanya sama ada gegelung dicuci kimia atau hanya disiram, dan sama ada unit rata.",
           "Jika titisan kembali, juruteknik yang sama patut kembali dalam jaminan servis. Itulah ujian sama ada lawatan pertama dibuat dengan betul.",
+        ],
+      },
+      {
+        heading: "Di mana tekanan membantu, dan di mana ia merosakkan",
+        paragraphs: [
+          "Tekanan bukan tetapan yang dinaikkan apabila unit sangat kotor. Ia alat dengan satu kegunaan betul dan tiga kegunaan salah, dan yang salah semuanya tidak kelihatan sehingga tahun berikutnya — itulah sebabnya kerosakan sering disalahkan pada mesin.",
+        ],
+        table: {
+          head: ["Apa yang dicuci", "Adakah tekanan sesuai?", "Kenapa"],
+          rows: [
+            ["Saluran saliran, dikumbah dari hujung dulang", "Ya, tekanan rendah", "Ia membersihkan penyumbat lendir yang tidak dicapai dawai"],
+            ["Muka depan gegelung, dari 30 cm", "Ya, dengan corak kipas", "Sirip membengkok pada jarak dekat dengan jet lurus"],
+            ["Gegelung dari belakang, tanpa menanggalkannya", "Tidak", "Kotoran masuk ke dalam sirip dan kekal di situ"],
+            ["Roda blower semasa masih terpasang", "Tidak", "Air dan kotoran masuk ke rumah kipas dan motor"],
+            ["Kotak elektrik, sensor, kawasan papan litar", "Tidak sama sekali", "Satu jet terus menghapuskan papan itu"],
+          ],
+        },
+      },
+      {
+        heading: "Apa yang diperlukan oleh cucian tekanan yang selamat",
+        paragraphs: [
+          "Jika juruteknik hendak menggunakan tekanan, empat syarat memisahkan kumbahan daripada banjir. Anda tidak perlu menonton seluruh kerja, tetapi empat ini kelihatan dari pintu.",
+        ],
+        bullets: [
+          "Kuasa diasingkan pada pemutus, bukan sekadar dimatikan pada remote.",
+          "Kawasan sekitar unit dilindungi — siling basah dan sofa basah ialah kerosakan sampingan biasa.",
+          "Saliran diuji dengan baldi di alur keluar sebelum cucian bermula, supaya dulang tidak melimpah tanpa disedari.",
+          "Bahagian elektronik ditutup, dan juruteknik memasang semula penutup sebelum menguji unit.",
+        ],
+      },
+      {
+        heading: "Bila kami tidak akan menggunakan tekanan langsung",
+        paragraphs: [
+          "Ada unit di mana alat yang betul ialah penyembur pam, berus lembut dan kesabaran. Menggunakan tekanan padanya bukan lebih cepat, ia hanya lebih mahal kemudian.",
+        ],
+        bullets: [
+          "Gegelung yang siripnya sudah dibengkokkan oleh cucian sebelumnya — cuci dengan lembut atau gantikannya.",
+          "Unit dalam ruang siling tanpa ruang untuk melindungi dengan betul, di mana kerosakan air dijamin berlaku.",
+          "Cassette di atas kaunter atau katil yang tidak boleh dialihkan, di mana semburan corak kipas dari jauh ialah satu-satunya pilihan selamat.",
         ],
       },
     ],
@@ -164,12 +242,95 @@ const post: BlogPost = {
           "如果又滴了，同一位技师应该在保养保固期内回来。这也是检验第一次有没有做对的办法。",
         ],
       },
+      {
+        heading: "压力在哪里有用，在哪里搞破坏",
+        paragraphs: [
+          "压力不是「机器很脏就把水开大」的开关。它是一件工具有一种正确用法和三种错误用法，而错误的那三种，要到第二年才看得见 —— 这也是为什么损伤常常被算在机器头上。",
+        ],
+        table: {
+          head: ["洗的是什么", "该用压力吗", "为什么"],
+          rows: [
+            ["排水管，从接水盘那一头冲", "该，低压", "能冲掉铁线够不到的黏液堵塞"],
+            ["盘管正面，距离 30 厘米", "该，用扇形水雾", "近距离直射会把翅片打歪"],
+            ["不拆机就直接冲盘管背面", "不该", "脏东西被冲进翅片里，然后留在那"],
+            ["风轮还装着就冲", "不该", "水和脏东西进风壳和马达"],
+            ["电箱、传感器、电板区域", "绝对不行", "一道直射就能报销整块电板"],
+          ],
+        },
+      },
+      {
+        heading: "一次安全的压力清洗需要什么条件",
+        paragraphs: [
+          "师傅要用压力，四个条件把「冲洗」和「淹水」分开。您不必全程盯着，但这四样站在门口就看得见。",
+        ],
+        bullets: [
+          "电闸处断电，不是只用遥控关机。",
+          "机器周围铺好保护 —— 天花板湿掉、沙发湿掉是最常见的附带损失。",
+          "洗之前先在排水出口用桶试排水，接水盘才不会悄悄溢出来。",
+          "电子部件盖好，测机之前把盖板装回去。",
+        ],
+      },
+      {
+        heading: "哪些情况我们完全不用压力",
+        paragraphs: [
+          "有些机器正确的工具是手压喷壶、软毛刷和耐心。对它们用压力不会更快，只会让后面更贵。",
+        ],
+        bullets: [
+          "翅片已经被上一次清洗打歪的盘管 —— 请轻洗，或者换掉。",
+          "在天花夹层里、没有空间好好铺保护的机器，用水几乎一定会造成水损。",
+          "柜台上方或床边搬不动的那台天花机 —— 只能远距离用扇形水雾，这是唯一安全的选择。",
+        ],
+      },
     ],
   },
   related: {
     services: ["chemicalWash", "repair"],
     problems: ["waterLeaking", "freezing"],
   },
-};
+  faqs: {
+    en: [
+      {
+        question: "Does a high-pressure wash cost more than a normal chemical wash?",
+        answer: "No — it is a method used inside a chemical wash, not a separate product, so the price stays at the wash rate for your unit type (RM160 for a 1.0–1.5HP wall unit). If a pressure flush is quoted as an upgrade on top of a wash you have already paid for, ask what the wash itself covers.",
+      },
+      {
+        question: "Can pressure fix a unit that is dripping inside the room?",
+        answer: "It can clear the drain, which is the usual cause, and a flush is the right tool for that. It cannot fix a cracked drain pan, a drain line with the wrong fall, or a coil that has been pushed back into the airflow path — those need parts or re-routing, and you should be told which one you have.",
+      },
+      {
+        question: "Will the wash damage the coil if it is old?",
+        answer: "It can, if a straight jet is used close to brittle fins. That is exactly why the fan pattern, the distance and the direction matter, and why we wash the coil from the front and clean the back only after removing it. An old coil that is handled properly survives; one that is blasted does not.",
+      },
+    ],
+    ms: [
+      {
+        question: "Adakah cucian tekanan tinggi lebih mahal daripada cucian kimia biasa?",
+        answer: "Tidak — ia kaedah yang digunakan dalam cucian kimia, bukan produk berasingan, jadi harganya kekal pada kadar cucian bagi jenis unit anda (RM160 untuk unit dinding 1.0–1.5HP). Jika kumbahan tekanan disebut sebagai peningkatan di atas cucian yang sudah anda bayar, tanya apa yang sebenarnya diliputi oleh cucian itu.",
+      },
+      {
+        question: "Bolehkah tekanan membaiki unit yang menitis di dalam bilik?",
+        answer: "Ia boleh membersihkan saliran, yang biasanya puncanya, dan kumbahan ialah alat yang betul untuk itu. Ia tidak boleh membaiki dulang saliran yang retak, saluran yang cerunnya salah, atau gegelung yang telah ditolak ke laluan aliran udara — itu memerlukan alat ganti atau laluan baharu, dan anda patut diberitahu yang mana satu.",
+      },
+      {
+        question: "Adakah cucian merosakkan gegelung jika ia sudah lama?",
+        answer: "Boleh, jika jet lurus digunakan dekat dengan sirip rapuh. Itulah sebabnya corak kipas, jarak dan arah penting, dan sebabnya kami mencuci gegelung dari depan dan membersihkan belakang hanya selepas menanggalkannya. Gegelung lama yang dikendalikan dengan betul akan bertahan; yang ditembak tidak.",
+      },
+    ],
+    zh: [
+      {
+        question: "高压清洗比普通化学清洗贵吗？",
+        answer: "不贵 —— 它是化学清洗里的一种手法，不是另一个产品，所以价格仍是您机型的清洗价（1.0–1.5 匹壁挂机 RM160）。如果有人在您已经付过清洗费之后，再把「高压冲洗」当成升级项目加价，请问清楚那次清洗本身到底包含什么。",
+      },
+      {
+        question: "压力能修好室内滴水吗？",
+        answer: "能疏通排水，那是最常见的原因，冲洗正是对症的工具。但裂掉的接水盘、坡度做反的排水管、被推歪挡住风路的盘管，压力都修不了 —— 那些要换件或改走向，而且应该有人告诉您是哪一种。",
+      },
+      {
+        question: "老盘管会被洗坏吗？",
+        answer: "如果近距离用直射水柱冲脆掉的翅片，会。这正是扇形水雾、距离和方向重要的原因，也是我们只从正面洗盘管、背面要拆下来才清的原因。处理得当的旧盘管撑得住；被水柱硬冲的撑不住。",
+      },
+    ],
+  },
+  };
 
 export default post;

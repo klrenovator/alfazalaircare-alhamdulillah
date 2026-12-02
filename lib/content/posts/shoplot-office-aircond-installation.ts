@@ -76,6 +76,37 @@ const post: BlogPost = {
           "Finally, keep the as-built drawing — where the pipes run, where the drain discharges, which breaker feeds which unit. The next technician, possibly years later, will thank you, and it prevents someone drilling through a refrigerant line during a renovation.",
         ],
       },
+      {
+        heading: "Where the load comes from, zone by zone",
+        paragraphs: [
+          "A shoplot fails to cool for reasons that are visible in the plan, before any unit is chosen. Each zone has its own heat source, and sizing the whole floor from one number is how the front half ends up hot.",
+        ],
+        table: {
+          head: ["Zone", "Main heat source", "What it changes"],
+          rows: [
+            ["Glass frontage", "Solar gain, worst in the afternoon", "Needs its own capacity, or shading, or both"],
+            ["Deep retail floor", "People and lighting", "Even load, so even coverage matters more than size"],
+            ["Kitchen or prep area", "Cooking heat and extraction", "Extraction must not pull the cooled air out"],
+            ["Mezzanine or office above", "Rising heat from below", "Cool the lower floor, or the upper one never settles"],
+            ["Store room", "Infrequent use, closed door", "Often the cheapest unit, run only when needed"],
+            ["Entrance", "Door traffic, open all day", "An air curtain matters more than an extra half HP"],
+          ],
+        },
+      },
+      {
+        heading: "Sequence it with the fit-out, not after it",
+        paragraphs: [
+          "Almost every shoplot installation that goes wrong went wrong on sequence rather than on equipment. These six steps are in the order that avoids rework.",
+        ],
+        bullets: [
+          "Ceiling height and the route for pipe and cable agreed before the ceiling grid goes up.",
+          "Electrical capacity confirmed with the unit schedule, not after the units arrive.",
+          "Outdoor position agreed with the landlord or management, in writing.",
+          "Condensate route planned to a drain, not to the back lane.",
+          "Units hung and piped before the ceiling is closed, with the route photographed.",
+          "Commissioning and a written schedule of which unit serves which zone, before opening.",
+        ],
+      },
     ],
     ms: [
       {
@@ -124,6 +155,37 @@ const post: BlogPost = {
           "Unit komersial berjalan jauh lebih lama daripada domestik — 10 hingga 12 jam sehari, enam hari seminggu. Itu mengubah selang penyelenggaraan: penapis setiap dua hingga empat minggu secara dalaman, pembersihan profesional setiap tiga bulan, bukan setiap enam.",
           "Minta jadual servis dan buku log semasa serah tugas, dengan setiap kaset dilabel sepadan jadual. Tuan rumah dan francais semakin meminta rekod itu, dan perjanjian sewa mungkin mewajibkannya.",
           "Akhir sekali, simpan lukisan sebagaimana-dibina — di mana paip berjalan, di mana saliran dibuang, pemutus mana memberi kuasa kepada unit mana. Juruteknik seterusnya, mungkin bertahun kemudian, akan berterima kasih, dan ia menghalang seseorang menggerudi menembusi talian refrigeran semasa ubah suai.",
+        ],
+      },
+      {
+        heading: "Dari mana beban datang, zon demi zon",
+        paragraphs: [
+          "Kedai gagal menyejuk atas sebab yang kelihatan dalam pelan, sebelum mana-mana unit dipilih. Setiap zon ada sumber habanya sendiri, dan menyesuaikan seluruh tingkat daripada satu angka ialah cara bahagian hadapan menjadi panas.",
+        ],
+        table: {
+          head: ["Zon", "Sumber haba utama", "Apa yang ia ubah"],
+          rows: [
+            ["Muka depan kaca", "Perolehan solar, terburuk pada petang", "Perlu kapasiti sendiri, atau lindungan, atau kedua-duanya"],
+            ["Lantai runcit dalam", "Orang dan lampu", "Beban sekata, jadi liputan sekata lebih penting daripada saiz"],
+            ["Dapur atau kawasan penyediaan", "Haba memasak dan pengekstrakan", "Pengekstrakan tidak boleh menyedut udara sejuk keluar"],
+            ["Mezanin atau pejabat atas", "Haba naik dari bawah", "Sejukkan lantai bawah, atau yang atas tidak akan stabil"],
+            ["Bilik simpanan", "Jarang digunakan, pintu tertutup", "Selalunya unit termurah, dijalankan bila perlu"],
+            ["Pintu masuk", "Lalu lintas pintu, terbuka sepanjang hari", "Tirai udara lebih penting daripada tambahan setengah HP"],
+          ],
+        },
+      },
+      {
+        heading: "Susun dengan kerja ubah suai, bukan selepasnya",
+        paragraphs: [
+          "Hampir setiap pemasangan kedai yang bermasalah bermasalah pada urutan dan bukan pada peralatan. Enam langkah ini mengikut urutan yang mengelakkan kerja semula.",
+        ],
+        bullets: [
+          "Ketinggian siling dan laluan paip serta kabel dipersetujui sebelum grid siling dipasang.",
+          "Kapasiti elektrik disahkan dengan jadual unit, bukan selepas unit tiba.",
+          "Kedudukan luaran dipersetujui dengan tuan tanah atau pengurusan, secara bertulis.",
+          "Laluan kondensat dirancang ke saliran, bukan ke lorong belakang.",
+          "Unit digantung dan dipaip sebelum siling ditutup, dengan laluan digambar.",
+          "Pentauliahan dan jadual bertulis unit mana menyajikan zon mana, sebelum dibuka.",
         ],
       },
     ],
@@ -176,12 +238,87 @@ const post: BlogPost = {
           "最后，留着竣工图 —— 管路怎么走、排水排到哪、哪个断路器供哪台机。几年后的下一位技师会感谢你，也能防止有人在装修时一钻打通冷媒管。",
         ],
       },
+      {
+        heading: "负荷从哪里来，一个区一个区看",
+        paragraphs: [
+          "店铺吹不冷，原因在图纸上就看得见，而且早在选机之前。每个区有自己的热源；用同一个数字去配整层，就是前半间永远热的原因。",
+        ],
+        table: {
+          head: ["区域", "主要热源", "它改变了什么"],
+          rows: [
+            ["玻璃门面", "太阳得热，下午最凶", "要单独算冷量，或者遮阳，或者两者都要"],
+            ["深处卖场", "人和灯", "负荷均匀，所以「铺得均匀」比「配得大」更重要"],
+            ["厨房或备餐区", "煮食热和抽风", "抽风不能把冷气一起抽走"],
+            ["夹层或楼上办公室", "下面升上来的热", "要先冷低层，否则上层永远定不下来"],
+            ["储藏室", "用得少、门常关", "通常最便宜的一台就够，需要时才开"],
+            ["入口", "一整天开门的进出", "风幕比多半匹机更解决问题"],
+          ],
+        },
+      },
+      {
+        heading: "跟装修排顺序，不是等装修完",
+        paragraphs: [
+          "几乎每一个出问题的店铺安装，问题出在顺序上，不是设备上。这六步的顺序，能避免返工。",
+        ],
+        bullets: [
+          "在做天花龙骨之前，定好天花高度和管、线的走向。",
+          "拿设备清单去核电力容量，不要等机器到了才看。",
+          "室外机位置跟业主或管理处谈定，写在纸上。",
+          "冷凝水规划到排水点，不是排到后巷。",
+          "封天花之前把机器挂好、管接好，并拍下路线。",
+          "开业之前做调试，并留下一张「哪台机器管哪个区」的表。",
+        ],
+      },
     ],
   },
   related: {
     services: ["installation", "commercial"],
     problems: ["notCooling", "weakAirflow"],
   },
-};
+  faqs: {
+    en: [
+      {
+        question: "Can the air-cond go in before the shop is ready?",
+        answer: "It should, and it usually must: the pipe route and the ceiling are decided together. What has to wait is commissioning, because running a new unit in a shop full of plaster dust is how a coil gets blocked in its first week.",
+      },
+      {
+        question: "How many days does a shoplot installation take?",
+        answer: "It depends on the unit count and the ceiling access, and it is decided by the fit-out rather than by us. What can be given in advance is the number of crew-days for the air-cond portion, and a slot that fits around the other trades.",
+      },
+      {
+        question: "Do we have to close the shop for the work?",
+        answer: "For a new fit-out, no — the work happens before opening. For a unit replacement in a trading shop, the visit is scheduled in a window that suits you, and it is worth telling us at booking whether the shop can be closed or must keep trading.",
+      },
+    ],
+    ms: [
+      {
+        question: "Bolehkah aircond dipasang sebelum kedai siap?",
+        answer: "Patut, dan biasanya mesti: laluan paip dan siling diputuskan bersama. Yang perlu menunggu ialah pentauliahan, kerana menjalankan unit baharu di kedai penuh habuk plaster ialah cara gegelung tersumbat pada minggu pertama.",
+      },
+      {
+        question: "Berapa hari pemasangan kedai mengambil masa?",
+        answer: "Ia bergantung pada bilangan unit dan akses siling, dan ia ditentukan oleh kerja ubah suai dan bukan oleh kami. Yang boleh diberi awal ialah bilangan hari-krew untuk bahagian aircond, dan slot yang sesuai dengan tukang lain.",
+      },
+      {
+        question: "Perlukah kami menutup kedai untuk kerja itu?",
+        answer: "Untuk ubah suai baharu, tidak — kerja berlaku sebelum dibuka. Untuk penggantian unit di kedai yang beroperasi, lawatan dijadualkan dalam tetingkap yang sesuai, dan wajar memberitahu kami semasa menempah sama ada kedai boleh ditutup atau mesti terus beroperasi.",
+      },
+    ],
+    zh: [
+      {
+        question: "店还没弄好，能先装冷气吗？",
+        answer: "应该先装，而且通常必须：管路和天花是一起定的。要等的是调试 —— 在满是灰泥粉的店里开新机，就是第一周把盘管堵掉的做法。",
+      },
+      {
+        question: "店铺安装要几天？",
+        answer: "看台数和天花通道，而且是装修进度决定的，不是我们决定的。能提前给的是「冷气部分需要几个工日」，以及一个能配合其他工种的档期。",
+      },
+      {
+        question: "施工期间店铺要停业吗？",
+        answer: "新装修的店不用，开业前做完。已经在营业的店换机，会按您合适的时段排；预约时请告诉我们，店是可以关，还是必须继续做生意。",
+      },
+    ],
+  },
+  };
 
 export default post;

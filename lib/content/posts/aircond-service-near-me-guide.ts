@@ -33,7 +33,7 @@ const post: BlogPost = {
         paragraphs: [
           "When you search for air-cond service near me, Google is not looking for the closest workshop. It is looking for the business most likely to be a good answer for someone in your area — which it judges from proximity, reviews, how complete the listing is, and how consistently the business responds.",
           "For you, that translates into three practical questions: will they come to this address, how soon, and what will the visit cost including travel? A workshop 4 km away that covers your postcode is more useful than one 2 km away that does not.",
-          "Proximity also matters less than people think. A 20-minute drive is nothing; being able to reach you on the same day is everything, and that depends on how many crews a workshop runs, not on the map pin.",
+          "Proximity also matters less than people think. A 20-minute drive is nothing; being able to reach you on the day you booked is everything, and that depends on how many crews a workshop runs, not on the map pin.",
         ],
       },
       {
@@ -76,6 +76,36 @@ const post: BlogPost = {
           "Start a new workshop with one unit and a basic service. If they are careful with a RM99 job, they will be careful with a RM220 overhaul. If they are careless with the small job, no discount is worth the risk.",
         ],
       },
+      {
+        heading: "Five questions that separate an operator from a lead site",
+        paragraphs: [
+          "Most of the results for a local service search are not workshops. They are pages built to capture your phone number and sell it to whichever workshop answers first. You can tell the difference in one phone call with five questions, and the answers are short enough that a real operator will simply give them.",
+        ],
+        bullets: [
+          "Which unit are you sending, and is that technician yours or a sub-contractor?",
+          "What is the price per unit for a 1.0 HP wall unit, all in, before you see my house?",
+          "Do you charge travel to my area, and how much?",
+          "Will the invoice carry your company name and registration number?",
+          "What is the workmanship warranty, in writing?",
+        ],
+      },
+      {
+        heading: "Why we publish areas instead of a near-me page",
+        paragraphs: [
+          "Every locality we work in has its own page, with the housing stock, the access rules and the faults that actually recur there — a JMB lift booking in the CBD, a walk-up in Ampang Jaya, salt corrosion in Port Klang. A near-me page cannot carry that detail, because it is written for everyone and therefore for no one.",
+          "It is also the honest structure for a service business. A page that says we serve your postcode is a claim; a page that describes your street is proof that we have been there. If your area is not listed, that is a real answer too — it means we have not written it up yet, and you should ask before assuming coverage.",
+        ],
+        table: {
+          head: ["What you see on a page", "What it usually means", "What to ask"],
+          rows: [
+            ["A map with a 20 km circle", "A template, generated for every city", "Which street did you last work on here?"],
+            ["\"Serving all of Klang Valley\"", "No stated boundary", "Do you charge travel to my postcode?"],
+            ["Prices \"from RM49\"", "A filter rinse, not a service", "What exactly is included at that price?"],
+            ["No address, no registration", "A lead broker or a one-man operation", "Can the invoice carry a company number?"],
+            ["A named technician and a vehicle", "A workshop with its own crew", "Is that the person coming to my unit?"],
+          ],
+        },
+      },
     ],
     ms: [
       {
@@ -83,7 +113,7 @@ const post: BlogPost = {
         paragraphs: [
           "Apabila anda mencari servis aircond berhampiran, Google tidak mencari bengkel paling dekat. Ia mencari perniagaan yang paling mungkin menjadi jawapan baik untuk seseorang di kawasan anda — dinilai dari jarak, ulasan, kelengkapan penyenaraian, dan konsistensi respons perniagaan itu.",
           "Bagi anda, itu bermaksud tiga soalan praktikal: adakah mereka datang ke alamat ini, berapa cepat, dan berapa kos lawatan termasuk perjalanan? Bengkel 4 km jauhnya yang meliputi poskod anda lebih berguna daripada yang 2 km jauhnya tetapi tidak.",
-          "Jarak juga kurang penting daripada sangkaan orang. Pemanduan 20 minit bukan apa-apa; keupayaan tiba hari yang sama ialah segalanya, dan itu bergantung pada berapa banyak krew sesebuah bengkel, bukan pada pin peta.",
+          "Jarak juga kurang penting daripada sangkaan orang. Pemanduan 20 minit bukan apa-apa; keupayaan tiba pada hari yang anda tempah ialah segalanya, dan itu bergantung pada berapa banyak krew sesebuah bengkel, bukan pada pin peta.",
         ],
       },
       {
@@ -126,6 +156,36 @@ const post: BlogPost = {
           "Mulakan bengkel baharu dengan satu unit dan servis asas. Jika mereka berhati-hati dengan kerja RM99, mereka akan berhati-hati dengan overhaul RM220. Jika mereka cuai dengan kerja kecil, tiada diskaun yang berbaloi dengan risikonya.",
         ],
       },
+      {
+        heading: "Lima soalan yang memisahkan pengendali daripada laman prospek",
+        paragraphs: [
+          "Kebanyakan hasil carian servis berhampiran bukanlah bengkel. Ia laman yang dibina untuk menangkap nombor telefon anda dan menjualnya kepada bengkel yang menjawab dahulu. Anda boleh bezakan dalam satu panggilan dengan lima soalan, dan jawapannya cukup pendek sehingga pengendali sebenar akan memberikannya terus.",
+        ],
+        bullets: [
+          "Unit mana yang anda hantar, dan juruteknik itu milik anda atau sub-kontraktor?",
+          "Berapa harga seunit untuk unit dinding 1.0 HP, termasuk semua, sebelum anda melihat rumah saya?",
+          "Adakah anda mengenakan caj perjalanan ke kawasan saya, dan berapa?",
+          "Adakah invois membawa nama syarikat dan nombor pendaftaran anda?",
+          "Apakah waranti kerja tangan, secara bertulis?",
+        ],
+      },
+      {
+        heading: "Kenapa kami terbitkan halaman kawasan dan bukan halaman berhampiran",
+        paragraphs: [
+          "Setiap lokasi yang kami khidmati mempunyai halaman sendiri, dengan jenis rumah, peraturan akses dan kerosakan yang benar-benar berulang di situ — tempahan lif JMB di pusat bandar, rumah walk-up di Ampang Jaya, hakisan garam di Pelabuhan Klang. Halaman berhampiran tidak boleh membawa butiran itu, kerana ia ditulis untuk semua orang dan kerana itu untuk tiada sesiapa.",
+          "Ia juga struktur yang jujur bagi perniagaan servis. Halaman yang menyatakan kami meliputi poskod anda ialah dakwaan; halaman yang menerangkan jalan anda ialah bukti kami pernah ke sana. Jika kawasan anda tiada dalam senarai, itu juga jawapan sebenar — ia bermakna kami belum menulisnya, dan anda patut bertanya sebelum menganggap ia diliputi.",
+        ],
+        table: {
+          head: ["Apa yang anda lihat pada halaman", "Apa maksudnya biasanya", "Apa yang perlu ditanya"],
+          rows: [
+            ["Peta dengan bulatan 20 km", "Templat, dijana untuk setiap bandar", "Jalan mana yang terakhir anda kerja di sini?"],
+            ["Meliputi seluruh Lembah Klang", "Tiada sempadan yang dinyatakan", "Adakah anda caj perjalanan ke poskod saya?"],
+            ["Harga dari RM49", "Bilasan penapis, bukan servis", "Apa sebenarnya termasuk pada harga itu?"],
+            ["Tiada alamat, tiada pendaftaran", "Broker prospek atau pengusaha seorang", "Bolehkah invois membawa nombor syarikat?"],
+            ["Juruteknik bernama dan kenderaan", "Bengkel dengan krew sendiri", "Adakah orang itu yang datang ke unit saya?"],
+          ],
+        },
+      },
     ],
     zh: [
       {
@@ -133,7 +193,7 @@ const post: BlogPost = {
         paragraphs: [
           "你搜「附近的冷气维修」，Google 并不是在找最近的那家店。它在找「对住在你这个区域的人来说，最可能是好答案」的那家公司 —— 依据距离、评价、商家资料完整度，以及回应的稳定程度。",
           "对你来说，这只剩下三个实用问题：来不来这个地址、多快能来、这次上门含车马费一共多少钱。4 公里但覆盖你邮编的店，比 2 公里却不覆盖的有用。",
-          "距离也没有大家以为的那么关键。二十分钟车程不算什么；当天能到才是关键，而这取决于一家店有几组人手，不取决于地图上的那个点。",
+          "距离也没有大家以为的那么关键。二十分钟车程不算什么；在你预约的那天能到才是关键，而这取决于一家店有几组人手，不取决于地图上的那个点。",
         ],
       },
       {
@@ -176,12 +236,86 @@ const post: BlogPost = {
           "新找一家店，先用一台机、一个基本保养试。RM99 的小活他都仔细，RM220 的大修也会仔细；小活都随便，那点折扣不值得冒这个险。",
         ],
       },
+      {
+        heading: "五个问题，分清「师傅」和「卖名单的网站」",
+        paragraphs: [
+          "搜「附近冷气维修」，跳出来的大多数不是师傅，而是专门收你电话、再转卖给先接单那家师傅的页面。一通电话、五个问题就能分清 —— 答案都很短，真正的师傅会直接给你。",
+        ],
+        bullets: [
+          "派哪一台机器来？技师是你们自己的，还是外包？",
+          "1.0 匹壁挂机每台多少钱，全部算完，在我还没让你看房子之前？",
+          "到我这个区收不收车马费？多少？",
+          "单据上有没有公司名和注册号？",
+          "工艺保修多久，写不写在纸上？",
+        ],
+      },
+      {
+        heading: "为什么我们写地区页，而不是写「附近」页",
+        paragraphs: [
+          "我们服务的每个地区都有自己的页面，写着那里的房型、进场规矩，以及真正反复出现的故障 —— 市中心的 JMB 电梯预约、安邦再也的走楼梯单位、巴生港的盐蚀。「附近」页装不下这些，因为它写给所有人，所以谁也没写到。",
+          "对服务业来说，这也才是诚实的结构。写「我们服务你的邮区」是宣称；写清楚你那一条街，才是在过那里。如果你的地区不在名单里，那也是真实的答案 —— 表示我们还没写，您应该先问，而不是先假设覆盖。",
+        ],
+        table: {
+          head: ["页面上看到的", "通常意味着", "该问什么"],
+          rows: [
+            ["画着 20 公里圆圈的地图", "模板，每个城市自动生成一份", "你们上一次在这边做的是哪条街？"],
+            ["服务整个巴生谷", "没有说出边界", "到我这个邮区收车马费吗？"],
+            ["价格「从 RM49 起」", "那是冲滤网，不是保养", "这个价钱具体包含什么？"],
+            ["没有地址、没有注册号", "卖名单的中介或个人接单", "单据能写公司注册号吗？"],
+            ["写明技师名字和车牌", "有自己班组的工场", "来的就是这位吗？"],
+          ],
+        },
+      },
     ],
   },
   related: {
     services: ["servicing", "repair"],
     problems: ["notCooling", "waterLeaking"],
   },
-};
+  faqs: {
+    en: [
+      {
+        question: "Do you charge extra for travel within the Klang Valley?",
+        answer: "No. Every area we publish is inside our coverage, and travel for those is already in the quoted price — the figure you agree is the figure on the invoice. Areas we have not published are quoted first and confirmed before booking, rather than discovered on the day.",
+      },
+      {
+        question: "Why is my area not on your list?",
+        answer: "Either we have not written the page yet, or it is outside the coverage we can serve honestly. Ask us directly with your postcode — a straight answer costs nothing, and a page that claims every postcode in Selangor would be the kind of claim this article is warning you about.",
+      },
+      {
+        question: "Can I book a visit for the same week?",
+        answer: "Usually yes for a service or a wash, booked into a two-hour window on a working day, Monday to Saturday. What we will not do is promise a slot we cannot hold: the visit is scheduled in advance, and after-hours work is arranged and quoted separately rather than sold as an emergency call-out.",
+      },
+    ],
+    ms: [
+      {
+        question: "Adakah anda mengenakan caj tambahan untuk perjalanan dalam Lembah Klang?",
+        answer: "Tidak. Setiap kawasan yang kami terbitkan berada dalam liputan kami, dan perjalanan untuk kawasan itu sudah termasuk dalam harga yang disebut — angka yang dipersetujui ialah angka pada invois. Kawasan yang belum diterbitkan disebut harga dahulu dan disahkan sebelum tempahan, bukan ditemui pada hari itu.",
+      },
+      {
+        question: "Kenapa kawasan saya tiada dalam senarai?",
+        answer: "Sama ada kami belum menulis halamannya, atau ia di luar liputan yang boleh kami khidmati dengan jujur. Tanya kami terus dengan poskod anda — jawapan lurus tidak berharga apa-apa, dan halaman yang mendakwa setiap poskod di Selangor ialah jenis dakwaan yang artikel ini memberi amaran.",
+      },
+      {
+        question: "Bolehkah saya menempah lawatan minggu ini?",
+        answer: "Biasanya boleh untuk servis atau cucian, ditempah dalam tetingkap dua jam pada hari bekerja, Isnin hingga Sabtu. Yang kami tidak akan lakukan ialah menjanjikan slot yang tidak dapat dipegang: lawatan dijadualkan lebih awal, dan kerja luar waktu diatur serta disebut harga berasingan dan bukan dijual sebagai panggilan kecemasan.",
+      },
+    ],
+    zh: [
+      {
+        question: "巴生谷内的车马费另收吗？",
+        answer: "不收。我们公布的每个地区都在服务范围内，交通已含在报价里 —— 谈定的金额就是单据上的金额。还没公布页码的地区，会先报价、确认后才接单，而不是当天才发现。",
+      },
+      {
+        question: "为什么我的地区不在名单里？",
+        answer: "要么页面还没写，要么它超出我们诚实能服务的范围。把邮区编号直接发来问就好 —— 一个直白的答案不花钱；而一个声称「雪兰莪每个邮区都服务」的页面，正是本文在提醒您小心的那种宣称。",
+      },
+      {
+        question: "可以约本周上门吗？",
+        answer: "保养或清洗通常可以，安排在周一至周六工作日的一个两小时时段。我们不会做的，是答应一个守不住的时段：上门都是提前排定，非营业时段的工程另行安排与报价，而不是包装成紧急出车。",
+      },
+    ],
+  },
+  };
 
 export default post;

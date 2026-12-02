@@ -77,6 +77,35 @@ const post: BlogPost = {
           "None of it takes long. All of it is cheaper than the compressor repair that a blocked coil eventually causes.",
         ],
       },
+      {
+        heading: "Three kinds of dust, three different jobs",
+        paragraphs: [
+          "Haze, renovation dust and ordinary household dust all end up in the same filter, but they do different things to the coil. Treating them the same is why a unit cleaned after a renovation still smells, and why a unit cleaned after the haze still loses airflow.",
+        ],
+        table: {
+          head: ["What got in", "What it does", "What clears it"],
+          rows: [
+            ["Haze particles, fine and sticky", "Coats the coil face and the blower, holds moisture", "A wash with the blower reached, then dry running"],
+            ["Renovation dust, cement and plaster", "Sets hard on a damp coil, blocks the drain", "A wash, plus a drain flush under pressure"],
+            ["Ordinary household dust", "Clogs the filter first, the coil slowly", "Filter rinse, wash once a year"],
+            ["Cooking grease", "Sticks to the blower wheel and never dries", "A wash with degreaser, not water alone"],
+            ["Pollen from garden or trees", "Fine, and feeds mould on a damp coil", "A wash plus a dry-running habit"],
+          ],
+        },
+      },
+      {
+        heading: "The week the air clears",
+        paragraphs: [
+          "Most damage from haze happens after it ends, when the unit is run hard again on a coated coil. Five steps in that week, in this order, are what keeps the bill down.",
+        ],
+        bullets: [
+          "Rinse the filters first — before any technician visit, and before running it for long.",
+          "Run the fan only for an hour on a dry day, to move moisture out of the unit.",
+          "Book a wash if the airflow is visibly weaker than last year, not only if it smells.",
+          "Rinse the outdoor coil with a hose from the inside out, power off at the breaker.",
+          "Replace the filter if it is torn or has stopped holding its shape; a baggy filter bypasses dust.",
+        ],
+      },
     ],
     ms: [
       {
@@ -126,6 +155,35 @@ const post: BlogPost = {
         paragraphs: [
           "Penapis dicuci dua kali pada minggu udara cerah. Gegelung diperiksa melalui grill dengan lampu suluh. Kondenser luar disiram pada tekanan rendah. Saliran diuji dengan menuang air. Cucian kimia ditempah jika gegelung memadat, jika ada kerja renovasi, atau jika sudah setahun.",
           "Tiada satu pun mengambil masa lama. Semuanya lebih murah daripada pembaikan kompressor yang akhirnya disebabkan oleh gegelung tersumbat.",
+        ],
+      },
+      {
+        heading: "Tiga jenis habuk, tiga kerja berbeza",
+        paragraphs: [
+          "Jerebu, habuk renovasi dan habuk rumah biasa semuanya berakhir dalam penapis yang sama, tetapi ia melakukan perkara berbeza pada gegelung. Melayan semuanya sama ialah sebab unit yang dicuci selepas renovasi masih berbau, dan unit yang dicuci selepas jerebu masih kehilangan aliran udara.",
+        ],
+        table: {
+          head: ["Apa yang masuk", "Apa yang ia lakukan", "Apa yang membersihkannya"],
+          rows: [
+            ["Zarah jerebu, halus dan melekit", "Menyalut muka gegelung dan blower, menahan kelembapan", "Cucian yang sampai ke blower, kemudian berjalan kering"],
+            ["Habuk renovasi, simen dan lepa", "Mengeras pada gegelung lembap, menyumbat saliran", "Cucian, ditambah kumbahan saliran bertekanan"],
+            ["Habuk rumah biasa", "Menyumbat penapis dahulu, gegelung perlahan-lahan", "Bilas penapis, cuci sekali setahun"],
+            ["Gris masak", "Melekat pada roda blower dan tidak pernah kering", "Cucian dengan penyahgris, bukan air sahaja"],
+            ["Debunga dari taman atau pokok", "Halus, dan menyuburkan kulat pada gegelung lembap", "Cucian ditambah tabiat berjalan kering"],
+          ],
+        },
+      },
+      {
+        heading: "Minggu udara kembali cerah",
+        paragraphs: [
+          "Kebanyakan kerosakan daripada jerebu berlaku selepas ia berakhir, ketika unit dijalankan keras semula pada gegelung yang bersalut. Lima langkah pada minggu itu, mengikut urutan ini, ialah apa yang menahan bil daripada naik.",
+        ],
+        bullets: [
+          "Bilas penapis dahulu — sebelum mana-mana lawatan juruteknik, dan sebelum ia dijalankan lama.",
+          "Jalankan kipas sahaja selama sejam pada hari kering, untuk mengeluarkan kelembapan dari unit.",
+          "Tempah cucian jika aliran udara jelas lebih lemah daripada tahun lepas, bukan hanya jika berbau.",
+          "Bilas gegelung luaran dengan hos dari dalam ke luar, kuasa dimatikan pada pemutus.",
+          "Ganti penapis jika ia koyak atau tidak lagi mengekalkan bentuknya; penapis longgar membiarkan habuk lalu.",
         ],
       },
     ],
@@ -179,12 +237,85 @@ const post: BlogPost = {
           "每一样都不花多久。全部加起来，也比一块堵死的盘管最后造成的压缩机维修便宜。",
         ],
       },
+      {
+        heading: "三种灰，三种不同的活",
+        paragraphs: [
+          "烟霾、装修灰和家里的普通灰尘，最后都进同一张滤网，但它们对盘管做的事不一样。把它们当成同一种，就是「装修后洗过还臭」和「烟霾后洗过还是不冷」的原因。",
+        ],
+        table: {
+          head: ["进来的是什么", "它做了什么", "什么才清得掉"],
+          rows: [
+            ["烟霾颗粒，细而黏", "糊在盘管正面和风轮上，留得住水", "洗到风轮的清洗，然后开送风吹干"],
+            ["装修灰、水泥和灰泥", "在潮湿的盘管上结硬，堵住排水", "清洗，外加高压疏通排水"],
+            ["普通家用灰尘", "先堵滤网，再慢慢堵盘管", "冲滤网，一年洗机一次"],
+            ["厨房油污", "粘在风轮上，永远不干", "用去油剂洗，光用水不行"],
+            ["花园或树木的花粉", "很细，在潮湿的盘管上养霉", "清洗，加上开送风吹干的习惯"],
+          ],
+        },
+      },
+      {
+        heading: "空气转好那一周",
+        paragraphs: [
+          "烟霾造成的损坏，大多发生在它结束之后 —— 机器又满负荷开起来，盘管却还糊着一层。那一周按这个顺序做五步，帐单才不会跳。",
+        ],
+        bullets: [
+          "先冲滤网 —— 在叫技师之前，也在长时间开机之前。",
+          "挑一个干燥的日子，只开送风一小时，把机器里的水汽带走。",
+          "风量明显比去年弱就预约洗机，不要等到有味道才做。",
+          "室外盘管用水管由内向外冲，先在电闸断电。",
+          "滤网破了、或已经定不住形状就换掉；松垮的滤网等于让灰尘绕过去。",
+        ],
+      },
     ],
   },
   related: {
     services: ["chemicalWash", "servicing"],
     problems: ["weakAirflow", "badSmell"],
   },
-};
+  faqs: {
+    en: [
+      {
+        question: "Is it safe to run the air-cond during the haze?",
+        answer: "Closed windows and a running unit is what most households do, and the filter catches the coarse part. What it does not catch is the fine fraction, and the unit is not a purifier. Run it, rinse the filters more often while the haze lasts, and do not treat the room as filtered air.",
+      },
+      {
+        question: "Does an air purifier make air-cond cleaning unnecessary?",
+        answer: "No, and the two do different jobs. A purifier filters the room; the air-cond filters itself, badly, and then grows mould on the parts it keeps damp. A purifier helps the room and does nothing for the coil, the blower or the drain.",
+      },
+      {
+        question: "Does the outdoor unit need cleaning after haze?",
+        answer: "It needs a rinse if the coil face is visibly dull, because a coated outdoor coil rejects heat more slowly and the compressor runs longer for the same cooling. Power off at the breaker, hose from the inside out, and never with a pressure jet.",
+      },
+    ],
+    ms: [
+      {
+        question: "Adakah selamat menggunakan aircond semasa jerebu?",
+        answer: "Tingkap tertutup dan unit berjalan ialah apa yang kebanyakan rumah lakukan, dan penapis menangkap bahagian kasar. Yang tidak ditangkap ialah pecahan halus, dan unit itu bukan penulen. Jalankan, bilas penapis lebih kerap sepanjang jerebu, dan jangan anggap bilik itu udara bertapis.",
+      },
+      {
+        question: "Adakah penulen udara menjadikan cucian aircond tidak perlu?",
+        answer: "Tidak, dan kedua-duanya melakukan kerja berbeza. Penulen menapis bilik; aircond menapis dirinya sendiri, dengan tidak sempurna, dan kemudian menumbuhkan kulat pada bahagian yang dibiarkannya lembap. Penulen membantu bilik dan tidak melakukan apa-apa untuk gegelung, blower atau saliran.",
+      },
+      {
+        question: "Adakah unit luaran perlu dicuci selepas jerebu?",
+        answer: "Ia perlu dibilas jika muka gegelung kelihatan kusam, kerana gegelung luaran bersalut menolak haba lebih perlahan dan kompressor berjalan lebih lama untuk penyejukan yang sama. Kuasa dimatikan pada pemutus, hos dari dalam ke luar, dan jangan sekali-kali dengan jet tekanan.",
+      },
+    ],
+    zh: [
+      {
+        question: "烟霾期间开冷气安全吗？",
+        answer: "关窗开冷气，是大多数家庭的做法，滤网确实拦下了粗的那部分。拦不住的是细颗粒，而机器本身不是净化器。可以开，烟霾期间更勤地冲滤网，但不要把房间当成「过滤过的空气」。",
+      },
+      {
+        question: "有空气净化器，还需要洗冷气吗？",
+        answer: "需要，两者干的不是一件事。净化器过滤的是房间；冷气过滤的是它自己，而且过滤得很差，然后把留在潮湿处的部位养成霉。净化器帮房间，对盘管、风轮、排水一点忙都帮不上。",
+      },
+      {
+        question: "烟霾过后室外机要洗吗？",
+        answer: "盘管正面明显发暗就该冲一下：外面糊了一层，排热就慢，同样的冷量压缩机要跑更久。做法是电闸断电、由内向外用水管冲，绝不能用高压水枪。",
+      },
+    ],
+  },
+  };
 
 export default post;

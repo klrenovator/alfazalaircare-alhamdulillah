@@ -73,6 +73,36 @@ const post: BlogPost = {
           "A technician who arrives with those facts can bring the right parts. Without them, the first visit is often just a diagnosis — and you pay for the second one too.",
         ],
       },
+      {
+        heading: "The five readings that end the guessing",
+        paragraphs: [
+          "A diagnosis is a set of measurements, not a story. These are the numbers a technician should be writing down, and the fault each one rules out — which is also why a visit with no instruments at all is really a visit that ends in a guess.",
+        ],
+        table: {
+          head: ["Reading", "What it rules out", "If it is wrong"],
+          rows: [
+            ["Suction pressure at the service port", "Undercharge, blockage, a compressor that is not pumping", "Points to gas or compressor, not to the board"],
+            ["Vent temperature minus room temperature", "A unit that is only moving air", "Below 8 degrees means the cooling circuit, not the settings"],
+            ["Compressor current draw", "A seized or shorted compressor", "Out of range means the compressor or its capacitor"],
+            ["Insulation resistance on the motor windings", "A short that trips the breaker when it rains", "Low readings mean the motor, and a part, not a wash"],
+            ["Coil temperature difference, in and out", "A blocked coil that looks clean from outside", "A wide split means the coil needs a wash, not gas"],
+          ],
+        },
+      },
+      {
+        heading: "Five things to hand over at the door",
+        paragraphs: [
+          "Half of a wasted first visit is information the customer had and did not mention. None of these take a phone call to find.",
+        ],
+        bullets: [
+          "The error code, photographed while it is on screen — codes clear when the power is cut.",
+          "When it happens: always, only at night, only after rain, only when the room is full.",
+          "The last service date, and what was done — a wash, a gas top-up, a part.",
+          "The age of the unit and whether the pipe run was ever extended.",
+          "The model number from the nameplate, not from the shop receipt.",
+          "Whether anything was done recently — a wash, a gas top-up, a part, a move to another wall.",
+        ],
+      },
     ],
     ms: [
       {
@@ -118,6 +148,36 @@ const post: BlogPost = {
         paragraphs: [
           "Apabila menelefon, sediakan empat fakta: berapa usia unit, gas atau model apa, suhu lubang angin berbanding suhu bilik, dan bila masalah bermula. Tambah gambar unit dan kod kerosakan jika ada.",
           "Juruteknik yang tiba dengan fakta itu boleh membawa alat ganti yang betul. Tanpanya, lawatan pertama selalunya hanya diagnosis — dan anda membayar untuk yang kedua juga.",
+        ],
+      },
+      {
+        heading: "Lima bacaan yang menamatkan tekaan",
+        paragraphs: [
+          "Diagnosis ialah satu set ukuran, bukan cerita. Ini angka yang patut dicatat juruteknik, dan kerosakan yang disingkirkan oleh setiap satu — itulah juga sebab lawatan tanpa sebarang alat sebenarnya lawatan yang berakhir dengan tekaan.",
+        ],
+        table: {
+          head: ["Bacaan", "Apa yang disingkirkan", "Jika ia salah"],
+          rows: [
+            ["Tekanan sedutan di port servis", "Kurang cas, penyekatan, kompressor yang tidak mengepam", "Menunjuk kepada gas atau kompressor, bukan papan"],
+            ["Suhu lubang angin tolak suhu bilik", "Unit yang hanya menggerakkan udara", "Bawah 8 darjah bermakna litar penyejukan, bukan tetapan"],
+            ["Arus kompressor", "Kompressor yang tersekat atau terpintas", "Di luar julat bermakna kompressor atau kapasitornya"],
+            ["Rintangan penebat pada belitan motor", "Pintasan yang melantik pemutus ketika hujan", "Bacaan rendah bermakna motor dan alat, bukan cucian"],
+            ["Perbezaan suhu gegelung, masuk dan keluar", "Gegelung tersumbat yang kelihatan bersih dari luar", "Beza besar bermakna gegelung perlu dicuci, bukan gas"],
+          ],
+        },
+      },
+      {
+        heading: "Lima perkara untuk diserahkan di pintu",
+        paragraphs: [
+          "Separuh lawatan pertama yang terbuang ialah maklumat yang pelanggan ada tetapi tidak disebut. Tiada satu pun memerlukan panggilan telefon untuk dicari.",
+        ],
+        bullets: [
+          "Kod ralat, digambar semasa ia di skrin — kod hilang apabila kuasa dipotong.",
+          "Bila ia berlaku: selalu, hanya malam, hanya selepas hujan, hanya bila bilik penuh.",
+          "Tarikh servis terakhir, dan apa yang dilakukan — cucian, tambah gas, alat ganti.",
+          "Usia unit dan sama ada laluan paip pernah dipanjangkan.",
+          "Nombor model dari pelekat, bukan dari resit kedai.",
+          "Sama ada apa-apa dibuat baru-baru ini — cucian, tambah gas, alat ganti, pindah ke dinding lain.",
         ],
       },
     ],
@@ -167,12 +227,86 @@ const post: BlogPost = {
           "带着这些信息来的师傅，能带对零件。没有这些，第一次上门往往只是诊断 —— 然后第二次的钱您也要付。",
         ],
       },
+      {
+        heading: "五个读数，让猜测结束",
+        paragraphs: [
+          "诊断是一组测量，不是一个故事。下面是技师该写下来的数字，以及每个数字能排除什么 —— 这也解释了为什么不带仪器的上门，最后只能给一个猜测。",
+        ],
+        table: {
+          head: ["读数", "排除了什么", "如果不对"],
+          rows: [
+            ["检修口的吸气压力", "冷媒不足、堵塞、不打压的压缩机", "指向冷媒或压缩机，不是电板"],
+            ["出风温度减室温", "只是「在吹风」的机器", "低于 8 度，问题在制冷回路，不在设定"],
+            ["压缩机电流", "卡死或短路的压缩机", "超出范围就是压缩机或它的电容"],
+            ["马达绕组的绝缘电阻", "一下雨就跳闸的那种短路", "读数偏低是马达、是零件，不是洗一洗"],
+            ["盘管进出口温差", "外面看着干净、其实堵住的盘管", "温差过大，盘管要洗，不是要加气"],
+          ],
+        },
+      },
+      {
+        heading: "开门时该递过去的五样东西",
+        paragraphs: [
+          "浪费掉的第一趟上门，有一半是客户手上就有、却没说出来的信息。这五样，没有一样需要打电话去查。",
+        ],
+        bullets: [
+          "故障码，趁它还在屏幕上时拍下来 —— 一断电码就没了。",
+          "什么时候发生：每次、只在晚上、只在雨后、只在房间满人的时候。",
+          "上次保养的日期，以及做了什么 —— 洗机、加气、换零件。",
+          "机器的年龄，管路有没有延长过。",
+          "铭牌上的型号，不是店里的收据型号。",
+          "最近有没有动过 —— 洗过机、加过气、换过零件、移到另一面墙。",
+        ],
+      },
     ],
   },
   related: {
     services: ["repair", "servicing"],
     problems: ["notCooling", "tripping", "waterLeaking"],
   },
-};
+  faqs: {
+    en: [
+      {
+        question: "The remote shows an error code. Does that tell me the fault?",
+        answer: "It tells you which circuit the board is unhappy about, which is narrower than it sounds. A code for a sensor does not say whether the sensor, its plug or the board is at fault — that still needs a meter. Photograph it before power is cut, because the code clears.",
+      },
+      {
+        question: "Can I clear a fault by switching off the breaker?",
+        answer: "You can clear the display, and on some faults the unit will run again for a while. If the same code returns within days, nothing was fixed, and each restart on a fault like a low-pressure trip is a chance to damage the compressor.",
+      },
+      {
+        question: "How long should a proper diagnosis take?",
+        answer: "Twenty to forty minutes on a straightforward split: pressures, temperatures, current, then the parts that match. A technician who quotes a repair in three minutes without connecting a gauge is quoting from experience with a different unit.",
+      },
+    ],
+    ms: [
+      {
+        question: "Remote menunjukkan kod ralat. Adakah itu memberitahu kerosakannya?",
+        answer: "Ia memberitahu litar mana yang tidak disenangi papan, yang lebih sempit daripada bunyinya. Kod untuk sensor tidak menyatakan sama ada sensor, plagnya atau papan yang rosak — itu masih memerlukan meter. Gambar sebelum kuasa dipotong, kerana kod itu hilang.",
+      },
+      {
+        question: "Bolehkah saya hapuskan kerosakan dengan mematikan pemutus?",
+        answer: "Anda boleh hapuskan paparan, dan pada sesetengah kerosakan unit akan berjalan semula seketika. Jika kod sama kembali dalam beberapa hari, tiada apa diperbaiki, dan setiap permulaan semula pada kerosakan seperti trip tekanan rendah ialah peluang merosakkan kompressor.",
+      },
+      {
+        question: "Berapa lama diagnosis yang wajar?",
+        answer: "Dua puluh hingga empat puluh minit pada split yang mudah: tekanan, suhu, arus, kemudian alat yang sepadan. Juruteknik yang menyebut pembaikan dalam tiga minit tanpa menyambung gauge sedang menyebut berdasarkan pengalaman dengan unit lain.",
+      },
+    ],
+    zh: [
+      {
+        question: "遥控上出现故障码，就等于知道坏在哪吗？",
+        answer: "它只说明电板对哪个回路不满意，范围比听起来小得多。传感器报码，并不能说明是传感器、插头还是电板 —— 那还是得用表量。断电前先拍照，码会消失。",
+      },
+      {
+        question: "拉闸断电能把故障「清掉」吗？",
+        answer: "能把显示清掉，有些故障下机器还会再跑一阵。如果同一个码几天内又回来，那什么都没修好；而在低压保护这类故障上反复重启，每一次都在赌压缩机。",
+      },
+      {
+        question: "一次像样的诊断要多久？",
+        answer: "普通分体机二十到四十分钟：压力、温度、电流，再对照相应零件。三分钟没接表就报出维修方案的，是在按另一台机器的经验报价。",
+      },
+    ],
+  },
+  };
 
 export default post;

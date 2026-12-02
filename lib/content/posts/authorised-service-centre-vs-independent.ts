@@ -72,8 +72,38 @@ const post: BlogPost = {
         heading: "A decision rule that works",
         paragraphs: [
           "Inside the warranty period, and the fault involves the compressor, the PCB, or refrigerant: go authorised, even if it costs more and takes a week. The claim value dwarfs the difference.",
-          "Out of warranty, routine cleaning and common faults: an independent with a proper invoice, a fixed price list, and a 30-day work guarantee is the better buy nearly every time.",
+          "Out of warranty, routine cleaning and common faults: an independent with a proper invoice, a fixed price list, and a one-month workmanship warranty is the better buy nearly every time.",
           "If you are unsure, ask both for the same thing in writing — diagnosis, price, parts, warranty period — and compare the documents rather than the sales pitch.",
+        ],
+      },
+      {
+        heading: "Which route fits which situation",
+        paragraphs: [
+          "Neither route is right for every case, and the deciding factor is usually the age of the unit and whether a part or a diagnosis is needed.",
+        ],
+        table: {
+          head: ["Situation", "Authorised centre", "Independent"],
+          rows: [
+            ["Unit inside its brand warranty", "Best — the claim is theirs to make", "Possible, but the claim gets complicated"],
+            ["A board or an unusual part", "They stock it, or can order it", "They will look, and may not find it"],
+            ["A leak, a wash, a drain", "Fine, and slower", "Faster and usually cheaper"],
+            ["An eight-year-old unit out of warranty", "Not worth the queue", "Usually the practical choice"],
+            ["A dispute with the installer", "Useful as a second opinion", "Also useful, and easier to book"],
+            ["An office with 40 units", "Worth it for the parts pipeline", "Fine if the contractor is stable"],
+          ],
+        },
+      },
+      {
+        heading: "What to check on any workshop's paperwork",
+        paragraphs: [
+          "The label on the door is not the check. These five are, and all of them are visible before anyone touches the unit.",
+        ],
+        bullets: [
+          "A registered company number, not only a phone number on a sticker.",
+          "A written quotation, with the part number if a part is being replaced.",
+          "A statement of what the warranty covers, and for how long.",
+          "Whether the technician is an employee or a subcontractor on the day.",
+          "An invoice that names the service and the unit, not a round figure.",
         ],
       },
     ],
@@ -126,6 +156,36 @@ const post: BlogPost = {
           "Jika ragu-ragu, minta kedua-duanya memberikan perkara yang sama secara bertulis — diagnosis, harga, alat ganti, tempoh jaminan — dan bandingkan dokumen, bukan jualan.",
         ],
       },
+      {
+        heading: "Laluan mana sesuai untuk situasi mana",
+        paragraphs: [
+          "Tiada satu laluan betul untuk setiap kes, dan faktor penentunya biasanya usia unit dan sama ada alat atau diagnosis diperlukan.",
+        ],
+        table: {
+          head: ["Situasi", "Pusat sah", "Bebas"],
+          rows: [
+            ["Unit dalam waranti jenama", "Terbaik — tuntutan itu milik mereka", "Mungkin, tetapi tuntutan menjadi rumit"],
+            ["Papan atau alat luar biasa", "Mereka menyimpannya, atau boleh memesan", "Mereka akan cari, dan mungkin tidak jumpa"],
+            ["Kebocoran, cucian, saliran", "Boleh, dan lebih lambat", "Lebih cepat dan biasanya lebih murah"],
+            ["Unit lapan tahun luar waranti", "Tidak berbaloi beratur", "Biasanya pilihan praktikal"],
+            ["Pertikaian dengan pemasang", "Berguna sebagai pendapat kedua", "Juga berguna, dan lebih mudah ditempah"],
+            ["Pejabat dengan 40 unit", "Berbaloi untuk saluran alat ganti", "Boleh, jika kontraktor stabil"],
+          ],
+        },
+      },
+      {
+        heading: "Apa yang perlu diperiksa pada kertas kerja mana-mana bengkel",
+        paragraphs: [
+          "Label pada pintu bukan pemeriksaannya. Lima ini ialah, dan semuanya kelihatan sebelum sesiapa menyentuh unit.",
+        ],
+        bullets: [
+          "Nombor syarikat berdaftar, bukan hanya nombor telefon pada pelekat.",
+          "Sebut harga bertulis, dengan nombor alat jika alat diganti.",
+          "Penyataan apa yang dilindungi waranti, dan berapa lama.",
+          "Sama ada juruteknik itu pekerja atau subkontraktor pada hari itu.",
+          "Invois yang menyebut servis dan unit, bukan angka bulat.",
+        ],
+      },
     ],
     zh: [
       {
@@ -176,12 +236,86 @@ const post: BlogPost = {
           "拿不准的时候，让两边用书面报同一件事 —— 诊断、价格、零件、保用期 —— 然后比文件，不比嘴。",
         ],
       },
+      {
+        heading: "哪种情况走哪条路",
+        paragraphs: [
+          "没有一条路适合所有情况，决定因素通常是机龄，以及这次是要零件，还是要诊断。",
+        ],
+        table: {
+          head: ["情况", "授权服务中心", "独立维修"],
+          rows: [
+            ["机器还在品牌保修期内", "最好 —— 索赔是他们去提", "可以，但索赔会变复杂"],
+            ["电板或不常见的零件", "他们有货，或者能订", "他们会去找，可能找不到"],
+            ["漏气、清洗、排水", "可以，只是慢一些", "更快，通常也更便宜"],
+            ["八年、已过保的机器", "不值得排队", "通常是务实的那个选择"],
+            ["和安装方有争议", "适合做第二个意见", "也适合，而且更好约"],
+            ["四十台机的办公室", "零件通道值得", "可以，前提是承包方稳定"],
+          ],
+        },
+      },
+      {
+        heading: "看任何一家工场的文件，看这几样",
+        paragraphs: [
+          "门上的招牌不是检查项。下面五样才是，而且在任何人碰到机器之前都看得到。",
+        ],
+        bullets: [
+          "注册公司编号，不只是贴纸上的电话。",
+          "书面报价；换零件的话，报价上要有零件编号。",
+          "保修保什么、保多久，写清楚。",
+          "当天来的技师，是员工还是外包。",
+          "单据写明做了什么服务、哪台机器，不是一个整数。",
+        ],
+      },
     ],
   },
   related: {
     services: ["repair", "maintenance"],
     problems: ["notCooling", "compressor"],
   },
-};
+  faqs: {
+    en: [
+      {
+        question: "Does using an independent void the brand warranty?",
+        answer: "Not automatically, and the common belief is more absolute than the paperwork. What usually voids a claim is damage caused during the work, or a part that is not the specified one. Keep the invoice, and if the unit is still in warranty, say so before work starts.",
+      },
+      {
+        question: "Can an authorised centre do out-of-warranty repairs?",
+        answer: "Yes, and they will — at their labour rate, which is usually the highest on the market. That is not a criticism; it is what pays for the parts pipeline and the training. Whether it is worth it depends on what has failed.",
+      },
+      {
+        question: "Do independents get genuine parts?",
+        answer: "The good ones do, and will show you the box if you ask. The ones that do not are the reason the question exists: a copied board can work perfectly for a year and then fail in a way that is hard to trace.",
+      },
+    ],
+    ms: [
+      {
+        question: "Adakah menggunakan bengkel bebas membatalkan waranti jenama?",
+        answer: "Tidak secara automatik, dan kepercayaan biasa lebih mutlak daripada kertas kerjanya. Yang biasanya membatalkan tuntutan ialah kerosakan yang disebabkan semasa kerja, atau alat yang bukan spesifikasi. Simpan invois, dan jika unit masih dalam waranti, nyatakan sebelum kerja bermula.",
+      },
+      {
+        question: "Bolehkah pusat sah membuat pembaikan luar waranti?",
+        answer: "Boleh, dan mereka akan buat — pada kadar buruh mereka, yang biasanya paling tinggi di pasaran. Itu bukan kritikan; itulah yang membiayai saluran alat ganti dan latihan. Sama ada ia berbaloi bergantung pada apa yang rosak.",
+      },
+      {
+        question: "Adakah bengkel bebas mendapat alat ganti tulen?",
+        answer: "Yang baik dapat, dan akan tunjukkan kotaknya jika anda tanya. Yang tidak, itulah sebabnya soalan ini wujud: papan tiruan boleh berfungsi sempurna setahun dan kemudian gagal dengan cara yang sukar dikesan.",
+      },
+    ],
+    zh: [
+      {
+        question: "找独立维修，会否让品牌保修失效？",
+        answer: "不会自动失效，而且大家的认知比文件更绝对。真正让索赔失效的，通常是施工过程中造成的损坏，或者用了非指定零件。留好单据；机器还在保修期内，开工前说清楚。",
+      },
+      {
+        question: "授权中心接不接过保的维修？",
+        answer: "接，而且会做 —— 按他们的工时费，通常市场上最高的那档。这不是批评，那笔钱在养零件通道和培训。值不值，看坏的是哪个部件。",
+      },
+      {
+        question: "独立维修拿得到正厂零件吗？",
+        answer: "做得好的拿得到，您问，他会把盒子给您看。拿不到的那些，就是这个问题的由来：仿制电板可能完美工作一年，然后用一种很难追查的方式坏掉。",
+      },
+    ],
+  },
+  };
 
 export default post;

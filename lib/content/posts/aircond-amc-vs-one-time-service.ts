@@ -74,6 +74,50 @@ const post: BlogPost = {
           "For offices and landlords we do the opposite: schedule it, because the failure you prevent is the one that costs a client or a tenant.",
         ],
       },
+      {
+        heading: "What a contract should contain, line by line",
+        paragraphs: [
+          "Two contracts at the same annual price can be worth very different amounts, because the difference is in what happens between visits. Read this against whatever you are being asked to sign.",
+        ],
+        table: {
+          head: ["Line", "A one-off visit", "A contract worth signing"],
+          rows: [
+            ["Scheduling", "You remember, you book", "Booked for you, before the peak month"],
+            ["Drain flush", "Included if asked", "Every visit, written in"],
+            ["Coil wash", "Extra", "One chemical wash a year, named in the scope"],
+            ["Priority", "Join the queue", "A stated response time, not a vague promise"],
+            ["Record", "A receipt", "Per-unit report with photographs"],
+            ["Price", "Per unit, per visit", "Fixed for the term, with what triggers extra work"],
+          ],
+        },
+      },
+      {
+        heading: "Five questions before you sign",
+        paragraphs: [
+          "A contract is a small document with long consequences. These five answers decide whether it will actually be honoured in month eight, when nobody remembers the sales conversation.",
+        ],
+        bullets: [
+          "How many visits, on what months, and who books them?",
+          "Is a chemical wash included, and does it name the blower wheel?",
+          "What is excluded — gas, parts, after-hours access, ledge work?",
+          "What is the response time if a unit fails between visits, and is it written?",
+          "Can the term be ended early, and on what notice?",
+        ],
+      },
+      {
+        heading: "What a visit should look like, if you are watching",
+        paragraphs: [
+          "A contract is only worth the visit behind it, and a visit is easy to judge once you know the sequence. This is the order a service should follow on a wall unit, and none of it needs the technician to narrate it to you.",
+        ],
+        bullets: [
+          "Power off at the breaker, then a check that the remote still shows the fault you reported.",
+          "Filters out, rinsed, and left to dry while the rest of the work happens.",
+          "Casing off, then the drain flushed from the outlet end before the coil is touched.",
+          "Coil and blower washed, water contained, floor and wall covered before any spray.",
+          "Everything back, a temperature reading at the vent, and the drain watched for two minutes.",
+          "A suction pressure reading written on the invoice, so next year starts from a number and not a memory of how it felt last summer.",
+        ],
+      },
     ],
     ms: [
       {
@@ -116,6 +160,50 @@ const post: BlogPost = {
         paragraphs: [
           "Kami menjual kedua-duanya, dan kami memberitahu isi rumah satu unit supaya bermula tanpa kontrak. Tempah cucian kimia setahun sekali, cuci penapis di antaranya, dan jika anda mendapati diri selalu lupa, itulah saat kontrak mula berbaloi dengan harganya.",
           "Untuk pejabat dan tuan rumah, kami sebaliknya: jadualkan, kerana kegagalan yang anda elakkan ialah yang merugikan pelanggan atau penyewa.",
+        ],
+      },
+      {
+        heading: "Apa yang kontrak patut ada, baris demi baris",
+        paragraphs: [
+          "Dua kontrak pada harga tahunan yang sama boleh bernilai sangat berbeza, kerana perbezaannya terletak pada apa yang berlaku antara lawatan. Baca ini terhadap apa sahaja yang diminta anda tandatangani.",
+        ],
+        table: {
+          head: ["Baris", "Lawatan sekali", "Kontrak yang berbaloi ditandatangani"],
+          rows: [
+            ["Penjadualan", "Anda ingat, anda tempah", "Ditempah untuk anda, sebelum bulan puncak"],
+            ["Kumbahan saliran", "Termasuk jika diminta", "Setiap lawatan, tertulis"],
+            ["Cucian gegelung", "Tambahan", "Satu cucian kimia setahun, dinyatakan dalam skop"],
+            ["Keutamaan", "Beratur", "Masa tindak balas yang dinyatakan, bukan janji kabur"],
+            ["Rekod", "Resit", "Laporan seunit dengan gambar"],
+            ["Harga", "Seunit, setiap lawatan", "Tetap untuk tempoh, dengan apa yang mencetuskan kerja tambahan"],
+          ],
+        },
+      },
+      {
+        heading: "Lima soalan sebelum menandatangani",
+        paragraphs: [
+          "Kontrak ialah dokumen kecil dengan akibat panjang. Lima jawapan ini menentukan sama ada ia benar-benar dihormati pada bulan kelapan, ketika tiada siapa ingat perbualan jualan itu.",
+        ],
+        bullets: [
+          "Berapa lawatan, pada bulan apa, dan siapa yang menempahnya?",
+          "Adakah cucian kimia termasuk, dan adakah ia menyebut roda blower?",
+          "Apa yang dikecualikan — gas, alat ganti, akses luar waktu, kerja di birai?",
+          "Apakah masa tindak balas jika unit rosak antara lawatan, dan adakah ia bertulis?",
+          "Bolehkah tempoh ditamatkan lebih awal, dan dengan notis berapa lama?",
+        ],
+      },
+      {
+        heading: "Bagaimana satu lawatan sepatutnya kelihatan, jika anda memerhati",
+        paragraphs: [
+          "Kontrak hanya bernilai lawatan di belakangnya, dan lawatan mudah dinilai setelah anda tahu urutannya. Ini urutan yang patut diikuti servis pada unit dinding, dan tiada satu pun memerlukan juruteknik menceritakannya kepada anda.",
+        ],
+        bullets: [
+          "Kuasa dimatikan pada pemutus, kemudian semakan bahawa remote masih menunjukkan kerosakan yang anda laporkan.",
+          "Penapis ditanggalkan, dibilas, dan dibiarkan kering sementara kerja lain berjalan.",
+          "Selongsong dibuka, kemudian saliran dikumbah dari hujung alur keluar sebelum gegelung disentuh.",
+          "Gegelung dan blower dicuci, air dikawal, lantai dan dinding ditutup sebelum sebarang semburan.",
+          "Semua dipasang semula, bacaan suhu di lubang angin, dan saliran diperhati dua minit.",
+          "Bacaan tekanan sedutan ditulis pada invois, supaya tahun depan bermula dari angka dan bukan ingatan tentang bagaimana rasanya musim panas lalu.",
         ],
       },
     ],
@@ -162,12 +250,100 @@ const post: BlogPost = {
           "对办公室和房东，我们反过来：排进日程。因为您避免掉的那次故障，正是会让客人或租客跑掉的那次。",
         ],
       },
+      {
+        heading: "一份合约该有什么，逐行看",
+        paragraphs: [
+          "两份年费相同的合约，价值可以差很远，差别就在两次上门之间发生了什么。拿这张表去对照您手上要签的那份。",
+        ],
+        table: {
+          head: ["项目", "单次上门", "值得签的合约"],
+          rows: [
+            ["排期", "您记得、您预约", "替你排好，赶在旺季之前"],
+            ["疏通排水", "要求才做", "每次上门都做，写在合约里"],
+            ["盘管清洗", "另外收费", "每年一次化学清洗，写进范围"],
+            ["优先权", "排队", "写明响应时间，而不是模糊的承诺"],
+            ["记录", "一张收据", "按台报告，附照片"],
+            ["价格", "按台、按次", "期限内固定，并写明什么情况会加钱"],
+          ],
+        },
+      },
+      {
+        heading: "签之前问五个问题",
+        paragraphs: [
+          "合约是一份很短、后果很长的文件。这五个答案，决定它在第八个月——没人记得当初谈过什么的时候——还会不会被兑现。",
+        ],
+        bullets: [
+          "几次上门、在哪几个月、由谁预约？",
+          "含不含化学清洗？有没有写明含风轮？",
+          "什么不包含 —— 冷媒、零件、非营业时段进场、机位作业？",
+          "两次上门之间机器坏了，响应时间是多久？有没有写下来？",
+          "可以提前终止吗？要提前多久通知？",
+        ],
+      },
+      {
+        heading: "如果您在旁边看，一次上门该是什么样子",
+        paragraphs: [
+          "合约的价值只在它背后那一趟上门；知道顺序，就很容易判断这一趟做得对不对。挂壁机保养应该按这个顺序走，而且完全不需要师傅讲给您听。",
+        ],
+        bullets: [
+          "先在电闸断电，再确认遥控上还显示着您报的那个故障。",
+          "拆滤网、冲洗，放在一边晾干，其余工作照做。",
+          "拆机壳，然后在碰到盘管之前，先从出口端反向疏通排水。",
+          "洗盘管和风轮，控住水，喷任何药剂之前先铺好地面和墙面。",
+          "全部装回，读出风口温度，并盯着排水看两分钟。",
+          "把吸气压力读数写在单上，明年就从数字开始，而不是从记忆开始。",
+        ],
+      },
     ],
   },
   related: {
     services: ["maintenance", "commercial", "chemicalWash"],
     problems: ["notCooling", "compressor"],
   },
-};
+  faqs: {
+    en: [
+      {
+        question: "Is a contract actually cheaper than paying per visit?",
+        answer: "On paper, usually not — the visits are priced the same or close to it. What a contract buys is the visit happening at all: the drain gets flushed before it stains a ceiling, and the wash lands before December rather than in March. If a contract promises a large discount, read what was removed from the scope to pay for it.",
+      },
+      {
+        question: "Does a contract cover parts and gas?",
+        answer: "Ours does not, and that is deliberate: parts and gas are quoted per fault, with the price agreed before anything is ordered. A contract that includes ‘all parts’ is a contract whose annual fee already contains the average cost of them.",
+      },
+      {
+        question: "Can I cancel a contract mid-term?",
+        answer: "Ask before signing, and get the answer in writing. A provider that will not state an exit condition in the document is telling you what month eight will feel like.",
+      },
+    ],
+    ms: [
+      {
+        question: "Adakah kontrak benar-benar lebih murah daripada bayar setiap lawatan?",
+        answer: "Di atas kertas, biasanya tidak — lawatannya dihargakan sama atau hampir sama. Yang dibeli oleh kontrak ialah lawatan itu berlaku: saliran dikumbah sebelum mengotorkan siling, dan cucian berlaku sebelum Disember dan bukan pada Mac. Jika kontrak menjanjikan diskaun besar, baca apa yang dibuang daripada skop untuk membayarnya.",
+      },
+      {
+        question: "Adakah kontrak meliputi alat ganti dan gas?",
+        answer: "Milik kami tidak, dan itu disengajakan: alat ganti dan gas disebut harga mengikut kerosakan, dengan harga dipersetujui sebelum apa-apa ditempah. Kontrak yang memasukkan ‘semua alat ganti’ ialah kontrak yang fi tahunannya sudah mengandungi kos puratanya.",
+      },
+      {
+        question: "Bolehkah saya membatalkan kontrak pertengahan tempoh?",
+        answer: "Tanya sebelum menandatangani, dan dapatkan jawapannya secara bertulis. Penyedia yang enggan menyatakan syarat keluar dalam dokumen sedang memberitahu anda bagaimana bulan kelapan akan terasa.",
+      },
+    ],
+    zh: [
+      {
+        question: "签合约真的比每次付费便宜吗？",
+        answer: "纸面上通常不会 —— 单次价格一样或差不多。合约买到的是「这一趟会发生」：排水在天花被弄脏之前就通了，清洗赶在十二月而不是三月。如果合约承诺大幅折扣，就去看它为了这个折扣，从服务范围里删掉了什么。",
+      },
+      {
+        question: "合约包含零件和冷媒吗？",
+        answer: "我们的不含，而且是刻意的：零件和冷媒按故障另行报价，订货前先谈定。把「所有零件」写进合约的，年费里其实已经摊进了这些零件的平均成本。",
+      },
+      {
+        question: "可以中途取消合约吗？",
+        answer: "签之前问，并且要书面答复。不愿把退出条件写进文件的供应商，等于在告诉您第八个月会是什么感觉。",
+      },
+    ],
+  },
+  };
 
 export default post;

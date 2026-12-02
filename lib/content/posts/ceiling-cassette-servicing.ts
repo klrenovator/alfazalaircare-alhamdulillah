@@ -76,6 +76,36 @@ const post: BlogPost = {
           "A new cassette is a ceiling job as well as a refrigeration job. Plan it with your fit-out contractor, not in the middle of a trading week.",
         ],
       },
+      {
+        heading: "The parts, and how each one fails",
+        paragraphs: [
+          "A cassette is a wall unit turned upside down and surrounded by a ceiling, and everything that makes it expensive to service lives in that difference. Four parts carry the risk; each fails with a signature you can hear or see.",
+        ],
+        table: {
+          head: ["Part", "How it fails", "Service or replace"],
+          rows: [
+            ["Drain pump", "Runs constantly, or stops and the pan overflows", "Replace the pump, not the unit"],
+            ["Pan and drain tray", "Sludge, then a blocked outlet and a ceiling stain", "Clean, and flush at every service"],
+            ["Blower and scroll", "Dust build-up drops airflow and adds a hum", "Wash with the panel off"],
+            ["Four-way panel clips", "Vibration, then a rattle at the grille", "Reclip, cheap and quick"],
+            ["Coil, all four faces", "One side blocked while three look fine", "Wash all faces, not just the visible one"],
+            ["Condensate float switch", "Fails open, so the pump never starts", "Replace — do not bypass it"],
+          ],
+        },
+      },
+      {
+        heading: "What a cassette service must include",
+        paragraphs: [
+          "The panel is the easy part. Everything below the panel is where the difference between a cheap wash and a proper one shows up, and most of it is invisible from the floor.",
+        ],
+        bullets: [
+          "Panel and filters off, and the four coil faces checked, not just the front.",
+          "Drain pan emptied by hand and flushed, then the pump tested by pouring water.",
+          "Float switch checked, because it is the part that saves the ceiling.",
+          "Blower washed with the scroll, since dust on the scroll is what reduces airflow.",
+          "Ceiling tiles and the surrounding board photographed before and after.",
+        ],
+      },
     ],
     ms: [
       {
@@ -124,6 +154,36 @@ const post: BlogPost = {
           "Karat dalam dulang yang berulang, gegelung yang bocor refrigeran dua musim, atau unit yang papan kawalannya tidak lagi dikeluarkan — itu isyarat penggantian, bukan isyarat servis.",
           "Ganti juga apabila kaset bersaiz salah untuk zon itu. Pejabat kerap mewarisi susun atur di mana dua kaset saling berlawanan, satu membekukan sudut dan satu lagi tidak pernah sampai.",
           "Kaset baharu ialah kerja siling serta kerja penyejukan. Rancangkannya dengan kontraktor ubah suai anda, bukan di tengah minggu perniagaan.",
+        ],
+      },
+      {
+        heading: "Bahagian-bahagiannya, dan bagaimana setiap satu gagal",
+        paragraphs: [
+          "Kaset ialah unit dinding yang diterbalikkan dan dikelilingi siling, dan segala yang menjadikannya mahal untuk diservis terletak pada perbezaan itu. Empat bahagian membawa risiko; setiap satu gagal dengan tanda yang boleh didengar atau dilihat.",
+        ],
+        table: {
+          head: ["Bahagian", "Bagaimana ia gagal", "Servis atau ganti"],
+          rows: [
+            ["Pam saliran", "Berjalan berterusan, atau berhenti dan dulang melimpah", "Ganti pam, bukan unit"],
+            ["Dulang dan bekas saliran", "Enapcemar, kemudian alur tersumbat dan kesan siling", "Cuci, dan kumbah setiap servis"],
+            ["Blower dan scroll", "Habuk terkumpul menurunkan aliran udara dan menambah dengung", "Cuci dengan panel ditanggalkan"],
+            ["Klip panel empat hala", "Getaran, kemudian bergetar pada gril", "Pasang semula klip, murah dan cepat"],
+            ["Gegelung, keempat-empat muka", "Satu sisi tersumbat sementara tiga nampak baik", "Cuci semua muka, bukan yang kelihatan sahaja"],
+            ["Suis apungan kondensat", "Gagal terbuka, jadi pam tidak pernah bermula", "Ganti — jangan pintaskan"],
+          ],
+        },
+      },
+      {
+        heading: "Apa yang mesti termasuk dalam servis kaset",
+        paragraphs: [
+          "Panel ialah bahagian mudah. Segala di bawah panel ialah tempat perbezaan antara cucian murah dan cucian betul kelihatan, dan kebanyakannya tidak kelihatan dari lantai.",
+        ],
+        bullets: [
+          "Panel dan penapis ditanggalkan, dan keempat-empat muka gegelung diperiksa, bukan hanya hadapan.",
+          "Dulang saliran dikosongkan dengan tangan dan dikumbah, kemudian pam diuji dengan menuang air.",
+          "Suis apungan diperiksa, kerana ia bahagian yang menyelamatkan siling.",
+          "Blower dicuci bersama scroll, kerana habuk pada scroll itulah yang mengurangkan aliran udara.",
+          "Jubin siling dan papan sekelilingnya digambar sebelum dan selepas.",
         ],
       },
     ],
@@ -176,12 +236,86 @@ const post: BlogPost = {
           "换卡式机既是冷气工程，也是吊顶工程。跟装修承包商一起排，不要排在营业周的中间。",
         ],
       },
+      {
+        heading: "它的部件，以及各自怎么坏",
+        paragraphs: [
+          "卡式机就是把一台挂壁机倒过来，四周包进天花里；它「洗起来贵」的原因全在这个差别里。四个部件承担风险，每个坏起来都有看得见或听得见的征兆。",
+        ],
+        table: {
+          head: ["部件", "怎么坏", "修还是换"],
+          rows: [
+            ["排水泵", "一直转；或停转后接水盘溢出", "换泵，不是换机"],
+            ["接水盘与排水槽", "积泥，出口堵，然后天花出现水痕", "清洗，每次保养都要疏通"],
+            ["风轮与蜗壳", "积灰使风量下降，还多出一种嗡嗡声", "拆面板后清洗"],
+            ["四方面板的卡扣", "先振动，然后格栅开始咔咔响", "重新上卡扣，便宜又快"],
+            ["盘管，四个面", "三个面看着没事，一面已经堵死", "四面都洗，不是只洗看得见的那面"],
+            ["冷凝水浮子开关", "卡在「开」位，泵永远不启动", "换掉 —— 不许短接"],
+          ],
+        },
+      },
+      {
+        heading: "卡式机保养必须包含什么",
+        paragraphs: [
+          "面板是最容易的部分。面板以下才是「便宜洗」和「认真洗」分界的地方，而那部分从地面上大多看不见。",
+        ],
+        bullets: [
+          "拆面板和滤网，检查盘管的四个面，不只前面。",
+          "用手排空接水盘并冲洗，然后倒水测泵。",
+          "检查浮子开关，它是替您保住天花的那颗零件。",
+          "风轮连同蜗壳一起洗，因为风量下降正是蜗壳上的积灰造成的。",
+          "施工前后，给天花板和周边板拍照。",
+        ],
+      },
     ],
   },
   related: {
     services: ["chemicalWash", "commercial"],
     problems: ["waterLeaking", "badSmell"],
   },
-};
+  faqs: {
+    en: [
+      {
+        question: "Why does a cassette cost more to service than a wall unit?",
+        answer: "Because the work is above a ceiling: the panel comes off, access is from a ladder, the pump has to be tested, and the coil has four faces instead of one. It is more labour and more care, not a premium for the same job.",
+      },
+      {
+        question: "How often does a cassette in an office need a wash?",
+        answer: "Every three to six months in a working office, and the shorter interval applies to units near a pantry, a printer room or a loading area. The pump is the reason the interval is not stretched: a failed pump is a ceiling stain, not a bad smell.",
+      },
+      {
+        question: "Can the panel be cleaned without touching the coil?",
+        answer: "You can wipe the grille, and it will look better for a week. The dust that matters is on the blower and the back faces of the coil, and none of it is reachable with the panel on. That is why a panel wipe is not a service.",
+      },
+    ],
+    ms: [
+      {
+        question: "Kenapa kaset lebih mahal untuk diservis daripada unit dinding?",
+        answer: "Kerana kerjanya di atas siling: panel ditanggalkan, akses dari tangga, pam perlu diuji, dan gegelung ada empat muka dan bukan satu. Ia lebih banyak buruh dan lebih banyak penjagaan, bukan premium untuk kerja yang sama.",
+      },
+      {
+        question: "Berapa kerap kaset di pejabat perlu dicuci?",
+        answer: "Setiap tiga hingga enam bulan di pejabat yang beroperasi, dan selang lebih pendek terpakai untuk unit berhampiran pantri, bilik pencetak atau kawasan pemunggahan. Pam ialah sebab selang itu tidak dipanjangkan: pam yang gagal ialah kesan siling, bukan bau busuk.",
+      },
+      {
+        question: "Bolehkah panel dicuci tanpa menyentuh gegelung?",
+        answer: "Anda boleh lap gril, dan ia akan kelihatan lebih baik untuk seminggu. Habuk yang penting ada pada blower dan muka belakang gegelung, dan tiada satu pun boleh dicapai dengan panel terpasang. Itulah sebabnya lap panel bukan servis.",
+      },
+    ],
+    zh: [
+      {
+        question: "卡式机为什么比挂壁机贵？",
+        answer: "因为活在天花上面：要拆面板、要爬梯、要测泵，盘管是四个面而不是一个。那是更多的工时和更细的手工，不是同一件事卖更贵。",
+      },
+      {
+        question: "办公室的卡式机多久洗一次？",
+        answer: "在正常运转的办公室，三到六个月；靠近茶水间、打印房或卸货区的，取短的那一端。之所以不敢拉长，是因为泵：泵坏了，是天花上的水痕，不是一点味道。",
+      },
+      {
+        question: "不碰盘管，只擦面板行吗？",
+        answer: "格栅可以擦，好看一个星期。真正要紧的灰在风轮和盘管背面，面板不拆，一样都够不着 —— 这就是为什么「擦面板」不算保养。",
+      },
+    ],
+  },
+  };
 
 export default post;

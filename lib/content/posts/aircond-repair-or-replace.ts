@@ -74,6 +74,48 @@ const post: BlogPost = {
           "Then compare that answer with the four facts above rather than with the size of the quote. A RM600 repair on a four-year-old unit is a bargain; a RM250 repair on a twelve-year-old R22 machine that has been repaired twice may not be.",
         ],
       },
+      {
+        heading: "Which part failed decides the answer",
+        paragraphs: [
+          "Two repairs at the same price are not the same decision, because the parts have different futures. This is the same fault list a technician uses when deciding what to recommend — and it is worth seeing before you are told.",
+        ],
+        table: {
+          head: ["Part", "Typical repair", "Replace the unit if"],
+          rows: [
+            ["Capacitor", "Cheap, quick, done on site", "Never because of this alone"],
+            ["Control board (PCB)", "Moderate; availability varies by brand", "The board costs more than half a new unit"],
+            ["Fan motor", "Moderate", "The bearing housing or the bracket is also corroded"],
+            ["Compressor", "Expensive, and only worth it on a sound chassis", "The unit is over eight years old, or already on R22"],
+            ["Coil leak", "Coil replacement", "The chassis, pan or casing is also failing"],
+            ["Drain pan or pipe", "Inexpensive", "Never — this is maintenance, not a rebuild"],
+          ],
+        },
+      },
+      {
+        heading: "The four-question test",
+        paragraphs: [
+          "Ask these in order. The first one that fails ends the discussion, and none of them require trusting the person quoting.",
+        ],
+        bullets: [
+          "Is the repair under half the price of an equivalent new unit, installed?",
+          "Is this the first serious fault in five years, or the third?",
+          "Does the unit use a refrigerant that is still economical — R32 or R410A, not R22?",
+          "Will the parts still exist in three years for this model number?",
+        ],
+      },
+      {
+        heading: "How to get a second opinion without paying twice",
+        paragraphs: [
+          "A second opinion is cheap compared with a wrong replacement, but only if you ask for the same measurements. Otherwise you are comparing two opinions, and opinions are free to disagree.",
+        ],
+        bullets: [
+          "Ask both technicians for the suction pressure reading, written down.",
+          "Ask what the vent-to-room temperature difference was, and at what fan speed.",
+          "Ask whether the fault was confirmed by measurement or by sound.",
+          "Bring the invoice and any part already replaced — a unit on its second board is a different case.",
+          "Do not tell the second technician what the first one recommended; say the symptoms only.",
+        ],
+      },
     ],
     ms: [
       {
@@ -116,6 +158,48 @@ const post: BlogPost = {
         paragraphs: [
           "Tanya juruteknik tiga perkara: apa sebenarnya yang rosak, apa yang menyebabkan ia rosak, dan berapa kos pembaikan sama jika komponen itu rosak lagi tahun depan. Juruteknik yang boleh menjawab soalan kedua sedang mendiagnosis. Yang tidak boleh hanya menukar alat.",
           "Kemudian bandingkan jawapan itu dengan empat fakta di atas, bukan dengan saiz sebut harga. Pembaikan RM600 pada unit berusia empat tahun itu murah; pembaikan RM250 pada mesin R22 berusia dua belas tahun yang sudah dibaiki dua kali mungkin bukan.",
+        ],
+      },
+      {
+        heading: "Bahagian mana yang rosak menentukan jawapannya",
+        paragraphs: [
+          "Dua pembaikan pada harga yang sama bukan keputusan yang sama, kerana bahagian-bahagian itu ada masa depan berbeza. Ini senarai kerosakan yang sama digunakan juruteknik semasa memutuskan apa yang patut dicadangkan — dan ia berbaloi dilihat sebelum anda diberitahu.",
+        ],
+        table: {
+          head: ["Bahagian", "Pembaikan biasa", "Ganti unit jika"],
+          rows: [
+            ["Kapasitor", "Murah, cepat, dibuat di tapak", "Tidak pernah kerana ini sahaja"],
+            ["Papan kawalan (PCB)", "Sederhana; ketersediaan berbeza mengikut jenama", "Papan itu berharga lebih separuh harga unit baharu"],
+            ["Motor kipas", "Sederhana", "Rumah galas atau braketnya juga terhakis"],
+            ["Kompressor", "Mahal, dan berbaloi hanya pada casis yang sihat", "Unit melebihi lapan tahun, atau sudah guna R22"],
+            ["Kebocoran gegelung", "Penggantian gegelung", "Casis, dulang atau selongsong juga sedang gagal"],
+            ["Dulang atau paip saliran", "Tidak mahal", "Tidak pernah — ini penyelenggaraan, bukan bina semula"],
+          ],
+        },
+      },
+      {
+        heading: "Ujian empat soalan",
+        paragraphs: [
+          "Tanya mengikut urutan ini. Soalan pertama yang gagal menamatkan perbincangan, dan tiada satu pun memerlukan anda mempercayai orang yang memberi sebut harga.",
+        ],
+        bullets: [
+          "Adakah pembaikan itu kurang separuh harga unit baharu yang setara, termasuk pemasangan?",
+          "Adakah ini kerosakan serius pertama dalam lima tahun, atau yang ketiga?",
+          "Adakah unit menggunakan refrigeran yang masih ekonomik — R32 atau R410A, bukan R22?",
+          "Adakah alat ganti masih wujud dalam tiga tahun untuk nombor model ini?",
+        ],
+      },
+      {
+        heading: "Cara mendapat pendapat kedua tanpa membayar dua kali",
+        paragraphs: [
+          "Pendapat kedua murah berbanding penggantian yang salah, tetapi hanya jika anda meminta ukuran yang sama. Jika tidak, anda membandingkan dua pendapat, dan pendapat bebas untuk berselisih.",
+        ],
+        bullets: [
+          "Minta kedua-dua juruteknik mencatat bacaan tekanan sedutan.",
+          "Tanya berapa perbezaan suhu lubang angin dengan bilik, dan pada kelajuan kipas apa.",
+          "Tanya sama ada kerosakan disahkan melalui ukuran atau melalui bunyi.",
+          "Bawa invois dan mana-mana alat yang sudah diganti — unit yang sudah ganti papan kedua ialah kes berbeza.",
+          "Jangan beritahu juruteknik kedua apa yang disyorkan yang pertama; sebut simptom sahaja.",
         ],
       },
     ],
@@ -162,12 +246,98 @@ const post: BlogPost = {
           "然后拿这个答案去对照上面四个事实，而不是对照报价的大小。四年的机器花 RM600 修，是划算；十二年 R22 的老机、已经修过两次，花 RM250 修，未必。",
         ],
       },
+      {
+        heading: "坏的是哪个部件，决定答案",
+        paragraphs: [
+          "同样价钱的两项维修，不是同一个决定，因为零件的「将来」不一样。这张表就是技师在判断该建议什么时用的同一份清单 —— 在被别人告知之前，值得自己先看一遍。",
+        ],
+        table: {
+          head: ["部件", "常见维修", "什么情况该换机"],
+          rows: [
+            ["电容", "便宜、快、现场就能换", "绝不因为这一项"],
+            ["控制电板（PCB）", "中等；看品牌有没有货", "电板价格超过新机一半"],
+            ["风扇马达", "中等", "轴承座或支架也锈了"],
+            ["压缩机", "贵，且只有在机器底子好时才值得", "机器超过八年，或已经是 R22"],
+            ["盘管漏", "换盘管", "机架、接水盘或外壳也在坏"],
+            ["接水盘或排水管", "不贵", "绝不 —— 这属于保养，不算重建"],
+          ],
+        },
+      },
+      {
+        heading: "四问测试",
+        paragraphs: [
+          "按顺序问。第一个答不上的问题，讨论就到此为止，而且这四问都不需要您相信报价的人。",
+        ],
+        bullets: [
+          "这笔维修是否低于一台同等新机（含安装）价格的一半？",
+          "这是五年内第一次大故障，还是第三次？",
+          "机器用的冷媒还划算吗 —— R32 或 R410A，而不是 R22？",
+          "三年后这个型号还找得到零件吗？",
+        ],
+      },
+      {
+        heading: "怎么拿到第二个意见，又不必付两次钱",
+        paragraphs: [
+          "比起换错一台机器，第二个意见很便宜 —— 前提是您要求同样的测量数据。否则您比较的是两个意见，而意见本来就允许互相矛盾。",
+        ],
+        bullets: [
+          "请两位技师都把吸气压力读数写下来。",
+          "问出风与室温的温差是多少，在哪个风速下量的。",
+          "问这个故障是靠测量确认的，还是靠听声音判断的。",
+          "带上单据和已经换过的零件 —— 已经换过第二块板子的机器，是另一种情况。",
+          "不要告诉第二位技师第一位建议了什么，只说症状。",
+        ],
+      },
     ],
   },
   related: {
     services: ["repair", "installation", "gasTopUp"],
     problems: ["compressor", "notCooling"],
   },
-};
+  faqs: {
+    en: [
+      {
+        question: "Is replacing a compressor ever the right call?",
+        answer: "Sometimes — on a unit under five years old with clean coils, sound brackets and no history of leaks, a compressor change can buy another five years. On anything older, or on R22, the money is better spent on a new unit, because you would be rebuilding a chassis that is already tired.",
+      },
+      {
+        question: "Can I keep the old unit for spare parts?",
+        answer: "You can, but the parts that fail are rarely the ones that survive. A used outdoor unit on a balcony is also an electrical risk and a rusting liability. If the fault is a board or a fan motor, keeping a scrap compressor buys you nothing.",
+      },
+      {
+        question: "The technician says it cannot be repaired without opening it. Is that acceptable?",
+        answer: "No. A diagnosis before a quotation is the whole job: pressures, insulation test, capacitor reading, coil condition. If nothing was measured, you have been given an opinion, and a second opinion costs RM88 rather than a new unit.",
+      },
+    ],
+    ms: [
+      {
+        question: "Adakah mengganti kompressor pernah menjadi pilihan yang betul?",
+        answer: "Kadang-kadang — pada unit bawah lima tahun dengan gegelung bersih, braket kukuh dan tiada sejarah kebocoran, penggantian kompressor boleh membeli lima tahun lagi. Pada apa-apa yang lebih tua, atau pada R22, wang itu lebih baik untuk unit baharu, kerana anda akan membina semula casis yang sudah letih.",
+      },
+      {
+        question: "Bolehkah saya simpan unit lama untuk alat ganti?",
+        answer: "Boleh, tetapi bahagian yang rosak jarang yang terselamat. Unit luaran terpakai di balkoni juga risiko elektrik dan liabiliti berkarat. Jika kerosakannya papan atau motor kipas, menyimpan kompressor sekerap tidak membeli apa-apa.",
+      },
+      {
+        question: "Juruteknik kata ia tidak boleh dibaiki tanpa membukanya. Adakah itu wajar?",
+        answer: "Tidak. Diagnosis sebelum sebut harga ialah keseluruhan kerja itu: tekanan, ujian penebat, bacaan kapasitor, keadaan gegelung. Jika tiada apa diukur, anda diberi pendapat, dan pendapat kedua berharga RM88 dan bukan sebuah unit baharu.",
+      },
+    ],
+    zh: [
+      {
+        question: "换压缩机什么时候才是对的？",
+        answer: "有时候 —— 五年以内、盘管干净、支架结实、没有漏过气的机器，换压缩机还能再撑五年。更老的、或 R22 的机器，钱花在新机上更值，因为你是在翻修一副已经疲乏的骨架。",
+      },
+      {
+        question: "旧机器可以留下来当零件吗？",
+        answer: "可以，但坏掉的零件，很少是留下来的那些。阳台上摆一台二手室外机，也是电气风险和一个生锈的负担。如果坏的是电板或风扇马达，留一台报废压缩机什么也换不来。",
+      },
+      {
+        question: "师傅说「不拆开就判断不了」，这说得通吗？",
+        answer: "说不通。报价之前的诊断就是整份工作：压力、绝缘测试、电容读数、盘管状况。什么都没量，您拿到的是意见；第二个意见要 RM88，而不是一台新机。",
+      },
+    ],
+  },
+  };
 
 export default post;

@@ -77,6 +77,46 @@ const post: BlogPost = {
           "That is a chemical wash with the unit opened — and if it comes back within a few months after that, the cause is the drain or the ventilation, not the cleaning.",
         ],
       },
+      {
+        heading: "Where mould grows, and why it comes back",
+        paragraphs: [
+          "Mould is not random. It grows on five surfaces in an air-cond, and each one gets wet for a different reason — which is why a wash that only treats the coil fixes the smell for a season, not a year.",
+        ],
+        table: {
+          head: ["Surface", "Why it stays wet", "What actually dries it"],
+          rows: [
+            ["Filter mesh", "Dust holds water against the mesh", "Rinse and dry fully before refitting"],
+            ["Blower wheel", "Airborne spores settle on the blades", "Physical wash with the wheel removed"],
+            ["Back of the coil", "Condensate sits where airflow is weakest", "A wash that reaches behind the coil"],
+            ["Drain pan", "Standing water if the fall is wrong", "Correct the fall, then flush"],
+            ["Ceiling or wall behind the unit", "A slow drip that nobody sees", "Fix the drain, then treat the surface"],
+          ],
+        },
+      },
+      {
+        heading: "The habits that keep it away",
+        paragraphs: [
+          "None of these cost money, and together they do more than any spray on the market. The rule behind all four is the same: do not leave a wet surface inside a closed room.",
+        ],
+        bullets: [
+          "On humid evenings, run the fan for fifteen minutes after switching off cooling.",
+          "Rinse the filters every three to four weeks, and never refit them damp.",
+          "Leave a gap for air — do not seal a room with the unit on a timer and the windows shut for weeks.",
+          "Run a rarely used unit for twenty minutes once a month; a machine that never runs still grows the same film, just slower.",
+        ],
+      },
+      {
+        heading: "The two-month test",
+        paragraphs: [
+          "You do not need to trust a smell to know whether a wash worked. Two months after the visit, run this check — it takes ten minutes and tells you whether the cause was treated or the symptom.",
+        ],
+        bullets: [
+          "Switch the unit on and stand two metres away for the first thirty seconds of fan start.",
+          "Look at the drain outlet: steady drip is normal, an intermittent trickle suggests a partial blockage.",
+          "Slide the filter out and look at the coil behind it; a grey band means airflow is restricted again.",
+          "Smell the air after ten minutes of cooling, not at start-up — start-up smell is the pan.",
+        ],
+      },
     ],
     ms: [
       {
@@ -126,6 +166,46 @@ const post: BlogPost = {
         paragraphs: [
           "Jika bau kembali dalam beberapa hari selepas mencuci penapis, jika anda boleh melihat bintik gelap pada blower melalui grill, atau jika bilik berbau hapak walaupun unit dimatikan, pertumbuhan itu sudah mantap dan perlu dibuang, bukan dirawat.",
           "Itu cucian kimia dengan unit dibuka — dan jika ia kembali dalam beberapa bulan selepas itu, puncanya saliran atau pengudaraan, bukan cucian.",
+        ],
+      },
+      {
+        heading: "Di mana kulat tumbuh, dan kenapa ia kembali",
+        paragraphs: [
+          "Kulat bukan rawak. Ia tumbuh pada lima permukaan dalam aircond, dan setiap satu menjadi basah atas sebab berbeza — itulah sebabnya cucian yang hanya merawat gegelung membaiki bau untuk satu musim, bukan setahun.",
+        ],
+        table: {
+          head: ["Permukaan", "Kenapa ia kekal basah", "Apa yang benar-benar mengeringkannya"],
+          rows: [
+            ["Jaringan penapis", "Habuk menahan air pada jaringan", "Bilas dan keringkan sepenuhnya sebelum pasang semula"],
+            ["Roda blower", "Spora bawaan udara mendap pada bilah", "Cucian fizikal dengan roda ditanggalkan"],
+            ["Belakang gegelung", "Kondensat bertakung di tempat aliran udara paling lemah", "Cucian yang sampai ke belakang gegelung"],
+            ["Dulang saliran", "Air bertakung jika cerunnya salah", "Betulkan cerun, kemudian kumbah"],
+            ["Siling atau dinding di belakang unit", "Titisan perlahan yang tiada siapa nampak", "Betulkan saliran, kemudian rawat permukaan"],
+          ],
+        },
+      },
+      {
+        heading: "Tabiat yang menghalangnya",
+        paragraphs: [
+          "Tiada satu pun berharga wang, dan bersama-sama ia melakukan lebih daripada mana-mana semburan di pasaran. Peraturan di sebalik keempat-empatnya sama: jangan biarkan permukaan basah di dalam bilik tertutup.",
+        ],
+        bullets: [
+          "Pada malam lembap, jalankan kipas lima belas minit selepas mematikan penyejukan.",
+          "Bilas penapis setiap tiga hingga empat minggu, dan jangan sekali-kali memasangnya semasa lembap.",
+          "Beri ruang untuk udara — jangan tutup bilik rapat dengan unit pada pemasa dan tingkap tertutup berminggu-minggu.",
+          "Jalankan unit yang jarang digunakan dua puluh minit sebulan sekali; mesin yang tidak pernah berjalan tetap menumbuhkan filem yang sama, cuma lebih perlahan.",
+        ],
+      },
+      {
+        heading: "Ujian dua bulan",
+        paragraphs: [
+          "Anda tidak perlu mempercayai bau untuk tahu sama ada cucian berkesan. Dua bulan selepas lawatan, buat pemeriksaan ini — ia mengambil sepuluh minit dan memberitahu sama ada puncanya dirawat atau hanya gejalanya.",
+        ],
+        bullets: [
+          "Hidupkan unit dan berdiri dua meter jauhnya pada tiga puluh saat pertama kipas bermula.",
+          "Lihat alur keluar saliran: titisan tetap itu normal, titisan berselang menunjukkan penyekatan separa.",
+          "Tarik penapis keluar dan lihat gegelung di belakangnya; jalur kelabu bermakna aliran udara terhad semula.",
+          "Hidu udara selepas sepuluh minit penyejukan, bukan pada permulaan — bau permulaan ialah dulang.",
         ],
       },
     ],
@@ -179,12 +259,96 @@ const post: BlogPost = {
           "那是一次拆开做的化学清洗；如果几个月后又回来，原因在排水或通风，不在清洗。",
         ],
       },
+      {
+        heading: "霉长在哪里，为什么又回来",
+        paragraphs: [
+          "霉不是随机长的。它在冷气的五个表面上生长，每一个变湿的原因都不同 —— 这就是为什么只处理盘管的清洗，只能把味道压住一季，压不住一年。",
+        ],
+        table: {
+          head: ["表面", "为什么总是湿的", "什么才让它干"],
+          rows: [
+            ["滤网", "灰尘把水留在网眼上", "冲洗后完全晾干再装回"],
+            ["风轮", "空气中的孢子落在叶片上", "拆下风轮做实体清洗"],
+            ["盘管背面", "冷凝水积在风最弱的地方", "要能洗到盘管背面的清洗"],
+            ["接水盘", "坡度错了就积水", "先改正坡度，再疏通"],
+            ["机器后面的天花或墙", "没人看得见的慢滴", "先修排水，再处理表面"],
+          ],
+        },
+      },
+      {
+        heading: "让它不再回来的习惯",
+        paragraphs: [
+          "这四条都不花钱，加起来的功效比市面上任何喷剂都大。背后的规矩只有一句：不要在密闭房间里留下湿的表面。",
+        ],
+        bullets: [
+          "潮湿的晚上，关掉制冷后再开十五分钟送风。",
+          "每三到四周冲一次滤网，绝不在还湿的时候装回去。",
+          "留出通风的余地 —— 不要长期用定时器开机、门窗紧闭地把房间封死。",
+          "很少用的机器每月开二十分钟；从不运转的机器照样长同样的膜，只是慢一点。",
+        ],
+      },
+      {
+        heading: "两个月测试",
+        paragraphs: [
+          "要判断一次清洗有没有用，不必靠鼻子相信。上门两个月后做这套检查 —— 十分钟，就能知道处理的是原因还是症状。",
+        ],
+        bullets: [
+          "开机，在风机启动的头三十秒里，站在两米外。",
+          "看排水出口：稳定滴水是正常的，断断续续说明有部分堵塞。",
+          "抽出滤网看后面的盘管；出现一条灰带，说明风量又被压住了。",
+          "闻味道要在制冷十分钟之后，不是刚开机 —— 开机那一下的味道来自接水盘。",
+        ],
+      },
     ],
   },
   related: {
     services: ["chemicalWash", "servicing"],
     problems: ["badSmell", "weakAirflow"],
   },
-};
+  faqs: {
+    en: [
+      {
+        question: "Does the anti-bacterial or self-clean button stop mould?",
+        answer: "It dries the coil, which helps, and on a clean unit it is a reasonable habit. On a unit that already has a film on the blower wheel, drying it just sets the film harder. The button is maintenance on top of a clean unit, not a replacement for cleaning one.",
+      },
+      {
+        question: "Is mould in an air-cond actually harmful?",
+        answer: "The smell is the obvious part; the exposure is the part people underestimate. Every time the fan starts, spores that have grown on the wheel are blown into the room. For an asthmatic household or a baby room, that is the argument for washing rather than masking.",
+      },
+      {
+        question: "Our unit smells again two months after a wash. What is being missed?",
+        answer: "Usually the drain: if water is not leaving the pan, the pan stays wet and the film rebuilds in weeks. The second possibility is a drain that discharges into the ceiling void, which keeps the space above the unit humid all year.",
+      },
+    ],
+    ms: [
+      {
+        question: "Adakah butang anti-bakteria atau self-clean menghalang kulat?",
+        answer: "Ia mengeringkan gegelung, yang membantu, dan pada unit yang bersih ia tabiat yang wajar. Pada unit yang sudah ada filem pada roda blower, mengeringkannya hanya mengeraskan filem itu. Butang itu penyelenggaraan di atas unit yang bersih, bukan pengganti kerja mencuci.",
+      },
+      {
+        question: "Adakah kulat dalam aircond benar-benar berbahaya?",
+        answer: "Bau ialah bahagian yang jelas; pendedahan ialah bahagian yang orang terlepas pandang. Setiap kali kipas bermula, spora yang tumbuh pada roda itu ditiup ke dalam bilik. Bagi rumah dengan penghidap asma atau bilik bayi, itulah hujah untuk mencuci dan bukan menyembunyikan.",
+      },
+      {
+        question: "Unit kami berbau semula dua bulan selepas cucian. Apa yang terlepas?",
+        answer: "Biasanya saliran: jika air tidak keluar dari dulang, dulang kekal basah dan filem itu terbina semula dalam beberapa minggu. Kemungkinan kedua ialah saliran yang dilepaskan ke dalam ruang siling, yang mengekalkan kelembapan di atas unit sepanjang tahun.",
+      },
+    ],
+    zh: [
+      {
+        question: "抗菌键或自清洁功能能防霉吗？",
+        answer: "它把盘管吹干，有帮助；在干净的机器上算是好习惯。但对风轮上已经有膜的机器，吹干只会把膜定得更牢。这个键是在「干净机器」之上的保养，不是清洗的替代品。",
+      },
+      {
+        question: "冷气里的霉真的有害吗？",
+        answer: "气味是明显的部分，暴露才是大家低估的部分。每次风机启动，长在风轮上的孢子就被吹进房间。家里有哮喘病人或婴儿房，这就是「该洗」而不是「该盖味」的理由。",
+      },
+      {
+        question: "洗完两个月又有味道，漏了什么？",
+        answer: "通常是排水：水没离开接水盘，盘就一直湿，膜几周内就重新长起来。第二种可能是排水排进天花夹层，让机器上方整年都是潮的。",
+      },
+    ],
+  },
+  };
 
 export default post;

@@ -88,6 +88,36 @@ const post: BlogPost = {
           "On a unit older than about ten years, replacing the compressor usually costs more than the machine is worth. On a newer unit it is worth pricing against a new installation — and worth asking why it failed, because a blocked coil or a chronic leak will kill the replacement too.",
         ],
       },
+      {
+        heading: "Five checks before you call anyone",
+        paragraphs: [
+          "Most of the calls we take could be narrowed to one of the seven causes on this page in five minutes, with nothing but a thermometer a hand can hold and a look at the outdoor unit. Do these in order — each one removes a whole group of causes before you spend anything.",
+        ],
+        bullets: [
+          "Confirm the remote is in cool mode, the setpoint is 16 to 22 °C, and the fan is not on low.",
+          "Lift the front panel and look at the filters. Grey and furry means start there.",
+          "Measure the vent temperature against the room temperature; a healthy split is 8 to 11 °C.",
+          "Stand at the outdoor unit: is the fan turning, is the coil clean, is the cover off?",
+          "Look for water in the indoor drain pan, and check whether the breaker has tripped.",
+        ],
+      },
+      {
+        heading: "What the symptom points to, and what it usually costs",
+        paragraphs: [
+          "This is the same information as a table, because a table is how people actually use it on the phone with a technician. The price column is what we charge, not a range invented to look competitive — and the sources are the same ones used on our pricing page.",
+        ],
+        table: {
+          head: ["What you see", "Most likely cause", "Typical cost"],
+          rows: [
+            ["Vent air 8–11 °C colder than the room", "Nothing wrong; look at sizing or heat gain", "No charge"],
+            ["Air not cold at all, fan runs normally", "Capacitor, compressor or gas loss", "RM88 diagnostic"],
+            ["Filters grey, airflow weak", "Blocked filters and coil", "RM99–160"],
+            ["Unit ices up on the indoor coil", "Leak or restricted airflow", "RM88 + repair"],
+            ["Cools 20 minutes, then stops", "Drain float switch tripped", "RM99–160"],
+            ["Trips the breaker on start", "Electrical fault, stop using it", "RM88 diagnostic"],
+          ],
+        },
+      },
     ],
     ms: [
       {
@@ -146,6 +176,36 @@ const post: BlogPost = {
           "Pada unit lebih sepuluh tahun, menggantikan kompressor biasanya lebih mahal daripada nilai mesin. Pada unit baharu ia wajar dibandingkan dengan pemasangan baharu — dan tanya kenapa ia rosak, kerana gegelung tersumbat atau kebocoran kronik akan membunuh pengganti itu juga.",
         ],
       },
+      {
+        heading: "Lima pemeriksaan sebelum anda menghubungi sesiapa",
+        paragraphs: [
+          "Kebanyakan panggilan yang kami terima boleh dihadkan kepada salah satu daripada tujuh punca di halaman ini dalam lima minit, hanya dengan termometer mudah pegang dan satu pandangan pada unit luaran. Lakukan mengikut urutan — setiap satu menyingkirkan satu kumpulan punca sebelum anda berbelanja.",
+        ],
+        bullets: [
+          "Pastikan remote dalam mod sejuk, suhu ditetapkan 16 hingga 22 °C, dan kipas bukan pada tahap rendah.",
+          "Buka panel hadapan dan lihat penapis. Kelabu dan berbulu bermakna mula dari situ.",
+          "Ukur suhu lubang angin berbanding suhu bilik; perbezaan sihat ialah 8 hingga 11 °C.",
+          "Berdiri di unit luaran: kipas berpusing, gegelung bersih, penutup sudah dibuka?",
+          "Periksa air dalam dulang saliran dalaman, dan sama ada pemutus telah trip.",
+        ],
+      },
+      {
+        heading: "Apa yang ditunjukkan oleh simptom, dan berapa kos biasanya",
+        paragraphs: [
+          "Ini maklumat yang sama dalam bentuk jadual, kerana jaduallah cara orang benar-benar menggunakannya semasa bertelefon dengan juruteknik. Lajur harga ialah apa yang kami caj, bukan julat rekaan untuk nampak kompetitif — dan sumbernya sama dengan halaman harga kami.",
+        ],
+        table: {
+          head: ["Apa yang anda lihat", "Punca paling mungkin", "Kos biasa"],
+          rows: [
+            ["Udara lubang angin 8–11 °C lebih sejuk daripada bilik", "Tiada kerosakan; lihat saiz unit atau haba masuk", "Tiada caj"],
+            ["Udara tidak sejuk langsung, kipas berjalan normal", "Kapasitor, kompressor atau kehilangan gas", "Diagnostik RM88"],
+            ["Penapis kelabu, aliran udara lemah", "Penapis dan gegelung tersumbat", "RM99–160"],
+            ["Unit berais pada gegelung dalaman", "Kebocoran atau aliran udara terhad", "RM88 + pembaikan"],
+            ["Sejuk 20 minit, kemudian berhenti", "Suis apungan saliran trip", "RM99–160"],
+            ["Trip pemutus semasa mula", "Kerosakan elektrik, hentikan penggunaan", "Diagnostik RM88"],
+          ],
+        },
+      },
     ],
     zh: [
       {
@@ -203,6 +263,80 @@ const post: BlogPost = {
           "压缩机死了的表现是：室内风照吹，室外风可能也转，风永远只是室温。钳表夹在压缩机线上没有电流、电容良好、电压正常送到端子 —— 这才是证据。",
           "十年以上的机器，换压缩机的钱通常超过机器本身的价值。较新的机器，值得跟换新机比一比价 —— 同时要问清楚它为什么坏，因为堵死的盘管或慢性漏气，会把新压缩机也一起带走。",
         ],
+      },
+      {
+        heading: "打电话之前，先做这五项检查",
+        paragraphs: [
+          "我们接到的电话里，大部分都能在五分钟内归到本页七种原因中的一种 —— 只需要一支手持温度计，外加看一眼室外机。请按顺序做，每做一项就排除一整类原因，然后再谈花钱。",
+        ],
+        bullets: [
+          "确认遥控在制冷模式、设定 16 到 22 °C，风量不在最低档。",
+          "打开面板看滤网。灰白起毛，就从这个开始。",
+          "量出风口温度与室温的差值；健康的差距是 8 到 11 °C。",
+          "走到室外机前：风扇在转吗？盘管干净吗？罩子拿掉了吗？",
+          "看室内接水盘有没有积水，再看电闸有没有跳。",
+        ],
+      },
+      {
+        heading: "症状指向什么，通常要花多少钱",
+        paragraphs: [
+          "同样的信息换成表格，因为大家其实是拿着这张表在电话里和师傅对话的。价格栏是我们实际收的，不是为了让报价看起来有竞争力而编的区间 —— 来源与本站价格页相同。",
+        ],
+        table: {
+          head: ["你看到的", "最可能的原因", "常见费用"],
+          rows: [
+            ["出风比室温低 8–11 °C", "没坏；看匹数是否够、房间是否进热", "不收费"],
+            ["完全不冷，风扇正常转", "电容、压缩机或漏气", "RM88 检测"],
+            ["滤网灰白、风量弱", "滤网与盘管堵塞", "RM99–160"],
+            ["室内盘管结冰", "漏气或风量不足", "RM88 ＋ 维修"],
+            ["冷 20 分钟就停", "排水浮子开关跳开", "RM99–160"],
+            ["启动即跳闸", "电气故障，请先停用", "RM88 检测"],
+          ],
+        },
+      },
+    ],
+  },
+  faqs: {
+    en: [
+      {
+        question: "If the vent air is cold but the room stays warm, is that still a fault?",
+        answer: "Not necessarily a fault in the machine. Cold air that never cools the room usually means the unit is undersized for the space, the room gains heat faster than the unit removes it, or a door or window is open somewhere out of sight. A 1.0HP unit in a west-facing living room with single glazing will lose this argument every afternoon, no matter how often it is washed.",
+      },
+      {
+        question: "Should I keep running a unit that is not cold?",
+        answer: "For a day or two, yes, if the air is still moving and nothing trips. Stop immediately if the indoor coil has iced over, if the breaker trips, or if there is a burning smell — those three are the cases where running it turns a repair into a replacement.",
+      },
+      {
+        question: "Can a unit that is only two years old be the problem?",
+        answer: "It happens more than people expect, and it is almost never the compressor. New units fail on installation details: a flare that was not torqued, a drain with the wrong fall, or a unit charged by feel instead of by weight. The first-month symptoms are documented on our guide to new units that do not cool.",
+      },
+    ],
+    ms: [
+      {
+        question: "Jika udara lubang angin sejuk tetapi bilik kekal panas, adakah itu masih kerosakan?",
+        answer: "Belum tentu kerosakan pada mesin. Udara sejuk yang tidak pernah menyejukkan bilik biasanya bermakna unit terlalu kecil untuk ruang itu, bilik menerima haba lebih cepat daripada unit membuangnya, atau ada pintu atau tingkap terbuka di tempat yang tidak kelihatan. Unit 1.0HP di ruang tamu menghadap matahari barat dengan kaca tunggal akan kalah setiap petang, tidak kira berapa kali dicuci.",
+      },
+      {
+        question: "Patutkah saya terus menghidupkan unit yang tidak sejuk?",
+        answer: "Untuk sehari dua, boleh, jika udara masih bergerak dan tiada apa yang trip. Hentikan serta-merta jika gegelung dalaman sudah berais, jika pemutus trip, atau jika ada bau terbakar — tiga keadaan inilah yang menukar pembaikan kepada penggantian.",
+      },
+      {
+        question: "Bolehkah unit berusia dua tahun sahaja sudah bermasalah?",
+        answer: "Ia berlaku lebih kerap daripada sangkaan orang, dan hampir tidak pernah kompressor. Unit baharu gagal pada butiran pemasangan: flare yang tidak diketatkan dengan tork betul, saliran dengan cerun salah, atau unit yang diisi mengikut rasa dan bukan mengikut berat. Simptom bulan pertama didokumenkan dalam panduan unit baharu kami yang tidak sejuk.",
+      },
+    ],
+    zh: [
+      {
+        question: "出风口是冷的，但房间一直不凉，这也算故障吗？",
+        answer: "不一定是机器故障。风是冷的却始终不凉，通常意味着匹数不够、房间进热比机器排热快，或者某处有门窗没关。1.0 匹机器装在朝西、单层玻璃的客厅，每个下午都会输，洗多少次都一样。",
+      },
+      {
+        question: "不冷的机器还能继续开吗？",
+        answer: "一两天可以，前提是风还在吹、没有跳闸。但如果室内盘管结冰、电闸跳开，或有烧焦味 —— 这三种情况请立刻停用，因为继续开会把「修」变成「换」。",
+      },
+      {
+        question: "才两年的机器也会有问题吗？",
+        answer: "比大家想的常见，而且几乎从来不是压缩机。新机出问题多在安装细节：喇叭口扭力不对、排水坡度做反、凭感觉而不是按重量充注。第一个月的症状，在我们那篇「新机不冷」的指南里写得更细。",
       },
     ],
   },

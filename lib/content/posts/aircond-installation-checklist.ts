@@ -77,6 +77,23 @@ const post: BlogPost = {
           "Window units are the simplest install and still get botched: the frame must be level and sealed, the unit supported from outside, and the drain angled outwards. A window unit that tilts the wrong way drips into the room, and one that is not sealed hums and leaks hot air around the frame.",
         ],
       },
+      {
+        heading: "What a good install looks like from three metres away",
+        paragraphs: [
+          "You do not need to watch every minute, and standing over a crew helps nobody. Walk past the finished work from across the room and look for six things, all of which are visible without opening a panel.",
+        ],
+        table: {
+          head: ["What you see", "What it tells you", "What it means if it is not there"],
+          rows: [
+            ["Pipe trunking level, joints taped evenly", "Care taken with the visible half", "The invisible half was probably rushed too"],
+            ["Insulation covering the whole run, unbroken", "Condensation will not drip inside a wall", "Stained plaster in a year"],
+            ["Drain leaving the unit with a fall", "Water can reach the outlet", "Water in the pan, then on the wall"],
+            ["Bracket level, bolts tight, no shims of wood", "The outdoor unit will not walk itself loose", "Rattle, then a bracket replacement"],
+            ["Cable clipped and entering the unit cleanly", "No strain on the terminal block", "Intermittent faults that are hard to find"],
+            ["Wall patched, floor and furniture clean", "The crew finished rather than left", "You are still finding dust next month"],
+          ],
+        },
+      },
     ],
     ms: [
       {
@@ -127,6 +144,23 @@ const post: BlogPost = {
           "Musim hujan baik untuk kerja dalaman dan berisiko untuk luaran. Jangan biarkan krew memateri atau membuka sistem dalam hujan — kelembapan masuk ke paip. Jika unit luaran mesti dinaikkan, pilih pagi kering.",
           "Unit tingkap ialah pemasangan paling mudah dan masih sering rosak: bingkai mesti rata dan tertutup rapat, unit disokong dari luar, dan saliran dicondongkan ke luar. Unit tingkap yang condong ke arah salah menitis ke dalam bilik, dan yang tidak tertutup rapat berdengung serta membocorkan udara panas di sekeliling bingkai.",
         ],
+      },
+      {
+        heading: "Pemasangan baik kelihatan seperti apa dari tiga meter",
+        paragraphs: [
+          "Anda tidak perlu memerhati setiap minit, dan berdiri di atas krew tidak membantu sesiapa. Lalu di hadapan kerja siap dari seberang bilik dan lihat enam perkara, semuanya kelihatan tanpa membuka panel.",
+        ],
+        table: {
+          head: ["Apa yang anda lihat", "Apa yang ia beritahu", "Apa maksudnya jika tiada"],
+          rows: [
+            ["Trunking paip rata, sambungan ditampal sekata", "Penjagaan pada separuh yang kelihatan", "Separuh yang tidak kelihatan mungkin juga tergesa-gesa"],
+            ["Penebat menutup seluruh laluan, tidak putus", "Kondensat tidak akan menitis dalam dinding", "Lepa berkesan dalam setahun"],
+            ["Saliran keluar dari unit dengan cerun", "Air boleh sampai ke alur keluar", "Air dalam dulang, kemudian pada dinding"],
+            ["Braket rata, bolt ketat, tiada kayu sebagai penyangga", "Unit luaran tidak akan longgar sendiri", "Bergetar, kemudian penggantian braket"],
+            ["Kabel diklip dan masuk ke unit dengan kemas", "Tiada tekanan pada blok terminal", "Kerosakan berselang yang sukar dicari"],
+            ["Dinding ditampal, lantai dan perabot bersih", "Krew menyelesaikan kerja bukan meninggalkannya", "Anda masih menemui habuk bulan depan"],
+          ],
+        },
       },
     ],
     zh: [
@@ -179,12 +213,73 @@ const post: BlogPost = {
           "窗机是最好装的，也照样装坏：框要水平、要封严，机器从外面要有支撑，排水要往外斜。斜错方向的窗机往屋里滴水，没封严的会嗡嗡响、从框缝漏热风。",
         ],
       },
+      {
+        heading: "装得好不好，三米外就看得出来",
+        paragraphs: [
+          "不需要全程盯着，站在旁边看对谁都没好处。站在房间另一头走一遍完工的样子，找这六样，全都不用打开面板就看得见。",
+        ],
+        table: {
+          head: ["你看到的", "它告诉你什么", "没有它意味着"],
+          rows: [
+            ["管槽是平的，接头胶带贴得齐", "看得见的那一半用了心", "看不见的那一半大概也赶了"],
+            ["保温包满整段，没有断口", "冷凝水不会在墙里滴", "一年后墙皮出现水痕"],
+            ["排水带坡度离开机器", "水能流到出口", "水先积在盘里，然后上墙"],
+            ["支架水平、螺栓紧、没有垫木片", "室外机不会自己走松", "先响，然后换支架"],
+            ["电线固定好，进机器的地方干净", "端子排上不受力", "那种查不出来的间歇故障"],
+            ["墙面补好，地面家具清干净", "班组是做完了才走的", "下个月您还在扫灰"],
+          ],
+        },
+      },
     ],
   },
   related: {
     services: ["installation", "servicing"],
     problems: ["waterLeaking", "notCooling"],
   },
-};
+  faqs: {
+    en: [
+      {
+        question: "Do I have to be at home for the whole installation?",
+        answer: "For a single wall unit, the useful times to be there are the first fifteen minutes and the last fifteen. The first is when the position gets fixed, and the last is when the unit is tested and the remote explained. Being present for the middle four hours mostly means standing in a way.",
+      },
+      {
+        question: "What if I spot something wrong after the crew has left?",
+        answer: "Photograph it the same day and send it that evening. Most crews are back in the area within days, and a photograph taken on the day is a much easier conversation than one taken three weeks later when the plaster has dried over the problem.",
+      },
+      {
+        question: "Does the checklist change for a cassette or a ducted unit?",
+        answer: "The visible signs are similar, but the handover is longer: you should see the drain pump tested, the ceiling tiles put back the same way, and a note of which remote or wall controller serves which zone.",
+      },
+    ],
+    ms: [
+      {
+        question: "Perlukah saya berada di rumah sepanjang pemasangan?",
+        answer: "Untuk satu unit dinding, masa berguna untuk hadir ialah lima belas minit pertama dan lima belas minit terakhir. Yang pertama ialah ketika kedudukan ditetapkan, dan yang terakhir ketika unit diuji dan remote dijelaskan. Hadir sepanjang empat jam di tengah kebanyakannya bermakna berdiri dengan cara yang menyusahkan.",
+      },
+      {
+        question: "Bagaimana jika saya nampak sesuatu salah selepas krew beredar?",
+        answer: "Gambar hari yang sama dan hantar pada malam itu. Kebanyakan krew kembali ke kawasan itu dalam beberapa hari, dan gambar yang diambil pada hari itu ialah perbualan yang jauh lebih mudah daripada yang diambil tiga minggu kemudian apabila lepa sudah mengering menutup masalah.",
+      },
+      {
+        question: "Adakah senarai semak berubah untuk unit kaset atau bersalur?",
+        answer: "Tanda yang kelihatan serupa, tetapi serah terima lebih panjang: anda patut melihat pam saliran diuji, jubin siling dipasang semula seperti asal, dan catatan remote atau pengawal dinding mana menyajikan zon mana.",
+      },
+    ],
+    zh: [
+      {
+        question: "安装的时候，我需要全程在家吗？",
+        answer: "单台挂壁机，值得在场的是头十五分钟和最后十五分钟。头一次是定位置，最后一次是试机和讲遥控。中间那四个小时在场，多半只是站在一个碍事的位置。",
+      },
+      {
+        question: "人走了以后才发现问题怎么办？",
+        answer: "当天拍照，当晚就发过去。多数班组几天内还会回到那一区；当天拍的照片，比三周后补拍、墙皮已经干在问题上面，要好谈得多。",
+      },
+      {
+        question: "卡式机或风管机的清单不一样吗？",
+        answer: "看得见的标志类似，但交机更长：您应该看到排水泵被测试、天花板块按原样装回，以及一张写明哪个遥控或墙控管哪个区的记录。",
+      },
+    ],
+  },
+  };
 
 export default post;
