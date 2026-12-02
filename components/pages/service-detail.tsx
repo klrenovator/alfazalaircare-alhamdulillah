@@ -10,17 +10,12 @@ import {
   X,
 } from "lucide-react";
 import { PageHeader } from "@/components/page-header";
+import { FaqList } from "@/components/faq-list";
 import { Illustration, serviceImageAlt, serviceImages } from "@/components/media/illustration";
 import { HomeCta } from "@/components/sections/home-cta";
 import { JsonLd } from "@/components/json-ld";
 import { WhatsAppIcon } from "@/components/icons/whatsapp";
 import { Button } from "@/components/ui/button";
-import {
-  Accordion,
-  AccordionContent,
-  AccordionItem,
-  AccordionTrigger,
-} from "@/components/ui/accordion";
 import { problems, services } from "@/lib/content";
 import { dictionaries } from "@/lib/i18n/dictionary";
 import type { Locale } from "@/lib/i18n/config";
@@ -274,14 +269,7 @@ export function ServiceDetailPage({
             {/* FAQ */}
             <div className="mt-9">
               <h2 className="font-display text-xl font-bold text-ink-950">{u.faq}</h2>
-              <Accordion type="single" collapsible className="mt-4 flex flex-col gap-2">
-                {service.faqs[locale].map((faq, index) => (
-                  <AccordionItem key={faq.question} value={`faq-${index}`}>
-                    <AccordionTrigger>{faq.question}</AccordionTrigger>
-                    <AccordionContent>{faq.answer}</AccordionContent>
-                  </AccordionItem>
-                ))}
-              </Accordion>
+              <FaqList items={service.faqs[locale]} />
             </div>
           </div>
 

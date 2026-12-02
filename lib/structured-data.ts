@@ -118,12 +118,15 @@ export function getServiceSchema({
   description,
   path,
   serviceType,
+  areas,
 }: {
   locale: Locale;
   name: string;
   description: string;
   path: string;
   serviceType: string;
+  /** Override the default KL + Selangor coverage, e.g. on a single area page. */
+  areas?: string[];
 }) {
   return {
     "@type": "Service",
@@ -133,10 +136,10 @@ export function getServiceSchema({
     url: `${siteUrl}${path}`,
     inLanguage: localeMeta[locale].htmlLang,
     provider: { "@id": businessId },
-    areaServed: [
-      { "@type": "AdministrativeArea", name: "Kuala Lumpur" },
-      { "@type": "AdministrativeArea", name: "Selangor" },
-    ],
+    areaServed: (areas ?? ["Kuala Lumpur", "Selangor"]).map((area) => ({
+      "@type": "AdministrativeArea",
+      name: area,
+    })),
     audience: { "@type": "Audience", audienceType: "Residential and commercial air-cond owners" },
   };
 }
@@ -212,7 +215,61 @@ export function getArticleSchema({
   };
 }
 
+/**
+ * Pricing page schema: one Service that owns an OfferCatalog of the published
+ * starting prices. Prices are strings in the content ("RM 160"), so the number
+ * is parsed here and the currency is fixed to MYR — never invent a figure.
+ */
+export function getPricingSchema({
+  locale,
+  path,
+  offers,
+}: {
+  locale: Locale;
+  path: string;
+  offers: { name: string; description: string; price: string; unit?: string }[];
+}) {
+  return {
+    "@type": "Service",
+    "@id": `${siteUrl}${path}#pricing`,
+    name:
+      locale === "en"
+        ? "Air-cond servicing, installation and repair pricing"
+        : locale === "ms"
+          ? "Harga servis, pemasangan dan pembaikan aircond"
+          : "空调保养、安装与维修价格",
+    serviceType: "Air-cond servicing, installation and repair",
+    url: `${siteUrl}${path}`,
+    inLanguage: localeMeta[locale].htmlLang,
+    provider: { "@id": businessId },
+    areaServed: [
+      { "@type": "AdministrativeArea", name: "Kuala Lumpur" },
+      { "@type": "AdministrativeArea", name: "Selangor" },
+    ],
+    hasOfferCatalog: {
+      "@type": "OfferCatalog",
+      name: locale === "en" ? "Starting prices" : locale === "ms" ? "Harga permulaan" : "起始价格",
+      itemListElement: offers.map((offer) => ({
+        "@type": "Offer",
+        name: offer.unit ? `${offer.name} — ${offer.unit}` : offer.name,
+        description: offer.description,
+        price: offer.price.replace(/[^0-9.]/g, ""),
+        priceCurrency: "MYR",
+        availability: "https://schema.org/InStock",
+        priceSpecification: {
+          "@type": "PriceSpecification",
+          price: offer.price.replace(/[^0-9.]/g, ""),
+          priceCurrency: "MYR",
+          valueAddedTaxIncluded: true,
+        },
+        itemOffered: { "@type": "Service", name: offer.name },
+      })),
+    },
+  };
+}
+
 /** Wrap any number of schema nodes in a single @graph document. */
+
 export function graph(nodes: object[]) {
   return {
     "@context": "https://schema.org",

@@ -24,16 +24,37 @@ export const maintenance: ServiceContent = {
       "Air-conditioning fails in a predictable order. Units that are cleaned on schedule rarely develop the blocked drains, seized blowers and compressor strain that produce emergency call-outs in the middle of a heatwave.",
       "Our maintenance plan puts every unit on a fixed servicing cycle with a written checklist per visit. You get the same standard of work each time, a record of what was found, and a single point of contact when something does go wrong.",
       "Plans are priced by the number of units and visits per year. We will recommend the frequency based on how the space is used — a home and a restaurant do not need the same schedule.",
+      "A maintenance plan is not the same product as a one-off service. A service fixes the condition of the unit today; a plan keeps it from reaching the condition where repairs start. The difference shows up in year three, when planned units are still on their original compressor and unplanned ones are being quoted for one.",
+      "What a planned visit includes, every time: filters washed, coil inspected and rinsed, blower checked for coating, drain pan and line flushed and tested with water, gas pressures read against ambient temperature, running current measured, capacitor values checked, outdoor coil cleaned, and the condensate pump tested on cassettes. The list is written down, and it is the same list every visit so results can be compared.",
+      "Frequency is set by usage rather than by a calendar. A bedroom unit running eight hours a night wants a visit every three to four months. A shoplot cassette running twelve hours a day, six days a week wants every eight to ten weeks. A restaurant kitchen unit wants every six to eight weeks and a different cleaning method.",
+      "The commercial value of the plan is the paperwork. Each visit produces a report listing units by label, readings taken, faults found and parts recommended. For a landlord that is evidence at the end of a tenancy; for a business it is an audit trail; for a warranty claim it is the difference between approval and argument.",
+      "Pricing depends on unit count, unit type and visits per year, and we quote it that way rather than advertising a single figure that will not survive contact with your building. Multi-unit properties get a per-unit rate; single homes with two or three units usually do better on a fixed quarterly visit than on a contract.",
+      "One honest caveat: a plan does not make an old machine new. If a unit is already leaking refrigerant or has a failing compressor, the plan will find it faster, not prevent it. We would rather tell you that on the survey than sell you twelve months of visits on a machine that needs replacing.",
+
     ],
     ms: [
       "Aircond rosak mengikut urutan yang boleh dijangka. Unit yang dicuci mengikut jadual jarang mengalami saliran tersumbat, blower tersekat dan tekanan kompressor yang menyebabkan panggilan kecemasan di tengah cuaca panas.",
       "Pelan penyelenggaraan kami meletakkan setiap unit pada kitaran servis tetap dengan senarai semak bertulis setiap lawatan. Anda mendapat standard kerja yang sama setiap kali, rekod apa yang ditemui, dan satu titik hubungan apabila berlaku masalah.",
       "Pelan dinilai mengikut bilangan unit dan lawatan setahun. Kami akan mencadangkan kekerapan berdasarkan cara ruang digunakan — rumah dan restoran tidak memerlukan jadual yang sama.",
+      "Pelan penyelenggaraan bukan produk yang sama dengan servis sekali. Servis membaiki keadaan unit hari ini; pelan menghalangnya daripada sampai ke keadaan yang memerlukan pembaikan. Bezanya kelihatan pada tahun ketiga, apabila unit berpelan masih menggunakan pemampat asal dan unit tanpa pelan sedang disebut harga untuk satu.",
+      "Apa yang termasuk dalam lawatan berpelan, setiap kali: penapis dicuci, gegelung diperiksa dan dibilas, blower diperiksa untuk salutan, dulang dan talian saliran disiram dan diuji dengan air, tekanan gas dibaca berbanding suhu persekitaran, arus berjalan diukur, nilai kapasitor diperiksa, gegelung luaran dicuci, dan pam kondensat diuji pada kaset. Senarai itu ditulis, dan ia senarai yang sama setiap lawatan supaya hasil boleh dibandingkan.",
+      "Kekerapan ditetapkan oleh penggunaan, bukan kalendar. Unit bilik tidur yang berjalan lapan jam semalam memerlukan lawatan setiap tiga hingga empat bulan. Kaset kedai yang berjalan dua belas jam sehari, enam hari seminggu, memerlukan setiap lapan hingga sepuluh minggu. Unit dapur restoran memerlukan setiap enam hingga lapan minggu dengan kaedah cucian berbeza.",
+      "Nilai komersial pelan ini ialah dokumennya. Setiap lawatan menghasilkan laporan yang menyenaraikan unit mengikut label, bacaan yang diambil, kerosakan yang ditemui dan alat ganti yang dicadangkan. Bagi tuan rumah itu bukti di akhir penyewaan; bagi perniagaan ia jejak audit; bagi tuntutan waranti ia perbezaan antara kelulusan dan pertengkaran.",
+      "Harga bergantung pada bilangan unit, jenis unit dan lawatan setahun, dan kami menyebutnya begitu dan bukan mengiklankan satu angka yang tidak akan bertahan apabila berjumpa bangunan anda. Hartanah berbilang unit mendapat kadar seunit; rumah tunggal dengan dua atau tiga unit biasanya lebih baik dengan lawatan suku tahunan tetap daripada kontrak.",
+      "Satu peringatan jujur: pelan tidak menjadikan mesin lama baharu. Jika unit sudah bocor refrigeran atau pemampatnya hampir gagal, pelan akan menemukannya lebih cepat, bukan menghalangnya. Kami lebih suka memberitahu anda semasa tinjauan daripada menjual dua belas bulan lawatan pada mesin yang perlu diganti.",
+
     ],
     zh: [
       "空调的故障是有顺序可循的。按时清洗的机器，很少出现排水堵塞、风轮卡死与压缩机过载 —— 这些正是热浪期间紧急报修的常见原因。",
       "我们的保养合约让每台机器按固定周期保养，每次上门都有书面检查表。您得到一致的服务标准、每次的发现记录，以及出问题时的单一联络窗口。",
       "合约按机器数量与每年上门次数计价。我们会根据空间的使用方式建议频率 —— 住家与餐厅需要的节奏并不相同。",
+      "保养计划跟一次性保养不是同一个产品。保养是处理机器今天的状态；计划是让它永远不要走到需要维修的那一步。差别在第三年才看得出来：有计划的机器还在用原装压缩机，没计划的正在被报价换一台。",
+      "每次计划上门都包含：洗滤网、检查并冲洗盘管、看风轮有没有结层、通并用水测接水盘和排水管、对照环境温度读冷媒压力、量运行电流、测电容值、洗室外盘管，卡式机还要测冷凝水泵。清单是写下来的，而且每次都是同一份，结果才能对比。",
+      "频率按使用量定，不按日历定。一晚开八小时的卧室机，三到四个月一次；一天开十二小时、一周六天的店面卡式机，八到十周一次；餐厅厨房的机器六到八周一次，而且清洗方式不一样。",
+      "计划真正的商业价值是那份记录。每次上门出一份报告：按标签列出机器、记录读数、发现的问题、建议的零件。对房东，这是退租时的证据；对企业，这是审计轨迹；对保用索赔，这是「批」和「吵」之间的差别。",
+      "价格按台数、机型和每年次数算 —— 我们就这样报，而不是登一个遇到你那栋楼就撑不住的单一数字。多台物业按台计价；只有两三台的家庭，固定每季上门通常比签合约划算。",
+      "一句老实话：计划不会让老机器变新。机器已经在漏冷媒、压缩机快不行了，计划能更快发现它，但挡不住它。这种事我们宁愿在勘察时说，也不愿意卖你十二个月的上门。",
+
     ],
   },
   includes: {
@@ -164,16 +185,37 @@ export const residential: ServiceContent = {
       "Homes have a different pattern from offices: fewer hours of use, but far more dirt per hour, because bedroom units pull in dust, skin cells, hair and cooking particles from the whole house.",
       "We size our recommendations to that reality — a bedroom unit needs servicing on a schedule tied to how many hours it runs, not to a fixed calendar. We also work around families, tenants and handover dates.",
       "For landlords, we provide per-unit written records so you can show a tenant or a new buyer exactly what was done and when.",
+      "A home is harder on an air-cond than an office in one specific way: the unit sits in the room where people sleep, shed skin cells, cook and keep pets. A bedroom unit pulls in hair, dust and cooking particles for eight hours a night, and the filter is the only thing standing between that and the coil.",
+      "That is why home servicing is scheduled by hours of use rather than by a yearly date. A bedroom used every night needs attention every three to four months; a guest room used twice a month can stretch to six. We will say which is which instead of selling every unit the same plan.",
+      "Homes also have practical constraints that offices do not: a sleeping baby, a work-from-home call, a tenant who needs notice, a handover date. We book around them, work quietly where it matters, and can service one unit while the rest of the house stays cool.",
+      "For families with young children we pay particular attention to the drain line and the drain pan, because a blocked drain dripping onto a nursery wall is the most common home air-cond problem we see, and the easiest to prevent with a flush at every visit.",
+      "For landlords and agents, every visit produces a per-unit record: what was done, what was found, photographs where relevant, and the next recommended date. At the end of a tenancy that record answers the question every deposit dispute turns on — was the unit maintained or not.",
+      "Cost is per unit, with a small discount from three units upwards. Most landed and condo homes in the Klang Valley have two to four units, and the honest advice is usually to service them all in one visit twice a year plus a deep clean on the units that run every night.",
+
     ],
     ms: [
       "Rumah mempunyai corak berbeza daripada pejabat: jam penggunaan lebih sedikit, tetapi kotoran sejam jauh lebih banyak, kerana unit bilik tidur menarik habuk, sel kulit, rambut dan zarah memasak dari seluruh rumah.",
       "Kami menyesuaikan cadangan dengan realiti itu — unit bilik tidur perlu diservis mengikut jadual yang berkait dengan berapa jam ia berjalan, bukan kalendar tetap. Kami juga menyesuaikan dengan keluarga, penyewa dan tarikh serah kunci.",
       "Untuk tuan rumah, kami menyediakan rekod bertulis setiap unit supaya anda boleh menunjukkan kepada penyewa atau pembeli baharu apa yang telah dilakukan dan bila.",
+      "Rumah lebih keras terhadap aircond daripada pejabat dalam satu perkara khusus: unit itu berada di bilik tempat orang tidur, menanggalkan sel kulit, memasak dan memelihara haiwan. Unit bilik tidur menyedut rambut, habuk dan zarah masakan selama lapan jam semalam, dan penapis ialah satu-satunya penghalang antara itu dan gegelung.",
+      "Sebab itu servis rumah dijadualkan mengikut jam penggunaan dan bukan tarikh tahunan. Bilik tidur yang digunakan setiap malam memerlukan perhatian setiap tiga hingga empat bulan; bilik tetamu yang digunakan dua kali sebulan boleh sampai enam bulan. Kami akan beritahu yang mana satu, bukan menjual pelan sama kepada setiap unit.",
+      "Rumah juga mempunyai kekangan praktikal yang tiada di pejabat: bayi yang sedang tidur, panggilan kerja dari rumah, penyewa yang perlu notis, tarikh serah kunci. Kami menempah mengelilinginya, bekerja senyap di tempat yang penting, dan boleh menservis satu unit sementara seluruh rumah kekal sejuk.",
+      "Bagi keluarga dengan anak kecil, kami memberi perhatian khusus pada talian dan dulang saliran, kerana saliran tersumbat yang menitis ke dinding bilik nurseri ialah masalah aircond rumah paling biasa kami temui, dan paling mudah dicegah dengan siraman pada setiap lawatan.",
+      "Bagi tuan rumah dan ejen, setiap lawatan menghasilkan rekod seunit: apa yang dilakukan, apa yang ditemui, gambar jika berkaitan, dan tarikh cadangan seterusnya. Di akhir penyewaan, rekod itu menjawab soalan yang menjadi asas setiap pertikaian deposit — adakah unit itu diselenggara atau tidak.",
+      "Kos ialah seunit, dengan diskaun kecil bermula tiga unit. Kebanyakan rumah teres dan kondo di Lembah Klang mempunyai dua hingga empat unit, dan nasihat jujur biasanya ialah servis semuanya dalam satu lawatan dua kali setahun serta cucian mendalam pada unit yang berjalan setiap malam.",
+
     ],
     zh: [
       "住家的使用模式与办公室不同：运行时数更少，但单位时间吸入的脏污更多 —— 卧室机把整间屋子的灰尘、皮屑、毛发与厨房微粒都吸进来。",
       "我们的建议贴合这个现实：卧室机的保养周期应跟运行时数挂钩，而不是固定日历。我们也会配合家庭作息、租客与交屋日期安排。",
       "对房东而言，我们提供逐台书面记录，让您能向租客或新买家出示做过什么、何时做的。",
+      "住家对冷气的消耗，在一点上比办公室更狠：机器就装在人们睡觉、掉皮屑、煮饭、养宠物的房间里。卧室机一晚八小时吸进头发、灰尘和油烟粒子，而滤网是这些东西和盘管之间唯一的屏障。",
+      "所以住家保养按使用小时排，不按年度日期排。每晚都用的卧室，三到四个月一次；一个月用两次的客房，可以拉到半年。哪台是哪种，我们会讲清楚，而不是每台都卖同一套计划。",
+      "住家还有些办公室没有的限制：睡着的小孩、在家开会的电话、需要提前通知的租客、交屋日期。我们围着这些排时间，该安静的时候安静，也可以只做一台，让屋里其他地方照样凉着。",
+      "有小孩的家庭，我们会特别看排水管和接水盘 —— 排水堵了往婴儿房墙上滴，是我们见过最常见的住家冷气问题，也是每次上门通一次就能防住的问题。",
+      "房东和中介：每次上门出一份按台的记录 —— 做了什么、发现什么、相关照片、下次建议日期。退租的时候，这份记录回答的正是每个押金争议的核心问题：这台机器到底有没有保养过。",
+      "按台计价，三台起有小折扣。巴生谷的排屋和公寓大多两到四台，老实说通常的建议是：一年两次一次做完，每晚都在跑的那几台加一次深度清洗。",
+
     ],
   },
   includes: {
@@ -240,6 +282,7 @@ export const residential: ServiceContent = {
         answer:
           "Typically two to four wall-mounted units in a half-day, depending on access and condition. Larger homes are usually split across two visits so nothing is rushed.",
       },
+      { question: "Do you charge extra for a second or third unit at the same address?", answer: "No call-out is charged twice for the same visit. Each unit is priced per unit, so three bedroom units in one visit cost three unit prices and one trip — which is why booking them together is cheaper than three separate appointments." },
     ],
     ms: [
       {
@@ -257,6 +300,7 @@ export const residential: ServiceContent = {
         answer:
           "Biasanya dua hingga empat unit dinding dalam separuh hari, bergantung pada akses dan keadaan. Rumah besar biasanya dibahagikan kepada dua lawatan supaya tiada kerja tergesa-gesa.",
       },
+      { question: "Adakah anda mengenakan caj tambahan untuk unit kedua atau ketiga di alamat sama?", answer: "Tiada panggilan dikenakan dua kali untuk lawatan sama. Setiap unit dihargakan seunit, jadi tiga unit bilik tidur dalam satu lawatan berharga tiga harga unit dan satu perjalanan — sebab itu menempah bersama lebih murah daripada tiga janji berasingan." },
     ],
     zh: [
       {
@@ -274,6 +318,7 @@ export const residential: ServiceContent = {
         answer:
           "视位置与状况，半天通常可做二至四台壁挂机。大户型一般拆成两次上门，避免赶工。",
       },
+      { question: "同一个地址第二台、第三台要另外加钱吗？", answer: "同一次上门不会重复收车马费。按台计价，所以一次上门做三台卧室机，就是三个单台价加一趟车 —— 这就是为什么一起约比分开约三次便宜。" },
     ],
   },
 };
@@ -298,16 +343,37 @@ export const commercial: ServiceContent = {
       "Commercial units run longer, filter dirtier air and are judged by customers, not just by the people who pay the bill. A warm dining room or a stuffy clinic waiting area costs revenue every hour it is uncomfortable.",
       "We plan commercial maintenance around your operating hours — before opening, after closing, or during scheduled closures — and we work in zones so part of the premises always stays comfortable.",
       "Every visit produces a written report: units serviced, readings taken, faults found, parts recommended. For managed buildings we can consolidate reports across sites.",
+      "A commercial unit is judged by people who are not paying the bill. A customer in a warm dining room, a patient in a stuffy clinic waiting area, or staff in an office that never quite cools do not care what the servicing cost — they care that it is uncomfortable, and they leave or complain.",
+      "Commercial equipment also runs a different duty cycle. Ten to twelve hours a day, six days a week, with grease in a kitchen, dust in a workshop, lint in a salon and heavy footfall through an open door in retail. A schedule copied from a residential contract will not hold; frequency has to follow the load.",
+      "We plan around trading hours: before opening, after closing, or on a closed day, in zones so part of the premises always stays comfortable. For a shoplot that cannot close, we work one cassette at a time and leave the rest running.",
+      "Every visit produces a written report — units by label, readings, faults, recommended parts, and photographs where a fault is not obvious. Managed buildings get consolidated reports across sites or floors, and accounts teams get a single invoice reference per property.",
+      "For restaurants and food premises, the cleaning method matters as much as the frequency. Grease sets on the coil like a shell and a normal rinse will not touch it; those units need a degreasing chemical clean, and the drain line needs enzyme treatment or it will block within months.",
+      "If you are comparing quotes, compare the scope rather than the headline price: how many visits, which units, whether the drain is flushed and tested, whether readings are recorded, whether cassettes' pumps are checked, and what happens when a unit fails between visits. The cheapest per-visit rate is often the one that quietly excludes half the work.",
+
     ],
     ms: [
       "Unit komersial beroperasi lebih lama, menapis udara lebih kotor dan dinilai oleh pelanggan, bukan hanya oleh pembayar bil. Ruang makan yang panas atau ruang menunggu klinik yang pengap merugikan hasil setiap jam ia tidak selesa.",
       "Kami merancang penyelenggaraan komersial mengikut waktu operasi anda — sebelum buka, selepas tutup, atau semasa penutupan berjadual — dan kami bekerja secara zon supaya sebahagian premis sentiasa selesa.",
       "Setiap lawatan menghasilkan laporan bertulis: unit diservis, bacaan diambil, kerosakan ditemui, alat ganti dicadangkan. Untuk bangunan terurus, kami boleh menggabungkan laporan merentas tapak.",
+      "Unit komersial dinilai oleh orang yang tidak membayar bil. Pelanggan di ruang makan yang panas, pesakit di ruang menunggu klinik yang pengap, atau kakitangan di pejabat yang tidak pernah cukup sejuk tidak peduli berapa kos servis — mereka peduli ia tidak selesa, dan mereka beredar atau mengadu.",
+      "Peralatan komersial juga berjalan kitaran tugas berbeza. Sepuluh hingga dua belas jam sehari, enam hari seminggu, dengan minyak di dapur, habuk di bengkel, bulu di salun dan lalu lintas kaki yang berat melalui pintu terbuka di kedai runcit. Jadual yang disalin dari kontrak kediaman tidak akan bertahan; kekerapan mesti mengikut beban.",
+      "Kami merancang mengikut waktu perniagaan: sebelum buka, selepas tutup, atau pada hari tutup, secara berzon supaya sebahagian premis sentiasa selesa. Bagi kedai yang tidak boleh tutup, kami membuat satu kaset pada satu masa dan membiarkan yang lain berjalan.",
+      "Setiap lawatan menghasilkan laporan bertulis — unit mengikut label, bacaan, kerosakan, alat ganti dicadangkan, dan gambar di tempat kerosakan tidak jelas. Bangunan terurus mendapat laporan disatukan merentasi tapak atau tingkat, dan pasukan akaun mendapat satu rujukan invois setiap hartanah.",
+      "Bagi restoran dan premis makanan, kaedah pembersihan sama penting dengan kekerapan. Minyak mengeras pada gegelung seperti cangkerang dan bilasan biasa tidak akan menyentuhnya; unit itu perlukan cucian kimia penyahgris, dan talian saliran perlukan rawatan enzim atau ia tersumbat dalam beberapa bulan.",
+      "Jika anda membandingkan sebut harga, bandingkan skop dan bukan harga utama: berapa lawatan, unit mana, adakah saliran disiram dan diuji, adakah bacaan direkodkan, adakah pam kaset diperiksa, dan apa berlaku apabila unit rosak antara lawatan. Kadar seunit paling murah selalunya yang senyap-senyap mengecualikan separuh kerja.",
+
     ],
     zh: [
       "商用机运行时间更长、过滤的空气更脏，而且评价来自顾客而非只是付账的人。闷热的餐厅或憋闷的诊所候诊区，每多一小时不适就少一分营收。",
       "我们按您的营业时间规划商用保养 —— 开店前、打烊后，或既定休息日 —— 并分区施工，让场所始终有一部分保持舒适。",
       "每次上门都有书面报告：保养了哪些机器、取得哪些读数、发现哪些故障、建议更换哪些零件。对物业管理项目，我们可跨场地汇总报告。",
+      "商用机器是「不付账单的人」在评判。餐厅里的客人、诊所候诊区的病人、永远差一点凉的办公室员工 —— 他们不关心保养花了多少钱，只关心不舒服，然后走人或者投诉。",
+      "商用设备的运行工况也不一样：一天十到十二小时、一周六天；厨房有油、工场有灰、发廊有毛、零售的门口人流不断。照抄住宅合约的排期撑不住，频率必须跟着负荷走。",
+      "我们按营业时间排：开店前、打烊后、或者休息日，分区做，让场地始终有一部分是舒服的。不能关门的店，就一台一台做，其余照常运行。",
+      "每次上门出一份书面报告 —— 按标签列机器、记录读数、发现问题、建议零件，故障不明显的地方附照片。有管理的楼宇按楼层或项目合并报告，财务那边每个物业一个发票参照号。",
+      "餐厅和食品场所，清洗方式跟频率一样重要。油在盘管上结成壳，普通冲洗碰不动；这类机器要做除油化学清洗，排水管要做酶处理，否则几个月就堵。",
+      "比报价时，比范围，不要比单价：几次、做哪几台、有没有通并测排水、有没有记录读数、卡式机的水泵有没有测、两次上门之间坏了怎么办。最便宜的「每次」单价，往往就是悄悄少做一半工的那一个。",
+
     ],
   },
   includes: {
@@ -382,6 +448,7 @@ export const commercial: ServiceContent = {
         answer:
           "We can schedule multiple sites on a rolling cycle and consolidate reporting. Send us the list of locations and we will propose a plan.",
       },
+      { question: "Can you invoice a company and provide a report per visit?", answer: "Yes. We invoice to the company with its registration details, and each visit produces a written report listing the units by label, readings taken, faults found and parts recommended. Managed buildings can have reports consolidated across floors or sites." },
     ],
     ms: [
       {
@@ -404,6 +471,7 @@ export const commercial: ServiceContent = {
         answer:
           "Kami boleh menjadualkan beberapa tapak secara kitaran bergilir dan menggabungkan pelaporan. Hantar senarai lokasi dan kami akan cadangkan pelan.",
       },
+      { question: "Bolehkah anda menginvois syarikat dan menyediakan laporan setiap lawatan?", answer: "Boleh. Kami menginvois kepada syarikat dengan butiran pendaftarannya, dan setiap lawatan menghasilkan laporan bertulis yang menyenaraikan unit mengikut label, bacaan yang diambil, kerosakan ditemui dan alat ganti dicadangkan. Bangunan terurus boleh mendapat laporan disatukan merentasi tingkat atau tapak." },
     ],
     zh: [
       {
@@ -426,6 +494,7 @@ export const commercial: ServiceContent = {
         answer:
           "我们可以用滚动周期安排多个场地，并汇总报告。把地点清单发给我们，我们会提出方案。",
       },
+      { question: "可以开公司发票、每次上门给报告吗？", answer: "可以。发票开给公司、带注册资料；每次上门出一份书面报告，按标签列机器、记录读数、发现问题和建议零件。有管理的楼宇，报告可以按楼层或项目合并。" },
     ],
   },
 };

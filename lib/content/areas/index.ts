@@ -53,6 +53,65 @@ import {
   ss15SubangJaya,
 } from "@/lib/content/areas/selangor-local";
 import {
+  bandarMenjalara,
+  bukitJalil,
+  desaParkcity,
+  keramat,
+  segambut,
+  sriHartamas,
+} from "@/lib/content/areas/kl-expansion";
+import {
+  jinjang,
+  salakSouth,
+  setiawangsa,
+  sungaiBesi,
+} from "@/lib/content/areas/kl-expansion-b";
+import {
+  dengkil,
+  kundang,
+  kuang,
+  putrajayaPrecincts,
+  salakTinggi,
+} from "@/lib/content/areas/selangor-expansion-f";
+import {
+  elmina,
+  kapar,
+  meru,
+  setiaEcoPark,
+} from "@/lib/content/areas/selangor-expansion-e";
+import {
+  denaiAlam,
+  mutiaraDamansara,
+  pandanIndah,
+  pandanPerdana,
+  tropicana,
+} from "@/lib/content/areas/selangor-expansion-d";
+import {
+  balakong,
+  bandarMahkotaCheras,
+  beranang,
+  serdang,
+  sungaiLong,
+  tamanEquine,
+} from "@/lib/content/areas/selangor-expansion-c";
+import {
+  bandarBotanic,
+  bukitAntarabangsa,
+  bukitTinggi,
+  gombakSetia,
+  pandamaran,
+  tamanMelawati,
+  uluKlang,
+} from "@/lib/content/areas/selangor-expansion-b";
+import {
+  araDamansara,
+  bandarSriDamansara,
+  bukitJelutong,
+  damansaraDamai,
+  kelanaJaya,
+  sungaiBuloh,
+} from "@/lib/content/areas/selangor-expansion";
+import {
   bandarUtama,
   kampungAttap,
   kampungJawa,
@@ -94,6 +153,16 @@ export const areas: AreaContent[] = [
   kampungAttap,
   kampungJawa,
   klSentral,
+  bukitJalil,
+  sriHartamas,
+  desaParkcity,
+  bandarMenjalara,
+  segambut,
+  keramat,
+  setiawangsa,
+  sungaiBesi,
+  salakSouth,
+  jinjang,
 
   // ── Selangor ────────────────────────────────────────────────────────────
   petalingJaya,
@@ -123,6 +192,39 @@ export const areas: AreaContent[] = [
   portKlang,
   bandarUtama,
   putraHeights,
+  kelanaJaya,
+  araDamansara,
+  bandarSriDamansara,
+  damansaraDamai,
+  bukitJelutong,
+  sungaiBuloh,
+  tamanMelawati,
+  gombakSetia,
+  bukitAntarabangsa,
+  uluKlang,
+  bukitTinggi,
+  bandarBotanic,
+  pandamaran,
+  balakong,
+  sungaiLong,
+  bandarMahkotaCheras,
+  serdang,
+  tamanEquine,
+  beranang,
+  pandanIndah,
+  pandanPerdana,
+  tropicana,
+  mutiaraDamansara,
+  denaiAlam,
+  setiaEcoPark,
+  elmina,
+  meru,
+  kapar,
+  kuang,
+  kundang,
+  dengkil,
+  salakTinggi,
+  putrajayaPrecincts,
 
   // ── Federal territory ───────────────────────────────────────────────────
   putrajaya,

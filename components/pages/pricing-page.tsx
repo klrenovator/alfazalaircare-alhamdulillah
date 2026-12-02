@@ -1,12 +1,14 @@
 import Link from "next/link";
 import { ArrowRight, Info, ShieldCheck } from "lucide-react";
 import { PageHeader } from "@/components/page-header";
+import { JsonLd } from "@/components/json-ld";
 import { HomeCta } from "@/components/sections/home-cta";
 import { services } from "@/lib/content";
 import { priceFactors } from "@/lib/content/pricing";
 import { dictionaries } from "@/lib/i18n/dictionary";
 import type { Locale } from "@/lib/i18n/config";
 import { href } from "@/lib/i18n/routes";
+import { getBreadcrumbSchema, getPricingSchema, graph } from "@/lib/structured-data";
 
 const copy = {
   en: {
@@ -144,6 +146,28 @@ export function PricingPage({ locale }: { locale: Locale }) {
 
   return (
     <>
+      <JsonLd
+        id="pricing-schema"
+        data={graph([
+          getPricingSchema({
+            locale,
+            path: href(locale, "pricing"),
+            offers: rows.map((row) => {
+              const service = services.find((item) => item.route === row.route);
+              return {
+                name: service ? service.name[locale] : row.route,
+                description: row.included[locale],
+                price: row.price,
+              };
+            }),
+          }),
+          getBreadcrumbSchema([
+            { name: t.a11y.home, path: href(locale, "home") },
+            { name: t.nav.pricing, path: href(locale, "pricing") },
+          ]),
+        ])}
+      />
+
       <PageHeader
         eyebrow={c.eyebrow}
         title={c.title}

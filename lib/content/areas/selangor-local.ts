@@ -621,6 +621,26 @@ export const kotaKemuning: AreaContent = {
   },
   nearby: ["shah-alam", "setia-alam", "klang", "puchong", "subang-jaya"],
   postcodes: ["40460"],
+  faqs: {
+    en: [
+      {
+        question: "Is a Kota Kemuning condo booking different from a landed house here?",
+        answer: "Yes. The gated precincts and condominium blocks need guard registration, sometimes a JMB permit and lift protection, and most restrict work to weekday hours. A terrace on the older streets is booked directly and can often be done the same week. Tell us which type you are in when you message.",
+      },
+    ],
+    ms: [
+      {
+        question: "Adakah tempahan kondominium di Kota Kemuning berbeza daripada rumah teres di sini?",
+        answer: "Ya. Precinct berpagar dan blok kondominium memerlukan pendaftaran pengawal, kadang-kadang permit JMB dan perlindungan lif, dan kebanyakannya mengehadkan kerja pada hari bekerja. Teres di jalan lama ditempah terus dan selalunya boleh dibuat dalam minggu yang sama. Beritahu jenis kediaman anda semasa menghantar mesej.",
+      },
+    ],
+    zh: [
+      {
+        question: "哥打哥文宁的公寓预约跟这里有地住宅不一样吗？",
+        answer: "不一样。围篱小区与公寓楼要保安登记，有时要 JMB 许可和升降机保护，多数只准工作日施工。老街道上的排屋是直接预约，常常当周就能做。传讯息时告诉我们您属于哪一种。",
+      },
+    ],
+  },
   confirmed: true,
 };
 

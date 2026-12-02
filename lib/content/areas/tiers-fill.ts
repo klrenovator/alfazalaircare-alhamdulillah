@@ -494,6 +494,38 @@ export const putraHeights: AreaContent = {
   },
   nearby: ["puchong", "subang-jaya", "shah-alam", "bandar-sunway", "putrajaya"],
   postcodes: ["47650"],
+  faqs: {
+    en: [
+      {
+        question: "My Putra Heights linked house has five indoor units. Can they all be done in one visit?",
+        answer: "Yes, and that is how it is normally booked. Five units with one or two outdoor condensers is a half-day job, so we plan it as one appointment and price it per indoor unit. Doing them together also catches the real faults, because a weak unit is often a shared condenser problem rather than a fault in the room.",
+      },
+      {
+        question: "How far ahead should I book in Putra Heights?",
+        answer: "For a single unit, a few days is usually enough. For a whole house of four or five units, or anything that needs lift or gate access, give a week. We confirm the slot in writing with the arrival window, so nobody is waiting at home for half a day without knowing when the crew is due.",
+      },
+    ],
+    ms: [
+      {
+        question: "Rumah teres saya di Putra Heights ada lima unit dalaman. Boleh dibuat dalam satu lawatan?",
+        answer: "Boleh, dan begitulah tempahan biasanya dibuat. Lima unit dengan satu atau dua kondenser luar ialah kerja setengah hari, jadi kami rancang sebagai satu temujanji dan harga mengikut unit dalaman. Membuatnya serentak juga mendedahkan kerosakan sebenar, kerana unit lemah selalunya masalah kondenser kongsi.",
+      },
+      {
+        question: "Berapa awal perlu menempah di Putra Heights?",
+        answer: "Untuk satu unit, beberapa hari biasanya cukup. Untuk seluruh rumah empat atau lima unit, atau apa-apa yang memerlukan akses lif atau pintu pagar, beri seminggu. Kami sahkan slot secara bertulis dengan tetingkap ketibaan, supaya tiada siapa menunggu di rumah setengah hari.",
+      },
+    ],
+    zh: [
+      {
+        question: "我在 Putra Heights 的连栋屋有五台室内机，能一次做完吗？",
+        answer: "可以，平常也是这样预约。五台配一到两个室外机是半天的工程，所以我们排成一个预约、按室内机台数计价。一起做也能查出真正的问题，因为某台不冷往往是共用室外机的问题，而不是房间那台坏了。",
+      },
+      {
+        question: "Putra Heights 要提前多久预约？",
+        answer: "单台通常几天就够。整间四五台，或需要电梯、门禁安排的，请给一周。我们会书面确认时段与上门窗口，不会让人在家干等半天不知道师傅几点到。",
+      },
+    ],
+  },
   confirmed: true,
 };
 
@@ -738,6 +770,26 @@ export const kampungAttap: AreaContent = {
   },
   nearby: ["bukit-bintang", "kuala-lumpur-city", "bangsar", "cheras", "setapak"],
   postcodes: ["50460"],
+  faqs: {
+    en: [
+      {
+        question: "Can you work in the pre-war shophouses in Kampung Attap?",
+        answer: "We can, but the building sets the method. Pre-war shophouses here have timber floors, shared party walls and almost no ceiling void, so the pipe runs on the surface and the unit is fixed to the wall rather than hung from a slab. We check the fixing and agree the route with the owner before starting.",
+      },
+    ],
+    ms: [
+      {
+        question: "Bolehkah anda bekerja di lot kedai pra-perang di Kampung Attap?",
+        answer: "Boleh, tetapi bangunannya menentukan kaedah. Lot kedai pra-perang di sini mempunyai lantai kayu, dinding kongsi dan hampir tiada ruang siling, jadi paip dipasang di permukaan dan unit dipasang pada dinding dan bukan digantung dari papak. Kami periksa pengikat dan bersetuju laluan dengan pemilik sebelum bermula.",
+      },
+    ],
+    zh: [
+      {
+        question: "甘榜亚答的战前店屋你们能做吗？",
+        answer: "能，但得照建筑条件来。这里的战前店屋是木楼板、共用隔墙，几乎没有天花夹层，所以管只能明装、机固定在墙上而不是吊在楼板下。开工前我们会先检查固定件，并跟屋主谈好走向。",
+      },
+    ],
+  },
   confirmed: true,
 };
 
@@ -860,5 +912,37 @@ export const kampungJawa: AreaContent = {
   },
   nearby: ["bukit-bintang", "kuala-lumpur-city", "bangsar", "cheras", "kampung-attap"],
   postcodes: ["55100"],
+  faqs: {
+    en: [
+      {
+        question: "The walk-up flats in Kampung Jawa have no lift. Can you still reach the outdoor unit?",
+        answer: "Yes. On these blocks the outdoor unit is usually on an external ledge reached through the kitchen window, so the work is done from the inside with the unit secured rather than hanging outside. It takes longer than a ground-floor job, which is why the floor number is asked at booking.",
+      },
+      {
+        question: "Some shophouses here have been converted into budget rooms. Is that a different job?",
+        answer: "It is. Converted shophouses often have several small units added over the years, sharing one outdoor condenser and one drain. Before quoting we check whether that drain can carry the condensate from all of them, because a wash that clears the coil but not the drain leaves the ceiling stain in place.",
+      },
+    ],
+    ms: [
+      {
+        question: "Flat rumah bertingkat di Kampung Jawa tiada lif. Masih boleh sampai ke unit luar?",
+        answer: "Boleh. Pada blok begini unit luar biasanya terletak di birai luar yang dicapai melalui tingkap dapur, jadi kerja dibuat dari dalam dengan unit dikunci keselamatan dan bukan bergantung di luar. Ia mengambil masa lebih lama daripada kerja di tingkat bawah, sebab itulah nombor tingkat ditanya semasa menempah.",
+      },
+      {
+        question: "Sesetengah kedai di sini telah diubah menjadi bilik sewa murah. Kerjanya berbeza?",
+        answer: "Ya. Kedai yang diubah suai kerap mempunyai beberapa unit kecil ditambah sepanjang tahun, berkongsi satu kondenser luar dan satu saliran. Sebelum sebut harga kami periksa sama ada saliran itu mampu menampung kondensat semua unit, kerana cucian yang membersihkan gegelung tetapi bukan saliran meninggalkan kesan pada siling.",
+      },
+    ],
+    zh: [
+      {
+        question: "甘榜爪哇的无升降机组屋，你们到得了室外机吗？",
+        answer: "到得了。这类楼栋的室外机通常放在外侧平台，要从厨房窗口过去，所以是从室内作业、机组先做好固定，而不是挂在外面。比地面层的工程耗时，这也是预约时要问楼层的原因。",
+      },
+      {
+        question: "这里有些店屋被改成廉价房间，工程不一样吗？",
+        answer: "不一样。改装店屋往往多年陆续加装了好几台小机组，共用一个室外机与一条排水。报价前我们会先确认那条排水能否承受所有机组的冷凝水，因为只清盘管不清排水，天花板的水渍还是留着。",
+      },
+    ],
+  },
   confirmed: true,
 };

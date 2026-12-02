@@ -13,7 +13,7 @@ export const seriKembangan: AreaContent = {
   headline: {
     en: "Air-Cond Service in Seri Kembangan",
     ms: "Servis Aircond di Seri Kembangan",
-    zh: "沙登空调服务",
+    zh: "沙登 · 斯里肯邦安空调服务",
   },
   summary: {
     en: "Seri Kembangan is a student-and-family town — UPM rentals, Balakong industrial lots and old Seri Kembangan shophouses all sit within five minutes of each other.",
@@ -135,6 +135,38 @@ export const seriKembangan: AreaContent = {
   },
   nearby: ["puchong", "cheras", "kajang", "cyberjaya", "subang-jaya"],
   postcodes: ["43300", "43400", "43500"],
+  faqs: {
+    en: [
+      {
+        question: "Can you do a whole row of rental units in Seri Kembangan in one visit?",
+        answer: "Yes, and it is cheaper that way. When several units in the same block are booked together, the access, ladder and cleaning setup is shared, so the second and third units take much less time. Tell us how many units and whether they are in the same block before the visit so the day is planned properly.",
+      },
+      {
+        question: "Parking in Seri Kembangan is tight. Does that affect the booking?",
+        answer: "It changes the timing rather than the price. Around the Serdang and Seri Kembangan shop rows and the market area, the loading bay is only free at certain hours, so we ask for the nearest legal drop-off point and, for condominiums, the visitor bay your management office assigns. That is why the arrival window is agreed in advance.",
+      },
+    ],
+    ms: [
+      {
+        question: "Bolehkah anda servis sederet unit sewa di Seri Kembangan dalam satu lawatan?",
+        answer: "Boleh, dan begitu lebih murah. Apabila beberapa unit dalam blok sama ditempah bersama, akses, tangga dan persediaan cucian dikongsi, jadi unit kedua dan ketiga mengambil masa jauh lebih singkat. Beritahu jumlah unit dan sama ada ia dalam blok sama sebelum lawatan supaya hari itu dirancang dengan betul.",
+      },
+      {
+        question: "Parkir di Seri Kembangan sesak. Adakah ia menjejaskan tempahan?",
+        answer: "Ia mengubah masa, bukan harga. Di sekitar deretan kedai Serdang dan Seri Kembangan serta kawasan pasar, ruang memuat hanya lapang pada waktu tertentu, jadi kami minta titik turun yang sah berhampiran dan, untuk kondominium, petak pelawat yang diberikan pejabat pengurusan. Itulah sebabnya tetingkap ketibaan dipersetujui lebih awal.",
+      },
+    ],
+    zh: [
+      {
+        question: "沙登一带的整排出租单位，你们能一次做完吗？",
+        answer: "可以，而且这样更便宜。同一栋楼几台一起预约，进出、梯子与清洗布置可以共用，第二、第三台所花时间少得多。上门前告诉我们台数、是否同栋，我们才能把那天排好。",
+      },
+      {
+        question: "沙登停车位很紧，会影响预约吗？",
+        answer: "影响的是时间，不是价格。沙登与 Serdang 店屋排和巴刹一带的上落货位只在特定时段空出来，所以我们会先问最近的合法上下车点；公寓则用管理处分配的访客车位。这也是上门时段要事先谈定的原因。",
+      },
+    ],
+  },
   confirmed: true,
 };
 
@@ -269,6 +301,38 @@ export const kajang: AreaContent = {
   },
   nearby: ["seri-kembangan", "cheras", "cyberjaya", "putrajaya", "puchong"],
   postcodes: ["43000", "43650", "43700"],
+  faqs: {
+    en: [
+      {
+        question: "Do you service student rentals in Bandar Baru Bangi and Section 15?",
+        answer: "Yes, and those units are usually the worst kept. A rental with a 1.0 HP unit per room runs past midnight, never gets washed and is often left on with the window open. We can do a block of rooms in one visit, and we tell the landlord which units need an overhaul rather than a wash so money is not spent on the wrong fix.",
+      },
+      {
+        question: "My Kajang shophouse unit sits above a restaurant. Does it need a chemical overhaul?",
+        answer: "Usually, yes. Cooking vapour and grease film clog the coil faster than household dust, and a wash only clears the surface. An overhaul strips the coil and blower back to bare metal, which is the only way to recover airflow once grease has baked on. We check the coil first and say so if a wash is enough.",
+      },
+    ],
+    ms: [
+      {
+        question: "Adakah anda menservis rumah sewa pelajar di Bandar Baru Bangi dan Seksyen 15?",
+        answer: "Ya, dan unit sebegitu biasanya paling teruk dijaga. Rumah sewa dengan unit 1.0 HP sebilik beroperasi lewat malam, jarang dicuci dan sering dibiarkan terpasang dengan tingkap terbuka. Kami boleh buat beberapa bilik dalam satu lawatan, dan kami beritahu tuan rumah unit mana yang perlu overhaul, bukan sekadar cuci, supaya wang tidak dibelanjakan pada pembaikan yang salah.",
+      },
+      {
+        question: "Unit lot kedai saya di Kajang terletak di atas restoran. Perlukah overhaul kimia?",
+        answer: "Biasanya ya. Wap masakan dan lapisan minyak menyumbat gegelung lebih cepat daripada habuk rumah, dan cuci biasa hanya membersihkan permukaan. Overhaul menanggalkan gegelung dan blower sehingga logam kosong, satu-satunya cara memulihkan aliran udara apabila minyak sudah melekat. Kami periksa gegelung dahulu dan beritahu jika cuci sahaja memadai.",
+      },
+    ],
+    zh: [
+      {
+        question: "加影 Bandar Baru Bangi 与第 15 区的学生租屋你们有做吗？",
+        answer: "有，这类机组通常保养得最差。每间房一台 1.0 HP 的租屋，机器常开到半夜，几乎不清洗，还常常开着窗。我们可以一次上门做一整排房间，并告诉房东哪几台需要大修而不是清洗，免得钱花在错误的处理上。",
+      },
+      {
+        question: "我在加影的店屋机组就在餐厅上方，需要化学大修吗？",
+        answer: "通常需要。油烟与油膜堵塞盘管的速度比家用灰尘快，普通清洗只能清表面。大修是把盘管与风轮拆到见金属，油垢烤上之后只有这个办法能恢复风量。我们会先看盘管，如果只需清洗会直接讲。",
+      },
+    ],
+  },
   confirmed: true,
 };
 
@@ -403,6 +467,38 @@ export const cyberjaya: AreaContent = {
   },
   nearby: ["putrajaya", "kajang", "seri-kembangan", "puchong", "subang-jaya"],
   postcodes: ["63000", "63100", "63200"],
+  faqs: {
+    en: [
+      {
+        question: "Cyberjaya offices run long hours. Can servicing happen without taking the floor offline?",
+        answer: "Yes. We stage the work unit by unit so the open-plan floor keeps most of its cooling, and we schedule outside core hours where the building permits it. Ducted and cassette systems with concealed fan coils take longer because ceiling panels come out, so those blocks are booked separately rather than squeezed into a lunch break.",
+      },
+      {
+        question: "What does a Cyberjaya apartment or office suite cost to service?",
+        answer: "A wall-mounted unit in an apartment or office suite is RM99 to service and RM160 for a chemical wash. Multi-split suites are quoted per indoor unit, and the outdoor unit is priced separately when it needs coil cleaning. The one-month workmanship warranty applies to every unit we touch.",
+      },
+    ],
+    ms: [
+      {
+        question: "Pejabat di Cyberjaya beroperasi lama. Bolehkah servis dibuat tanpa menutup ruang kerja?",
+        answer: "Boleh. Kami buat kerja unit demi unit supaya ruang terbuka masih mendapat penyejukan, dan kami jadualkan di luar waktu puncak jika bangunan membenarkannya. Sistem ducted dan kaset dengan gegelung tersembunyi mengambil masa lebih lama kerana panel siling perlu dibuka, jadi blok itu ditempah berasingan.",
+      },
+      {
+        question: "Berapa kos servis apartmen atau bilik pejabat di Cyberjaya?",
+        answer: "Unit dinding di apartmen atau bilik pejabat ialah RM99 untuk servis dan RM160 untuk cuci kimia. Suite multi-split disebut mengikut unit dalaman, dan unit luar disebut berasingan jika gegelungnya perlu dicuci. Waranti kerja tangan satu bulan terpakai pada setiap unit yang kami sentuh.",
+      },
+    ],
+    zh: [
+      {
+        question: "赛城办公室工时长，清洗时能不占掉办公区吗？",
+        answer: "可以。我们逐台施工，开放式办公区大部分时间仍有冷气，建筑允许的话也会约在非高峰时段。风管式与嵌入式机组因为要拆天花板面板，耗时更长，会单独排期，不硬塞进午休时间。",
+      },
+      {
+        question: "赛城的公寓或办公室套间清洗多少钱？",
+        answer: "公寓或办公室套间的壁挂机组清洗 RM99、化学清洗 RM160。多联机套间按每台室内机计，室外机若需要清洗盘管则另行报价。我们动过的每一台机组都包含一个月的工艺保修。",
+      },
+    ],
+  },
   confirmed: true,
 };
 
@@ -536,6 +632,38 @@ export const putrajaya: AreaContent = {
   },
   nearby: ["cyberjaya", "kajang", "seri-kembangan", "puchong", "shah-alam"],
   postcodes: ["62000", "62100", "62200", "62300"],
+  faqs: {
+    en: [
+      {
+        question: "Do you cover every Presint in Putrajaya?",
+        answer: "Yes. We cover Presint 1 through Presint 20, the government quarters, and the apartments and serviced residences around the diplomatic precinct and Precinct 15. Presint numbering changes the parking and the access gate, so tell us the presint and the block when you book and the arrival window is set against that.",
+      },
+      {
+        question: "Work in a Putrajaya government building seems to need approval. What do we prepare?",
+        answer: "You usually need a contractor registration with the building's facility team, a work permit for the day and, for anything above the first floor, lift protection. Give us those requirements with the booking and we send the documents back for approval before the visit. Nobody should arrive at the guardhouse with paperwork missing.",
+      },
+    ],
+    ms: [
+      {
+        question: "Adakah anda meliputi semua Presint di Putrajaya?",
+        answer: "Ya. Kami meliputi Presint 1 hingga Presint 20, kuarters kerajaan, serta apartmen dan kediaman berperkhidmatan di sekitar presint diplomatik dan Presint 15. Nombor presint menentukan parkir dan pintu masuk, jadi beritahu presint dan blok semasa menempah supaya tetingkap ketibaan ditetapkan mengikutnya.",
+      },
+      {
+        question: "Kerja di bangunan kerajaan Putrajaya nampaknya perlu kelulusan. Apa yang perlu disediakan?",
+        answer: "Biasanya pendaftaran kontraktor dengan pasukan fasiliti bangunan, permit kerja untuk hari itu dan, untuk kerja di atas tingkat bawah, perlindungan lif. Berikan keperluan itu semasa menempah dan kami hantar dokumen untuk kelulusan sebelum lawatan. Tiada siapa patut tiba di pondok pengawal dengan dokumen tidak lengkap.",
+      },
+    ],
+    zh: [
+      {
+        question: "布城所有 Presint 你们都有服务吗？",
+        answer: "有。我们覆盖 Presint 1 到 Presint 20、政府宿舍，以及外交区和第 15 区周边的公寓与服务式住宅。不同 Presint 的停车与入口规定不同，预约时告诉我们 Presint 与楼栋，上门时段就按此安排。",
+      },
+      {
+        question: "布城政府大楼的工程似乎需要审批，要准备什么？",
+        answer: "通常需要在大楼设施组登记承包商、当天的施工许可证，二楼以上的工程还要升降机保护。预约时把这些要求告诉我们，我们会先把文件送去审批再上门。不应该有人带着不齐的文件到警卫亭。",
+      },
+    ],
+  },
   confirmed: true,
 };
 
@@ -670,6 +798,38 @@ export const damansara: AreaContent = {
   },
   nearby: ["petaling-jaya", "mont-kiara", "kuala-lumpur-city", "subang-jaya", "bangsar"],
   postcodes: ["47400", "47410", "47800", "47810"],
+  faqs: {
+    en: [
+      {
+        question: "Our Damansara Utama shophouse office cannot close for a day. How do you handle that?",
+        answer: "Converted shophouse offices run their units all day, so we take the system down one indoor unit at a time and keep the rest running. Where the tenancy allows, we book before 9am or after 6pm. Drilling, water supply and disposal are agreed with the landlord or management first, because those rules differ building to building.",
+      },
+      {
+        question: "A clinic in Damansara needs stable humidity. What changes?",
+        answer: "Clinical rooms care about humidity as much as temperature, so we check the drain pan, the coil and the airflow path rather than only the gas pressure. A blocked drain or a fouled coil shows up as a sticky room long before the unit stops cooling. Settings and readings are recorded on the job sheet for the clinic file.",
+      },
+    ],
+    ms: [
+      {
+        question: "Pejabat lot kedai kami di Damansara Utama tidak boleh tutup sehari. Bagaimana anda uruskan?",
+        answer: "Pejabat lot kedai yang diubah suai menggunakan unit sepanjang hari, jadi kami tutup satu unit dalaman pada satu masa dan biarkan yang lain berjalan. Jika tenansi membenarkan, kami tempah sebelum 9 pagi atau selepas 6 petang. Kerja menggerudi, bekalan air dan pembuangan diselaraskan dengan tuan tanah atau pengurusan dahulu kerana peraturannya berbeza setiap bangunan.",
+      },
+      {
+        question: "Klinik di Damansara perlukan kelembapan stabil. Apa yang berbeza?",
+        answer: "Bilik klinikal mementingkan kelembapan selain suhu, jadi kami periksa dulang takungan, gegelung dan laluan aliran udara, bukan hanya tekanan gas. Saliran tersumbat atau gegelung kotor menyebabkan bilik melekit jauh sebelum unit berhenti menyejuk. Tetapan dan bacaan direkod pada helaian kerja untuk fail klinik.",
+      },
+    ],
+    zh: [
+      {
+        question: "我们八打灵再也 Damansara Utama 的店屋办公室不能停业一天，你们怎么安排？",
+        answer: "改装店屋办公室整天都要用冷气，所以我们一次只停一台室内机，其余照常运行。租约允许的话，我们约在早上 9 点前或傍晚 6 点后。钻孔、供水与排水都要先跟业主或管理处谈妥，因为每栋楼的规定不同。",
+      },
+      {
+        question: "八打灵再也的诊所需要湿度稳定，做法有什么不同？",
+        answer: "诊室除了温度，还看重湿度，所以我们会检查接水盘、盘管和送风路径，而不只看雪种压力。排水堵塞或盘管积垢，早在机组不冷之前就会让房间发黏。设定与读数都会写在工单上，方便诊所存档。",
+      },
+    ],
+  },
   confirmed: true,
 };
 
@@ -804,5 +964,37 @@ export const sunway: AreaContent = {
   },
   nearby: ["subang-jaya", "petaling-jaya", "puchong", "shah-alam", "klang"],
   postcodes: ["47500", "46150"],
+  faqs: {
+    en: [
+      {
+        question: "Can you work around a campus or hospital operating schedule in Bandar Sunway?",
+        answer: "Yes. Tenancies inside the precinct rarely have a quiet hour, so we book slots before opening or after closing rather than turning up mid-shift. Tell us the building, the floor and the hours your management office allows, and the arrival window is fixed before anyone is dispatched. Lift protection and permit fees are quoted up front.",
+      },
+      {
+        question: "What does a normal Bandar Sunway job cost?",
+        answer: "A wall-mounted unit is RM99 to service, RM160 for a chemical wash and RM220 for a chemical overhaul. Ceiling cassettes take longer because the ceiling void and drain pan both need opening, so they are quoted after we see the installation. The workmanship warranty is one month on every job.",
+      },
+    ],
+    ms: [
+      {
+        question: "Bolehkah anda mengikut jadual operasi kampus atau hospital di Bandar Sunway?",
+        answer: "Boleh. Premis dalam presint ini jarang ada waktu tenang, jadi kami menempah slot sebelum dibuka atau selepas ditutup, bukan datang di tengah syif. Beritahu bangunan, tingkat dan waktu yang dibenarkan pejabat pengurusan, dan tetingkap ketibaan dikunci sebelum sesiapa dihantar. Yuran permit dan perlindungan lif disebut awal.",
+      },
+      {
+        question: "Berapa kos kerja biasa di Bandar Sunway?",
+        answer: "Unit dinding RM99 untuk servis, RM160 cuci kimia dan RM220 overhaul kimia. Kaset siling mengambil masa lebih lama kerana ruang siling dan dulang takungan perlu dibuka, jadi ia disebut harga selepas kami lihat pemasangannya. Waranti kerja tangan ialah satu bulan untuk setiap kerja.",
+      },
+    ],
+    zh: [
+      {
+        question: "双威城校园或医院的运作时间，你们能配合吗？",
+        answer: "可以。这个区域内的场所几乎没有空档时段，所以我们预约在开门前或打烊后，而不是在班次中间上门。告诉我们大楼、楼层与管理处允许的时段，出车之前上门窗口就会确定。升降机保护与许可证费用会事先报出。",
+      },
+      {
+        question: "双威城一般的工程收费多少？",
+        answer: "壁挂式机组清洗 RM99、化学清洗 RM160、化学大修 RM220。天花板嵌入式机组因为要打开天花板夹层与接水盘，耗时更长，看过现场安装后才报价。每一项工程的工艺保修都是一个月。",
+      },
+    ],
+  },
   confirmed: true,
 };
