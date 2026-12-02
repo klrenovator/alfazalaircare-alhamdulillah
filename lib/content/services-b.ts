@@ -127,6 +127,16 @@ export const chemicalOverhaul: ServiceContent = {
         answer:
           "We recover the refrigerant into a cylinder before dismantling and recharge it afterwards, topping up only what was lost. A properly done overhaul does not dump refrigerant into the atmosphere.",
       },
+      {
+        question: "How long does an overhaul take, and will the room be unusable?",
+        answer:
+          "One wall-mounted unit takes three to five hours including removal, cleaning, refitting and a pressure test. The room stays usable — the unit is off the wall, not the power to the house — but there will be water and sheeting on the floor while it is being washed, so move anything you do not want splashed.",
+      },
+      {
+        question: "Is gas included in an overhaul?",
+        answer:
+          "The unit is reassembled, vacuumed and pressure-tested, and the charge is set to the weight on the nameplate. If the circuit needed more refrigerant than a standard recharge, that is quoted separately and agreed before we start, because a system that needs gas is a system with a leak to find.",
+      },
     ],
     ms: [
       {
@@ -144,6 +154,16 @@ export const chemicalOverhaul: ServiceContent = {
         answer:
           "Kami memulihkan refrigeran ke dalam silinder sebelum menanggalkan dan mengisinya semula selepas itu, hanya menambah apa yang hilang. Overhaul yang betul tidak melepaskan refrigeran ke atmosfera.",
       },
+      {
+        question: "Berapa lama overhaul mengambil masa, dan adakah bilik tidak boleh digunakan?",
+        answer:
+          "Satu unit dinding mengambil tiga hingga lima jam termasuk menanggalkan, mencuci, memasang semula dan ujian tekanan. Bilik masih boleh digunakan — yang ditanggalkan ialah unit, bukan bekalan elektrik rumah — tetapi akan ada air dan kain pelindung di lantai semasa cucian, jadi jauhkan barang yang tidak mahu terkena percikan.",
+      },
+      {
+        question: "Adakah gas termasuk dalam overhaul?",
+        answer:
+          "Unit dipasang semula, divakum dan diuji tekanan, dan cas ditetapkan mengikut berat pada plat nama. Jika litar memerlukan lebih banyak refrigeran daripada cas standard, ia disebut harga berasingan dan dipersetujui sebelum kami mula, kerana sistem yang perlu gas ialah sistem yang ada kebocoran untuk dicari.",
+      },
     ],
     zh: [
       {
@@ -160,6 +180,16 @@ export const chemicalOverhaul: ServiceContent = {
         question: "冷媒会流失吗？",
         answer:
           "我们会在拆卸前把冷媒回收进钢瓶，装回后再充注，只补充实际损耗的部分。规范施工不会把冷媒排放到大气中。",
+      },
+      {
+        question: "深度翻新要多久？房间还能用吗？",
+        answer:
+          "一台壁挂机三到五小时，包括拆机、清洗、装回和打压测试。房间照常能用 —— 拆的是机器，不是整屋的电 —— 但清洗过程中地面会有水和防护布，不想被溅到的东西先移开。",
+      },
+      {
+        question: "翻新包含冷媒吗？",
+        answer:
+          "装回后会抽真空、打压测试，再按铭牌重量设定充注量。如果回路需要的冷媒超过标准充注，会另行报价并在开工前跟你确认，因为需要加气的系统，就是有漏要去找的系统。",
       },
     ],
   },
@@ -187,7 +217,7 @@ export const repair: ServiceContent = {
       "Where a repair is not economical, we say so and give you the replacement figure alongside it. The decision stays yours.",
       "A proper diagnosis takes about half an hour and rules things out in order. Supply voltage and running current tell us whether the compressor is working too hard or not starting at all. Pressures against ambient temperature tell us whether the system is short of refrigerant or restricted. The temperature difference across the indoor coil tells us how much cooling is actually being delivered. Capacitor values and fan windings rule out the two parts that mimic almost every other fault.",
       "Common repairs and what they usually cost: a run capacitor RM80 to RM150 fitted, an indoor or outdoor fan motor RM180 to RM350, a control board RM300 to RM600 depending on the model, a drain pump on a cassette RM150 to RM250. A compressor is RM700 to RM1,400 with labour and gas, which is why the repair-or-replace conversation matters on older units.",
-      "Parts availability decides the timeline. Common capacitors and motors are carried on the van and the job is done the same day. A board for an older or less common model may take three to seven days to arrive, and we will tell you that before you commit rather than after.",
+      "Parts availability decides the timeline. Common capacitors and motors are carried on the van and the job is completed in the same visit. A board for an older or less common model may take three to seven days to arrive, and we will tell you that before you commit rather than after.",
       "We use genuine parts where the unit is under warranty, and we say so plainly when a compatible part is the sensible choice on an older machine. Either way the invoice names the part, its warranty period and who supplies it.",
       "There are jobs we turn down. A compressor replacement on a fifteen-year-old R22 unit is usually throwing money at a machine that will fail somewhere else within a year. Rewiring a circuit that is not safe is an electrician's job, not ours. We will tell you both, in writing, and give you the number you actually need.",
       "When you book, describe the pattern rather than the symptom: does it trip immediately or after twenty minutes, does it cool and then stop, is the noise at start-up or continuous, did it start after a power cut or a service. Those four answers cut the diagnostic time and often the cost.",
@@ -199,7 +229,7 @@ export const repair: ServiceContent = {
       "Jika pembaikan tidak ekonomi, kami beritahu dan berikan angka penggantian di sebelahnya. Keputusan tetap di tangan anda.",
       "Diagnosis yang betul mengambil kira-kira setengah jam dan menyingkirkan perkara mengikut urutan. Voltan bekalan dan arus berjalan memberitahu sama ada pemampat bekerja terlalu keras atau tidak bermula langsung. Tekanan berbanding suhu persekitaran memberitahu sama ada sistem kekurangan refrigeran atau tersekat. Perbezaan suhu merentasi gegelung dalaman memberitahu berapa banyak penyejukan sebenarnya dihantar. Nilai kapasitor dan belitan kipas menyingkirkan dua bahagian yang meniru hampir setiap kerosakan lain.",
       "Pembaikan biasa dan kosnya: kapasitor larian RM80 hingga RM150 terpasang, motor kipas dalaman atau luaran RM180 hingga RM350, papan kawalan RM300 hingga RM600 bergantung model, pam saliran pada kaset RM150 hingga RM250. Pemampat RM700 hingga RM1,400 termasuk buruh dan gas, sebab itu perbualan baiki-atau-ganti penting pada unit lama.",
-      "Ketersediaan alat ganti menentukan tempoh. Kapasitor dan motor biasa dibawa dalam van dan kerja siap hari sama. Papan untuk model lama atau kurang biasa mungkin mengambil tiga hingga tujuh hari untuk tiba, dan kami akan beritahu sebelum anda komited, bukan selepas.",
+      "Ketersediaan alat ganti menentukan tempoh. Kapasitor dan motor biasa dibawa dalam van dan kerja siap dalam lawatan yang sama. Papan untuk model lama atau kurang biasa mungkin mengambil tiga hingga tujuh hari untuk tiba, dan kami akan beritahu sebelum anda komited, bukan selepas.",
       "Kami menggunakan alat ganti tulen apabila unit masih dalam waranti, dan kami katakan terus apabila alat ganti serasi ialah pilihan wajar pada mesin lama. Sama ada cara, invois menyebut alat ganti, tempoh warantinya dan siapa pembekalnya.",
       "Ada kerja yang kami tolak. Mengganti pemampat pada unit R22 berusia lima belas tahun biasanya membuang wang pada mesin yang akan gagal di tempat lain dalam setahun. Mendawai semula litar yang tidak selamat ialah kerja juruelektrik, bukan kami. Kami akan beritahu kedua-duanya secara bertulis, dan beri nombor yang anda benar-benar perlukan.",
       "Semasa menempah, terangkan coraknya dan bukan gejalanya: adakah ia trip serta-merta atau selepas dua puluh minit, adakah ia menyejuk kemudian berhenti, bunyinya semasa mula atau berterusan, adakah ia bermula selepas gangguan bekalan atau selepas servis. Empat jawapan itu memendekkan masa diagnosis dan selalunya kosnya.",
@@ -288,6 +318,11 @@ export const repair: ServiceContent = {
         answer:
           "We work on all common split, cassette and window units sold in Malaysia. For very old or discontinued models, parts availability may be the deciding factor — we will say so up front.",
       },
+      {
+        question: "What if you cannot find the fault?",
+        answer:
+          "You pay the diagnostic fee of RM88 and nothing else. If we do find the fault and you approve the repair, the diagnostic is credited against the repair on the same visit. We would rather tell you a unit is not worth repairing than bill you for a guess.",
+      },
     ],
     ms: [
       {
@@ -310,6 +345,11 @@ export const repair: ServiceContent = {
         answer:
           "Kami bekerja pada semua unit split, cassette dan tingkap biasa yang dijual di Malaysia. Untuk model sangat lama atau dihentikan, ketersediaan alat ganti mungkin faktor penentu — kami akan beritahu di awal.",
       },
+      {
+        question: "Bagaimana jika kerosakan tidak ditemui?",
+        answer:
+          "Anda membayar caj diagnostik RM88 dan tiada lagi. Jika kerosakan ditemui dan anda meluluskan pembaikan, caj diagnostik dikreditkan ke dalam pembaikan pada lawatan yang sama. Kami lebih suka memberitahu unit itu tidak wajar dibaiki daripada mengenakan bil untuk tekaan.",
+      },
     ],
     zh: [
       {
@@ -331,6 +371,11 @@ export const repair: ServiceContent = {
         question: "所有品牌都修吗？",
         answer:
           "马来西亚常见的分体、天花与窗式机我们都会处理。对于极旧或已停产机型，零件供应可能是关键 —— 我们会事先说明。",
+      },
+      {
+        question: "如果找不到故障呢？",
+        answer:
+          "你只付 RM88 检测费，不会多收。如果找到故障、你也同意修，检测费在同一次上门里折抵维修费。我们宁愿告诉你这台机器不值得修，也不会为一次猜测开账单。",
       },
     ],
   },
@@ -459,6 +504,16 @@ export const gasTopUp: ServiceContent = {
         answer:
           "We can, but we will advise against it and tell you why. Gas added to a leaking system escapes again, and repeated top-ups cost more than one proper repair.",
       },
+      {
+        question: "How do I know which refrigerant my unit uses?",
+        answer:
+          "The nameplate on the outdoor unit states it — R32, R410A or, on older units, R22. We read it before touching anything, because the three are not interchangeable and mixing them ruins the system. If the nameplate is unreadable we identify the unit by model number before quoting.",
+      },
+      {
+        question: "If a top-up fixes it, why do you insist on a leak test?",
+        answer:
+          "Because a sealed circuit cannot lose refrigerant without a leak. A top-up restores cooling for weeks or months and then the same fault returns, usually with a compressor that has run hot in the meantime. The leak test costs less than the second visit.",
+      },
     ],
     ms: [
       {
@@ -476,6 +531,16 @@ export const gasTopUp: ServiceContent = {
         answer:
           "Boleh, tetapi kami akan menasihatkan supaya tidak dan menjelaskan sebabnya. Gas yang ditambah pada sistem bocor akan terlepas lagi, dan tambahan berulang lebih mahal daripada satu pembaikan yang betul.",
       },
+      {
+        question: "Bagaimana saya tahu refrigeran mana yang unit saya guna?",
+        answer:
+          "Plat nama pada unit luaran menyatakannya — R32, R410A atau, pada unit lama, R22. Kami membacanya sebelum menyentuh apa-apa, kerana ketiga-tiganya tidak boleh ditukar ganti dan mencampurkannya merosakkan sistem. Jika plat nama tidak terbaca kami kenal pasti unit mengikut nombor model sebelum sebut harga.",
+      },
+      {
+        question: "Jika tambah gas menyelesaikannya, mengapa anda berkeras uji kebocoran?",
+        answer:
+          "Kerana litar tertutup tidak boleh kehilangan refrigeran tanpa kebocoran. Tambahan memulihkan penyejukan untuk beberapa minggu atau bulan, kemudian kerosakan yang sama kembali, biasanya dengan kompresor yang telah berjalan panas. Ujian kebocoran lebih murah daripada lawatan kedua.",
+      },
     ],
     zh: [
       {
@@ -492,6 +557,16 @@ export const gasTopUp: ServiceContent = {
         question: "可以不检漏直接加冷媒吗？",
         answer:
           "技术上可以，但我们会建议不要，并解释原因。对漏气系统加注的冷媒仍会再漏，反复加注比一次正确维修更贵。",
+      },
+      {
+        question: "怎么知道我家的机器用哪种冷媒？",
+        answer:
+          "室外机铭牌上写着 —— R32、R410A，旧机可能是 R22。动手之前我们先看铭牌，因为三种不能互换，混用会把系统弄坏。铭牌看不清，就先按型号确认，再报价。",
+      },
+      {
+        question: "加气就能好，为什么你们坚持先查漏？",
+        answer:
+          "因为密闭回路不可能无缘无故少冷媒。加气能顶几个星期到几个月，然后同一个毛病回来，中间压缩机还一直在高温跑。查漏的钱，比第二次上门便宜。",
       },
     ],
   },

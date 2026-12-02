@@ -202,7 +202,7 @@ const docs: Record<LegalKey, Record<Locale, LegalDoc>> = {
         {
           heading: "Warranty",
           paragraphs: [
-            "Our workmanship is warranted in writing for the period stated on your quotation. The warranty covers the quality of our installation or repair work, not the equipment itself.",
+            "Our workmanship is warranted in writing for one month from the date of the visit. The warranty covers the quality of our installation or repair work, not the equipment itself.",
             "Manufacturer warranty on the unit remains with you as the buyer. Damage caused by power surges, water ingress, pests, third-party work or misuse is not covered by our workmanship warranty.",
           ],
         },
@@ -254,7 +254,7 @@ const docs: Record<LegalKey, Record<Locale, LegalDoc>> = {
         {
           heading: "Waranti",
           paragraphs: [
-            "Kerja kami dijamin secara bertulis untuk tempoh yang dinyatakan dalam sebut harga anda. Waranti meliputi kualiti pemasangan atau pembaikan kami, bukan peralatan itu sendiri.",
+            "Kerja kami dijamin secara bertulis selama satu bulan dari tarikh lawatan. Waranti meliputi kualiti pemasangan atau pembaikan kami, bukan peralatan itu sendiri.",
             "Waranti pengeluar bagi unit kekal dengan anda sebagai pembeli. Kerosakan akibat lonjakan kuasa, kemasukan air, perosak, kerja pihak ketiga atau salah guna tidak diliputi waranti kerja kami.",
           ],
         },
@@ -305,7 +305,7 @@ const docs: Record<LegalKey, Record<Locale, LegalDoc>> = {
         {
           heading: "保修",
           paragraphs: [
-            "我们的施工按报价单上注明的期限提供书面保修。保修涵盖安装或维修的施工质量，不包含设备本身。",
+            "我们的施工从上门当天起提供一个月书面保修。保修涵盖安装或维修的施工质量，不包含设备本身。",
             "机身厂商保修仍归您所有。因电压突波、进水、虫害、第三方施工或使用不当造成的损坏，不在我们的施工保修范围内。",
           ],
         },

@@ -131,6 +131,38 @@ export const ampangJaya: AreaContent = {
   nearby: ["cheras", "kuala-lumpur-city", "setapak", "kajang", "wangsa-maju"],
   postcodes: ["68000", "55100", "56100"],
   confirmed: true,
+  faqs: {
+    en: [
+      {
+        question: "Third-floor walk-up, no lift. Is there a stair charge?",
+        answer: "No stair surcharge — the extra time is already inside the quoted figure. One 1.0HP wall unit is RM99 whether it is on the ground floor or the third, though a cassette is a two-person carry and that is priced into the job.",
+      },
+      {
+        question: "Rain pours down the slope and soaks our outdoor unit. Is the unit at fault?",
+        answer: "Rarely. Hillside drainage and blocked perimeter drains put water where the unit stands, and the damage shows up as a rusted base and a corroded terminal cover. We check the drain pan and the mounting, but the fix is usually outside the unit.",
+      },
+    ],
+    ms: [
+      {
+        question: "Rumah walk-up tingkat tiga, tiada lif. Ada caj tangga?",
+        answer: "Tiada caj tangga — masa tambahan sudah termasuk dalam angka yang disebut. Satu unit dinding 1.0HP ialah RM99 sama ada di tingkat bawah atau tingkat tiga, walaupun cassette memerlukan dua orang dan itu sudah dikira dalam kerja.",
+      },
+      {
+        question: "Air hujan mencurah menuruni cerun dan membasahi unit luar kami. Unit yang salah?",
+        answer: "Jarang. Saliran cerun dan longkang keliling yang tersumbat meletakkan air di tempat unit berdiri, dan kerosakannya kelihatan sebagai tapak berkarat dan penutup terminal terhakis. Kami periksa dulang saliran dan pemasangan, tetapi penyelesaiannya biasanya di luar unit.",
+      },
+    ],
+    zh: [
+      {
+        question: "三楼没电梯的走楼梯单位，要加楼梯费吗？",
+        answer: "不收楼梯费 —— 多出的时间已经算在报价里。1.0 匹壁挂机在底层还是三楼都是 RM99；天花机需要两人搬运，这部分已计入工程。",
+      },
+      {
+        question: "雨水顺着山坡灌下来，把室外机泡了，是机器的问题吗？",
+        answer: "很少是。山坡排水和周边排水沟堵塞，把水积在机器所在的位置，损伤表现为底座生锈、接线盖腐蚀。我们会检查接水盘和固定，但真正的解法通常在机器之外。",
+      },
+    ],
+  },
 };
 
 export const bangi: AreaContent = {
@@ -256,6 +288,38 @@ export const bangi: AreaContent = {
   nearby: ["kajang", "seri-kembangan", "putrajaya", "cyberjaya", "semenyih"],
   postcodes: ["43650", "43000", "43800"],
   confirmed: true,
+  faqs: {
+    en: [
+      {
+        question: "The new unit lost gas in its first year. Is the coil leaking?",
+        answer: "Nearly always it is a flare joint, not the coil: a new install leaks at the flare when the torque was wrong or the seat was not dressed. We pressure-test every joint before adding a gram of gas, and we will not simply refill it.",
+      },
+      {
+        question: "Ten rooms near the university — can that be done in one day?",
+        answer: "Yes, ten wall units is a full day at RM99 each with filters, drain and blower. Book between semesters: a wet wash leaves a room out of use for a few hours, and that is the one week when nobody minds.",
+      },
+    ],
+    ms: [
+      {
+        question: "Unit baharu kehilangan gas pada tahun pertama. Gegelung bocor?",
+        answer: "Hampir selalu ia sambungan flare, bukan gegelung: pemasangan baharu bocor di flare apabila tork salah atau dudukan tidak diratakan. Kami uji tekanan setiap sambungan sebelum menambah satu gram gas, dan kami tidak akan sekadar mengisi semula.",
+      },
+      {
+        question: "Sepuluh bilik berhampiran universiti — boleh selesai sehari?",
+        answer: "Boleh, sepuluh unit dinding ialah sehari penuh pada RM99 seunit termasuk penapis, saliran dan blower. Tempah antara semester: cucian basah membuat bilik tidak boleh digunakan beberapa jam, dan itulah minggu yang tiada siapa kisah.",
+      },
+    ],
+    zh: [
+      {
+        question: "新机第一年就漏气，是盘管漏吗？",
+        answer: "几乎都是接头而不是盘管：新装工程在扩口处漏，通常是扭力不对或喇叭口没修整好。在加进一克冷媒之前，我们会逐个头做压力测试，不会只是补气。",
+      },
+      {
+        question: "大学附近十间房，一天做得完吗？",
+        answer: "可以，十台壁挂机是整整一天，每台 RM99，含滤网、排水和风轮。最好约在学期之间：湿洗会让房间几小时不能用，那一周没人介意。",
+      },
+    ],
+  },
 };
 
 export const semenyih: AreaContent = {
@@ -381,6 +445,38 @@ export const semenyih: AreaContent = {
   nearby: ["kajang", "bangi", "seri-kembangan", "semenyih", "putrajaya"],
   postcodes: ["43500", "43560"],
   confirmed: true,
+  faqs: {
+    en: [
+      {
+        question: "Neighbours burn garden waste and our filters clog within a week. What helps?",
+        answer: "A washable pre-filter is the cheap fix, but the real answer is frequency: in that air, the unit needs a wash every six months rather than annually, and the outdoor coil needs clearing too because ash packs the fins from the outside in.",
+      },
+      {
+        question: "Do you cover the newer estates out this way?",
+        answer: "Yes, on scheduled days rather than on demand. Travel is included in the written quote for the areas we publish, and grouping Semenyih visits means a single unit waits for the next run instead of costing a trip of its own.",
+      },
+    ],
+    ms: [
+      {
+        question: "Jiran membakar sampah kebun dan penapis kami tersumbat dalam seminggu. Apa yang membantu?",
+        answer: "Penapis awal boleh dibasuh ialah penyelesaian murah, tetapi jawapan sebenar ialah kekerapan: dalam udara itu, unit perlu dicuci setiap enam bulan dan bukan setahun sekali, dan gegelung luar juga perlu dibersihkan kerana abu memadatkan sirip dari luar ke dalam.",
+      },
+      {
+        question: "Adakah anda meliputi taman perumahan baharu di sini?",
+        answer: "Ya, pada hari berjadual dan bukan atas permintaan. Perjalanan termasuk dalam sebut harga bertulis bagi kawasan yang kami terbitkan, dan mengumpulkan lawatan Semenyih bermakna satu unit menunggu pusingan seterusnya dan bukan menanggung perjalanan sendiri.",
+      },
+    ],
+    zh: [
+      {
+        question: "邻居常烧庭园垃圾，滤网一周就堵，有什么办法？",
+        answer: "加一层可水洗的前置滤网是便宜的做法，但真正的答案是频率：在那种空气里，机器要每半年洗一次而不是一年一次，室外冷凝器也要清，因为灰烬是从外往里把翅片塞住的。",
+      },
+      {
+        question: "这边新开发的住宅区你们有覆盖吗？",
+        answer: "有，按排定日期而不是随叫随到。已公布区域的交通费含在书面报价里；把士毛月的工程集中安排，单台机器就等下一趟，而不必为它单独跑一趟。",
+      },
+    ],
+  },
 };
 
 export const rawang: AreaContent = {
@@ -506,6 +602,38 @@ export const rawang: AreaContent = {
   nearby: ["selayang", "batu-caves", "kepong", "rawang", "setapak"],
   postcodes: ["48000", "48010", "48200"],
   confirmed: true,
+  faqs: {
+    en: [
+      {
+        question: "A twenty-year-old unit in an old shophouse — repair or replace?",
+        answer: "We price both before touching it. If the compressor is sound and the parts still exist, a repair buys another few years cheaply; if the coil is holed or the board is obsolete, replacement is the only honest answer and we will not dress up a repair to look cheaper.",
+      },
+      {
+        question: "The new high-rises sit under limestone hills. Does that matter for the air-cond?",
+        answer: "It does. Limestone dust is alkaline and cakes onto the condenser instead of blowing through, and a garden hose does not shift it. In the first two years out here the outdoor coil wants a proper rinse every four months.",
+      },
+    ],
+    ms: [
+      {
+        question: "Unit dua puluh tahun di kedai lama — baiki atau ganti?",
+        answer: "Kami hargakan kedua-duanya sebelum menyentuhnya. Jika kompressor sihat dan alat ganti masih ada, pembaikan membeli beberapa tahun lagi dengan murah; jika gegelung berlubang atau papan sudah usang, penggantian ialah satu-satunya jawapan jujur dan kami tidak akan mencantikkan pembaikan supaya nampak lebih murah.",
+      },
+      {
+        question: "Menara baharu terletak di bawah bukit batu kapur. Adakah ia menjejaskan aircond?",
+        answer: "Ya. Habuk batu kapur bersifat alkali dan memadat pada kondenser dan bukan bertiup keluar, dan hos taman tidak menghilangkannya. Dalam dua tahun pertama di sini, gegelung luar perlu dibilas betul setiap empat bulan.",
+      },
+    ],
+    zh: [
+      {
+        question: "老店屋里二十年的机器，修还是换？",
+        answer: "我们会先两边报价再动手。压缩机还健康、零件还找得到，修一次可以便宜地再撑几年；盘管穿了或电板停产，换新就是唯一诚实的答案，也不会把修理包装成更便宜。",
+      },
+      {
+        question: "新大楼建在石灰岩山下，对空调有影响吗？",
+        answer: "有。石灰粉尘带碱性，会结在冷凝器上而不是被吹走，花园水管也冲不掉。在这边，室外盘管头两年最好每四个月正经冲一次。",
+      },
+    ],
+  },
 };
 
 export const kualaSelangor: AreaContent = {
@@ -631,6 +759,38 @@ export const kualaSelangor: AreaContent = {
   nearby: ["setia-alam", "klang", "shah-alam", "banting", "rawang"],
   postcodes: ["45000", "45800"],
   confirmed: true,
+  faqs: {
+    en: [
+      {
+        question: "Do you actually travel out to Kuala Selangor?",
+        answer: "Yes, on scheduled trips. Travel for the areas we publish is inside the written quote, so the figure you agree is the figure you pay; what we cannot promise out here is a next-morning slot.",
+      },
+      {
+        question: "Salt air has eaten through the fan guard. Replace it or coat it?",
+        answer: "Replace the guard and treat the coil. A guard is a cheap part; a fan motor that seizes because the guard let salt into the bearing is not. We check the bearing and the terminal cover on the same visit.",
+      },
+    ],
+    ms: [
+      {
+        question: "Adakah anda benar-benar ke Kuala Selangor?",
+        answer: "Ya, pada lawatan berjadual. Perjalanan bagi kawasan yang kami terbitkan termasuk dalam sebut harga bertulis, jadi angka yang dipersetujui ialah angka yang dibayar; yang kami tidak janjikan di sini ialah slot esok pagi.",
+      },
+      {
+        question: "Udara masin telah memakan pelindung kipas. Ganti atau salut?",
+        answer: "Ganti pelindung dan rawat gegelung. Pelindung ialah alat murah; motor kipas yang tersekat kerana garam masuk ke galas bukan murah. Kami periksa galas dan penutup terminal dalam lawatan yang sama.",
+      },
+    ],
+    zh: [
+      {
+        question: "你们真的会跑到瓜拉雪兰莪吗？",
+        answer: "会，按排定行程前往。已公布区域的交通费含在书面报价里，谈定的金额就是实付金额；这里不能承诺的是隔天早上的时段。",
+      },
+      {
+        question: "盐气已经把风扇网罩吃穿了，该换还是该做涂层？",
+        answer: "换网罩，并处理盘管。网罩是便宜件；盐分进了轴承把风扇马达咬死，那就不便宜了。同一次上门我们会一并检查轴承和接线盖。",
+      },
+    ],
+  },
 };
 
 export const banting: AreaContent = {
@@ -756,6 +916,38 @@ export const banting: AreaContent = {
   nearby: ["klang", "kuala-selangor", "putrajaya", "cyberjaya", "banting"],
   postcodes: ["42700", "42800"],
   confirmed: true,
+  faqs: {
+    en: [
+      {
+        question: "We are out past the oil palm, a long way from town. Is there a minimum charge?",
+        answer: "No minimum beyond the job itself, but a single unit may wait for the next scheduled Banting day rather than getting a slot this week. Multi-unit and estate work is where a trip out here makes sense for both sides.",
+      },
+      {
+        question: "What is the mix here — palm dust or salt?",
+        answer: "Both. Palm dust is fibrous and blinds the condenser face; salt from the coast corrodes whatever is left. That combination means the outdoor coil matters as much as the indoor filter, and most people here only ever clean the indoor one.",
+      },
+    ],
+    ms: [
+      {
+        question: "Kami jauh melepasi kelapa sawit, jauh dari bandar. Ada caj minimum?",
+        answer: "Tiada minimum selain kerja itu sendiri, tetapi satu unit mungkin menunggu hari Banting berjadual seterusnya dan bukan mendapat slot minggu ini. Kerja berbilang unit dan estet ialah keadaan yang wajar untuk kedua-dua pihak.",
+      },
+      {
+        question: "Apakah campuran di sini — habuk sawit atau garam?",
+        answer: "Kedua-duanya. Habuk sawit berserat dan menutup muka kondenser; garam dari pantai menghakis apa yang tinggal. Gabungan itu bermakna gegelung luar sama penting dengan penapis dalaman, dan kebanyakan orang di sini hanya membersihkan yang dalam.",
+      },
+    ],
+    zh: [
+      {
+        question: "我们住在油棕园后面，离市区很远，有最低消费吗？",
+        answer: "除了工程本身没有最低收费，但单台机器可能要等下一趟万津的排定日期，而不是本周就有时段。多台或园区工程，才是这一趟对双方都划算的情况。",
+      },
+      {
+        question: "这里是棕尘多还是盐分多？",
+        answer: "两者都有。棕尘是纤维状的，会把冷凝器正面糊住；海边的盐再把剩下的部分腐蚀掉。这个组合意味着室外盘管和室内滤网一样重要，而这里多数人只清室内那一片。",
+      },
+    ],
+  },
 };
 
 export const sepang: AreaContent = {
@@ -881,4 +1073,36 @@ export const sepang: AreaContent = {
   nearby: ["cyberjaya", "putrajaya", "bangi", "kajang", "sepang"],
   postcodes: ["43900", "64000"],
   confirmed: true,
+  faqs: {
+    en: [
+      {
+        question: "Hotel rooms turn over every three days. Can you work between check-outs?",
+        answer: "Yes, in the 11am to 3pm gap, one floor at a time, with rooms back in service the same afternoon. We agree the floor order with the housekeeping supervisor the day before so nobody is locked out of a room that is already sold.",
+      },
+      {
+        question: "A new estate where the unit ran during renovation — wash or ordinary service?",
+        answer: "Wash. Plaster and cement dust pack the blower wheel and the coil face, and an ordinary service pushes that dust deeper instead of removing it. It is the most common avoidable fault we see in new housing.",
+      },
+    ],
+    ms: [
+      {
+        question: "Bilik hotel bertukar setiap tiga hari. Boleh bekerja antara check-out?",
+        answer: "Boleh, dalam jurang 11 pagi hingga 3 petang, satu tingkat pada satu masa, dan bilik kembali beroperasi pada petang yang sama. Kami bersetuju urutan tingkat dengan penyelia housekeeping sehari lebih awal supaya tiada bilik yang sudah terjual terkunci.",
+      },
+      {
+        question: "Taman baharu di mana unit beroperasi semasa pengubahsuaian — cuci atau servis biasa?",
+        answer: "Cuci. Habuk plaster dan simen memadat dalam roda blower dan muka gegelung, dan servis biasa menolak habuk itu lebih dalam dan bukan mengeluarkannya. Ia kerosakan paling biasa yang boleh dielakkan dalam perumahan baharu.",
+      },
+    ],
+    zh: [
+      {
+        question: "酒店房间三天一换客，能在退房与入住之间施工吗？",
+        answer: "可以，利用上午 11 点到下午 3 点这段，一层一层做，房间当天下午就恢复使用。前一天和房务主管确认楼层顺序，免得已经卖出的房间被锁着进不去。",
+      },
+      {
+        question: "新屋装修期间机器一直在开，该清洗还是普通保养？",
+        answer: "该清洗。石膏和水泥粉尘会压进风轮与盘管表面，普通保养是把粉尘往里推，不是清走。这是新屋最常见、也最容易避免的故障。",
+      },
+    ],
+  },
 };

@@ -353,9 +353,9 @@ export const subangJaya: AreaContent = {
     zh: "梳邦再也空调服务",
   },
   summary: {
-    en: "SS15 to USJ — a student, family and university-hospital catchment where same-day service and clear pricing matter more than marketing claims.",
-    ms: "SS15 hingga USJ — kawasan pelajar, keluarga dan hospital universiti di mana servis hari sama dan harga jelas lebih penting daripada dakwaan pemasaran.",
-    zh: "从 SS15 到 USJ —— 学生、家庭与大学医院的客群，当日服务与清楚定价比营销说法更重要。",
+    en: "SS15 to USJ — a student, family and university-hospital catchment where a booked date and clear pricing matter more than marketing claims.",
+    ms: "SS15 hingga USJ — kawasan pelajar, keluarga dan hospital universiti di mana tarikh yang ditempah dan harga jelas lebih penting daripada dakwaan pemasaran.",
+    zh: "从 SS15 到 USJ —— 学生、家庭与大学医院的客群，能确实排到的日期与清楚定价，比营销说法更重要。",
   },
   intro: {
     en: [

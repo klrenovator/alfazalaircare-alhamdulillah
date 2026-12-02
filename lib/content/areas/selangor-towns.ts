@@ -23,12 +23,12 @@ export const seriKembangan: AreaContent = {
   intro: {
     en: [
       "Seri Kembangan is a town of contrasts. Along the old main road there are 1970s shophouses with single split units bolted above the awning; five minutes away UPM students rent flats where the air-cond is the landlord's most-stressed asset; and in Balakong the industrial lots run office annexes alongside welding shops.",
-      "The rental market around UPM and Serdang is the driver. Landlords here typically own several units in the same block, and a broken air-cond is an immediate complaint because students have no alternative and will move out. That means speed matters more than price — a same-day repair costs less than a month of vacancy.",
+      "The rental market around UPM and Serdang is the driver. Landlords here typically own several units in the same block, and a broken air-cond is an immediate complaint because students have no alternative and will move out. That means speed matters more than price — a repair booked this week costs far less than a month of vacancy.",
       "The older shophouses have a specific problem: the outdoor unit is often on a narrow awning or a rear ledge above the service lane, shaded by the building and poorly ventilated. A condenser that cannot reject heat runs hot, and the same unit that works in an open-air installation can fail within its warranty period here.",
     ],
     ms: [
       "Seri Kembangan ialah bandar yang berbeza. Sepanjang jalan utama lama terdapat rumah kedai 1970-an dengan unit split tunggal dibolt di atas awning; lima minit jauhnya pelajar UPM menyewa flat di mana aircond ialah aset tuan rumah yang paling tertekan; dan di Balakong lot perindustrian menjalankan tambahan pejabat bersebelahan bengkel kimpalan.",
-      "Pasaran sewaan di sekitar UPM dan Serdang ialah pemangkin. Tuan rumah di sini biasanya memiliki beberapa unit dalam blok yang sama, dan aircond rosak ialah aduan segera kerana pelajar tiada alternatif dan akan berpindah. Itu bermakna kepantasan lebih penting daripada harga — pembaikan hari sama lebih murah daripada sebulan kosong.",
+      "Pasaran sewaan di sekitar UPM dan Serdang ialah pemangkin. Tuan rumah di sini biasanya memiliki beberapa unit dalam blok yang sama, dan aircond rosak ialah aduan segera kerana pelajar tiada alternatif dan akan berpindah. Itu bermakna kepantasan lebih penting daripada harga — pembaikan yang ditempah minggu ini jauh lebih murah daripada sebulan kosong.",
       "Rumah kedai lama mempunyai masalah khusus: unit luaran sering berada di awning sempit atau birai belakang di atas lorong servis, dinaungi bangunan dan kurang pengudaraan. Kondenser yang tidak dapat melepaskan haba berjalan panas, dan unit yang sama yang berfungsi dalam pemasangan terbuka boleh gagal dalam tempoh warantinya di sini.",
     ],
     zh: [
@@ -189,12 +189,12 @@ export const kajang: AreaContent = {
   intro: {
     en: [
       "Kajang and neighbouring Bangi are dominated by UKM and the surrounding student economy. The rental stock is enormous — thousands of units in Bandar Baru Bangi, Section 15 and the newer high-rises near the MRT — and the turnover is relentless. A unit that will not cool is a unit that sits empty while the landlord keeps paying the loan.",
-      "This creates a specific kind of demand: fast, predictable, and documented. Landlords who own five units need one technician who can service all five on the same day, write one report, and quote the same rate each time. That consistency matters more than being the cheapest in town.",
+      "This creates a specific kind of demand: fast, predictable, and documented. Landlords who own five units need one technician who can service all five in a single visit, write one report, and quote the same rate each time. That consistency matters more than being the cheapest in town.",
       "Outside the student belt, Kajang has older terraces and a substantial industrial area around Sungai Chua. The industrial premises run heavy equipment in a hot, dusty environment, and their failure mode is different — blocked condensers from dust rather than grease or biological growth.",
     ],
     ms: [
       "Kajang dan Bangi bersebelahan didominasi UKM dan ekonomi pelajar di sekitarnya. Stok sewaan sangat besar — beribu-ribu unit di Bandar Baru Bangi, Seksyen 15 dan menara baharu berhampiran MRT — dan peralihannya tanpa henti. Unit yang tidak menyejukkan ialah unit yang kosong sementara tuan rumah terus membayar pinjaman.",
-      "Ini mencipta jenis permintaan tertentu: pantas, boleh dijangka, dan didokumenkan. Tuan rumah yang memiliki lima unit memerlukan seorang juruteknik yang boleh menservis kelima-limanya pada hari sama, menulis satu laporan, dan menyebut kadar yang sama setiap kali. Konsistensi itu lebih penting daripada menjadi yang termurah di bandar.",
+      "Ini mencipta jenis permintaan tertentu: pantas, boleh dijangka, dan didokumenkan. Tuan rumah yang memiliki lima unit memerlukan seorang juruteknik yang boleh menservis kelima-limanya dalam satu lawatan, menulis satu laporan, dan menyebut kadar yang sama setiap kali. Konsistensi itu lebih penting daripada menjadi yang termurah di bandar.",
       "Di luar tali pinggang pelajar, Kajang mempunyai rumah teres lama dan kawasan perindustrian besar di sekitar Sungai Chua. Premis perindustrian menjalankan peralatan berat dalam persekitaran panas dan berdebu, dan mod kegagalan mereka berbeza — kondenser tersumbat habuk, bukan gris atau pertumbuhan biologi.",
     ],
     zh: [

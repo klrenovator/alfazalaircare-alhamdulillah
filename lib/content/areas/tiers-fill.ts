@@ -129,6 +129,38 @@ export const bandarUtama: AreaContent = {
   nearby: ["damansara", "petaling-jaya", "taman-tun-dr-ismail", "mont-kiara", "kota-damansara"],
   postcodes: ["47800", "47400"],
   confirmed: true,
+  faqs: {
+    en: [
+      {
+        question: "Every unit on our street seems to fail in the same week. Can maintenance be staggered?",
+        answer: "That is exactly what an annual contract is for. We spread the units across the year so nothing lands in the December peak, and price it per site after an assessment rather than from a list.",
+      },
+      {
+        question: "We rent out a condo here and the turnaround is tight. Can the wash happen at handover?",
+        answer: "Yes, and that is the best moment: the unit is empty, the wet wash can dry, and we photograph what was found so you have a record for the next tenant. Book it for the morning of the handover day.",
+      },
+    ],
+    ms: [
+      {
+        question: "Semua unit di jalan kami nampak rosak pada minggu yang sama. Boleh jadualkan penyelenggaraan berperingkat?",
+        answer: "Itulah tujuan kontrak tahunan. Kami sebarkan unit sepanjang tahun supaya tiada yang jatuh pada puncak Disember, dan harganya dinilai mengikut tapak selepas pemeriksaan, bukan daripada senarai.",
+      },
+      {
+        question: "Kami menyewakan kondominium di sini dan masa pertukaran sangat ketat. Boleh cuci semasa serah kunci?",
+        answer: "Boleh, dan itulah saat terbaik: unit kosong, cucian basah boleh kering, dan kami ambil gambar apa yang ditemui supaya anda ada rekod untuk penyewa seterusnya. Tempah pada pagi hari serah kunci.",
+      },
+    ],
+    zh: [
+      {
+        question: "同一条街的机器好像同一周一起坏，保养能错开吗？",
+        answer: "年度合约就是为这个而设。我们把各台机器摊在一整年里，避开十二月的高峰，并在现场评估后按项目报价，而不是套价目表。",
+      },
+      {
+        question: "这里出租的公寓交屋时间很紧，能在交屋时洗吗？",
+        answer: "可以，而且是最好的时机：房子空着，湿洗有时间干，我们也会拍照记录发现的问题，给下一位租客留个底。约在交屋当天上午。",
+      },
+    ],
+  },
 };
 
 export const sriPetaling: AreaContent = {
@@ -251,6 +283,38 @@ export const sriPetaling: AreaContent = {
   nearby: ["seri-kembangan", "bandar-sunway", "subang-jaya", "puchong", "kuala-lumpur-city"],
   postcodes: ["57000"],
   confirmed: true,
+  faqs: {
+    en: [
+      {
+        question: "Restaurant grease drifts into the terrace behind. Are our home units affected?",
+        answer: "Yes. Grease aerosol settles on the indoor coil and holds dust against it, so the unit smells and then stops cooling efficiently. That needs a wash with a degreaser, not water alone, and the filters need cleaning far more often than once a year.",
+      },
+      {
+        question: "A three-storey shop-lot with units on every floor — is that one booking?",
+        answer: "One booking, one day, floor by floor, so the kitchen keeps at least one unit running throughout. Pricing is per unit by type and capacity; the only variable is how much grease each floor has collected.",
+      },
+    ],
+    ms: [
+      {
+        question: "Minyak restoran terbawa ke rumah teres di belakang. Unit rumah kami terjejas?",
+        answer: "Ya. Aerosol minyak memendap pada gegelung dalaman dan memerangkap habuk, jadi unit berbau dan kemudian tidak menyejuk dengan cekap. Ia memerlukan cucian dengan penyahgris, bukan air semata-mata, dan penapis perlu dibersihkan jauh lebih kerap daripada sekali setahun.",
+      },
+      {
+        question: "Kedai tiga tingkat dengan unit di setiap tingkat — satu tempahan?",
+        answer: "Satu tempahan, satu hari, tingkat demi tingkat, supaya dapur kekal ada sekurang-kurangnya satu unit beroperasi. Harga seunit mengikut jenis dan kapasiti; satu-satunya pemboleh ubah ialah berapa banyak minyak yang terkumpul di setiap tingkat.",
+      },
+    ],
+    zh: [
+      {
+        question: "餐厅油烟会飘到后面的排屋，住家的机器也受影响吗？",
+        answer: "会。油雾会落在室内盘管上并黏住灰尘，机器先有异味，然后制冷效率下降。这需要用去油剂清洗，光用水不够，滤网也要比一年一次清得勤得多。",
+      },
+      {
+        question: "三层店屋每层都有机器，算一次预约吗？",
+        answer: "一次预约、一天做完，一层一层来，让厨房全程至少留一台运转。按机型与匹数单台计价，唯一的变数是每层积了多少油。",
+      },
+    ],
+  },
 };
 
 export const tamanDesa: AreaContent = {
@@ -373,6 +437,38 @@ export const tamanDesa: AreaContent = {
   nearby: ["bangsar", "kuala-lumpur-city", "cheras", "seri-kembangan", "bukit-bintang"],
   postcodes: ["58100"],
   confirmed: true,
+  faqs: {
+    en: [
+      {
+        question: "A 1970s terrace still has the original pipe run. Can a new unit reuse it?",
+        answer: "Sometimes. If the copper is sound it can be flushed and reused with the correct refrigerant, but a buried run that has leaked once usually leaks again. We pressure-test before deciding, and we tell you what the test says rather than what is convenient.",
+      },
+      {
+        question: "The condominium on the hill has a cassette behind a built-in wardrobe. How long?",
+        answer: "About two hours for the wash including the condensate pump check, longer if the access panel has to be partly dismantled. We ask about the panel when you book so the estimate is realistic.",
+      },
+    ],
+    ms: [
+      {
+        question: "Rumah teres 1970-an masih menggunakan laluan paip asal. Unit baharu boleh guna semula?",
+        answer: "Kadang-kadang. Jika tembaga masih sihat ia boleh dibilas dan digunakan semula dengan refrigeran yang betul, tetapi laluan tertanam yang pernah bocor biasanya bocor lagi. Kami uji tekanan sebelum memutuskan, dan kami beritahu apa hasil ujian, bukan apa yang mudah.",
+      },
+      {
+        question: "Kondominium di atas bukit ada cassette di sebalik almari terbina dalam. Berapa lama?",
+        answer: "Kira-kira dua jam untuk cucian termasuk pemeriksaan pam kondensat, lebih lama jika panel akses perlu dibuka sebahagiannya. Kami tanya tentang panel itu semasa tempahan supaya anggaran realistik.",
+      },
+    ],
+    zh: [
+      {
+        question: "1970 年代的排屋还是原来的管线，新机可以沿用吗？",
+        answer: "有时可以。铜管状况好，冲洗后配上正确的冷媒仍可再用；但埋在地下漏过一次的管路，通常会再漏。决定之前先做压力测试，我们照测试结果说，不照方便的说。",
+      },
+      {
+        question: "山坡上那栋公寓的天花机藏在嵌入式衣柜后面，要做多久？",
+        answer: "连同冷凝水泵检查大约两小时；如果检修口要局部拆开，时间会更长。预约时我们会先问检修口的情况，估价才靠得住。",
+      },
+    ],
+  },
 };
 
 export const putraHeights: AreaContent = {
@@ -649,6 +745,38 @@ export const kampungPandan: AreaContent = {
   nearby: ["ampang-jaya", "kuala-lumpur-city", "bukit-bintang", "cheras", "setapak"],
   postcodes: ["55100"],
   confirmed: true,
+  faqs: {
+    en: [
+      {
+        question: "Our outdoor unit blows hot air at the neighbour's window. Can it be moved?",
+        answer: "Yes, a relocation is a quoted job: new bracket, longer pipe run, fresh vacuum and a gas adjustment to the new length. Agree it with the neighbour and, where the wall faces a shared lane, check the local council rule before we drill.",
+      },
+      {
+        question: "Access is through a shared lane and a narrow gate. What do you need from us?",
+        answer: "A photo of the gate and of the outdoor unit, plus confirmation that the unit can be reached without entering a neighbour's lot. That one message saves the visit that ends with nobody home and no way in.",
+      },
+    ],
+    ms: [
+      {
+        question: "Unit luar kami meniup udara panas ke tingkap jiran. Boleh dipindahkan?",
+        answer: "Boleh, pemindahan ialah kerja yang disebut harga: braket baharu, laluan paip lebih panjang, vakum baharu dan pelarasan gas mengikut panjang baharu. Persetujuan dengan jiran, dan jika dinding menghadap lorong kongsi, semak peraturan pihak berkuasa tempatan sebelum kami menggerudi.",
+      },
+      {
+        question: "Akses melalui lorong kongsi dan pintu sempit. Apa yang anda perlukan daripada kami?",
+        answer: "Gambar pintu dan unit luar, serta pengesahan bahawa unit boleh dicapai tanpa memasuki lot jiran. Satu mesej itu menyelamatkan lawatan yang berakhir dengan tiada orang di rumah dan tiada jalan masuk.",
+      },
+    ],
+    zh: [
+      {
+        question: "我们的室外机把热风吹到邻居窗口，可以移机吗？",
+        answer: "可以，移机是单独报价的工程：新支架、加长管路、重新抽真空并按新长度调整冷媒量。先和邻居谈好；如果墙面朝着共用巷道，钻孔前还要确认地方政府的规定。",
+      },
+      {
+        question: "进出要走共用巷子和一道窄门，需要我们提供什么？",
+        answer: "一张门和室外机的照片，以及确认不用进入邻居的地段就能接触到机器。这一条信息可以省掉那种「人不在、又进不去」的失败上门。",
+      },
+    ],
+  },
 };
 
 export const kampungAttap: AreaContent = {

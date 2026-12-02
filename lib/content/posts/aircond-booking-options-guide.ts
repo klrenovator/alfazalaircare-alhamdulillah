@@ -5,9 +5,9 @@ const post: BlogPost = {
   categoryKey: "guides",
   category: { en: "Guides", ms: "Panduan", zh: "指南" },
   title: {
-    en: "Same-day or next-day, online or WhatsApp: how to book an air-cond service properly",
-    ms: "Hari sama atau esok, dalam talian atau WhatsApp: cara menempah servis aircond dengan betul",
-    zh: "当天还是隔天、线上还是 WhatsApp：洗冷气到底该怎样预约",
+    en: "Online, WhatsApp or a phone call: how to book an air-cond service properly",
+    ms: "Dalam talian, WhatsApp atau panggilan: cara menempah servis aircond dengan betul",
+    zh: "线上、WhatsApp 还是打电话：洗冷气到底该怎样预约",
   },
   excerpt: {
     en: "Most bad service experiences start with a bad booking message. Here is what to send, which channel suits which problem, and how slot windows actually work.",
@@ -73,7 +73,7 @@ const post: BlogPost = {
         paragraphs: [
           "The three weeks before Chinese New Year and the week before Hari Raya are the busiest of the year — book ten days ahead or accept next week. The haze season and the first hot spell in March also fill slots quickly.",
           "The quietest windows are mid-week, mid-month, and the weeks right after a long holiday. If your service is not urgent, those are the dates when you get the first slot and the technician's full attention.",
-          "For businesses, book out-of-hours or a Sunday if the shop cannot close. It costs more, but it costs less than a day of lost trading.",
+          "For businesses, book before opening or after closing if the shop cannot shut. It costs more, but it costs less than a day of lost takings.",
         ],
       },
     ],
@@ -123,7 +123,7 @@ const post: BlogPost = {
         paragraphs: [
           "Tiga minggu sebelum Tahun Baru Cina dan seminggu sebelum Hari Raya ialah yang paling sibuk dalam setahun — tempah sepuluh hari awal atau terima minggu depan. Musim jerebu dan gelombang panas pertama pada Mac juga cepat memenuhi slot.",
           "Tetingkap paling tenang ialah pertengahan minggu, pertengahan bulan, dan minggu selepas cuti panjang. Jika servis anda tidak mendesak, itulah tarikh anda mendapat slot pertama dan perhatian penuh juruteknik.",
-          "Untuk perniagaan, tempah di luar waktu atau hari Ahad jika kedai tidak boleh tutup. Ia lebih mahal, tetapi lebih murah daripada sehari perniagaan yang hilang.",
+          "Untuk perniagaan, tempah sebelum buka atau selepas tutup jika kedai tidak boleh ditutup. Ia lebih mahal, tetapi lebih murah daripada kehilangan sehari pendapatan.",
         ],
       },
     ],
@@ -173,7 +173,7 @@ const post: BlogPost = {
         paragraphs: [
           "农历新年前三周、开斋节前一周，是一年最忙的时候 —— 提前十天订，否则就认了下周。烟霾季和三月的第一波热浪，时段也很快被填满。",
           "最空的是周中、月中，以及长假刚过的那几周。不急的话，那才是你能拿到第一个时段、技师也能专心做你这一单的日子。",
-          "做生意的，店不能关就订非营业时间或周日。贵一点，但比损失一天营业额便宜。",
+          "做生意的，店不能关就订开门前或打烊后的时段。贵一点，但比损失一天营业额便宜。",
         ],
       },
     ],

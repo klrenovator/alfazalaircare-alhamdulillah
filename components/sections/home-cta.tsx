@@ -11,7 +11,7 @@ const copy = {
     body: "Send a photo, tell us how many units and where you are. You will get availability and a starting price, usually within 15 minutes.",
     primary: "WhatsApp for a quote",
     secondary: "Call us",
-    reassurance: "No obligation · No call-out fee for quotations · Written price before work",
+    reassurance: "No obligation · No call-out fee for quotations · One month workmanship warranty",
   },
   ms: {
     eyebrow: "Sedia bila anda sedia",
@@ -19,7 +19,7 @@ const copy = {
     body: "Hantar gambar, beritahu bilangan unit dan lokasi anda. Anda akan dapat ketersediaan dan harga permulaan, biasanya dalam 15 minit.",
     primary: "WhatsApp untuk sebut harga",
     secondary: "Hubungi kami",
-    reassurance: "Tiada kewajipan · Tiada bayaran panggilan untuk sebut harga · Harga bertulis sebelum kerja",
+    reassurance: "Tiada kewajipan · Tiada bayaran panggilan untuk sebut harga · Waranti kerja tangan satu bulan",
   },
   zh: {
     eyebrow: "随时为您服务",
@@ -27,7 +27,7 @@ const copy = {
     body: "传一张照片，说明数量与所在地区。您会拿到可预约时段与起价，通常 15 分钟内回复。",
     primary: "WhatsApp 索取报价",
     secondary: "致电我们",
-    reassurance: "无义务 · 报价不收上门费 · 动工前提供书面价格",
+    reassurance: "无义务 · 报价不收上门费 · 一个月工艺保修",
   },
 };
 

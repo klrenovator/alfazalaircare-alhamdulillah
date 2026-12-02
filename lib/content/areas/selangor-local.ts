@@ -128,6 +128,38 @@ export const kampungMelayuAmpang: AreaContent = {
   nearby: ["ampang-jaya", "kuala-lumpur-city", "cheras", "setapak"],
   postcodes: ["68000"],
   confirmed: true,
+  faqs: {
+    en: [
+      {
+        question: "The lane is too narrow for a lorry. How do you get the equipment in?",
+        answer: "Van, trolley and hands. Send a photo of the lane when you book and we will bring equipment that fits it, and we confirm where the van can legally stand before the morning rather than circling the block.",
+      },
+      {
+        question: "Shared walls, an old fuse box. Can you still do a wet wash?",
+        answer: "Only with a safe isolator. On the old rewireable boards still common here, or where the earth is missing, we stop and tell you what the electrician must correct first. One wash is not worth a shock.",
+      },
+    ],
+    ms: [
+      {
+        question: "Lorong terlalu sempit untuk lori. Bagaimana peralatan dibawa masuk?",
+        answer: "Van, troli dan tenaga kerja. Hantar gambar lorong semasa menempah dan kami bawa peralatan yang muat, serta sahkan tempat van boleh berhenti secara sah sebelum pagi, bukan berpusing sekeliling blok.",
+      },
+      {
+        question: "Dinding kongsi, kotak fius lama. Masih boleh buat cucian basah?",
+        answer: "Hanya dengan pengasing yang selamat. Pada papan boleh litar semula lama yang masih biasa di sini, atau jika pembumian tiada, kami berhenti dan beritahu apa yang juruelektrik perlu betulkan dahulu. Satu cucian tidak berbaloi dengan kejutan elektrik.",
+      },
+    ],
+    zh: [
+      {
+        question: "巷子太窄，货车进不来，器材怎么搬？",
+        answer: "用小型货车、推车加人力。预约时传一张巷子的照片，我们带能进得去的器材，并在当天早上之前确认车子合法停放的位置，而不是绕着街区转。",
+      },
+      {
+        question: "房子共用墙、电箱老旧，还能做湿洗吗？",
+        answer: "只有在能安全断电隔离的前提下才行。这里常见的旧式可重复使用保险丝电箱，或者没有接地的情况，我们会停下，说明电工必须先处理好什么。一次清洗不值得冒触电的险。",
+      },
+    ],
+  },
 };
 
 export const kotaDamansara: AreaContent = {
@@ -253,6 +285,38 @@ export const kotaDamansara: AreaContent = {
   nearby: ["damansara", "petaling-jaya", "mont-kiara", "taman-tun-dr-ismail", "kepong"],
   postcodes: ["47810", "47830"],
   confirmed: true,
+  faqs: {
+    en: [
+      {
+        question: "A restaurant in a Section 7 shop-office has a grease-clogged blower. Can you clean it?",
+        answer: "Yes, as an overhaul rather than a wash: the blower and coil are degreased, the drain is flushed and the drain pan is cleaned properly. We quote per unit after seeing the grease load, because two kitchens on the same street can differ by a factor of three.",
+      },
+      {
+        question: "Our outdoor unit sits on a ledge with no railing. Does that change anything?",
+        answer: "It changes the method, not the rate. Ledge work needs a second technician and fall protection, and we agree the anchor point with management before the visit instead of discovering it on the morning.",
+      },
+    ],
+    ms: [
+      {
+        question: "Restoran di kedai-pejabat Seksyen 7 mempunyai blower tersumbat minyak. Boleh dicuci?",
+        answer: "Boleh, sebagai overhaul dan bukan cucian biasa: blower dan gegelung dinyahgris, saliran dibersihkan dan dulang saliran dicuci betul. Kami sebut harga seunit selepas melihat beban minyak, kerana dua dapur di jalan yang sama boleh berbeza tiga kali ganda.",
+      },
+      {
+        question: "Unit luar kami terletak di birai tanpa pagar. Adakah ia mengubah apa-apa?",
+        answer: "Ia mengubah kaedah, bukan kadar. Kerja di birai memerlukan juruteknik kedua dan perlindungan jatuh, dan kami bersetuju titik sauh dengan pengurusan sebelum lawatan, bukan menemuinya pada pagi itu.",
+      },
+    ],
+    zh: [
+      {
+        question: "Section 7 店屋餐厅的风轮被油堵住，能清吗？",
+        answer: "能，但属于大修而不是清洗：风轮和盘管要去油，排水管要冲通，接水盘要彻底清洗。看到实际油污程度后才按台报价，因为同一条街的两家厨房可能相差三倍。",
+      },
+      {
+        question: "室外机放在没有护栏的机位上，会有影响吗？",
+        answer: "影响工法，不影响单价。机位作业需要第二名技师和防坠措施，我们会事前与管理处确认锚点，而不是当天早上才发现问题。",
+      },
+    ],
+  },
 };
 
 export const ss15SubangJaya: AreaContent = {
@@ -275,12 +339,12 @@ export const ss15SubangJaya: AreaContent = {
     en: [
       "SS15 is a grid of three- and four-storey shop-lots that became a food destination and a student district at the same time. The ground floor is F&B, the upper floors are tuition centres, salons, small offices and rented rooms, and the whole block runs cooling from eleven in the morning until late at night. There is no quiet period for maintenance, which is why so much of the equipment here is serviced only when it fails.",
       "The dominant failure is grease. A cassette unit on the first floor above a kitchen draws cooking vapour continuously, and the coil face develops a film within months. The second failure is condensate: shop-lots here share a rear service lane, and drains frequently discharge onto it rather than into a proper stack, which is both a nuisance and a sign the drain is not being maintained.",
-      "We work this area mostly out of hours — before eleven or after ten at night — because a chemical wash above an open kitchen is not possible during service. That means a night rate, and we say so upfront rather than discovering it when the quote is questioned.",
+      "We book this area into the quiet windows instead — before eleven in the morning, or in the evening once the lunch rush has cleared — because a chemical wash above an open kitchen is not possible during service. Those windows are limited, so we say the date upfront rather than discovering the constraint when the quote is questioned.",
     ],
     ms: [
       "SS15 ialah grid kedai tiga dan empat tingkat yang menjadi destinasi makanan dan daerah pelajar pada masa yang sama. Tingkat bawah ialah F&B, tingkat atas ialah pusat tuisyen, salon, pejabat kecil dan bilik sewa, dan seluruh blok menjalankan penyejukan dari pukul sebelas pagi hingga lewat malam. Tiada tempoh tenang untuk penyelenggaraan, itulah sebabnya begitu banyak peralatan di sini hanya diservis apabila ia gagal.",
       "Kegagalan dominan ialah gris. Unit cassette di tingkat satu di atas dapur menarik wap masakan secara berterusan, dan muka gegelung membentuk filem dalam beberapa bulan. Kegagalan kedua ialah kondensat: kedai di sini berkongsi lorong servis belakang, dan saliran sering dilepaskan ke situ dan bukan ke susunan paip yang betul, yang kedua-duanya gangguan dan tanda saliran tidak diselenggara.",
-      "Kami mengerjakan kawasan ini kebanyakannya di luar waktu — sebelum sebelas atau selepas sepuluh malam — kerana cucian kimia di atas dapur yang beroperasi tidak mungkin semasa waktu servis. Itu bermakna kadar malam, dan kami menyatakannya di hadapan dan bukan menemukannya apabila sebut harga dipersoal.",
+      "Kami menempah kawasan ini ke dalam tetingkap tenang — sebelum sebelas pagi, atau pada waktu petang selepas puncak makan tengah hari — kerana cucian kimia di atas dapur yang beroperasi tidak mungkin semasa waktu servis. Tetingkap itu terhad, jadi kami menyatakan tarikh di hadapan dan bukan menemukan kekangan itu apabila sebut harga dipersoal.",
     ],
     zh: [
       "SS15 是一片三四层店屋的方格，同时长成了美食地标和学生区。底层是餐饮，楼上是补习中心、美容院、小办公室和出租房，整片从上午十一点制冷到深夜。这里没有安静的时段可以做保养 —— 所以这里的设备，大多只坏的时候才被保养一次。",
@@ -375,6 +439,38 @@ export const ss15SubangJaya: AreaContent = {
   nearby: ["subang-jaya", "bandar-sunway", "petaling-jaya", "puchong", "shah-alam"],
   postcodes: ["47500"],
   confirmed: true,
+  faqs: {
+    en: [
+      {
+        question: "A bubble tea shop runs sixteen hours a day. When can you wash the units?",
+        answer: "First thing at 9am, before the lunch peak, and we do the units in rotation so at least one keeps running. Two wall units can usually be finished before the queue builds.",
+      },
+      {
+        question: "Six student rooms in one walk-up. Can that be one visit?",
+        answer: "Yes, and it is the cheapest way: RM99 per wall unit, filters, drain and blower in the same pass. Book between tenancies — a wet wash leaves a room unusable for a few hours, which is fine when it is empty and not fine mid-semester.",
+      },
+    ],
+    ms: [
+      {
+        question: "Kedai bubble tea beroperasi enam belas jam sehari. Bila boleh dicuci?",
+        answer: "Awal jam 9 pagi, sebelum puncak makan tengah hari, dan kami buat unit secara bergilir supaya sekurang-kurangnya satu terus beroperasi. Dua unit dinding biasanya selesai sebelum barisan memanjang.",
+      },
+      {
+        question: "Enam bilik pelajar dalam satu walk-up. Boleh satu lawatan?",
+        answer: "Boleh, dan itu cara paling murah: RM99 seunit dinding, penapis, saliran dan blower dalam satu pusingan. Tempah antara penyewa — cucian basah membuat bilik tidak boleh digunakan beberapa jam, yang tidak mengapa bila kosong tetapi tidak sesuai pertengahan semester.",
+      },
+    ],
+    zh: [
+      {
+        question: "奶茶店一天开十六小时，什么时候能洗？",
+        answer: "上午 9 点第一件事，赶在午餐高峰前，机器轮着洗，至少留一台继续运转。两台壁挂机通常能在人潮排起之前做完。",
+      },
+      {
+        question: "一栋走楼梯的楼里有六间学生房，能一次做完吗？",
+        answer: "可以，而且最便宜：壁挂机每台 RM99，滤网、排水、风轮一次过。最好在换房客的空档预约 —— 湿洗会让房间几小时不能用，空房时没问题，学期中就不合适。",
+      },
+    ],
+  },
 };
 
 export const setiaAlam: AreaContent = {
@@ -497,6 +593,38 @@ export const setiaAlam: AreaContent = {
   nearby: ["shah-alam", "klang", "kuala-selangor", "petaling-jaya", "puchong"],
   postcodes: ["40170", "40160"],
   confirmed: true,
+  faqs: {
+    en: [
+      {
+        question: "My unit was installed by the developer's contractor and the drain leaks. Who fixes it?",
+        answer: "Report it to the developer first — this is what the defect period is for. We document what we find with photographs so the claim has evidence, and if they will not return we correct the fall and re-insulate the drain as a paid job.",
+      },
+      {
+        question: "Does a two-year-old unit need a chemical wash already?",
+        answer: "Usually not; a normal service is enough while the coil is still bright. The exception is a unit that ran through renovation: plaster dust packs the blower wheel and the coil face, and that needs a wash, not a filter clean.",
+      },
+    ],
+    ms: [
+      {
+        question: "Unit saya dipasang oleh kontraktor pemaju dan saliran bocor. Siapa yang betulkan?",
+        answer: "Laporkan kepada pemaju dahulu — inilah tujuan tempoh kecacatan. Kami dokumen apa yang ditemui dengan gambar supaya tuntutan ada bukti, dan jika mereka tidak kembali, kami betulkan cerun dan penebat semula saliran sebagai kerja berbayar.",
+      },
+      {
+        question: "Unit berusia dua tahun perlu cuci kimia sudah?",
+        answer: "Biasanya tidak; servis biasa mencukupi selagi gegelung masih cerah. Pengecualiannya unit yang beroperasi semasa pengubahsuaian: habuk plaster memadat dalam roda blower dan muka gegelung, dan itu perlukan cucian, bukan pembersihan penapis.",
+      },
+    ],
+    zh: [
+      {
+        question: "我的机器是发展商承包商装的，排水漏水，该找谁？",
+        answer: "先向发展商报修 —— 缺陷责任期就是为此而设。我们用照片记录发现的问题，让索赔有证据；如果他们不回来处理，我们再以收费工程改正坡度并重做保温。",
+      },
+      {
+        question: "才两年的机器需要化学清洗吗？",
+        answer: "通常不需要，盘管还亮的时候普通保养就够。例外是装修期间开过机的机器：石膏粉尘会压进风轮和盘管表面，那要清洗，不是清滤网。",
+      },
+    ],
+  },
 };
 
 export const kotaKemuning: AreaContent = {
@@ -767,4 +895,36 @@ export const portKlang: AreaContent = {
   nearby: ["klang", "shah-alam", "setia-alam", "banting", "kuala-selangor"],
   postcodes: ["42000", "42007"],
   confirmed: true,
+  faqs: {
+    en: [
+      {
+        question: "Outdoor units here rust within a couple of years. What actually helps?",
+        answer: "Coil care and timing, not more frequent servicing. Salt attacks the aluminium fins and the fan guard, so rinsing the condenser every three to four months and keeping the unit off wet ground extends life far more than any additive or spray.",
+      },
+      {
+        question: "Do you cover godowns and canteens, or only homes?",
+        answer: "Godowns, canteens, offices and workshops — ceiling cassettes and ducted units included. Pricing is per unit by capacity, and we schedule around shift changes so a crew is not cooling a room nobody is in.",
+      },
+    ],
+    ms: [
+      {
+        question: "Unit luar di sini berkarat dalam beberapa tahun. Apa yang benar-benar membantu?",
+        answer: "Penjagaan gegelung dan jadualnya, bukan servis lebih kerap. Garam menyerang sirip aluminium dan pelindung kipas, jadi membilas kondenser setiap tiga hingga empat bulan dan memastikan unit tidak duduk di tanah basah memanjangkan hayat jauh lebih baik daripada apa-apa bahan tambahan.",
+      },
+      {
+        question: "Adakah anda meliputi gudang dan kantin, atau rumah sahaja?",
+        answer: "Gudang, kantin, pejabat dan bengkel — termasuk cassette siling dan unit ducted. Harga seunit mengikut kapasiti, dan kami jadualkan mengikut pertukaran syif supaya krew tidak menyejukkan bilik yang tiada orang.",
+      },
+    ],
+    zh: [
+      {
+        question: "这里的室外机两三年就锈，真正有用的是什么？",
+        answer: "是对盘管的照顾和频率，而不是更勤的「保养」。盐分会侵蚀铝翅片和风扇网罩，所以每三到四个月冲洗一次冷凝器、别让机器泡在湿地面上，比任何添加剂都更能延长寿命。",
+      },
+      {
+        question: "你们做货仓和食堂，还是只做住家？",
+        answer: "货仓、食堂、办公室和工场都做，包括天花机和风管机。按匹数单台报价，并配合换班时间安排，避免为一间没人的房间开着冷气施工。",
+      },
+    ],
+  },
 };

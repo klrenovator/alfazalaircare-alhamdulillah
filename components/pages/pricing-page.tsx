@@ -1,10 +1,10 @@
 import Link from "next/link";
-import { ArrowRight, Info, ShieldCheck } from "lucide-react";
+import { ArrowRight, Check, Info, ShieldCheck } from "lucide-react";
 import { PageHeader } from "@/components/page-header";
 import { JsonLd } from "@/components/json-ld";
 import { HomeCta } from "@/components/sections/home-cta";
 import { services } from "@/lib/content";
-import { priceFactors } from "@/lib/content/pricing";
+import { priceFactors, unitPriceTable } from "@/lib/content/pricing";
 import { dictionaries } from "@/lib/i18n/dictionary";
 import type { Locale } from "@/lib/i18n/config";
 import { href } from "@/lib/i18n/routes";
@@ -27,8 +27,20 @@ const copy = {
       "Send a photo and your area on WhatsApp. We will give you a range immediately and a fixed price on site.",
     disclaimer:
       "Prices shown are preview figures derived from our market research and are pending final owner approval. Your written quotation is the binding figure.",
-    warranty: "Every job includes a written workmanship warranty.",
+    warranty: "Every job includes a one-month workmanship warranty, written on your quote.",
     notIncluded: "Not included in these figures",
+    tableTitle: "Price by unit type and capacity",
+    tableBody:
+      "The highlights above are the most common jobs. This is the same price list broken down by the unit you actually have — because a 2.0 HP cassette and a 1.0 HP wall unit are not the same afternoon's work.",
+    colUnit: "Unit",
+    colHp: "Capacity",
+    colPrice: "Price",
+    policiesTitle: "Three rules that apply to every price on this page",
+    policies: [
+      "The diagnostic fee is RM 88 and is credited to the bill when the repair goes ahead on the same visit. You are never charged twice for finding out what is wrong.",
+      "Repeated cleaning and annual contracts are priced per site after an assessment, not from a list. Send the unit count and we will quote it in writing.",
+      "Work booked outside our normal hours — Monday to Saturday, 9am to 7pm — is scheduled in advance and quoted separately. Nothing on this page covers an unscheduled night visit, because we do not offer one.",
+    ],
   },
   ms: {
     eyebrow: "Harga",
@@ -46,8 +58,20 @@ const copy = {
       "Hantar gambar dan kawasan anda di WhatsApp. Kami beri julat serta-merta dan harga tetap di lokasi.",
     disclaimer:
       "Harga yang dipaparkan ialah angka pratonton daripada kajian pasaran kami dan menunggu kelulusan akhir pemilik. Sebut harga bertulis anda ialah angka yang mengikat.",
-    warranty: "Setiap kerja termasuk waranti kerja bertulis.",
+    warranty: "Setiap kerja termasuk waranti kerja tangan satu bulan, tertulis dalam sebut harga.",
     notIncluded: "Tidak termasuk dalam angka ini",
+    tableTitle: "Harga ikut jenis dan kapasiti unit",
+    tableBody:
+      "Sorotan di atas ialah kerja paling biasa. Ini senarai harga yang sama, dipecahkan ikut unit yang anda benar-benar ada — kerana cassette 2.0 HP dan unit dinding 1.0 HP bukan kerja satu petang yang sama.",
+    colUnit: "Unit",
+    colHp: "Kapasiti",
+    colPrice: "Harga",
+    policiesTitle: "Tiga peraturan yang terpakai pada setiap harga di halaman ini",
+    policies: [
+      "Fi diagnostik ialah RM 88 dan dikreditkan ke bil apabila pembaikan diteruskan pada lawatan yang sama. Anda tidak dicaj dua kali untuk mengetahui apa yang rosak.",
+      "Cucian berulang dan kontrak tahunan dinilai mengikut tapak selepas pemeriksaan, bukan daripada senarai. Beri bilangan unit dan kami akan sebut harga secara bertulis.",
+      "Kerja di luar waktu biasa kami — Isnin hingga Sabtu, 9 pagi hingga 7 malam — dijadualkan lebih awal dan disebut harga berasingan. Tiada apa di halaman ini meliputi lawatan malam tanpa temujanji, kerana kami tidak menawarkannya.",
+    ],
   },
   zh: {
     eyebrow: "价格",
@@ -64,8 +88,20 @@ const copy = {
     ctaBody: "用 WhatsApp 传照片与地区给我们。我们会立即给出区间，现场确认固定价格。",
     disclaimer:
       "所示价格为市场调研得出的预览数字，仍待业主最终核准。您手上的书面报价才是具约束力的金额。",
-    warranty: "每项工程均附书面施工保修。",
+    warranty: "每项工程均附一个月工艺保修，写明在报价单上。",
     notIncluded: "以下费用不包含在内",
+    tableTitle: "按机型与匹数计价",
+    tableBody:
+      "上表是最常见的工程。这里是同一份价目表，按您实际使用的机型细分 —— 因为 2.0 匹天花机与 1.0 匹壁挂机并不是同一个下午的活。",
+    colUnit: "机型",
+    colHp: "匹数",
+    colPrice: "价格",
+    policiesTitle: "适用于本页所有价格的三条规则",
+    policies: [
+      "检测费为 RM 88，若同次上门继续维修，该费用折抵账单。不会因为查出问题而收您两次钱。",
+      "定期清洗与年度合约在评估现场后按项目报价，不套用价目表。告知台数，我们会书面报价。",
+      "正常时间（周一至周六，上午 9 点至晚上 7 点）以外的工程须提前预约并另行报价。本页任何价格都不包含临时夜间上门，因为我们不提供这类服务。",
+    ],
   },
 };
 
@@ -236,6 +272,61 @@ export function PricingPage({ locale }: { locale: Locale }) {
                 <ShieldCheck aria-hidden className="size-3.5" />
                 {c.warranty}
               </p>
+            </div>
+          </div>
+
+          {/* Per-unit price table */}
+          <div className="mt-12">
+            <h2 className="font-display text-2xl font-extrabold tracking-tight text-ink-950">
+              {c.tableTitle}
+            </h2>
+            <p className="mt-2.5 max-w-3xl text-[14px] leading-relaxed text-ink-600">{c.tableBody}</p>
+
+            <div className="mt-6 grid gap-5 md:grid-cols-2">
+              {unitPriceTable.map((group) => (
+                <div key={group.key} className="overflow-hidden rounded-2xl border border-border bg-white shadow-soft">
+                  <h3 className="bg-ink-950 px-4 py-2.5 font-display text-[13px] font-bold text-white sm:px-5">
+                    {group.title[locale]}
+                  </h3>
+                  <table className="w-full border-collapse text-left">
+                    <thead className="sr-only">
+                      <tr>
+                        <th scope="col">{c.colUnit}</th>
+                        <th scope="col">{c.colHp}</th>
+                        <th scope="col">{c.colPrice}</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      {group.rows.map((row) => (
+                        <tr
+                          key={`${group.key}-${row.unit.en}-${row.hp}`}
+                          className="border-t border-border first:border-t-0"
+                        >
+                          <th scope="row" className="px-4 py-2.5 text-[12.5px] font-medium text-ink-700 sm:px-5">
+                            {row.unit[locale]}
+                          </th>
+                          <td className="whitespace-nowrap px-2 py-2.5 text-[12.5px] text-ink-500">{row.hp}</td>
+                          <td className="whitespace-nowrap px-4 py-2.5 text-right font-display text-[13px] font-bold text-ink-950 sm:px-5">
+                            {row.price}
+                          </td>
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
+              ))}
+            </div>
+
+            <div className="mt-8 rounded-2xl border border-border bg-muted/50 p-5">
+              <h3 className="font-display text-[15px] font-bold text-ink-950">{c.policiesTitle}</h3>
+              <ul className="mt-3 space-y-2.5">
+                {c.policies.map((item) => (
+                  <li key={item} className="flex items-start gap-2.5 text-[13px] leading-relaxed text-ink-700">
+                    <Check aria-hidden className="mt-0.5 size-4 shrink-0 text-brand-700" />
+                    <span>{item}</span>
+                  </li>
+                ))}
+              </ul>
             </div>
           </div>
 

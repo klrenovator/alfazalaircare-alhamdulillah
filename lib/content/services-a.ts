@@ -136,6 +136,11 @@ export const installation: ServiceContent = {
         answer:
           "Our workmanship is covered by a written warranty, confirmed on your quotation. Manufacturer warranty on the unit itself stays with you as the buyer.",
       },
+      {
+        question: "What if the wall is brick or the unit has to go on a partition?",
+        answer:
+          "Both are normal, and both change the bracket and the fixings. Solid brick takes expansion bolts; a plasterboard or lightweight partition needs a spreader plate or a floor stand so the weight is not carried by the board alone. We look at the wall before quoting, because fitting a bracket to the wrong substrate is how units end up sagging.",
+      },
     ],
     ms: [
       {
@@ -158,6 +163,11 @@ export const installation: ServiceContent = {
         answer:
           "Kerja kami dilindungi waranti bertulis yang disahkan dalam sebut harga anda. Waranti pengeluar bagi unit itu sendiri kekal dengan anda sebagai pembeli.",
       },
+      {
+        question: "Bagaimana jika dindingnya bata atau unit perlu dipasang pada sekatan?",
+        answer:
+          "Kedua-duanya biasa, dan kedua-duanya mengubah pendakap serta pengikat. Bata padu menggunakan bolt pengembangan; sekatan papan plaster atau ringan memerlukan plat penyebar atau pendirian lantai supaya berat tidak ditanggung papan itu sahaja. Kami periksa dinding sebelum sebut harga, kerana memasang pendakap pada permukaan yang salah ialah cara unit menjadi senget.",
+      },
     ],
     zh: [
       {
@@ -179,6 +189,11 @@ export const installation: ServiceContent = {
         question: "安装有保修吗？",
         answer:
           "我们的施工由书面保修覆盖，细节会列在报价单上。机身本身的厂商保修仍归您所有。",
+      },
+      {
+        question: "墙是砖墙、或者只能装在隔墙上，怎么办？",
+        answer:
+          "两种都常见，但支架和固定件不一样。实心砖用膨胀螺栓；石膏板或轻质隔墙要加承重垫板或落地架，不能让板子单独吃重量。报价前我们会看墙，因为把支架装在错的基材上，机器迟早会往下垂。",
       },
     ],
   },
@@ -317,6 +332,16 @@ export const servicing: ServiceContent = {
         answer:
           "Around 45–75 minutes per wall-mounted unit, depending on access and condition. Multiple units on the same visit are quicker per unit.",
       },
+      {
+        question: "How long does a routine service take?",
+        answer:
+          "A wall-mounted unit takes about 45 to 60 minutes: filter, blower, coil face, drain flush and a gas check. Cassette and ducted units take longer because the panels and filters come off first. We tell you the number of units we can realistically finish in the visit rather than rushing the last one.",
+      },
+      {
+        question: "Do you clean the outdoor unit as well?",
+        answer:
+          "The outdoor coil gets a rinse and the fan and electrical connections are checked as part of a routine service. A full outdoor chemical clean is a separate job and is only worth doing when the coil is visibly blocked — on a unit under trees, near a kitchen exhaust or beside a construction site.",
+      },
     ],
     ms: [
       {
@@ -334,6 +359,16 @@ export const servicing: ServiceContent = {
         answer:
           "Sekitar 45–75 minit seunit untuk unit dinding, bergantung pada akses dan keadaan. Beberapa unit dalam lawatan sama lebih cepat bagi setiap unit.",
       },
+      {
+        question: "Berapa lama servis rutin mengambil masa?",
+        answer:
+          "Unit dinding mengambil masa kira-kira 45 hingga 60 minit: penapis, blower, permukaan gegelung, bilas saliran dan semakan gas. Unit cassette dan bersalur lebih lama kerana panel dan penapis perlu dibuka dahulu. Kami beritahu bilangan unit yang benar-benar boleh disiapkan dalam lawatan itu dan bukan mengejar unit terakhir.",
+      },
+      {
+        question: "Adakah anda mencuci unit luaran juga?",
+        answer:
+          "Gegelung luaran dibilas dan kipas serta sambungan elektrik diperiksa sebagai sebahagian servis rutin. Cucian chemical luaran penuh ialah kerja berasingan dan hanya berbaloi apabila gegelungnya jelas tersumbat — pada unit di bawah pokok, berhampiran ekzos dapur atau di sebelah tapak pembinaan.",
+      },
     ],
     zh: [
       {
@@ -350,6 +385,16 @@ export const servicing: ServiceContent = {
         question: "保养需要多久？",
         answer:
           "每台壁挂机约 45–75 分钟，视位置与状况而定。同一次上门做多台，平均每台更快。",
+      },
+      {
+        question: "常规保养要多久？",
+        answer:
+          "壁挂机大约 45 到 60 分钟：滤网、风轮、盘管表面、排水疏通、冷媒检查。嵌入式和风管机更久，因为要先拆面板和滤网。我们会告诉你这一次上门实际能做完几台，而不是拼命赶最后一台。",
+      },
+      {
+        question: "室外机也洗吗？",
+        answer:
+          "常规保养里，室外盘管会冲洗，风扇和电气接点会检查。整台室外机的化学清洗是另一项工程，只在盘管明显堵塞时才值得做 —— 比如树下、厨房排烟口旁、或者工地隔壁的机器。",
       },
     ],
   },
@@ -493,6 +538,11 @@ export const chemicalWash: ServiceContent = {
         answer:
           "No. Gas is only added if the pressure check shows it is needed, and only after we have checked for a leak. Topping up a leaking system just pushes the problem forward.",
       },
+      {
+        question: "Does the unit have to come off the wall for a chemical wash?",
+        answer:
+          "No. A wash is done in place: the front panel, filters and blower come off, the coil and tray are cleaned with a coil-safe chemical, then everything is rinsed and refitted. That is why it takes an hour or two rather than a day, and why an overhaul exists for units where washing in place is not enough.",
+      },
     ],
     ms: [
       {
@@ -515,6 +565,11 @@ export const chemicalWash: ServiceContent = {
         answer:
           "Tidak. Gas hanya ditambah jika semakan tekanan menunjukkan ia diperlukan, dan hanya selepas kami menyemak kebocoran. Menambah gas pada sistem yang bocor hanya menangguhkan masalah.",
       },
+      {
+        question: "Perlukah unit ditanggalkan dari dinding untuk cucian chemical?",
+        answer:
+          "Tidak. Cucian dibuat di tempat: panel hadapan, penapis dan blower ditanggalkan, gegelung dan dulang dicuci dengan bahan kimia selamat gegelung, kemudian semuanya dibilas dan dipasang semula. Sebab itu ia mengambil satu dua jam dan bukan sehari, dan sebab itu overhaul wujud untuk unit yang tidak cukup dengan cucian di tempat.",
+      },
     ],
     zh: [
       {
@@ -536,6 +591,11 @@ export const chemicalWash: ServiceContent = {
         question: "每次清洗都会加冷媒吗？",
         answer:
           "不会。只有在压力检查显示需要、并且完成检漏后，才会添加冷媒。对漏气的系统反复加气，只是把问题往后推。",
+      },
+      {
+        question: "化学清洗要把机器拆下来吗？",
+        answer:
+          "不用。清洗是原位做的：拆前盖、滤网和风轮，用不伤盘管的药剂洗盘管和水盘，再冲干净装回去。所以它是一两个小时的事，不是一天；也正因为原位洗不够，才有深度翻新这一项。",
       },
     ],
   },

@@ -186,7 +186,7 @@ const ms: Dictionary = {
     footerLabel: "Navigasi pengaki",
   },
   header: {
-    hours: "Isnin–Sabtu 9 pagi–7 malam · Ahad 10 pagi–5 petang",
+    hours: "Isnin–Sabtu, 9 pagi–7 malam",
     promise: "Meliputi seluruh Lembah Klang · Pemeriksaan tapak percuma",
     call: "Hubungi sekarang",
     callShort: "Hubungi kami",
@@ -217,7 +217,7 @@ const ms: Dictionary = {
     terms: "Terma",
     cookies: "Kuki",
     cookieSettings: "Tetapan kuki",
-    hours: "Isnin–Sabtu 9 pagi–7 malam · Ahad 10 pagi–5 petang",
+    hours: "Isnin–Sabtu, 9 pagi–7 malam",
   },
   actions: {
     whatsapp: "WhatsApp",
@@ -333,7 +333,7 @@ const zh: Dictionary = {
     footerLabel: "页脚导航",
   },
   header: {
-    hours: "周一至周六 上午9点–晚上7点 · 周日 上午10点–下午5点",
+    hours: "周一至周六 上午9点–晚上7点",
     promise: "覆盖整个巴生谷 · 免费上门检查",
     call: "立即致电",
     callShort: "致电我们",
@@ -363,7 +363,7 @@ const zh: Dictionary = {
     terms: "条款",
     cookies: "Cookie",
     cookieSettings: "Cookie 设置",
-    hours: "周一至周六 上午9点–晚上7点 · 周日 上午10点–下午5点",
+    hours: "周一至周六 上午9点–晚上7点",
   },
   actions: {
     whatsapp: "WhatsApp",

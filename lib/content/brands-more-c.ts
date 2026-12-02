@@ -390,7 +390,7 @@ export const york: BrandContent = {
       {
         question: "Do you service York units outside office hours?",
         answer:
-          "We work Monday to Saturday, 9am to 7pm, and Sunday 10am to 5pm. Work outside those hours carries an after-hours charge of RM80 to RM150 depending on the day.",
+          "We work Monday to Saturday, 9am to 7pm. Bookings that need to sit outside those hours are quoted separately, with an after-hours charge of RM80 to RM150, and we confirm the date before anything is scheduled.",
       },
     ],
     ms: [
@@ -407,7 +407,7 @@ export const york: BrandContent = {
       {
         question: "Adakah anda menservis unit York di luar waktu pejabat?",
         answer:
-          "Kami bekerja Isnin hingga Sabtu, 9 pagi hingga 7 malam, dan Ahad 10 pagi hingga 5 petang. Kerja di luar waktu itu dikenakan caj tambahan RM80 hingga RM150 bergantung pada hari.",
+          "Kami bekerja Isnin hingga Sabtu, 9 pagi hingga 7 malam. Tempahan yang perlu berada di luar waktu itu disebut harga secara berasingan, dengan caj tambahan RM80 hingga RM150, dan kami sahkan tarikh sebelum apa-apa dijadualkan.",
       },
     ],
     zh: [
@@ -424,7 +424,7 @@ export const york: BrandContent = {
       {
         question: "约克你们做非办公时间的服务吗？",
         answer:
-          "我们周一到周六上午九点到晚上七点，周日上午十点到下午五点。这个时间之外要加收 RM80 至 RM150，看是哪一天。",
+          "我们的时间是周一到周六，上午九点到晚上七点。需要排在这个时段之外的工程会另行报价，加收 RM80 至 RM150，而且日期要在排期之前确认。",
       },
     ],
   },

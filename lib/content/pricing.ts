@@ -118,3 +118,85 @@ export const priceFactors: Localized<string[]> = {
     "数量 —— 同次上门多台可享折扣，会在报价中注明。",
   ],
 };
+
+/**
+ * Per-unit price table, transcribed from the verified acservice.my table in
+ * docs/phase-1-discovery-research.md §4. Same status as the highlights above:
+ * preview figures pending owner sign-off. Every figure here appears in that
+ * source table — nothing is extrapolated.
+ */
+export interface UnitPriceRow {
+  unit: Localized;
+  hp: string;
+  price: string;
+}
+
+export interface UnitPriceGroup {
+  key: string;
+  title: Localized;
+  rows: UnitPriceRow[];
+}
+
+const WALL = { en: "Wall-mounted", ms: "Dinding", zh: "壁挂" };
+const CASSETTE = { en: "Ceiling cassette", ms: "Cassette siling", zh: "天花嵌入式" };
+const FLOOR = { en: "Floor standing", ms: "Berdiri lantai", zh: "座地式" };
+const WINDOW = { en: "Window", ms: "Tingkap", zh: "窗式" };
+
+export const unitPriceTable: UnitPriceGroup[] = [
+  {
+    key: "servicing",
+    title: { en: "Routine service", ms: "Servis rutin", zh: "常规保养" },
+    rows: [
+      { unit: WALL, hp: "1.0–1.5", price: "RM 99" },
+      { unit: WALL, hp: "2.0–2.5", price: "RM 150" },
+      { unit: WALL, hp: "3.0–3.5", price: "RM 180" },
+      { unit: CASSETTE, hp: "1.0–1.5", price: "RM 150" },
+      { unit: CASSETTE, hp: "2.0–3.0", price: "RM 200" },
+      { unit: CASSETTE, hp: "3.5–5.0", price: "RM 250" },
+    ],
+  },
+  {
+    key: "chemicalWash",
+    title: { en: "Chemical wash", ms: "Cuci kimia", zh: "化学清洗" },
+    rows: [
+      { unit: WALL, hp: "1.0–1.5", price: "RM 160" },
+      { unit: WALL, hp: "2.0–2.5", price: "RM 220" },
+      { unit: WALL, hp: "3.0–3.5", price: "RM 250" },
+      { unit: CASSETTE, hp: "1.0–1.5", price: "RM 220" },
+      { unit: CASSETTE, hp: "2.0–3.0", price: "RM 280" },
+      { unit: FLOOR, hp: "3.0–5.0", price: "RM 320" },
+      { unit: WINDOW, hp: "1.0–2.0", price: "RM 130" },
+    ],
+  },
+  {
+    key: "chemicalOverhaul",
+    title: { en: "Chemical overhaul", ms: "Overhaul kimia", zh: "化学大修" },
+    rows: [
+      { unit: WALL, hp: "1.0–1.5", price: "RM 220" },
+      { unit: WALL, hp: "2.0–2.5", price: "RM 280" },
+      { unit: WALL, hp: "3.0", price: "RM 350" },
+      { unit: CASSETTE, hp: "1.0–3.0", price: "RM 380" },
+    ],
+  },
+  {
+    key: "installation",
+    title: { en: "Installation (labour)", ms: "Pemasangan (buruh)", zh: "安装（人工）" },
+    rows: [
+      { unit: WALL, hp: "1.0–1.5", price: "RM 250" },
+      { unit: WALL, hp: "2.0–2.5", price: "RM 280" },
+      { unit: WALL, hp: "3.0–3.5", price: "RM 350" },
+      { unit: CASSETTE, hp: "1.0–1.5", price: "RM 250" },
+      { unit: CASSETTE, hp: "2.0–3.0", price: "RM 350" },
+    ],
+  },
+  {
+    key: "gas",
+    title: { en: "Gas top-up", ms: "Tambah gas", zh: "充注冷媒" },
+    rows: [
+      { unit: { en: "R32", ms: "R32", zh: "R32" }, hp: "1.0–1.5", price: "RM 130–150" },
+      { unit: { en: "R32", ms: "R32", zh: "R32" }, hp: "2.0–2.5", price: "RM 150–180" },
+      { unit: { en: "R410A", ms: "R410A", zh: "R410A" }, hp: "1.0–1.5", price: "RM 100–120" },
+      { unit: { en: "R22", ms: "R22", zh: "R22" }, hp: "1.0–1.5", price: "RM 80–100" },
+    ],
+  },
+];

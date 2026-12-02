@@ -37,7 +37,7 @@ Mukim are recorded in the database where they matter for a page (for example
 mukim Batu under Gombak, mukim Klang, mukim Cheras under Hulu Langat); they are
 not published as pages on their own unless a page passes the quality gate.
 
-## Published (71 areas × 3 languages)
+## Published (91 areas × 3 languages)
 
 | Tier | Areas |
 |------|-------|
@@ -63,14 +63,29 @@ not published as pages on their own unless a page passes the quality gate.
 Every one carries its own property mix, fault pattern, access notes and two
 area-specific FAQ entries in all three languages.
 
-### Still queued (all confirmed, copy not yet written)
+### Queue closed
 
-Petaling: Setia Eco Park, Elmina. Gombak: Kuang, Kundang. Klang: Meru, Kapar.
-Sepang: Dengkil, Salak Tinggi (Bandar Baru Salak Tinggi becomes a section of
-that page, not its own). Putrajaya: the residential precincts (Presint 8, 9, 11,
-14, 15) as one page, since the housing stock and the JMB rules repeat.
+The nine localities that were still queued — Setia Eco Park, Elmina (Petaling),
+Kuang, Kundang (Gombak), Meru, Kapar (Klang), Dengkil, Salak Tinggi (Sepang, with
+Bandar Baru Salak Tinggi as a section of that page) and the Putrajaya residential
+precincts 8, 9, 11, 14, 15 as one page — are now published, each in three
+languages.
 
-82 area pages published; 9 to go.
+**91 area pages published; nothing queued.** Every one carries at least two
+area-specific FAQs in all three languages, which is also what emits the FAQPage
+schema an area page needs to be eligible for rich results.
+
+## What the 30 Nov 2026 audit changed here
+
+- 26 area pages had no FAQ block at all: the two KL core pages, four of the
+  KL suburbs, four of the KL tier pages, five Selangor local pages, all seven
+  Selangor tier pages and four tier-fill pages. All 26 now carry two
+  locality-specific FAQs in EN/MS/ZH — no template text, each one tied to a
+  fact on its own page (lift bookings in the CBD, salt corrosion in Port Klang
+  and Kuala Selangor, lime dust in Rawang, palm dust in Banting, walk-up
+  access in Ampang Jaya, student tenancy cycles in SS15, and so on).
+- 26 pages now emit `FAQPage` structured data. Area-page word counts sit at
+  653–882, above the 600-word brief floor.
 
 ## Coverage decision (owner, this session)
 

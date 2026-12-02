@@ -29,6 +29,13 @@ const post: BlogPost = {
   body: {
     en: [
       {
+        heading: "Our hours, stated plainly",
+        paragraphs: [
+          "ALFAZAL AIR CARE works Monday to Saturday, 9am to 7pm. We do not run a 24-hour call-out and we will not pretend otherwise. If you are reading this at midnight with water coming through a ceiling or a burning smell at a socket, isolate the circuit and call an electrician — or the fire service if there is smoke or flame — and book us for the first working slot.",
+          "What follows is how to tell a genuine emergency from an inconvenience, so that nobody pays a night premium for a problem that would have kept until morning.",
+        ],
+      },
+      {
         heading: "The four genuine emergencies",
         paragraphs: [
           "Water pouring through a ceiling — not dripping, pouring. It soaks plaster, destroys wiring above and can bring the ceiling down. Switch the unit off at the breaker and get someone that night.",
@@ -56,7 +63,7 @@ const post: BlogPost = {
       {
         heading: "What an after-hours visit should cost",
         paragraphs: [
-          "Expect a call-out premium of RM80 to RM150 on top of the normal diagnostic fee, plus a higher hourly rate after 10 pm or on a public holiday. A diagnostic visit in normal hours is around RM88, and is usually waived if you proceed with the repair.",
+          "For work we can schedule outside normal hours, the call-out premium is RM80 to RM150 on top of the diagnostic fee. A diagnostic visit inside normal hours is RM88, and it is credited against the repair if you proceed on the same visit. What we do not do is promise a middle-of-the-night arrival.",
           "Be wary of anyone quoting a single large figure before seeing the unit, or demanding a deposit to a personal account at midnight. Desperation pricing is a real thing, and the hours between 11 pm and 2 am are when it happens.",
           "Ask for the call-out charge, the diagnostic charge and the likely repair range in one message before they leave. If they will not put numbers in writing, call the next workshop.",
         ],
@@ -74,11 +81,18 @@ const post: BlogPost = {
         paragraphs: [
           "Label the breakers so anyone in the house can isolate the right circuit in seconds. Keep a torch, two buckets and a stack of old towels where you can reach them in the dark.",
           "Have the drain flushed at every service, not just when it blocks. Most overflow emergencies are a year of biofilm that nobody looked at.",
-          "Save the number of a workshop that answers at night, before you need it. The worst time to compare three companies is while water is running down a wall.",
+          "Save a workshop's number before you need it, and check which hours it actually answers. The worst time to compare three companies is while water is running down a wall.",
         ],
       },
     ],
     ms: [
+      {
+        heading: "Waktu kami, dinyatakan terus",
+        paragraphs: [
+          "ALFAZAL AIR CARE bekerja Isnin hingga Sabtu, 9 pagi hingga 7 malam. Kami tidak menjalankan panggilan 24 jam dan kami tidak akan berpura-pura sebaliknya. Jika anda membaca ini pada tengah malam dengan air mencurah melalui siling atau bau terbakar pada soket, asingkan litar dan hubungi juruelektrik — atau bomba jika ada asap atau api — dan tempah kami untuk slot bekerja yang pertama.",
+          "Apa yang berikut ialah cara membezakan kecemasan sebenar daripada kesulitan, supaya tiada siapa membayar premium malam untuk masalah yang boleh menunggu pagi.",
+        ],
+      },
       {
         heading: "Empat kecemasan sebenar",
         paragraphs: [
@@ -107,7 +121,7 @@ const post: BlogPost = {
       {
         heading: "Berapa kos lawatan luar waktu",
         paragraphs: [
-          "Jangkakan premium panggilan RM80 hingga RM150 di atas caj diagnostik biasa, serta kadar sejam lebih tinggi selepas 10 malam atau pada cuti umum. Lawatan diagnostik dalam waktu biasa sekitar RM88, dan selalunya dikecualikan jika anda meneruskan pembaikan.",
+          "Bagi kerja yang boleh kami jadualkan di luar waktu biasa, premium panggilan ialah RM80 hingga RM150 di atas caj diagnostik. Lawatan diagnostik dalam waktu biasa ialah RM88, dan ia dikreditkan ke dalam pembaikan jika anda meneruskan pada lawatan yang sama. Yang kami tidak lakukan ialah menjanjikan ketibaan tengah malam.",
           "Berhati-hati dengan sesiapa yang menyebut satu angka besar sebelum melihat unit, atau meminta deposit ke akaun peribadi pada tengah malam. Harga keputusasaan itu nyata, dan waktu antara 11 malam hingga 2 pagi ialah masanya.",
           "Minta caj panggilan, caj diagnostik dan julat pembaikan dalam satu mesej sebelum mereka bertolak. Jika mereka enggan meletakkan angka secara bertulis, hubungi bengkel seterusnya.",
         ],
@@ -125,11 +139,18 @@ const post: BlogPost = {
         paragraphs: [
           "Label pemutus supaya sesiapa di rumah boleh mengasingkan litar betul dalam beberapa detik. Simpan lampu suluh, dua baldi dan timbunan tuala lama di tempat yang mudah dicapai dalam gelap.",
           "Siram saliran pada setiap servis, bukan hanya apabila tersumbat. Kebanyakan kecemasan limpahan ialah setahun biofilm yang tiada siapa periksa.",
-          "Simpan nombor bengkel yang menjawab pada waktu malam, sebelum anda memerlukannya. Masa paling teruk untuk membandingkan tiga syarikat ialah ketika air mengalir di dinding.",
+          "Simpan nombor bengkel sebelum anda memerlukannya, dan semak waktu ia benar-benar menjawab. Masa paling teruk untuk membandingkan tiga syarikat ialah ketika air mengalir di dinding.",
         ],
       },
     ],
     zh: [
+      {
+        heading: "我们的时间，直接说明",
+        paragraphs: [
+          "ALFAZAL AIR CARE 的工作时间是周一至周六，上午九点到晚上七点。我们不提供 24 小时上门，也不会假装有。如果您半夜读到这一段，而天花板正在灌水、或者插座有烧焦味：先断开该回路，叫电工——有烟有火就叫消防——然后预约我们第一个可排的工作时段。",
+          "下面讲的是怎么分辨真正的紧急情况和只是不方便，免得有人为一个本来能等到早上的问题，付了夜间附加费。",
+        ],
+      },
       {
         heading: "真正算紧急的四种情况",
         paragraphs: [
