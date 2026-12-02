@@ -72,7 +72,7 @@ const post: BlogPost = {
         heading: "A decision rule that works",
         paragraphs: [
           "Inside the warranty period, and the fault involves the compressor, the PCB, or refrigerant: go authorised, even if it costs more and takes a week. The claim value dwarfs the difference.",
-          "Out of warranty, routine cleaning and common faults: an independent with a proper invoice, a fixed price list, and a 30-day work guarantee is the better buy nearly every time.",
+          "Out of warranty, routine cleaning and common faults: an independent with a proper invoice, a fixed price list, and a one-month workmanship warranty is the better buy nearly every time.",
           "If you are unsure, ask both for the same thing in writing — diagnosis, price, parts, warranty period — and compare the documents rather than the sales pitch.",
         ],
       },

@@ -1,9 +1,10 @@
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowLeft, ArrowRight, CalendarDays, Clock } from "lucide-react";
+import { ArrowLeft, ArrowRight, CalendarDays, Check, Clock } from "lucide-react";
 import { PageHeader } from "@/components/page-header";
 import { HomeCta } from "@/components/sections/home-cta";
 import { JsonLd } from "@/components/json-ld";
+import { FaqList } from "@/components/faq-list";
 import { posts } from "@/lib/content/blog";
 import { problemByRoute, serviceByRoute } from "@/lib/content";
 import { dictionaries } from "@/lib/i18n/dictionary";
@@ -14,6 +15,7 @@ import type { BlogPost } from "@/lib/content/types";
 import {
   getArticleSchema,
   getBreadcrumbSchema,
+  getFaqSchema,
   graph,
 } from "@/lib/structured-data";
 
@@ -60,6 +62,7 @@ export function BlogPostPage({ locale, post }: { locale: Locale; post: BlogPost 
             datePublished: post.date,
             image: post.image ? `${siteUrl}${post.image.src}` : undefined,
           }),
+          ...(post.faqs?.[locale]?.length ? [getFaqSchema(post.faqs[locale], path)] : []),
           getBreadcrumbSchema([
             { name: t.nav.home, path: href(locale, "home") },
             { name: t.nav.blog, path: href(locale, "blog") },
@@ -127,8 +130,64 @@ export function BlogPostPage({ locale, post }: { locale: Locale; post: BlogPost 
                     </p>
                   ))}
                 </div>
+                {section.bullets ? (
+                  <ul className="mt-4 space-y-2">
+                    {section.bullets.map((item) => (
+                      <li key={item.slice(0, 40)} className="flex items-start gap-2.5 text-[14.5px] leading-[1.7] text-ink-700">
+                        <Check aria-hidden className="mt-1 size-4 shrink-0 text-brand-600" />
+                        <span>{item}</span>
+                      </li>
+                    ))}
+                  </ul>
+                ) : null}
+                {section.table ? (
+                  <div className="mt-5 overflow-x-auto rounded-xl border border-border">
+                    <table className="w-full min-w-[28rem] border-collapse text-left">
+                      <thead className="bg-ink-950 text-white">
+                        <tr>
+                          {section.table.head.map((cell) => (
+                            <th
+                              key={cell}
+                              scope="col"
+                              className="px-3.5 py-2.5 text-[12px] font-semibold sm:px-4"
+                            >
+                              {cell}
+                            </th>
+                          ))}
+                        </tr>
+                      </thead>
+                      <tbody>
+                        {section.table.rows.map((row) => (
+                          <tr key={row.join("|")} className="border-t border-border">
+                            {row.map((cell, cellIndex) => (
+                              <td
+                                key={`${row[0]}-${cellIndex}`}
+                                className="px-3.5 py-2.5 text-[13px] leading-relaxed text-ink-700 sm:px-4"
+                              >
+                                {cell}
+                              </td>
+                            ))}
+                          </tr>
+                        ))}
+                      </tbody>
+                    </table>
+                  </div>
+                ) : null}
               </section>
             ))}
+
+            {post.faqs?.[locale]?.length ? (
+              <div className="mt-12">
+                <h2 className="font-display text-[1.35rem] font-extrabold leading-snug tracking-tight text-ink-950">
+                  {locale === "en"
+                    ? "The questions this guide usually raises"
+                    : locale === "ms"
+                      ? "Soalan yang biasanya timbul daripada panduan ini"
+                      : "读完这份指南最常见的疑问"}
+                </h2>
+                <FaqList items={post.faqs[locale]} />
+              </div>
+            ) : null}
 
             {/* The architecture doc requires every post to reach at least one
                 service, one problem and /pricing. This is that block. */}

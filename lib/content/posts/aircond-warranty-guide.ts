@@ -58,7 +58,7 @@ const post: BlogPost = {
       {
         heading: "The fourteen-day rule for servicing",
         paragraphs: [
-          "A service warranty does not need to be long — it needs to be specific. Ours covers workmanship for fourteen days: if a unit we washed starts dripping, smelling or cooling badly again within two weeks, we return at no charge, because the fault is ours.",
+          "A service warranty does not need to be long — it needs to be specific. Ours covers workmanship for one month: if a unit we washed starts dripping, smelling or cooling badly again within that month, we return at no charge, because the fault is ours.",
           "What it does not cover is a new, unrelated fault, or a unit that was already failing when we arrived. A company that promises \"one year warranty\" on a chemical wash is usually describing the manufacturer's warranty on parts, not their own work.",
         ],
       },
@@ -101,9 +101,9 @@ const post: BlogPost = {
         ],
       },
       {
-        heading: "Peraturan empat belas hari untuk servis",
+        heading: "Peraturan sebulan untuk servis",
         paragraphs: [
-          "Jaminan servis tidak perlu panjang — ia perlu khusus. Kerja kami dijamin empat belas hari: jika unit yang kami cuci mula menitis, berbau atau kurang sejuk semula dalam dua minggu, kami kembali tanpa caj, kerana kesilapan itu milik kami.",
+          "Jaminan servis tidak perlu panjang — ia perlu khusus. Kerja kami dijamin sebulan: jika unit yang kami cuci mula menitis, berbau atau kurang sejuk semula dalam tempoh sebulan itu, kami kembali tanpa caj, kerana kesilapan itu milik kami.",
           "Yang tidak dilindungi ialah kerosakan baharu yang tidak berkaitan, atau unit yang sudah gagal sebelum kami tiba. Syarikat yang menjanjikan \"jaminan setahun\" untuk cucian kimia biasanya sedang menerangkan jaminan alat ganti pengeluar, bukan kerja mereka sendiri.",
         ],
       },
@@ -146,9 +146,9 @@ const post: BlogPost = {
         ],
       },
       {
-        heading: "保养的十四天规则",
+        heading: "保养的一个月规则",
         paragraphs: [
-          "保养保固不需要很长 —— 它需要具体。我们保施工十四天：洗过的机器两周内又开始滴水、发臭或明显不冷，我们免费回来，因为那是我们的问题。",
+          "保养保固不需要很长 —— 它需要具体。我们保施工一个月：洗过的机器在那个月内又开始滴水、发臭或明显不冷，我们免费回来，因为那是我们的问题。",
           "不保的是新的、无关的故障，以及我们来之前就已经在坏的机器。承诺「洗一次保一年」的公司，通常讲的是厂家的零件保固，不是他们自己的工。",
         ],
       },

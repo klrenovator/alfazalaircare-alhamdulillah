@@ -131,3 +131,50 @@ and Bing's webmaster guidelines ask for:
   first is the pattern we were asked not to copy.
 - **Duplicate titles.** Where two supplied headings differ only in wording, one
   guide carries both — see the mapping above.
+
+---
+
+## Depth programme (started 30 Nov 2026)
+
+The 30 Nov audit found 63 of 66 posts below the brief's 1,200-word floor.
+The owner's decision was to keep 1,200 and write, rather than lower the floor.
+Work proceeds in batches of six, each post expanded with new material — not
+padding — in all three languages, and each gaining a three-question FAQ block
+that emits `FAQPage` schema alongside the existing `Article` schema.
+
+Rules for every expansion:
+
+- New sections only where there is something to say (a table, a checklist, a
+  cost breakdown, a diagnosis sequence). No restating of what the post already
+  says in longer words.
+- At least one table or checklist per post, in every language.
+- Exactly three FAQs, answered with the same specificity as the body copy.
+- No claim the owner has not confirmed: no same-day, no Sunday, no 24-hour
+  dispatch, warranty always one month.
+- Every figure must already exist in `docs/phase-1-discovery-research.md` or
+  `lib/content/pricing.ts`. Nothing invented for a table.
+
+### Batch 1 — complete
+
+| Post | Words (EN) | Added | Table / checklist |
+| --- | --- | --- | --- |
+| `aircond-service-price-malaysia-2026` | 780 → 1,471 | price by unit type and HP; what to send for a firm quote | price table + 5-point checklist |
+| `aircond-gas-price-malaysia-2026` | 597 → 1,233 | cost per refrigerant by HP; how to spot unnecessary gas | refrigerant table + 4-point evidence list |
+| `aircond-not-cold-causes` | 815 → 1,494 | five checks before calling; symptom-to-cost mapping | 5-point checklist + symptom table |
+| `daikin-vs-panasonic` | 521 → 1,273 | one-table comparison; costs the comparison omits | comparison table + 5-point list |
+| `aircond-installation-mistakes` | 873 → 1,592 | six questions before signing; what each mistake costs to correct | 6-point checklist + correction table |
+| `aircond-smelly-causes` | 535 → 1,242 | the smell chart; why sprays and anti-bacterial modes fail | smell table + 4-point list |
+
+Also corrected in this batch: `aircond-warranty-guide` promised a fourteen-day
+service warranty in all three languages, which contradicted the one-month
+workmanship warranty stated everywhere else. The Acson brand page said a
+technician can "usually get one running again the same day"; it now says most
+repairs finish in a single visit.
+
+### Batches 2–10 — queued
+
+Ordered by search intent and by how far they are from the floor. Batch 2 starts
+with `aircond-inverter-vs-non-inverter` (1,191 — one section from passing),
+`aircond-maintenance-checklist` (1,036), `refrigerant-r32-r410a-r22` (922),
+`aircond-hp-btu-sizing` (848), `chemical-wash-vs-overhaul` (812) and
+`aircond-service-near-me-guide` (707).

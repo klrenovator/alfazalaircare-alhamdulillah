@@ -75,6 +75,33 @@ const post: BlogPost = {
           "And if a unit is more than ten years old, on R22, and needs gas every few months, put the money towards a replacement instead. R22 will keep getting more expensive, and the machine is already at the end of its life.",
         ],
       },
+      {
+        heading: "What each gas costs, by horsepower",
+        paragraphs: [
+          "Horsepower matters because it decides how many grams the circuit holds. A 1.0HP wall unit is charged with roughly 600 to 800 grams; a 3.0HP cassette can hold three times that. So the same gas, in a bigger machine, is a bigger bill — and a quote that gives one price for gas regardless of the unit has not looked at your unit.",
+          "These are the ranges we work to in KL and Selangor. R22 sits at the bottom because it is the oldest and cheapest per kilogram, and at the top of its own range it is catching up with R32 — which is exactly the phase-out working as intended.",
+        ],
+        table: {
+          head: ["Gas", "1.0–1.5 HP", "2.0–2.5 HP", "3.0–3.5 HP"],
+          rows: [
+            ["R22 (older units)", "RM80–100", "RM100–130", "RM130–160"],
+            ["R410A (2010s units)", "RM100–120", "RM120–150", "RM150–180"],
+            ["R32 (current units)", "RM130–150", "RM150–180", "RM180–200"],
+          ],
+        },
+      },
+      {
+        heading: "How to tell you were sold gas you did not need",
+        paragraphs: [
+          "Running out of gas is the most common line in Malaysian air-cond repair, and sometimes it is true. The way to tell the difference is not to trust the gauge on the day — it is to check what was written down. A proper top-up leaves four pieces of evidence behind.",
+        ],
+        bullets: [
+          "A pressure reading before the gas went in, written on the invoice, not just shown on a gauge.",
+          "A leak test — soap bubbles, an electronic sniffer, or a nitrogen hold test — and where it was done.",
+          "The weight or the number of grams added, not one shot or one kilo.",
+          "The pressure after charging, and confirmation that the system was vacuumed if it had been opened.",
+        ],
+      },
     ],
     ms: [
       {
@@ -118,6 +145,33 @@ const post: BlogPost = {
         paragraphs: [
           "Tanya: gas apa, berapa gram, sistem diuji kebocoran ke tidak, divakum ke tidak, dan apa tekanan sekarang. Juruteknik yang buat kerja dengan betul boleh menjawab keempat-empatnya daripada invois.",
           "Dan jika unit lebih sepuluh tahun, menggunakan R22, dan perlu gas setiap beberapa bulan, gunakan wang itu untuk penggantian. R22 akan terus menjadi lebih mahal, dan mesin itu sudah di penghujung usianya.",
+        ],
+      },
+      {
+        heading: "Harga setiap gas, mengikut kuasa kuda",
+        paragraphs: [
+          "Kuasa kuda penting kerana ia menentukan berapa gram yang dimuatkan dalam litar. Unit dinding 1.0HP diisi kira-kira 600 hingga 800 gram; cassette 3.0HP boleh memuatkan tiga kali ganda. Jadi gas yang sama, dalam mesin lebih besar, ialah bil yang lebih besar — dan sebut harga yang memberi satu harga untuk gas tanpa melihat unit anda sebenarnya belum melihat unit anda.",
+          "Ini julat yang kami gunakan di KL dan Selangor. R22 paling rendah kerana ia paling lama dan paling murah sekilogram, dan pada hujung atas julatnya ia sedang menyamai R32 — itulah penghapusan berperingkat berjalan seperti yang dirancang.",
+        ],
+        table: {
+          head: ["Gas", "1.0–1.5 HP", "2.0–2.5 HP", "3.0–3.5 HP"],
+          rows: [
+            ["R22 (unit lama)", "RM80–100", "RM100–130", "RM130–160"],
+            ["R410A (unit era 2010-an)", "RM100–120", "RM120–150", "RM150–180"],
+            ["R32 (unit terkini)", "RM130–150", "RM150–180", "RM180–200"],
+          ],
+        },
+      },
+      {
+        heading: "Cara mengetahui anda dibeli gas yang tidak diperlukan",
+        paragraphs: [
+          "Gas habis ialah ayat paling biasa dalam pembaikan aircond di Malaysia, dan kadang-kadang ia betul. Cara membezakan bukan dengan mempercayai tolok pada hari itu — tetapi menyemak apa yang dicatatkan. Tambah gas yang betul meninggalkan empat bukti.",
+        ],
+        bullets: [
+          "Bacaan tekanan sebelum gas dimasukkan, ditulis pada invois, bukan sekadar ditunjukkan pada tolok.",
+          "Ujian kebocoran — buih sabun, pengesan elektronik, atau ujian tahan nitrogen — dan di mana ia dibuat.",
+          "Berat atau bilangan gram yang ditambah, bukan satu tembakan atau satu kilo.",
+          "Tekanan selepas pengisian, dan pengesahan sistem divakum jika ia telah dibuka.",
         ],
       },
     ],
@@ -164,6 +218,77 @@ const post: BlogPost = {
           "问：哪种冷媒、几克、检漏了没有、抽真空了没有、现在的压力是多少。做得规矩的师傅，四题都能从单子上答出来。",
           "如果机器十年以上、用 R22、几个月就要加一次气 —— 把那笔钱留给换机。R22 只会越来越贵，而那台机器已经走到寿命尽头。",
         ],
+      },
+      {
+        heading: "各种冷媒的价差，按匹数看",
+        paragraphs: [
+          "匹数重要，因为它决定系统里装多少克。1.0 匹壁挂机大约 600 到 800 克；3.0 匹天花机可能是三倍。同一种冷媒，装进更大的机器，账单就更大 —— 而一句「加气多少钱」就给你一个价的报价，并没有看过你的机器。",
+          "以下是我们在吉隆坡与雪兰莪执行的区间。R22 最低，因为它最老、每公斤最便宜；而它的上限正在追上 R32 —— 这正是逐步淘汰政策在按计划发挥作用。",
+        ],
+        table: {
+          head: ["冷媒", "1.0–1.5 匹", "2.0–2.5 匹", "3.0–3.5 匹"],
+          rows: [
+            ["R22（旧机）", "RM80–100", "RM100–130", "RM130–160"],
+            ["R410A（2010 年代机）", "RM100–120", "RM120–150", "RM150–180"],
+            ["R32（现售机）", "RM130–150", "RM150–180", "RM180–200"],
+          ],
+        },
+      },
+      {
+        heading: "怎么判断你被加了不需要的冷媒",
+        paragraphs: [
+          "「没气了」是大马冷气维修里最常听到的一句话，有时它确实是真的。分辨真假，不是去信当天那个表针，而是看白纸黑字写了什么。一次正当的加气，会留下四样证据。",
+        ],
+        bullets: [
+          "加气前的压力读数，写在单据上，而不只是拿表在你面前晃一下。",
+          "做过的检漏 —— 肥皂水、电子检漏仪或氮气保压 —— 以及做在哪里。",
+          "加了多少克或称重记录，而不是「一炮」「一公斤」。",
+          "充注后的压力；若系统曾打开，还要有抽真空的确认。",
+        ],
+      },
+    ],
+  },
+  faqs: {
+    en: [
+      {
+        question: "Can you top up the gas without a leak test, if I insist?",
+        answer: "We can, and we will write on the invoice that you asked for gas without a leak test. But the gas you paid for leaves through the same hole, usually within months, and the second visit costs the same as the first. The test is not an upsell; it is the difference between a repair and a delay.",
+      },
+      {
+        question: "How long should a proper top-up take?",
+        answer: "Forty-five minutes to an hour on a wall unit: fifteen minutes testing for leaks, ten vacuuming if the circuit was opened, and the rest charging to weight and confirming the pressures settle. A five-minute top-up did none of that.",
+      },
+      {
+        question: "My unit runs on R22. Can it be converted to R32?",
+        answer: "No. R32 and R22 need different oils and run at different pressures, so a conversion means replacing the indoor unit, the outdoor unit and the line set — that is a new system, not a gas change. Anyone offering a cheap R22-to-R32 conversion is offering a compressor failure with a warranty attached.",
+      },
+    ],
+    ms: [
+      {
+        question: "Boleh tambah gas tanpa ujian kebocoran jika saya desak?",
+        answer: "Boleh, dan kami akan tulis pada invois bahawa anda meminta gas tanpa ujian kebocoran. Tetapi gas yang anda bayar itu keluar melalui lubang yang sama, biasanya dalam beberapa bulan, dan lawatan kedua menelan kos yang sama seperti yang pertama. Ujian itu bukan jualan tambahan; ia perbezaan antara pembaikan dan penangguhan.",
+      },
+      {
+        question: "Berapa lama tambah gas yang betul mengambil masa?",
+        answer: "Empat puluh lima minit hingga sejam untuk unit dinding: lima belas minit menguji kebocoran, sepuluh minit memvakum jika litar dibuka, dan selebihnya mengisi mengikut berat serta memastikan tekanan stabil. Tambah gas lima minit tidak membuat satu pun daripada itu.",
+      },
+      {
+        question: "Unit saya guna R22. Boleh ditukar kepada R32?",
+        answer: "Tidak. R32 dan R22 menggunakan minyak berbeza dan beroperasi pada tekanan berbeza, jadi menukar bermaksud mengganti unit dalaman, unit luaran dan set paip — itu sistem baharu, bukan tukar gas. Sesiapa yang menawarkan penukaran R22 ke R32 dengan murah sedang menawarkan kegagalan kompressor berserta jaminan.",
+      },
+    ],
+    zh: [
+      {
+        question: "不做检漏直接加气可以吗？如果我坚持呢？",
+        answer: "可以，我们会在单据上写明：客户要求不做检漏直接加气。但您付钱买的那点冷媒会从同一个洞再跑掉，通常几个月内，而第二次上门的钱和第一次一样。检漏不是推销；它是「修好」和「拖一拖」之间的差别。",
+      },
+      {
+        question: "一次正规的加气要多久？",
+        answer: "壁挂机四十五分钟到一小时：十五分钟检漏，若系统打开过再加十分钟抽真空，其余时间按重量充注并确认压力稳定。五分钟就搞定的加气，上面一件事都没做。",
+      },
+      {
+        question: "我的机器用 R22，可以改成 R32 吗？",
+        answer: "不行。R32 与 R22 用的油不同、运行压力也不同，所谓改等于把室内机、室外机和管路整套换掉 —— 那是新系统，不是换冷媒。谁用便宜价钱提供 R22 改 R32，就是在卖一次带保修的压缩机故障。",
       },
     ],
   },
