@@ -72,6 +72,46 @@ const post: BlogPost = {
           "And if the room is open to other spaces, or has a glass wall, get a heat-load calculation rather than a rule of thumb. That is the only honest answer for a space that is not really a box.",
         ],
       },
+      {
+        heading: "Typical Malaysian rooms, already worked out",
+        paragraphs: [
+          "Most people are not sizing a hypothetical room, they are sizing the bedroom in a specific kind of property. These are the rooms we are actually asked about, with the corrections already applied — a west-facing condo bedroom is not the same purchase as an interior terrace room of the same area.",
+        ],
+        table: {
+          head: ["The room", "Typical area", "HP to buy"],
+          rows: [
+            ["Condo bedroom, interior wall", "110–140 sq ft", "1.0 HP"],
+            ["Condo bedroom, west-facing glass", "110–140 sq ft", "1.0–1.5 HP"],
+            ["Terrace master bedroom, top floor", "160–200 sq ft", "1.5 HP"],
+            ["Terrace living room, open to stairs", "300–400 sq ft", "2.0 HP"],
+            ["Condo living and dining, glass wall", "400–500 sq ft", "2.0–2.5 HP"],
+            ["Shop-lot first floor, open frontage", "600–800 sq ft", "3.0 HP or two units"],
+          ],
+        },
+      },
+      {
+        heading: "If you already bought the wrong size",
+        paragraphs: [
+          "It happens, and it is rarely worth replacing a working unit. Four things recover most of the comfort without buying anything — try them in this order before you spend on a new machine.",
+        ],
+        bullets: [
+          "Close the door to the corridor and to the bathroom; an open door is the cheapest half-horsepower you will ever add.",
+          "Shade the west-facing glass before 4pm — a blind or a film does more than a bigger unit on an afternoon peak.",
+          "Raise the fan speed and lower the setpoint by one degree for the first twenty minutes, then set it back to 24 °C.",
+          "Have the coil washed; a fouled coil in a correctly sized unit behaves exactly like an undersized one.",
+        ],
+      },
+      {
+        heading: "Two corrections people always forget",
+        paragraphs: [
+          "The floor-area rule is a starting point, and two things routinely move it by half a horsepower. Both cost nothing to check and both are visible from the doorway.",
+        ],
+        bullets: [
+          "Ceiling height: a 3.5 m condo living room holds about a third more air than the same area at 2.7 m.",
+          "Heat from next door: an open kitchen, a corridor, or a room above a shop needs more capacity than its own four walls suggest.",
+          "Sun on the outdoor unit: a condenser in direct afternoon sun loses capacity you paid for, so shade or relocate it whichever size you buy.",
+        ],
+      },
     ],
     ms: [
       {
@@ -116,6 +156,46 @@ const post: BlogPost = {
         paragraphs: [
           "Ambil yang lebih besar hanya jika pelarasan di atas benar-benar terpakai — dinding panas, tingkat atas, orang ramai. Jika tidak, ambil yang lebih kecil, jalankan sedikit lebih lama pada setpoint sederhana, dan biarkan ia menyahlembapkan dengan betul.",
           "Dan jika bilik terbuka ke ruang lain, atau mempunyai dinding kaca, dapatkan pengiraan beban haba daripada petua. Itu satu-satunya jawapan jujur untuk ruang yang bukan benar-benar kotak.",
+        ],
+      },
+      {
+        heading: "Bilik biasa di Malaysia, sudah dikira",
+        paragraphs: [
+          "Kebanyakan orang bukan mengira bilik hipotesis, mereka mengira bilik tidur dalam jenis rumah tertentu. Ini bilik yang benar-benar ditanya kepada kami, dengan pembetulan sudah digunakan — bilik kondominium menghadap barat bukan pembelian yang sama dengan bilik teres dalaman yang sama luas.",
+        ],
+        table: {
+          head: ["Biliknya", "Luas biasa", "HP untuk dibeli"],
+          rows: [
+            ["Bilik kondominium, dinding dalaman", "110–140 kaki persegi", "1.0 HP"],
+            ["Bilik kondominium, kaca menghadap barat", "110–140 kaki persegi", "1.0–1.5 HP"],
+            ["Bilik utama teres, tingkat atas", "160–200 kaki persegi", "1.5 HP"],
+            ["Ruang tamu teres, terbuka ke tangga", "300–400 kaki persegi", "2.0 HP"],
+            ["Ruang tamu dan makan kondominium, dinding kaca", "400–500 kaki persegi", "2.0–2.5 HP"],
+            ["Tingkat satu kedai, bahagian hadapan terbuka", "600–800 kaki persegi", "3.0 HP atau dua unit"],
+          ],
+        },
+      },
+      {
+        heading: "Jika anda sudah beli saiz yang salah",
+        paragraphs: [
+          "Ia berlaku, dan jarang berbaloi mengganti unit yang masih berfungsi. Empat perkara memulihkan sebahagian besar keselesaan tanpa membeli apa-apa — cuba mengikut urutan ini sebelum berbelanja pada mesin baharu.",
+        ],
+        bullets: [
+          "Tutup pintu ke koridor dan ke bilik air; pintu terbuka ialah tambahan setengah kuasa kuda paling murah yang akan anda dapat.",
+          "Lindungi kaca menghadap barat sebelum jam 4 petang — langsir atau filem melakukan lebih daripada unit lebih besar pada waktu puncak petang.",
+          "Naikkan kelajuan kipas dan turunkan suhu satu darjah untuk dua puluh minit pertama, kemudian set semula ke 24 °C.",
+          "Cuci gegelung; gegelung kotor dalam unit bersaiz betul berkelakuan tepat seperti unit yang terlalu kecil.",
+        ],
+      },
+      {
+        heading: "Dua pembetulan yang selalu dilupakan",
+        paragraphs: [
+          "Peraturan luas lantai ialah titik permulaan, dan dua perkara biasa mengubahnya sebanyak setengah kuasa kuda. Kedua-duanya percuma untuk diperiksa dan kedua-duanya kelihatan dari pintu.",
+        ],
+        bullets: [
+          "Tinggi siling: ruang tamu kondominium 3.5 m memuatkan kira-kira satu pertiga lebih banyak udara daripada luas yang sama pada 2.7 m.",
+          "Haba dari sebelah: dapur terbuka, koridor, atau bilik di atas kedai memerlukan kapasiti lebih daripada yang dicadangkan oleh empat dindingnya sendiri.",
+          "Matahari pada unit luaran: kondenser di bawah matahari petang langsung kehilangan kapasiti yang anda bayar, jadi lindungi atau pindahkannya apa pun saiz yang anda beli.",
         ],
       },
     ],
@@ -164,12 +244,96 @@ const post: BlogPost = {
           "如果房间跟其它空间相通，或有整面玻璃墙 —— 请做热负荷计算，别用简则。对一个「不是盒子」的空间，那是唯一诚实的答案。",
         ],
       },
+      {
+        heading: "马来西亚的常见房间，已经帮您算好",
+        paragraphs: [
+          "大多数人不是在算一个假想的房间，而是在算某种房子里的那间卧室。下面是我们真正被问到的房型，修正项已经算进去 —— 同样是面积，朝西的公寓卧室和内陆的排屋房间不是同一个选择。",
+        ],
+        table: {
+          head: ["房间", "常见面积", "该买的匹数"],
+          rows: [
+            ["公寓卧室，内墙", "110–140 平方英尺", "1.0 匹"],
+            ["公寓卧室，朝西玻璃", "110–140 平方英尺", "1.0–1.5 匹"],
+            ["排屋主卧，顶楼", "160–200 平方英尺", "1.5 匹"],
+            ["排屋客厅，连着楼梯", "300–400 平方英尺", "2.0 匹"],
+            ["公寓客厅连饭厅，整面玻璃", "400–500 平方英尺", "2.0–2.5 匹"],
+            ["店屋一楼，正面敞开", "600–800 平方英尺", "3.0 匹或两台"],
+          ],
+        },
+      },
+      {
+        heading: "已经买错匹数怎么办",
+        paragraphs: [
+          "这很常见，而为了这一点就把还能用的机器换掉，几乎都不值得。四件事能找回大部分舒适度，而且不用买任何东西 —— 花钱换新机之前，按这个顺序先试。",
+        ],
+        bullets: [
+          "把通往走廊和浴室的门关上；一扇开着的门，是您能拿到最便宜的那半匹。",
+          "下午四点前把朝西的玻璃遮起来 —— 一片帘或一层膜，在下午高峰比一台更大的机器更有用。",
+          "前二十分钟把风量调高、温度调低一度，之后调回 24 °C。",
+          "先把盘管洗了；匹数够但盘管脏的机器，表现和匹数不足一模一样。",
+        ],
+      },
+      {
+        heading: "两个总被忘掉的修正",
+        paragraphs: [
+          "面积法则只是起点，而有两件事经常把它挪动半匹。两样都不用花钱查，站在门口就看得见。",
+        ],
+        bullets: [
+          "层高：3.5 米的公寓客厅，比同面积 2.7 米层高多装了约三分之一的空气。",
+          "隔壁来的热：开放式厨房、走廊，或在店铺楼上的房间，需要的制冷量比它自己那四面墙所说的大。",
+          "室外机晒太阳：下午直晒下的冷凝器会白白丢掉您付了钱的制冷量 —— 不管买多大，都要遮起来或换位置。",
+        ],
+      },
     ],
   },
   related: {
     services: ["installation", "servicing"],
     problems: ["notCooling", "weakAirflow"],
   },
-};
+  faqs: {
+    en: [
+      {
+        question: "Is 1.0 HP really enough for a condo master bedroom?",
+        answer: "For a 140 sq ft master with an interior wall and ordinary glazing, yes. Once the wall faces west or the room sits under the roof, the same bedroom needs 1.5 HP to hold 24 °C at 4pm — and that is the difference people are feeling when they say a 1.0 HP unit ‘used to be cold’.",
+      },
+      {
+        question: "My unit is too small. Can I run it constantly instead of replacing it?",
+        answer: "Running it constantly does not create capacity that is not there; it just runs flat out, ices up more readily and wears the compressor faster. Shade, closed doors and a clean coil will recover some comfort. Two units, or one correctly sized unit, is the only real fix.",
+      },
+      {
+        question: "Do these figures work for a shop-lot?",
+        answer: "Only as a starting point. A shop-lot has an open frontage, a door that opens every minute and often cooking heat, so the floor-area rule breaks badly. Over 600 sq ft with an open front, plan for two units or get a heat-load calculation rather than trusting a table.",
+      },
+    ],
+    ms: [
+      {
+        question: "Adakah 1.0 HP benar-benar cukup untuk bilik utama kondominium?",
+        answer: "Untuk bilik utama 140 kaki persegi dengan dinding dalaman dan kaca biasa, ya. Sebaik dindingnya menghadap barat atau bilik itu di bawah bumbung, bilik yang sama perlukan 1.5 HP untuk kekal 24 °C pada jam 4 petang — dan itulah perbezaan yang orang rasa apabila mereka berkata unit 1.0 HP ‘dulu sejuk’.",
+      },
+      {
+        question: "Unit saya terlalu kecil. Bolehkah saya jalankan berterusan daripada menggantikannya?",
+        answer: "Menjalankannya berterusan tidak mencipta kapasiti yang tiada; ia hanya berjalan pada tahap penuh, lebih mudah berais dan menghauskan kompressor lebih cepat. Lindungan, pintu tertutup dan gegelung bersih akan memulihkan sedikit keselesaan. Dua unit, atau satu unit bersaiz betul, ialah penyelesaian sebenar.",
+      },
+      {
+        question: "Adakah angka ini sesuai untuk kedai?",
+        answer: "Hanya sebagai titik permulaan. Kedai mempunyai bahagian hadapan terbuka, pintu yang dibuka setiap minit dan kerap haba memasak, jadi peraturan luas lantai gagal teruk. Melebihi 600 kaki persegi dengan hadapan terbuka, rancang dua unit atau dapatkan pengiraan beban haba daripada mempercayai jadual.",
+      },
+    ],
+    zh: [
+      {
+        question: "公寓主卧 1.0 匹真的够吗？",
+        answer: "140 平方英尺、内墙、普通玻璃的主卧，够。一旦那面墙朝西，或房间在屋顶下面，同一个房间要在下午四点维持 24 °C 就得 1.5 匹 —— 这就是大家说「以前 1.0 匹很冷」时真正感受到的差别。",
+      },
+      {
+        question: "匹数不够，可以一直开着代替换机吗？",
+        answer: "一直开不会变出本来没有的制冷量，只会全速运转、更容易结冰、压缩机磨得更快。遮阳、关门、洗盘管能找回一点舒适。两台机器，或一台匹数正确的机器，才是真正的解法。",
+      },
+      {
+        question: "这些数字适用于店屋吗？",
+        answer: "只能当起点。店屋正面敞开、门一分钟开一次，还常有厨房热源，面积法则在这里失效得很厉害。600 平方英尺以上又敞开正面，请按两台规划，或做一次热负荷计算，而不是相信一张表。",
+      },
+    ],
+  },
+  };
 
 export default post;

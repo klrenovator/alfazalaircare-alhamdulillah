@@ -70,6 +70,47 @@ const post: BlogPost = {
           "And the record habit is worth copying at home: keep the invoices with the dates and the unit numbers. It is the difference between a warranty claim and a conversation.",
         ],
       },
+      {
+        heading: "The same job, on two different clocks",
+        paragraphs: [
+          "Strip away the paperwork and the physical work is identical: a coil, a blower, a drain and a compressor. What changes is the clock. A home can wait until Saturday; a shop-lot with a queue at the counter cannot, and that single difference decides the crew size, the time of day and the invoice.",
+        ],
+        table: {
+          head: ["What changes", "A home", "A commercial site"],
+          rows: [
+            ["When the work happens", "Weekday or Saturday, any two-hour window", "Before opening, after closing, or a scheduled shutdown"],
+            ["Who approves it", "The person paying the bill", "Building management, a landlord, sometimes both"],
+            ["How many units", "One to four, usually the same type", "Six to sixty, often three or four types on one site"],
+            ["What the invoice needs", "A total and a warranty line", "Per-unit schedule, PO number, service report, photos"],
+            ["What failure costs", "A warm night", "A closed counter, a refunded booking, staff sent home"],
+            ["How often it is due", "Once a year, if remembered", "A calendar, or it does not happen"],
+          ],
+        },
+      },
+      {
+        heading: "What every commercial quotation should contain",
+        paragraphs: [
+          "Most disputes on commercial jobs are not about the work, they are about what was never written down. Five lines turn a verbal arrangement into something a finance department can approve and a technician can be held to.",
+        ],
+        bullets: [
+          "A per-unit schedule: type, horsepower, location in the building, and the service level for each.",
+          "The access plan: which hours, which lift, who signs the permit, and who holds the keys.",
+          "What happens if a unit cannot be reached that day — rebooked at no extra charge, stated in advance.",
+          "A condition note per unit: what was found, what was done, what will fail next, with photographs.",
+          "The workmanship warranty in writing — ours is one month, and it applies to commercial work exactly as it does at home.",
+        ],
+      },
+      {
+        heading: "Three things we will not do on a commercial site",
+        paragraphs: [
+          "A service contract is only as good as what it refuses. These are the three requests we turn down, because in each case the shortcut costs the client more than it saves them.",
+        ],
+        bullets: [
+          "Work on a floor with no named person to approve it, and no permit if the building requires one.",
+          "Invoice a site without a per-unit record, because an unexplained total is how disputes start.",
+          "Park a crew in a trading area during peak hours when the same work fits into a two-hour window.",
+        ],
+      },
     ],
     ms: [
       {
@@ -112,6 +153,47 @@ const post: BlogPost = {
         paragraphs: [
           "Dua perkara yang menjadikan servis komersial mahal — akses dan masa henti — ialah dua yang sama yang menjadikan kerja rumah mengambil masa lebih lama daripada dijangka. Bilik yang kosong, kereta yang dialihkan, dan keputusan tentang kedudukan unit dibuat lebih awal menjimatkan wang sebenar pada mana-mana pemasangan atau servis.",
           "Dan tabiat merekod wajar ditiru di rumah: simpan invois dengan tarikh dan nombor unit. Itulah perbezaan antara tuntutan jaminan dan perbualan.",
+        ],
+      },
+      {
+        heading: "Kerja yang sama, pada dua jam yang berbeza",
+        paragraphs: [
+          "Ketepikan kertas kerja, kerja fizikalnya sama: gegelung, blower, saliran dan kompressor. Yang berubah ialah jamnya. Rumah boleh menunggu hingga Sabtu; kedai yang ada barisan di kaunter tidak, dan perbezaan tunggal itu menentukan saiz krew, waktu kerja dan invois.",
+        ],
+        table: {
+          head: ["Apa yang berubah", "Rumah", "Tapak komersial"],
+          rows: [
+            ["Bila kerja dibuat", "Hari bekerja atau Sabtu, mana-mana tetingkap dua jam", "Sebelum buka, selepas tutup, atau penutupan berjadual"],
+            ["Siapa yang meluluskan", "Orang yang membayar bil", "Pengurusan bangunan, tuan tanah, kadang-kadang kedua-duanya"],
+            ["Berapa unit", "Satu hingga empat, biasanya jenis sama", "Enam hingga enam puluh, kerap tiga atau empat jenis di satu tapak"],
+            ["Apa yang invois perlukan", "Jumlah dan baris waranti", "Jadual seunit, nombor PO, laporan servis, gambar"],
+            ["Kos kegagalan", "Malam yang panas", "Kaunter tutup, tempahan dipulangkan, kakitangan dihantar pulang"],
+            ["Kekerapan", "Setahun sekali, jika teringat", "Kalendar, atau ia tidak berlaku"],
+          ],
+        },
+      },
+      {
+        heading: "Apa yang perlu ada dalam setiap sebut harga komersial",
+        paragraphs: [
+          "Kebanyakan pertikaian kerja komersial bukan tentang kerja itu, tetapi tentang apa yang tidak pernah ditulis. Lima baris menukar persetujuan lisan menjadi sesuatu yang boleh diluluskan jabatan kewangan dan boleh dipertanggungjawabkan kepada juruteknik.",
+        ],
+        bullets: [
+          "Jadual seunit: jenis, kuasa kuda, lokasi dalam bangunan, dan tahap servis bagi setiap satu.",
+          "Pelan akses: waktu mana, lif mana, siapa menandatangani permit, dan siapa memegang kunci.",
+          "Apa berlaku jika sesuatu unit tidak dapat dicapai hari itu — ditempah semula tanpa caj tambahan, dinyatakan lebih awal.",
+          "Nota keadaan setiap unit: apa ditemui, apa dibuat, apa akan rosak seterusnya, bersama gambar.",
+          "Waranti kerja tangan secara bertulis — kami sebulan, dan ia terpakai pada kerja komersial sama seperti di rumah.",
+        ],
+      },
+      {
+        heading: "Tiga perkara yang kami tidak akan lakukan di tapak komersial",
+        paragraphs: [
+          "Kontrak servis hanya sebaik apa yang ditolaknya. Ini tiga permintaan yang kami tolak, kerana dalam setiap kes jalan pintas itu merugikan pelanggan lebih daripada yang dijimatkan.",
+        ],
+        bullets: [
+          "Bekerja di tingkat tanpa orang bernama untuk meluluskannya, dan tanpa permit jika bangunan memerlukannya.",
+          "Menginvois tapak tanpa rekod seunit, kerana jumlah yang tidak dijelaskan ialah cara pertikaian bermula.",
+          "Meletakkan krew di kawasan perniagaan pada waktu puncak sedangkan kerja yang sama muat dalam tetingkap dua jam.",
         ],
       },
     ],
@@ -158,12 +240,97 @@ const post: BlogPost = {
           "还有留记录的习惯，住家也值得学：发票写上日期和机号收好。那是「保固索赔」和「一场对话」之间的差别。",
         ],
       },
+      {
+        heading: "同样的工，跑在两种时钟上",
+        paragraphs: [
+          "把文件手续拿掉，实体工作是同一件事：盘管、风轮、排水、压缩机。不同的是时钟。住宅可以等到星期六；柜台前排着队的店屋不能，而这一个差别就决定了人手、施工时段和那张账单。",
+        ],
+        table: {
+          head: ["变的是什么", "住宅", "商业场所"],
+          rows: [
+            ["什么时候做", "工作日或周六，任一两小时时段", "开店前、打烊后，或排定的停业时段"],
+            ["谁批准", "付钱的那个人", "管理处、业主，有时两者都要"],
+            ["多少台", "一到四台，通常同一机型", "六到六十台，一个场地常有三四种机型"],
+            ["单据要什么", "总额和保修一行", "按台明细、采购单号、服务报告、照片"],
+            ["故障的代价", "一个热的夜晚", "关柜台、退订、员工回家"],
+            ["多久一次", "一年一次，记得才做", "照着日历，否则不会发生"],
+          ],
+        },
+      },
+      {
+        heading: "每一份商业报价都该有的东西",
+        paragraphs: [
+          "商业工程的争议大多不是工作本身，而是从来没写下来的部分。五行字，就能把口头约定变成财务部敢批、技师能被追责的东西。",
+        ],
+        bullets: [
+          "按台明细：机型、匹数、在楼里的位置，以及每一台的服务等级。",
+          "进场方案：哪个时段、哪部电梯、谁签许可证、钥匙在谁手上。",
+          "如果当天有一台进不去怎么办 —— 免费改约，事前写明。",
+          "每台的状况记录：发现什么、做了什么、接下来会坏什么，附照片。",
+          "书面的工艺保修 —— 我们是一个月，商业工程与住宅一模一样。",
+        ],
+      },
+      {
+        heading: "在商业场地我们不会做的三件事",
+        paragraphs: [
+          "一份服务合约的好坏，取决于它拒绝什么。下面三件事我们会拒绝，因为在每一种情况下，省下来的步骤会让客户付出更多。",
+        ],
+        bullets: [
+          "在没有具名批准人、且大楼需要许可证时仍然动工。",
+          "没有按台记录就开单，因为一笔说不清的总数，就是争议的起点。",
+          "明明两小时窗口做得完，却把班组停在营业高峰的商业区里。",
+        ],
+      },
     ],
   },
   related: {
     services: ["commercial", "maintenance", "chemicalWash"],
     problems: ["notCooling", "waterLeaking"],
   },
-};
+  faqs: {
+    en: [
+      {
+        question: "Do you charge more per unit for a commercial site?",
+        answer: "No. The price follows the unit type and capacity — a 1.0HP wall unit is the same figure in a shop-lot as in a bedroom. What a commercial site pays for is the schedule: after-hours access, a per-unit report and a crew that can finish inside a shutdown window.",
+      },
+      {
+        question: "Can a shopping-lot be serviced while it is trading?",
+        answer: "Sometimes, one unit at a time, and we will say plainly which units can be worked on live and which cannot. A chemical wash on the cassette above a counter usually cannot — the panels come off and the ceiling gets wet — so it is booked before opening or after closing.",
+      },
+      {
+        question: "Who signs off the work if the tenant is not the owner?",
+        answer: "Whoever holds the authority to approve the spend, and that should be named on the quotation before the visit. We photograph and document every unit either way, so the owner, the tenant and the management office all end up with the same record.",
+      },
+    ],
+    ms: [
+      {
+        question: "Adakah anda mengenakan caj lebih seunit untuk tapak komersial?",
+        answer: "Tidak. Harga mengikut jenis dan kapasiti unit — unit dinding 1.0HP ialah angka yang sama di kedai dan di bilik tidur. Yang dibayar oleh tapak komersial ialah jadual: akses luar waktu, laporan seunit dan krew yang boleh selesai dalam tetingkap penutupan.",
+      },
+      {
+        question: "Bolehkah kedai diservis semasa ia beroperasi?",
+        answer: "Kadang-kadang, satu unit pada satu masa, dan kami akan katakan terus unit mana boleh dikerjakan secara langsung dan mana yang tidak. Cucian kimia pada cassette di atas kaunter biasanya tidak boleh — panelnya ditanggalkan dan siling akan basah — jadi ia ditempah sebelum buka atau selepas tutup.",
+      },
+      {
+        question: "Siapa yang meluluskan kerja jika penyewa bukan pemilik?",
+        answer: "Sesiapa yang memegang kuasa meluluskan perbelanjaan, dan itu perlu dinyatakan dalam sebut harga sebelum lawatan. Kami mengambil gambar dan mendokumenkan setiap unit sama ada, supaya pemilik, penyewa dan pejabat pengurusan mendapat rekod yang sama.",
+      },
+    ],
+    zh: [
+      {
+        question: "商业场地每台收费更高吗？",
+        answer: "不会。价格看机型和匹数 —— 1.0 匹壁挂机在店屋和在卧室是同一个数字。商业场地付的是「排程」：非营业时段进场、按台报告，以及能在停业窗口内收工的班组。",
+      },
+      {
+        question: "店面在营业中可以做吗？",
+        answer: "有时候可以，一次一台，而且我们会直接说哪几台能带电作业、哪几台不能。柜台上方那台天花机洗不了 —— 面板要拆、天花板会湿 —— 所以约在开店前或打烊后。",
+      },
+      {
+        question: "租客不是业主，谁签核？",
+        answer: "谁能批准这笔支出就由谁签，而且这个人的名字要在上门前写在报价上。无论如何我们每台都拍照记录，业主、租客和管理处最后拿到的是同一份记录。",
+      },
+    ],
+  },
+  };
 
 export default post;

@@ -186,13 +186,27 @@ Also corrected: the near-me guide said being able to reach you "on the same
 day is everything" — it now says "on the day you booked", in all three
 languages, so the page cannot be read as a same-day promise.
 
-### Batches 3–10 — queued
+### Batch 3 — complete
 
-Ordered by how far each post is from the floor. Batch 3:
-`commercial-vs-residential-aircond-service` (647),
-`aircond-gas-leak-check` (662), `signs-aircond-needs-overhaul` (674),
-`office-aircond-service-kl` (676), `high-pressure-chemical-wash` (683),
-`aircond-hp-room-size-guide` (685).
+| Post | Words (EN) | Added | Table / checklist |
+| --- | --- | --- | --- |
+| `commercial-vs-residential-aircond-service` | 647 → 1,222 | home vs commercial clocks; quotation contents; what we refuse on site | comparison table + 2 checklists |
+| `aircond-gas-leak-check` | 662 → 1,244 | leak locations and detection methods; what a real test includes | location table + 5-point list |
+| `signs-aircond-needs-overhaul` | 674 → 1,293 | the five signs translated into what is happening inside; self-check | decision table + 4-point checklist |
+| `office-aircond-service-kl` | 676 → 1,210 | four office unit types and their failure patterns; walk-through list | interval table + 2 checklists |
+| `high-pressure-chemical-wash` | 683 → 1,247 | where pressure helps and where it damages; safety conditions | risk table + 4-point checklist |
+| `aircond-hp-room-size-guide` | 685 → 1,209 | typical Malaysian rooms with corrections applied; if you bought wrong | room table + 2 checklists |
 
-After batch 3 the remaining posts sit between roughly 690 and 1,100 words, so
-later batches need less new material per post and can move to eight posts each.
+### Batches 4–8 — queued
+
+Remaining posts sit between 687 and 1,102 words, so later batches can carry
+eight posts each. Batch 4:
+`aircond-amc-vs-one-time-service` (687),
+`new-aircond-not-cold-first-month` (692), `aircond-energy-label-meps` (701),
+`aircond-repair-or-replace` (719), `diy-cleaning-vs-chemical-wash` (724),
+`aircond-mould-prevention` (725), `aircond-warranty-guide` (729),
+`aircond-outdoor-unit-placement` (741).
+
+### Running total
+
+18 of 66 posts now meet the 1,200-word floor (was 3). Floor failures: 63 → 45.
