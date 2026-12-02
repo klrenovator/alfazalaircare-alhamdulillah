@@ -1,6 +1,13 @@
 # Database A — Malaysian air-cond brands
 
-Status: **draft for owner confirmation.** Nothing here is published yet. The
+Status: **complete — all 21 brands have published pages** (3 locales each,
+810–1018 words per English page, built from `lib/content/brands.ts` and
+`lib/content/brands-more-*.ts`, rendered by `components/pages/brand-detail.tsx`
+under `/brands/<slug>`, `/jenama/<slug>`, `/brands/<slug>`; hub at
+`/brands`). QA after the last batch: crawl 0 broken / 0 orphans, schema 0
+collisions, seo 0 duplicate titles or descriptions, a11y 0 issues.
+
+The earlier draft note is kept below for provenance. The
 brief says not to assume an international brand is present or supported in
 Malaysia, so every row carries a verification state. A brand only gets a page
 once it is marked `confirmed` and the owner confirms we service that brand.

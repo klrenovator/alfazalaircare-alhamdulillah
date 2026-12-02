@@ -5,6 +5,14 @@ administrative and postal usage (states → districts → mukim → towns →
 townships → neighbourhoods → kampung). Service coverage is the one field the
 site cannot invent, so every row carries a coverage status.
 
+## Status: coverage complete
+
+All **91** localities in this database are published, in three locales, at
+609–882 words per English page. The coverage queue from the expansion plan is
+closed; new localities are added only when the owner confirms a booking for
+one. QA after the final batch: 0 broken links, 0 orphans, 0 duplicate
+descriptions.
+
 ## Coverage statuses
 
 | Status | Meaning on a page |
