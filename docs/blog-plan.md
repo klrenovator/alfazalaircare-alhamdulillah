@@ -252,19 +252,37 @@ rather than only in prose, so the term cannot be misread from either side.
 | `aircond-electricity-cost-per-hour` | 900 → 1,303 | what moves the hourly figure; three readings before trusting an estimate | factor table + 2 lists |
 | `cheap-aircond-service-vouchers-and-ads` | 905 → 1,273 | what a cheap offer leaves out; four questions before paying | exclusion table + 2 lists |
 
-### Batch 8 — queued (13 posts)
+### Batch 8 — complete
 
-The last posts sit between 921 and 1,102 words, so they need one new section
-each rather than two. Slugs:
-`aircond-installation-checklist` (921), `aircond-old-unit-disposal` (949),
-`commercial-aircond-amc-malaysia` (954), `aircond-dismantle-and-relocate` (958),
-`aircond-after-flood-or-renovation` (967), `aircond-electricity-cost-malaysia` (972),
-`emergency-aircond-repair` (975), `aircond-lifespan-malaysia` (1,006),
-`aircond-installation-cost-guide` (1,026), `aircond-brands-malaysia-what-matters` (1,048),
-`aircond-water-leaking-causes` (1,048), `how-often-to-service-aircond` (1,091),
-`aircond-gas-topup-myths` (1,102).
+The final thirteen needed one new section each rather than two, because they
+were already between 921 and 1,102 words.
 
-### Running total
+| Post | Words (EN) | Added |
+| --- | --- | --- |
+| `aircond-installation-checklist` | 921 → 1,276 | what a good install looks like from three metres; 3 FAQs |
+| `aircond-old-unit-disposal` | 949 → 1,268 | what happens to each part after removal; 3 FAQs |
+| `emergency-aircond-repair` | 975 → 1,301 | which trade you actually need at 11pm; 3 FAQs |
+| `commercial-aircond-amc-malaysia` | 954 → 1,282 | the register, field by field; 3 FAQs |
+| `aircond-dismantle-and-relocate` | 958 → 1,290 | the day, in the order it has to happen; 3 FAQs |
+| `aircond-after-flood-or-renovation` | 967 → 1,281 | what water reaches and what survives; 3 FAQs |
+| `aircond-electricity-cost-malaysia` | 972 → 1,271 | four lines on the bill, and what to do with them; 3 FAQs |
+| `aircond-lifespan-malaysia` | 1,006 → 1,344 | signs of an ending, sorted by cost of ignoring them; 3 FAQs |
+| `aircond-installation-cost-guide` | 1,026 → 1,376 | what pushes a quote up, and the question to ask; 3 FAQs |
+| `aircond-brands-malaysia-what-matters` | 1,048 → 1,368 | five questions that change ownership cost; 3 FAQs |
+| `aircond-water-leaking-causes` | 1,048 → 1,393 | where the water appears tells you what it is; 3 FAQs |
+| `how-often-to-service-aircond` | 1,091 → 1,410 | the interval by how the room is actually used; 3 FAQs |
+| `aircond-gas-topup-myths` | 1,102 → 1,426 | gas or not gas: the test that decides; 3 FAQs |
 
-50 of 66 posts now meet the 1,200-word floor (was 3). Floor failures: 63 → 13.
-Every post in batches 1–7 also carries three FAQs written against its own page.
+Also closed out in this batch: `chemical-wash-vs-basic-service`,
+`aircond-not-cold-after-service` and `aircond-blinking-light-error-codes` were
+the last three posts without a FAQ block, and now carry three each.
+
+### Programme complete
+
+All 66 posts now meet the 1,200-word floor and carry three FAQs written
+against their own page. Floor failures: 63 → 0. Posts without FAQs: 60 → 0.
+Full audit: 657 URLs, 0 issues, parity and canonical clean in all three locales.
+
+Nothing in this programme introduced a new price, phone number, address,
+certificate, review, or an availability promise wider than Monday to Saturday
+09:00–19:00 with a one-month workmanship warranty.

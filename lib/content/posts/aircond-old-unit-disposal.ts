@@ -76,6 +76,23 @@ const post: BlogPost = {
           "And keep the paperwork — the new unit's serial number, the installer's warranty, and the disposal note. When the next technician asks what is behind that wall, you will have an answer instead of a guess.",
         ],
       },
+      {
+        heading: "What happens to each part once it leaves",
+        paragraphs: [
+          "An old split unit is not one object; it is five materials with different destinations. Knowing which is which explains why a workshop will take one for free and charge for another.",
+        ],
+        table: {
+          head: ["Part", "Where it goes", "What it is worth"],
+          rows: [
+            ["Refrigerant", "Recovered into a cylinder, then reclaimed", "Nothing to you, but venting it is not acceptable"],
+            ["Compressor", "Scrap metal, after the oil is drained", "Weight value, and it is the heaviest part"],
+            ["Copper pipe and coil", "Scrap merchant, sold by weight", "The reason some workshops collect for free"],
+            ["Board and wiring", "E-waste, not general rubbish", "Small, and worth separating"],
+            ["Casing and brackets", "Metal scrap, or reuse if sound", "Little, but a good bracket is worth keeping"],
+            ["Gas cylinder and fittings", "Returned to the workshop", "Belongs to whoever brought it"],
+          ],
+        },
+      },
     ],
     ms: [
       {
@@ -125,6 +142,23 @@ const post: BlogPost = {
           "Minta litar elektrik diperiksa semasa dinding terbuka: titik 15 amp lama yang memberi kuasa kepada inverter moden biasanya baik, tetapi litar dikongsi atau kabel yang sudah merosot tidak, dan jauh lebih murah dibaiki sekarang.",
           "Dan simpan dokumen — nombor siri unit baharu, jaminan pemasang, dan nota pelupusan. Apabila juruteknik seterusnya bertanya apa di sebalik dinding itu, anda ada jawapan, bukan tekaan.",
         ],
+      },
+      {
+        heading: "Apa berlaku pada setiap bahagian selepas ia dibawa pergi",
+        paragraphs: [
+          "Unit split lama bukan satu objek; ia lima bahan dengan destinasi berbeza. Mengetahui yang mana satu menjelaskan mengapa sesetengah bengkel mengambilnya percuma dan yang lain mengenakan bayaran.",
+        ],
+        table: {
+          head: ["Bahagian", "Ke mana ia pergi", "Nilai untuk anda"],
+          rows: [
+            ["Refrigeran", "Dipulihkan ke silinder, kemudian dipulihkan semula", "Tiada untuk anda, tetapi melepaskannya tidak wajar"],
+            ["Kompressor", "Logam sekerap, selepas minyaknya disalirkan", "Nilai berat, dan ia bahagian paling berat"],
+            ["Paip tembaga dan gegelung", "Peniaga sekerap, dijual mengikut berat", "Sebab sesetengah bengkel mengutip percuma"],
+            ["Papan dan pendawaian", "Sisa elektronik, bukan sampah biasa", "Kecil, dan wajar diasingkan"],
+            ["Selongsong dan braket", "Sekerap logam, atau guna semula jika kukuh", "Sedikit, tetapi braket baik wajar disimpan"],
+            ["Silinder gas dan kelengkapan", "Dipulangkan ke bengkel", "Milik sesiapa yang membawanya"],
+          ],
+        },
       },
     ],
     zh: [
@@ -176,12 +210,73 @@ const post: BlogPost = {
           "单据都留着 —— 新机机身编号、安装保用、处理单。下次技师问「这墙里是什么」，你拿得出答案，而不是靠猜。",
         ],
       },
+      {
+        heading: "搬走之后，每个部件去了哪里",
+        paragraphs: [
+          "一台旧分体机不是一个整体，是五种材料，去向各不相同。弄清楚哪个是哪个，就明白为什么有的工场免费收、有的要收费。",
+        ],
+        table: {
+          head: ["部件", "去了哪里", "对您值多少"],
+          rows: [
+            ["冷媒", "回收进钢瓶，再行再生", "对您不值钱，但直接放掉是不对的"],
+            ["压缩机", "放掉机油后当废金属", "按重量算，也是最重的那块"],
+            ["铜管与盘管", "废料商，按公斤收", "这就是有些工场愿意免费来收的原因"],
+            ["电板与电线", "电子废弃物，不是普通垃圾", "量小，但该分开"],
+            ["机壳与支架", "废金属，完好可再用", "不多，但好支架值得留"],
+            ["钢瓶与接头", "还给工场", "谁带来的归谁"],
+          ],
+        },
+      },
     ],
   },
   related: {
     services: ["installation", "repair"],
     problems: ["notCooling", "compressor"],
   },
-};
+  faqs: {
+    en: [
+      {
+        question: "Can I sell my old air-cond unit?",
+        answer: "You can sell the metal, and a scrap merchant will pay by weight, but the amount rarely justifies arranging transport yourself. Most owners get the better end of the deal by letting the installing workshop take it as part of the new job, with the gas recovered properly.",
+      },
+      {
+        question: "Is it legal to just release the gas into the air?",
+        answer: "It is not something we will do, and it is not something a household should accept quietly. Refrigerant is recovered into a cylinder, and a workshop with the right equipment will say so when asked. If a crew simply cuts the pipes, that is the answer you needed.",
+      },
+      {
+        question: "Do I need to remove the old bracket too?",
+        answer: "If the new unit is the same size and the bracket is sound, it can be reused — and reusing a good bracket is normal. If it is rusted, bent or was never right for the wall, remove it with the unit, because the next failure would be a falling machine, not a leak.",
+      },
+    ],
+    ms: [
+      {
+        question: "Bolehkah saya menjual unit aircond lama?",
+        answer: "Anda boleh menjual logamnya, dan peniaga sekerap akan membayar mengikut berat, tetapi jumlahnya jarang berbaloi untuk menguruskan pengangkutan sendiri. Kebanyakan pemilik mendapat bahagian yang lebih baik dengan membiarkan bengkel pemasang mengambilnya sebagai sebahagian kerja baharu, dengan gas dipulihkan dengan betul.",
+      },
+      {
+        question: "Adakah sah melepaskan gas ke udara begitu sahaja?",
+        answer: "Ia bukan sesuatu yang kami akan lakukan, dan bukan sesuatu yang isi rumah patut terima secara senyap. Refrigeran dipulihkan ke silinder, dan bengkel dengan peralatan betul akan menyatakannya apabila ditanya. Jika krew hanya memotong paip, itulah jawapan yang anda perlukan.",
+      },
+      {
+        question: "Perlukah braket lama ditanggalkan juga?",
+        answer: "Jika unit baharu sama saiz dan braket kukuh, ia boleh digunakan semula — dan menggunakan semula braket yang baik itu normal. Jika ia berkarat, bengkok atau tidak pernah sesuai untuk dinding itu, tanggalkannya bersama unit, kerana kegagalan seterusnya ialah mesin jatuh, bukan kebocoran.",
+      },
+    ],
+    zh: [
+      {
+        question: "旧冷气可以卖钱吗？",
+        answer: "可以卖金属，废料商会按公斤给钱，但那点钱很少值得您自己去安排运输。多数业主的更好做法，是让来装的工场顺带搬走，并且把冷媒按规定回收。",
+      },
+      {
+        question: "直接把冷媒放到空气里，合法吗？",
+        answer: "那不是我们会做的事，也不是住户该默默接受的。冷媒要回收进钢瓶，有设备的工场被问到时会说得出。如果一组人上来就把管子剪了，答案您已经拿到了。",
+      },
+      {
+        question: "旧支架要不要一起拆掉？",
+        answer: "新机同尺寸、支架还结实，可以沿用 —— 沿用好的支架是正常的。要是锈了、弯了、或者本来就不适合那面墙，就跟着机器一起拆：下一次的故障会是机器掉下来，不是漏气。",
+      },
+    ],
+  },
+  };
 
 export default post;

@@ -84,6 +84,23 @@ const post: BlogPost = {
           "Save a workshop's number before you need it, and check which hours it actually answers. The worst time to compare three companies is while water is running down a wall.",
         ],
       },
+      {
+        heading: "Which trade you actually need at 11pm",
+        paragraphs: [
+          "Half of the night calls we get are not air-cond calls at all, and sending the wrong trade costs an hour before anything useful starts. This is the split, written for the person standing in a wet corridor.",
+        ],
+        table: {
+          head: ["What is happening", "Who to call", "Who not to call"],
+          rows: [
+            ["Water pouring through a ceiling", "Air-cond technician, plus the management office for the ceiling", "A plumber, unless the source is a pipe above"],
+            ["Burning smell or sparks at a socket", "Electrician first, air-cond second", "Nobody who offers to look at it tonight without isolating it"],
+            ["Breaker that will not reset", "Electrician, since the fault may be the circuit", "The air-cond workshop alone"],
+            ["Smoke or visible flame", "Fire service", "Anyone else"],
+            ["Unit dead, room hot, nobody vulnerable", "Book the next working slot", "A midnight premium"],
+            ["Refrigerant smell in a small room", "Ventilate, isolate, then air-cond technician", "Nobody who suggests topping up gas first"],
+          ],
+        },
+      },
     ],
     ms: [
       {
@@ -141,6 +158,23 @@ const post: BlogPost = {
           "Siram saliran pada setiap servis, bukan hanya apabila tersumbat. Kebanyakan kecemasan limpahan ialah setahun biofilm yang tiada siapa periksa.",
           "Simpan nombor bengkel sebelum anda memerlukannya, dan semak waktu ia benar-benar menjawab. Masa paling teruk untuk membandingkan tiga syarikat ialah ketika air mengalir di dinding.",
         ],
+      },
+      {
+        heading: "Tukang mana yang anda benar-benar perlukan pada 11 malam",
+        paragraphs: [
+          "Separuh panggilan malam yang kami terima bukan panggilan aircond sama sekali, dan menghantar tukang yang salah membuang sejam sebelum apa-apa berguna bermula. Ini pembahagiannya, ditulis untuk orang yang sedang berdiri di koridor basah.",
+        ],
+        table: {
+          head: ["Apa yang berlaku", "Siapa untuk dihubungi", "Siapa yang tidak"],
+          rows: [
+            ["Air mencurah melalui siling", "Juruteknik aircond, ditambah pejabat pengurusan untuk siling", "Plumber, kecuali sumbernya paip di atas"],
+            ["Bau terbakar atau percikan pada soket", "Juruelektrik dahulu, aircond kemudian", "Sesiapa yang menawarkan untuk melihat malam itu tanpa mengasingkan litar"],
+            ["Pemutus yang tidak boleh direset", "Juruelektrik, kerana kerosakan mungkin pada litar", "Bengkel aircond sahaja"],
+            ["Asap atau api kelihatan", "Bomba", "Sesiapa lagi"],
+            ["Unit mati, bilik panas, tiada sesiapa rentan", "Tempah slot bekerja berikutnya", "Premium tengah malam"],
+            ["Bau refrigeran di bilik kecil", "Pengudaraan, asingkan, kemudian juruteknik aircond", "Sesiapa yang mencadangkan tambah gas dahulu"],
+          ],
+        },
       },
     ],
     zh: [
@@ -200,12 +234,73 @@ const post: BlogPost = {
           "在需要之前，先存一个夜里会接电话的工场号码。最不适合比较三家公司的时刻，就是水正顺着墙往下流的时候。",
         ],
       },
+      {
+        heading: "晚上十一点，你真正需要的是哪一个工种",
+        paragraphs: [
+          "我们接到的夜间电话，一半根本不是冷气的电话；派错了人，等于在真正有用的事开始之前先浪费一小时。这张表是分法，写给此刻正站在湿走廊里的那个人。",
+        ],
+        table: {
+          head: ["正在发生什么", "该打给谁", "不该打给谁"],
+          rows: [
+            ["水从天花往下灌", "冷气技师，天花部分找管理处", "水电工 —— 除非源头是上面的水管"],
+            ["插座有焦味或火花", "先电工，再冷气", "任何说今晚来看看、却不先断电的人"],
+            ["电闸复位不了", "电工，因为故障可能在线路", "只叫冷气工场"],
+            ["有烟或看得见火", "消防", "任何人"],
+            ["机器不工作、房间热、没有体弱者", "约下一个工作日", "半夜的加价"],
+            ["小房间里有冷媒味", "先通风、断电，再找技师", "任何建议「先加点气」的人"],
+          ],
+        },
+      },
     ],
   },
   related: {
     services: ["repair", "servicing"],
     problems: ["waterLeaking", "tripping"],
   },
-};
+  faqs: {
+    en: [
+      {
+        question: "Do you charge more at night?",
+        answer: "For work we can schedule outside normal hours, there is a call-out premium of RM80 to RM150 on top of the RM88 diagnostic, and we will state it before anyone travels. What we do not offer is a middle-of-the-night arrival promise, because we do not run a 24-hour desk and will not pretend to.",
+      },
+      {
+        question: "The unit is dead and the room is hot. Should I pay for tonight?",
+        answer: "Only if someone vulnerable is in the room or there is heat-sensitive equipment. Otherwise nothing gets better overnight, a tired technician misdiagnoses more often, and you will pay a premium for a job that is cheaper and better done in daylight.",
+      },
+      {
+        question: "What should I have ready before they arrive?",
+        answer: "The breaker isolated if water is involved, a photograph of the drip line and the unit, the model number, and the answer to one question: when did it start? Those four turn the visit from an inspection into a repair.",
+      },
+    ],
+    ms: [
+      {
+        question: "Adakah anda mengenakan bayaran lebih pada waktu malam?",
+        answer: "Untuk kerja yang boleh dijadualkan di luar waktu biasa, ada premium panggilan RM80 hingga RM150 di atas diagnostik RM88, dan kami akan menyatakannya sebelum sesiapa bertolak. Yang tidak kami tawarkan ialah janji tiba tengah malam, kerana kami tiada meja 24 jam dan tidak akan berpura-pura.",
+      },
+      {
+        question: "Unit mati dan bilik panas. Patutkah saya bayar untuk malam ini?",
+        answer: "Hanya jika ada orang rentan di bilik itu atau peralatan sensitif haba. Jika tidak, tiada yang menjadi lebih baik semalaman, juruteknik yang letih lebih kerap salah diagnosis, dan anda membayar premium untuk kerja yang lebih murah dan lebih baik dibuat pada siang hari.",
+      },
+      {
+        question: "Apa yang perlu saya sediakan sebelum mereka tiba?",
+        answer: "Pemutus diasingkan jika ada air, gambar garis titisan dan unit, nombor model, dan jawapan kepada satu soalan: bila ia bermula? Empat itu menukar lawatan daripada pemeriksaan menjadi pembaikan.",
+      },
+    ],
+    zh: [
+      {
+        question: "夜间会加价吗？",
+        answer: "可以安排在正常时段之外的工作，在 RM88 诊断费之上有 RM80 至 RM150 的上门附加费，而且会在任何人出发之前讲明。我们不提供的是「半夜必到」的承诺 —— 我们没有 24 小时值班台，也不会装成有。",
+      },
+      {
+        question: "机器彻底不工作、房间很热，今晚要不要花钱？",
+        answer: "只有房间里有体弱者或热敏设备才需要。否则一夜过去什么都不会更坏，疲惫的技师更容易误判，而您为一趟白天做更便宜、更好的活付了加价。",
+      },
+      {
+        question: "他们到之前，我该准备什么？",
+        answer: "涉及水就先断电；拍下滴水的位置和机器；记下型号；再想清楚一个问题：什么时候开始的。这四样，能把这一趟从「检查」变成「维修」。",
+      },
+    ],
+  },
+  };
 
 export default post;
