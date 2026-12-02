@@ -76,6 +76,34 @@ const post: BlogPost = {
           "If the bill has jumped without any change in hours, suspect a fault before the tariff: a failing capacitor, a refrigerant leak causing the compressor to run continuously, or a thermostat reading the wrong place will all show up as kilowatt-hours.",
         ],
       },
+      {
+        heading: "What changes the hourly figure, and by how much",
+        paragraphs: [
+          "The formula is fixed; the inputs are not. Four things move the number more than any other, and three of them cost nothing to change.",
+        ],
+        table: {
+          head: ["Factor", "Effect on cost per hour", "Who controls it"],
+          rows: [
+            ["Setpoint 2 degrees lower", "Meaningfully higher — the compressor never settles", "You"],
+            ["Coil and filter condition", "A blocked coil can draw noticeably more for less cooling", "Whoever services it"],
+            ["Inverter or fixed speed", "The largest single difference between two units of the same size", "The purchase"],
+            ["Outdoor unit in direct sun or boxed in", "Higher head pressure, so higher current", "The installation"],
+            ["Room heat gain, glass and door traffic", "Longer runtime at the same draw", "The room, partly"],
+            ["Your blended tariff", "Moves every figure in proportion", "Your bill, not the unit"],
+          ],
+        },
+      },
+      {
+        heading: "Three readings before you trust any estimate",
+        paragraphs: [
+          "An estimate built on a guessed wattage is a number with a decimal point, nothing more. These three are what turn a guess into something you can check against the bill.",
+        ],
+        bullets: [
+          "The nameplate or manual figure for the model, in watts — not the marketing kW of cooling capacity.",
+          "A meter reading at the same time on two nights, with the unit as the only difference.",
+          "Your blended rate: total charged divided by total kWh on the last bill, not the headline tariff.",
+        ],
+      },
     ],
     ms: [
       {
@@ -124,6 +152,34 @@ const post: BlogPost = {
           "Tarif komersial berbeza, dan kedai yang menjalankan tiga kaset 12 jam sehari ialah pengiraan berbeza daripada bilik tidur. Darabkan penggunaan seunit dengan bilangan unit, dengan jam, dengan kadar komersial anda — dan jangan lupa faktor beban: kedai bermuka kaca akan berjalan hampir maksimum sebahagian besar hari.",
           "Bagi perniagaan, tuas terbesar biasanya penjadualan: menyejukkan ruang dari waktu buka dan bukan dari 6 pagi, dan mengezonkan supaya stor tidak disejukkan seperti kawasan pelanggan.",
           "Jika bil melonjak tanpa perubahan jam, syak kerosakan sebelum tarif: kapasitor yang gagal, kebocoran refrigeran yang menyebabkan pemampat berjalan berterusan, atau termostat yang membaca tempat salah semuanya akan muncul sebagai kilowatt-jam.",
+        ],
+      },
+      {
+        heading: "Apa yang mengubah angka sejam, dan berapa banyak",
+        paragraphs: [
+          "Formulanya tetap; inputnya tidak. Empat perkara menggerakkan angka itu lebih daripada yang lain, dan tiga daripadanya tidak berharga apa-apa untuk diubah.",
+        ],
+        table: {
+          head: ["Faktor", "Kesan pada kos sejam", "Siapa yang mengawalnya"],
+          rows: [
+            ["Suhu ditetapkan 2 darjah lebih rendah", "Ketara lebih tinggi — kompressor tidak pernah stabil", "Anda"],
+            ["Keadaan gegelung dan penapis", "Gegelung tersumbat boleh menarik jauh lebih banyak untuk kurang penyejukan", "Siapa yang menservisnya"],
+            ["Inverter atau kelajuan tetap", "Perbezaan tunggal terbesar antara dua unit saiz sama", "Pembelian"],
+            ["Unit luaran di bawah matahari atau terkurung", "Tekanan lebih tinggi, jadi arus lebih tinggi", "Pemasangan"],
+            ["Haba masuk ke bilik, kaca dan lalu lintas pintu", "Masa berjalan lebih panjang pada arus sama", "Bilik, sebahagiannya"],
+            ["Tarif campuran anda", "Menggerakkan setiap angka secara berkadar", "Bil anda, bukan unit"],
+          ],
+        },
+      },
+      {
+        heading: "Tiga bacaan sebelum anda percaya mana-mana anggaran",
+        paragraphs: [
+          "Anggaran yang dibina atas watt yang diteka ialah angka dengan titik perpuluhan, tidak lebih. Tiga ini menukar tekaan menjadi sesuatu yang boleh diperiksa terhadap bil.",
+        ],
+        bullets: [
+          "Angka pelekat atau manual untuk model itu, dalam watt — bukan kW kapasiti penyejukan pemasaran.",
+          "Bacaan meter pada masa sama dua malam, dengan unit sebagai satu-satunya perbezaan.",
+          "Kadar campuran anda: jumlah dicaj dibahagi jumlah kWj pada bil terakhir, bukan tarif utama.",
         ],
       },
     ],
@@ -176,12 +232,84 @@ const post: BlogPost = {
           "如果营业时间没变、账单却跳了，先怀疑故障再怀疑电价：电容老化、冷媒泄漏导致压缩机不停机、温控探头装在错的位置，最后都会变成度数。",
         ],
       },
+      {
+        heading: "什么在改变每小时的数字，改变多少",
+        paragraphs: [
+          "公式是固定的，输入不是。四样东西对那个数字的影响最大，而其中三样改起来不花钱。",
+        ],
+        table: {
+          head: ["因素", "对每小时成本的影响", "谁控制"],
+          rows: [
+            ["设定温度低 2 度", "明显更高 —— 压缩机永远停不下来稳定", "您"],
+            ["盘管和滤网的状况", "堵住的盘管可能吃更多电、做出更少冷", "做保养的人"],
+            ["变频还是定频", "同匹数两台机器之间最大的单项差别", "购买时"],
+            ["室外机直晒或被围住", "高压，也就是高电流", "安装方式"],
+            ["房间进热、玻璃和门的人流", "同样的功率跑更久", "一半在房间"],
+            ["您的混合电价", "按比例推动每一个数字", "您的账单，不是机器"],
+          ],
+        },
+      },
+      {
+        heading: "信任何估算之前，先拿三个读数",
+        paragraphs: [
+          "建立在猜出来的瓦数上的估算，只是一个带小数点的数字。这三样能把猜测变成可以拿去对账单的东西。",
+        ],
+        bullets: [
+          "该机型铭牌或说明书上的瓦数 —— 不是宣传里那个「制冷千瓦」。",
+          "两晚同一时间读一次电表，唯一的差别就是开不开这台机器。",
+          "您的混合电价：上一张账单的总金额除以总千瓦时，不是宣传费率。",
+        ],
+      },
     ],
   },
   related: {
     services: ["servicing", "maintenance"],
     problems: ["notCooling", "compressor"],
   },
-};
+  faqs: {
+    en: [
+      {
+        question: "Is the watts figure on the nameplate the real consumption?",
+        answer: "It is the rated input for the test condition, and a real unit drifts around it. An inverter runs below it most of the time and above it in the first minutes; a fixed-speed unit sits close to it whenever the compressor is on. It is a good starting point, not a measurement.",
+      },
+      {
+        question: "Why is my bill higher than the per-hour figure times my hours?",
+        answer: "Because the rate on your bill is blended, the hours are rarely exactly what you think, and the room heat gain that a test condition ignores is real. The estimate explains the size of the cost; the meter explains the bill.",
+      },
+      {
+        question: "Does running the unit longer at a higher setpoint cost less than short bursts at a low one?",
+        answer: "Usually yes, for a room that stays occupied. A low setpoint on a hot room drives the compressor hard from the start, and the walls and furniture then hold that heat for the rest of the evening — the same load, paid twice.",
+      },
+    ],
+    ms: [
+      {
+        question: "Adakah angka watt pada pelekat itu penggunaan sebenar?",
+        answer: "Ia input berkadar untuk keadaan ujian, dan unit sebenar melayang di sekelilingnya. Inverter berjalan di bawahnya sebahagian besar masa dan di atasnya pada minit pertama; unit kelajuan tetap berada dekat dengannya setiap kali kompressor hidup. Ia titik permulaan yang baik, bukan ukuran.",
+      },
+      {
+        question: "Kenapa bil saya lebih tinggi daripada angka sejam darab jam saya?",
+        answer: "Kerana kadar pada bil anda adalah campuran, jam jarang tepat seperti yang anda sangka, dan haba masuk ke bilik yang diabaikan keadaan ujian itu nyata. Anggaran menerangkan saiz kos; meter menerangkan bil.",
+      },
+      {
+        question: "Adakah berjalan lebih lama pada suhu lebih tinggi lebih murah daripada semburan pendek pada suhu rendah?",
+        answer: "Biasanya ya, untuk bilik yang kekal didiami. Suhu rendah pada bilik panas memacu kompressor keras dari awal, dan dinding serta perabot kemudian menyimpan haba itu sepanjang malam — beban yang sama, dibayar dua kali.",
+      },
+    ],
+    zh: [
+      {
+        question: "铭牌上的瓦数就是实际耗电吗？",
+        answer: "那是测试条件下的额定输入，真实机器会绕着它漂。变频机大部分时间在它下面，头几分钟在它上面；定频机压缩机一开就贴着它。它是好起点，不是测量值。",
+      },
+      {
+        question: "为什么账单比我「每小时 × 小时数」算出来的高？",
+        answer: "因为您账单上的电价是混合的，小时数很少正好是您以为的，而测试条件忽略掉的那些房间进热是真实的。估算解释的是成本量级，电表解释的是账单。",
+      },
+      {
+        question: "高温长时间开，真的比低温短时开省钱吗？",
+        answer: "对一个一直有人的房间，通常是。热房间里设低温，压缩机一上来就满负荷，墙和家具再把那份热存一整晚 —— 同一份负荷，付两次。",
+      },
+    ],
+  },
+  };
 
 export default post;

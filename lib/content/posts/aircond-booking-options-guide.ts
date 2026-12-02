@@ -76,6 +76,33 @@ const post: BlogPost = {
           "For businesses, book before opening or after closing if the shop cannot shut. It costs more, but it costs less than a day of lost takings.",
         ],
       },
+      {
+        heading: "What a confirmation should contain",
+        paragraphs: [
+          "A booking is only as good as the message you get back. Five lines, and if any of them is missing you will be the one chasing on the day.",
+        ],
+        table: {
+          head: ["Line", "Why it matters", "If it is missing"],
+          rows: [
+            ["Date and window", "You can plan the day around it", "You wait at home from morning to night"],
+            ["How many units, and which type", "The crew and the timing are planned on this", "A one-unit slot arrives at a three-unit flat"],
+            ["Price, and what triggers extra", "No argument at the door", "The invoice is higher than the message"],
+            ["Company name and technician", "You know who is coming", "Anyone can turn up and say they were sent"],
+            ["Reschedule and cancellation terms", "You know what a change costs", "A deposit disappears quietly"],
+          ],
+        },
+      },
+      {
+        heading: "Three questions worth asking on the phone",
+        paragraphs: [
+          "They take thirty seconds and they separate a dispatch desk from a company that will still answer in a month.",
+        ],
+        bullets: [
+          "Is the visit charge separate from the repair, and is it credited if I go ahead?",
+          "If the technician is delayed, do you call me, or do I call you?",
+          "Is the price for my unit type fixed, or does it change when he sees the unit?",
+        ],
+      },
     ],
     ms: [
       {
@@ -124,6 +151,33 @@ const post: BlogPost = {
           "Tiga minggu sebelum Tahun Baru Cina dan seminggu sebelum Hari Raya ialah yang paling sibuk dalam setahun — tempah sepuluh hari awal atau terima minggu depan. Musim jerebu dan gelombang panas pertama pada Mac juga cepat memenuhi slot.",
           "Tetingkap paling tenang ialah pertengahan minggu, pertengahan bulan, dan minggu selepas cuti panjang. Jika servis anda tidak mendesak, itulah tarikh anda mendapat slot pertama dan perhatian penuh juruteknik.",
           "Untuk perniagaan, tempah sebelum buka atau selepas tutup jika kedai tidak boleh ditutup. Ia lebih mahal, tetapi lebih murah daripada kehilangan sehari pendapatan.",
+        ],
+      },
+      {
+        heading: "Apa yang patut ada dalam pengesahan",
+        paragraphs: [
+          "Tempahan hanya sebaik mesej yang anda terima balik. Lima baris, dan jika mana-mana tiada, andalah yang akan mengejar pada hari itu.",
+        ],
+        table: {
+          head: ["Baris", "Kenapa penting", "Jika tiada"],
+          rows: [
+            ["Tarikh dan tetingkap", "Anda boleh merancang hari itu", "Anda menunggu di rumah dari pagi ke malam"],
+            ["Berapa unit, dan jenis apa", "Krew dan masa dirancang atas ini", "Slot satu unit tiba di flat tiga unit"],
+            ["Harga, dan apa yang mencetuskan tambahan", "Tiada hujah di pintu", "Invois lebih tinggi daripada mesej"],
+            ["Nama syarikat dan juruteknik", "Anda tahu siapa datang", "Sesiapa boleh muncul dan kata dia dihantar"],
+            ["Terma jadual semula dan pembatalan", "Anda tahu kos perubahan", "Deposit hilang tanpa bunyi"],
+          ],
+        },
+      },
+      {
+        heading: "Tiga soalan wajar ditanya di telefon",
+        paragraphs: [
+          "Ia mengambil tiga puluh saat dan ia memisahkan meja penghantaran daripada syarikat yang masih akan menjawab sebulan kemudian.",
+        ],
+        bullets: [
+          "Adakah caj lawatan berasingan daripada pembaikan, dan adakah ia dikreditkan jika saya teruskan?",
+          "Jika juruteknik lewat, adakah anda menghubungi saya, atau saya menghubungi anda?",
+          "Adakah harga untuk jenis unit saya tetap, atau berubah apabila dia melihat unit itu?",
         ],
       },
     ],
@@ -176,12 +230,83 @@ const post: BlogPost = {
           "做生意的，店不能关就订开门前或打烊后的时段。贵一点，但比损失一天营业额便宜。",
         ],
       },
+      {
+        heading: "一份确认该写清楚什么",
+        paragraphs: [
+          "预约的好坏，就看您收到的那条回复。五行内容，少任何一行，当天追人的就是您。",
+        ],
+        table: {
+          head: ["那一行", "为什么重要", "少了的后果"],
+          rows: [
+            ["日期和时段", "您可以照这个安排一天", "从早等到晚，人没来"],
+            ["几台、什么机型", "班组和人手是按这个排的", "按一台排的档期，到了三台的单位"],
+            ["价格，以及什么情况会加钱", "门口不用争", "账单比那条消息高"],
+            ["公司名和技师名", "您知道来的是谁", "随便一个人上门，说是被派来的"],
+            ["改期和取消条款", "您知道改一次要付什么", "定金悄悄没了"],
+          ],
+        },
+      },
+      {
+        heading: "电话里值得问的三个问题",
+        paragraphs: [
+          "花三十秒，却能分清楚「一张派单桌」和「一个月后还接电话的公司」。",
+        ],
+        bullets: [
+          "上门费和维修费是分开的吗？决定要做，这笔会不会抵扣？",
+          "技师迟到的话，是你们打给我，还是我打给你们？",
+          "我这种机型的价格是固定的，还是他到了现场再看机定价？",
+        ],
+      },
     ],
   },
   related: {
     services: ["servicing", "chemicalWash"],
     problems: ["notCooling", "waterLeaking"],
   },
-};
+  faqs: {
+    en: [
+      {
+        question: "Can I book by WhatsApp instead of calling?",
+        answer: "Yes, and for most people it is better: the unit count, the model number and the photographs stay in one thread. What matters is that the reply repeats the five confirmation lines back, so the booking is a written record rather than an understanding.",
+      },
+      {
+        question: "Is a deposit normal for a service booking?",
+        answer: "It is common for installations and for site work that needs materials or a lift booking, and unusual for a routine wash. If a deposit is asked for, the terms should say what happens if you reschedule — and a company that will not put that in writing is telling you something.",
+      },
+      {
+        question: "Why will nobody give me an exact time?",
+        answer: "Because a wash runs longer on a dirty unit, and the visit before yours is the one that decides. A window of two to three hours is honest; a precise time given a week ahead is a guess wearing a suit.",
+      },
+    ],
+    ms: [
+      {
+        question: "Bolehkah saya menempah melalui WhatsApp dan bukan menelefon?",
+        answer: "Boleh, dan bagi kebanyakan orang ia lebih baik: bilangan unit, nombor model dan gambar kekal dalam satu urutan. Yang penting ialah balasan itu mengulangi lima baris pengesahan, supaya tempahan menjadi rekod bertulis dan bukan kefahaman.",
+      },
+      {
+        question: "Adakah deposit biasa untuk tempahan servis?",
+        answer: "Ia lazim untuk pemasangan dan kerja tapak yang memerlukan bahan atau tempahan lif, dan luar biasa untuk cucian rutin. Jika deposit diminta, termanya patut menyatakan apa berlaku jika anda menjadualkan semula — dan syarikat yang enggan menulisnya sedang memberitahu sesuatu.",
+      },
+      {
+        question: "Kenapa tiada siapa boleh beri masa yang tepat?",
+        answer: "Kerana cucian mengambil masa lebih lama pada unit kotor, dan lawatan sebelum anda yang menentukannya. Tetingkap dua hingga tiga jam itu jujur; masa tepat yang diberi seminggu lebih awal ialah tekaan berbaju.",
+      },
+    ],
+    zh: [
+      {
+        question: "可以用 WhatsApp 预约，不用打电话吗？",
+        answer: "可以，对多数人还更好：台数、型号和照片都留在同一条对话里。要紧的是对方把五条确认复述回来，让预约成为书面记录，而不是「我以为」。",
+      },
+      {
+        question: "保养预约收定金正常吗？",
+        answer: "安装、以及需要材料或订电梯的现场工程，很常见；例行清洗收定金就不寻常。如果收，条款要写清楚改期会怎样 —— 不愿写下来的公司，已经在告诉您一些事了。",
+      },
+      {
+        question: "为什么没人肯给准确时间？",
+        answer: "因为脏机器的清洗会拖长，而决定您这一趟的，是您前面那一趟。两到三小时的时段是诚实的；提前一周给出的精确时间，是穿了西装的猜测。",
+      },
+    ],
+  },
+  };
 
 export default post;

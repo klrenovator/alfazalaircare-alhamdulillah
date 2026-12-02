@@ -76,6 +76,35 @@ const post: BlogPost = {
           "The line to hold is this: pay cheap for routine cleaning, never for diagnosis. The moment a fault is involved, the value of the visit is the technician's judgement, and judgement is the one thing a RM99 price cannot fund.",
         ],
       },
+      {
+        heading: "What a cheap offer usually leaves out",
+        paragraphs: [
+          "A voucher is not a lie; it is a scope. Read the exclusions and the price stops being surprising. Six lines cover most of what a low headline figure quietly removes.",
+        ],
+        table: {
+          head: ["Line", "Included in the headline", "Usually extra"],
+          rows: [
+            ["Unit type", "One wall unit", "Cassette, floor standing, ceiling suspended"],
+            ["Number of units", "One", "Every additional unit at a higher rate"],
+            ["Coil wash", "A rinse or a spray", "A chemical wash with the blower reached"],
+            ["Drain", "A wipe of the pan", "A flush from the outlet"],
+            ["Gas", "Nothing", "Quoted separately, and only after a leak check"],
+            ["Callout", "Bundled in", "Charged for a second visit, and for travel beyond an area"],
+          ],
+        },
+      },
+      {
+        heading: "Four questions before you pay",
+        paragraphs: [
+          "They take a minute, and the answers tell you what the visit will actually cost before anyone arrives.",
+        ],
+        bullets: [
+          "Is this price for my unit type, or only for a single wall unit?",
+          "Does the wash include the blower wheel, or only the coil face?",
+          "Is the drain flushed from the outlet, or wiped?",
+          "If the unit needs gas or a part, is that quoted before work or after?",
+        ],
+      },
     ],
     ms: [
       {
@@ -124,6 +153,35 @@ const post: BlogPost = {
           "Jika unit anda berusia setahun, menyejukkan seperti biasa, dan anda hanya mahu penapis serta saliran dicuci sebelum majlis keluarga, servis asas RM99 daripada syarikat mantap ialah pembelian yang wajar. Tiada apa yang rosak, jadi tiada apa yang boleh dijual tambahan.",
           "Promosi bermusim daripada syarikat yang mempunyai alamat dan bengkel sebenar juga wajar diambil — diskaun itu belanja pemasaran, dan kerjanya tetap kerja yang sama.",
           "Garis yang perlu dipegang: bayar murah untuk pembersihan rutin, jangan sekali-kali untuk diagnosis. Sebaik sahaja ada kerosakan, nilai lawatan itu ialah pertimbangan juruteknik, dan pertimbangan itulah satu perkara yang tidak mampu dibiayai oleh harga RM99.",
+        ],
+      },
+      {
+        heading: "Apa yang tawaran murah biasanya tinggalkan",
+        paragraphs: [
+          "Baucar bukan pembohongan; ia satu skop. Baca pengecualiannya dan harganya berhenti mengejutkan. Enam baris meliputi sebahagian besar apa yang dibuang senyap oleh angka utama yang rendah.",
+        ],
+        table: {
+          head: ["Baris", "Termasuk dalam angka utama", "Biasanya tambahan"],
+          rows: [
+            ["Jenis unit", "Satu unit dinding", "Kaset, berdiri lantai, tergantung siling"],
+            ["Bilangan unit", "Satu", "Setiap unit tambahan pada kadar lebih tinggi"],
+            ["Cucian gegelung", "Bilasan atau semburan", "Cucian kimia yang sampai ke blower"],
+            ["Saliran", "Lap dulang", "Kumbahan dari alur keluar"],
+            ["Gas", "Tiada", "Disebut berasingan, dan hanya selepas pemeriksaan kebocoran"],
+            ["Caj panggilan", "Termasuk", "Dikenakan untuk lawatan kedua, dan perjalanan di luar kawasan"],
+          ],
+        },
+      },
+      {
+        heading: "Empat soalan sebelum anda membayar",
+        paragraphs: [
+          "Ia mengambil seminit, dan jawapannya memberitahu anda berapa lawatan itu sebenarnya sebelum sesiapa tiba.",
+        ],
+        bullets: [
+          "Adakah harga ini untuk jenis unit saya, atau hanya satu unit dinding?",
+          "Adakah cucian termasuk roda blower, atau hanya muka gegelung?",
+          "Adakah saliran dikumbah dari alur keluar, atau dilap?",
+          "Jika unit perlukan gas atau alat, adakah ia disebut sebelum kerja atau selepas?",
         ],
       },
     ],
@@ -176,12 +234,85 @@ const post: BlogPost = {
           "要守住的界线是：便宜的价钱买例行清洁，绝不买诊断。一旦牵涉故障，这趟上门的价值就是技师的判断力，而判断力，恰恰是 RM99 养不起的东西。",
         ],
       },
+      {
+        heading: "便宜报价通常省掉了什么",
+        paragraphs: [
+          "优惠券不是骗人，它是一份范围。把「不包含」读完，价格就不意外了。六行，基本覆盖了低标价悄悄拿掉的东西。",
+        ],
+        table: {
+          head: ["项目", "含在标价里", "通常另算"],
+          rows: [
+            ["机型", "一台挂壁机", "卡式、座地、吊顶"],
+            ["台数", "一台", "每多一台，按更高一档收费"],
+            ["盘管清洗", "冲一冲或喷一喷", "能洗到风轮的化学清洗"],
+            ["排水", "擦一下接水盘", "从出口反向疏通"],
+            ["冷媒", "不含", "另行报价，而且先检漏"],
+            ["上门费", "已含", "第二次上门收费，超出范围收车马费"],
+          ],
+        },
+      },
+      {
+        heading: "付钱之前问四个问题",
+        paragraphs: [
+          "花一分钟，答案会在人到达之前告诉您这趟到底多少钱。",
+        ],
+        bullets: [
+          "这个价是给我这种机型的，还是只限一台挂壁机？",
+          "清洗含不含风轮，还是只洗盘管正面？",
+          "排水是从出口疏通，还是只擦？",
+          "要加冷媒或换零件时，是先报价还是做完才说？",
+        ],
+      },
     ],
   },
   related: {
     services: ["servicing", "chemicalWash"],
     problems: ["notCooling", "weakAirflow"],
   },
-};
+  faqs: {
+    en: [
+      {
+        question: "Is the RM99 service price real, or is it bait?",
+        answer: "It is our standard price for one wall unit, and it is real. What makes a headline price misleading is not the figure but the silence around it: which unit types it covers, whether a chemical wash is included, and what happens if the unit needs gas. We publish those separately for exactly that reason.",
+      },
+      {
+        question: "Why do some ads promise a full chemical wash for less than a service?",
+        answer: "Because what they call a chemical wash is often a spray on the coil face with the blower untouched, which is a rinse with a better name. A wash that reaches the blower takes time, water containment and a second person on a ladder.",
+      },
+      {
+        question: "Should I always take the cheapest quote?",
+        answer: "Take the cheapest quote that states the same scope as the others. Two quotes at different prices are only comparable once you know both include the blower, the drain flush and the same unit type — otherwise you are comparing a wash with a rinse.",
+      },
+    ],
+    ms: [
+      {
+        question: "Adakah harga servis RM99 itu benar, atau umpan?",
+        answer: "Ia harga standard kami untuk satu unit dinding, dan ia benar. Yang menjadikan harga utama mengelirukan bukan angkanya tetapi kesenyapan di sekelilingnya: jenis unit mana ia meliputi, sama ada cucian kimia termasuk, dan apa berlaku jika unit perlukan gas. Kami menerbitkannya secara berasingan atas sebab itu.",
+      },
+      {
+        question: "Kenapa sesetengah iklan menjanjikan cucian kimia penuh dengan harga lebih rendah daripada servis?",
+        answer: "Kerana apa yang mereka panggil cucian kimia selalunya semburan pada muka gegelung dengan blower tidak disentuh, iaitu bilasan dengan nama lebih baik. Cucian yang sampai ke blower mengambil masa, kawalan air dan orang kedua di tangga.",
+      },
+      {
+        question: "Patutkah saya sentiasa ambil sebut harga termurah?",
+        answer: "Ambil sebut harga termurah yang menyatakan skop sama seperti yang lain. Dua sebut harga pada harga berbeza hanya boleh dibandingkan setelah anda tahu kedua-duanya termasuk blower, kumbahan saliran dan jenis unit sama — jika tidak, anda membandingkan cucian dengan bilasan.",
+      },
+    ],
+    zh: [
+      {
+        question: "RM99 的保养价是真的，还是钓饵？",
+        answer: "那是我们一台挂壁机的标准价，是真的。让标价误导人的不是数字，而是它周围那片沉默：含哪种机型、含不含化学清洗、机器要加冷媒时怎么办。我们把这些单独列出来，正是因为如此。",
+      },
+      {
+        question: "为什么有些广告说「全套化学清洗」比一次保养还便宜？",
+        answer: "因为他们说的化学清洗，常常只是往盘管正面喷一喷、风轮没动 —— 那是「冲洗」，换了个好听的名字。洗到风轮要时间、要控水、要梯子上第二个人。",
+      },
+      {
+        question: "是不是永远选最便宜的报价？",
+        answer: "选「范围写得跟别家一样」的最便宜那份。两份不同价格的报价，只有在您确认两边都含风轮、含疏通排水、同一机型之后才能比 —— 否则您比的是「洗」和「冲」。",
+      },
+    ],
+  },
+  };
 
 export default post;

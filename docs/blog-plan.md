@@ -239,15 +239,32 @@ rather than only in prose, so the term cannot be misread from either side.
 | `aircond-tripping-breaker` | 824 → 1,254 | timing of the trip as a clue; what to tell the person who comes | timing table + 2 lists |
 | `aircond-installation-timeline` | 825 → 1,254 | a normal day hour by hour; what actually delays a job | stage table + 2 lists |
 
-### Batches 7–8 — queued
+### Batch 7 — complete
 
-Remaining posts sit between 846 and 1,102 words. Batch 7 (eight lowest):
-`aircond-booking-options-guide` (846), `reduce-aircond-electricity-bill` (849),
-`authorised-service-centre-vs-independent` (861), `ceiling-cassette-servicing` (864),
-`window-aircond-servicing` (870), `shoplot-office-aircond-installation` (887),
-`aircond-electricity-cost-per-hour` (900), `cheap-aircond-service-vouchers-and-ads` (905).
+| Post | Words (EN) | Added | Table / checklist |
+| --- | --- | --- | --- |
+| `aircond-booking-options-guide` | 846 → 1,219 | what a confirmation must contain; questions to ask on the phone | confirmation table + 2 lists |
+| `reduce-aircond-electricity-bill` | 849 → 1,270 | every change and which input it moves; one-month baseline | change table + 2 lists |
+| `authorised-service-centre-vs-independent` | 861 → 1,248 | which route fits which situation; paperwork to check | route table + 2 lists |
+| `ceiling-cassette-servicing` | 864 → 1,299 | parts and how each fails; what a cassette service must include | part table + 2 lists |
+| `window-aircond-servicing` | 870 → 1,293 | six things that decide lifespan; ten-minute monthly upkeep | part table + 2 lists |
+| `shoplot-office-aircond-installation` | 887 → 1,314 | load by zone; sequencing with the fit-out | zone table + 2 lists |
+| `aircond-electricity-cost-per-hour` | 900 → 1,303 | what moves the hourly figure; three readings before trusting an estimate | factor table + 2 lists |
+| `cheap-aircond-service-vouchers-and-ads` | 905 → 1,273 | what a cheap offer leaves out; four questions before paying | exclusion table + 2 lists |
+
+### Batch 8 — queued (13 posts)
+
+The last posts sit between 921 and 1,102 words, so they need one new section
+each rather than two. Slugs:
+`aircond-installation-checklist` (921), `aircond-old-unit-disposal` (949),
+`commercial-aircond-amc-malaysia` (954), `aircond-dismantle-and-relocate` (958),
+`aircond-after-flood-or-renovation` (967), `aircond-electricity-cost-malaysia` (972),
+`emergency-aircond-repair` (975), `aircond-lifespan-malaysia` (1,006),
+`aircond-installation-cost-guide` (1,026), `aircond-brands-malaysia-what-matters` (1,048),
+`aircond-water-leaking-causes` (1,048), `how-often-to-service-aircond` (1,091),
+`aircond-gas-topup-myths` (1,102).
 
 ### Running total
 
-42 of 66 posts now meet the 1,200-word floor (was 3). Floor failures: 63 → 21.
-Every post in batches 1–6 also carries three FAQs written against its own page.
+50 of 66 posts now meet the 1,200-word floor (was 3). Floor failures: 63 → 13.
+Every post in batches 1–7 also carries three FAQs written against its own page.
