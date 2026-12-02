@@ -178,6 +178,16 @@ Still open:
 5. Price sign-off, so brand pages can quote the same figures as `pricing.ts`.
 6. Whether emergency, same-day and weekend service are genuinely offered. Until
    confirmed, no page promises any of them.
+   **Status, 30 Nov 2026:** the whole site has been made consistent with the
+   unclaimed position — no same-day, no Sunday, no 24-hour dispatch, no
+   night-premium promise anywhere in `app/`, `components/` or `lib/`. Hours are
+   stated as Monday–Saturday 09:00–19:00, after-hours work is "scheduled and
+   quoted separately", and the workmanship warranty is one month everywhere.
+   `.qa/audit-full.mjs` now scans 657 rendered pages for `24/7`, `emergency`,
+   `same-day` and warranty-over-one-month wording, so a regression fails the
+   audit instead of being found later by the owner. If the owner confirms the
+   service later, the claim goes back in one place (`lib/site.ts`) and the
+   scanner's policy list, not into 40 pages of prose.
 
 Brand and area pages may be published with 1–3 in place; 4–5 are placeholder
 values that must be swapped before launch, and 6 must stay unclaimed.

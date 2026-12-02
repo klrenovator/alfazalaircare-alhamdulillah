@@ -29,7 +29,7 @@ export const faqs: Localized<Faq[]> = {
     {
       question: "How quickly can you come?",
       answer:
-        "Same-day and next-day slots are usually available across Kuala Lumpur and Selangor, subject to the day's route. WhatsApp us with your area and the number of units and we will confirm a slot — typical replies are within 15 minutes during working hours.",
+        "We book by area and route, so the honest answer is a date rather than a promise: send your area and the number of units on WhatsApp and we will reply with the earliest slot we can actually hold. Typical replies are within 15 minutes during working hours, and we confirm the date and the price before we set out.",
     },
     {
       question: "Is there a call-out or diagnostic fee?",
@@ -39,7 +39,7 @@ export const faqs: Localized<Faq[]> = {
     {
       question: "What warranty do you provide?",
       answer:
-        "Every job carries a written workmanship warranty, confirmed on your quotation. Manufacturer warranty on the unit itself stays with you as the buyer and is unaffected by our work.",
+        "Every job carries a one-month workmanship warranty, written on the quotation. Manufacturer warranty on the unit itself stays with you as the buyer and is unaffected by our work.",
     },
     {
       question: "Do you install units I bought myself?",
@@ -91,7 +91,7 @@ export const faqs: Localized<Faq[]> = {
     {
       question: "Berapa cepat anda boleh datang?",
       answer:
-        "Slot hari sama dan esok biasanya tersedia di seluruh Kuala Lumpur dan Selangor, bergantung pada laluan hari itu. WhatsApp kami dengan kawasan anda dan bilangan unit, dan kami akan sahkan slot — balasan biasa dalam 15 minit pada waktu bekerja.",
+        "Kami menempah mengikut kawasan dan laluan, jadi jawapan yang jujur ialah tarikh dan bukan janji: hantar kawasan anda dan bilangan unit melalui WhatsApp, dan kami akan balas dengan slot terawal yang benar-benar boleh kami pegang. Balasan biasa dalam 15 minit pada waktu bekerja, dan kami sahkan tarikh serta harga sebelum bertolak.",
     },
     {
       question: "Adakah bayaran panggilan atau diagnostik?",
@@ -101,7 +101,7 @@ export const faqs: Localized<Faq[]> = {
     {
       question: "Waranti apa yang anda berikan?",
       answer:
-        "Setiap kerja membawa waranti kerja bertulis, disahkan dalam sebut harga anda. Waranti pengeluar bagi unit itu sendiri kekal dengan anda sebagai pembeli dan tidak terjejas oleh kerja kami.",
+        "Setiap kerja membawa waranti kerja tangan satu bulan, tertulis dalam sebut harga anda. Waranti pengeluar bagi unit itu sendiri kekal dengan anda sebagai pembeli dan tidak terjejas oleh kerja kami.",
     },
     {
       question: "Adakah anda memasang unit yang saya beli sendiri?",
@@ -153,7 +153,7 @@ export const faqs: Localized<Faq[]> = {
     {
       question: "你们多快能上门？",
       answer:
-        "吉隆坡与雪兰莪通常可安排当日或次日时段，视当天路线而定。请用 WhatsApp 告知地区与数量，我们会确认时段 —— 工作时间内平均 15 分钟内回复。",
+        "我们按地区和路线排期，所以老实的回答是一个日期，不是一句保证：把地区与数量用 WhatsApp 发来，我们会回复真的能留住的最近时段。工作时间内平均 15 分钟内回复；出发前会把日期和价格确认清楚。",
     },
     {
       question: "有上门费或诊断费吗？",
@@ -163,7 +163,7 @@ export const faqs: Localized<Faq[]> = {
     {
       question: "你们提供什么保修？",
       answer:
-        "每项工程都附书面施工保修，细节列在报价单上。机身本身的厂商保修仍归您所有，不受我们施工影响。",
+        "每项工程都附一个月工艺保修，写明在报价单上。机身本身的厂商保修仍归您所有，不受我们施工影响。",
     },
     {
       question: "你们安装我自己买的机器吗？",

@@ -120,6 +120,38 @@ export const sentul: AreaContent = {
   nearby: ["kuala-lumpur-city", "setapak", "wangsa-maju", "kepong", "titiwangsa"],
   postcodes: ["51000", "51100", "51200"],
   confirmed: true,
+  faqs: {
+    en: [
+      {
+        question: "Do PPR flats and the new towers here cost different prices?",
+        answer: "No. Price follows unit type, capacity and access — not the postcode. A 1.0HP wall unit in a PPR block is the same RM99 as one in a new tower; what changes is how long the visit takes, because a tower needs a lift booking and a walk-up does not.",
+      },
+      {
+        question: "The wiring in these old quarters looks original. Is it safe to wash the unit?",
+        answer: "Only after we check the isolator and the earth. If the board is the old rewireable type or there is no proper earth, we stop and tell you what the electrician has to fix first. We do not do wet work on a circuit we cannot safely isolate.",
+      },
+    ],
+    ms: [
+      {
+        question: "Adakah flat PPR dan menara baharu di sini berbeza harga?",
+        answer: "Tidak. Harga mengikut jenis unit, kapasiti dan akses — bukan poskod. Unit dinding 1.0HP di blok PPR ialah RM99 yang sama seperti di menara baharu; yang berubah ialah tempoh lawatan, kerana menara perlukan tempahan lif dan rumah walk-up tidak.",
+      },
+      {
+        question: "Pendawaian di kuarters lama ini nampak asal. Selamatkah dicuci?",
+        answer: "Hanya selepas kami periksa pengasing dan pembumian. Jika papan itu jenis boleh litar semula yang lama atau tiada pembumian betul, kami berhenti dan beritahu apa yang juruelektrik perlu betulkan dahulu. Kami tidak buat kerja basah pada litar yang tidak boleh diasingkan dengan selamat.",
+      },
+    ],
+    zh: [
+      {
+        question: "PPR 组屋和新的高楼，价格不一样吗？",
+        answer: "一样。价格看机型、匹数和进场难度，不看地址。PPR 组屋的 1.0 匹壁挂机是 RM99，新大楼里也是 RM99；差别在耗时 —— 大楼要预约电梯，走楼梯的组屋不用。",
+      },
+      {
+        question: "这些老街区的电线看起来还是原装的，能安全清洗吗？",
+        answer: "要先检查隔离开关和接地。如果电箱还是旧式可重复使用的保险丝型，或者没有正常接地，我们会停下，告诉您电工必须先修什么。不能在无法安全断电隔离的线路上做湿作业。",
+      },
+    ],
+  },
 };
 
 export const titiwangsa: AreaContent = {
@@ -378,6 +410,38 @@ export const tamanTunDrIsmail: AreaContent = {
   nearby: ["mont-kiara", "damansara", "bangsar", "kepong", "kampung-sungai-penchala"],
   postcodes: ["60000"],
   confirmed: true,
+  faqs: {
+    en: [
+      {
+        question: "The living room never really gets cold, even after a service. Is the unit too small?",
+        answer: "Usually, yes. A 1.5HP unit from the 1980s in a large west-facing hall is doing half the work the room asks for, and no amount of cleaning changes the physics. We measure the room and tell you the capacity it needs before discussing any sale.",
+      },
+      {
+        question: "Can we add a second unit without rewiring the house?",
+        answer: "Often. A new point from the existing board is normally possible if there is a spare way and a sensible route outside. We confirm the spare way and the outdoor unit position first, and the electrical work is quoted separately by the electrician.",
+      },
+    ],
+    ms: [
+      {
+        question: "Ruang tamu tidak pernah betul-betul sejuk walaupun selepas diservis. Unit terlalu kecil?",
+        answer: "Biasanya ya. Unit 1.5HP dari era 1980-an dalam dewan besar yang menghadap matahari barat hanya melakukan separuh kerja yang diminta ruang itu, dan tiada cucian mengubah fizik. Kami ukur ruang dan beritahu kapasiti yang diperlukan sebelum bercakap soal jualan.",
+      },
+      {
+        question: "Boleh tambah unit kedua tanpa mengubah pendawaian rumah?",
+        answer: "Selalunya boleh. Titik baharu dari papan sedia ada biasanya mungkin jika ada laluan kosong dan laluan luar yang wajar. Kami sahkan laluan kosong dan kedudukan unit luar dahulu, dan kerja elektrik disebut harga berasingan oleh juruelektrik.",
+      },
+    ],
+    zh: [
+      {
+        question: "客厅保养后还是不太冷，是机器太小吗？",
+        answer: "通常是。1980 年代的 1.5 匹机器装在朝西的大厅里，只做了空间所需的一半工作，再怎么洗也改变不了物理。我们会先量空间，说出需要的匹数，再谈买卖。",
+      },
+      {
+        question: "可以加一台机器，但不动整间屋子的线路吗？",
+        answer: "多数可以。只要电箱还有空位、外墙有合理路由，从现有电箱加一点通常可行。我们先确认空位和室外机位置，电气工程由电工另行报价。",
+      },
+    ],
+  },
 };
 
 export const kampungSungaiPenchala: AreaContent = {
@@ -503,6 +567,38 @@ export const kampungSungaiPenchala: AreaContent = {
   nearby: ["taman-tun-dr-ismail", "mont-kiara", "damansara", "kepong", "bangsar"],
   postcodes: ["60000"],
   confirmed: true,
+  faqs: {
+    en: [
+      {
+        question: "Leaves keep blocking the outdoor unit. Is there anything permanent to do?",
+        answer: "Yes: raise the unit off the ground, fit a mesh guard on the intake side, and clear the condenser during every wash. We also check the fan blade balance, because debris that has passed through bends it and the vibration is what kills the motor later.",
+      },
+      {
+        question: "After heavy rain the unit trips the breaker. Is that the air-cond or the house?",
+        answer: "It can be either, and both are electrical faults. Moisture in the outdoor unit's terminal cover, a cracked capacitor or a failing compressor start component all trip a breaker after rain. Stop using it and have the insulation tested before anything else.",
+      },
+    ],
+    ms: [
+      {
+        question: "Daun sentiasa menyekat unit luar. Ada penyelesaian kekal?",
+        answer: "Ada: tinggikan unit dari tanah, pasang jaringan pada bahagian ambilan udara, dan bersihkan kondenser pada setiap cucian. Kami juga periksa keseimbangan bilah kipas, kerana serpihan yang melaluinya membengkokkannya dan getaran itulah yang merosakkan motor kemudian.",
+      },
+      {
+        question: "Selepas hujan lebat unit trip pemutus. Itu aircond atau rumah?",
+        answer: "Boleh jadi kedua-duanya, dan kedua-duanya kerosakan elektrik. Kelembapan dalam penutup terminal unit luar, kapasitor retak atau komponen mula kompressor yang hampir rosak semuanya menyebabkan trip selepas hujan. Hentikan penggunaan dan uji penebat dahulu.",
+      },
+    ],
+    zh: [
+      {
+        question: "室外机老是被树叶堵住，有办法一劳永逸吗？",
+        answer: "有：把机器垫高离地、在进风侧加网罩、每次清洗都清冷凝器。我们也会检查风叶平衡，因为穿过去的碎叶会把叶片打歪，震动就是日后烧马达的原因。",
+      },
+      {
+        question: "下大雨后机器会跳闸，是空调还是家里的电？",
+        answer: "两者都可能，而且都是电气故障。室外机接线盖进水、电容开裂、压缩机启动元件老化，都会在雨后跳闸。先停用，做绝缘测试，再谈其他。",
+      },
+    ],
+  },
 };
 
 export const klSentral: AreaContent = {
@@ -628,4 +724,36 @@ export const klSentral: AreaContent = {
   nearby: ["bangsar", "kuala-lumpur-city", "bukit-bintang", "setapak", "cheras"],
   postcodes: ["50470", "50480"],
   confirmed: true,
+  faqs: {
+    en: [
+      {
+        question: "Can you work overnight in a building that cannot shut down?",
+        answer: "Yes, when the building allows it. The visit is booked in advance and quoted separately from a normal-hours job, the crew signs in after closing, and the unit is handed back before the doors open.",
+      },
+      {
+        question: "A retail floor has twelve cassettes. How long does that take?",
+        answer: "A wash on twelve cassettes is roughly two nights if trading cannot stop, because we do six at a time and leave half the floor running. That also keeps the condensate pumps cycling normally instead of being off for a whole day.",
+      },
+    ],
+    ms: [
+      {
+        question: "Bolehkah anda bekerja sepanjang malam di bangunan yang tidak boleh tutup?",
+        answer: "Boleh, apabila bangunan membenarkannya. Lawatan ditempah lebih awal dan disebut harga berasingan daripada kerja waktu biasa, krew mendaftar selepas tutup, dan unit diserahkan semula sebelum pintu dibuka.",
+      },
+      {
+        question: "Satu tingkat runcit ada dua belas cassette. Berapa lama?",
+        answer: "Cucian dua belas cassette mengambil kira-kira dua malam jika perniagaan tidak boleh berhenti, kerana kami buat enam pada satu masa dan biarkan separuh tingkat beroperasi. Itu juga memastikan pam kondensat terus berbasikal normal dan bukan dimatikan sehari penuh.",
+      },
+    ],
+    zh: [
+      {
+        question: "不能停业的大楼，可以夜间施工吗？",
+        answer: "可以，前提是建筑物允许。这类上门须提前预约，并与正常时段工程分开报价；班组在打烊后登记进场，开门前把机器交回。",
+      },
+      {
+        question: "一层商场有十二台天花机，要多久？",
+        answer: "若不能停业，十二台清洗大约要两个晚上 —— 我们一次做六台，留一半继续运转。这样冷凝水泵也能照常循环，而不是整天停摆。",
+      },
+    ],
+  },
 };

@@ -21,7 +21,7 @@ export const maintenance: ServiceContent = {
   },
   description: {
     en: [
-      "Air-conditioning fails in a predictable order. Units that are cleaned on schedule rarely develop the blocked drains, seized blowers and compressor strain that produce emergency call-outs in the middle of a heatwave.",
+      "Air-conditioning fails in a predictable order. Units that are cleaned on schedule rarely develop the blocked drains, seized blowers and compressor strain that turn a small fault into a heatwave-week breakdown.",
       "Our maintenance plan puts every unit on a fixed servicing cycle with a written checklist per visit. You get the same standard of work each time, a record of what was found, and a single point of contact when something does go wrong.",
       "Plans are priced by the number of units and visits per year. We will recommend the frequency based on how the space is used — a home and a restaurant do not need the same schedule.",
       "A maintenance plan is not the same product as a one-off service. A service fixes the condition of the unit today; a plan keeps it from reaching the condition where repairs start. The difference shows up in year three, when planned units are still on their original compressor and unplanned ones are being quoted for one.",
@@ -33,7 +33,7 @@ export const maintenance: ServiceContent = {
 
     ],
     ms: [
-      "Aircond rosak mengikut urutan yang boleh dijangka. Unit yang dicuci mengikut jadual jarang mengalami saliran tersumbat, blower tersekat dan tekanan kompressor yang menyebabkan panggilan kecemasan di tengah cuaca panas.",
+      "Aircond rosak mengikut urutan yang boleh dijangka. Unit yang dicuci mengikut jadual jarang mengalami saliran tersumbat, blower tersekat dan tekanan kompressor yang menukar kerosakan kecil menjadi kerosakan pada minggu gelombang panas.",
       "Pelan penyelenggaraan kami meletakkan setiap unit pada kitaran servis tetap dengan senarai semak bertulis setiap lawatan. Anda mendapat standard kerja yang sama setiap kali, rekod apa yang ditemui, dan satu titik hubungan apabila berlaku masalah.",
       "Pelan dinilai mengikut bilangan unit dan lawatan setahun. Kami akan mencadangkan kekerapan berdasarkan cara ruang digunakan — rumah dan restoran tidak memerlukan jadual yang sama.",
       "Pelan penyelenggaraan bukan produk yang sama dengan servis sekali. Servis membaiki keadaan unit hari ini; pelan menghalangnya daripada sampai ke keadaan yang memerlukan pembaikan. Bezanya kelihatan pada tahun ketiga, apabila unit berpelan masih menggunakan pemampat asal dan unit tanpa pelan sedang disebut harga untuk satu.",
@@ -45,7 +45,7 @@ export const maintenance: ServiceContent = {
 
     ],
     zh: [
-      "空调的故障是有顺序可循的。按时清洗的机器，很少出现排水堵塞、风轮卡死与压缩机过载 —— 这些正是热浪期间紧急报修的常见原因。",
+      "空调的故障是有顺序可循的。按时清洗的机器，很少出现排水堵塞、风轮卡死与压缩机过载 —— 而这几个问题，正是把一次小故障拖成热浪周里的大修的原因。",
       "我们的保养合约让每台机器按固定周期保养，每次上门都有书面检查表。您得到一致的服务标准、每次的发现记录，以及出问题时的单一联络窗口。",
       "合约按机器数量与每年上门次数计价。我们会根据空间的使用方式建议频率 —— 住家与餐厅需要的节奏并不相同。",
       "保养计划跟一次性保养不是同一个产品。保养是处理机器今天的状态；计划是让它永远不要走到需要维修的那一步。差别在第三年才看得出来：有计划的机器还在用原装压缩机，没计划的正在被报价换一台。",
@@ -127,6 +127,16 @@ export const maintenance: ServiceContent = {
         answer:
           "Yes, including offices, retail, clinics and restaurants. Commercial sites with grease or high occupancy usually need a different frequency, which we set after an assessment.",
       },
+      {
+        question: "Is there a minimum number of units for a maintenance plan?",
+        answer:
+          "No. A home with two units can book two visits a year, and a shop with fifteen can book four. The plan is priced by unit count and visits, so the only thing we change is the frequency — based on how the space is used, not on a sales tier.",
+      },
+      {
+        question: "What happens if a unit breaks between scheduled visits?",
+        answer:
+          "The plan covers the scheduled visits, not breakdowns. A fault is diagnosed and quoted separately at the normal rates, and any repair carries the same one-month workmanship warranty. We would rather be clear about that now than argue about it later.",
+      },
     ],
     ms: [
       {
@@ -144,6 +154,16 @@ export const maintenance: ServiceContent = {
         answer:
           "Ya, termasuk pejabat, kedai runcit, klinik dan restoran. Tapak komersial dengan gris atau penghunian tinggi biasanya memerlukan kekerapan berbeza, yang kami tetapkan selepas penilaian.",
       },
+      {
+        question: "Adakah bilangan unit minimum untuk pelan penyelenggaraan?",
+        answer:
+          "Tiada. Rumah dengan dua unit boleh menempah dua lawatan setahun, dan kedai dengan lima belas unit boleh menempah empat. Pelan dihargakan mengikut bilangan unit dan lawatan, jadi satu-satunya perkara yang kami ubah ialah kekerapan — berdasarkan cara ruang digunakan, bukan pakej jualan.",
+      },
+      {
+        question: "Apa berlaku jika unit rosak antara lawatan berjadual?",
+        answer:
+          "Pelan meliputi lawatan berjadual, bukan kerosakan. Kerosakan didiagnosis dan disebut harga secara berasingan pada kadar biasa, dan setiap pembaikan membawa waranti kerja tangan satu bulan yang sama. Kami lebih suka jelaskan sekarang daripada berbantah kemudian.",
+      },
     ],
     zh: [
       {
@@ -160,6 +180,16 @@ export const maintenance: ServiceContent = {
         question: "包含商业场所吗？",
         answer:
           "包含，包括办公室、零售店、诊所与餐厅。油污较重或人流密集的商业场所通常需要不同频率，我们会在评估后设定。",
+      },
+      {
+        question: "保养合约有最低台数吗？",
+        answer:
+          "没有。两台机器的住家可以订一年两次，十五台的店可以订四次。合约按台数和上门次数计价，我们只调频率 —— 看空间怎么用，不看销售档位。",
+      },
+      {
+        question: "预约好的两次之间机器坏了怎么办？",
+        answer:
+          "合约覆盖的是排定的保养，不含故障维修。故障按正常价格检测、另行报价，每次维修同样附一个月工艺保修。这一点现在讲清楚，比以后争好。",
       },
     ],
   },
@@ -283,6 +313,11 @@ export const residential: ServiceContent = {
           "Typically two to four wall-mounted units in a half-day, depending on access and condition. Larger homes are usually split across two visits so nothing is rushed.",
       },
       { question: "Do you charge extra for a second or third unit at the same address?", answer: "No call-out is charged twice for the same visit. Each unit is priced per unit, so three bedroom units in one visit cost three unit prices and one trip — which is why booking them together is cheaper than three separate appointments." },
+      {
+        question: "Can you do several units in one visit?",
+        answer:
+          "Yes, and it is cheaper per unit because the travel and setup are shared. Tell us the number of units and the rooms when you book: we schedule by how long the work actually takes, so a three-unit house gets a longer slot rather than three rushed ones.",
+      },
     ],
     ms: [
       {
@@ -301,6 +336,11 @@ export const residential: ServiceContent = {
           "Biasanya dua hingga empat unit dinding dalam separuh hari, bergantung pada akses dan keadaan. Rumah besar biasanya dibahagikan kepada dua lawatan supaya tiada kerja tergesa-gesa.",
       },
       { question: "Adakah anda mengenakan caj tambahan untuk unit kedua atau ketiga di alamat sama?", answer: "Tiada panggilan dikenakan dua kali untuk lawatan sama. Setiap unit dihargakan seunit, jadi tiga unit bilik tidur dalam satu lawatan berharga tiga harga unit dan satu perjalanan — sebab itu menempah bersama lebih murah daripada tiga janji berasingan." },
+      {
+        question: "Bolehkah beberapa unit dibuat dalam satu lawatan?",
+        answer:
+          "Boleh, dan ia lebih murah per unit kerana perjalanan dan persediaan dikongsi. Beritahu bilangan unit dan bilik semasa menempah: kami menjadualkan mengikut berapa lama kerja itu sebenarnya mengambil masa, jadi rumah tiga unit mendapat slot lebih panjang dan bukan tiga slot yang tergesa-gesa.",
+      },
     ],
     zh: [
       {
@@ -319,6 +359,11 @@ export const residential: ServiceContent = {
           "视位置与状况，半天通常可做二至四台壁挂机。大户型一般拆成两次上门，避免赶工。",
       },
       { question: "同一个地址第二台、第三台要另外加钱吗？", answer: "同一次上门不会重复收车马费。按台计价，所以一次上门做三台卧室机，就是三个单台价加一趟车 —— 这就是为什么一起约比分开约三次便宜。" },
+      {
+        question: "一次上门可以做好几台吗？",
+        answer:
+          "可以，而且每台更便宜，因为车程和准备工作是共用的。预约时告诉我们台数和房间：我们按实际工时排期，所以三台的住家拿到的是一个较长时段，而不是三个赶出来的时段。",
+      },
     ],
   },
 };

@@ -54,7 +54,7 @@ const heading = {
 export function HomeFaq({ locale }: { locale: Locale }) {
   const t = dictionaries[locale];
   const h = heading[locale];
-  const items = faqs[locale].slice(0, 6);
+  const items = faqs[locale].slice(0, 8);
   const all = faqs[locale];
 
   return (

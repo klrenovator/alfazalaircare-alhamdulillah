@@ -130,27 +130,59 @@ export const kualaLumpurCity: AreaContent = {
       "Service lift must be booked through the management office; we supply the technician name and IC on request.",
       "Loading bay access is usually time-limited — confirm the slot when booking.",
       "Most buildings require a work permit and a refundable deposit from the contractor.",
-      "After-hours and weekend work is possible in many towers at a premium set by the building, not by us.",
+      "Work windows — early-morning starts included — are set by the management office, and any premium is theirs, not ours.",
       "Parking: use visitor bays, not resident bays; we include the nearest paid car park in the quote.",
     ],
     ms: [
       "Lif servis mesti ditempah melalui pejabat pengurusan; kami membekalkan nama juruteknik dan kad pengenalan atas permintaan.",
       "Akses ruang muat biasanya terhad mengikut masa — sahkan slot semasa menempah.",
       "Kebanyakan bangunan memerlukan permit kerja dan deposit boleh pulang daripada kontraktor.",
-      "Kerja selepas waktu dan hujung minggu boleh dilakukan di banyak menara dengan caj yang ditetapkan bangunan, bukan oleh kami.",
+      "Tetingkap kerja — termasuk permulaan awal pagi — ditetapkan oleh pejabat pengurusan, dan sebarang caj tambahan ialah milik mereka, bukan kami.",
       "Parking: guna tempat letak pelawat, bukan penduduk; kami masukkan parkir berbayar terdekat dalam sebut harga.",
     ],
     zh: [
       "服务电梯须经管理处预约；我们可按要求提供技师姓名与身份证数据。",
       "卸货区使用通常有时段限制 —— 预约时请一并确认。",
       "多数大楼要求承包商办理施工许可并缴付可退押金。",
-      "许多大楼允许加班与周末施工，费用由大楼规定，不由我们加价。",
+      "施工时段 —— 包括清晨开工 —— 由管理处规定，任何附加费也是他们的，不由我们加价。",
       "停车：使用访客位而非住户位；最近收费停车场的费用已含在报价内。",
     ],
   },
   nearby: ["bukit-bintang", "mont-kiara", "bangsar", "kampung-baru", "setapak", "cheras"],
   postcodes: ["50000", "50100", "50200", "50300", "50400", "50450", "50500"],
   confirmed: true,
+  faqs: {
+    en: [
+      {
+        question: "Who books the service lift and handles the management office paperwork?",
+        answer: "You book the lift; we supply what the office asks for — technician names, ID copies, insurance and a method statement, usually 24 to 72 hours ahead. On the day we sign in at the guardhouse and work inside the hours the building allows, which often means a 9am start rather than 8am.",
+      },
+      {
+        question: "Why do CBD units start to smell long before they stop cooling?",
+        answer: "Because these buildings run almost continuously in a sealed envelope. Offices cool by day and residences overnight with very little outside air, so coils load with biological growth faster than an annual service calendar assumes. The smell is the coil, not the filter, so it needs a chemical wash rather than a surface clean — we tell you which after looking at it.",
+      },
+    ],
+    ms: [
+      {
+        question: "Siapa yang menempah lif servis dan menguruskan urusan pejabat pengurusan?",
+        answer: "Anda menempah lif; kami menyediakan apa yang diminta pejabat — nama juruteknik, salinan kad pengenalan, insurans dan penyata kaedah, biasanya 24 hingga 72 jam lebih awal. Pada hari tersebut kami mendaftar di pondok pengawal dan bekerja dalam waktu yang dibenarkan bangunan, yang sering bermaksud mula jam 9 pagi dan bukan 8 pagi.",
+      },
+      {
+        question: "Mengapa unit di pusat bandar mula berbau jauh sebelum ia berhenti menyejukkan?",
+        answer: "Kerana bangunan di sini beroperasi hampir tanpa henti dalam sampul tertutup. Pejabat menyejuk pada siang dan kediaman pada malam dengan sangat sedikit udara luar, jadi gegelung mengumpul pertumbuhan biologi lebih cepat daripada andaian jadual servis tahunan. Bau itu datang dari gegelung, bukan penapis, jadi ia memerlukan cuci kimia dan bukan cucian permukaan — kami beritahu yang mana selepas memeriksanya.",
+      },
+    ],
+    zh: [
+      {
+        question: "服务电梯和管理处的行政手续由谁安排？",
+        answer: "电梯由您预约；管理处要的文件由我们提供 —— 技师姓名、身份证副本、保险与施工方案，通常提前 24 至 72 小时提交。当天我们在守卫处登记，并在大楼允许的时段内施工，所以经常是 9 点开工，而不是 8 点。",
+      },
+      {
+        question: "为什么市中心的机器离不冷还很久，就先出现异味？",
+        answer: "因为这里的建筑几乎不间断运转，又处在密闭环境里。白天办公、整夜住宅，外部新风很少，盘管的生物膜累积速度比一年一次的保养计划所假设的更快。异味来自盘管而不是滤网，所以需要化学清洗而不是表面擦拭 —— 我们看过之后会告诉您是哪一种。",
+      },
+    ],
+  },
 };
 
 export const bukitBintang: AreaContent = {
@@ -173,17 +205,17 @@ export const bukitBintang: AreaContent = {
     en: [
       "Bukit Bintang runs on air-cond. A restaurant with a failed ceiling cassette cannot open, a retail floor with a blocked drain starts staining the display, and a hotel room that smells of damp gets a refund request before it gets a repair order.",
       "The units here are also the hardest-worked in the city. Kitchen exhaust heat, mall doors opening onto the street every few seconds, and foot traffic that keeps loads high from 10am to 10pm mean compressors and coils live a shorter life than a residential unit installed the same year.",
-      "Practically, that means scheduling. We work inside the two windows these businesses actually have — before 10am or after closing — and we keep a stock of the parts that fail most in F&B environments: fan motors, capacitors and drain pumps. A repair that needs a part ordered from overseas is a repair that costs the outlet a weekend of trading.",
+      "Practically, that means scheduling. These businesses only have two usable windows — before 10am, or in the evening after the lunch and dinner rush — so we book those windows rather than the middle of service. We also keep a stock of the parts that fail most in F&B: fan motors, capacitors and drain pumps. A repair that needs a part ordered from overseas costs the outlet far more than the repair itself.",
     ],
     ms: [
       "Bukit Bintang bergantung pada aircond. Restoran dengan cassette siling rosak tidak boleh dibuka, tingkat runcit dengan saliran tersumbat mula mengotorkan paparan, dan bilik hotel yang berbau lembap menerima permintaan bayaran balik sebelum menerima pesanan pembaikan.",
       "Unit di sini juga yang paling bekerja keras di bandar ini. Haba ekzos dapur, pintu pusat beli-belah yang terbuka ke jalan setiap beberapa saat, dan lalu lintas kaki yang mengekalkan beban tinggi dari 10 pagi hingga 10 malam bermakna kompressor dan gegelung hidup lebih pendek daripada unit kediaman yang dipasang tahun sama.",
-      "Secara praktikal, itu bermakna penjadualan. Kami bekerja dalam dua tetingkap yang benar-benar ada untuk perniagaan ini — sebelum 10 pagi atau selepas tutup — dan kami menyimpan stok alat ganti yang paling kerap rosak dalam persekitaran F&B: motor kipas, kapasitor dan pam saliran. Pembaikan yang memerlukan alat ganti ditempah dari luar negara ialah pembaikan yang merugikan kedai satu hujung minggu perniagaan.",
+      "Secara praktikal, itu bermakna penjadualan. Perniagaan ini hanya mempunyai dua tetingkap yang boleh digunakan — sebelum 10 pagi, atau pada waktu petang selepas puncak makan tengah hari dan malam — jadi kami menempah tetingkap itu dan bukan pertengahan waktu servis. Kami juga menyimpan stok alat ganti yang paling kerap rosak dalam F&B: motor kipas, kapasitor dan pam saliran. Pembaikan yang memerlukan alat ganti ditempah dari luar negara merugikan kedai jauh lebih banyak daripada kos pembaikan itu sendiri.",
     ],
     zh: [
       "武吉免登是靠空调运转的。餐厅天花卡式机一坏就开不了门，零售楼层排水一堵就开始弄脏陈列，酒店房间一有潮湿气味，客人会先要求退款才轮到维修单。",
       "这里的机组也是全城最操劳的。厨房排烟的热气、商场大门每隔几秒就开向街道、从早上十点到晚上十点不间断的人流，让压缩机与盘管的寿命比同年安装的住宅机组短得多。",
-      "实务上，这就是档期问题。我们只在这类生意真正拥有的两个时段施工 —— 早上十点前，或打烊后 —— 并且常备餐饮环境最常坏的零件：风扇马达、电容与排水泵。需要海外订货的维修，等于让店家损失一个周末的营业额。",
+      "实务上，这就是档期问题。这类生意只有两个真正能用的时段 —— 早上十点前，或午市与晚市高峰之后的傍晚 —— 所以我们排这两个时段，不排营业高峰中段。我们也常备餐饮环境最常坏的零件：风扇马达、电容与排水泵。需要海外订货的维修，让店家损失的远不止维修费本身。",
     ],
   },
   buildings: {
@@ -288,4 +320,36 @@ export const bukitBintang: AreaContent = {
   nearby: ["kuala-lumpur-city", "bangsar", "ampang", "kampung-baru", "cheras"],
   postcodes: ["55100", "50200"],
   confirmed: true,
+  faqs: {
+    en: [
+      {
+        question: "Can you service a restaurant without closing it for the day?",
+        answer: "Yes, by splitting the work. We wash one unit at a time and leave the rest running, and the wet work stays in the back of house. If the grease load needs an overhaul rather than a wash, the blower comes out — that unit does have to be off and we say so before starting.",
+      },
+      {
+        question: "The mall only allows work after closing. Is that charged at an emergency rate?",
+        answer: "No. It is scheduled work, agreed in writing before the booking: a fixed after-hours charge on top of the per-unit price, confirmed with the management office hours. It is not an emergency call-out, and it is never priced at one.",
+      },
+    ],
+    ms: [
+      {
+        question: "Bolehkah anda servis restoran tanpa menutupnya sepanjang hari?",
+        answer: "Boleh, dengan memecahkan kerja. Kami cuci satu unit pada satu masa dan biarkan yang lain beroperasi, dan kerja basah kekal di bahagian belakang premis. Jika beban minyak memerlukan overhaul dan bukan cucian, blower perlu ditanggalkan — unit itu memang perlu dimatikan dan kami beritahu lebih awal.",
+      },
+      {
+        question: "Pusat beli-belah hanya membenarkan kerja selepas tutup. Adakah ia dicaj pada kadar kecemasan?",
+        answer: "Tidak. Ia kerja berjadual yang dipersetujui secara bertulis sebelum tempahan: caj luar waktu tetap di atas harga seunit, disahkan dengan waktu pejabat pengurusan. Ia bukan panggilan kecemasan dan tidak pernah dihargakan seperti itu.",
+      },
+    ],
+    zh: [
+      {
+        question: "餐厅不休息一整天，也能做保养吗？",
+        answer: "可以，方法是拆开做。我们一次只洗一台，其余继续运转，湿作业留在后厨区域。如果油污已经需要大修而不只是清洗，风轮必须拆下 —— 那台机器确实要停机，我们会在开工前说明。",
+      },
+      {
+        question: "商场只允许打烊后施工，会按紧急出车收费吗？",
+        answer: "不会。这是提前书面确认的预约工程：在单台价格之上加一笔固定的非营业时段费用，并与管理处确认时段。它不是紧急出车，也从不按紧急出车计价。",
+      },
+    ],
+  },
 };

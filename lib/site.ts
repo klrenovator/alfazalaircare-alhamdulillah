@@ -65,21 +65,15 @@ export const siteConfig = {
       opens: "09:00",
       closes: "19:00",
     },
-    {
-      days: ["Sunday"],
-      label: "Sunday",
-      opens: "10:00",
-      closes: "17:00",
-    },
   ],
-  hoursNote: "WhatsApp messages outside these hours are answered first thing next morning.",
+  hoursNote: "Messages outside these hours are answered the next working morning.",
   responseNote: "Typical WhatsApp reply: within 15 minutes during working hours.",
 
   // ── Trust / commerce ─────────────────────────────────────────────────────
   currency: "MYR",
   priceRange: "$$",
   warranties: {
-    workmanship: "12-month workmanship warranty",
+    workmanship: "one-month workmanship warranty",
   },
   socials: {
     facebook: "", // e.g. "https://facebook.com/alfazalaircare"
@@ -116,7 +110,7 @@ export const navLinks = [
 export const coverageGroups = [
   {
     name: "Kuala Lumpur",
-    blurb: "Same-day visits across the city, subject to slot availability.",
+    blurb: "Booked visits across the city, with the date confirmed before we set out.",
     areas: [
       "Bangsar",
       "Cheras",

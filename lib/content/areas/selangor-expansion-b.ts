@@ -459,9 +459,9 @@ export const bukitAntarabangsa: AreaContent = {
           "Because it is hardly ever used. A coil only dries out when the unit runs; a weekend unit stays damp for weeks, and mould establishes itself in that time. The fix is a proper wash followed by a routine: twenty minutes on fan after each session, and one full wash a year even if the unit is barely used.",
       },
       {
-        question: "Can you do a same-day visit on this hill?",
+        question: "How much notice do you need on this hill?",
         answer:
-          "Not usually. Work permits, lift protection and the access road all need arranging with a management office that is careful about slope safety, so a realistic lead time here is a day or two. We would rather promise two days and arrive with the paperwork than turn up and be sent back down.",
+          "A day or two, realistically. Work permits, lift protection and the access road all need arranging with a management office that is careful about slope safety, We would rather promise two days and arrive with the paperwork than turn up and be sent back down.",
       },
     ],
     ms: [
@@ -471,9 +471,9 @@ export const bukitAntarabangsa: AreaContent = {
           "Kerana ia hampir tidak digunakan. Gegelung hanya kering apabila unit beroperasi; unit hujung minggu kekal lembap berminggu-minggu, dan kulat tumbuh dalam tempoh itu. Penyelesaiannya cucian betul diikuti rutin: dua puluh minit mod kipas selepas setiap sesi, dan satu cucian penuh setahun walaupun unit jarang digunakan.",
       },
       {
-        question: "Bolehkah lawatan hari sama di bukit ini?",
+        question: "Berapa lama notis yang anda perlukan di bukit ini?",
         answer:
-          "Biasanya tidak. Permit kerja, perlindungan lif dan jalan masuk semuanya perlu diatur dengan pejabat pengurusan yang berhati-hati tentang keselamatan cerun, jadi masa mendahului yang realistik di sini ialah sehari dua. Kami lebih suka menjanjikan dua hari dan tiba dengan dokumen daripada hadir dan dihantar turun.",
+          "Sebenar-realistiknya sehari dua. Permit kerja, perlindungan lif dan jalan masuk semuanya perlu diatur dengan pejabat pengurusan yang berhati-hati tentang keselamatan cerun, Kami lebih suka menjanjikan dua hari dan tiba dengan dokumen daripada hadir dan dihantar turun.",
       },
     ],
     zh: [
@@ -483,7 +483,7 @@ export const bukitAntarabangsa: AreaContent = {
           "就是因为几乎没用。盘管只有在运转时才会干；周末才用的机湿着好几个星期，霉就在那段时间定居。解法是先彻底洗一次，再养成习惯：每次用完开送风二十分钟，就算很少用也每年洗一次。",
       },
       {
-        question: "这座山上能当天上门吗？",
+        question: "这座山上要提前多久预约？",
         answer:
           "通常不行。工作许可、升降机保护和通道都要跟一个对边坡安全很谨慎的管理处安排，这里现实的前置时间是一两天。我们宁可承诺两天、带着文件到，也不想到场被请下山。",
       },

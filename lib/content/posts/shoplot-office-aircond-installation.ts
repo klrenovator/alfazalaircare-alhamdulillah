@@ -63,7 +63,7 @@ const post: BlogPost = {
       {
         heading: "Trading hours and downtime",
         paragraphs: [
-          "Most commercial installs happen after closing or on a Sunday, and that carries a premium of 20 to 30 per cent in labour. It is still usually cheaper than losing a day's takings.",
+          "Most commercial installs happen before opening or after closing, and scheduling outside normal hours carries an extra labour charge. It is still usually cheaper than losing a day's takings.",
           "A large install can be staged: indoor units and pipework one night, condensers and commissioning the next. Ask for a written sequence with what will and will not be working at the end of each night.",
           "If the shop must stay open, expect containment — floor protection, dust sheets, and work zones. Say so up front; a crew that arrives without sheeting will make a mess of your stock.",
         ],
@@ -113,7 +113,7 @@ const post: BlogPost = {
       {
         heading: "Waktu perniagaan dan masa henti",
         paragraphs: [
-          "Kebanyakan pemasangan komersial berlaku selepas tutup atau pada hari Ahad, dan itu membawa tambahan 20 hingga 30 peratus pada buruh. Ia masih selalunya lebih murah daripada kehilangan sehari jualan.",
+          "Kebanyakan pemasangan komersial berlaku sebelum buka atau selepas tutup, dan penjadualan di luar waktu biasa membawa caj buruh tambahan. Ia masih selalunya lebih murah daripada kehilangan sehari pendapatan.",
           "Pemasangan besar boleh dilakukan berperingkat: unit dalaman dan paip satu malam, kondensor dan pentauliahan malam berikutnya. Minta urutan bertulis dengan apa yang akan dan tidak akan berfungsi pada akhir setiap malam.",
           "Jika kedai mesti kekal buka, jangkakan perlindungan — pelapik lantai, kain habuk, dan zon kerja. Nyatakan awal-awal; krew yang tiba tanpa penutup akan mengotorkan stok anda.",
         ],
@@ -163,7 +163,7 @@ const post: BlogPost = {
       {
         heading: "营业时间与停工",
         paragraphs: [
-          "多数商业安装排在打烊后或周日，人工要加 20 到 30%。通常还是比损失一天营业额便宜。",
+          "多数商业安装排在开门前或打烊后，超出正常时段要另计人工。通常还是比损失一天营业额便宜。",
           "大工程可以分段：第一晚装室内机和管路，第二晚装冷凝器并调试。要求一份书面顺序表，写清每晚收工时什么能用、什么不能用。",
           "店必须照常营业的，就要有防护 —— 地面保护、防尘布、施工分区。提前讲明；不带保护材料就进场的队伍，会把你的货弄脏。",
         ],
