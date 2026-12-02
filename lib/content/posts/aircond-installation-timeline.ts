@@ -81,6 +81,36 @@ const post: BlogPost = {
           "Ask for those extras to be quoted before the visit, not discovered at 4 pm when the room is already drilled.",
         ],
       },
+      {
+        heading: "A normal day, hour by hour",
+        paragraphs: [
+          "This is the sequence a wall unit installation follows, and the order is not decorative: each stage protects the one after it. If a crew skips to the end, the unit will still cool — for a while.",
+        ],
+        table: {
+          head: ["Stage", "What happens", "Why it cannot be rushed"],
+          rows: [
+            ["Survey and mark", "Position agreed, bracket height set, pipe route walked", "A hole in the wrong place is a wall repair"],
+            ["Bracket and cores", "Bracket fixed, hole cored with the fall", "The drain needs a slope from the first hole"],
+            ["Pipe and cable", "Line set run, insulated, clipped, cable sized", "Insulation and support are what nobody photographs"],
+            ["Vacuum", "Line set evacuated before release", "Moisture left inside becomes acid and ice"],
+            ["Charge and test", "Gas checked by pressure, unit run, drain watched", "This is where a leak is found, not later"],
+            ["Handover", "Temperature read at the vent, remote explained", "The only stage the customer usually sees"],
+          ],
+        },
+      },
+      {
+        heading: "What actually delays a job",
+        paragraphs: [
+          "Installations run late for the same handful of reasons, and most of them can be removed before the crew arrives. Each one below adds time that has nothing to do with the machine.",
+        ],
+        bullets: [
+          "Furniture still in front of the wall where the indoor unit goes.",
+          "The management office approval not yet issued, so the crew waits at the guardhouse.",
+          "No lift booking, so pipe and ladders go up the stairs.",
+          "An old unit still running on the same point, which must be dismantled first.",
+          "A pipe route that crosses a beam nobody mentioned on the phone.",
+        ],
+      },
     ],
     ms: [
       {
@@ -130,6 +160,36 @@ const post: BlogPost = {
         paragraphs: [
           "Pemasangan standard kami RM250 untuk unit dinding, termasuk tujuh kaki paip, pendawaian dan saliran, vakum, serta ujian pentauliahan. Melebihi tujuh kaki, atau dengan braket, titik elektrik tambahan atau kedudukan unit luar di tingkat dua, itu item berasingan.",
           "Minta item tambahan itu disebut harga sebelum lawatan, bukan ditemui pada pukul 4 petang ketika bilik sudah digerudi.",
+        ],
+      },
+      {
+        heading: "Hari biasa, jam demi jam",
+        paragraphs: [
+          "Ini urutan pemasangan unit dinding, dan urutannya bukan hiasan: setiap peringkat melindungi peringkat selepasnya. Jika krew melompat ke hujung, unit tetap menyejuk — untuk seketika.",
+        ],
+        table: {
+          head: ["Peringkat", "Apa yang berlaku", "Kenapa tidak boleh dicepatkan"],
+          rows: [
+            ["Tinjauan dan tanda", "Kedudukan dipersetujui, ketinggian braket ditetapkan, laluan paip ditelusuri", "Lubang di tempat salah bermakna membaiki dinding"],
+            ["Braket dan teras", "Braket dipasang, lubang diteras dengan cerun", "Saliran perlukan cerun dari lubang pertama"],
+            ["Paip dan kabel", "Set paip ditarik, ditebat, diklip, kabel bersaiz", "Penebat dan sokongan ialah yang tiada siapa ambil gambar"],
+            ["Vakum", "Set paip divakum sebelum dilepaskan", "Kelembapan yang tertinggal menjadi asid dan ais"],
+            ["Cas dan ujian", "Gas diperiksa melalui tekanan, unit dijalankan, saliran diperhati", "Di sinilah kebocoran ditemui, bukan kemudian"],
+            ["Serah terima", "Suhu dibaca di lubang angin, remote dijelaskan", "Satu-satunya peringkat yang pelanggan biasanya nampak"],
+          ],
+        },
+      },
+      {
+        heading: "Apa yang sebenarnya melambatkan kerja",
+        paragraphs: [
+          "Pemasangan lewat kerana beberapa sebab yang sama, dan kebanyakannya boleh dihapuskan sebelum krew tiba. Setiap satu di bawah menambah masa yang tiada kaitan dengan mesin.",
+        ],
+        bullets: [
+          "Perabot masih di hadapan dinding tempat unit dalaman akan dipasang.",
+          "Kelulusan pejabat pengurusan belum dikeluarkan, jadi krew menunggu di pondok pengawal.",
+          "Tiada tempahan lif, jadi paip dan tangga naik melalui tangga.",
+          "Unit lama masih berjalan pada titik sama, yang mesti ditanggalkan dahulu.",
+          "Laluan paip melintasi rasuk yang tiada siapa sebut di telefon.",
         ],
       },
     ],
@@ -183,12 +243,86 @@ const post: BlogPost = {
           "请在上门前把这些加项问清楚价，不要等到下午四点、墙已经打了才发现。",
         ],
       },
+      {
+        heading: "正常的一天，一小时一小时看",
+        paragraphs: [
+          "这是挂壁机安装的顺序，而顺序不是装饰：每一道都在保护后一道。如果班组直接跳到结尾，机器照样会冷 —— 冷一阵。",
+        ],
+        table: {
+          head: ["阶段", "发生什么", "为什么不能赶"],
+          rows: [
+            ["勘察与定位", "定位置、定支架高度、走一遍管路", "孔打错地方，就是补墙"],
+            ["支架与开孔", "装支架、带坡度开孔", "排水从第一个孔就得有坡"],
+            ["管路与电线", "走管、包保温、固定、配线径", "保温和固定，是没人拍照的部分"],
+            ["抽真空", "开阀之前先抽真空", "留在里面的水汽，会变成酸和冰"],
+            ["充注与试机", "按压力核冷媒、开机、盯排水", "漏是在这里查出来的，不是以后"],
+            ["交机", "读出风温度、讲遥控", "这通常是客人唯一看得见的一道"],
+          ],
+        },
+      },
+      {
+        heading: "真正拖慢工程的是什么",
+        paragraphs: [
+          "装得慢，原因总是那几样，而且大多能在班组到场之前去掉。下面每一条，加的都不是机器的时间。",
+        ],
+        bullets: [
+          "室内机要装的那面墙前面，家具还没挪开。",
+          "管理处批文还没下来，班组在保安亭等。",
+          "没订电梯，管子和梯子只能走楼梯。",
+          "同一个点位上还有旧机在跑，得先拆。",
+          "管路要穿梁，而电话里没人提过有梁。",
+        ],
+      },
     ],
   },
   related: {
     services: ["installation", "servicing"],
     problems: ["waterLeaking", "notCooling"],
   },
-};
+  faqs: {
+    en: [
+      {
+        question: "Can a full installation really finish in one day?",
+        answer: "For a single wall unit on an existing point, yes, and most of a day is normal. Where it changes is when cable has to be run, the route crosses a beam, or the outdoor position needs ledge work — those are the three things to raise when you book, not when the crew arrives.",
+      },
+      {
+        question: "Does the crew need to come twice?",
+        answer: "Sometimes: a survey visit first, then installation. On a straightforward replacement in the same position, one visit is usual. If the site needs a bracket fabricated or a new circuit, a second visit is the honest answer.",
+      },
+      {
+        question: "Why does the vacuum stage take so long if it looks like nothing is happening?",
+        answer: "Because nothing visible is happening, and that is the point. Moisture and air left in the line set react with the refrigerant and form acids and ice at the expansion device. A crew that skips it saves twenty minutes and costs the compressor years.",
+      },
+    ],
+    ms: [
+      {
+        question: "Bolehkah pemasangan penuh benar-benar siap dalam sehari?",
+        answer: "Untuk satu unit dinding pada titik sedia ada, ya, dan sebahagian besar hari itu normal. Ia berubah apabila kabel perlu ditarik, laluan melintasi rasuk, atau kedudukan luar memerlukan kerja birai — itulah tiga perkara untuk dibangkitkan semasa menempah, bukan semasa krew tiba.",
+      },
+      {
+        question: "Adakah krew perlu datang dua kali?",
+        answer: "Kadangkala: lawatan tinjauan dahulu, kemudian pemasangan. Pada penggantian mudah di kedudukan sama, satu lawatan biasa. Jika tapak memerlukan braket dibuat khas atau litar baharu, lawatan kedua ialah jawapan jujur.",
+      },
+      {
+        question: "Kenapa peringkat vakum mengambil masa lama sedangkan tiada apa kelihatan berlaku?",
+        answer: "Kerana tiada apa yang kelihatan berlaku, dan itulah maksudnya. Kelembapan dan udara yang tertinggal dalam set paip bertindak balas dengan refrigeran dan membentuk asid serta ais di alat pengembangan. Krew yang melangkaunya menjimatkan dua puluh minit dan merugikan kompressor bertahun-tahun.",
+      },
+    ],
+    zh: [
+      {
+        question: "整套安装真的一天能做完吗？",
+        answer: "单台挂壁机、用现有点位，能，而且花掉大半天是正常的。会变的三种情况：要拉线、管路要穿梁、室外位置要做机位作业 —— 这三件事在预约时提出来，不要等班组到了才说。",
+      },
+      {
+        question: "需要来两次吗？",
+        answer: "有时要：先来看场地，再安装。同位置、同点位的简单换机，通常一次。要是需要另外做支架或新回路，来两次才是诚实的答案。",
+      },
+      {
+        question: "抽真空那一段看着什么都没发生，为什么要那么久？",
+        answer: "正因为什么都没发生 —— 那就是重点。留在管里的水汽和空气会跟冷媒反应，在膨胀装置那里生成酸和冰。跳过它，省二十分钟，赔上压缩机好几年。",
+      },
+    ],
+  },
+  };
 
 export default post;

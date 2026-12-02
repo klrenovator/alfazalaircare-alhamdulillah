@@ -77,6 +77,36 @@ const post: BlogPost = {
           "Ours includes the interconnection wiring between the indoor and outdoor unit within the standard seven-foot run. A new circuit from the board is electrical work and is quoted separately — which is honest, and much better than discovering it at 5 pm.",
         ],
       },
+      {
+        heading: "What the installer must confirm, and what he must not guess",
+        paragraphs: [
+          "The manual for your model states the cable size, the breaker rating and the earth requirement. Every item below is a check, not an opinion, and each one has a way of being verified before the unit is switched on.",
+        ],
+        table: {
+          head: ["Item", "What confirming it looks like", "What guessing looks like"],
+          rows: [
+            ["Dedicated circuit", "A breaker that serves the air-cond and nothing else", "Tapping into the socket ring"],
+            ["Breaker rating", "Matches the manual, not the old unit", "Whatever was in the box already"],
+            ["Cable size", "Sized to the run length and the current", "Reusing whatever cable is in the wall"],
+            ["Isolator", "Within reach of the outdoor unit", "Only a breaker in another room"],
+            ["Earth continuity", "Tested with a meter, and recorded", "It is earthed because the plug has three pins"],
+            ["RCD protection", "Present on the circuit where the house has one", "Assumed, never tested"],
+          ],
+        },
+      },
+      {
+        heading: "Photograph these for the electrician",
+        paragraphs: [
+          "If the wiring needs work before installation — and in older terrace houses it often does — a set of photographs saves a site visit and prevents a surprise on the day.",
+        ],
+        bullets: [
+          "The consumer unit with the cover open, showing the breaker labels.",
+          "The existing air-cond point, including the cable entry and any trunking.",
+          "The route from the board to the outdoor unit position.",
+          "Any extension lead, multi-plug or adaptor currently feeding an air-cond.",
+          "The unit nameplate once it is delivered, so the figures can be checked against the circuit.",
+        ],
+      },
     ],
     ms: [
       {
@@ -126,6 +156,36 @@ const post: BlogPost = {
         paragraphs: [
           "Pemasang aircond menyambung unit ke titik; juruelektrik menyediakan litar, pemutus dan bumi. Tanya sebelum menempah: ada litar khusus ke tidak, berapa saiz pemutus, kabel tembaga ke tidak, dan ada bumi ke tidak.",
           "Kerja kami termasuk pendawaian penyambung antara unit dalaman dan luaran dalam larian tujuh kaki standard. Litar baharu dari papan agihan ialah kerja elektrik dan disebut harga berasingan — itu jujur, dan jauh lebih baik daripada menemuinya pada pukul 5 petang.",
+        ],
+      },
+      {
+        heading: "Apa yang pemasang mesti sahkan, dan apa yang tidak boleh diteka",
+        paragraphs: [
+          "Manual model anda menyatakan saiz kabel, kadaran pemutus dan keperluan pembumian. Setiap item di bawah ialah semakan, bukan pendapat, dan setiap satu ada cara disahkan sebelum unit dihidupkan.",
+        ],
+        table: {
+          head: ["Item", "Mengesahkannya kelihatan seperti", "Meneka kelihatan seperti"],
+          rows: [
+            ["Litar berasingan", "Pemutus yang menyajikan aircond dan tiada yang lain", "Menyambung ke litar soket sedia ada"],
+            ["Kadaran pemutus", "Sepadan dengan manual, bukan unit lama", "Apa sahaja yang sudah ada dalam kotak"],
+            ["Saiz kabel", "Mengikut panjang laluan dan arus", "Menggunakan semula kabel yang ada dalam dinding"],
+            ["Pengasing", "Dalam jangkauan unit luaran", "Hanya pemutus di bilik lain"],
+            ["Kesinambungan bumi", "Diuji dengan meter, dan direkodkan", "Ia dibumikan kerana plag ada tiga pin"],
+            ["Perlindungan RCD", "Ada pada litar jika rumah memilikinya", "Diandaikan, tidak pernah diuji"],
+          ],
+        },
+      },
+      {
+        heading: "Gambar ini untuk juruelektrik",
+        paragraphs: [
+          "Jika pendawaian perlu kerja sebelum pemasangan — dan di rumah teres lama ia selalu begitu — satu set gambar menjimatkan lawatan tapak dan mengelakkan kejutan pada hari itu.",
+        ],
+        bullets: [
+          "Unit pengguna dengan penutup terbuka, menunjukkan label pemutus.",
+          "Titik aircond sedia ada, termasuk kemasukan kabel dan mana-mana trunking.",
+          "Laluan dari papan ke kedudukan unit luaran.",
+          "Mana-mana sambungan, multi-plug atau penyesuai yang sedang memberi kuasa kepada aircond.",
+          "Pelekat unit setelah ia dihantar, supaya angkanya boleh disemak terhadap litar.",
         ],
       },
     ],
@@ -179,12 +239,86 @@ const post: BlogPost = {
           "我们的安装包含标准七英尺范围内室内外机的连接线。从配电箱拉的新回路属于电气工程，另行报价 —— 这才是诚实的做法，比下午五点才发现好得多。",
         ],
       },
+      {
+        heading: "安装方必须核实什么，什么不许猜",
+        paragraphs: [
+          "您机型的说明书写着线径、断路器规格和接地要求。下面每一项都是「核实」，不是「意见」，而且每一件在通电之前都有办法验。",
+        ],
+        table: {
+          head: ["项目", "核实的样子", "靠猜的样子"],
+          rows: [
+            ["独立回路", "那个断路器只供冷气，不供别的", "从插座回路上接一条过来"],
+            ["断路器规格", "照说明书，不是照旧机", "盒子里原来是什么就用什么"],
+            ["线径", "按线路长度和电流选", "把墙里原有的线拿来用"],
+            ["隔离开关", "在室外机够得到的地方", "只有另一个房间里的电闸"],
+            ["接地连续性", "用表测过，并且记录", "插头有三个脚，所以肯定接地"],
+            ["漏电保护", "家里有的话，该回路要有", "假设有，从没测过"],
+          ],
+        },
+      },
+      {
+        heading: "这几张照片给电工看",
+        paragraphs: [
+          "如果装之前线路要先做 —— 老排屋里经常如此 —— 一组照片能省掉一次上门看场地，也能避免当天出意外。",
+        ],
+        bullets: [
+          "打开盖的配电箱，拍清断路器的标签。",
+          "现有的冷气点位，包括进线口和明管。",
+          "从配电箱到室外机位置的路线。",
+          "目前正在喂冷气的任何延长线、排插或转换头。",
+          "机器到了之后拍铭牌，好把数字对着回路核一遍。",
+        ],
+      },
     ],
   },
   related: {
     services: ["installation", "repair"],
     problems: ["tripping", "notTurningOn"],
   },
-};
+  faqs: {
+    en: [
+      {
+        question: "Can a 1.0HP unit run on a normal 13A socket?",
+        answer: "On paper some small units can, and in practice a socket circuit shared with a kettle is how breakers start tripping. The manual states the requirement for your model; a dedicated circuit with an isolator is the arrangement that does not depend on what else is switched on in the house.",
+      },
+      {
+        question: "Do I need an electrician as well as an installer?",
+        answer: "If the point already exists and the breaker matches, no. If cable has to be run, a new breaker fitted or the earth checked, yes — and it is cheaper to have that done deliberately than to have an installer improvise it.",
+      },
+      {
+        question: "The old unit worked on this wiring for years. Why is it a problem now?",
+        answer: "Because a new unit may draw more, and because wiring ages: insulation hardens, terminals loosen and heat. A circuit that carried a smaller load for a decade can still fail its first month with a larger one, which is why the check happens before, not after.",
+      },
+    ],
+    ms: [
+      {
+        question: "Bolehkah unit 1.0HP berjalan pada soket 13A biasa?",
+        answer: "Di atas kertas sesetengah unit kecil boleh, dan dalam praktiknya litar soket yang dikongsi dengan cerek ialah cara pemutus mula melantik. Manual menyatakan keperluan untuk model anda; litar berasingan dengan pengasing ialah susunan yang tidak bergantung pada apa lagi yang dihidupkan di rumah.",
+      },
+      {
+        question: "Perlukah saya juruelektrik selain pemasang?",
+        answer: "Jika titik sudah ada dan pemutus sepadan, tidak. Jika kabel perlu ditarik, pemutus baharu dipasang atau bumi diperiksa, ya — dan lebih murah dibuat dengan sengaja daripada dibiarkan pemasang mereka-reka.",
+      },
+      {
+        question: "Unit lama berfungsi pada pendawaian ini bertahun-tahun. Kenapa ia masalah sekarang?",
+        answer: "Kerana unit baharu mungkin menarik lebih banyak arus, dan kerana pendawaian menua: penebat mengeras, terminal longgar dan panas. Litar yang membawa beban lebih kecil selama sedekad masih boleh gagal pada bulan pertama dengan beban lebih besar, sebab itulah pemeriksaan dibuat sebelum, bukan selepas.",
+      },
+    ],
+    zh: [
+      {
+        question: "1.0 匹的机器能用普通 13A 插座吗？",
+        answer: "纸面上有些小机器可以；现实里，一条和电热水壶共用的插座回路，就是跳闸的开始。说明书会写您这台机型的要求；带隔离开关的独立回路，才是不用看家里还开着什么的那种做法。",
+      },
+      {
+        question: "除了安装师傅，还需要电工吗？",
+        answer: "点位本来就有、断路器也对得上，就不需要。要拉线、要加断路器、要查接地，就需要 —— 而且刻意做一次，比让安装师傅临场凑要便宜。",
+      },
+      {
+        question: "旧机在这套线路上用了好多年，为什么现在成问题？",
+        answer: "因为新机可能更吃电，也因为线路会老：绝缘变硬、端子松了会发热。一条扛了十年小负荷的回路，换上大负荷后第一个月照样可能出事 —— 所以检查要在装之前，不在之后。",
+      },
+    ],
+  },
+  };
 
 export default post;

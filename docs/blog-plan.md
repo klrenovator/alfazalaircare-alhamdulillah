@@ -226,15 +226,28 @@ rather than only in prose, so the term cannot be misread from either side.
 | `post-haze-aircond-cleaning` | 762 → 1,217 | three kinds of dust, three jobs; the week the air clears | dust table + 2 lists |
 | `best-aircond-brands-malaysia-2026` | 780 → 1,246 | six quotation lines that apply to any brand; dealer vs box-mover | quote table + 2 lists |
 
-### Batches 6–8 — queued
+### Batch 6 — complete
 
-Remaining posts sit between 781 and 1,102 words. Batch 6 (eight lowest):
-`commercial-hvac-maintenance` (781), `aircond-booking-platform-vs-direct` (786),
-`condo-aircond-installation-rules` (812), `aircond-for-baby-kids-rooms` (813),
-`aircond-remote-guide` (822), `aircond-electrical-requirements` (824),
-`aircond-tripping-breaker` (824), `aircond-installation-timeline` (825).
+| Post | Words (EN) | Added | Table / checklist |
+| --- | --- | --- | --- |
+| `commercial-hvac-maintenance` | 781 → 1,209 | who signs off and what happens when they are on leave; three numbers to track | approval table + 2 lists |
+| `aircond-booking-platform-vs-direct` | 786 → 1,201 | five checks before paying a platform; what direct booking cannot give you | question table + 2 lists |
+| `condo-aircond-installation-rules` | 812 → 1,208 | who to ask, in what order; four documents the office keeps | approval-path table + 2 lists |
+| `aircond-for-baby-kids-rooms` | 813 → 1,237 | the four settings that matter at 2am; five-minute check before the first night | settings table + 2 lists |
+| `aircond-remote-guide` | 822 → 1,245 | display symbols decoded; remote-not-working order | symbol table + 2 lists |
+| `aircond-electrical-requirements` | 824 → 1,249 | what must be confirmed, not guessed; photographs for the electrician | check table + 2 lists |
+| `aircond-tripping-breaker` | 824 → 1,254 | timing of the trip as a clue; what to tell the person who comes | timing table + 2 lists |
+| `aircond-installation-timeline` | 825 → 1,254 | a normal day hour by hour; what actually delays a job | stage table + 2 lists |
+
+### Batches 7–8 — queued
+
+Remaining posts sit between 846 and 1,102 words. Batch 7 (eight lowest):
+`aircond-booking-options-guide` (846), `reduce-aircond-electricity-bill` (849),
+`authorised-service-centre-vs-independent` (861), `ceiling-cassette-servicing` (864),
+`window-aircond-servicing` (870), `shoplot-office-aircond-installation` (887),
+`aircond-electricity-cost-per-hour` (900), `cheap-aircond-service-vouchers-and-ads` (905).
 
 ### Running total
 
-34 of 66 posts now meet the 1,200-word floor (was 3). Floor failures: 63 → 29.
-Every post in batches 1–5 also carries three FAQs written against its own page.
+42 of 66 posts now meet the 1,200-word floor (was 3). Floor failures: 63 → 21.
+Every post in batches 1–6 also carries three FAQs written against its own page.

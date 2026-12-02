@@ -76,6 +76,36 @@ const post: BlogPost = {
           "The fix is a new circuit or a correctly sized breaker and cable, not a bigger breaker on the same cable. Upsizing the breaker without upsizing the wire removes the protection and keeps the fire risk.",
         ],
       },
+      {
+        heading: "When it trips, and what that timing tells you",
+        paragraphs: [
+          "The moment a breaker trips is a diagnostic clue, and it is free. Note the timing before you reset anything, because the pattern points at a different part each time.",
+        ],
+        table: {
+          head: ["When it trips", "Usually means", "What to do"],
+          rows: [
+            ["Instantly, as the unit starts", "A short in the compressor, the motor or the wiring", "Do not reset again; call"],
+            ["After a few minutes of running", "Overcurrent from a strained compressor or a blocked coil", "Stop, and book a diagnosis"],
+            ["When it rains", "Water reaching an electrical part or a joint", "Stop using it until it is opened and dried"],
+            ["When another appliance switches on", "A shared circuit, not an air-cond fault", "Have the circuit separated"],
+            ["Randomly, weeks apart", "A loose terminal or a failing capacitor", "Book it before it becomes constant"],
+            ["After a power cut returns", "A surge, or the protection doing its job", "Reset once, then investigate if it repeats"],
+          ],
+        },
+      },
+      {
+        heading: "What to tell the person who comes",
+        paragraphs: [
+          "A trip is intermittent by nature, and a technician who arrives when it is behaving has almost nothing to measure. These five facts turn a maybe into a diagnosis.",
+        ],
+        bullets: [
+          "How long after switching on it trips, in seconds or minutes.",
+          "Whether the indoor fan stops at the same moment or keeps running.",
+          "Whether it trips with the unit off but the breaker on.",
+          "What else is on that circuit — a water heater, a kettle, a fridge.",
+          "Whether the breaker is warm, and whether it ever trips without the air-cond being used.",
+        ],
+      },
     ],
     ms: [
       {
@@ -124,6 +154,36 @@ const post: BlogPost = {
           "Ini berlaku selepas penggantian. Inverter 2.0 HP baharu dipasang pada litar yang dahulunya memberi kuasa kepada unit 1.0 HP, dan pemutus — bersaiz betul untuk mesin lama — trip pada petang panas pertama.",
           "Ia juga berlaku di kedai dan rumah teres lama di mana titik aircond ditambah kemudian, dicabang dari litar sedia ada kerana mudah.",
           "Penyelesaiannya ialah litar baharu atau pemutus dan kabel bersaiz betul, bukan pemutus lebih besar pada kabel yang sama. Membesarkan pemutus tanpa membesarkan wayar menghapuskan perlindungan dan mengekalkan risiko kebakaran.",
+        ],
+      },
+      {
+        heading: "Bila ia melantik, dan apa yang masa itu beritahu",
+        paragraphs: [
+          "Saat pemutus melantik ialah petunjuk diagnostik, dan ia percuma. Catat masanya sebelum anda reset apa-apa, kerana coraknya menunjuk kepada bahagian berbeza setiap kali.",
+        ],
+        table: {
+          head: ["Bila ia melantik", "Biasanya bermakna", "Apa yang perlu dibuat"],
+          rows: [
+            ["Serta-merta, ketika unit bermula", "Pintasan dalam kompressor, motor atau pendawaian", "Jangan reset lagi; hubungi"],
+            ["Selepas beberapa minit berjalan", "Arus berlebihan daripada kompressor tertekan atau gegelung tersumbat", "Berhenti, dan tempah diagnosis"],
+            ["Ketika hujan", "Air sampai ke bahagian elektrik atau sambungan", "Berhenti menggunakannya sehingga dibuka dan dikeringkan"],
+            ["Apabila perkakas lain dihidupkan", "Litar dikongsi, bukan kerosakan aircond", "Minta litar diasingkan"],
+            ["Rawak, berjarak minggu", "Terminal longgar atau kapasitor sedang gagal", "Tempah sebelum ia menjadi kerap"],
+            ["Selepas bekalan pulih", "Lonjakan, atau perlindungan menjalankan tugasnya", "Reset sekali, kemudian siasat jika berulang"],
+          ],
+        },
+      },
+      {
+        heading: "Apa yang perlu diberitahu kepada yang datang",
+        paragraphs: [
+          "Trip itu bersifat berselang, dan juruteknik yang tiba ketika ia berkelakuan baik hampir tiada apa untuk diukur. Lima fakta ini menukar mungkin menjadi diagnosis.",
+        ],
+        bullets: [
+          "Berapa lama selepas dihidupkan ia melantik, dalam saat atau minit.",
+          "Sama ada kipas dalaman berhenti pada saat sama atau terus berjalan.",
+          "Sama ada ia melantik dengan unit mati tetapi pemutus hidup.",
+          "Apa lagi pada litar itu — pemanas air, cerek, peti sejuk.",
+          "Sama ada pemutus panas, dan sama ada ia pernah melantik tanpa aircond digunakan.",
         ],
       },
     ],
@@ -176,12 +236,86 @@ const post: BlogPost = {
           "解法是拉新回路，或者换成对的断路器加对的线径 —— 不是在同一条线上换更大的断路器。线不换粗只换大断路器，等于把保护拿掉、把火灾风险留下。",
         ],
       },
+      {
+        heading: "什么时候跳，以及这个时间点告诉你什么",
+        paragraphs: [
+          "跳闸的那一刻就是线索，而且是免费的。复位之前先记下时间，因为时间点每次指向的部件都不同。",
+        ],
+        table: {
+          head: ["什么时候跳", "通常意味着", "该怎么做"],
+          rows: [
+            ["一开机就跳", "压缩机、马达或线路短路", "不要再复位，叫人"],
+            ["运行几分钟后跳", "压缩机吃力或盘管堵住造成的过流", "先停用，预约诊断"],
+            ["下雨时跳", "水进了电气部件或接头", "停用，等它被打开吹干"],
+            ["别的电器一开就跳", "回路共用，不是冷气的毛病", "把回路分开"],
+            ["毫无规律，隔几周一次", "端子松了，或电容正在坏", "趁它还没变成每次都跳，先预约"],
+            ["来电之后跳", "浪涌，或保护在做事", "复位一次；再发生就查"],
+          ],
+        },
+      },
+      {
+        heading: "该跟上门的人说什么",
+        paragraphs: [
+          "跳闸本来就是间歇性的，技师到的时候它正好正常，几乎没有东西可量。这五件事，能把「可能」变成「诊断」。",
+        ],
+        bullets: [
+          "开机后多久跳，以秒还是以分钟计。",
+          "跳的那一下，室内风机是同时停，还是继续转。",
+          "机器关着、电闸开着，会不会跳。",
+          "同一条回路上还有什么 —— 热水器、电水壶、冰箱。",
+          "断路器会不会发烫，以及不用冷气时有没有跳过。",
+        ],
+      },
     ],
   },
   related: {
     services: ["repair", "installation"],
     problems: ["tripping", "notCooling"],
   },
-};
+  faqs: {
+    en: [
+      {
+        question: "Can I just replace the breaker with a bigger one?",
+        answer: "No. The breaker is sized to protect the cable in the wall, not to accommodate a fault. Fitting a larger one moves the failure to the cable, where it is a fire rather than a trip, and it also voids the case for any warranty claim.",
+      },
+      {
+        question: "The breaker trips only when it is very hot outside. Why?",
+        answer: "Heat raises the pressure the compressor works against, which raises its current, and a circuit already near its limit will go first. A dirty outdoor coil does the same thing in cooler weather, which is why the coil is the first thing to check.",
+      },
+      {
+        question: "Is it safe to keep using the unit if I reset it each time?",
+        answer: "No, and each reset is a test on the compressor. If the trip is a short, repeated resets stress the windings; if it is overcurrent, they heat a compressor that is already struggling. Wait for the diagnosis instead of buying a compressor.",
+      },
+    ],
+    ms: [
+      {
+        question: "Bolehkah saya hanya mengganti pemutus dengan yang lebih besar?",
+        answer: "Tidak. Pemutus bersaiz untuk melindungi kabel dalam dinding, bukan untuk menampung kerosakan. Memasang yang lebih besar memindahkan kegagalan ke kabel, di mana ia kebakaran dan bukan trip, dan ia juga membatalkan asas sebarang tuntutan waranti.",
+      },
+      {
+        question: "Pemutus hanya melantik bila cuaca sangat panas. Kenapa?",
+        answer: "Haba menaikkan tekanan yang dilawan kompressor, yang menaikkan arusnya, dan litar yang sudah hampir had akan pergi dahulu. Gegelung luaran yang kotor melakukan perkara sama dalam cuaca lebih sejuk, sebab itulah gegelung ialah perkara pertama untuk diperiksa.",
+      },
+      {
+        question: "Adakah selamat terus menggunakan unit jika saya reset setiap kali?",
+        answer: "Tidak, dan setiap reset ialah ujian pada kompressor. Jika trip itu pintasan, reset berulang menekan belitan; jika ia arus berlebihan, ia memanaskan kompressor yang sudah bergelut. Tunggu diagnosis daripada membeli kompressor.",
+      },
+    ],
+    zh: [
+      {
+        question: "直接把断路器换个更大的，行不行？",
+        answer: "不行。断路器的规格是保护墙里的电线，不是迁就故障。换大了，就是把故障移到电线上 —— 那时候不是跳闸，是起火；而且任何保修索赔都站不住了。",
+      },
+      {
+        question: "只是外面很热的时候才跳，为什么？",
+        answer: "天热，压缩机要对抗的压力更高，电流就更高，本来已经接近上限的回路就先撑不住。室外盘管脏了，在凉快的天气里也会造成同样的结果 —— 所以第一件要查的是盘管。",
+      },
+      {
+        question: "每次都复位，继续用安全吗？",
+        answer: "不安全，每一次复位都是对压缩机的一次试验。如果跳闸是短路，反复复位在磨绕组；如果是过流，它在加热一台本来就在硬撑的压缩机。等诊断，别急着一台压缩机。",
+      },
+    ],
+  },
+  };
 
 export default post;

@@ -77,6 +77,34 @@ const post: BlogPost = {
           "That is a boring list. It is also the one that keeps the room quiet, dry and free of the smell that tells you something is growing in there.",
         ],
       },
+      {
+        heading: "The four settings that matter at 2am",
+        paragraphs: [
+          "Parents usually ask about temperature and then set everything else by feel. At two in the morning, these four decide whether the room is comfortable or whether somebody wakes up coughing.",
+        ],
+        table: {
+          head: ["Setting", "A workable range", "Why it matters at night"],
+          rows: [
+            ["Setpoint", "24 to 26 degrees", "Cold enough to sleep, warm enough that a kicked-off blanket is not a shock"],
+            ["Fan speed", "Low or auto", "A high fan on a small body dries the skin and the throat"],
+            ["Air direction", "Up and along the ceiling, never down at the cot", "Cold air falling on a sleeping child is what wakes them"],
+            ["Timer or sleep mode", "On, if the room cools fast", "A room that keeps cooling at 4am is a room that gets cold"],
+          ],
+        },
+      },
+      {
+        heading: "A five-minute check before the first night",
+        paragraphs: [
+          "None of these need a technician, and all of them are easier to fix before the room is in use than after.",
+        ],
+        bullets: [
+          "No water stain or damp patch on the ceiling directly above the cot or the bed.",
+          "The remote is out of reach, and the unit cannot be switched to heat by a curious hand.",
+          "Nothing is stored on top of the indoor unit or pressed against the outdoor one.",
+          "The drain runs to a place you can see, not into the ceiling void.",
+          "The room has a way for air to leave — a gap under the door is enough.",
+        ],
+      },
     ],
     ms: [
       {
@@ -126,6 +154,34 @@ const post: BlogPost = {
         paragraphs: [
           "24–26 °C, kipas sederhana, mod tidur pada malam, louvre jauh dari katil, pintu sedikit terbuka, penapis dicuci setiap tiga hingga empat minggu, dan satu cucian kimia setahun — lebih kerap jika bilik tertutup dan unit berjalan setiap malam.",
           "Itu senarai yang membosankan. Ia juga senarai yang memastikan bilik itu senyap, kering dan bebas daripada bau yang memberitahu ada sesuatu sedang tumbuh di dalamnya.",
+        ],
+      },
+      {
+        heading: "Empat tetapan yang penting pada pukul 2 pagi",
+        paragraphs: [
+          "Ibu bapa biasanya bertanya tentang suhu dan kemudian menetapkan yang lain ikut rasa. Pada pukul dua pagi, empat ini menentukan sama ada bilik itu selesa atau ada yang terjaga batuk.",
+        ],
+        table: {
+          head: ["Tetapan", "Julat yang wajar", "Kenapa penting pada malam"],
+          rows: [
+            ["Suhu ditetapkan", "24 hingga 26 darjah", "Cukup sejuk untuk tidur, cukup hangat supaya selimut tertendang bukan kejutan"],
+            ["Kelajuan kipas", "Rendah atau auto", "Kipas kuat pada badan kecil mengeringkan kulit dan tekak"],
+            ["Arah udara", "Ke atas dan sepanjang siling, jangan ke arah katil bayi", "Udara sejuk jatuh pada anak yang tidur itulah yang menjagakan mereka"],
+            ["Pemasa atau mod tidur", "Hidupkan, jika bilik cepat sejuk", "Bilik yang terus menyejuk pada 4 pagi ialah bilik yang menjadi sejuk"],
+          ],
+        },
+      },
+      {
+        heading: "Semakan lima minit sebelum malam pertama",
+        paragraphs: [
+          "Tiada satu pun memerlukan juruteknik, dan semuanya lebih mudah dibetulkan sebelum bilik digunakan daripada selepasnya.",
+        ],
+        bullets: [
+          "Tiada kesan air atau tompok lembap pada siling tepat di atas katil bayi atau katil.",
+          "Remote jauh dari jangkauan, dan unit tidak boleh ditukar ke mod panas oleh tangan yang ingin tahu.",
+          "Tiada apa disimpan di atas unit dalaman atau ditekan pada unit luaran.",
+          "Saliran mengalir ke tempat yang anda boleh lihat, bukan ke dalam ruang siling.",
+          "Bilik ada jalan untuk udara keluar — celah di bawah pintu sudah cukup.",
         ],
       },
     ],
@@ -179,12 +235,84 @@ const post: BlogPost = {
           "这份清单很无聊。也正是它，让房间安静、干爽，并且没有那股「里面有东西在长」的味道。",
         ],
       },
+      {
+        heading: "凌晨两点真正要紧的四个设定",
+        paragraphs: [
+          "家长通常只问温度，其他全靠感觉设。到了凌晨两点，决定这间房是舒服、还是有人咳醒的，是下面这四项。",
+        ],
+        table: {
+          head: ["设定", "可行的范围", "为什么夜里要紧"],
+          rows: [
+            ["设定温度", "24 至 26 度", "够凉好睡，又暖到踢了被子不至于受凉"],
+            ["风速", "低或自动", "小身子上吹大风，会把皮肤和喉咙吹干"],
+            ["风向", "朝上、沿天花走，绝不对着婴儿床", "冷风落在睡着的孩子身上，就是把他弄醒的东西"],
+            ["定时或睡眠模式", "房间凉得快就开", "凌晨四点还在降温的房间，会变成一间冷房"],
+          ],
+        },
+      },
+      {
+        heading: "第一晚之前，五分钟检查",
+        paragraphs: [
+          "这五条都不需要技师，而且全部在房间投入使用之前处理，比之后处理容易得多。",
+        ],
+        bullets: [
+          "婴儿床或床的正上方，天花没有水痕或潮斑。",
+          "遥控放在够不到的地方，好奇的小手没法把机器切成暖气。",
+          "室内机顶上没堆东西，室外机前面也没被压着。",
+          "排水流到您看得见的地方，不是流进天花夹层。",
+          "房间有让空气出去的路 —— 门底下一条缝就够。",
+        ],
+      },
     ],
   },
   related: {
     services: ["chemicalWash", "servicing"],
     problems: ["badSmell", "notCooling"],
   },
-};
+  faqs: {
+    en: [
+      {
+        question: "Is 24 degrees cold enough for a baby in Malaysian weather?",
+        answer: "It is the range most households settle on, with a fan on low and the air directed along the ceiling rather than at the cot. What matters more than the exact number is that the setting does not keep dropping through the night, and that the child is dressed for a room, not for an air-cond.",
+      },
+      {
+        question: "Can a baby sleep in a room with the air-cond on all night?",
+        answer: "Most Malaysian households do, and the practical requirements are ventilation and a temperature that does not creep down. A room sealed for ten hours with no gap under the door and a unit on a timer that never stops is the setup that produces a stuffy morning.",
+      },
+      {
+        question: "The unit above the cot drips. Is that dangerous?",
+        answer: "It is a drain problem, not an electrical one, but it is urgent for a different reason: water on a mattress, and mould in the ceiling board above a sleeping child. Stop using the unit until it is fixed, and have the drain flushed rather than wiped.",
+      },
+    ],
+    ms: [
+      {
+        question: "Adakah 24 darjah cukup sejuk untuk bayi dalam cuaca Malaysia?",
+        answer: "Itulah julat yang kebanyakan rumah sampai kepadanya, dengan kipas rendah dan udara diarahkan sepanjang siling dan bukan ke katil bayi. Yang lebih penting daripada angka tepat ialah tetapan itu tidak terus menurun sepanjang malam, dan anak berpakaian untuk bilik, bukan untuk aircond.",
+      },
+      {
+        question: "Bolehkah bayi tidur di bilik dengan aircond sepanjang malam?",
+        answer: "Kebanyakan rumah di Malaysia begitu, dan keperluan praktikalnya ialah pengudaraan dan suhu yang tidak merangkak turun. Bilik yang tertutup sepuluh jam tanpa celah di bawah pintu dan unit pada pemasa yang tidak pernah berhenti ialah susunan yang menghasilkan pagi yang pengap.",
+      },
+      {
+        question: "Unit di atas katil bayi menitis. Adakah itu berbahaya?",
+        answer: "Ia masalah saliran, bukan elektrik, tetapi ia mendesak atas sebab lain: air pada tilam, dan kulat pada papan siling di atas anak yang tidur. Berhenti menggunakan unit sehingga dibaiki, dan minta saliran dikumbah dan bukan dilap.",
+      },
+    ],
+    zh: [
+      {
+        question: "马来西亚的天气，24 度对宝宝来说够凉吗？",
+        answer: "这是多数家庭最后落在的范围，配低风速、风沿天花走而不是对着婴儿床。比具体数字更要紧的是：设定别整晚一路往下掉，孩子是照房间穿衣服，不是照冷气穿。",
+      },
+      {
+        question: "宝宝可以整晚开冷气睡吗？",
+        answer: "马来西亚多数家庭都这样，实际要求是通风，加上温度别一路往下爬。门窗封死十小时、门底没缝、机器挂着永不停的定时 —— 这种组合的产物就是一个闷醒的早晨。",
+      },
+      {
+        question: "婴儿床上方那台在滴水，危险吗？",
+        answer: "是排水问题，不是电气问题，但它另有紧急之处：水会滴到床垫上，睡着的孩子头顶那块天花会发霉。修好之前先停用，而且要做的是疏通排水，不是擦一擦。",
+      },
+    ],
+  },
+  };
 
 export default post;

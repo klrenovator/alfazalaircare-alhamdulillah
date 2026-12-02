@@ -83,6 +83,34 @@ const post: BlogPost = {
           "A company that answers those four plainly is safer than any star rating. A company that avoids them is not made safer by a good rating.",
         ],
       },
+      {
+        heading: "Five things to check before you pay a platform",
+        paragraphs: [
+          "A platform is a payment rail and a dispatch desk. Neither of those is the service, and the questions that matter are about who turns up and who answers afterwards.",
+        ],
+        table: {
+          head: ["Question", "A good answer sounds like", "A warning sounds like"],
+          rows: [
+            ["Who employs the technician?", "A named company with its own crew", "We have a network of partners"],
+            ["Who holds the workmanship warranty?", "The company that did the work, in writing", "The platform guarantees satisfaction"],
+            ["What if it drips again next month?", "A return visit, with a name and a number", "Open a ticket and we will review it"],
+            ["Can I choose the date and the crew?", "Yes, with a stated window", "Someone will be in touch"],
+            ["What is the deposit for, and is it refundable?", "Stated in the booking terms", "Paid to confirm, terms on request"],
+          ],
+        },
+      },
+      {
+        heading: "What direct booking cannot give you",
+        paragraphs: [
+          "This page is written by a company that takes direct bookings, so the honest version of the trade is worth stating: there are things a platform does that a small operator simply cannot.",
+        ],
+        bullets: [
+          "A platform can dispatch a different crew tomorrow if the first one is unavailable; a small firm has fewer crews.",
+          "A platform holds your payment until the job is marked done; a direct booking usually pays after the work.",
+          "A platform shows you prices from several providers side by side; a direct booking is one quote at a time.",
+          "A platform absorbs a dispute with a refund policy; a small firm settles it by coming back.",
+        ],
+      },
     ],
     ms: [
       {
@@ -133,6 +161,34 @@ const post: BlogPost = {
         paragraphs: [
           "Tiga semakan: nombor pendaftaran perniagaan, sebut harga bertulis yang menyatakan tahap servis dan bilangan unit, dan tempoh jaminan pada invois. Kemudian yang keempat — tanya apa yang juruteknik akan lakukan, mengikut urutan, supaya anda dapat membezakan jawapan sebenar daripada hafalan.",
           "Syarikat yang menjawab empat perkara itu dengan jelas lebih selamat daripada mana-mana penilaian bintang. Syarikat yang mengelakkannya tidak menjadi lebih selamat kerana penilaian yang baik.",
+        ],
+      },
+      {
+        heading: "Lima perkara untuk diperiksa sebelum membayar platform",
+        paragraphs: [
+          "Platform ialah landasan pembayaran dan meja penghantaran. Kedua-duanya bukan servisnya, dan soalan yang penting ialah siapa yang datang dan siapa yang menjawab selepas itu.",
+        ],
+        table: {
+          head: ["Soalan", "Jawapan baik berbunyi seperti", "Amaran berbunyi seperti"],
+          rows: [
+            ["Siapa menggaji juruteknik?", "Syarikat bernama dengan krew sendiri", "Kami ada rangkaian rakan"],
+            ["Siapa memegang waranti kerja?", "Syarikat yang membuat kerja, secara bertulis", "Platform menjamin kepuasan"],
+            ["Bagaimana jika ia menitis semula bulan depan?", "Lawatan pulang, dengan nama dan nombor", "Buka tiket dan kami akan semak"],
+            ["Boleh saya pilih tarikh dan krew?", "Ya, dengan tetingkap yang dinyatakan", "Seseorang akan menghubungi anda"],
+            ["Deposit untuk apa, dan boleh dipulangkan?", "Dinyatakan dalam terma tempahan", "Bayar untuk mengesahkan, terma atas permintaan"],
+          ],
+        },
+      },
+      {
+        heading: "Apa yang tempahan terus tidak boleh beri",
+        paragraphs: [
+          "Halaman ini ditulis oleh syarikat yang menerima tempahan terus, jadi versi jujur tentang pertukaran ini wajar dinyatakan: ada perkara yang platform boleh buat dan pengendali kecil tidak mampu.",
+        ],
+        bullets: [
+          "Platform boleh menghantar krew lain esok jika krew pertama tidak ada; firma kecil ada krew terhad.",
+          "Platform memegang bayaran anda sehingga kerja ditanda siap; tempahan terus biasanya dibayar selepas kerja.",
+          "Platform menunjukkan harga daripada beberapa penyedia bersebelahan; tempahan terus ialah satu sebut harga pada satu masa.",
+          "Platform menyerap pertikaian dengan polisi bayaran balik; firma kecil menyelesaikannya dengan kembali semula.",
         ],
       },
     ],
@@ -187,12 +243,84 @@ const post: BlogPost = {
           "能干脆答完这四题的，比任何星级评分都安全。答不出来的，也不会因为评分高就变安全。",
         ],
       },
+      {
+        heading: "付钱给平台之前，该查的五件事",
+        paragraphs: [
+          "平台是一条支付通道加一张派单台。这两样都不是服务本身，真正要紧的问题是：谁来，事后谁接电话。",
+        ],
+        table: {
+          head: ["问题", "好的回答长这样", "警讯长这样"],
+          rows: [
+            ["技师是谁雇的？", "一家有自己班组的具名公司", "我们有一个合作网络"],
+            ["工艺保修在谁手上？", "做活的那家公司，书面写明", "平台保证满意"],
+            ["下个月又滴了怎么办？", "安排返工，给名字和电话", "开个工单，我们会审核"],
+            ["日期和师傅能选吗？", "能，并给出时段", "会有人跟您联系"],
+            ["定金是为什么，能退吗？", "写在订房条款里", "先付款确认，条款另外索取"],
+          ],
+        },
+      },
+      {
+        heading: "直接预约给不了你什么",
+        paragraphs: [
+          "这一页是一家做直接预约的公司写的，所以这笔交易诚实的那一面也该讲：有些事平台做得到，小公司做不到。",
+        ],
+        bullets: [
+          "第一组人来不了，平台明天能派另一组；小公司班组有限。",
+          "平台会在工单标记完成之前扣住付款；直接预约通常是做完再付。",
+          "平台把几家的价格并排给你看；直接预约一次就是一份报价。",
+          "平台用退款政策吸收争议；小公司靠「再回来一趟」解决。",
+        ],
+      },
     ],
   },
   related: {
     services: ["servicing", "chemicalWash", "repair"],
     problems: ["waterLeaking", "notCooling"],
   },
-};
+  faqs: {
+    en: [
+      {
+        question: "Is a platform booking more expensive than booking direct?",
+        answer: "Not necessarily, and not for the reason people assume. The platform takes a share of it, but it also sets a standard price ceiling, so the customer often pays about the same. What changes is where the money goes — and who is accountable when the drain drips again.",
+      },
+      {
+        question: "What if nobody turns up on the booked day?",
+        answer: "That is the test to run before you need it: ask what the penalty is, and whether the booking terms say it. A platform with a stated no-show policy is worth more than a slightly cheaper one with nothing in writing.",
+      },
+      {
+        question: "Can I get a written quotation before committing?",
+        answer: "Yes, and you should. A quotation that names the unit type, the service, and what is excluded is the only document that helps if the invoice arrives higher than the price you were shown.",
+      },
+    ],
+    ms: [
+      {
+        question: "Adakah tempahan platform lebih mahal daripada tempahan terus?",
+        answer: "Tidak semestinya, dan bukan atas sebab yang orang sangka. Platform mengambil bahagian daripadanya, tetapi ia juga menetapkan had harga standard, jadi pelanggan sering membayar lebih kurang sama. Yang berubah ialah ke mana wang itu pergi — dan siapa bertanggungjawab apabila saliran menitis semula.",
+      },
+      {
+        question: "Bagaimana jika tiada siapa datang pada hari yang ditempah?",
+        answer: "Itulah ujian yang perlu dibuat sebelum anda memerlukannya: tanya apa penaltinya, dan sama ada terma tempahan menyatakannya. Platform dengan polisi tidak-hadir yang jelas lebih bernilai daripada yang sedikit lebih murah tanpa apa-apa bertulis.",
+      },
+      {
+        question: "Bolehkah saya dapat sebut harga bertulis sebelum komited?",
+        answer: "Boleh, dan patut. Sebut harga yang menyatakan jenis unit, servis, dan apa yang dikecualikan ialah satu-satunya dokumen yang membantu jika invois datang lebih tinggi daripada harga yang ditunjukkan.",
+      },
+    ],
+    zh: [
+      {
+        question: "通过平台预约会更贵吗？",
+        answer: "不一定，而且原因跟多数人想的不一样。平台抽成，但它也给了价格上限，所以客人付的往往差不多。变的是钱去了哪里 —— 以及排水再滴时，谁负责。",
+      },
+      {
+        question: "预约那天没人来怎么办？",
+        answer: "这正是「还没需要它的时候」该做的测试：问违约金是多少，条款里写没写。有明文爽约政策的平台，比便宜一点但什么都没写下来的更值。",
+      },
+      {
+        question: "可以先拿到书面报价再决定吗？",
+        answer: "可以，而且应该。写明机型、服务内容、以及什么不包含的报价，是账单比当初显示的价格高时，唯一帮得上您的文件。",
+      },
+    ],
+  },
+  };
 
 export default post;

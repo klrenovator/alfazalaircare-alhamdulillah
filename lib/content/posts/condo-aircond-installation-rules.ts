@@ -81,6 +81,34 @@ const post: BlogPost = {
           "Get the answer in writing — an email is enough. Then give a copy to the installer so the crew arrives already knowing the rules of the building.",
         ],
       },
+      {
+        heading: "Who to ask, in what order",
+        paragraphs: [
+          "Most condominium approvals are lost by asking the wrong person first. The order below is the one that produces a signed form rather than a conversation, and each step usually needs the one before it.",
+        ],
+        table: {
+          head: ["Step", "Who", "What you are asking for"],
+          rows: [
+            ["1. Read the house rules", "Management office", "A copy of the by-laws on air-cond and renovation"],
+            ["2. Submit the plan", "Management office", "Approval for the outdoor position and the drilling"],
+            ["3. Book the lift and the slot", "Management office", "A time when a crew and materials can move through"],
+            ["4. Check the shop lot or unit above", "Neighbour or owner", "Agreement that the bracket does not sit over their window"],
+            ["5. Keep the deposit receipt", "Management office", "The condition you must restore to get it back"],
+          ],
+        },
+      },
+      {
+        heading: "Four things the office will usually keep a copy of",
+        paragraphs: [
+          "Every building differs, but these four are requested often enough that arriving with them saves a week. None of them are technical documents you have to write yourself.",
+        ],
+        bullets: [
+          "The installer company registration and a letter confirming the work dates.",
+          "A simple drawing of the outdoor unit position, with the distance from the nearest window.",
+          "The unit model and capacity, so the office can check it against the load the flat was designed for.",
+          "Proof that the crew carries fall protection if the work is on a ledge.",
+        ],
+      },
     ],
     ms: [
       {
@@ -130,6 +158,34 @@ const post: BlogPost = {
         paragraphs: [
           "Tanya: apa prosedurnya, dokumen apa diperlukan, di mana unit luar boleh diletakkan, ada sekatan pada laluan paip, waktu bila kerja dibenarkan, deposit diperlukan ke tidak, dan siapa mengesahkan setelah siap.",
           "Dapatkan jawapan secara bertulis — e-mel sudah memadai. Kemudian berikan salinan kepada pemasang supaya kru tiba dengan mengetahui peraturan bangunan itu.",
+        ],
+      },
+      {
+        heading: "Siapa untuk ditanya, mengikut urutan",
+        paragraphs: [
+          "Kebanyakan kelulusan kondominium hilang kerana bertanya orang yang salah dahulu. Urutan di bawah ialah yang menghasilkan borang bertandatangan dan bukan perbualan, dan setiap langkah biasanya memerlukan langkah sebelumnya.",
+        ],
+        table: {
+          head: ["Langkah", "Siapa", "Apa yang anda minta"],
+          rows: [
+            ["1. Baca peraturan rumah", "Pejabat pengurusan", "Salinan undang-undang kecil tentang aircond dan renovasi"],
+            ["2. Hantar pelan", "Pejabat pengurusan", "Kelulusan untuk kedudukan unit luaran dan penggerudian"],
+            ["3. Tempah lif dan slot", "Pejabat pengurusan", "Masa apabila krew dan bahan boleh bergerak"],
+            ["4. Semak unit di atas", "Jiran atau pemilik", "Persetujuan bahawa braket tidak berada di atas tingkap mereka"],
+            ["5. Simpan resit deposit", "Pejabat pengurusan", "Keadaan yang perlu dipulihkan untuk mendapatkannya kembali"],
+          ],
+        },
+      },
+      {
+        heading: "Empat perkara yang biasanya disimpan pejabat",
+        paragraphs: [
+          "Setiap bangunan berbeza, tetapi empat ini cukup kerap diminta sehingga datang dengannya menjimatkan seminggu. Tiada satu pun dokumen teknikal yang perlu anda tulis sendiri.",
+        ],
+        bullets: [
+          "Pendaftaran syarikat pemasang dan surat yang mengesahkan tarikh kerja.",
+          "Lakaran ringkas kedudukan unit luaran, dengan jarak dari tingkap terdekat.",
+          "Model dan kapasiti unit, supaya pejabat boleh menyemaknya terhadap beban yang direka untuk flat itu.",
+          "Bukti bahawa krew membawa perlindungan jatuh jika kerja di birai.",
         ],
       },
     ],
@@ -183,12 +239,84 @@ const post: BlogPost = {
           "把答案落在文字上 —— 一封邮件就够。然后抄一份给安装师傅，让工班到门口时已经知道这栋楼的规矩。",
         ],
       },
+      {
+        heading: "该问谁，按什么顺序",
+        paragraphs: [
+          "大多数公寓批文，是「先问错了人」问丢的。下面这个顺序能换来一张签了字的表，而不是一场对话；而且每一步通常都要前一步做底。",
+        ],
+        table: {
+          head: ["步骤", "找谁", "你要的是什么"],
+          rows: [
+            ["1. 读管理规约", "管理处", "关于冷气与装修的那份规约副本"],
+            ["2. 提交方案", "管理处", "室外机位置和打孔的批准"],
+            ["3. 订电梯和时段", "管理处", "班组和材料能进出的时间"],
+            ["4. 问楼上一层", "邻居或业主", "对方同意支架不在他窗口上方"],
+            ["5. 留好押金收据", "管理处", "要恢复成什么样子才退押金"],
+          ],
+        },
+      },
+      {
+        heading: "管理处通常会留底的四样",
+        paragraphs: [
+          "每栋楼不同，但这四样被要的次数够多，带着去能省一个星期。没有一样需要您自己写的技术文件。",
+        ],
+        bullets: [
+          "安装公司的注册资料，以及一封写明施工日期的信。",
+          "室外机位置的简图，标出与最近窗口的距离。",
+          "机型与匹数，让管理处核对是否超过该单位设计负荷。",
+          "如果作业在机位上进行，班组携带防坠装备的证明。",
+        ],
+      },
     ],
   },
   related: {
     services: ["installation", "commercial"],
     problems: ["waterLeaking", "noisy"],
   },
-};
+  faqs: {
+    en: [
+      {
+        question: "Do I need approval to replace an existing unit in the same position?",
+        answer: "Usually a shorter form rather than no form. The building wants to know the new unit is not heavier or louder, and that the bracket is being replaced rather than reused. Reusing a bracket from a previous unit is the most commonly refused item.",
+      },
+      {
+        question: "What if the outdoor unit can only go on a ledge with no access?",
+        answer: "Then the job changes shape: it needs fall protection, a second person and often a management escort, and some buildings prohibit it entirely. Ask before you buy the unit, because a refusal on installation day is expensive for everyone.",
+      },
+      {
+        question: "Who pays if the drilling damages a concealed pipe or cable?",
+        answer: "That is why the drawing and the approval exist. If work was done where the office approved and something concealed was hit, the building and the owner usually settle it; if it was drilled somewhere unapproved, the installer and the owner carry it.",
+      },
+    ],
+    ms: [
+      {
+        question: "Perlukah kelulusan untuk menggantikan unit sedia ada di kedudukan sama?",
+        answer: "Biasanya borang lebih pendek, bukan tiada borang. Bangunan mahu tahu unit baharu tidak lebih berat atau lebih bising, dan braket diganti dan bukan digunakan semula. Menggunakan semula braket unit lama ialah item paling kerap ditolak.",
+      },
+      {
+        question: "Bagaimana jika unit luaran hanya boleh diletakkan di birai tanpa akses?",
+        answer: "Maka kerja itu berubah bentuk: ia memerlukan perlindungan jatuh, orang kedua dan selalunya pengiring pengurusan, dan sesetengah bangunan melarangnya sepenuhnya. Tanya sebelum membeli unit, kerana penolakan pada hari pemasangan mahal untuk semua pihak.",
+      },
+      {
+        question: "Siapa bayar jika penggerudian merosakkan paip atau kabel tersembunyi?",
+        answer: "Itulah sebabnya lakaran dan kelulusan wujud. Jika kerja dibuat di tempat yang diluluskan pejabat dan sesuatu yang tersembunyi terkena, bangunan dan pemilik biasanya menyelesaikannya; jika digerudi di tempat yang tidak diluluskan, pemasang dan pemilik menanggungnya.",
+      },
+    ],
+    zh: [
+      {
+        question: "同一个位置换机，需要批文吗？",
+        answer: "通常是要一张更短的表，而不是不用表。大楼要知道新机不更重、不更吵，支架是换新的而不是沿用旧的。「沿用旧支架」是最常被退回的一项。",
+      },
+      {
+        question: "如果室外机只能挂在没有通道的机位上呢？",
+        answer: "那工程的性质就变了：要防坠、要两个人，往往还要管理处陪同，有些楼干脆禁止。请在买机之前问清楚 —— 安装当天才被拒，对谁都很贵。",
+      },
+      {
+        question: "打孔打穿暗管或电缆，谁赔？",
+        answer: "这就是图纸和批文存在的理由。在管理处批准的位置施工、打中了隐蔽管线，通常由大楼和业主处理；在没批准的地方打，安装方和业主自己承担。",
+      },
+    ],
+  },
+  };
 
 export default post;
