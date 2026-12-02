@@ -117,6 +117,19 @@ async function get(path) {
 const sitemap = await (await fetch(BASE + "/sitemap.xml")).text();
 const urls = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => new URL(m[1]).pathname);
 
+/**
+ * Meta descriptions are measured in SERP width units, not characters: a CJK
+ * character takes about twice the horizontal space of a Latin one, so a
+ * 55-character Chinese description fills the same line as ~110 Latin ones.
+ * Comparing raw `length` across scripts produces false "too short" reports.
+ */
+const CJK_CHAR = /[\u3400-\u9FFF\uF900-\uFAFF\u3040-\u30FF\uAC00-\uD7AF]/;
+function serpWidth(text) {
+  let width = 0;
+  for (const char of text) width += CJK_CHAR.test(char) ? 2 : 1;
+  return width;
+}
+
 const pages = new Map(); // canonicalId -> {family, locales:{loc:path}}
 for (const u of urls) {
   const id = identify(u);
@@ -162,6 +175,7 @@ for (const page of pages.values()) {
       cjk: cjkChars(text),
       titleLen: title.length,
       descLen: desc.length,
+      descWidth: serpWidth(desc),
       canonicalHref: canonical,
       h1,
       imgsNoAlt: noAlt,
@@ -197,6 +211,13 @@ for (const row of rows) {
     if (en.h1 !== 1) s.h1Fails.push(`${row.canonicalId} h1=${en.h1}`);
     if (en.imgsNoAlt) s.altFails.push(`${row.canonicalId} ${en.imgsNoAlt}`);
     if (en.links < 4) s.linkShort.push(`${row.canonicalId} ${en.links}`);
+  }
+
+  for (const loc of LOCALES) {
+    const m = row.metrics[loc];
+    if (!m || m.status !== 200) continue;
+    if (m.descWidth < 80 || m.descWidth > 175)
+      issues.push({ id: row.canonicalId, kind: "desc-width", detail: `${loc} ${m.descWidth}` });
     if (["service", "problem", "brand", "area", "post"].includes(f) && !en.ld.includes("FAQPage"))
       s.noFaq.push(row.canonicalId);
   }
@@ -220,6 +241,16 @@ const FORBIDDEN = [
     note: "warranty >1 month",
   },
   { re: /\b(guaranteed|dijamin)\s+(to\s+be\s+)?cool/gi, note: "guarantee" },
+  // Reply-time promises the owner has not committed to.
+  { re: /within\s+15\s+minutes?/gi, note: "reply-time promise" },
+  { re: /dalam\s+15\s+minit/gi, note: "reply-time promise" },
+  { re: /15\s*分钟内(?:回复|答复)/g, note: "reply-time promise" },
+  // Sunday hours contradict the Mon–Sat schedule the owner confirmed.
+  { re: /Sun\s+10am|Ahad\s+10|周日[^。]{0,6}10\s*点/gi, note: "Sunday hours" },
+  // Free on-site inspection was never agreed with the owner.
+  { re: /free\s+site\s+inspection|pemeriksaan\s+tapak\s+percuma|免费上门检查/gi, note: "free inspection" },
+  // Placeholder contact data must never ship.
+  { re: /\+60\s*12-345\s*6789|60123456789|wa\.me\/6012345/i, note: "placeholder phone" },
 ];
 const claimHits = [];
 for (const row of rows) {

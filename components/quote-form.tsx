@@ -16,7 +16,7 @@ import {
 } from "@/lib/i18n/form-options";
 import { dictionaries } from "@/lib/i18n/dictionary";
 import type { Locale } from "@/lib/i18n/config";
-import { whatsappLink } from "@/lib/site";
+import { publishedPhone, whatsappLink } from "@/lib/site";
 import { cn } from "@/lib/utils";
 
 interface QuoteFormProps {
@@ -134,7 +134,7 @@ export function QuoteForm({ locale, defaultService, className }: QuoteFormProps)
           </h3>
           <p className="mt-1.5 text-sm leading-relaxed text-ink-600">{t.form.successBody}</p>
         </div>
-        {submitted ? (
+        {submitted && publishedPhone ? (
           <Button asChild variant="whatsapp" size="lg" className="w-full sm:w-auto">
             <a
               href={whatsappLink(referenceMessage(submitted.values, submitted.reference, locale))}
@@ -343,16 +343,18 @@ export function QuoteForm({ locale, defaultService, className }: QuoteFormProps)
             </>
           )}
         </Button>
-        <Button asChild size="lg" variant="outline" className="w-full sm:w-auto">
-          <a
-            href={whatsappLink(t.whatsapp.general)}
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <WhatsAppIcon className="size-4 text-[#1faa53]" />
-            {t.form.whatsappFallback}
-          </a>
-        </Button>
+        {publishedPhone ? (
+          <Button asChild size="lg" variant="outline" className="w-full sm:w-auto">
+            <a
+              href={whatsappLink(t.whatsapp.general)}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <WhatsAppIcon className="size-4 text-[#1faa53]" />
+              {t.form.whatsappFallback}
+            </a>
+          </Button>
+        ) : null}
       </div>
 
       <p

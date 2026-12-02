@@ -15,7 +15,7 @@ import {
   SheetTitle,
   SheetDescription,
 } from "@/components/ui/sheet";
-import { siteConfig, telLink, whatsappLink } from "@/lib/site";
+import { publishedPhone, telLink, whatsappLink } from "@/lib/site";
 import { dictionaries } from "@/lib/i18n/dictionary";
 import type { Locale } from "@/lib/i18n/config";
 import { href, type RouteKey } from "@/lib/i18n/routes";
@@ -65,21 +65,23 @@ export function SiteHeader({ locale }: { locale: Locale }) {
             </span>
           </div>
           <div className="flex items-center gap-5">
-            <a
-              href={whatsappLink(t.whatsapp.floating)}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-1.5 text-white/80 transition hover:text-white"
-            >
-              <WhatsAppIcon className="size-3.5" />
-              WhatsApp {siteConfig.phoneDisplay}
-            </a>
+            {publishedPhone && (
+              <a
+                href={whatsappLink(t.whatsapp.floating)}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1.5 text-white/80 transition hover:text-white"
+              >
+                <WhatsAppIcon className="size-3.5" />
+                WhatsApp {publishedPhone}
+              </a>
+            )}
             <a
               href={telLink}
               className="inline-flex items-center gap-1.5 font-semibold text-white transition hover:text-brand-300"
             >
               <Phone aria-hidden className="size-3.5" />
-              {t.header.call}
+              {publishedPhone ? t.header.call : t.nav.contact}
             </a>
           </div>
         </div>
@@ -127,8 +129,14 @@ export function SiteHeader({ locale }: { locale: Locale }) {
             <Button asChild variant="outline" size="default" className="px-4">
               <a href={telLink}>
                 <Phone aria-hidden />
-                <span className="hidden xl:inline">{siteConfig.phoneDisplay}</span>
-                <span className="xl:hidden">{t.header.callShort}</span>
+                {publishedPhone ? (
+                  <>
+                    <span className="hidden xl:inline">{publishedPhone}</span>
+                    <span className="xl:hidden">{t.header.callShort}</span>
+                  </>
+                ) : (
+                  <span>{t.nav.contact}</span>
+                )}
               </a>
             </Button>
             <Button asChild variant="whatsapp" size="default">
@@ -239,7 +247,7 @@ export function SiteHeader({ locale }: { locale: Locale }) {
             <Button asChild variant="outline" size="lg" className="w-full">
               <a href={telLink}>
                 <Phone aria-hidden />
-                {siteConfig.phoneDisplay}
+                {publishedPhone || t.nav.contact}
               </a>
             </Button>
             <p className="pt-1 text-center text-xs text-ink-500">{t.header.hours}</p>

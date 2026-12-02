@@ -2,7 +2,7 @@ import Link from "next/link";
 import { Home, Phone } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { WhatsAppIcon } from "@/components/icons/whatsapp";
-import { siteConfig, telLink, whatsappLink } from "@/lib/site";
+import { publishedPhone, telLink, whatsappLink } from "@/lib/site";
 
 /**
  * Trilingual 404 body.
@@ -150,10 +150,10 @@ export function NotFoundPage() {
             </a>
           </Button>
           <Button asChild variant="outline-light" size="lg">
-            <a href={telLink}>
+            <Link href={publishedPhone ? telLink : "/contact"}>
               <Phone aria-hidden />
-              {siteConfig.phoneDisplay}
-            </a>
+              {publishedPhone || "Contact · Hubungi · 联络"}
+            </Link>
           </Button>
         </div>
       </div>

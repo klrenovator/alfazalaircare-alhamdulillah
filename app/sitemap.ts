@@ -46,8 +46,17 @@ function alternatesFor(key: RouteKey): Record<string, string> {
   return map;
 }
 
+/**
+ * `lastmod` has to be truthful to be useful: it should move when a page's
+ * content changes, not every hour. This file used to stamp `new Date()` on
+ * every URL at each revalidation, which eventually teaches Google to ignore
+ * `lastmod` across the whole domain. Bump this date at the end of a content
+ * release; blog posts and topic hubs still use their own newest article date.
+ */
+const LAST_CONTENT_REVIEW = "2026-11-30";
+
 export default function sitemap(): MetadataRoute.Sitemap {
-  const now = new Date();
+  const now = new Date(LAST_CONTENT_REVIEW);
   const entries: MetadataRoute.Sitemap = [];
 
   const push = (key: RouteKey, frequency: MetadataRoute.Sitemap[number]["changeFrequency"]) => {

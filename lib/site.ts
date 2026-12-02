@@ -67,7 +67,7 @@ export const siteConfig = {
     },
   ],
   hoursNote: "Messages outside these hours are answered the next working morning.",
-  responseNote: "Typical WhatsApp reply: within 15 minutes during working hours.",
+  responseNote: "Enquiries are answered during working hours, Mon–Sat 9am–7pm.",
 
   // ── Trust / commerce ─────────────────────────────────────────────────────
   currency: "MYR",
@@ -84,18 +84,41 @@ export const siteConfig = {
 
 export const siteUrl = siteConfig.url;
 
-export const telLink = `tel:${siteConfig.phone}`;
+/**
+ * Contact details are published only once the owner has confirmed them.
+ *
+ * The scaffold shipped with a placeholder mobile number. Publishing it would
+ * send every "Call us" and "WhatsApp" tap to a stranger, so while the value in
+ * `siteConfig.phone` is still the placeholder, every contact link and button
+ * points at the enquiry form instead, the number is not printed anywhere, and
+ * `telephone` is omitted from the structured data. Replace the number in
+ * `siteConfig` and all of it turns back on with no other change.
+ */
+const PLACEHOLDER_PHONE_DIGITS = "60123456789";
+
+export const phoneIsPlaceholder =
+  siteConfig.phone.replace(/\D/g, "") === PLACEHOLDER_PHONE_DIGITS;
+
+/** Display number, or an empty string while it is still unconfirmed. */
+export const publishedPhone = phoneIsPlaceholder ? "" : siteConfig.phoneDisplay;
+
+/** Where a "call" button should go: the dialler, or the enquiry form. */
+export const callHref = phoneIsPlaceholder ? "/contact" : `tel:${siteConfig.phone}`;
 
 export const DEFAULT_WHATSAPP_MESSAGE =
   "Hi ALFAZAL AIR CARE, I'd like a free quotation for air-cond service. My area is:";
 
-/** Build a wa.me deep link with an optional pre-filled message. */
+/** Build a wa.me deep link, or fall back to the enquiry form while unconfirmed. */
 export function whatsappLink(message: string = DEFAULT_WHATSAPP_MESSAGE): string {
+  if (phoneIsPlaceholder) return "/contact";
   return `https://wa.me/${siteConfig.whatsapp}?text=${encodeURIComponent(message)}`;
 }
 
+/** Kept for existing imports; follows the same rule as `callHref`. */
+export const telLink = callHref;
+
 export const quoteMessage =
-  "Hi ALFAZAL AIR CARE, I'd like to book a free site inspection and quotation. Here are my details:";
+  "Hi ALFAZAL AIR CARE, I'd like a quotation for air-cond service. Here are my details:";
 
 /** Primary navigation shared by the header, footer and mobile menu. */
 export const navLinks = [

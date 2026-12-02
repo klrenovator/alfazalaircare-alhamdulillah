@@ -9,7 +9,7 @@ import { services } from "@/lib/content";
 import { dictionaries } from "@/lib/i18n/dictionary";
 import type { Locale } from "@/lib/i18n/config";
 import { href, type RouteKey } from "@/lib/i18n/routes";
-import { siteConfig, telLink, whatsappLink } from "@/lib/site";
+import { publishedPhone, siteConfig, telLink, whatsappLink } from "@/lib/site";
 
 const year = new Date().getFullYear();
 
@@ -71,7 +71,7 @@ export function SiteFooter({ locale }: { locale: Locale }) {
             >
               <a href={telLink}>
                 <Phone aria-hidden />
-                {siteConfig.phoneDisplay}
+                {publishedPhone || t.nav.contact}
               </a>
             </Button>
           </div>
@@ -84,30 +84,47 @@ export function SiteFooter({ locale }: { locale: Locale }) {
               {t.footer.serving}
             </p>
             <ul className="mt-6 space-y-3 text-sm">
-              <li>
-                <a
-                  href={telLink}
-                  className="group inline-flex items-center gap-3 font-semibold text-white transition hover:text-brand-300"
-                >
-                  <span className="inline-flex size-8 items-center justify-center rounded-lg bg-white/8 ring-1 ring-white/10 transition group-hover:bg-white/15">
-                    <Phone aria-hidden className="size-4" />
-                  </span>
-                  {siteConfig.phoneDisplay}
-                </a>
-              </li>
-              <li>
-                <a
-                  href={whatsappLink(t.whatsapp.floating)}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="group inline-flex items-center gap-3 text-white/75 transition hover:text-white"
-                >
-                  <span className="inline-flex size-8 items-center justify-center rounded-lg bg-white/8 ring-1 ring-white/10 transition group-hover:bg-white/15">
-                    <WhatsAppIcon className="size-4" />
-                  </span>
-                  WhatsApp {siteConfig.phoneDisplay}
-                </a>
-              </li>
+              {/* Phone and WhatsApp appear only once the owner confirms the number. */}
+              {publishedPhone ? (
+                <>
+                  <li>
+                    <a
+                      href={telLink}
+                      className="group inline-flex items-center gap-3 font-semibold text-white transition hover:text-brand-300"
+                    >
+                      <span className="inline-flex size-8 items-center justify-center rounded-lg bg-white/8 ring-1 ring-white/10 transition group-hover:bg-white/15">
+                        <Phone aria-hidden className="size-4" />
+                      </span>
+                      {publishedPhone}
+                    </a>
+                  </li>
+                  <li>
+                    <a
+                      href={whatsappLink(t.whatsapp.floating)}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="group inline-flex items-center gap-3 text-white/75 transition hover:text-white"
+                    >
+                      <span className="inline-flex size-8 items-center justify-center rounded-lg bg-white/8 ring-1 ring-white/10 transition group-hover:bg-white/15">
+                        <WhatsAppIcon className="size-4" />
+                      </span>
+                      WhatsApp {publishedPhone}
+                    </a>
+                  </li>
+                </>
+              ) : (
+                <li>
+                  <Link
+                    href={href(locale, "contact")}
+                    className="group inline-flex items-center gap-3 font-semibold text-white transition hover:text-brand-300"
+                  >
+                    <span className="inline-flex size-8 items-center justify-center rounded-lg bg-white/8 ring-1 ring-white/10 transition group-hover:bg-white/15">
+                      <Phone aria-hidden className="size-4" />
+                    </span>
+                    {t.footer.colContact}
+                  </Link>
+                </li>
+              )}
               <li>
                 <a
                   href={`mailto:${siteConfig.email}`}
