@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import { HomeHero } from "@/components/sections/home-hero";
 import { HomeServices } from "@/components/sections/home-services";
 import { HomeProblems } from "@/components/sections/home-problems";
+import { HomeTools } from "@/components/sections/home-tools";
 import { HomePricing } from "@/components/sections/home-pricing";
 import { HomeProcess } from "@/components/sections/home-process";
 import { HomePromise } from "@/components/sections/home-promise";
@@ -87,6 +88,7 @@ export default async function HomePage({
       <HomeHero locale={locale} />
       <HomeServices locale={locale} />
       <HomeProblems locale={locale} />
+      <HomeTools locale={locale} />
       <HomePricing locale={locale} />
       <HomeProcess locale={locale} />
       <HomePromise locale={locale} />

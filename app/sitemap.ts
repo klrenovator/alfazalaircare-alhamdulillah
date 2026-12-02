@@ -5,6 +5,7 @@ import { publishedBrands } from "@/lib/content/brands";
 import { locales, localeMeta, type Locale } from "@/lib/i18n/config";
 import { routes, type RouteKey } from "@/lib/i18n/routes";
 import { siteUrl } from "@/lib/site";
+import { liveTools, toolsHubHref } from "@/lib/tools/registry";
 
 /**
  * Trilingual sitemap with `xhtml:link` alternates.
@@ -175,6 +176,46 @@ export default function sitemap(): MetadataRoute.Sitemap {
         lastModified: now,
         changeFrequency: "monthly",
         priority: 0.7,
+        alternates: { languages },
+      });
+    }
+  }
+
+  // Calculator hub — one page per locale, same path in all three.
+  {
+    const languages: Record<string, string> = {};
+    for (const locale of locales) {
+      languages[localeMeta[locale].hreflang] = `${siteUrl}${toolsHubHref(locale)}`;
+    }
+    languages["x-default"] = `${siteUrl}/aircon-calculators`;
+
+    for (const locale of locales) {
+      entries.push({
+        url: `${siteUrl}${toolsHubHref(locale)}`,
+        lastModified: now,
+        changeFrequency: "monthly",
+        priority: 0.85,
+        alternates: { languages },
+      });
+    }
+  }
+
+  // Tool pages — identical slug in every locale, localised prefix.
+  for (const tool of liveTools) {
+    const languages: Record<string, string> = {};
+    for (const locale of locales) {
+      const prefix = locale === "en" ? "" : `/${locale}`;
+      languages[localeMeta[locale].hreflang] = `${siteUrl}${prefix}/tools/${tool.slug}`;
+    }
+    languages["x-default"] = `${siteUrl}/tools/${tool.slug}`;
+
+    for (const locale of locales) {
+      const prefix = locale === "en" ? "" : `/${locale}`;
+      entries.push({
+        url: `${siteUrl}${prefix}/tools/${tool.slug}`,
+        lastModified: now,
+        changeFrequency: "monthly",
+        priority: 0.75,
         alternates: { languages },
       });
     }
