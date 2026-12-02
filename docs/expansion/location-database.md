@@ -49,17 +49,20 @@ not published as pages on their own unless a page passes the quality gate.
 | KL 2 | Setiawangsa, Sungai Besi, Salak South, Jinjang | 802–858 |
 | Selangor 1 | Kelana Jaya, Ara Damansara, Bandar Sri Damansara, Damansara Damai, Bukit Jelutong, Sungai Buloh | 794–827 |
 | Selangor 2 | Taman Melawati, Gombak Setia, Bukit Antarabangsa, Ulu Klang, Bukit Tinggi, Bandar Botanic, Pandamaran | 758–800 |
+| Selangor 3 | Balakong, Sungai Long, Bandar Mahkota Cheras, Serdang, Taman Equine, Beranang | 738–774 |
+| Selangor 4 | Pandan Indah, Pandan Perdana, Tropicana, Mutiara Damansara, Denai Alam | 722–761 |
 
 Every one carries its own property mix, fault pattern, access notes and two
 area-specific FAQ entries in all three languages.
 
 ### Still queued (all confirmed, copy not yet written)
 
-Hulu Langat: Balakong, Sungai Long, Bandar Mahkota Cheras, Serdang, Taman
-Equine, Beranang. Ampang Jaya: Pandan Indah, Pandan Perdana. Petaling:
-Tropicana, Mutiara Damansara, Denai Alam, Elmina, Setia Eco Park. Gombak:
-Kuang, Kundang. Klang: Meru, Kapar. Sepang: Dengkil, Salak Tinggi, Bandar Baru
-Salak Tinggi. Putrajaya: the individual precincts (Presint 8, 9, 11, 14, 15).
+Petaling: Setia Eco Park, Elmina. Gombak: Kuang, Kundang. Klang: Meru, Kapar.
+Sepang: Dengkil, Salak Tinggi (Bandar Baru Salak Tinggi becomes a section of
+that page, not its own). Putrajaya: the residential precincts (Presint 8, 9, 11,
+14, 15) as one page, since the housing stock and the JMB rules repeat.
+
+82 area pages published; 9 to go.
 
 ## Coverage decision (owner, this session)
 
