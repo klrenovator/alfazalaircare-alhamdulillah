@@ -11,10 +11,13 @@ import { PricingPage } from "@/components/pages/pricing-page";
 import { ProblemDetailPage } from "@/components/pages/problem-detail";
 import { ProblemsIndexPage } from "@/components/pages/problems-index";
 import { ServiceAreasPage } from "@/components/pages/service-areas-page";
+import { BrandsIndexPage } from "@/components/pages/brands-index";
+import { BrandDetailPage } from "@/components/pages/brand-detail";
 import { ServiceDetailPage } from "@/components/pages/service-detail";
 import { ServicesIndexPage } from "@/components/pages/services-index";
 import { categories, getCategory, postBySlug, posts } from "@/lib/content/blog";
-import { getArea, publishedAreas, problemByRoute, serviceByRoute } from "@/lib/content";
+import { getArea, publishedAreas, problemByRoute, services, serviceByRoute } from "@/lib/content";
+import { brandBySlug, publishedBrands } from "@/lib/content/brands";
 import { AreaDetailPage } from "@/components/pages/area-detail";
 import { locales, type Locale } from "@/lib/i18n/config";
 import { localizedMetadata } from "@/lib/i18n/metadata";
@@ -50,6 +53,8 @@ type PageKind =
   | { kind: "service"; route: RouteKey }
   | { kind: "problems" }
   | { kind: "problem"; route: RouteKey }
+  | { kind: "brands" }
+  | { kind: "brand"; slug: string }
   | { kind: "areas" }
   | { kind: "area"; slug: string }
   | { kind: "blog" }
@@ -81,6 +86,8 @@ function resolve(locale: Locale, slug: string[]): PageKind | null {
         return { kind: "problems" };
       case "serviceAreas":
         return { kind: "areas" };
+      case "brands":
+        return { kind: "brands" };
       case "blog":
         return { kind: "blog" };
       case "privacy":
@@ -94,6 +101,15 @@ function resolve(locale: Locale, slug: string[]): PageKind | null {
         if (problemByRoute[key]) return { kind: "problem", route: key };
         return null;
     }
+  }
+
+  // Brand pages: <brands-prefix>/<brand-slug> — the slug is the brand name in
+  // Latin script in every locale.
+  const brandsPrefix = routes.brands[locale];
+  if (brandsPrefix && path.startsWith(`${brandsPrefix}/`)) {
+    const brandSlug = path.slice(brandsPrefix.length + 1);
+    const brand = brandBySlug[brandSlug];
+    if (brand?.confirmed && !brandSlug.includes("/")) return { kind: "brand", slug: brandSlug };
   }
 
   // Area detail pages: <areas-prefix>/<area-slug> — slug is a proper noun and
@@ -151,6 +167,10 @@ export function generateStaticParams() {
       params.push({ locale, slug: [routes.blog[locale], post.slug] });
     }
 
+    for (const brand of publishedBrands) {
+      params.push({ locale, slug: [routes.brands[locale], brand.slug] });
+    }
+
     for (const area of publishedAreas) {
       params.push({ locale, slug: [routes.serviceAreas[locale], area.slug] });
     }
@@ -162,7 +182,10 @@ export function generateStaticParams() {
 /* ── Metadata per page ────────────────────────────────────────────────────── */
 
 const staticMeta: Record<
-  Exclude<PageKind["kind"], "service" | "problem" | "post" | "legal" | "area" | "category">,
+  Exclude<
+    PageKind["kind"],
+    "service" | "problem" | "post" | "legal" | "area" | "category" | "brand"
+  >,
   { key: RouteKey; copy: Record<Locale, { title: string; description: string }> }
 > = {
   about: {
@@ -262,6 +285,26 @@ const staticMeta: Record<
         title: "空调服务 — 安装、清洗、维修等",
         description:
           "为吉隆坡与雪兰莪住家与企业提供的九项空调服务：安装、保养、化学清洗、大修、维修、充填冷媒与商用保养。每项服务都先说明包含与不包含的项目，动工前给出书面固定价格。",
+      },
+    },
+  },
+  brands: {
+    key: "brands",
+    copy: {
+      en: {
+        title: "Air-Cond Brands We Service — Parts, Faults and Installation",
+        description:
+          "The brands we work on across Kuala Lumpur and Selangor, what usually fails first on each, how parts are sourced and what the installation has to get right.",
+      },
+      ms: {
+        title: "Jenama Aircond Yang Kami Servis — Alat Ganti, Kerosakan & Pemasangan",
+        description:
+          "Jenama yang kami kerjakan di Kuala Lumpur dan Selangor, apa yang biasanya rosak dahulu pada setiap satu, cara alat ganti diperoleh dan apa yang pemasangan mesti betulkan.",
+      },
+      zh: {
+        title: "我们服务的空调品牌 — 零件、故障与安装",
+        description:
+          "吉隆坡与雪兰莪我们处理的品牌：各牌子通常先坏什么、零件怎么取得、安装必须做对什么，以及同一个牌子修起来要多久。",
       },
     },
   },
@@ -404,6 +447,21 @@ export async function generateMetadata({
         pathOverride: `${routes.blogCategory[locale]}/${category.key}`,
       });
     }
+    case "brand": {
+      const brand = brandBySlug[page.slug];
+      if (!brand) return {};
+      return localizedMetadata({
+        locale,
+        key: "brands",
+        title: serpTitle(brand.headline[locale]),
+        description: serpDescription({
+          primary: brand.summary[locale],
+          fallback: serviceDescriptionFallback[locale],
+        }),
+        pathOverride: `${routes.brands[locale]}/${brand.slug}`,
+        slugOverride: brand.slug,
+      });
+    }
     case "area": {
       const area = getArea(page.slug);
       if (!area) return {};
@@ -519,6 +577,21 @@ export default async function InnerPage({
     }
     case "areas":
       return <ServiceAreasPage locale={locale} />;
+    case "brands":
+      return <BrandsIndexPage locale={locale} />;
+    case "brand": {
+      const brand = brandBySlug[page.slug];
+      if (!brand) notFound();
+      return (
+        <BrandDetailPage
+          locale={locale}
+          brand={brand}
+          serviceNames={Object.fromEntries(
+            services.map((service) => [service.route, service.name[locale]]),
+          )}
+        />
+      );
+    }
     case "area": {
       const area = getArea(page.slug);
       if (!area) notFound();

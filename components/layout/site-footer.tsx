@@ -18,6 +18,7 @@ export function SiteFooter({ locale }: { locale: Locale }) {
 
   const companyLinks: { key: RouteKey; label: string }[] = [
     { key: "about", label: t.nav.about },
+    { key: "brands", label: t.nav.brands },
     { key: "serviceAreas", label: t.nav.areas },
     { key: "problems", label: t.nav.problems },
     { key: "blog", label: t.nav.blog },

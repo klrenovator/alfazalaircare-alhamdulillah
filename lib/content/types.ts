@@ -28,6 +28,38 @@ export interface ServiceContent {
   faqs: Localized<Faq[]>;
 }
 
+/**
+ * One page per air-conditioner brand we service.
+ *
+ * Deliberately not a doorway page: every entry has to say something a
+ * technician would actually act on for that brand — what it is usually
+ * installed as, which faults come first, how parts are sourced, and what the
+ * installation has to get right. Model numbers are never named until one has
+ * been seen in a Malaysian catalogue.
+ */
+export interface BrandContent {
+  /** URL slug — the brand name in Latin script, identical in every locale. */
+  slug: string;
+  /** Display name exactly as the manufacturer writes it. */
+  name: string;
+  /** 1 = the four most common, 2 = the next seven, 3 = the long tail. */
+  tier: 1 | 2 | 3;
+  /** Country of origin, shown as a trust detail, not a claim about quality. */
+  origin: Localized;
+  headline: Localized;
+  summary: Localized;
+  /** 2–3 paragraphs on this brand specifically. */
+  overview: Localized<string[]>;
+  /** What usually goes wrong first on this brand, and why. */
+  faults: Localized<{ title: string; body: string }[]>;
+  /** How parts and boards are obtained for this brand in Malaysia. */
+  parts: Localized;
+  /** What the installation has to get right on this brand. */
+  installation: Localized;
+  faqs: Localized<Faq[]>;
+  confirmed: boolean;
+}
+
 export interface ProblemContent {
   route: RouteKey;
   slug: string;

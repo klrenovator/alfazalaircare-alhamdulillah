@@ -14,6 +14,7 @@ const en = {
   nav: {
     home: "Home",
     services: "Services",
+    brands: "Brands",
     problems: "Common problems",
     pricing: "Pricing",
     areas: "Service areas",
@@ -172,6 +173,7 @@ const ms: Dictionary = {
   nav: {
     home: "Utama",
     services: "Perkhidmatan",
+    brands: "Jenama",
     problems: "Masalah biasa",
     pricing: "Harga",
     areas: "Kawasan servis",
@@ -318,6 +320,7 @@ const zh: Dictionary = {
   nav: {
     home: "首页",
     services: "服务项目",
+    brands: "品牌",
     problems: "常见故障",
     pricing: "价格",
     areas: "服务地区",

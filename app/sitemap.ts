@@ -1,6 +1,7 @@
 import type { MetadataRoute } from "next";
 import { categories, posts } from "@/lib/content/blog";
 import { problems, publishedAreas, services } from "@/lib/content";
+import { publishedBrands } from "@/lib/content/brands";
 import { locales, localeMeta, type Locale } from "@/lib/i18n/config";
 import { routes, type RouteKey } from "@/lib/i18n/routes";
 import { siteUrl } from "@/lib/site";
@@ -21,6 +22,7 @@ const priorities: Partial<Record<RouteKey, number>> = {
   problems: 0.85,
   contact: 0.9,
   serviceAreas: 0.8,
+  brands: 0.85,
   faq: 0.75,
   blog: 0.7,
   about: 0.65,
@@ -67,6 +69,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   push("problems", "monthly");
   for (const problem of problems) push(problem.route, "monthly");
   push("serviceAreas", "monthly");
+  push("brands", "monthly");
   push("blog", "weekly");
   push("about", "yearly");
   push("contact", "yearly");
@@ -121,6 +124,27 @@ export default function sitemap(): MetadataRoute.Sitemap {
         lastModified: new Date(newest ?? Date.now()),
         changeFrequency: "weekly",
         priority: 0.6,
+        alternates: { languages },
+      });
+    }
+  }
+
+  // Brand pages — shared Latin-script slug, localised route prefix.
+  for (const brand of publishedBrands) {
+    const languages: Record<string, string> = {};
+    for (const locale of locales) {
+      const prefix = locale === "en" ? "" : `/${locale}`;
+      languages[localeMeta[locale].hreflang] = `${siteUrl}${prefix}/${routes.brands[locale]}/${brand.slug}`;
+    }
+    languages["x-default"] = `${siteUrl}/${routes.brands.en}/${brand.slug}`;
+
+    for (const locale of locales) {
+      const prefix = locale === "en" ? "" : `/${locale}`;
+      entries.push({
+        url: `${siteUrl}${prefix}/${routes.brands[locale]}/${brand.slug}`,
+        lastModified: now,
+        changeFrequency: "monthly",
+        priority: 0.75,
         alternates: { languages },
       });
     }

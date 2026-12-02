@@ -36,6 +36,7 @@ export function SiteHeader({ locale }: { locale: Locale }) {
 
   const nav: { key: RouteKey; label: string }[] = [
     { key: "services", label: t.nav.services },
+    { key: "brands", label: t.nav.brands },
     { key: "problems", label: t.nav.problems },
     { key: "pricing", label: t.nav.pricing },
     { key: "serviceAreas", label: t.nav.areas },

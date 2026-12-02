@@ -13,7 +13,7 @@ export const seriKembangan: AreaContent = {
   headline: {
     en: "Air-Cond Service in Seri Kembangan",
     ms: "Servis Aircond di Seri Kembangan",
-    zh: "沙登空调服务",
+    zh: "沙登 · 斯里肯邦安空调服务",
   },
   summary: {
     en: "Seri Kembangan is a student-and-family town — UPM rentals, Balakong industrial lots and old Seri Kembangan shophouses all sit within five minutes of each other.",

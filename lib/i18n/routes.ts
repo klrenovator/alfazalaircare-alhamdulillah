@@ -29,6 +29,9 @@ export const routes = {
   residential: { en: "services/residential", ms: "servis/kediaman", zh: "services/residential" },
   commercial: { en: "services/commercial", ms: "servis/komersial", zh: "services/commercial" },
 
+  // ── Brands ────────────────────────────────────────────────────────────────
+  brands: { en: "brands", ms: "jenama", zh: "brands" },
+
   // ── Problems ──────────────────────────────────────────────────────────────
   problems: { en: "problems", ms: "masalah", zh: "problems" },
   notCooling: { en: "problems/not-cooling", ms: "masalah/tidak-sejuk", zh: "problems/not-cooling" },
