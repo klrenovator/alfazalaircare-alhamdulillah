@@ -1,5 +1,5 @@
 import { NextResponse, type NextRequest } from "next/server";
-import { defaultLocale, locales } from "@/lib/i18n/config";
+import { defaultLocale, localeMeta, locales, type Locale } from "@/lib/i18n/config";
 import { routes, type RouteKey } from "@/lib/i18n/routes";
 import { categories, posts } from "@/lib/content/blog";
 import { problems, services } from "@/lib/content";
@@ -74,6 +74,17 @@ function englishPaths(): Set<string> {
 
 const EN_PATHS = englishPaths();
 
+/**
+ * `Content-Language` tells caches and crawlers which language variant a
+ * response belongs to, independently of the `hreflang` links in the head.
+ * Cheap to send, and it makes the three locale trees unambiguous at the HTTP
+ * level for anything that reads headers rather than HTML.
+ */
+function withLanguage<T extends NextResponse>(response: T, locale: Locale): T {
+  response.headers.set("Content-Language", localeMeta[locale].htmlLang);
+  return response;
+}
+
 export function middleware(request: NextRequest) {
   const { pathname, search } = request.nextUrl;
 
@@ -110,18 +121,24 @@ export function middleware(request: NextRequest) {
       const target = new URL(`/${rest}${search}`, request.url);
       return NextResponse.redirect(target, 308);
     }
-    return NextResponse.next();
+    return withLanguage(NextResponse.next(), first as Locale);
   }
 
   // Non-English locales are served directly by `/[locale]` — nothing to do.
   if (pathname === "/" || pathname === "") {
-    return NextResponse.rewrite(new URL(`/${defaultLocale}`, request.url));
+    return withLanguage(
+      NextResponse.rewrite(new URL(`/${defaultLocale}`, request.url)),
+      defaultLocale,
+    );
   }
 
   // ── Root-level English URLs ───────────────────────────────────────────────
   const normalised = pathname.replace(/\/+$/, "") || "/";
   if (EN_PATHS.has(normalised)) {
-    return NextResponse.rewrite(new URL(`/${defaultLocale}${normalised}${search}`, request.url));
+    return withLanguage(
+      NextResponse.rewrite(new URL(`/${defaultLocale}${normalised}${search}`, request.url)),
+      defaultLocale,
+    );
   }
 
   // Unknown path: let the app render the 404 (rewritten to English so the
@@ -130,7 +147,7 @@ export function middleware(request: NextRequest) {
     new URL(`/${defaultLocale}${normalised}${search}`, request.url),
   );
   response.headers.set("x-alfazal-not-found", "1");
-  return response;
+  return withLanguage(response, defaultLocale);
 }
 
 export const config = {

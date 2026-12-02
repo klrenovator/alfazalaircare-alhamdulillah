@@ -9,7 +9,7 @@ import { posts } from "@/lib/content/blog";
 import { problemByRoute, serviceByRoute } from "@/lib/content";
 import { dictionaries } from "@/lib/i18n/dictionary";
 import type { Locale } from "@/lib/i18n/config";
-import { href } from "@/lib/i18n/routes";
+import { href, blogCategoryHref } from "@/lib/i18n/routes";
 import { siteUrl } from "@/lib/site";
 import type { BlogPost } from "@/lib/content/types";
 import {
@@ -42,6 +42,12 @@ export function BlogPostPage({ locale, post }: { locale: Locale; post: BlogPost 
     locale === "en" ? "All guides" : locale === "ms" ? "Semua panduan" : "全部指南";
   const moreLabel =
     locale === "en" ? "More guides" : locale === "ms" ? "Panduan lain" : "更多指南";
+  const hubLabel =
+    locale === "en"
+      ? "More guides on this topic"
+      : locale === "ms"
+        ? "Panduan lain dalam topik ini"
+        : "同一主题的更多指南";
   const relatedLabel =
     locale === "en"
       ? "Related services and fixes"
@@ -196,6 +202,20 @@ export function BlogPostPage({ locale, post }: { locale: Locale; post: BlogPost 
                 {relatedLabel}
               </h2>
               <ul className="mt-3 flex flex-col gap-2.5">
+                {/*
+                  Body-level link back to the post's topic hub. The breadcrumb
+                  already points there, but a crumb is not an internal link a
+                  crawler weighs; this makes every guide contribute to its hub.
+                */}
+                <li>
+                  <Link
+                    href={blogCategoryHref(locale, post.categoryKey)}
+                    className="inline-flex items-start gap-2 text-[14px] font-semibold text-ink-800 transition hover:text-brand-700"
+                  >
+                    <ArrowRight aria-hidden className="mt-1 size-3.5 shrink-0 text-brand-600" />
+                    {hubLabel}
+                  </Link>
+                </li>
                 {post.related.services.map((key) => {
                   const service = serviceByRoute[key];
                   if (!service) return null;
