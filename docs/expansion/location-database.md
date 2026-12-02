@@ -15,9 +15,9 @@ site cannot invent, so every row carries a coverage status.
 | `unconfirmed` | Does not publish (`confirmed: false` in content keeps it out of the build) |
 | `not-served` | Do not create a page |
 
-The 48 published areas are built with `confirmed: true` under the site's own
-standard (see `docs/area-coverage.md`). Anything added below starts as
-`unconfirmed` until the owner ticks it.
+Every published area is built with `confirmed: true` under the site's own
+standard (see `docs/area-coverage.md`), and the owner has now confirmed the
+whole Klang Valley footprint, so new localities do not start `unconfirmed`.
 
 ## Administrative hierarchy used
 
@@ -29,7 +29,7 @@ Mukim are recorded in the database where they matter for a page (for example
 mukim Batu under Gombak, mukim Klang, mukim Cheras under Hulu Langat); they are
 not published as pages on their own unless a page passes the quality gate.
 
-## Published today (48 areas × 3 languages)
+## Published (71 areas × 3 languages)
 
 | Tier | Areas |
 |------|-------|
@@ -40,6 +40,26 @@ not published as pages on their own unless a page passes the quality gate.
 | Neighbourhood | Bandar Utama, Kota Kemuning, Putra Heights, Sri Petaling, Taman Desa, Taman Tun Dr Ismail |
 | Commercial | Bandar Sunway, Bukit Bintang, Damansara, KL Sentral, Port Klang, Setia Alam, SS15 Subang Jaya |
 | Kampung | Kampung Attap, Kampung Baru, Kampung Jawa, Kampung Melayu Ampang, Kampung Pandan, Kampung Sungai Penchala |
+
+### Expansion batches already published
+
+| Batch | Localities | Words |
+|-------|------------|-------|
+| KL 1 | Bukit Jalil, Sri Hartamas, Desa ParkCity, Bandar Menjalara, Segambut, Keramat | 828–882 |
+| KL 2 | Setiawangsa, Sungai Besi, Salak South, Jinjang | 802–858 |
+| Selangor 1 | Kelana Jaya, Ara Damansara, Bandar Sri Damansara, Damansara Damai, Bukit Jelutong, Sungai Buloh | 794–827 |
+| Selangor 2 | Taman Melawati, Gombak Setia, Bukit Antarabangsa, Ulu Klang, Bukit Tinggi, Bandar Botanic, Pandamaran | 758–800 |
+
+Every one carries its own property mix, fault pattern, access notes and two
+area-specific FAQ entries in all three languages.
+
+### Still queued (all confirmed, copy not yet written)
+
+Hulu Langat: Balakong, Sungai Long, Bandar Mahkota Cheras, Serdang, Taman
+Equine, Beranang. Ampang Jaya: Pandan Indah, Pandan Perdana. Petaling:
+Tropicana, Mutiara Damansara, Denai Alam, Elmina, Setia Eco Park. Gombak:
+Kuang, Kundang. Klang: Meru, Kapar. Sepang: Dengkil, Salak Tinggi, Bandar Baru
+Salak Tinggi. Putrajaya: the individual precincts (Presint 8, 9, 11, 14, 15).
 
 ## Coverage decision (owner, this session)
 
