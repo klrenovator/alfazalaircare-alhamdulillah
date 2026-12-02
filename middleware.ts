@@ -3,6 +3,7 @@ import { defaultLocale, localeMeta, locales, type Locale } from "@/lib/i18n/conf
 import { routes, type RouteKey } from "@/lib/i18n/routes";
 import { categories, posts } from "@/lib/content/blog";
 import { problems, services } from "@/lib/content";
+import { liveTools } from "@/lib/tools/registry";
 
 /**
  * Locale routing.
@@ -68,6 +69,11 @@ function englishPaths(): Set<string> {
   // keeping these loops makes the set resilient if data and routes drift.
   for (const service of services) add(routes[service.route].en);
   for (const problem of problems) add(routes[problem.route].en);
+
+  // Calculators: the hub plus one page per live tool. Slugs are identical in
+  // every locale, so only the English paths need to be listed here.
+  add("aircon-calculators");
+  for (const tool of liveTools) add(`tools/${tool.slug}`);
 
   return set;
 }

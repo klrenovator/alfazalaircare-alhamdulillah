@@ -79,6 +79,10 @@ function classify({ key, sub }) {
   if (key === "serviceAreas" && sub) return "area";
   if (key === "brands" && sub) return "brand";
   if (key === "blog" && sub) return "post";
+  // Calculators are not in the route table — they live under `/tools/<slug>`
+  // with a fixed slug in every locale, plus the hub at `/aircon-calculators`.
+  if (key === "other" && sub.startsWith("tools/")) return "tool";
+  if (key === "other" && sub === "aircon-calculators") return "toolsHub";
   return FAMILY_OF_KEY[key] || key;
 }
 
@@ -89,6 +93,8 @@ const FLOOR = {
   area: 600,
   post: 1200,
   brand: 700,
+  tool: 650,
+  toolsHub: 450,
 };
 
 const latinWords = (t) => (t.match(/[A-Za-z][A-Za-z'’-]*/g) || []).length;
@@ -218,7 +224,7 @@ for (const row of rows) {
     if (!m || m.status !== 200) continue;
     if (m.descWidth < 80 || m.descWidth > 175)
       issues.push({ id: row.canonicalId, kind: "desc-width", detail: `${loc} ${m.descWidth}` });
-    if (["service", "problem", "brand", "area", "post"].includes(f) && !en.ld.includes("FAQPage"))
+    if (["service", "problem", "brand", "area", "post", "tool", "toolsHub"].includes(f) && !en.ld.includes("FAQPage"))
       s.noFaq.push(row.canonicalId);
   }
 
