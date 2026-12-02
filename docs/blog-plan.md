@@ -131,3 +131,68 @@ and Bing's webmaster guidelines ask for:
   first is the pattern we were asked not to copy.
 - **Duplicate titles.** Where two supplied headings differ only in wording, one
   guide carries both — see the mapping above.
+
+---
+
+## Depth programme (started 30 Nov 2026)
+
+The 30 Nov audit found 63 of 66 posts below the brief's 1,200-word floor.
+The owner's decision was to keep 1,200 and write, rather than lower the floor.
+Work proceeds in batches of six, each post expanded with new material — not
+padding — in all three languages, and each gaining a three-question FAQ block
+that emits `FAQPage` schema alongside the existing `Article` schema.
+
+Rules for every expansion:
+
+- New sections only where there is something to say (a table, a checklist, a
+  cost breakdown, a diagnosis sequence). No restating of what the post already
+  says in longer words.
+- At least one table or checklist per post, in every language.
+- Exactly three FAQs, answered with the same specificity as the body copy.
+- No claim the owner has not confirmed: no same-day, no Sunday, no 24-hour
+  dispatch, warranty always one month.
+- Every figure must already exist in `docs/phase-1-discovery-research.md` or
+  `lib/content/pricing.ts`. Nothing invented for a table.
+
+### Batch 1 — complete
+
+| Post | Words (EN) | Added | Table / checklist |
+| --- | --- | --- | --- |
+| `aircond-service-price-malaysia-2026` | 780 → 1,471 | price by unit type and HP; what to send for a firm quote | price table + 5-point checklist |
+| `aircond-gas-price-malaysia-2026` | 597 → 1,233 | cost per refrigerant by HP; how to spot unnecessary gas | refrigerant table + 4-point evidence list |
+| `aircond-not-cold-causes` | 815 → 1,494 | five checks before calling; symptom-to-cost mapping | 5-point checklist + symptom table |
+| `daikin-vs-panasonic` | 521 → 1,273 | one-table comparison; costs the comparison omits | comparison table + 5-point list |
+| `aircond-installation-mistakes` | 873 → 1,592 | six questions before signing; what each mistake costs to correct | 6-point checklist + correction table |
+| `aircond-smelly-causes` | 535 → 1,242 | the smell chart; why sprays and anti-bacterial modes fail | smell table + 4-point list |
+
+Also corrected in this batch: `aircond-warranty-guide` promised a fourteen-day
+service warranty in all three languages, which contradicted the one-month
+workmanship warranty stated everywhere else. The Acson brand page said a
+technician can "usually get one running again the same day"; it now says most
+repairs finish in a single visit.
+
+### Batch 2 — complete
+
+| Post | Words (EN) | Added | Table / checklist |
+| --- | --- | --- | --- |
+| `aircond-inverter-vs-non-inverter` | 1,191 → 1,508 | the thirty-second showroom test; 3 FAQs | 4-point checklist |
+| `aircond-maintenance-checklist` | 1,036 → 1,361 | the schedule written down as a dated table | frequency table |
+| `refrigerant-r32-r410a-r22` | 922 → 1,227 | three gases side by side, with composition and GWP | comparison table |
+| `aircond-hp-btu-sizing` | 848 → 1,349 | sizing table for real rooms; five things to measure | sizing table + checklist |
+| `chemical-wash-vs-overhaul` | 812 → 1,275 | symptom-to-service table; what an overhaul must never involve | decision table + 4-point list |
+| `aircond-service-near-me-guide` | 707 → 1,446 | operator vs lead-site questions; why we publish areas, not near-me pages | 5-point checklist + signal table |
+
+Also corrected: the near-me guide said being able to reach you "on the same
+day is everything" — it now says "on the day you booked", in all three
+languages, so the page cannot be read as a same-day promise.
+
+### Batches 3–10 — queued
+
+Ordered by how far each post is from the floor. Batch 3:
+`commercial-vs-residential-aircond-service` (647),
+`aircond-gas-leak-check` (662), `signs-aircond-needs-overhaul` (674),
+`office-aircond-service-kl` (676), `high-pressure-chemical-wash` (683),
+`aircond-hp-room-size-guide` (685).
+
+After batch 3 the remaining posts sit between roughly 690 and 1,100 words, so
+later batches need less new material per post and can move to eight posts each.

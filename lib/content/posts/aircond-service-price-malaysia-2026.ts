@@ -75,7 +75,38 @@ const post: BlogPost = {
         heading: "What a written quote should contain",
         paragraphs: [
           "Four things: the service level by name, the number of units and their type, the total including any call-out charge, and what is explicitly not included. If those four are on the message, the price cannot move once the technician arrives without a conversation you agreed to.",
-          "Ask for the warranty too. Ours covers the workmanship of the service for fourteen days — if the drain drips again next week, that is our visit, not a new charge.",
+          "Ask for the warranty too. Ours covers the workmanship of the service for one month — if the drain drips again next week, that is our visit, not a new charge.",
+        ],
+      },
+      {
+        heading: "The RM99 headline is one row of a longer list",
+        paragraphs: [
+          "Every price list on the internet opens with a single number, and that number is almost always a 1.0HP wall-mounted unit. It is the most common unit in Malaysia, so it is the honest headline — but it is one row of a table, not the whole table. A 2.5HP wall unit has a bigger coil, a bigger drain pan and a blower that takes longer to strip, and the price follows the work.",
+          "Here is the same three-level price list broken down by what is actually hanging on your wall. Cassettes cost more because the panels come off, the condensate pump has to be checked, and the work usually needs a ladder and two hands. Window units are the odd one: cheaper to wash than a split, because everything is in one box, but awkward to lift out without cracking the frame.",
+        ],
+        table: {
+          head: ["Unit", "Basic service", "Chemical wash", "Overhaul"],
+          rows: [
+            ["Wall-mounted 1.0–1.5 HP", "RM99", "RM160", "RM220"],
+            ["Wall-mounted 2.0–2.5 HP", "RM150", "RM220", "RM280"],
+            ["Wall-mounted 3.0–3.5 HP", "RM180", "RM250", "RM350"],
+            ["Ceiling cassette 1.0–3.0 HP", "RM150–200", "RM220–280", "RM380–480"],
+            ["Floor standing 3.0–5.0 HP", "Quoted", "RM320", "Quoted"],
+            ["Window 1.0–2.0 HP", "Quoted", "RM130", "Quoted"],
+          ],
+        },
+      },
+      {
+        heading: "What to send us to get a firm price in one message",
+        paragraphs: [
+          "Most price arguments start with a message that says only \"how much to service one aircond?\". The answer that comes back is a range, the customer hears the bottom of the range, and the technician arrives to find a cassette behind a wardrobe. Five details remove almost all of that.",
+        ],
+        bullets: [
+          "The unit type: wall-mounted, ceiling cassette, floor standing, window, or ducted.",
+          "The horsepower, printed on the sticker on the side of the indoor unit or in the model number.",
+          "How many units, and whether they are in the same building.",
+          "The area or postcode, so travel and parking are known before the quote, not after.",
+          "One photograph of the indoor unit and one of the outdoor unit, taken from where a person can actually stand.",
         ],
       },
     ],
@@ -122,7 +153,38 @@ const post: BlogPost = {
         heading: "Apa yang sepatutnya ada dalam sebut harga bertulis",
         paragraphs: [
           "Empat perkara: nama tahap servis, bilangan unit serta jenisnya, jumlah termasuk sebarang caj panggilan, dan apa yang jelas tidak termasuk. Jika keempat-empatnya ada dalam mesej, harga tidak boleh berubah selepas juruteknik sampai tanpa perbualan yang anda setujui.",
-          "Tanya juga tentang jaminan. Kerja kami dijamin empat belas hari — jika saliran menitis lagi minggu depan, itu lawatan kami, bukan caj baharu.",
+          "Tanya juga tentang jaminan. Kerja kami dijamin sebulan — jika saliran menitis lagi minggu depan, itu lawatan kami, bukan caj baharu.",
+        ],
+      },
+      {
+        heading: "Harga RM99 hanyalah satu baris daripada senarai yang lebih panjang",
+        paragraphs: [
+          "Setiap senarai harga di internet dibuka dengan satu angka, dan angka itu hampir selalu unit dinding 1.0HP. Itulah unit paling biasa di Malaysia, jadi ia tajuk yang jujur — tetapi ia satu baris daripada jadual, bukan seluruh jadual. Unit dinding 2.5HP mempunyai gegelung lebih besar, dulang lebih besar dan blower yang mengambil masa lebih lama untuk dibuka, dan harganya mengikut kerja.",
+          "Inilah senarai tiga tahap yang sama, dipecahkan mengikut apa yang sebenarnya tergantung di dinding anda. Cassette lebih mahal kerana panelnya perlu ditanggalkan, pam kondensat perlu diperiksa, dan kerja biasanya memerlukan tangga serta dua tangan. Unit tingkap berbeza: lebih murah dicuci daripada unit split kerana semuanya dalam satu kotak, tetapi berat untuk diturunkan tanpa meretakkan rangkanya.",
+        ],
+        table: {
+          head: ["Unit", "Servis asas", "Cucian kimia", "Overhaul"],
+          rows: [
+            ["Dinding 1.0–1.5 HP", "RM99", "RM160", "RM220"],
+            ["Dinding 2.0–2.5 HP", "RM150", "RM220", "RM280"],
+            ["Dinding 3.0–3.5 HP", "RM180", "RM250", "RM350"],
+            ["Cassette siling 1.0–3.0 HP", "RM150–200", "RM220–280", "RM380–480"],
+            ["Berdiri lantai 3.0–5.0 HP", "Sebut harga", "RM320", "Sebut harga"],
+            ["Tingkap 1.0–2.0 HP", "Sebut harga", "RM130", "Sebut harga"],
+          ],
+        },
+      },
+      {
+        heading: "Apa yang perlu dihantar untuk mendapat harga tetap dalam satu mesej",
+        paragraphs: [
+          "Kebanyakan pertikaian harga bermula dengan mesej yang hanya bertanya \"berapa harga servis satu aircond?\". Jawapan yang kembali ialah julat, pelanggan mendengar hujung bawah julat itu, dan juruteknik sampai untuk menemui cassette di sebalik almari. Lima butiran menghapuskan hampir kesemuanya.",
+        ],
+        bullets: [
+          "Jenis unit: dinding, cassette siling, berdiri lantai, tingkap, atau ducted.",
+          "Kuasa kuda, tercetak pada pelekat di sisi unit dalaman atau dalam nombor model.",
+          "Berapa unit, dan sama ada semuanya dalam bangunan yang sama.",
+          "Kawasan atau poskod, supaya perjalanan dan parkir diketahui sebelum sebut harga, bukan selepas.",
+          "Satu gambar unit dalaman dan satu gambar unit luaran, diambil dari tempat orang benar-benar boleh berdiri.",
         ],
       },
     ],
@@ -169,8 +231,83 @@ const post: BlogPost = {
         heading: "一份书面报价该有的内容",
         paragraphs: [
           "四项：服务名称、台数与机型、含上门费的总价，以及明确写着「不含」的项目。这四项都在信息里，师傅到了现场价格就动不了 —— 除非您当场同意加做。",
-          "还要问保固。我们保施工十四天 —— 如果下周排水又漏，那是我们的回访，不是新收费。",
+          "还要问保固。我们保施工一个月 —— 如果下周排水又漏，那是我们的回访，不是新收费。",
         ],
+      },
+      {
+        heading: "RM99 只是整张价目表里的一行",
+        paragraphs: [
+          "网上的价目表都从一个数字开始，而这个数字几乎总是 1.0 匹壁挂机。它确实是马来西亚最常见的机型，所以作为标题是诚实的 —— 但它只是表格里的一行，不是整张表。2.5 匹壁挂机的盘管更大、接水盘更大、风轮拆装更久，价格自然跟着工作量走。",
+          "这里是同一份三级价目表，按您墙上实际挂着的机型拆开。天花机更贵，因为面板要拆、冷凝水泵要检查，作业通常还要梯子和两个人。窗机是例外：整台在一个箱子里，洗起来比分体机便宜，但要抬下来又不能让机框裂开。",
+        ],
+        table: {
+          head: ["机型", "基本保养", "化学清洗", "大修"],
+          rows: [
+            ["壁挂 1.0–1.5 匹", "RM99", "RM160", "RM220"],
+            ["壁挂 2.0–2.5 匹", "RM150", "RM220", "RM280"],
+            ["壁挂 3.0–3.5 匹", "RM180", "RM250", "RM350"],
+            ["天花机 1.0–3.0 匹", "RM150–200", "RM220–280", "RM380–480"],
+            ["座地机 3.0–5.0 匹", "另行报价", "RM320", "另行报价"],
+            ["窗机 1.0–2.0 匹", "另行报价", "RM130", "另行报价"],
+          ],
+        },
+      },
+      {
+        heading: "一条消息就能拿到确定价格，该发什么",
+        paragraphs: [
+          "大部分价格争议，都从一句「洗一台冷气多少钱？」开始。回过去的是区间，客人只听见区间的最低那头，师傅上门却看到衣柜后面的天花机。五个细节几乎可以消掉全部误会。",
+        ],
+        bullets: [
+          "机型：壁挂、天花机、座地机、窗机，还是风管机。",
+          "匹数：印在室内机侧面的标签上，也写在型号里。",
+          "几台，以及是否在同一栋楼里。",
+          "地区或邮区编号，让交通与停车在报价前就确定，而不是之后。",
+          "室内机一张照片、室外机一张照片，站在人真正站得住的位置拍。",
+        ],
+      },
+    ],
+  },
+  faqs: {
+    en: [
+      {
+        question: "My neighbour paid RM99 and I was quoted RM220. Is that a different service?",
+        answer: "No — it is a different unit. RM99 is a 1.0 to 1.5HP wall unit; RM220 is a chemical wash on the same wall unit at 2.0HP, or a wash on a cassette. Ask for the price against the model on your sticker and the two figures stop disagreeing.",
+      },
+      {
+        question: "Does the service price include gas?",
+        answer: "No, and it should not. Gas is only added after a leak test shows it is low, and the price depends on the refrigerant and the horsepower — R32 on a 1.0 to 1.5HP wall unit is RM130 to RM150. A service that quietly includes gas is a service that charges everyone for something most units do not need.",
+      },
+      {
+        question: "Is the RM88 diagnostic fee deducted from the repair?",
+        answer: "Yes, when the repair goes ahead on the same visit. If you decide to think about it, the RM88 stands as the fee for finding out what is wrong — the diagnosis is the work you received. We never bill both.",
+      },
+    ],
+    ms: [
+      {
+        question: "Jiran saya bayar RM99 tetapi saya disebut RM220. Servisnya berbeza?",
+        answer: "Tidak — unitnya berbeza. RM99 ialah unit dinding 1.0 hingga 1.5HP; RM220 ialah cucian kimia pada unit dinding yang sama pada 2.0HP, atau cucian pada cassette. Minta harga mengikut model pada pelekat anda dan kedua-dua angka itu berhenti bercanggah.",
+      },
+      {
+        question: "Adakah harga servis termasuk gas?",
+        answer: "Tidak, dan ia tidak sepatutnya. Gas hanya ditambah selepas ujian kebocoran menunjukkan ia rendah, dan harganya bergantung pada refrigeran serta kuasa kuda — R32 pada unit dinding 1.0 hingga 1.5HP ialah RM130 hingga RM150. Servis yang senyap-senyap memasukkan gas ialah servis yang mencaj semua orang untuk sesuatu yang kebanyakan unit tidak perlukan.",
+      },
+      {
+        question: "Adakah fi diagnostik RM88 ditolak daripada kos pembaikan?",
+        answer: "Ya, apabila pembaikan diteruskan pada lawatan yang sama. Jika anda mahu berfikir dahulu, RM88 kekal sebagai fi untuk mengetahui apa yang rosak — diagnosis itulah kerja yang anda terima. Kami tidak mengenakan kedua-duanya.",
+      },
+    ],
+    zh: [
+      {
+        question: "邻居付 RM99，我却报价 RM220，是服务不一样吗？",
+        answer: "不是 —— 是机器不一样。RM99 是 1.0 到 1.5 匹壁挂机；RM220 是同一台壁挂机 2.0 匹的化学清洗，或天花机的清洗。把价格对着标签上的型号来问，两个数字就不再打架。",
+      },
+      {
+        question: "保养价格含冷媒吗？",
+        answer: "不含，也不应该含。只有检漏确认不足后才加冷媒，价格看冷媒种类和匹数 —— 1.0 到 1.5 匹壁挂机加 R32 是 RM130 到 RM150。悄悄把冷媒包进保养的价格，等于让所有人为大多数人根本不需要的项目付钱。",
+      },
+      {
+        question: "RM88 检测费会从维修费里扣掉吗？",
+        answer: "会，前提是同次上门继续维修。如果您想先考虑，RM88 就是查出毛病这件事的费用 —— 诊断本身也是您已经拿到的服务。两项不会同时收。",
       },
     ],
   },

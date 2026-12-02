@@ -116,6 +116,38 @@ const post: BlogPost = {
           "None of these adds much to the price of a good installation. All of them add years to the machine — and the difference between a RM250 installation and a RM199 one is usually one of these five.",
         ],
       },
+      {
+        heading: "What to ask before you sign the installation",
+        paragraphs: [
+          "You cannot watch the whole job, and you should not have to. Six questions, asked before the day, separate an installer who knows the procedure from one who knows the price list. The answers are short and specific, which is the point — a vague answer to any of them is the answer.",
+        ],
+        bullets: [
+          "Will you vacuum with a pump and gauge, and for how long? Anything under ten minutes on a fresh line set is a shortcut.",
+          "Is the price for the pipe run in my flat, and what do extra feet cost per foot?",
+          "Where will the drain discharge, and can I see the fall before you close the trunking?",
+          "What clearance does the outdoor unit need, and does this ledge give it?",
+          "Is there a dedicated circuit and a proper isolator, or is this going to share one?",
+          "Will you show me the pressure readings and the drain test before you leave?",
+        ],
+      },
+      {
+        heading: "What each mistake costs to put right afterwards",
+        paragraphs: [
+          "Every item on this page is cheaper to prevent than to correct, and the correction almost never looks like the original mistake. A missing vacuum turns into a leak you pay to find. A flat drain turns into a stained ceiling. This table is the translation.",
+        ],
+        table: {
+          head: ["Mistake", "What you notice, and when", "What fixing it takes"],
+          rows: [
+            ["No vacuum", "Weak cooling within a year; ice on the coil", "Leak test, vacuum, recharge — a gas top-up plus labour"],
+            ["Wrong charge for pipe length", "Never cools properly, or trips on hot days", "Recover, weigh in the correct charge"],
+            ["Drain with no fall", "Drip from the casing in 3–6 months", "Re-route the drain; a wash to clear the slime"],
+            ["Unit not level", "Water at one corner, random stops", "Re-level and re-seal — a short revisit"],
+            ["Boxed-in outdoor unit", "Hot air, high current, early failure", "Relocate the unit; quoted per site"],
+            ["Light brackets", "Vibration, then a sagging or fallen unit", "New brackets and fixings; quoted"],
+            ["No commissioning", "You discover the fault months later", "A diagnostic visit at RM88"],
+          ],
+        },
+      },
     ],
     ms: [
       {
@@ -202,6 +234,38 @@ const post: BlogPost = {
           "Tiada satu pun daripada ini menambah banyak pada harga pemasangan yang baik. Semuanya menambah tahun pada mesin — dan perbezaan antara pemasangan RM250 dan RM199 biasanya salah satu daripada lima ini.",
         ],
       },
+      {
+        heading: "Apa yang perlu ditanya sebelum menandatangani pemasangan",
+        paragraphs: [
+          "Anda tidak boleh menonton seluruh kerja, dan tidak sepatutnya perlu. Enam soalan, ditanya sebelum hari itu, memisahkan pemasang yang tahu prosedur daripada yang tahu senarai harga. Jawapannya pendek dan khusus, dan itulah maksudnya — jawapan kabur kepada mana-mana satu daripadanya sudah pun jawapannya.",
+        ],
+        bullets: [
+          "Adakah anda akan memvakum dengan pam dan tolok, dan berapa lama? Kurang sepuluh minit pada set paip baharu ialah jalan pintas.",
+          "Adakah harga itu untuk laluan paip di rumah saya, dan berapa kos setiap kaki tambahan?",
+          "Di mana saliran akan dilepaskan, dan bolehkah saya lihat cerunnya sebelum trunking ditutup?",
+          "Berapa ruang yang diperlukan unit luaran, dan adakah birai ini memberikannya?",
+          "Adakah ada litar khusus dan pengasing yang betul, atau ia akan berkongsi satu?",
+          "Adakah anda akan tunjukkan bacaan tekanan dan ujian saliran sebelum pergi?",
+        ],
+      },
+      {
+        heading: "Berapa kos membetulkan setiap kesilapan kemudian",
+        paragraphs: [
+          "Setiap perkara di halaman ini lebih murah dicegah daripada dibetulkan, dan pembetulannya hampir tidak pernah kelihatan seperti kesilapan asalnya. Vakum yang tertinggal menjadi kebocoran yang anda bayar untuk dicari. Saliran yang rata menjadi siling berkesan. Jadual ini ialah terjemahannya.",
+        ],
+        table: {
+          head: ["Kesilapan", "Apa yang anda perasan, dan bila", "Apa diperlukan untuk membetulkannya"],
+          rows: [
+            ["Tiada vakum", "Sejuk lemah dalam setahun; ais pada gegelung", "Ujian kebocoran, vakum, isi semula — tambah gas serta buruh"],
+            ["Cas salah untuk panjang paip", "Tidak pernah sejuk betul, atau trip pada hari panas", "Keluarkan dan timbang cas yang betul"],
+            ["Saliran tanpa cerun", "Menitis dari selongsong dalam 3–6 bulan", "Ubah laluan saliran; cucian untuk membersihkan lendir"],
+            ["Unit tidak rata", "Air di satu sudut, berhenti secara rawak", "Ratakan semula dan tutup semula — lawatan singkat"],
+            ["Unit luar terkurung", "Udara panas, arus tinggi, rosak awal", "Pindahkan unit; disebut harga mengikut tapak"],
+            ["Braket ringan", "Getaran, kemudian unit melendut atau jatuh", "Braket dan pengikat baharu; disebut harga"],
+            ["Tiada pentauliahan", "Anda temui kerosakan berbulan kemudian", "Lawatan diagnostik RM88"],
+          ],
+        },
+      },
     ],
     zh: [
       {
@@ -287,6 +351,82 @@ const post: BlogPost = {
           "抽真空，别吹管。按实际管长充填。排水靠重力，永远向下。给室外机留风。用仪表验收，不是用手放在出风口前面。",
           "这五条，好安装里一条也加不了多少钱。它们加的是机器的年份 —— 而 RM250 和 RM199 的差别，通常就是这五条里的某一条。",
         ],
+      },
+      {
+        heading: "签安装单之前，该问的六件事",
+        paragraphs: [
+          "您不可能全程盯着，也不应该需要盯着。提前问六个问题，就能分出哪一种师傅懂流程、哪一种只懂价目表。答案应该是简短而具体的 —— 这正是重点：任何一题答得含糊，本身就是答案。",
+        ],
+        bullets: [
+          "会用真空泵和表抽真空吗？抽多久？新管路不到十分钟，就是偷工。",
+          "这个价含到我家多长的管路？超出每英尺多少钱？",
+          "排水排到哪里？封线槽之前能让我看坡度吗？",
+          "室外机要留多少空间？这个机位给得到吗？",
+          "有没有独立回路和合格的隔离开关，还是要和别人共用？",
+          "离开前会给我看压力读数和排水测试吗？",
+        ],
+      },
+      {
+        heading: "每项错误事后修正要花多少",
+        paragraphs: [
+          "本页每一条，预防都比修正便宜，而修正后的样子几乎从来不像最初那个错误。省掉的抽真空，会变成一笔花钱去找的漏。做平的排水，会变成一片天花水渍。这张表就是翻译。",
+        ],
+        table: {
+          head: ["错误", "您会发现什么、什么时候发现", "修正要做什么"],
+          rows: [
+            ["没抽真空", "一年内冷得弱；盘管结冰", "检漏、抽真空、重新充注 —— 加气加工钱"],
+            ["按管长该补的冷媒没补", "一直不够冷，热天跳机", "回收后按重量重新充注"],
+            ["排水没坡度", "三到六个月后机壳滴水", "改排水走向；清洗清掉黏液"],
+            ["机器没装水平", "一角积水、随机停机", "重新调平并封好 —— 短程回访"],
+            ["室外机被围住", "吹热风、电流高、提早坏", "移机；按现场报价"],
+            ["支架太轻", "先是震动，后来下垂甚至掉落", "换支架与固定件；另行报价"],
+            ["没做调试交付", "几个月后才发现问题", "RM88 检测上门"],
+          ],
+        },
+      },
+    ],
+  },
+  faqs: {
+    en: [
+      {
+        question: "The installer says vacuuming is not necessary on a short pipe run. Is that true?",
+        answer: "No. Moisture and air in the line set combine with refrigerant oil to form acid, and acid attacks the compressor winding. A short run reduces the volume, not the reason. Ten minutes with a pump is the difference between a system that lasts and one that fails at year three.",
+      },
+      {
+        question: "Can I check the installation myself after they leave?",
+        answer: "Four things, all in five minutes: measure the vent temperature against the room (8 to 11 °C colder), watch the drain for a full minute with the unit running, look for water under the indoor unit, and ask for the pressure readings on paper. If any of those is missing, ask before you pay.",
+      },
+      {
+        question: "Our unit was installed badly by the developer. Will you redo it?",
+        answer: "We will, and we quote it as a proper installation minus whatever can be reused — often the brackets and the electrical point. Report the defects to the developer first, because the defect period exists for exactly this, and our photographs help that claim either way.",
+      },
+    ],
+    ms: [
+      {
+        question: "Pemasang kata vakum tidak perlu untuk laluan paip pendek. Betulkah?",
+        answer: "Tidak. Kelembapan dan udara dalam set paip bergabung dengan minyak refrigeran membentuk asid, dan asid menyerang belitan kompressor. Laluan pendek mengurangkan isipadu, bukan sebabnya. Sepuluh minit dengan pam ialah perbezaan antara sistem yang tahan dan yang gagal pada tahun ketiga.",
+      },
+      {
+        question: "Bolehkah saya periksa pemasangan sendiri selepas mereka pergi?",
+        answer: "Empat perkara, semuanya dalam lima minit: ukur suhu lubang angin berbanding bilik (8 hingga 11 °C lebih sejuk), perhatikan saliran selama satu minit penuh dengan unit berjalan, cari air di bawah unit dalaman, dan minta bacaan tekanan secara bertulis. Jika mana-mana satu tiada, tanya sebelum membayar.",
+      },
+      {
+        question: "Unit kami dipasang teruk oleh pemaju. Adakah anda akan buat semula?",
+        answer: "Kami akan, dan kami sebut harga sebagai pemasangan yang betul tolak apa yang boleh digunakan semula — selalunya braket dan titik elektrik. Laporkan kecacatan kepada pemaju dahulu, kerana tempoh kecacatan wujud untuk perkara ini, dan gambar kami membantu tuntutan itu sama ada.",
+      },
+    ],
+    zh: [
+      {
+        question: "师傅说管路短，不用抽真空。这是真的吗？",
+        answer: "不是。管路里的水汽和空气会与冷冻油结合成酸，酸会侵蚀压缩机绕组。管路短只是量少，理由并没有消失。用泵抽十分钟，就是「能用」和「第三年坏」之间的差别。",
+      },
+      {
+        question: "他们走后，我自己能检查安装吗？",
+        answer: "四项，五分钟内做完：量出风与室温差（低 8 到 11 °C）、开着机盯排水一整分钟、看室内机下面有没有水、把压力读数要成书面。少任何一项，付钱之前先问。",
+      },
+      {
+        question: "我们的机器是发展商装坏的，你们会重做吗？",
+        answer: "会，报价按一次正规安装扣除还能沿用的部分 —— 通常是支架和电源点。请先向发展商报缺陷，缺陷责任期就是为此而设，我们的照片对这项索赔也有帮助。",
       },
     ],
   },

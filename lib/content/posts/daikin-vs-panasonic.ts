@@ -75,6 +75,36 @@ const post: BlogPost = {
           "Whatever you choose, budget for the installation and the servicing, not just the box. A RM1,700 unit installed badly costs more over ten years than a RM1,900 unit installed properly.",
         ],
       },
+      {
+        heading: "The comparison in one table",
+        paragraphs: [
+          "If you have read everything above and want the decision compressed into something you can screenshot and send to your partner, this is it. It is not a verdict — it is the same five trade-offs, separated so you can see which one you actually care about. Nothing here is a claim about a model we have not seen in a Malaysian catalogue.",
+        ],
+        table: {
+          head: ["What matters", "Daikin", "Panasonic"],
+          rows: [
+            ["Spare parts from independent shops", "Widest range, usually same week", "Available, narrower range"],
+            ["Any technician can diagnose it", "Yes, faults well documented", "Yes, newer boards need the manual"],
+            ["Indoor noise at low fan speed", "Good", "Usually quieter"],
+            ["Air volume at the same setting", "Moves a little more air", "Gentler airflow"],
+            ["Most common failure we see", "Drains, older fan bearings", "Boards and sensors on inverters"],
+            ["Both fail from", "A coil that is never washed", "A coil that is never washed"],
+          ],
+        },
+      },
+      {
+        heading: "The costs nobody puts in the comparison",
+        paragraphs: [
+          "The purchase price is roughly a third of what a unit costs you over ten years. The rest is installation, servicing and the two or three repairs that are normal for any machine running eight hours a night in Malaysian air. Two units at the same price can differ by a thousand ringgit over a decade on those three lines alone.",
+        ],
+        bullets: [
+          "Installation: a proper vacuum, a flare torqued to spec and a drain with the right fall. Skipping any of them costs a repair within two years, on either brand.",
+          "Pipe run: the first 7 ft is included; beyond that, copper is charged per foot. A long run that is not topped up with gas runs weak forever.",
+          "Servicing: RM99 to RM160 twice a year beats RM220 once every four years, on both brands, every time.",
+          "Parts: a board is the expensive part on either brand; a capacitor is the cheap one. Knowledge of which you are being quoted for matters more than the logo.",
+          "Warranty: ours is one month on workmanship, written on the quote. The manufacturer's warranty is separate and does not cover a bad installation.",
+        ],
+      },
     ],
     ms: [
       {
@@ -117,6 +147,36 @@ const post: BlogPost = {
         paragraphs: [
           "Jika anda membeli untuk disewa atau untuk unit yang mahu disimpan melebihi sepuluh tahun, pilih jenama yang alat gantinya ada berhampiran anda — di kebanyakan tempat di Malaysia itu Daikin. Jika anda membeli untuk bilik sendiri dan kesenyapan malam lebih penting daripada kebolehbaikan, model permulaan Panasonic ialah pilihan yang wajar.",
           "Apa pun pilihan anda, peruntukkan bajet untuk pemasangan dan servis, bukan kotak sahaja. Unit RM1,700 yang dipasang teruk menelan kos lebih besar dalam sepuluh tahun daripada unit RM1,900 yang dipasang dengan betul.",
+        ],
+      },
+      {
+        heading: "Perbandingan dalam satu jadual",
+        paragraphs: [
+          "Jika anda sudah membaca semuanya dan mahu keputusan itu dipadatkan menjadi sesuatu yang boleh ditangkap skrin dan dihantar kepada pasangan anda, inilah dia. Ia bukan keputusan muktamad — ia lima timbal balik yang sama, dipisahkan supaya anda nampak mana yang benar-benar anda pedulikan. Tiada satu pun di sini dakwaan tentang model yang belum kami lihat dalam katalog Malaysia.",
+        ],
+        table: {
+          head: ["Apa yang penting", "Daikin", "Panasonic"],
+          rows: [
+            ["Alat ganti dari kedai bebas", "Paling luas, biasanya minggu sama", "Ada, julat lebih sempit"],
+            ["Juruteknik biasa boleh mendiagnosis", "Boleh, kerosakan didokumenkan baik", "Boleh, papan baharu perlu manual"],
+            ["Bunyi dalaman pada kelajuan rendah", "Baik", "Biasanya lebih senyap"],
+            ["Isipadu udara pada tetapan sama", "Sedikit lebih banyak", "Aliran lebih lembut"],
+            ["Kerosakan paling biasa kami lihat", "Saliran, galas kipas model lama", "Papan dan sensor pada inverter"],
+            ["Kedua-duanya rosak kerana", "Gegelung yang tidak pernah dicuci", "Gegelung yang tidak pernah dicuci"],
+          ],
+        },
+      },
+      {
+        heading: "Kos yang tiada dalam perbandingan",
+        paragraphs: [
+          "Harga beli hanyalah kira-kira satu pertiga daripada kos unit selama sepuluh tahun. Selebihnya ialah pemasangan, servis dan dua atau tiga pembaikan yang normal bagi mana-mana mesin yang berjalan lapan jam setiap malam dalam udara Malaysia. Dua unit pada harga yang sama boleh berbeza seribu ringgit dalam sedekad hanya pada tiga perkara itu.",
+        ],
+        bullets: [
+          "Pemasangan: vakum yang betul, flare diketatkan mengikut spesifikasi dan saliran dengan cerun yang betul. Tersilap mana-mana satu, pembaikan dalam dua tahun, pada kedua-dua jenama.",
+          "Laluan paip: 7 kaki pertama termasuk; selebihnya, tembaga dicaj setiap kaki. Laluan panjang yang tidak ditambah gas akan lemah selamanya.",
+          "Servis: RM99 hingga RM160 dua kali setahun mengalahkan RM220 sekali setiap empat tahun, pada kedua-dua jenama, setiap kali.",
+          "Alat ganti: papan ialah bahagian mahal pada kedua-dua jenama; kapasitor yang murah. Mengetahui yang mana satu anda disebut harga lebih penting daripada logo.",
+          "Waranti: kerja tangan kami sebulan, tertulis dalam sebut harga. Waranti pengeluar berasingan dan tidak melindungi pemasangan yang buruk.",
         ],
       },
     ],
@@ -162,6 +222,80 @@ const post: BlogPost = {
           "如果是买来出租，或打算用超过十年，选附近零件充足的牌子 —— 在马来西亚大部分地区就是 Daikin。如果是自己房间、夜里安静比可修性更重要，Panasonic 的入门机是合理的选择。",
           "不管选哪个，预算要留给安装和保养，不是只留给那台机器。装得烂的 RM1,700，十年下来比装得好的 RM1,900 更贵。",
         ],
+      },
+      {
+        heading: "一张表看完对比",
+        paragraphs: [
+          "如果您已经读到这里，只想要一个可以截图发给另一半的结论，就是这个。它不是判决 —— 同样是那五组取舍，只是拆开摆出来，让您看清自己真正在意哪一项。这里没有任何一句是在讲我们没在马来西亚目录里见过的机型。",
+        ],
+        table: {
+          head: ["看重的点", "Daikin", "Panasonic"],
+          rows: [
+            ["独立零件店供应", "最广，通常当周有货", "有，但范围较窄"],
+            ["普通技师能否诊断", "能，故障资料齐全", "能，新电板要查手册"],
+            ["低风量时室内噪音", "良好", "通常更安静"],
+            ["同档位的风量", "略大一些", "气流更柔"],
+            ["我们最常见的故障", "排水、旧机风轮轴承", "变频机的电板与传感器"],
+            ["两者共同的死因", "从来不洗盘管", "从来不洗盘管"],
+          ],
+        },
+      },
+      {
+        heading: "对比表里从来不写的成本",
+        paragraphs: [
+          "买入价大约只占一台机器十年总花费的三分之一。其余是安装、保养，以及在马来西亚空气里每晚运转八小时、任何机器都躲不掉的两次小修。同价位两台机器，光这三项，十年下来就能差上一千令吉。",
+        ],
+        bullets: [
+          "安装：该抽的真空、该按规格上的扭力、该有的排水坡度。少任何一项，两年内就要修，两个牌子都一样。",
+          "管线：首 7 英尺含在价内，之后铜管按尺计费。长管路若不补冷媒，会一直冷得软弱。",
+          "保养：一年两次 RM99 到 RM160，永远胜过四年一次 RM220，两个牌子都一样。",
+          "零件：电板是两家的贵零件，电容是便宜的那个。知道报价报的是哪一个，比看商标重要。",
+          "保修：我们的工艺保修是一个月，写在报价单上。原厂保修是另一回事，并不保障装得不好的工程。",
+        ],
+      },
+    ],
+  },
+  faqs: {
+    en: [
+      {
+        question: "Do you service both brands? Which do you see more of?",
+        answer: "We service both, along with 19 other brands in Malaysia, at the same price per unit — servicing is not priced by badge. Daikin is the more common unit in KL and Selangor, so we replace more Daikin fan bearings; but the fault we repair most often on either brand is a drain that was never flushed.",
+      },
+      {
+        question: "Which brand is better for a rental unit?",
+        answer: "The one whose parts are stocked near the unit, because a rental cannot wait two weeks for a board. In most of the Klang Valley that is Daikin, which is also why a tenant recognises it. For a quiet bedroom you live in yourself, Panasonic at low fan speed is the more comfortable of the two.",
+      },
+      {
+        question: "Is a cheap inverter from either brand a risk?",
+        answer: "The board is, not the brand. Entry-level inverter models from both use proprietary control boards that cost a meaningful fraction of a new unit to replace, and they are less likely to be held by an independent parts shop. If a repair is quoted above roughly half the price of a new unit, replacement is the honest recommendation — and we say so before doing the work.",
+      },
+    ],
+    ms: [
+      {
+        question: "Adakah anda servis kedua-dua jenama? Mana lebih banyak anda lihat?",
+        answer: "Kami servis kedua-duanya, bersama 19 jenama lain di Malaysia, pada harga sama seunit — servis tidak dihargakan mengikut lambang. Daikin lebih biasa di KL dan Selangor, jadi lebih banyak galas kipas Daikin yang kami ganti; tetapi kerosakan yang paling kerap kami baiki pada kedua-dua jenama ialah saliran yang tidak pernah dikumbah.",
+      },
+      {
+        question: "Jenama mana lebih baik untuk unit sewa?",
+        answer: "Yang alat gantinya ada stok berhampiran unit itu, kerana rumah sewa tidak boleh menunggu dua minggu untuk papan kawalan. Di kebanyakan Lembah Klang itu Daikin, dan itulah juga sebab penyewa mengenalinya. Untuk bilik tidur sendiri yang tenang, Panasonic pada kelajuan kipas rendah lebih selesa antara keduanya.",
+      },
+      {
+        question: "Adakah inverter murah daripada mana-mana jenama berisiko?",
+        answer: "Papannya, bukan jenamanya. Model inverter peringkat masuk daripada kedua-dua jenama menggunakan papan kawalan proprietari yang kosnya sebahagian besar harga unit baharu, dan lebih jarang disimpan kedai alat ganti bebas. Jika pembaikan disebut melebihi kira-kira separuh harga unit baharu, penggantian ialah cadangan yang jujur — dan kami katakan sebelum kerja bermula.",
+      },
+    ],
+    zh: [
+      {
+        question: "两个牌子你们都做吗？哪个见得多？",
+        answer: "都做，连同马来西亚另外 19 个品牌，按台同价 —— 保养不按商标定价。吉隆坡与雪兰莪 Daikin 的数量更多，所以我们换的 Daikin 风轮轴承更多；但两个牌子上我们修得最多的，都是从来没疏通过的排水管。",
+      },
+      {
+        question: "出租房用哪个牌子更好？",
+        answer: "用零件在附近有货的那个，因为出租房等不了两周的电板。在巴生谷多数地区就是 Daikin，租客也认得它。若是您自己睡的安静卧室，低风量下 Panasonic 更舒服。",
+      },
+      {
+        question: "两个牌子的便宜变频机有风险吗？",
+        answer: "风险在电板，不在牌子。两个牌子的入门变频机都用专用控制板，换一块的价格占新机相当大比例，独立零件店也较少备货。如果维修报价超过新机价的一半左右，换新才是诚实的建议 —— 我们会在动手前说清楚。",
       },
     ],
   },

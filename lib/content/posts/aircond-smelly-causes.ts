@@ -74,6 +74,35 @@ const post: BlogPost = {
           "And if the unit sits in a room that is never aired — a store room, a guest room — run it for twenty minutes once a month. A machine that never runs grows the same biofilm, just more slowly.",
         ],
       },
+      {
+        heading: "The smell chart — match it before you book anything",
+        paragraphs: [
+          "People describe six different smells as musty, and two of them are not the air-cond at all. Matching what you actually smell to the surface it comes from saves a visit: a sewage smell in a bathroom-adjacent room is a floor trap, and no amount of chemical washing will change it.",
+        ],
+        table: {
+          head: ["What it smells like", "Where it comes from", "What deals with it"],
+          rows: [
+            ["Damp towel, wet laundry", "Biofilm on the coil and blower wheel", "Chemical wash including the blower"],
+            ["Sour milk, old socks", "Standing water in the drain pan", "Wash plus a proper drain flush"],
+            ["Sewage, drain", "Floor trap, sink trap or a shared stack", "Plumbing, not the air-cond"],
+            ["Sweet, solvent, faint chemical", "Possible refrigerant leak", "Leak test before anything else"],
+            ["Hot plastic, burning dust", "Electrical fault or a dust-burning heater", "Switch off and stop — a real emergency"],
+            ["Cigarette, cooking, traffic", "Air drawn in from outside", "Ventilation and filtration, not washing"],
+          ],
+        },
+      },
+      {
+        heading: "Why the spray and the anti-bacterial button do not fix it",
+        paragraphs: [
+          "Every appliance shop sells a can of coil cleaner, and every remote has a dry or anti-bacterial mode. Both do something. Neither removes the layer the smell actually lives in, which is a film of biofilm and dust that has bonded to the fins and the blower blades.",
+        ],
+        bullets: [
+          "A spray reaches the front face of the coil only; the blower wheel, where most of the smell is, is behind it.",
+          "The anti-bacterial mode dries the coil. It does not dissolve the film, and on a badly fouled unit it bakes it on.",
+          "A fragrance bomb hides the smell for a week and adds another layer to the same surface.",
+          "Running the unit on fan for an hour helps only if the coil is already clean — otherwise it spreads the smell through the room.",
+        ],
+      },
     ],
     ms: [
       {
@@ -116,6 +145,35 @@ const post: BlogPost = {
         paragraphs: [
           "Jalankan kipas lima belas minit selepas penyejukan dimatikan pada petang lembap, supaya gegelung kering sebelum bilik kering. Cuci penapis setiap tiga hingga empat minggu. Jangan tutup bilik rapat dengan unit berjalan pada pemasa dan tingkap tertutup berminggu-minggu.",
           "Dan jika unit berada di bilik yang tidak pernah dibuka — bilik simpanan, bilik tetamu — jalankannya dua puluh minit sebulan sekali. Mesin yang tidak pernah berjalan tetap menumbuhkan biofilm yang sama, cuma lebih perlahan.",
+        ],
+      },
+      {
+        heading: "Jadual bau — padankan dahulu sebelum menempah apa-apa",
+        paragraphs: [
+          "Orang menyebut enam bau berbeza sebagai hapak, dan dua daripadanya bukan daripada aircond langsung. Memadankan apa yang anda hidu dengan permukaan asalnya menjimatkan satu lawatan: bau najis di bilik bersebelahan bilik air ialah perangkap lantai, dan tiada cucian kimia mengubahnya.",
+        ],
+        table: {
+          head: ["Baunya seperti", "Dari mana asalnya", "Apa yang menyelesaikannya"],
+          rows: [
+            ["Tuala lembap, baju basah", "Biofilm pada gegelung dan roda blower", "Cucian kimia termasuk blower"],
+            ["Susu masam, stoking lama", "Air bertakung dalam dulang saliran", "Cucian serta kumbahan saliran yang betul"],
+            ["Najis, longkang", "Perangkap lantai, perangkap sinki atau paip kongsi", "Paip, bukan aircond"],
+            ["Manis, pelarut, kimia samar", "Kemungkinan kebocoran refrigeran", "Ujian kebocoran sebelum apa-apa"],
+            ["Plastik panas, habuk terbakar", "Kerosakan elektrik atau elemen pemanas berhabuk", "Matikan dan berhenti — kecemasan sebenar"],
+            ["Rokok, masakan, jalan raya", "Udara ditarik dari luar", "Pengudaraan dan penapisan, bukan cucian"],
+          ],
+        },
+      },
+      {
+        heading: "Kenapa semburan dan butang anti-bakteria tidak menyelesaikannya",
+        paragraphs: [
+          "Setiap kedai barangan elektrik menjual tin pencuci gegelung, dan setiap remote ada mod kering atau anti-bakteria. Kedua-duanya melakukan sesuatu. Namun tiada satu pun membuang lapisan tempat bau itu sebenarnya tinggal, iaitu filem biofilm dan habuk yang sudah melekat pada sirip dan bilah blower.",
+        ],
+        bullets: [
+          "Semburan hanya sampai ke muka depan gegelung; roda blower, tempat kebanyakan bau berada, ada di belakangnya.",
+          "Mod anti-bakteria mengeringkan gegelung. Ia tidak melarutkan filem itu, dan pada unit yang sangat kotor ia memanggangnya.",
+          "Pewangi menutup bau selama seminggu dan menambah satu lagi lapisan pada permukaan yang sama.",
+          "Menjalankan unit pada mod kipas selama sejam hanya membantu jika gegelung sudah bersih — jika tidak, ia menyebarkan bau ke seluruh bilik.",
         ],
       },
     ],
@@ -161,6 +219,79 @@ const post: BlogPost = {
           "潮湿的傍晚，关掉制冷后让风扇再跑十五分钟，让盘管在房间之前先干。三到四周洗一次滤网。别长期关着窗、用定时器让机器空转。",
           "机器待在从不通风的房间 —— 储藏室、客房 —— 每月开二十分钟。从不运转的机器，照样长同一层生膜，只是慢一点。",
         ],
+      },
+      {
+        heading: "气味对照表 —— 预约之前先对号入座",
+        paragraphs: [
+          "大家把六种不同的气味都叫「霉味」，而其中两种根本不是冷气的问题。把您闻到的味道对上它来自的表面，可以省掉一趟上门：浴室隔壁房间的污水味来自地漏，洗多少次冷气都不会改变。",
+        ],
+        table: {
+          head: ["闻起来像", "来自哪里", "该怎么处理"],
+          rows: [
+            ["湿毛巾、没晾干的衣服", "盘管与风轮上的生物膜", "含风轮的化学清洗"],
+            ["酸牛奶、旧袜子", "接水盘里的积水", "清洗 + 正经疏通排水"],
+            ["下水道、污水", "地漏、洗手盆存水弯或共用立管", "是管道问题，不是冷气"],
+            ["甜味、溶剂味、淡淡化学味", "可能是冷媒泄漏", "先检漏，再谈其他"],
+            ["塑料烧焦、灰尘烧焦", "电气故障或积尘的电加热", "立刻停机 —— 这是真的紧急"],
+            ["香烟、油烟、马路味", "从外面吸进来的空气", "靠通风与过滤，不是靠洗"],
+          ],
+        },
+      },
+      {
+        heading: "为什么喷罐和抗菌键治不好它",
+        paragraphs: [
+          "每间电器店都卖盘管清洁喷剂，每支遥控都有干燥或抗菌模式。两者都做了点什么，但都没有去掉气味真正居住的那一层 —— 已经黏在翅片和风轮叶片上的生物膜与灰尘。",
+        ],
+        bullets: [
+          "喷剂只到盘管正面；气味主要在后面的风轮上。",
+          "抗菌模式只是把盘管吹干。它不溶解那层膜，遇到很脏的机器反而是把它烤上去。",
+          "香氛弹把味道盖住一星期，同时在同一个表面又加了一层。",
+          "开送风一小时只有在盘管已经干净时才有用；否则它把气味吹满整个房间。",
+        ],
+      },
+    ],
+  },
+  faqs: {
+    en: [
+      {
+        question: "Will one chemical wash stop the smell for good?",
+        answer: "Usually for a year, which is why we recommend one wash a year rather than a fragrance treatment every quarter. It comes back sooner if the drain is not draining, if the room is never aired, or if the unit is run with the windows shut for weeks — those are the three things that rebuild the film.",
+      },
+      {
+        question: "Can I just clean the coil with vinegar or a DIY spray?",
+        answer: "You can clean the filter and the accessible front of the coil, and it will help for a few weeks. What you cannot reach is the blower wheel, the back of the coil and the drain pan — and those are where a persistent smell lives. A DIY job that wets the electrics without isolating them is also the most common way people turn a smell into a repair.",
+      },
+      {
+        question: "The smell is only in one room, and that unit is off. What is it?",
+        answer: "Then it is probably not the unit. Check the drain from the floor above, a bathroom extractor that discharges into the ceiling void, a floor trap that has dried out, or standing water under a sink. If it persists with the unit switched off at the breaker, the air-cond is not the source and washing it will not help.",
+      },
+    ],
+    ms: [
+      {
+        question: "Adakah satu cucian kimia menghilangkan bau itu selamanya?",
+        answer: "Biasanya selama setahun, dan itulah sebabnya kami mencadangkan satu cucian setahun dan bukan rawatan pewangi setiap suku tahun. Ia kembali lebih awal jika saliran tidak mengalir, jika bilik tidak pernah dibuka tingkap, atau jika unit dijalankan dengan tingkap tertutup berminggu-minggu — itulah tiga perkara yang membina semula filem itu.",
+      },
+      {
+        question: "Bolehkah saya cuci gegelung dengan cuka atau semburan DIY?",
+        answer: "Anda boleh cuci penapis dan bahagian hadapan gegelung yang boleh dicapai, dan ia membantu untuk beberapa minggu. Yang tidak dapat dicapai ialah roda blower, belakang gegelung dan dulang saliran — dan di situlah bau yang berterusan tinggal. Kerja DIY yang membasahi bahagian elektrik tanpa mengasingkannya juga cara paling biasa orang menukar bau kepada pembaikan.",
+      },
+      {
+        question: "Bau hanya di satu bilik, dan unit bilik itu dimatikan. Apa itu?",
+        answer: "Maka ia mungkin bukan unit itu. Periksa saliran dari tingkat atas, pengekstrak bilik air yang melepaskan ke dalam siling, perangkap lantai yang sudah kering, atau air bertakung di bawah sinki. Jika ia kekal walaupun unit dimatikan pada pemutus, aircond bukan puncanya dan mencucinya tidak akan membantu.",
+      },
+    ],
+    zh: [
+      {
+        question: "一次化学清洗能永久解决味道吗？",
+        answer: "通常能撑一年，这也是我们建议一年洗一次、而不是每季做一次香氛的原因。若排水不畅、房间从不通风，或门窗紧闭连开数周，味道会提早回来 —— 反复长膜的就是这三件事。",
+      },
+      {
+        question: "可以用醋或市售喷剂自己清盘管吗？",
+        answer: "滤网和盘管正面可以，能顶几周。够不到的是风轮、盘管背面和接水盘 —— 而持续的气味就在那里。DIY 时没断电就把电气部位弄湿，也是把「味道」变成「维修」最常见的方式。",
+      },
+      {
+        question: "只有一个房间有味道，而那台的机器是关着的？",
+        answer: "那大概率不是它。检查楼上的排水、把废气排进天花夹层的浴室抽风机、已经干涸的地漏，或洗手盆下面的积水。如果关掉电闸后味道仍在，冷气不是源头，洗它也没用。",
       },
     ],
   },
