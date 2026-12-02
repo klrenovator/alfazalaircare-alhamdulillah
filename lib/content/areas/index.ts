@@ -67,6 +67,12 @@ import {
   sungaiBesi,
 } from "@/lib/content/areas/kl-expansion-b";
 import {
+  elmina,
+  kapar,
+  meru,
+  setiaEcoPark,
+} from "@/lib/content/areas/selangor-expansion-e";
+import {
   denaiAlam,
   mutiaraDamansara,
   pandanIndah,
@@ -203,6 +209,10 @@ export const areas: AreaContent[] = [
   tropicana,
   mutiaraDamansara,
   denaiAlam,
+  setiaEcoPark,
+  elmina,
+  meru,
+  kapar,
 
   // ── Federal territory ───────────────────────────────────────────────────
   putrajaya,
