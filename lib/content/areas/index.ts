@@ -67,6 +67,13 @@ import {
   sungaiBesi,
 } from "@/lib/content/areas/kl-expansion-b";
 import {
+  denaiAlam,
+  mutiaraDamansara,
+  pandanIndah,
+  pandanPerdana,
+  tropicana,
+} from "@/lib/content/areas/selangor-expansion-d";
+import {
   balakong,
   bandarMahkotaCheras,
   beranang,
@@ -191,6 +198,11 @@ export const areas: AreaContent[] = [
   serdang,
   tamanEquine,
   beranang,
+  pandanIndah,
+  pandanPerdana,
+  tropicana,
+  mutiaraDamansara,
+  denaiAlam,
 
   // ── Federal territory ───────────────────────────────────────────────────
   putrajaya,
