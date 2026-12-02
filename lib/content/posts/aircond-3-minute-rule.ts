@@ -79,6 +79,37 @@ const post: BlogPost = {
           ],
         },
 
+      {
+        heading: "When the rule applies, and when it is irrelevant",
+        paragraphs: [
+          "The three-minute wait protects the compressor during a rapid restart. In five of the situations below it matters, and in the last two it is a distraction from a real fault.",
+        ],
+        table: {
+          head: ["Situation", "Does the wait apply", "What to do"],
+          rows: [
+            ["Switching off and straight back on", "Yes", "Wait; the unit may also wait for you"],
+            ["Power cut that lasts a few seconds", "Yes", "Leave the unit off for three minutes after supply returns"],
+            ["Breaker tripped and reset", "Yes, and find out why it tripped", "Reset once; if it trips again, stop and call"],
+            ["Adjusting the thermostat upward", "No — the compressor may cycle, the board handles it", "Nothing"],
+            ["Inverter unit ramping down slowly", "No, that is normal modulation", "Nothing"],
+            ["Unit that will not start at all, minutes later", "Not the rule — that is a fault", "Check the remote, then the breaker, then call"],
+          ],
+        },
+      },
+      {
+        heading: "Four signs it is not the protection",
+        paragraphs: [
+          "People learn about the rule and then explain every failure with it. If any of these four is true, the three minutes are not the problem.",
+        ],
+        bullets: [
+          "It has been off for an hour and still will not start.",
+          "The indoor fan runs, but the outdoor unit never does.",
+          "The breaker trips within seconds of starting, every time.",
+          "It runs for a while and then stops, and never comes back on its own.",
+          "The display is blank, or the remote does not reach the unit at all — change the batteries first.",
+          "Watch the outdoor fan when it does start: ten seconds of spin and then a stop is a pressure switch or a board, not the wait, and it will behave the same at midnight as at noon.",
+        ],
+      },
     ],
     ms: [
       {
@@ -132,6 +163,37 @@ const post: BlogPost = {
           ],
         },
 
+      {
+        heading: "Bila peraturan terpakai, dan bila ia tidak relevan",
+        paragraphs: [
+          "Tiga minit menunggu melindungi kompressor semasa permulaan semula yang cepat. Dalam lima situasi di bawah ia penting, dan dalam dua yang terakhir ia mengalihkan perhatian daripada kerosakan sebenar.",
+        ],
+        table: {
+          head: ["Situasi", "Adakah menunggu terpakai", "Apa yang perlu dibuat"],
+          rows: [
+            ["Matikan dan hidupkan semula terus", "Ya", "Tunggu; unit pun mungkin menunggu anda"],
+            ["Gangguan bekalan beberapa saat", "Ya", "Biarkan unit mati tiga minit selepas bekalan kembali"],
+            ["Pemutus melantik dan direset", "Ya, dan cari sebabnya", "Reset sekali; jika melantik lagi, berhenti dan hubungi"],
+            ["Menaikkan termostat", "Tidak — kompressor boleh berkitar, papan mengendalikannya", "Tiada"],
+            ["Unit inverter menurun perlahan", "Tidak, itu modulasi normal", "Tiada"],
+            ["Unit tidak mahu hidup langsung, beberapa minit kemudian", "Bukan peraturan ini — itu kerosakan", "Periksa remote, kemudian pemutus, kemudian hubungi"],
+          ],
+        },
+      },
+      {
+        heading: "Empat tanda ia bukan perlindungan",
+        paragraphs: [
+          "Orang belajar tentang peraturan ini dan kemudian menjelaskan setiap kegagalan dengannya. Jika mana-mana daripada empat ini benar, tiga minit itu bukan masalahnya.",
+        ],
+        bullets: [
+          "Ia sudah mati sejam dan masih tidak mahu hidup.",
+          "Kipas dalaman berjalan, tetapi unit luaran tidak pernah berjalan.",
+          "Pemutus melantik dalam beberapa saat selepas bermula, setiap kali.",
+          "Ia berjalan sekejap kemudian berhenti, dan tidak pernah hidup sendiri semula.",
+          "Paparan kosong, atau remote langsung tidak sampai ke unit — tukar bateri dahulu.",
+          "Perhati kipas luaran apabila ia benar-benar bermula: sepuluh saat berpusing kemudian berhenti ialah suis tekanan atau papan, bukan waktu menunggu, dan ia akan berkelakuan sama pada tengah malam dan tengah hari.",
+        ],
+      },
     ],
     zh: [
       {
@@ -185,12 +247,87 @@ const post: BlogPost = {
           ],
         },
 
+      {
+        heading: "什么时候适用，什么时候根本无关",
+        paragraphs: [
+          "三分钟保护的是「太快重启」时的压缩机。下面六种情况里，前三种它有用，后三种它只是在转移注意力。",
+        ],
+        table: {
+          head: ["情况", "要不要等", "怎么做"],
+          rows: [
+            ["关了马上又开", "要", "等；机器自己可能也在等"],
+            ["只停了几秒的断电", "要", "来电后再让它歇三分钟"],
+            ["跳闸后复位", "要，而且要查为什么跳", "复位一次；再跳就停手叫人来"],
+            ["把温度调高", "不用 —— 压缩机会自己循环，电板管这个", "什么都不用做"],
+            ["变频机缓慢降频", "不用，那是正常调节", "什么都不用做"],
+            ["几分钟后仍然完全不能启动", "不是这条规则 —— 那是故障", "先看遥控，再看电闸，然后打电话"],
+          ],
+        },
+      },
+      {
+        heading: "四个迹象说明问题不在保护",
+        paragraphs: [
+          "人一学会这条规则，就会用它解释所有故障。下面四条只要中一条，三分钟就不是问题所在。",
+        ],
+        bullets: [
+          "已经关了一个小时，还是起不来。",
+          "室内风机在转，室外机从来不转。",
+          "每次一启动，几秒内就跳闸。",
+          "跑一阵就停，而且不会自己再开起来。",
+          "显示屏是黑的，或者遥控根本对不上机器 —— 先换电池。",
+          "真启动起来时看室外风机：转十秒就停，是压力开关或电板，不是那段等待，而且半夜和中午的表现一模一样。",
+        ],
+      },
     ],
   },
   related: {
     services: ["repair", "servicing"],
     problems: ["switchingOff", "notTurningOn"],
   },
-};
+  faqs: {
+    en: [
+      {
+        question: "Does the three-minute rule apply to inverter units?",
+        answer: "Yes, but you will rarely notice it. An inverter unit ramps down instead of stopping dead, so most of its restarts are gentle. The exception is a full power interruption, where the board still protects the compressor on the way back up.",
+      },
+      {
+        question: "Can I damage the compressor by ignoring the rule?",
+        answer: "Once or twice, probably not. Repeated short-cycling is what does the damage: the compressor starts against a pressure it has not had time to equalise, draws a high current, and runs hot. It is the same wear a car takes from flooring the throttle from cold.",
+      },
+      {
+        question: "The unit clicks and does nothing for three minutes, every time. Is it broken?",
+        answer: "That is usually the protection working exactly as designed, especially on a unit with a short-cycle lockout. If the clicks continue after ten minutes and the outdoor fan never starts, then it is a fault — a capacitor, a board or a pressure switch.",
+      },
+    ],
+    ms: [
+      {
+        question: "Adakah peraturan tiga minit terpakai pada unit inverter?",
+        answer: "Ya, tetapi anda jarang perasannya. Unit inverter menurun perlahan dan bukan berhenti mati, jadi kebanyakan permulaan semulanya lembut. Pengecualian ialah gangguan bekalan penuh, di mana papan tetap melindungi kompressor semasa naik semula.",
+      },
+      {
+        question: "Bolehkah saya merosakkan kompressor dengan mengabaikan peraturan ini?",
+        answer: "Sekali dua, mungkin tidak. Kitaran pendek berulang itulah yang merosakkan: kompressor bermula melawan tekanan yang belum ada masa untuk menyamai, menarik arus tinggi, dan berjalan panas. Ia haus yang sama seperti kereta yang ditekan minyak dari sejuk.",
+      },
+      {
+        question: "Unit berbunyi klik dan tidak berbuat apa-apa selama tiga minit, setiap kali. Adakah ia rosak?",
+        answer: "Itu biasanya perlindungan berfungsi seperti direka, terutamanya pada unit dengan kunci kitaran pendek. Jika klik berterusan selepas sepuluh minit dan kipas luaran tidak pernah bermula, maka ia kerosakan — kapasitor, papan atau suis tekanan.",
+      },
+    ],
+    zh: [
+      {
+        question: "变频机也适用三分钟规则吗？",
+        answer: "适用，但您很少会感觉到。变频机是慢慢降频、不是直接停死，所以大多数重启都很温和。例外是全断电，那来电时电板照样会先保护压缩机。",
+      },
+      {
+        question: "不理这条规则会弄坏压缩机吗？",
+        answer: "一两次大概不会。真正伤机的是反复短循环：压缩机顶着还没平衡的压力启动，电流大、温度高。这和冷车地板油是同一种磨损。",
+      },
+      {
+        question: "每次关机都「咔」一声、三分钟没反应，是坏了吗？",
+        answer: "那通常是保护按设计在工作，尤其是带短循环锁定的机器。如果十分钟后还在咔、室外风机始终不转，那才是故障 —— 电容、电板或压力开关。",
+      },
+    ],
+  },
+  };
 
 export default post;

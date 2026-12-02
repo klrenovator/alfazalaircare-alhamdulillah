@@ -77,6 +77,36 @@ const post: BlogPost = {
           "Written down, that is two paragraphs. Without it, it is a phone call every eighteen months and an argument about who caused what.",
         ],
       },
+      {
+        heading: "Who pays, line by line",
+        paragraphs: [
+          "Rental air-cond arguments are rarely about the machine. They are about a line that nobody wrote down. This is the split most tenancy agreements in Malaysia land on once it is spelled out, and it is worth copying into yours.",
+        ],
+        table: {
+          head: ["Item", "Landlord", "Tenant"],
+          rows: [
+            ["Annual wash and drain flush", "Usually, if the unit was rented out clean", "If the agreement makes servicing the tenant duty"],
+            ["Gas top-up after a leak", "Yes — a leak is a fault in the machine", "No, unless a tenant-caused impact is proven"],
+            ["Filter cleaning", "No", "Yes, monthly, and it is the cheapest habit in the flat"],
+            ["Remote lost or broken", "No", "Yes"],
+            ["Compressor or board failure", "Yes", "No"],
+            ["Unit replaced at end of life", "Yes", "No"],
+          ],
+        },
+      },
+      {
+        heading: "Four clauses that end the argument before it starts",
+        paragraphs: [
+          "These are not legal advice; they are the four sentences that stop a WhatsApp fight in month seven. A tenancy agreement with air-cond in it should say who does what, in words a technician can read.",
+        ],
+        bullets: [
+          "How many units, with model numbers and their condition on the day of handover.",
+          "Who books and pays for the annual service, and what happens if it is skipped for a year.",
+          "That gas is not topped up without a leak check, and who pays for the check.",
+          "A response time for a unit that stops cooling, who the tenant calls first, and what counts as out of hours.",
+          "A photograph of each unit at handover, with the remote in frame, because the state of a filter in March is the whole argument in December.",
+        ],
+      },
     ],
     ms: [
       {
@@ -126,6 +156,36 @@ const post: BlogPost = {
         paragraphs: [
           "Tuan rumah: cucian kimia setahun sekali setiap unit, aturkannya sendiri dan bukan meminta penyewa, dan simpan invois. Penyewa: cuci penapis setiap bulan, laporkan kebocoran pada minggu yang sama, dan jangan jalankan unit dengan tingkap terbuka.",
           "Ditulis, itu dua perenggan. Tanpanya, ia satu panggilan telefon setiap lapan belas bulan dan pertengkaran tentang siapa menyebabkan apa.",
+        ],
+      },
+      {
+        heading: "Siapa bayar, baris demi baris",
+        paragraphs: [
+          "Pertikaian aircond sewaan jarang tentang mesinnya. Ia tentang baris yang tiada siapa tulis. Ini pembahagian yang kebanyakan perjanjian sewa di Malaysia sampai kepadanya setelah dinyatakan, dan ia berbaloi disalin ke dalam perjanjian anda.",
+        ],
+        table: {
+          head: ["Item", "Tuan rumah", "Penyewa"],
+          rows: [
+            ["Cucian tahunan dan kumbahan saliran", "Biasanya, jika unit disewa dalam keadaan bersih", "Jika perjanjian menjadikan servis tugas penyewa"],
+            ["Tambah gas selepas kebocoran", "Ya — kebocoran ialah kerosakan mesin", "Tidak, kecuali kesan daripada perbuatan penyewa dibuktikan"],
+            ["Cucian penapis", "Tidak", "Ya, setiap bulan, dan ia tabiat paling murah di flat itu"],
+            ["Remote hilang atau rosak", "Tidak", "Ya"],
+            ["Kerosakan kompressor atau papan", "Ya", "Tidak"],
+            ["Unit diganti pada akhir hayat", "Ya", "Tidak"],
+          ],
+        },
+      },
+      {
+        heading: "Empat klausa yang menamatkan pertikaian sebelum bermula",
+        paragraphs: [
+          "Ini bukan nasihat undang-undang; ia empat ayat yang menghentikan pergaduhan WhatsApp pada bulan ketujuh. Perjanjian sewa dengan aircond di dalamnya patut menyatakan siapa buat apa, dalam perkataan yang boleh dibaca juruteknik.",
+        ],
+        bullets: [
+          "Berapa unit, dengan nombor model dan keadaan pada hari serah.",
+          "Siapa menempah dan membayar servis tahunan, dan apa berlaku jika ia dilangkau selama setahun.",
+          "Bahawa gas tidak ditambah tanpa pemeriksaan kebocoran, dan siapa membayar pemeriksaan itu.",
+          "Masa tindak balas untuk unit yang berhenti menyejukkan, siapa yang dihubungi penyewa dahulu, dan apa yang dikira sebagai luar waktu.",
+          "Gambar setiap unit semasa serah, dengan remote di dalam bingkai, kerana keadaan penapis pada Mac ialah keseluruhan hujah pada Disember.",
         ],
       },
     ],
@@ -179,12 +239,86 @@ const post: BlogPost = {
           "写下来，就两段话。不写，就是每十八个月一通电话，加一场「到底是谁弄坏的」的争论。",
         ],
       },
+      {
+        heading: "谁付钱，逐行看",
+        paragraphs: [
+          "租房里的冷气争吵，很少是关于机器的，而是关于一条没人写下来的条款。下面这个分法，是马来西亚租约一旦写明之后通常会落到的地方，值得抄进您那份。",
+        ],
+        table: {
+          head: ["项目", "业主", "租户"],
+          rows: [
+            ["年度清洗与疏通排水", "通常是业主，如果交楼时机器是干净的", "若租约把保养定为租户责任"],
+            ["漏气后加冷媒", "业主 —— 漏是机器本身的毛病", "租户，除非能证明是租户造成的"],
+            ["洗滤网", "不用", "租户，每月一次，这是整间屋子最便宜的习惯"],
+            ["遥控丢失或损坏", "不用", "租户"],
+            ["压缩机或电板故障", "业主", "租户不用"],
+            ["机器到寿命换新", "业主", "租户不用"],
+          ],
+        },
+      },
+      {
+        heading: "四条条款，让争吵来不及发生",
+        paragraphs: [
+          "这不是法律意见；这是四句话，能让第七个月那场 WhatsApp 争执打不起来。有冷气的租约，应该用技师看得懂的字眼写清谁做什么。",
+        ],
+        bullets: [
+          "几台机器，型号，以及交楼当天的状况。",
+          "谁预约、谁付年度保养，整年跳过又会怎样。",
+          "加冷媒之前必须先检漏，检漏的钱谁出。",
+          "不冷的响应时间是多久，租户第一时间该打给谁，以及什么算非营业时段。",
+          "交楼时给每台机器拍照，把遥控也拍进去 —— 三月的滤网状态，就是十二月的整场争论。",
+        ],
+      },
     ],
   },
   related: {
     services: ["maintenance", "chemicalWash", "servicing"],
     problems: ["notCooling", "waterLeaking"],
   },
-};
+  faqs: {
+    en: [
+      {
+        question: "Can a landlord deduct cleaning from the deposit?",
+        answer: "Only against damage beyond fair wear, and a dirty filter is not damage — it is maintenance that was never done. What holds up is a condition report with photographs from handover, compared with one taken at the end. Without those, it is one person word against another.",
+      },
+      {
+        question: "How often does a short-stay unit need servicing?",
+        answer: "More often than a home, for a dull reason: it runs long hours, its filters are cleaned by nobody, and guests never report a smell, they just leave a review. Twice a year is the working minimum for a unit averaging six hours a day; four times if it runs near round the clock.",
+      },
+      {
+        question: "A guest broke the remote. Who pays?",
+        answer: "The guest, through the platform deposit or the booking terms, if the breakage is reported with photographs at checkout. If it is discovered two weeks later, it usually becomes the owner cost — which is why short-stay handovers should include a two-minute photograph of each unit.",
+      },
+    ],
+    ms: [
+      {
+        question: "Bolehkah tuan rumah memotong wang deposit untuk cucian?",
+        answer: "Hanya untuk kerosakan melebihi haus wajar, dan penapis kotor bukan kerosakan — ia penyelenggaraan yang tidak pernah dibuat. Yang kukuh ialah laporan keadaan bergambar semasa serah, dibandingkan dengan yang diambil di akhir. Tanpanya, ia satu orang lawan satu orang.",
+      },
+      {
+        question: "Berapa kerap unit penginapan jangka pendek perlu diservis?",
+        answer: "Lebih kerap daripada rumah, atas sebab yang membosankan: ia berjalan berjam-jam, penapisnya tiada siapa cuci, dan tetamu tidak pernah mengadu bau, mereka hanya tinggalkan ulasan. Dua kali setahun ialah minimum kerja bagi unit yang purata enam jam sehari; empat kali jika ia berjalan hampir sepanjang masa.",
+      },
+      {
+        question: "Tetamu merosakkan remote. Siapa bayar?",
+        answer: "Tetamu, melalui deposit platform atau terma tempahan, jika kerosakan dilaporkan dengan gambar semasa daftar keluar. Jika ia ditemui dua minggu kemudian, ia biasanya menjadi kos pemilik — itulah sebabnya serah terima jangka pendek patut termasuk gambar dua minit bagi setiap unit.",
+      },
+    ],
+    zh: [
+      {
+        question: "业主可以从押金里扣清洗费吗？",
+        answer: "只能针对超出正常损耗的损坏扣，而滤网脏不是损坏 —— 那是从来没做过的保养。站得住脚的是交楼时那份带照片的状况报告，和退租时那份对照。没有这两份，就是一个人对一个人。",
+      },
+      {
+        question: "短租的房子多久保养一次？",
+        answer: "比自住更勤，原因很闷：它一天开很久、滤网没人洗，而客人不会投诉味道，只会留一个评价。平均每天开六小时的，一年两次是工作底线；几乎全天开的，四次。",
+      },
+      {
+        question: "客人弄坏遥控，谁付？",
+        answer: "如果退房时拍照报备，就按平台押金或订房条款由客人付。如果两周后才发现，通常变成业主的成本 —— 这也是短租交房时该给每台机器拍两分钟照片的原因。",
+      },
+    ],
+  },
+  };
 
 export default post;

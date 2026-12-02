@@ -213,15 +213,28 @@ languages, so the page cannot be read as a same-day promise.
 The warranty guide now carries the one-month workmanship figure in a table
 rather than only in prose, so the term cannot be misread from either side.
 
-### Batches 5–8 — queued
+### Batch 5 — complete
 
-Remaining posts sit between 742 and 1,102 words. Batch 5 (eight lowest):
-`aircond-troubleshooting-guide` (742), `aircond-used-home-checklist` (749),
-`aircond-3-minute-rule` (750), `aircond-piping-concealed-vs-exposed` (753),
-`aircond-noise-causes` (761), `aircond-rental-airbnb-servicing` (762),
-`post-haze-aircond-cleaning` (762), `best-aircond-brands-malaysia-2026` (780).
+| Post | Words (EN) | Added | Table / checklist |
+| --- | --- | --- | --- |
+| `aircond-troubleshooting-guide` | 742 → 1,203 | the five readings that end guessing; what to hand over at the door | reading table + 2 checklists |
+| `aircond-used-home-checklist` | 749 → 1,210 | finding-to-question table; documents to ask the seller for | finding table + 2 lists |
+| `aircond-3-minute-rule` | 750 → 1,202 | when the rule applies and when it is irrelevant; signs it is not the protection | situation table + 2 lists |
+| `aircond-piping-concealed-vs-exposed` | 753 → 1,202 | four conditions that decide the routing; photographs before the ceiling closes | condition table + 2 lists |
+| `aircond-noise-causes` | 761 → 1,236 | sound-to-part table with an urgency column; how to record it | sound table + 2 lists |
+| `aircond-rental-airbnb-servicing` | 762 → 1,201 | landlord/tenant split line by line; four clauses | who-pays table + 2 lists |
+| `post-haze-aircond-cleaning` | 762 → 1,217 | three kinds of dust, three jobs; the week the air clears | dust table + 2 lists |
+| `best-aircond-brands-malaysia-2026` | 780 → 1,246 | six quotation lines that apply to any brand; dealer vs box-mover | quote table + 2 lists |
+
+### Batches 6–8 — queued
+
+Remaining posts sit between 781 and 1,102 words. Batch 6 (eight lowest):
+`commercial-hvac-maintenance` (781), `aircond-booking-platform-vs-direct` (786),
+`condo-aircond-installation-rules` (812), `aircond-for-baby-kids-rooms` (813),
+`aircond-remote-guide` (822), `aircond-electrical-requirements` (824),
+`aircond-tripping-breaker` (824), `aircond-installation-timeline` (825).
 
 ### Running total
 
-26 of 66 posts now meet the 1,200-word floor (was 3). Floor failures: 63 → 37.
-Every post in batches 1–4 also carries three FAQs written against its own page.
+34 of 66 posts now meet the 1,200-word floor (was 3). Floor failures: 63 → 29.
+Every post in batches 1–5 also carries three FAQs written against its own page.

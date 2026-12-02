@@ -77,6 +77,40 @@ const post: BlogPost = {
           "A straight answer to those five is worth more than a tidy-looking wall.",
         ],
       },
+      {
+        heading: "Four things that change the decision",
+        paragraphs: [
+          "Whether the pipe runs inside the wall or in trunking is settled by four conditions, and only one of them is about looks. The other three are about what happens in year six.",
+        ],
+        table: {
+          head: ["Condition", "Favours concealed", "Favours exposed"],
+          rows: [
+            ["Ceiling is being replaced anyway", "Yes — the cost is already sunk", "No"],
+            ["Renovation finished years ago", "No — you would be hacking plaster", "Yes"],
+            ["Building requires an external route", "No", "Yes, and usually the only option"],
+            ["You expect to move the unit once", "No", "Yes — trunking can be opened"],
+          ],
+        },
+      },
+      {
+        heading: "Photograph these before the ceiling closes",
+        paragraphs: [
+          "A concealed run is only a problem if nobody knows where it is. Six photographs taken with a phone, emailed to yourself, are the difference between a fifteen-minute repair and a hole in the wrong wall.",
+        ],
+        bullets: [
+          "The whole route, with a tape measure or a door frame in frame for scale.",
+          "Each joint and each flare, before the insulation goes on.",
+          "The drain, including its fall and where it exits.",
+          "The point where the pipe crosses a beam or a wall.",
+          "The outdoor unit position relative to the wall it hangs on.",
+          "The exact point where the pipe leaves the room, measured from a corner.",
+          "The finished wall, so you can measure the route from the photo months later.",
+          "A sketch of the route with one fixed reference point, such as a door frame, so the photograph can be measured later.",
+          "Never let a crew bury a joint in plaster: every flare belongs in a serviceable box or outside the wall.",
+          "Keep the set with the manual — the next owner and any renovation crew will need it more than you do.",
+          "Label each photograph with the room and the date taken.",
+        ],
+      },
     ],
     ms: [
       {
@@ -126,6 +160,40 @@ const post: BlogPost = {
         paragraphs: [
           "Empat soalan: berapa panjang lariannya, adakah ia dalam had maksimum unit, adakah panjang itu memerlukan refrigeran tambahan, dan ke mana saliran dilepaskan. Kemudian satu lagi: jika kami sembunyikan, di mana sambungannya?",
           "Jawapan lurus kepada kelima-limanya lebih bernilai daripada dinding yang kelihatan kemas.",
+        ],
+      },
+      {
+        heading: "Empat perkara yang mengubah keputusan",
+        paragraphs: [
+          "Sama ada paip berjalan di dalam dinding atau dalam trunking ditentukan oleh empat keadaan, dan hanya satu daripadanya tentang rupa. Tiga yang lain tentang apa yang berlaku pada tahun keenam.",
+        ],
+        table: {
+          head: ["Keadaan", "Menyokong tersembunyi", "Menyokong terdedah"],
+          rows: [
+            ["Siling sedang diganti pula", "Ya — kosnya sudah dikeluarkan", "Tidak"],
+            ["Renovasi tamat bertahun lalu", "Tidak — anda akan memecah lepa", "Ya"],
+            ["Bangunan mewajibkan laluan luaran", "Tidak", "Ya, dan biasanya satu-satunya pilihan"],
+            ["Anda jangkakan memindahkan unit sekali", "Tidak", "Ya — trunking boleh dibuka"],
+          ],
+        },
+      },
+      {
+        heading: "Gambar ini sebelum siling ditutup",
+        paragraphs: [
+          "Laluan tersembunyi hanya masalah jika tiada siapa tahu di mana ia. Enam gambar diambil dengan telefon, dihantar ke e-mel sendiri, ialah perbezaan antara pembaikan lima belas minit dan lubang pada dinding yang salah.",
+        ],
+        bullets: [
+          "Seluruh laluan, dengan pita pengukur atau bingkai pintu di dalam gambar untuk skala.",
+          "Setiap sambungan dan setiap flare, sebelum penebat dipasang.",
+          "Saliran, termasuk cerun dan tempat ia keluar.",
+          "Titik di mana paip melintasi rasuk atau dinding.",
+          "Kedudukan unit luaran berbanding dinding tempat ia tergantung.",
+          "Titik tepat di mana paip meninggalkan bilik, diukur dari sudut.",
+          "Dinding siap, supaya anda boleh mengukur laluan daripada gambar berbulan-bulan kemudian.",
+          "Lakaran laluan dengan satu titik rujukan tetap, seperti bingkai pintu, supaya gambar boleh diukur kemudian.",
+          "Jangan biarkan kru menanam sambungan dalam lepa: setiap flare mesti berada dalam kotak yang boleh diservis atau di luar dinding.",
+          "Simpan set itu bersama manual — pemilik seterusnya dan mana-mana kru renovasi akan lebih memerlukannya daripada anda.",
+          "Label setiap gambar dengan bilik dan tarikh ia diambil.",
         ],
       },
     ],
@@ -179,12 +247,90 @@ const post: BlogPost = {
           "这五个问题得到干脆的答案，比一面好看的墙值钱。",
         ],
       },
+      {
+        heading: "改变决定的四件事",
+        paragraphs: [
+          "管路走墙里还是走明管，由四个条件决定，其中只有一个跟好看有关。其余三个，跟第六年会发生什么有关。",
+        ],
+        table: {
+          head: ["条件", "支持暗管", "支持明管"],
+          rows: [
+            ["天花板本来就要换", "支持 —— 成本已经付了", "不支持"],
+            ["装修是多年前做完的", "不支持 —— 那是在砸墙", "支持"],
+            ["大楼要求走外墙", "不支持", "支持，而且往往是唯一选择"],
+            ["预计还要移机一次", "不支持", "支持 —— 明管能打开"],
+          ],
+        },
+      },
+      {
+        heading: "封天花之前，拍下这些",
+        paragraphs: [
+          "暗管只有在「没人知道它在哪」的时候才是麻烦。用手机拍六张、发到自己的邮箱，就是「十五分钟修好」和「在错的那面墙开洞」之间的差别。",
+        ],
+        bullets: [
+          "整条走向，画面里放一把卷尺或一个门框当比例。",
+          "每个接头、每个喇叭口，在包保温之前拍。",
+          "排水，包括坡度，以及从哪里出去。",
+          "管路穿过梁或墙的那个点。",
+          "室外机相对于它挂着的那面墙的位置。",
+          "管路离开房间的那个准确位置，从墙角量出来。",
+          "完工后的墙面，好让您几个月后还能从照片回推路线。",
+          "画一张走向草图，标一个固定参照（比如门框），以后才能从照片上量出来。",
+          "不要让工人把接头埋进灰里：每个喇叭口都该在能打开的盒子里，或在墙外。",
+          "把这套东西和说明书放在一起 —— 下一个业主、以后来装修的班组，都比您更需要它。",
+          "每张照片都写明房间和拍摄日期。",
+        ],
+      },
     ],
   },
   related: {
     services: ["installation", "servicing"],
     problems: ["waterLeaking", "weakAirflow"],
   },
-};
+  faqs: {
+    en: [
+      {
+        question: "How long can the pipe run be before the unit loses cooling?",
+        answer: "It depends on the model, and the figure is in the installation manual — usually a maximum run and a maximum height difference, both of which must be respected. Beyond that, capacity drops and the compressor works harder, and a longer run also needs a gas adjustment the manual specifies.",
+      },
+      {
+        question: "Can a concealed leak be found without breaking the wall?",
+        answer: "Usually yes: pressure testing, an electronic leak detector along the trunking, and in stubborn cases nitrogen with a trace. What cannot be done is guessing — opening the wall at random is how a small leak becomes a renovation.",
+      },
+      {
+        question: "Does visible trunking hurt the resale value of a flat?",
+        answer: "Rarely as much as an unexplained hole in the plaster does. A clean trunking run along a wall corner reads as deliberate; a badly patched concealed run reads as a problem, especially to an inspector.",
+      },
+    ],
+    ms: [
+      {
+        question: "Berapa panjang laluan paip sebelum unit kehilangan penyejukan?",
+        answer: "Ia bergantung pada model, dan angkanya ada dalam manual pemasangan — biasanya panjang maksimum dan perbezaan ketinggian maksimum, kedua-duanya mesti dihormati. Melebihinya menurunkan kapasiti dan memaksa kompressor bekerja lebih keras, dan laluan lebih panjang juga memerlukan pelarasan gas yang dinyatakan manual.",
+      },
+      {
+        question: "Bolehkah kebocoran tersembunyi ditemui tanpa memecah dinding?",
+        answer: "Biasanya ya: ujian tekanan, pengesan kebocoran elektronik di sepanjang trunking, dan dalam kes degil nitrogen dengan penjejak. Yang tidak boleh dibuat ialah meneka — membuka dinding secara rawak ialah cara kebocoran kecil menjadi renovasi.",
+      },
+      {
+        question: "Adakah trunking kelihatan menjejaskan nilai jualan flat?",
+        answer: "Jarang seburuk lubang yang tidak dijelaskan pada lepa. Laluan trunking yang kemas di sudut dinding kelihatan disengajakan; laluan tersembunyi yang ditampal teruk kelihatan seperti masalah, terutamanya kepada pemeriksa.",
+      },
+    ],
+    zh: [
+      {
+        question: "管路最长能拉多长才开始掉冷？",
+        answer: "看机型，数字在安装说明书里 —— 通常是最大长度和最大高差，两个都必须遵守。超了冷量会掉、压缩机更吃力，而且更长的管路还要按说明书调整冷媒量。",
+      },
+      {
+        question: "暗管漏气，不砸墙能找出来吗？",
+        answer: "通常能：打压测试、沿管槽用电子检漏仪，顽固的情况用带示踪的氮气。做不到的是「猜」—— 随便开墙，就是把一个小漏变成一次装修。",
+      },
+      {
+        question: "明管会不会影响转售？",
+        answer: "很少比一块说不清的补墙更糟。沿墙角的整齐明管，看起来是「刻意这样做的」；补得难看的暗管，看起来像「出过问题」，验房时尤其明显。",
+      },
+    ],
+  },
+  };
 
 export default post;

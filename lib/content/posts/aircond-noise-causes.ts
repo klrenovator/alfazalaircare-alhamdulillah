@@ -83,6 +83,36 @@ const post: BlogPost = {
           "Rubber pads under the feet and a rigid bracket reduce the low-frequency hum that travels through walls. That is installation, and it is worth doing properly the first time.",
         ],
       },
+      {
+        heading: "The sound, the part, and whether to keep using it",
+        paragraphs: [
+          "Every noise on this list comes from a part, and each part has a different answer to one question: can the unit keep running while you decide? The middle column is the part; the right-hand one is the honest answer about urgency.",
+        ],
+        table: {
+          head: ["The sound", "The part making it", "Keep running it?"],
+          rows: [
+            ["Rattle that stops when you press the casing", "Loose clip, screw or a sagging bracket", "Yes, and it is a ten-minute fix"],
+            ["Deep hum that grows over months", "Compressor mounts, or a fan bearing losing grease", "Yes, but book it — a worn bearing becomes a seized motor"],
+            ["Gurgle or hiss at start-up", "Refrigerant moving through the expansion device", "Yes, if brief; if constant, that is a leak sign"],
+            ["Click, silence, click", "Capacitor or the short-cycle protection", "No — repeated attempts wear the compressor"],
+            ["Creak or tick that comes and goes", "Plastic expanding as the coil changes temperature", "Yes, it is cosmetic and harmless"],
+            ["Scraping or grinding, with poor cooling", "Fan blade touching ice or a collapsed bearing", "No — switch off and call"],
+          ],
+        },
+      },
+      {
+        heading: "How to record it so the first visit fixes it",
+        paragraphs: [
+          "A technician cannot hear a noise you describe in words, and a recording is worth more than five minutes of adjectives. Five short clips, taken properly, often settle the diagnosis before anyone opens the casing.",
+        ],
+        bullets: [
+          "Film from a metre away, with the unit in frame, so the noise can be matched to the part.",
+          "Hold still for the first thirty seconds — a moving phone adds its own sounds.",
+          "Record one clip of the start-up and one of it running after ten minutes.",
+          "Note the time of day when it happens, and whether the room was hot when it started.",
+          "Send the clip with the model number, not just the brand.",
+        ],
+      },
     ],
     ms: [
       {
@@ -138,6 +168,36 @@ const post: BlogPost = {
         paragraphs: [
           "Unit luar dibenarkan membuat sedikit bunyi; unit yang gagal membuat bunyi yang berbeza. Kompressor yang menjadi kuat dan panas, bilah kipas yang serpihan tepinya, atau braket yang berkarat habis semuanya perlukan perhatian — dan dua daripadanya isu keselamatan, bukan keselesaan.",
           "Pad getah di bawah kaki dan braket kaku mengurangkan dengung frekuensi rendah yang merambat melalui dinding. Itu pemasangan, dan wajar dibuat dengan betul kali pertama.",
+        ],
+      },
+      {
+        heading: "Bunyi, bahagian, dan sama ada boleh terus digunakan",
+        paragraphs: [
+          "Setiap bunyi dalam senarai ini datang dari satu bahagian, dan setiap bahagian ada jawapan berbeza bagi satu soalan: bolehkah unit terus berjalan sementara anda membuat keputusan? Lajur tengah ialah bahagiannya; lajur kanan ialah jawapan jujur tentang segera atau tidak.",
+        ],
+        table: {
+          head: ["Bunyi", "Bahagian yang menghasilkannya", "Teruskan guna?"],
+          rows: [
+            ["Bergetar yang berhenti bila anda tekan selongsong", "Klip, skru longgar atau braket melendut", "Ya, dan ia pembaikan sepuluh minit"],
+            ["Dengung dalam yang membesar berbulan-bulan", "Tapak kompressor, atau galas kipas kehilangan gris", "Ya, tetapi tempah — galas haus menjadi motor tersekat"],
+            ["Berdegup atau desis semasa mula", "Refrigeran bergerak melalui alat pengembangan", "Ya, jika sebentar; jika berterusan, itu tanda kebocoran"],
+            ["Klik, senyap, klik", "Kapasitor atau perlindungan kitaran pendek", "Tidak — percubaan berulang menghauskan kompressor"],
+            ["Berkeriut atau berdetik yang datang dan pergi", "Plastik mengembang ketika suhu gegelung berubah", "Ya, ia kosmetik dan tidak berbahaya"],
+            ["Menggeser atau mengisar, dengan penyejukan lemah", "Bilah kipas menyentuh ais atau galas runtuh", "Tidak — matikan dan hubungi"],
+          ],
+        },
+      },
+      {
+        heading: "Cara merakamnya supaya lawatan pertama menyelesaikannya",
+        paragraphs: [
+          "Juruteknik tidak boleh mendengar bunyi yang anda huraikan dengan perkataan, dan rakaman lebih bernilai daripada lima minit kata adjektif. Lima klip pendek, dirakam dengan betul, sering menyelesaikan diagnosis sebelum sesiapa membuka selongsong.",
+        ],
+        bullets: [
+          "Rakam dari jarak satu meter, dengan unit dalam bingkai, supaya bunyi boleh dipadankan dengan bahagiannya.",
+          "Pegang telefon tetap pada tiga puluh saat pertama — telefon yang bergerak menambah bunyinya sendiri.",
+          "Rakam satu klip permulaan dan satu klip selepas sepuluh minit berjalan.",
+          "Catat waktu ia berlaku, dan sama ada bilik itu panas ketika ia bermula.",
+          "Hantar klip bersama nombor model, bukan hanya jenama.",
         ],
       },
     ],
@@ -197,12 +257,86 @@ const post: BlogPost = {
           "脚上的橡胶垫和刚性的支架，能削掉沿墙传播的低频嗡嗡。那属于安装，值得第一次就做对。",
         ],
       },
+      {
+        heading: "声音、部件，以及还能不能继续用",
+        paragraphs: [
+          "这张表里的每种声音都来自一个部件，而每个部件对同一个问题有不同答案：在您决定之前，机器还能不能继续开？中间一列是部件，右边一列是关于「急不急」的诚实回答。",
+        ],
+        table: {
+          head: ["声音", "发出声音的部件", "还能继续用吗"],
+          rows: [
+            ["按住外壳就停的抖动", "松掉的卡扣、螺丝，或下垂的支架", "能，而且十分钟就能修好"],
+            ["几个月里越来越大的低频嗡嗡声", "压缩机脚垫，或风扇轴承缺油", "能，但要预约 —— 轴承磨坏会变成卡死的马达"],
+            ["开机时的咕噜声或嘶声", "冷媒经过膨胀装置", "短促就能；一直响，那是漏的迹象"],
+            ["咔一声、安静、再咔一声", "电容，或短循环保护", "不能 —— 反复尝试只会磨掉压缩机"],
+            ["时有时无的吱吱和嗒嗒", "盘管温度变化时塑料在胀缩", "能，这属于外观问题，无害"],
+            ["刮擦、研磨声，同时不冷", "风叶碰到冰，或轴承塌了", "不能 —— 关机，叫人"],
+          ],
+        },
+      },
+      {
+        heading: "怎么录，才能一趟上门就解决",
+        paragraphs: [
+          "技师没法听见您用形容词描述的声音，一段录音比五分钟的形容词值钱。五段短片段，拍对了，常常在人打开机壳之前就定了诊断。",
+        ],
+        bullets: [
+          "在一米外拍，把整台机器拍进画面，声音才能对上部件。",
+          "头三十秒手要稳住 —— 手机在动，会混进它自己的声音。",
+          "一段录开机，另一段录开机十分钟之后。",
+          "记下它出现的时间，以及当时房间是不是很热。",
+          "片段连型号一起发过去，不要只报品牌。",
+        ],
+      },
     ],
   },
   related: {
     services: ["repair", "servicing"],
     problems: ["noisy", "switchingOff"],
   },
-};
+  faqs: {
+    en: [
+      {
+        question: "Is a noisy air-cond dangerous?",
+        answer: "Most noises are mechanical wear, not hazard. The two worth acting on immediately are a scraping fan and a burning smell with the noise, because both point to a blade striking something or an electrical part overheating. A hum alone is a booking, not an emergency.",
+      },
+      {
+        question: "Will rubber pads under the outdoor unit stop the noise?",
+        answer: "They reduce vibration transmitted into the wall, which is what neighbours usually hear. They do nothing for a worn bearing, a loose fan blade or a compressor that is failing. If the sound is inside the machine, pads only make it quieter for the person next door.",
+      },
+      {
+        question: "Why does it only make the noise at night?",
+        answer: "Three reasons, and all are testable: the room is quieter so you hear it, the unit has been running for hours and something has warmed up or iced over, and demand is lower so the compressor cycles more often. Note the time in your recording and the diagnosis gets shorter.",
+      },
+    ],
+    ms: [
+      {
+        question: "Adakah aircond berbunyi berbahaya?",
+        answer: "Kebanyakan bunyi ialah haus mekanikal, bukan bahaya. Dua yang perlu ditindak serta-merta ialah kipas yang menggeser dan bau terbakar bersama bunyi, kerana kedua-duanya menunjuk kepada bilah yang memukul sesuatu atau bahagian elektrik yang terlalu panas. Dengung semata-mata ialah tempahan, bukan kecemasan.",
+      },
+      {
+        question: "Adakah pad getah di bawah unit luaran menghentikan bunyi?",
+        answer: "Ia mengurangkan getaran yang dipindahkan ke dinding, iaitu yang biasanya didengar jiran. Ia tidak melakukan apa-apa untuk galas haus, bilah kipas longgar atau kompressor yang sedang gagal. Jika bunyi itu di dalam mesin, pad hanya menjadikannya lebih senyap bagi jiran sebelah.",
+      },
+      {
+        question: "Kenapa bunyi hanya pada waktu malam?",
+        answer: "Tiga sebab, dan semuanya boleh diuji: bilik lebih senyap jadi anda mendengarnya, unit sudah berjalan berjam-jam dan sesuatu sudah panas atau berais, dan permintaan lebih rendah jadi kompressor berkitar lebih kerap. Catat waktunya dalam rakaman dan diagnosis menjadi lebih pendek.",
+      },
+    ],
+    zh: [
+      {
+        question: "冷气有声音危险吗？",
+        answer: "大多数声音是机械磨损，不是危险。真正要马上处理的有两种：风扇在刮擦，以及声音伴随焦味 —— 前者是叶片在打东西，后者是电气部件过热。单纯嗡嗡响是「该预约」，不是紧急情况。",
+      },
+      {
+        question: "室外机下面垫橡胶垫能消音吗？",
+        answer: "它能减少传到墙上的振动，也就是邻居通常听到的那种。对磨损的轴承、松掉的风叶、正在坏的压缩机毫无作用。声音如果来自机器内部，垫子只是让隔壁的人觉得安静了。",
+      },
+      {
+        question: "为什么只在晚上响？",
+        answer: "三个原因，都能验证：房间安静了所以您听得见；机器已经开了几个小时，某个部件热了或结了冰；负荷低，压缩机的循环次数反而更多。录音时记下时间，诊断就短一半。",
+      },
+    ],
+  },
+  };
 
 export default post;
