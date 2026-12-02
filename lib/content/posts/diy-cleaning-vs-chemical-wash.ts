@@ -70,6 +70,48 @@ const post: BlogPost = {
           "Once a year is the ordinary rhythm for a Malaysian home. Twice if the unit runs every night in a closed room, if there are pets, or if you live beside a construction site.",
         ],
       },
+      {
+        heading: "What a DIY clean actually reaches",
+        paragraphs: [
+          "DIY is not a cheaper version of a chemical wash; it is a different subset of the work. Knowing which subset is the difference between saving RM160 and creating a RM400 problem — the two most common outcomes of a home job that goes one step too far.",
+        ],
+        table: {
+          head: ["The part", "DIY can reach it", "What it needs"],
+          rows: [
+            ["Filter screens", "Yes, easily", "Rinse monthly, dry before refitting"],
+            ["Louvre and front panel", "Yes", "Damp cloth, no solvents"],
+            ["Coil front face", "Partly, with a spray and a soft brush", "A chemical wash if the fins are grey"],
+            ["Blower wheel", "No — it is behind the coil", "Wash with the wheel removed"],
+            ["Drain pan and line", "No", "Flush under pressure from the outlet"],
+            ["Outdoor coil", "Yes, with a garden hose", "Rinse from inside out, power off"],
+          ],
+        },
+      },
+      {
+        heading: "If you are going to do it yourself, do these four",
+        paragraphs: [
+          "There is no shame in a home clean, and most units in Malaysia would be better off if their filters were rinsed monthly. There is also no insurance for water in a control board, so these four are not optional.",
+        ],
+        bullets: [
+          "Switch off at the breaker, not the remote, before any water goes near the unit.",
+          "Never spray into the blower opening or the electrical box on the right-hand side.",
+          "Use a fan spray and keep 20 cm of distance; a direct jet bends the fins it is aimed at.",
+          "Let everything dry for an hour before powering up, and run it on fan first.",
+        ],
+      },
+      {
+        heading: "What we find after a home clean",
+        paragraphs: [
+          "There is a recognisable pattern to units that have been cleaned at home for a year or two, and it is not damage — it is the part of the work that a spray cannot reach.",
+        ],
+        bullets: [
+          "Clean filters on a coil with a grey front face and a black band at the bottom.",
+          "A blower wheel with an even film on the leading edge of every blade.",
+          "A drain pan with a shallow pool and a waterline mark, which becomes a leak in the next dry month.",
+          "A cabinet that is spotless, with the smell still arriving every time the unit starts.",
+          "Occasionally, a rusted bracket or a bent fin, from water that was aimed rather than sprayed.",
+        ],
+      },
     ],
     ms: [
       {
@@ -112,6 +154,48 @@ const post: BlogPost = {
         paragraphs: [
           "Gris dapur, minyak kulit dan biofilm yang tumbuh pada gegelung basah tidak larut air. Bilasan mengalihkan habuk; ia tidak melarutkan filem yang telah mengikat habuk pada sirip. Itulah perbezaan antara cucian dan cucian kimia, dan itulah sebabnya gegelung yang sama boleh kelihatan \"bersih\" tetapi masih berprestasi buruk.",
           "Setahun sekali ialah rentak biasa untuk rumah Malaysia. Dua kali jika unit berjalan setiap malam dalam bilik tertutup, ada binatang peliharaan, atau anda tinggal di sebelah tapak pembinaan.",
+        ],
+      },
+      {
+        heading: "Apa yang sebenarnya dicapai oleh cucian sendiri",
+        paragraphs: [
+          "DIY bukan versi lebih murah bagi cucian kimia; ia subset kerja yang berbeza. Mengetahui subset mana ialah perbezaan antara menjimatkan RM160 dan mencipta masalah RM400 — dua hasil paling biasa daripada kerja rumah yang melangkah satu langkah terlalu jauh.",
+        ],
+        table: {
+          head: ["Bahagian", "DIY boleh capai", "Apa yang diperlukannya"],
+          rows: [
+            ["Penapis", "Ya, mudah", "Bilas setiap bulan, keringkan sebelum pasang semula"],
+            ["Louvre dan panel hadapan", "Ya", "Kain lembap, tanpa pelarut"],
+            ["Muka depan gegelung", "Sebahagian, dengan semburan dan berus lembut", "Cucian kimia jika sirip sudah kelabu"],
+            ["Roda blower", "Tidak — ia di belakang gegelung", "Cucian dengan roda ditanggalkan"],
+            ["Dulang dan saluran saliran", "Tidak", "Kumbahan bertekanan dari alur keluar"],
+            ["Gegelung luaran", "Ya, dengan hos taman", "Bilas dari dalam ke luar, kuasa dimatikan"],
+          ],
+        },
+      },
+      {
+        heading: "Jika anda mahu buat sendiri, buat empat ini",
+        paragraphs: [
+          "Tiada yang memalukan tentang cucian sendiri, dan kebanyakan unit di Malaysia lebih baik jika penapisnya dibilas setiap bulan. Tiada juga insurans untuk air dalam papan kawalan, jadi empat perkara ini bukan pilihan.",
+        ],
+        bullets: [
+          "Matikan pada pemutus, bukan remote, sebelum air menghampiri unit.",
+          "Jangan sesekali menyembur ke bukaan blower atau kotak elektrik di sebelah kanan.",
+          "Gunakan semburan kipas dan kekalkan jarak 20 cm; jet terus membengkokkan sirip yang ditujunya.",
+          "Biarkan semuanya kering sejam sebelum hidupkan, dan jalankan pada mod kipas dahulu.",
+        ],
+      },
+      {
+        heading: "Apa yang kami jumpa selepas cucian sendiri",
+        paragraphs: [
+          "Ada corak yang boleh dikenali pada unit yang dicuci sendiri selama setahun dua, dan ia bukan kerosakan — ia bahagian kerja yang tidak dapat dicapai oleh semburan.",
+        ],
+        bullets: [
+          "Penapis bersih pada gegelung dengan muka depan kelabu dan jalur hitam di bahagian bawah.",
+          "Roda blower dengan filem sekata pada hujung hadapan setiap bilah.",
+          "Dulang saliran dengan lopak cetek dan kesan garis air, yang menjadi kebocoran pada bulan kering berikutnya.",
+          "Kabinet bersih berkilat, tetapi bau masih datang setiap kali unit bermula.",
+          "Kadangkala, braket berkarat atau sirip bengkok, akibat air yang dituju bukan disembur.",
         ],
       },
     ],
@@ -158,12 +242,98 @@ const post: BlogPost = {
           "马来西亚住家，一年一次是普通节奏。房间常关、每晚都跑、有宠物、或住在工地旁边的，一年两次。",
         ],
       },
+      {
+        heading: "自己洗，到底洗到了什么",
+        paragraphs: [
+          "DIY 不是化学清洗的便宜版，而是另一组更小的工作。知道这组边界在哪，就是「省下 RM160」和「弄出 RM400 的问题」之间的差别 —— 这也是家用清洗多做一步最常见的两种结局。",
+        ],
+        table: {
+          head: ["部位", "DIY 够得着吗", "它真正需要的"],
+          rows: [
+            ["滤网", "能，很容易", "每月冲洗，装回前先干"],
+            ["导风板与面板", "能", "湿布，不要溶剂"],
+            ["盘管正面", "部分能，用喷剂加软刷", "翅片发灰就该化学清洗"],
+            ["风轮", "不能 —— 它在盘管后面", "拆下风轮再洗"],
+            ["接水盘与排水管", "不能", "从出口反向高压疏通"],
+            ["室外盘管", "能，用水管", "断电，由内向外冲"],
+          ],
+        },
+      },
+      {
+        heading: "要自己动手，这四条不能省",
+        paragraphs: [
+          "自己洗并不丢人，马来西亚大多数机器如果滤网每月冲一次都会好很多。但电板进水没有保险，所以下面四条不是可选项。",
+        ],
+        bullets: [
+          "碰水之前，在电闸处断电，不是用遥控关机。",
+          "绝不往风轮开口或右侧电箱里喷。",
+          "用扇形水雾，保持 20 厘米距离；直射水柱会把对着的翅片打歪。",
+          "通电之前先晾一小时，并且先用送风模式跑一跑。",
+        ],
+      },
+      {
+        heading: "自己洗过之后，我们上门看到什么",
+        paragraphs: [
+          "自己洗过一两年的机器，有一种很好认的样子，而且不是「洗坏了」—— 是喷剂根本够不着的那部分工作。",
+        ],
+        bullets: [
+          "滤网干净，盘管正面发灰，最下面一条是黑的。",
+          "风轮每个叶片的前缘都有一层均匀的膜。",
+          "接水盘里有浅浅一滩水和水线印，下个旱月就会变成漏水。",
+          "外壳擦得发亮，机器一开味道照样来。",
+          "偶尔会有锈掉的支架或打歪的翅片，来自「对着冲」而不是「喷」。",
+        ],
+      },
     ],
   },
   related: {
     services: ["servicing", "chemicalWash"],
     problems: ["weakAirflow", "badSmell"],
   },
-};
+  faqs: {
+    en: [
+      {
+        question: "Can I damage the unit by cleaning it myself?",
+        answer: "Yes, in two common ways: water into the control box on the right-hand side, and bent fins from a pressure jet. Both are avoidable with the four rules above, and both are visible only after the damage is done.",
+      },
+      {
+        question: "Does vinegar or a supermarket coil spray work?",
+        answer: "It removes surface film and helps for a few weeks, which is better than nothing on a neglected unit. It does not reach the blower wheel or the back of the coil, which is where the smell and the airflow loss actually live.",
+      },
+      {
+        question: "How often should a professional do the job instead?",
+        answer: "Once a year for most homes, twice if the unit runs overnight all year or sits near a road or construction. A DIY rinse in between is the right way to use both.",
+      },
+    ],
+    ms: [
+      {
+        question: "Bolehkah saya merosakkan unit dengan mencuci sendiri?",
+        answer: "Boleh, dalam dua cara biasa: air masuk ke kotak kawalan di sebelah kanan, dan sirip bengkok akibat jet tekanan. Kedua-duanya boleh dielakkan dengan empat peraturan di atas, dan kedua-duanya hanya kelihatan selepas kerosakan berlaku.",
+      },
+      {
+        question: "Adakah cuka atau semburan gegelung pasar raya berkesan?",
+        answer: "Ia membuang filem permukaan dan membantu untuk beberapa minggu, yang lebih baik daripada tiada pada unit yang diabaikan. Ia tidak sampai ke roda blower atau belakang gegelung, tempat bau dan kehilangan aliran udara sebenarnya berada.",
+      },
+      {
+        question: "Berapa kerap profesional patut buat kerja ini?",
+        answer: "Setahun sekali untuk kebanyakan rumah, dua kali jika unit berjalan sepanjang malam sepanjang tahun atau berhampiran jalan raya atau tapak pembinaan. Bilasan DIY di antaranya ialah cara terbaik menggunakan kedua-duanya.",
+      },
+    ],
+    zh: [
+      {
+        question: "自己洗会把机器弄坏吗？",
+        answer: "会，常见两种：水进了右侧电箱，以及高压水柱把翅片打歪。两条都可以用上面的四条规则避免，但都只能在坏掉之后才看得出来。",
+      },
+      {
+        question: "醋或超市卖的盘管喷剂有用吗？",
+        answer: "能去掉表面那层膜，顶几周 —— 对没人管的机器总比没有好。它到不了风轮和盘管背面，而气味和风量损失真正就住在那。",
+      },
+      {
+        question: "那专业清洗该多久一次？",
+        answer: "多数家庭一年一次；整年整夜开、或靠马路与工地的，两次。中间的 DIY 冲洗，是让两者各发挥作用的方式。",
+      },
+    ],
+  },
+  };
 
 export default post;

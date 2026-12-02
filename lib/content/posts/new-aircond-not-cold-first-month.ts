@@ -71,6 +71,48 @@ const post: BlogPost = {
           "A company that sold the unit and did the installation should want to come back in the first month. If they do not, that tells you more than the brochure did.",
         ],
       },
+      {
+        heading: "Month-one symptoms and who is responsible",
+        paragraphs: [
+          "The useful question in the first month is not ‘what is wrong with the machine’ but ‘whose obligation is this’. Each symptom below belongs to the installer, the brand, or the room — and getting that wrong is how people end up paying twice.",
+        ],
+        table: {
+          head: ["What you see", "Most likely cause", "Who should fix it"],
+          rows: [
+            ["Air from the vent is barely colder than the room", "Air left in the line set, or under-charged", "Installer, under the workmanship warranty"],
+            ["Water drips from the indoor unit", "Drain with the wrong fall or a blocked outlet", "Installer"],
+            ["Ice on the indoor coil", "Restricted airflow or a slow leak at a flare", "Installer first, then the brand if the coil is faulty"],
+            ["Error code on the remote", "Sensor or communication fault", "Brand, under its own warranty"],
+            ["Cool but never cold enough", "Sizing or room heat gain", "Nobody — this is a purchase decision"],
+          ],
+        },
+      },
+      {
+        heading: "What to send when you complain",
+        paragraphs: [
+          "Complaints that get resolved quickly are the ones with evidence attached. Five things, photographed in the first week, make the conversation short and leave no room for ‘it is probably your usage’.",
+        ],
+        bullets: [
+          "A thermometer reading at the vent and at the same height in the middle of the room.",
+          "A photo of the outdoor unit, including how much space it has around it.",
+          "A photo of the indoor unit with the filter removed.",
+          "The model number from the nameplate, and the installation date on the invoice.",
+          "A short note of the drain outlet, and whether water is reaching it.",
+        ],
+      },
+      {
+        heading: "A seven-day diary that settles the argument",
+        paragraphs: [
+          "If the installer is resisting, a week of notes turns a dispute into a record. Nothing here needs equipment beyond a thermometer and a phone.",
+        ],
+        bullets: [
+          "Day one: vent temperature and room temperature, twice — once at 2 pm, once at 9 pm.",
+          "Day two: the same two readings, plus a photograph of the outdoor unit in place.",
+          "Day three: note whether the unit reaches its setpoint within twenty minutes, or runs all night.",
+          "Day five: check the drain outlet for flow, and look for any water under the indoor unit.",
+          "Day seven: send the whole set in one message, with the invoice number attached.",
+        ],
+      },
     ],
     ms: [
       {
@@ -114,6 +156,48 @@ const post: BlogPost = {
         paragraphs: [
           "Berikan pemasang angka itu: suhu bilik, suhu lubang angin, setpoint, berapa lama ia berjalan, dan dimensi bilik. Kemudian minta mereka memeriksa vakum, cas untuk panjang paip, dan sambungan flare.",
           "Syarikat yang menjual unit dan membuat pemasangan sepatutnya mahu kembali pada bulan pertama. Jika tidak, itu memberitahu anda lebih daripada brosur.",
+        ],
+      },
+      {
+        heading: "Simptom bulan pertama dan siapa yang bertanggungjawab",
+        paragraphs: [
+          "Soalan berguna pada bulan pertama bukan ‘apa yang rosak pada mesin’ tetapi ‘tanggungjawab siapa ini’. Setiap simptom di bawah milik pemasang, jenama, atau bilik itu sendiri — dan salah menentukannya ialah cara orang membayar dua kali.",
+        ],
+        table: {
+          head: ["Apa yang anda lihat", "Punca paling mungkin", "Siapa patut betulkan"],
+          rows: [
+            ["Udara dari lubang angin hampir tidak lebih sejuk daripada bilik", "Udara tertinggal dalam set paip, atau kurang cas", "Pemasang, di bawah waranti kerja tangan"],
+            ["Air menitis dari unit dalaman", "Saliran cerun salah atau alur keluar tersumbat", "Pemasang"],
+            ["Ais pada gegelung dalaman", "Aliran udara terhad atau kebocoran perlahan pada flare", "Pemasang dahulu, kemudian jenama jika gegelung rosak"],
+            ["Kod ralat pada remote", "Kerosakan sensor atau komunikasi", "Jenama, di bawah warantinya sendiri"],
+            ["Sejuk tetapi tidak cukup sejuk", "Saiz atau haba masuk ke bilik", "Tiada sesiapa — ini keputusan pembelian"],
+          ],
+        },
+      },
+      {
+        heading: "Apa yang perlu dihantar semasa membuat aduan",
+        paragraphs: [
+          "Aduan yang diselesaikan cepat ialah yang ada bukti. Lima perkara, digambar pada minggu pertama, memendekkan perbualan dan tidak memberi ruang untuk ‘itu mungkin cara penggunaan anda’.",
+        ],
+        bullets: [
+          "Bacaan termometer di lubang angin dan pada ketinggian sama di tengah bilik.",
+          "Gambar unit luaran, termasuk berapa ruang di sekelilingnya.",
+          "Gambar unit dalaman dengan penapis ditanggalkan.",
+          "Nombor model dari pelekat, dan tarikh pemasangan pada invois.",
+          "Catatan ringkas alur keluar saliran, dan sama ada air sampai ke situ.",
+        ],
+      },
+      {
+        heading: "Diari tujuh hari yang menyelesaikan perdebatan",
+        paragraphs: [
+          "Jika pemasang berdegil, seminggu catatan menukar pertikaian menjadi rekod. Tiada apa di sini memerlukan peralatan selain termometer dan telefon.",
+        ],
+        bullets: [
+          "Hari satu: suhu lubang angin dan suhu bilik, dua kali — sekali 2 petang, sekali 9 malam.",
+          "Hari dua: dua bacaan yang sama, ditambah gambar unit luaran di tempatnya.",
+          "Hari tiga: catat sama ada unit mencapai suhu ditetapkan dalam dua puluh minit, atau berjalan sepanjang malam.",
+          "Hari lima: periksa aliran di alur keluar saliran, dan cari air di bawah unit dalaman.",
+          "Hari tujuh: hantar keseluruhan set dalam satu mesej, dengan nombor invois disertakan.",
         ],
       },
     ],
@@ -161,12 +245,98 @@ const post: BlogPost = {
           "卖机器又装机的那家公司，第一个月应该愿意回来。如果他们不愿意 —— 那比宣传册更能说明问题。",
         ],
       },
+      {
+        heading: "第一个月的症状，以及该找谁",
+        paragraphs: [
+          "第一个月里真正有用的问题不是「机器哪里坏了」，而是「这是谁的责任」。下面每个症状属于安装方、品牌，还是房间本身 —— 判断错了，就会花两次钱。",
+        ],
+        table: {
+          head: ["你看到的", "最可能的原因", "该由谁修"],
+          rows: [
+            ["出风几乎不比室温凉", "管路里有空气，或冷媒不足", "安装方，走工艺保修"],
+            ["室内机滴水", "排水坡度做反，或出口堵塞", "安装方"],
+            ["室内盘管结冰", "风量不足，或喇叭口慢性漏气", "先找安装方；盘管本身有问题才找品牌"],
+            ["遥控出现错误码", "传感器或通讯故障", "品牌，走原厂保修"],
+            ["凉，但不够冷", "匹数不足或房间进热", "没有人 —— 这是购买决定"],
+          ],
+        },
+      },
+      {
+        heading: "投诉时该发什么",
+        paragraphs: [
+          "能快速解决的投诉，都是带着证据来的。五样东西，在第一个星期拍下来，对话就会很短，也没人再说「大概是你使用方式的问题」。",
+        ],
+        bullets: [
+          "出风口和房间中央同一高度的两支温度读数。",
+          "室外机的照片，连同它周围留了多少空间。",
+          "拆掉滤网后的室内机照片。",
+          "铭牌上的型号，以及单据上的安装日期。",
+          "排水出口的简短记录，水到底有没有流到那里。",
+        ],
+      },
+      {
+        heading: "一份七天的记录，能结束一场争论",
+        paragraphs: [
+          "如果安装方在推，一个星期的笔记就能把争执变成记录。这里除了温度计和手机，什么都不需要。",
+        ],
+        bullets: [
+          "第一天：出风温度和室温，量两次 —— 下午两点一次，晚上九点一次。",
+          "第二天：同样两个读数，外加一张室外机就位的照片。",
+          "第三天：记录机器是否在二十分钟内达到设定温度，还是整夜都在跑。",
+          "第五天：看排水出口有没有水流出，室内机下面有没有水。",
+          "第七天：把整套内容放在一条消息里发过去，附上单据编号。",
+        ],
+      },
     ],
   },
   related: {
     services: ["installation", "repair"],
     problems: ["notCooling", "weakAirflow"],
   },
-};
+  faqs: {
+    en: [
+      {
+        question: "The installer says it is normal for a new unit to take a week to settle. Is that true?",
+        answer: "No. A correctly installed and correctly charged unit reaches its setpoint on the first afternoon. What can take a week is the room drying out — plaster, paint and new furniture release moisture — but the air at the vent should be 8 to 11 degrees colder than the room from day one.",
+      },
+      {
+        question: "Who pays if the unit turns out to be short of gas?",
+        answer: "The installer, if the system was never charged correctly or is leaking at a joint they made. The brand, if the coil itself is faulty. You should not be paying for gas in month one on a new installation, and a top-up offered as ‘goodwill’ is usually a leak being papered over.",
+      },
+      {
+        question: "Can complaining too early be a problem?",
+        answer: "Only if you have nothing to show. Photographs and two temperature readings cost nothing and are what turn a conversation into a decision. Without them, month one becomes an argument about perception, and month thirteen becomes your problem.",
+      },
+    ],
+    ms: [
+      {
+        question: "Pemasang kata unit baharu biasa mengambil seminggu untuk stabil. Betulkah?",
+        answer: "Tidak. Unit yang dipasang dan diisi dengan betul mencapai suhu yang ditetapkan pada petang pertama. Yang mungkin mengambil seminggu ialah bilik menjadi kering — plaster, cat dan perabot baharu melepaskan kelembapan — tetapi udara di lubang angin sepatutnya sudah 8 hingga 11 darjah lebih sejuk daripada bilik sejak hari pertama.",
+      },
+      {
+        question: "Siapa yang bayar jika unit didapati kurang gas?",
+        answer: "Pemasang, jika sistem tidak pernah diisi dengan betul atau bocor pada sambungan yang mereka buat. Jenama, jika gegelung itu sendiri rosak. Anda tidak sepatutnya membayar gas pada bulan pertama pemasangan baharu, dan tambahan yang ditawarkan sebagai ‘ihsan’ biasanya ialah kebocoran yang ditutup kertas.",
+      },
+      {
+        question: "Adakah mengadu terlalu awal itu masalah?",
+        answer: "Hanya jika anda tiada apa-apa untuk ditunjukkan. Gambar dan dua bacaan suhu tidak berharga apa-apa dan itulah yang menukar perbualan menjadi keputusan. Tanpanya, bulan pertama menjadi perdebatan tentang tanggapan, dan bulan ketiga belas menjadi masalah anda.",
+      },
+    ],
+    zh: [
+      {
+        question: "师傅说新机要一个星期才「稳定」，真的吗？",
+        answer: "不是。安装正确、充注正确的机器，第一个下午就达到设定温度。真正要一个星期的是房间在干 —— 石灰、油漆和新家具在放湿 —— 但出风从第一天起就该比室温低 8 到 11 度。",
+      },
+      {
+        question: "如果查出冷媒不足，谁付钱？",
+        answer: "是他做的接头漏、或从一开始就没充够，就由安装方付；是盘管本身坏，就由品牌负责。新装第一个月不该由您付冷媒钱，而以「人情」名义送的补气，通常是在把漏用纸糊起来。",
+      },
+      {
+        question: "太早投诉会有问题吗？",
+        answer: "只有在您什么证据都没有的时候才有。照片和两支温度读数不花钱，却能把一场对话变成一次决定。没有它们，第一个月就变成「感觉」之争，第十三个月就变成您自己的问题。",
+      },
+    ],
+  },
+  };
 
 export default post;

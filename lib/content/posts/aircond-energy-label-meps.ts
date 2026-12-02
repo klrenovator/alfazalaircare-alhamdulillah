@@ -71,6 +71,45 @@ const post: BlogPost = {
           "Then look away from the sticker and ask the two questions it cannot answer: who services this model near me, and is the installing crew going to vacuum and commission it properly?",
         ],
       },
+      {
+        heading: "Reading the sticker in the shop, in order",
+        paragraphs: [
+          "The label is printed in a fixed order, and reading it in that order stops you being sold on the biggest number. Capacity first, efficiency second, stars last — because stars compare within a capacity band, not across the whole shelf.",
+        ],
+        table: {
+          head: ["On the label", "What it actually says", "How to use it"],
+          rows: [
+            ["Cooling capacity in BTU/h or kW", "How much heat it can move", "Match it to the room before anything else"],
+            ["Annual energy consumption in kWh", "The honest running cost figure", "Multiply by your tariff; compare this, not the price"],
+            ["Energy efficiency ratio or CSPF", "Cooling per unit of electricity", "Higher is better at the same capacity"],
+            ["Star rating", "Rank inside one capacity band", "Only compare stars between equal capacities"],
+          ],
+        },
+      },
+      {
+        heading: "Three checks that take a minute",
+        paragraphs: [
+          "A showroom is designed to make comparison hard. Three habits make it easy, and none of them require the salesman to cooperate.",
+        ],
+        bullets: [
+          "Photograph the label of every model you are considering; compare the photos at home, not from memory.",
+          "Compare annual kWh only between units of the same capacity — otherwise the numbers are meaningless.",
+          "Ask for the model number, then confirm the unit you are quoted is the one on the label; series names differ by country.",
+          "Check what the price includes — bracket, pipe run and installation are often quoted separately, and the difference dwarfs the efficiency gap. Ask for the installed total, not the shelf price.",
+        ],
+      },
+      {
+        heading: "Where the label stops and your room begins",
+        paragraphs: [
+          "A label describes a machine in a test room. Four things in your own home decide whether you ever see that number, and none of them are printed on the sticker.",
+        ],
+        bullets: [
+          "How much glass faces the afternoon sun, and whether it has any shading.",
+          "Whether the room is closed while running, or a door to the corridor stays open.",
+          "How high the ceiling is, and whether hot air has anywhere to go.",
+          "Where the outdoor unit sits, and whether it can reject heat freely.",
+        ],
+      },
     ],
     ms: [
       {
@@ -114,6 +153,45 @@ const post: BlogPost = {
         paragraphs: [
           "Mula dengan memadankan kapasiti dengan bilik, menggunakan peraturan saiz dan bukan harga rak. Kemudian, antara dua model berkapasiti sama, ambil penilaian bintang lebih tinggi — jika perbezaan harga cukup kecil untuk dipulihkan dalam beberapa tahun kos operasi.",
           "Kemudian palingkan pandangan daripada pelekat dan tanya dua soalan yang ia tidak dapat jawab: siapa yang menservis model ini berhampiran saya, dan adakah kru pemasang akan memvakum serta mentauliahkannya dengan betul?",
+        ],
+      },
+      {
+        heading: "Membaca pelekat di kedai, mengikut urutan",
+        paragraphs: [
+          "Label dicetak mengikut urutan tetap, dan membacanya mengikut urutan itu menghalang anda dijual dengan angka terbesar. Kapasiti dahulu, kecekapan kedua, bintang terakhir — kerana bintang membandingkan dalam satu jalur kapasiti, bukan seluruh rak.",
+        ],
+        table: {
+          head: ["Pada label", "Apa sebenarnya dikatakan", "Cara menggunakannya"],
+          rows: [
+            ["Kapasiti penyejukan dalam BTU/j atau kW", "Berapa banyak haba boleh dipindahkan", "Padankan dengan bilik sebelum apa-apa"],
+            ["Penggunaan tenaga tahunan dalam kWj", "Angka kos operasi yang jujur", "Darab dengan tarif anda; bandingkan ini, bukan harga"],
+            ["Nisbah kecekapan tenaga atau CSPF", "Penyejukan per unit elektrik", "Lebih tinggi lebih baik pada kapasiti sama"],
+            ["Penarafan bintang", "Kedudukan dalam satu jalur kapasiti", "Bandingkan bintang hanya antara kapasiti sama"],
+          ],
+        },
+      },
+      {
+        heading: "Tiga pemeriksaan yang mengambil seminit",
+        paragraphs: [
+          "Bilik pameran direka untuk menyukarkan perbandingan. Tiga tabiat memudahkannya, dan tiada satu pun memerlukan kerjasama jurujual.",
+        ],
+        bullets: [
+          "Gambar label setiap model yang anda pertimbangkan; bandingkan gambar di rumah, bukan dari ingatan.",
+          "Bandingkan kWj tahunan hanya antara unit kapasiti sama — jika tidak, angkanya tidak bermakna.",
+          "Minta nombor model, kemudian sahkan unit yang disebut ialah yang pada label; nama siri berbeza mengikut negara.",
+          "Periksa apa yang termasuk dalam harga — braket, laluan paip dan pemasangan sering disebut berasingan, dan bezanya jauh lebih besar daripada jurang kecekapan. Minta jumlah termasuk pemasangan, bukan harga rak.",
+        ],
+      },
+      {
+        heading: "Di mana label berhenti dan bilik anda bermula",
+        paragraphs: [
+          "Label menerangkan mesin dalam bilik ujian. Empat perkara di rumah anda menentukan sama ada anda pernah melihat angka itu, dan tiada satu pun dicetak pada pelekat.",
+        ],
+        bullets: [
+          "Berapa banyak kaca menghadap matahari petang, dan sama ada ia berlindung.",
+          "Sama ada bilik tertutup semasa berjalan, atau pintu ke koridor kekal terbuka.",
+          "Berapa tinggi siling, dan sama ada udara panas ada tempat untuk pergi.",
+          "Di mana unit luaran diletakkan, dan sama ada ia boleh menolak haba dengan bebas.",
         ],
       },
     ],
@@ -161,12 +239,95 @@ const post: BlogPost = {
           "接着把视线从贴纸移开，问它答不了的两个问题：我附近谁修这个型号？来装的那组人，会不会抽真空、会不会调试？",
         ],
       },
+      {
+        heading: "在店里按顺序读那张贴纸",
+        paragraphs: [
+          "标签的印刷顺序是固定的，按这个顺序读，就不会被最大的那个数字带着走。先看制冷量，再看效率，最后看星 —— 因为星只在一个匹数档里比较，不是整排货架一起比。",
+        ],
+        table: {
+          head: ["标签上的", "它到底在说什么", "怎么用"],
+          rows: [
+            ["制冷量（BTU/h 或 kW）", "它能搬走多少热", "先拿它去对房间，再谈别的"],
+            ["年耗电量（kWh）", "最诚实的运行成本数字", "乘以您的电价；比这个，不要比售价"],
+            ["能效比或 CSPF", "每单位电做出多少冷", "同匹数下越高越好"],
+            ["星级", "只在同一个匹数档里排名", "只在同匹数之间比星"],
+          ],
+        },
+      },
+      {
+        heading: "一分钟能做完的三项检查",
+        paragraphs: [
+          "展厅的设计就是为了让比较变难。三个习惯能让它变简单，而且都不需要销售配合。",
+        ],
+        bullets: [
+          "把每个候选型号的标签拍下来，回家比对照片，而不是凭记忆。",
+          "只在同匹数之间比年耗电量 —— 否则那些数字没有意义。",
+          "要型号编号，再确认报价给你的那台就是标签上那台；系列名各国不同。",
+          "问清楚价格含什么 —— 支架、管路和安装常常另算，而那个差价远远大过两张标签的效率差。",
+        ],
+      },
+      {
+        heading: "标签到哪里为止，您的房间从哪里开始",
+        paragraphs: [
+          "标签描述的是一台躺在测试室里的机器。您家里有四件事，决定您见不见得到那个数字，而它们都没印在贴纸上。",
+        ],
+        bullets: [
+          "有多大面积的玻璃朝西晒，有没有遮阳。",
+          "开机时房间是关着的，还是通往走廊的门一直开着。",
+          "天花板多高，热气有没有地方去。",
+          "室外机放在哪，它能不能顺畅地把热排出去。",
+        ],
+      },
     ],
   },
   related: {
     services: ["installation", "servicing"],
     problems: ["notCooling", "compressor"],
   },
-};
+  faqs: {
+    en: [
+      {
+        question: "Do more stars always mean a lower electricity bill?",
+        answer: "Only within the same capacity, and only if the unit is installed and cleaned properly. A five-star 1.5HP unit with a blocked coil will use more than a three-star unit that is washed every year. The label describes a factory condition, not your ceiling void.",
+      },
+      {
+        question: "Is the annual kWh figure on the label realistic for Malaysia?",
+        answer: "It is calculated on a standard test cycle, so treat it as a comparison tool rather than a forecast. In a Malaysian bedroom running eight hours a night, expect something close to it; in a west-facing living room running twelve hours, expect more.",
+      },
+      {
+        question: "Should I pay the premium for the most efficient model?",
+        answer: "If the unit runs eight hours a night all year, the premium usually pays back over five to seven years — but only if the installation is right. On a unit used two hours a day in a spare room, the premium is a donation.",
+      },
+    ],
+    ms: [
+      {
+        question: "Adakah lebih banyak bintang sentiasa bermakna bil elektrik lebih rendah?",
+        answer: "Hanya dalam kapasiti yang sama, dan hanya jika unit dipasang serta dicuci dengan betul. Unit 1.5HP lima bintang dengan gegelung tersumbat akan menggunakan lebih daripada unit tiga bintang yang dicuci setiap tahun. Label menerangkan keadaan kilang, bukan ruang siling anda.",
+      },
+      {
+        question: "Adakah angka kWj tahunan pada label realistik untuk Malaysia?",
+        answer: "Ia dikira berdasarkan kitaran ujian standard, jadi anggap ia alat perbandingan dan bukan ramalan. Di bilik tidur Malaysia yang berjalan lapan jam semalam, jangkakan hampir sama; di ruang tamu menghadap barat yang berjalan dua belas jam, jangkakan lebih.",
+      },
+      {
+        question: "Patutkah saya bayar lebih untuk model paling cekap?",
+        answer: "Jika unit berjalan lapan jam semalam sepanjang tahun, premium itu biasanya berbalik dalam lima hingga tujuh tahun — tetapi hanya jika pemasangannya betul. Pada unit yang digunakan dua jam sehari di bilik simpanan, premium itu ialah derma.",
+      },
+    ],
+    zh: [
+      {
+        question: "星越多一定越省电费吗？",
+        answer: "只在同匹数下成立，而且前提是装得对、洗得勤。五星的 1.5 匹配上堵住的盘管，会比每年洗的三星更耗电。标签描述的是出厂状态，不是您家天花里的状态。",
+      },
+      {
+        question: "标签上的年耗电量对马来西亚现实吗？",
+        answer: "它按标准测试循环算出来，所以请当比较工具，别当预测。马来西亚卧室每晚八小时，大致接近；朝西客厅每天十二小时，会比它高。",
+      },
+      {
+        question: "最省电的型号值得加价吗？",
+        answer: "若整年每晚开八小时，加价通常五到七年回本 —— 前提是装得好。放在客房一天开两小时的机器上，那份加价就是捐款。",
+      },
+    ],
+  },
+  };
 
 export default post;

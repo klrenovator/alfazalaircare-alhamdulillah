@@ -197,16 +197,31 @@ languages, so the page cannot be read as a same-day promise.
 | `high-pressure-chemical-wash` | 683 → 1,247 | where pressure helps and where it damages; safety conditions | risk table + 4-point checklist |
 | `aircond-hp-room-size-guide` | 685 → 1,209 | typical Malaysian rooms with corrections applied; if you bought wrong | room table + 2 checklists |
 
-### Batches 4–8 — queued
+### Batch 4 — complete
 
-Remaining posts sit between 687 and 1,102 words, so later batches can carry
-eight posts each. Batch 4:
-`aircond-amc-vs-one-time-service` (687),
-`new-aircond-not-cold-first-month` (692), `aircond-energy-label-meps` (701),
-`aircond-repair-or-replace` (719), `diy-cleaning-vs-chemical-wash` (724),
-`aircond-mould-prevention` (725), `aircond-warranty-guide` (729),
-`aircond-outdoor-unit-placement` (741).
+| Post | Words (EN) | Added | Table / checklist |
+| --- | --- | --- | --- |
+| `aircond-amc-vs-one-time-service` | 687 → 1,204 | contract line by line; five questions before signing; what a visit should look like | clause table + 3 checklists |
+| `new-aircond-not-cold-first-month` | 692 → 1,240 | symptom-to-obligation split; what to send when complaining; seven-day diary | fault table + 2 checklists |
+| `aircond-energy-label-meps` | 701 → 1,203 | label read in order; three shop checks; where the label stops | label table + 2 checklists |
+| `aircond-repair-or-replace` | 719 → 1,212 | part-failure table; four-question test; second opinion without paying twice | part table + 2 checklists |
+| `diy-cleaning-vs-chemical-wash` | 724 → 1,245 | what DIY reaches; four safety rules; what we find after a home clean | reach table + 2 checklists |
+| `aircond-mould-prevention` | 725 → 1,253 | five mould surfaces and what dries them; habits; the two-month test | surface table + 2 checklists |
+| `aircond-warranty-guide` | 729 → 1,267 | workmanship vs brand warranty split; documents to keep; what a comeback visit looks like | warranty table + 2 checklists |
+| `aircond-outdoor-unit-placement` | 741 → 1,299 | six placements and their cost; clearance check; when the ledge is not yours | placement table + 2 checklists |
+
+The warranty guide now carries the one-month workmanship figure in a table
+rather than only in prose, so the term cannot be misread from either side.
+
+### Batches 5–8 — queued
+
+Remaining posts sit between 742 and 1,102 words. Batch 5 (eight lowest):
+`aircond-troubleshooting-guide` (742), `aircond-used-home-checklist` (749),
+`aircond-3-minute-rule` (750), `aircond-piping-concealed-vs-exposed` (753),
+`aircond-noise-causes` (761), `aircond-rental-airbnb-servicing` (762),
+`post-haze-aircond-cleaning` (762), `best-aircond-brands-malaysia-2026` (780).
 
 ### Running total
 
-18 of 66 posts now meet the 1,200-word floor (was 3). Floor failures: 63 → 45.
+26 of 66 posts now meet the 1,200-word floor (was 3). Floor failures: 63 → 37.
+Every post in batches 1–4 also carries three FAQs written against its own page.

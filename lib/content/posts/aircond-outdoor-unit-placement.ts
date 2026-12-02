@@ -77,6 +77,47 @@ const post: BlogPost = {
           "If you cannot reach the outdoor unit to clean its coil, neither can anyone else — and an uncleaned condenser is the most common reason a five-year-old unit stops performing.",
         ],
       },
+      {
+        heading: "Six placements, and what each one costs you",
+        paragraphs: [
+          "Where the outdoor unit sits decides how hard the compressor has to work for the next ten years. It is also the decision made last, on installation day, by whoever is holding the bracket.",
+        ],
+        table: {
+          head: ["Placement", "What happens", "Verdict"],
+          rows: [
+            ["Boxed into a corner or a service yard", "Heat recirculates, pressure climbs, cooling drops", "Avoid; if unavoidable, add distance and a fan"],
+            ["Under a window or beside a bedroom", "Noise and hot air at the opening", "Move it, or accept the complaint"],
+            ["Ground level on a bracket", "Good airflow, but flooding and theft risk", "Fine if raised 15 cm and secured"],
+            ["Roof or high ledge", "Excellent airflow, expensive access", "Fine, but confirm a technician can reach it"],
+            ["Balcony with a louvred grille", "Half the coil is blocked by the grille", "Open the grille or increase clearance"],
+            ["Direct afternoon sun all day", "Capacity lost exactly when you need it", "Shade it — a simple awning is enough"],
+          ],
+        },
+      },
+      {
+        heading: "The clearance check you can do yourself",
+        paragraphs: [
+          "Four measurements, taken with a tape, tell you whether the placement will work. The manual for your model states the figures; these are the minimums that hold for most household splits in Malaysia.",
+        ],
+        bullets: [
+          "At least 30 cm clear behind the unit, and never against a wall with no gap at all.",
+          "At least 60 cm in front, so the fan can push air away rather than into a wall.",
+          "Open above the unit — a solid cover traps the hot air it has just rejected.",
+          "Nothing stored against it; a store of boxes or paint tins is the most common blockage we find.",
+        ],
+      },
+      {
+        heading: "If the ledge is not yours",
+        paragraphs: [
+          "In most Kuala Lumpur and Kuching apartments the outdoor unit hangs on a wall the tenant does not own, and the grille that blocks half the coil belongs to the building. That changes who you ask, not whether it matters.",
+        ],
+        bullets: [
+          "Ask management in writing before moving a bracket or drilling a new hole; the answer is usually the same week.",
+          "Ledge work needs an anchor point and a second person — confirm both before the visit, not on the day.",
+          "If the grille cannot be removed, an inward-facing offset of 15 cm is often enough to stop recirculation.",
+          "Keep the approval with your tenancy documents; it also answers the question when you move out.",
+        ],
+      },
     ],
     ms: [
       {
@@ -126,6 +167,47 @@ const post: BlogPost = {
         paragraphs: [
           "Ruang lapang di keempat-empat sisi, unit rata, braket kukuh tanpa karat atau bengkok yang kelihatan, saliran dari unit dalaman dialirkan ke tempat yang wajar, dan keseluruhannya boleh dicapai untuk servis masa depan.",
           "Jika anda tidak boleh mencapai unit luar untuk mencuci gegelungnya, tiada siapa pun boleh — dan kondenser yang tidak dicuci ialah punca paling biasa unit berusia lima tahun berhenti berprestasi.",
+        ],
+      },
+      {
+        heading: "Enam penempatan, dan apa kos setiap satu",
+        paragraphs: [
+          "Di mana unit luaran diletakkan menentukan seberapa keras kompressor perlu bekerja untuk sepuluh tahun akan datang. Ia juga keputusan yang dibuat paling akhir, pada hari pemasangan, oleh sesiapa yang memegang braket itu.",
+        ],
+        table: {
+          head: ["Penempatan", "Apa yang berlaku", "Penilaian"],
+          rows: [
+            ["Terkurung di sudut atau ruang servis", "Haba beredar semula, tekanan naik, penyejukan jatuh", "Elakkan; jika tidak dapat dielakkan, tambah jarak dan kipas"],
+            ["Di bawah tingkap atau sebelah bilik tidur", "Bunyi dan udara panas di bukaan", "Pindahkan, atau terima aduan itu"],
+            ["Aras tanah pada braket", "Aliran udara baik, tetapi risiko banjir dan kecurian", "Baik jika ditinggikan 15 cm dan dikunci"],
+            ["Bumbung atau birai tinggi", "Aliran udara sangat baik, akses mahal", "Baik, tetapi pastikan juruteknik boleh mencapainya"],
+            ["Balkoni dengan gril berlamela", "Separuh gegelung disekat oleh gril", "Buka gril atau tambah ruang"],
+            ["Matahari petang langsung sepanjang hari", "Kapasiti hilang tepat ketika anda memerlukannya", "Lindungi — awning mudah sudah cukup"],
+          ],
+        },
+      },
+      {
+        heading: "Pemeriksaan ruang yang anda boleh buat sendiri",
+        paragraphs: [
+          "Empat ukuran, diambil dengan pita pengukur, memberitahu sama ada penempatan itu akan berkesan. Manual model anda menyatakan angkanya; ini minimum yang terpakai bagi kebanyakan unit split rumah di Malaysia.",
+        ],
+        bullets: [
+          "Sekurang-kurangnya 30 cm ruang di belakang unit, dan jangan sekali-kali rapat pada dinding tanpa jurang.",
+          "Sekurang-kurangnya 60 cm di hadapan, supaya kipas boleh menolak udara keluar dan bukan ke dinding.",
+          "Terbuka di atas unit — penutup pejal memerangkap udara panas yang baru ditolaknya.",
+          "Tiada barang disimpan bersamanya; longgokan kotak atau tin cat ialah penyekat paling biasa kami temui.",
+        ],
+      },
+      {
+        heading: "Jika birai itu bukan milik anda",
+        paragraphs: [
+          "Di kebanyakan pangsapuri Kuala Lumpur dan Kuching, unit luaran tergantung pada dinding yang bukan milik penyewa, dan gril yang menyekat separuh gegelung milik bangunan. Itu mengubah siapa yang anda tanya, bukan sama ada ia penting.",
+        ],
+        bullets: [
+          "Tanya pengurusan secara bertulis sebelum memindahkan braket atau menggerudi lubang baharu; jawapannya biasanya dalam minggu yang sama.",
+          "Kerja birai memerlukan titik sauh dan orang kedua — sahkan kedua-duanya sebelum lawatan, bukan pada hari itu.",
+          "Jika gril tidak boleh ditanggalkan, jarak ke dalam 15 cm selalunya cukup untuk menghentikan peredaran semula.",
+          "Simpan kelulusan bersama dokumen penyewaan anda; ia juga menjawab soalan itu apabila anda berpindah.",
         ],
       },
     ],
@@ -179,12 +261,97 @@ const post: BlogPost = {
           "如果您够不着室外机去洗盘管，别人也够不着 —— 而没洗过的散热器，是五年的机器突然不行的最常见原因。",
         ],
       },
+      {
+        heading: "六种机位，各自要你付什么代价",
+        paragraphs: [
+          "室外机放在哪，决定接下来十年压缩机要多辛苦。而它偏偏是安装当天、由拿着支架的那个人最后才决定的事。",
+        ],
+        table: {
+          head: ["机位", "会发生什么", "结论"],
+          rows: [
+            ["塞在角落或工作阳台", "热气回流、压力升高、制冷下降", "要避开；实在避不开就加距离加风扇"],
+            ["窗下或卧室旁边", "噪声和热风直接对着窗口", "移走，或者接受投诉"],
+            ["地面支架", "风量好，但有淹水和被偷的风险", "垫高 15 厘米并固定就没问题"],
+            ["屋顶或高机位", "风量极好，进出很贵", "可以，但要确认技师到得了"],
+            ["有百叶格栅的阳台", "盘管被格栅挡住一半", "打开格栅或加大间距"],
+            ["一整天下午直晒", "最需要冷的时候，冷量刚好没了", "遮起来 —— 一个简易遮篷就够"],
+          ],
+        },
+      },
+      {
+        heading: "自己就能做的间距检查",
+        paragraphs: [
+          "用卷尺量四个距离，就知道这个机位行不行。具体数字写在您机型的说明书里；下面是马来西亚家用分体机通用的最低要求。",
+        ],
+        bullets: [
+          "机器后面至少留 30 厘米，绝对不要贴着墙一点缝都没有。",
+          "前面至少留 60 厘米，让风扇把风往外推，而不是往墙上吹。",
+          "机器上方要敞开 —— 实心罩子会把刚排出的热气闷回去。",
+          "旁边不要堆东西；纸箱或油漆罐，是我们最常见的堵塞源。",
+        ],
+      },
+      {
+        heading: "如果那个机位不是您的",
+        paragraphs: [
+          "在吉隆坡和古晋的大多数公寓，室外机挂在租户并不拥有的墙上，挡住一半盘管的格栅属于大楼。这改变的是该去问谁，而不是它重不重要。",
+        ],
+        bullets: [
+          "移动支架或新打孔之前，先书面问管理处；通常同一个星期就有答复。",
+          "机位作业需要锚点和第二个人 —— 在上门前确认，而不是当天。",
+          "格栅拆不掉时，把机器往里挪 15 厘米，往往就足以止住热气回流。",
+          "把批文和租约文件放在一起；退租时，它也会替您回答这个问题。",
+        ],
+      },
     ],
   },
   related: {
     services: ["installation", "servicing"],
     problems: ["noisy", "notCooling"],
   },
-};
+  faqs: {
+    en: [
+      {
+        question: "Can the outdoor unit be moved after installation?",
+        answer: "Yes, and it is a quoted job rather than a small one: new brackets, a longer pipe run, a fresh vacuum and a gas adjustment to the new length. It is worth doing if the current placement recirculates heat, because every year it stays there costs you cooling and compressor life.",
+      },
+      {
+        question: "Does a cover over the outdoor unit help or hurt?",
+        answer: "A solid cover hurts — it traps the hot air the unit has just rejected. A louvred or open-sided shade that blocks sun without blocking airflow helps, particularly on a west-facing ledge where the unit is already losing capacity in the afternoon.",
+      },
+      {
+        question: "Our unit sits on a ledge four floors up. Will technicians refuse it?",
+        answer: "Some will, and it is better to ask before booking than on the day. Ledge access needs a second person and fall protection, which changes the crew size but not the price per unit. We confirm the anchor point with management before the visit.",
+      },
+    ],
+    ms: [
+      {
+        question: "Bolehkah unit luaran dipindahkan selepas dipasang?",
+        answer: "Boleh, dan ia kerja yang disebut harga, bukan kerja kecil: braket baharu, laluan paip lebih panjang, vakum baharu dan pelarasan gas mengikut panjang baharu. Ia berbaloi dilakukan jika penempatan sekarang mengitar semula haba, kerana setiap tahun ia kekal di situ merugikan penyejukan dan hayat kompressor.",
+      },
+      {
+        question: "Adakah penutup di atas unit luaran membantu atau merugikan?",
+        answer: "Penutup pejal merugikan — ia memerangkap udara panas yang baru ditolak unit. Lindungan berlamela atau bersisi terbuka yang menghalang matahari tanpa menyekat aliran udara membantu, terutamanya di birai menghadap barat yang sudah kehilangan kapasiti pada waktu petang.",
+      },
+      {
+        question: "Unit kami di birai tingkat empat. Adakah juruteknik menolaknya?",
+        answer: "Ada yang menolak, dan lebih baik bertanya sebelum menempah daripada pada hari itu. Akses birai memerlukan orang kedua dan perlindungan jatuh, yang mengubah saiz krew tetapi bukan harga seunit. Kami sahkan titik sauh dengan pengurusan sebelum lawatan.",
+      },
+    ],
+    zh: [
+      {
+        question: "装好之后室外机还能移吗？",
+        answer: "能，但那是要报价的工程，不是小事：新支架、更长的管路、重新抽真空、按新长度调整冷媒量。如果现在的机位在让热气回流，就值得做 —— 因为它每多待一年，都在吃掉您的冷量和压缩机寿命。",
+      },
+      {
+        question: "室外机加个盖子是帮还是害？",
+        answer: "实心盖子是有害的 —— 它把机器刚排出的热气闷回去。有百叶或侧面敞开的遮阳，挡太阳又不挡风，是有帮助的，尤其是本来就下午掉冷量的朝西机位。",
+      },
+      {
+        question: "我们的机器在四楼的窄檐上，技师会拒接吗？",
+        answer: "有人会，所以预约前问清楚，比当天才知道好。机位作业需要第二个人和防坠装备，这会改变人手，但不改变单台价格。我们会在上门前和管理处确认锚点。",
+      },
+    ],
+  },
+  };
 
 export default post;

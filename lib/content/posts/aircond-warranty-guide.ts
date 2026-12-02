@@ -76,6 +76,48 @@ const post: BlogPost = {
           "If the fault is safety-related — burning smell, tripping the breaker, water near electrical parts — stop using the unit first. No warranty is worth running a machine that is a fire risk.",
         ],
       },
+      {
+        heading: "What a workmanship warranty covers, and what it does not",
+        paragraphs: [
+          "Two warranties apply to every air-cond: the manufacturer covers the machine, and whoever did the work covers the work. Most disputes happen because the two are confused. This table is the split, written the way we would want it explained to us.",
+        ],
+        table: {
+          head: ["Item", "Our workmanship warranty", "The brand warranty"],
+          rows: [
+            ["A drain that drips again", "Covered — we return, one month", "Not covered, it is not a part fault"],
+            ["A wash that leaves a smell", "Covered — we re-wash", "Not covered"],
+            ["A failed capacitor or fan motor", "Labour covered, part quoted", "Usually covered if inside the term"],
+            ["A control board failure", "Labour covered, part quoted", "Covered if the board itself is faulty"],
+            ["Damage caused by a third party", "Not covered", "Not covered"],
+            ["Water damage to a ceiling", "Not covered beyond the repair of our own work", "Not covered"],
+          ],
+        },
+      },
+      {
+        heading: "What to keep, and for how long",
+        paragraphs: [
+          "The warranty is only as good as the paperwork, and the paperwork is four items that take no space and are impossible to recreate later.",
+        ],
+        bullets: [
+          "The invoice with the date, the unit count and the service named — not a WhatsApp message saying done.",
+          "The written quotation, because it defines what was in scope and what was not.",
+          "Photographs of the unit before and after, which are also your record of its condition.",
+          "The brand warranty card or registration, if the unit was installed in the last year.",
+        ],
+      },
+      {
+        heading: "What a proper comeback visit looks like",
+        paragraphs: [
+          "A warranty is a promise to return, and the visit is where you find out whether it is a real one. On a drain that dripped again, this is what should happen — and what should not.",
+        ],
+        bullets: [
+          "The same technician or the same company, without a new call-out charge.",
+          "The cause looked for, not just the symptom wiped: the fall, the outlet, the insulation on the pipe.",
+          "A photograph of what was found, and a note of what was changed.",
+          "No invoice for the return itself; parts, if any, quoted before they are fitted.",
+          "A new date on the record, so the second attempt is documented as clearly as the first.",
+        ],
+      },
     ],
     ms: [
       {
@@ -119,6 +161,48 @@ const post: BlogPost = {
         paragraphs: [
           "Tuliskan — mesej WhatsApp dengan gambar dan nombor invois sudah memadai — dan nyatakan tarikh kerja asal, kerosakan, dan apa yang anda minta. Kebanyakan pertikaian berakhir di situ, kerana jejak dokumen kini di pihak anda.",
           "Jika kerosakan berkaitan keselamatan — bau terbakar, pemutus terpelantik, air berhampiran bahagian elektrik — hentikan penggunaan unit dahulu. Tiada jaminan yang berharga jika anda menjalankan mesin yang berisiko kebakaran.",
+        ],
+      },
+      {
+        heading: "Apa yang dilindungi waranti kerja tangan, dan apa yang tidak",
+        paragraphs: [
+          "Dua waranti terpakai pada setiap aircond: pengeluar melindungi mesin, dan sesiapa yang membuat kerja melindungi kerja itu. Kebanyakan pertikaian berlaku kerana kedua-duanya dikelirukan. Jadual ini ialah pemisahannya, ditulis seperti kami mahu ia dijelaskan kepada kami.",
+        ],
+        table: {
+          head: ["Item", "Waranti kerja tangan kami", "Waranti jenama"],
+          rows: [
+            ["Saliran yang menitis semula", "Dilindungi — kami kembali, sebulan", "Tidak dilindungi, ia bukan kerosakan alat"],
+            ["Cucian yang meninggalkan bau", "Dilindungi — kami cuci semula", "Tidak dilindungi"],
+            ["Kapasitor atau motor kipas rosak", "Buruh dilindungi, alat disebut harga", "Biasanya dilindungi jika dalam tempoh"],
+            ["Papan kawalan rosak", "Buruh dilindungi, alat disebut harga", "Dilindungi jika papan itu sendiri rosak"],
+            ["Kerosakan oleh pihak ketiga", "Tidak dilindungi", "Tidak dilindungi"],
+            ["Kerosakan air pada siling", "Tidak dilindungi melangkaui pembaikan kerja kami", "Tidak dilindungi"],
+          ],
+        },
+      },
+      {
+        heading: "Apa yang perlu disimpan, dan berapa lama",
+        paragraphs: [
+          "Waranti hanya sebaik kertas kerjanya, dan kertas kerja itu ialah empat item yang tidak mengambil ruang dan mustahil dicipta semula kemudian.",
+        ],
+        bullets: [
+          "Invois dengan tarikh, bilangan unit dan nama servis — bukan mesej WhatsApp yang berkata sudah siap.",
+          "Sebut harga bertulis, kerana ia menentukan apa yang termasuk dalam skop dan apa yang tidak.",
+          "Gambar unit sebelum dan selepas, yang juga rekod keadaan unit anda.",
+          "Kad waranti jenama atau pendaftaran, jika unit dipasang dalam tahun lepas.",
+        ],
+      },
+      {
+        heading: "Bagaimana lawatan pulang yang betul kelihatan",
+        paragraphs: [
+          "Waranti ialah janji untuk kembali, dan lawatan itu tempat anda mengetahui sama ada janji itu benar. Pada saliran yang menitis semula, inilah yang sepatutnya berlaku — dan apa yang tidak sepatutnya.",
+        ],
+        bullets: [
+          "Juruteknik yang sama atau syarikat yang sama, tanpa caj panggilan baharu.",
+          "Punca dicari, bukan sekadar gejala dilap: cerun, alur keluar, penebat pada paip.",
+          "Gambar apa yang ditemui, dan catatan apa yang ditukar.",
+          "Tiada invois untuk lawatan pulang itu sendiri; alat ganti, jika ada, disebut harga sebelum dipasang.",
+          "Tarikh baharu pada rekod, supaya percubaan kedua didokumen sejelas yang pertama.",
         ],
       },
     ],
@@ -166,12 +250,98 @@ const post: BlogPost = {
           "如果故障涉及安全 —— 烧焦味、跳闸、水靠近电气部件 —— 先停用。没有任何保固值得让一台有火灾风险的机器继续跑。",
         ],
       },
+      {
+        heading: "工艺保修保什么，不保什么",
+        paragraphs: [
+          "每台冷气都涉及两种保修：品牌保机器，施工的人保工程。大多数争议，来自把两者搞混。这张表就是分界线 —— 按我们希望别人向我们解释的方式来写。",
+        ],
+        table: {
+          head: ["项目", "我们的工艺保修", "品牌保修"],
+          rows: [
+            ["排水又滴了", "保 —— 一个月内我们回来", "不保，那不是零件故障"],
+            ["洗完还有味道", "保 —— 我们重洗", "不保"],
+            ["电容或风扇马达坏了", "保工钱，零件另行报价", "在期限内通常保"],
+            ["控制电板坏了", "保工钱，零件另行报价", "电板本身有问题才保"],
+            ["第三方造成的损坏", "不保", "不保"],
+            ["天花板水损", "只保到我们自己的工程范围", "不保"],
+          ],
+        },
+      },
+      {
+        heading: "该留哪些文件，留多久",
+        paragraphs: [
+          "保修的好坏，取决于文件；而文件就是四样不占地方、事后却造不出来的东西。",
+        ],
+        bullets: [
+          "写有日期、台数和工程名称的单据 —— 不是一句 WhatsApp「做好了」。",
+          "书面报价，因为它界定什么在范围里、什么不在。",
+          "机器施工前后的照片，它们也是这台机器状况的记录。",
+          "如果机器是去年装的，留好品牌保修卡或登记记录。",
+        ],
+      },
+      {
+        heading: "一次像样的返工上门是什么样",
+        paragraphs: [
+          "保修就是承诺会回来，而那一趟上门，就是您验证这个承诺的地方。遇到排水又滴，应该发生的是这些 —— 以及不该发生的。",
+        ],
+        bullets: [
+          "同一位技师或同一家公司，不收新的上门费。",
+          "找原因，而不是只擦症状：坡度、出口、管子上的保温。",
+          "把查到的东西拍下来，换过什么写下来。",
+          "返工这一趟本身不开单；要换零件，装之前先报价。",
+          "记录上写新日期，让第二次和第一次一样有据可查。",
+        ],
+      },
     ],
   },
   related: {
     services: ["servicing", "installation", "repair"],
     problems: ["waterLeaking", "tripping"],
   },
-};
+  faqs: {
+    en: [
+      {
+        question: "Does the warranty transfer if I sell the house?",
+        answer: "The manufacturer warranty usually follows the unit and can be claimed by the new owner if the registration is transferred; our workmanship warranty is tied to the invoice and the visit, so it is not transferable. Hand the new owner the invoice anyway — it is the best record of what the unit has had done.",
+      },
+      {
+        question: "Will servicing the unit myself void the warranty?",
+        answer: "A filter rinse will not. Opening the casing, spraying water into the electrics or removing the blower can, because damage from that is not a workmanship fault and not a part fault. If you want to clean beyond the filters, book it rather than experiment.",
+      },
+      {
+        question: "What if the drain drips again after a month?",
+        answer: "After the month, it is a new visit rather than a warranty claim, and that is worth knowing before it happens. It is also why we flush the drain during a wash rather than wiping the pan — a drain that has been flushed properly rarely comes back within the month.",
+      },
+    ],
+    ms: [
+      {
+        question: "Adakah waranti berpindah jika saya menjual rumah?",
+        answer: "Waranti pengeluar biasanya mengikut unit dan boleh dituntut oleh pemilik baharu jika pendaftaran dipindahkan; waranti kerja tangan kami terikat pada invois dan lawatan itu, jadi ia tidak boleh dipindahkan. Serahkan invois kepada pemilik baharu — ia rekod terbaik tentang apa yang telah dibuat pada unit itu.",
+      },
+      {
+        question: "Adakah servis sendiri membatalkan waranti?",
+        answer: "Membilas penapis tidak. Membuka selongsong, menyembur air ke bahagian elektrik atau menanggalkan blower boleh, kerana kerosakan dari itu bukan kerosakan kerja tangan dan bukan kerosakan alat. Jika anda mahu mencuci melebihi penapis, tempah dan jangan bereksperimen.",
+      },
+      {
+        question: "Bagaimana jika saliran menitis semula selepas sebulan?",
+        answer: "Selepas sebulan, ia lawatan baharu dan bukan tuntutan waranti, dan itu wajar diketahui sebelum berlaku. Itulah juga sebabnya kami mengumbah saliran semasa cucian dan bukan sekadar mengelap dulang — saliran yang dikumbah betul jarang kembali dalam bulan itu.",
+      },
+    ],
+    zh: [
+      {
+        question: "卖房子时保修会跟着转吗？",
+        answer: "原厂保修通常跟着机器，登记转移后新业主可以主张；我们的工艺保修绑定在单据和那次上门上，所以不可转让。还是把单据交给新业主 —— 它是这台机器做过什么的最好记录。",
+      },
+      {
+        question: "自己保养会失保吗？",
+        answer: "冲滤网不会。拆机壳、往电气部位喷水、拆风轮就可能 —— 那些损坏既不算工艺故障，也不算零件故障。想洗滤网以外的部分，请预约，不要试。",
+      },
+      {
+        question: "一个月后排水又滴怎么办？",
+        answer: "过了一个月，那是新的上门，不是保修索赔 —— 这点最好事先知道。这也是我们在清洗时疏通排水、而不是只擦接水盘的原因：真正通过了的排水，很少在一个月内回来。",
+      },
+    ],
+  },
+  };
 
 export default post;
