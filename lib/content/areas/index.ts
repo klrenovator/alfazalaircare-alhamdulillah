@@ -67,6 +67,15 @@ import {
   sungaiBesi,
 } from "@/lib/content/areas/kl-expansion-b";
 import {
+  bandarBotanic,
+  bukitAntarabangsa,
+  bukitTinggi,
+  gombakSetia,
+  pandamaran,
+  tamanMelawati,
+  uluKlang,
+} from "@/lib/content/areas/selangor-expansion-b";
+import {
   araDamansara,
   bandarSriDamansara,
   bukitJelutong,
@@ -161,6 +170,13 @@ export const areas: AreaContent[] = [
   damansaraDamai,
   bukitJelutong,
   sungaiBuloh,
+  tamanMelawati,
+  gombakSetia,
+  bukitAntarabangsa,
+  uluKlang,
+  bukitTinggi,
+  bandarBotanic,
+  pandamaran,
 
   // ── Federal territory ───────────────────────────────────────────────────
   putrajaya,
