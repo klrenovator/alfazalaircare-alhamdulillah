@@ -50,9 +50,9 @@ const post: BlogPost = {
         ],
       },
       {
-        heading: "Mitsubishi: the two very different products",
+        heading: "Mitsubishi Electric: read the nameplate before you buy",
         paragraphs: [
-          "There are two Mitsubishi brands in Malaysia and they are not the same company: Mitsubishi Electric, which is the premium engineering side, and Mitsubishi Heavy Industries, a separate manufacturer with its own range. Confusing them is common, and it changes what you are buying.",
+          "Mitsubishi Electric sits at the premium engineering end of the market in Malaysia, and the name on the box is not always the name on the nameplate. Before you sign, match the exact model number on the unit against the quote — parallel imports and re-badged units are sold under similar names, and the warranty and the parts support follow the model number, not the shop sign.",
           "Both sit above the mass-market brands on price and are known for build quality and quiet operation. Both have thinner independent parts networks, so a repair can take longer and cost more — the machine is excellent, the ecosystem around it is smaller.",
         ],
       },
@@ -101,9 +101,9 @@ const post: BlogPost = {
         ],
       },
       {
-        heading: "Mitsubishi: dua produk yang sangat berbeza",
+        heading: "Mitsubishi Electric: baca plat nama sebelum membeli",
         paragraphs: [
-          "Ada dua jenama Mitsubishi di Malaysia dan ia bukan syarikat yang sama: Mitsubishi Electric, bahagian kejuruteraan premium, dan Mitsubishi Heavy Industries, pengeluar berasingan dengan rangkaian sendiri. Mengelirukan keduanya adalah biasa, dan ia mengubah apa yang anda beli.",
+          "Mitsubishi Electric berada di hujung kejuruteraan premium pasaran Malaysia, dan nama pada kotak bukan selalu nama pada plat nama. Sebelum menandatangani, padankan nombor model tepat pada unit dengan sebut harga — unit import selari dan unit berjenama semula dijual dengan nama yang serupa, dan waranti serta sokongan alat ganti mengikut nombor model, bukan papan tanda kedai.",
           "Kedua-duanya berada di atas jenama pasaran massa dari segi harga dan terkenal dengan kualiti binaan serta operasi senyap. Kedua-duanya mempunyai rangkaian alat ganti bebas yang lebih nipis, jadi pembaikan boleh mengambil masa lebih lama dan lebih mahal — mesinnya cemerlang, ekosistem di sekelilingnya lebih kecil.",
         ],
       },
@@ -154,7 +154,7 @@ const post: BlogPost = {
       {
         heading: "Mitsubishi：两种很不一样的产品",
         paragraphs: [
-          "马来西亚有两个「Mitsubishi」，而且不是同一家公司：Mitsubishi Electric（工程与高端那一侧），以及 Mitsubishi Heavy Industries（另一家独立制造商，自有产品线）。搞混很常见，而它决定了您到底买的是什么。",
+          "三菱电机在马来西亚属于工程与高端那一端，但盒子上的名字，不一定是铭牌上的名字。签字之前，把机身上确切的型号跟报价单对一遍——平行进口机和换标机用着相似的名字在卖，而保修和零件支持，是跟着型号走的，不是跟着店招走的。",
           "两者在价格上都高于大众品牌，以做工和安静著称。两者的独立零件网都更薄，所以维修更久、更贵 —— 机器很好，围着它的生态比较小。",
         ],
       },

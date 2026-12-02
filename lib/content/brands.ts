@@ -1,4 +1,9 @@
 import type { BrandContent } from "@/lib/content/types";
+import { haier, hisense, midea } from "./brands-more-a";
+import { lg, samsung, sharp } from "./brands-more-b";
+import { hitachi, toshiba, york } from "./brands-more-c";
+import { aux, carrier, gree } from "./brands-more-d";
+import { dunhamBush, fujiaire, fujitsuGeneral, isonic, tcl } from "./brands-more-e";
 
 /**
  * Brand pages, tier 1: the four brands that make up most of the air-cond
@@ -349,9 +354,9 @@ export const mitsubishi: BrandContent = {
   faqs: {
     en: [
       {
-        question: "Is Mitsubishi Heavy Industries the same as Mitsubishi Electric?",
+        question: "Which Mitsubishi range do you service?",
         answer:
-          "No — they are separate companies with separate parts and separate service literature. We service Mitsubishi Electric, and when we say Mitsubishi on this site that is the brand we mean. Tell us the model on the indoor unit's nameplate when you book and we will confirm before the visit.",
+          "Mitsubishi Electric — when we say Mitsubishi on this site, that is the range we mean. Nameplates and shop signs are not always precise, so tell us the exact model number when you book and we will confirm before the visit rather than after.",
       },
       {
         question: "Why does my Mitsubishi take longer to repair than my other unit?",
@@ -361,9 +366,9 @@ export const mitsubishi: BrandContent = {
     ],
     ms: [
       {
-        question: "Adakah Mitsubishi Heavy Industries sama dengan Mitsubishi Electric?",
+        question: "Julat Mitsubishi yang mana anda servis?",
         answer:
-          "Tidak — ia syarikat berasingan dengan alat ganti dan dokumentasi servis berasingan. Kami menservis Mitsubishi Electric, dan apabila kami menyebut Mitsubishi di laman ini, itulah jenama yang kami maksudkan. Beritahu model pada plat nama unit dalaman semasa menempah dan kami akan mengesahkannya sebelum lawatan.",
+          "Mitsubishi Electric — apabila kami menyebut Mitsubishi di laman ini, itulah julat yang kami maksudkan. Plat nama dan papan tanda kedai tidak selalu tepat, jadi beritahu nombor model tepat semasa menempah dan kami akan mengesahkannya sebelum lawatan, bukan selepasnya.",
       },
       {
         question: "Kenapa Mitsubishi saya mengambil masa lebih lama untuk dibaiki daripada unit lain?",
@@ -373,9 +378,9 @@ export const mitsubishi: BrandContent = {
     ],
     zh: [
       {
-        question: "三菱重工（Mitsubishi Heavy Industries）和三菱电机是同一个吗？",
+        question: "你们做哪一个三菱？",
         answer:
-          "不是 —— 两家公司，零件和服务资料各自独立。我们服务的是三菱电机；本站写 Mitsubishi 就是指它。预约时把室内机铭牌上的型号告诉我们，上门前会先确认。",
+          "三菱电机——本站写 Mitsubishi，指的就是这个系列。铭牌和店招不一定写得准，预约时把确切型号告诉我们，我们会在上门前确认，而不是上门后才说。",
       },
       {
         question: "为什么我的三菱比其他机修得慢？",
@@ -514,7 +519,29 @@ export const acson: BrandContent = {
   confirmed: true,
 };
 
-export const brands: BrandContent[] = [daikin, panasonic, mitsubishi, acson];
+export const brands: BrandContent[] = [
+  daikin,
+  panasonic,
+  mitsubishi,
+  acson,
+  midea,
+  haier,
+  hisense,
+  lg,
+  samsung,
+  sharp,
+  toshiba,
+  hitachi,
+  york,
+  carrier,
+  gree,
+  aux,
+  tcl,
+  fujitsuGeneral,
+  fujiaire,
+  isonic,
+  dunhamBush,
+];
 
 export const publishedBrands = brands.filter((brand) => brand.confirmed);
 
