@@ -549,6 +549,26 @@ export const setapak: AreaContent = {
   },
   nearby: ["wangsa-maju", "kepong", "cheras", "kuala-lumpur-city", "ampang"],
   postcodes: ["53300", "53100", "53200"],
+  faqs: {
+    en: [
+      {
+        question: "Can you clean a block of student rooms in Setapak in one visit?",
+        answer: "Yes, and Setapak is where it makes the most difference. Rooms around the campus are let individually, each with a 1.0 HP unit, and nobody washes a filter between tenants. Eight rooms in one building is a half-day at RM99 each, and booking between intakes means the rooms are empty while they dry.",
+      },
+    ],
+    ms: [
+      {
+        question: "Bolehkah anda mencuci sekumpulan bilik pelajar di Setapak dalam satu lawatan?",
+        answer: "Boleh, dan di Setapak kesannya paling besar. Bilik di sekitar kampus disewakan secara individu, masing-masing dengan unit 1.0 HP, dan tiada siapa mencuci penapis antara penyewa. Lapan bilik dalam satu bangunan ialah setengah hari pada RM99 seunit, dan menempah antara pengambilan bermakna bilik kosong semasa dikeringkan.",
+      },
+    ],
+    zh: [
+      {
+        question: "文良港的学生房间可以一趟做一整批吗？",
+        answer: "可以，而且在文良港差别最大。校园周边的房间按间出租，每间一台 1.0 HP，换租客之间没人洗滤网。一栋八间是半天工程，每台 RM99；在一批租客之间做，房间是空的，正好晾干。",
+      },
+    ],
+  },
   confirmed: true,
 };
 
@@ -683,6 +703,26 @@ export const wangsaMaju: AreaContent = {
   },
   nearby: ["setapak", "kepong", "ampang", "kuala-lumpur-city", "selayang"],
   postcodes: ["53300", "53000"],
+  faqs: {
+    en: [
+      {
+        question: "Do you cover the flats and rental blocks around Wangsa Maju LRT?",
+        answer: "Yes. We work in the walk-up flats, the older rental blocks and the newer condominiums off Jalan Wangsa Maju, including the student rentals near the campus. Most of these jobs are one visit for several units, so tell us how many rooms and whether they are in the same block when you book.",
+      },
+    ],
+    ms: [
+      {
+        question: "Adakah anda meliputi flat dan blok sewa di sekitar LRT Wangsa Maju?",
+        answer: "Ya. Kami bekerja di flat tanpa lif, blok sewa lama dan kondominium baharu di luar Jalan Wangsa Maju, termasuk rumah sewa pelajar berhampiran kampus. Kebanyakan kerja ini satu lawatan untuk beberapa unit, jadi beritahu jumlah bilik dan sama ada ia dalam blok sama semasa menempah.",
+      },
+    ],
+    zh: [
+      {
+        question: "Wangsa Maju 轻轨站周边的组屋与出租楼你们有做吗？",
+        answer: "有。我们在 Jalan Wangsa Maju 一带的无升降机组屋、老出租楼和较新公寓都有服务，也包括校园附近的学生租屋。这类活多半是一趟做几台，预约时告诉我们房间数、是否同一栋。",
+      },
+    ],
+  },
   confirmed: true,
 };
 
@@ -951,6 +991,26 @@ export const ampang: AreaContent = {
   },
   nearby: ["kuala-lumpur-city", "cheras", "bukit-bintang", "setapak", "puchong"],
   postcodes: ["50450", "68000", "55100"],
+  faqs: {
+    en: [
+      {
+        question: "Do you service the older terraces and embassy-area homes in Ampang?",
+        answer: "Yes. Ampang has a lot of 1970s terraces and detached houses on sloping ground, plus apartments along the main road. Older homes here often have a single-phase supply and a unit added later, so we check the board before quoting anything larger than a 1.5 HP.",
+      },
+    ],
+    ms: [
+      {
+        question: "Adakah anda menservis teres lama dan rumah kawasan kedutaan di Ampang?",
+        answer: "Ya. Ampang mempunyai banyak teres 1970-an dan rumah sesebuah di tanah bercerun, serta apartmen di sepanjang jalan utama. Rumah lama di sini sering mempunyai bekalan fasa tunggal dan unit yang ditambah kemudian, jadi kami periksa papan sebelum menyebut harga apa-apa melebihi 1.5 HP.",
+      },
+    ],
+    zh: [
+      {
+        question: "安邦的老排屋与使馆区住宅你们有服务吗？",
+        answer: "有。安邦有很多 1970 年代排屋和坡地上的独立屋，主路旁还有公寓。这里的老房子常是单相供电，机组是后来加的，所以报任何大于 1.5 HP 的机之前，我们都会先看电箱。",
+      },
+    ],
+  },
   confirmed: true,
 };
 

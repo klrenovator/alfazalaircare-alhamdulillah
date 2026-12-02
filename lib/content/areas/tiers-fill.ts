@@ -770,6 +770,26 @@ export const kampungAttap: AreaContent = {
   },
   nearby: ["bukit-bintang", "kuala-lumpur-city", "bangsar", "cheras", "setapak"],
   postcodes: ["50460"],
+  faqs: {
+    en: [
+      {
+        question: "Can you work in the pre-war shophouses in Kampung Attap?",
+        answer: "We can, but the building sets the method. Pre-war shophouses here have timber floors, shared party walls and almost no ceiling void, so the pipe runs on the surface and the unit is fixed to the wall rather than hung from a slab. We check the fixing and agree the route with the owner before starting.",
+      },
+    ],
+    ms: [
+      {
+        question: "Bolehkah anda bekerja di lot kedai pra-perang di Kampung Attap?",
+        answer: "Boleh, tetapi bangunannya menentukan kaedah. Lot kedai pra-perang di sini mempunyai lantai kayu, dinding kongsi dan hampir tiada ruang siling, jadi paip dipasang di permukaan dan unit dipasang pada dinding dan bukan digantung dari papak. Kami periksa pengikat dan bersetuju laluan dengan pemilik sebelum bermula.",
+      },
+    ],
+    zh: [
+      {
+        question: "甘榜亚答的战前店屋你们能做吗？",
+        answer: "能，但得照建筑条件来。这里的战前店屋是木楼板、共用隔墙，几乎没有天花夹层，所以管只能明装、机固定在墙上而不是吊在楼板下。开工前我们会先检查固定件，并跟屋主谈好走向。",
+      },
+    ],
+  },
   confirmed: true,
 };
 
