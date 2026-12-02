@@ -67,6 +67,13 @@ import {
   sungaiBesi,
 } from "@/lib/content/areas/kl-expansion-b";
 import {
+  dengkil,
+  kundang,
+  kuang,
+  putrajayaPrecincts,
+  salakTinggi,
+} from "@/lib/content/areas/selangor-expansion-f";
+import {
   elmina,
   kapar,
   meru,
@@ -213,6 +220,11 @@ export const areas: AreaContent[] = [
   elmina,
   meru,
   kapar,
+  kuang,
+  kundang,
+  dengkil,
+  salakTinggi,
+  putrajayaPrecincts,
 
   // ── Federal territory ───────────────────────────────────────────────────
   putrajaya,
