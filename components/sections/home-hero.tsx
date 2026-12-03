@@ -1,5 +1,6 @@
+import { existsSync } from "node:fs";
+import { join } from "node:path";
 import Link from "next/link";
-import Image from "next/image";
 import {
   ArrowRight,
   BadgeCheck,
@@ -14,8 +15,21 @@ import { dictionaries } from "@/lib/i18n/dictionary";
 import type { Locale } from "@/lib/i18n/config";
 import { href } from "@/lib/i18n/routes";
 import { publishedPhone, telLink, whatsappLink } from "@/lib/site";
-import { heroImage } from "@/components/media/illustration";
-import { HeroVideo } from "@/components/media/hero-video";
+import {
+  heroFrames,
+  heroImageryLabel,
+  heroVideoSrc,
+} from "@/components/media/illustration";
+import { HeroBackdrop } from "@/components/media/hero-backdrop";
+
+/**
+ * A real clip only plays if the file is actually in the build. Dropping
+ * `public/images/hero/aircon-hero.mp4` in is the whole activation step; until
+ * then the three stills run and no video byte is ever requested.
+ */
+const heroVideoAvailable = existsSync(
+  join(process.cwd(), "public", heroVideoSrc.replace(/^\//, "")),
+);
 
 const copy = {
   en: {
@@ -109,8 +123,35 @@ export function HomeHero({ locale }: { locale: Locale }) {
   const c = copy[locale];
 
   return (
-    <section className="relative overflow-hidden bg-ink-950 text-white">
-      <div aria-hidden className="absolute inset-0 bg-grid opacity-70" />
+    <section className="relative isolate overflow-hidden bg-ink-950 text-white">
+      {/*
+        Full-bleed backdrop: indoor installation → outdoor compressor →
+        water-jet chemical wash, cross-fading like a short loop. Decorative, so
+        the stills are aria-hidden, and the whole hero is scrimmed to the brand
+        navy so white copy stays legible on every frame and on a phone.
+      */}
+      <HeroBackdrop
+        frames={heroFrames}
+        videoSrc={heroVideoAvailable ? heroVideoSrc : undefined}
+        label={heroImageryLabel[locale]}
+      />
+
+      {/*
+        Scrims, tuned so the photograph is genuinely visible (a flat 70 % tint
+        hid it) while white copy keeps its contrast: a light navy wash, a
+        vertical gradient for the phone layout, and a left-to-right gradient
+        that darkens only the text column on desktop.
+      */}
+      <div aria-hidden className="absolute inset-0 bg-ink-950/55" />
+      <div
+        aria-hidden
+        className="absolute inset-0 bg-gradient-to-b from-ink-950/85 via-ink-950/45 to-ink-950/90"
+      />
+      <div
+        aria-hidden
+        className="absolute inset-0 hidden bg-gradient-to-r from-ink-950/90 via-ink-950/40 to-transparent sm:block"
+      />
+      <div aria-hidden className="absolute inset-0 bg-grid opacity-20 mix-blend-soft-light" />
       <div
         aria-hidden
         className="absolute -left-32 -top-32 size-[34rem] rounded-full bg-brand-600/25 blur-[130px]"
@@ -124,7 +165,7 @@ export function HomeHero({ locale }: { locale: Locale }) {
         className="absolute inset-x-0 bottom-0 h-40 bg-gradient-to-t from-ink-950 to-transparent"
       />
 
-      <div className="container-page relative grid items-center gap-12 py-14 sm:py-20 lg:grid-cols-[1.05fr_0.95fr] lg:gap-10 lg:py-24">
+      <div className="container-page relative z-10 grid items-center gap-10 py-14 sm:py-20 lg:grid-cols-[1.05fr_0.95fr] lg:gap-12 lg:py-24">
         <div className="max-w-xl">
           <span className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/5 px-3.5 py-1.5 text-[12px] font-semibold text-white/80 backdrop-blur">
             <span className="relative flex size-1.5">
@@ -167,49 +208,9 @@ export function HomeHero({ locale }: { locale: Locale }) {
           </ul>
         </div>
 
-        {/* Right-hand column: hero image, then the quick-action card cluster */}
+        {/* Action column: quick links, hours and direct contact. */}
         <div className="relative">
-          {/*
-            Hero media.
-
-            The still image stays the LCP element: it is `preload`-hinted,
-            paints immediately even before the clip is fetched, and doubles as
-            the poster. The clip itself is decorative — muted, looping, hidden
-            from assistive tech, and skipped entirely for reduced-motion users
-            or anyone on a metered/slow connection (see HeroVideo).
-
-            If the file ever goes missing the poster simply stays on screen.
-          */}
-          <div className="relative mb-3 overflow-hidden rounded-3xl border border-white/12">
-            <div className="relative aspect-[16/10] w-full bg-ink-900">
-              <Image
-                src={heroImage.src}
-                alt={heroImage.alt[locale]}
-                fill
-                preload
-                fetchPriority="high"
-                sizes="(max-width: 1024px) 100vw, 520px"
-                className="object-cover"
-              />
-              <HeroVideo
-                poster={heroImage.src}
-                label={
-                  locale === "en"
-                    ? "Illustrative footage"
-                    : locale === "ms"
-                      ? "Rakaman ilustrasi"
-                      : "示意画面"
-                }
-              />
-              {/* z-30 keeps the scrim above the z-10 clip so the text stays legible. */}
-              <div
-                aria-hidden
-                className="absolute inset-0 z-30 bg-gradient-to-t from-ink-950/70 via-transparent to-transparent"
-              />
-            </div>
-          </div>
-
-          <div className="rounded-3xl border border-white/12 bg-white/[0.04] p-5 backdrop-blur-sm sm:p-6">
+          <div className="rounded-3xl border border-white/15 bg-ink-950/45 p-5 shadow-[0_18px_50px_-24px_rgba(0,0,0,0.9)] backdrop-blur-md sm:p-6">
             <div className="flex items-center justify-between">
               <p className="text-[11px] font-bold uppercase tracking-[0.16em] text-white/45">
                 {c.cardTitle}
@@ -272,6 +273,10 @@ export function HomeHero({ locale }: { locale: Locale }) {
           </div>
 
           <p className="mt-3 text-center text-[12px] text-white/45">{c.trust}</p>
+          {/* The backdrop shows the work, not a specific job — say so plainly. */}
+          <p className="mt-2 text-center text-[10.5px] tracking-wide text-white/30">
+            {heroImageryLabel[locale]}
+          </p>
         </div>
       </div>
 
@@ -280,7 +285,7 @@ export function HomeHero({ locale }: { locale: Locale }) {
         space. These are commitments the business controls — no customer counts
         or star ratings, because there are no verified ones yet.
       */}
-      <div className="relative border-t border-white/10 bg-white/[0.03]">
+      <div className="relative z-10 border-t border-white/10 bg-ink-950/55 backdrop-blur-md">
         <div className="container-page">
           <ul className="grid grid-cols-2 divide-white/10 sm:grid-cols-4 sm:divide-x">
             {c.strip.map((item) => (
