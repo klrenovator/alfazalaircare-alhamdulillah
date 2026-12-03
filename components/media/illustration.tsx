@@ -231,3 +231,31 @@ export const heroImage = {
     zh: "空调技师在明亮现代的马来西亚客厅中检查壁挂式机组",
   },
 } as const satisfies { src: string; alt: Record<Locale, string> };
+
+/**
+ * Hero backdrop sequence: indoor installation → outdoor compressor → water-jet
+ * chemical wash. Same honesty rule as every other image on the site — these are
+ * generated illustrations of the work, not photographs of a specific job, and
+ * the hero carries a small "illustrative imagery" note.
+ *
+ * Replace the three files with real job photography (same paths, same names)
+ * and nothing else needs to change.
+ */
+export const heroFrames = [
+  { src: "/images/hero/hero-indoor-install.jpg" },
+  { src: "/images/hero/hero-outdoor-unit.jpg" },
+  { src: "/images/hero/hero-chemical-wash.jpg" },
+] as const satisfies readonly { src: string }[];
+
+/**
+ * Drop a real clip here — `/images/hero/aircon-hero.mp4`, H.264, muted, under
+ * ~4 MB — and the hero plays it over the stills automatically. Until the file
+ * exists the still sequence runs and no video request is ever made.
+ */
+export const heroVideoSrc = "/images/hero/aircon-hero.mp4";
+
+export const heroImageryLabel: Record<Locale, string> = {
+  en: "Illustrative imagery",
+  ms: "Imej ilustrasi",
+  zh: "示意图",
+};

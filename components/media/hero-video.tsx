@@ -34,7 +34,7 @@ export function HeroVideo({
 }: {
   poster: string;
   /** Small honesty badge shown over the frame, in the visitor's language. */
-  label: string;
+  label?: string;
   src?: string;
 }) {
   const videoRef = useRef<HTMLVideoElement>(null);
@@ -144,9 +144,11 @@ export function HeroVideo({
         data-hero-video
         data-hero-video-state={playing ? "playing" : "idle"}
       />
-      <span className="absolute bottom-2.5 right-3 z-20 rounded-md bg-black/45 px-1.5 py-0.5 text-[10px] font-medium tracking-wide text-white/70 backdrop-blur-sm">
-        {label}
-      </span>
+      {label ? (
+        <span className="absolute bottom-2.5 right-3 z-20 rounded-md bg-black/45 px-1.5 py-0.5 text-[10px] font-medium tracking-wide text-white/70 backdrop-blur-sm">
+          {label}
+        </span>
+      ) : null}
     </>
   );
 }

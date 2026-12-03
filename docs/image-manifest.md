@@ -2,7 +2,7 @@
 
 Every image on the site, what it shows, and where the file lives.
 
-**Status:** Complete — 23 images. AI-generated illustration, not documentary
+**Status:** Complete — 26 images. AI-generated illustration, not documentary
 photography of real jobs.
 Every image carries an "Illustrative image" label wherever a caption is shown, and
 alt text describes **what is shown** rather than claiming a past customer or address.
@@ -32,22 +32,38 @@ Used on the service detail page (16:9 hero) and the services index (16:9 card).
 
 ## Hero — `/images/hero/`
 
+The homepage hero is a full-bleed backdrop that cross-fades three frames: indoor
+installation → outdoor compressor → water-jet chemical wash. It covers the whole
+hero on a phone as well as on a desktop, and the copy sits on top of it behind a
+navy scrim tuned so the photo stays visible and the text stays legible.
+
 | File | Shows |
 | --- | --- |
-| `hero-technician.jpg` | Technician at an open wall unit in a bright living room, negative space on the left for the H1 |
+| `hero-indoor-install.jpg` | Technician on a stepladder mounting a wall-mounted indoor unit, KL skyline through the windows — frame 1, the LCP image |
+| `hero-outdoor-unit.jpg` | Harnessed technician fitting an outdoor condenser to a balcony wall bracket, city below — frame 2 |
+| `hero-chemical-wash.jpg` | Coil exposed, plastic sheeting and bucket, pressure sprayer washing the coil — frame 3 |
+| `hero-technician.jpg` | Legacy still from the previous hero layout; still used as the Open Graph image |
+| `hero-loop.mp4` | Legacy clip from the previous hero layout, not used by the current hero |
+
+Wiring: `components/media/hero-backdrop.tsx` renders the frames, `heroFrames` in
+`components/media/illustration.tsx` lists them. The first frame is `preload`ed and
+`fetchPriority="high"`; the other two are lazy. `prefers-reduced-motion` or
+`saveData`/2G freezes the sequence on frame one.
 
 ### Optional hero video
 
-`public/images/hero/hero-loop.mp4` — **not committed yet.**
+Drop a real clip at `public/images/hero/aircon-hero.mp4` and the hero plays it over
+the stills automatically — no code change. `home-hero.tsx` checks for the file at
+build time (`existsSync`), so nothing is requested while it is absent.
 
-The hero is built to use it the moment it exists:
-
-- Requirement: H.264 MP4, muted, ≤ 2.5 MB, 8 seconds, 1280×720.
-- It sits above the still as a decorative layer: `preload="none"`, no audio,
-  `playsInline`, `motion-reduce:hidden`.
-- The still image is the LCP element and stays visible even if the video is absent
-  or fails to load. **The video must never be the LCP element.**
-- Record or commission the clip, then drop it in at that path — no code change.
+- Requirement: H.264 MP4, muted, ≤ 4 MB, 8–12 seconds, 1920×1080, no burnt-in text.
+- Ideal content: the same three beats as the stills — indoor unit going up, the
+  outdoor condenser being fitted, then the water-jet coil wash.
+- It is decorative only: `preload="none"`, no audio, `playsInline`, skipped for
+  reduced-motion users and metered connections, and it fades in only once it is
+  actually playing.
+- The first still remains the LCP element and is also the poster. **The video must
+  never be the LCP element.**
 
 ## Problem images — `/images/problems/`
 
