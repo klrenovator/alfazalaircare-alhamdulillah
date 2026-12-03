@@ -15,10 +15,10 @@ import { NotFoundPage } from "@/components/pages/not-found-page";
 export default function RootNotFound() {
   return (
     <html lang="en-MY">
-      <body className="min-h-dvh bg-[#06121f] font-sans antialiased">
+      <body className="min-h-dvh bg-[#050f2b] font-sans antialiased">
         <a
           href="#main-content"
-          className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-50 focus:rounded-lg focus:bg-white focus:px-4 focus:py-2 focus:text-sm focus:font-semibold focus:text-[#06121f]"
+          className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-50 focus:rounded-lg focus:bg-white focus:px-4 focus:py-2 focus:text-sm focus:font-semibold focus:text-[#050f2b]"
         >
           Skip to content
         </a>

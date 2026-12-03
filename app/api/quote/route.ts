@@ -196,9 +196,9 @@ async function sendNotification(payload: NotificationPayload): Promise<boolean> 
   const from = process.env.QUOTE_FROM_EMAIL || `${siteConfig.name} <onboarding@resend.dev>`;
 
   const html = `
-    <div style="font-family:system-ui,-apple-system,'Segoe UI',sans-serif;line-height:1.55;color:#0c1c33;max-width:560px">
+    <div style="font-family:system-ui,-apple-system,'Segoe UI',sans-serif;line-height:1.55;color:#050f2b;max-width:560px">
       <h2 style="margin:0 0 4px;font-size:18px">New quotation request</h2>
-      <p style="margin:0 0 16px;color:#637795;font-size:13px">Reference ${payload.reference} · ${new Date().toLocaleString(
+      <p style="margin:0 0 16px;color:#607693;font-size:13px">Reference ${payload.reference} · ${new Date().toLocaleString(
         "en-MY",
         { timeZone: "Asia/Kuala_Lumpur" },
       )}</p>
@@ -212,7 +212,7 @@ async function sendNotification(payload: NotificationPayload): Promise<boolean> 
         ${payload.message ? tableRow("Details", payload.message) : ""}
       </table>
       <p style="margin-top:20px;font-size:13px">
-        Reply on WhatsApp: <a href="https://wa.me/${normalise(payload.phone)}" style="color:#1b6ef5">wa.me/${normalise(payload.phone)}</a>
+        Reply on WhatsApp: <a href="https://wa.me/${normalise(payload.phone)}" style="color:#0776cc">wa.me/${normalise(payload.phone)}</a>
       </p>
     </div>
   `;
@@ -249,7 +249,7 @@ async function sendNotification(payload: NotificationPayload): Promise<boolean> 
 
 function tableRow(label: string, value: string) {
   return `<tr>
-    <td style="padding:7px 12px 7px 0;color:#637795;vertical-align:top;white-space:nowrap">${escapeHtml(label)}</td>
+    <td style="padding:7px 12px 7px 0;color:#607693;vertical-align:top;white-space:nowrap">${escapeHtml(label)}</td>
     <td style="padding:7px 0;font-weight:600;vertical-align:top">${escapeHtml(value).replace(/\n/g, "<br>")}</td>
   </tr>`;
 }

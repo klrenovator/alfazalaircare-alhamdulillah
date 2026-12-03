@@ -203,7 +203,10 @@ footer, sitemap and the quote form) and a non-blocking consent strip for
 
 - **Design tokens** live in `app/globals.css` using Tailwind v4's `@theme`.
   Shadcn-compatible names (`--primary`, `--muted`, `--border`, `--ring`, …)
-  plus a brand palette (`brand`, `ink`, `teal`, `amber`).
+  plus three ramps sampled from the logo artwork — `brand` (the azure blues),
+  `ink` (its navy shadows) and `cyan` (the swoosh highlight). `amber` is kept
+  for hazard copy only; `npm run qa:contrast` fails the build if any pair
+  drops below WCAG AA.
 - **Custom utilities**: `container-page`, `text-gradient`, `bg-grid`,
   `no-scrollbar`. Animation keyframes (`accordion-*`, `sheet`, `marquee`) are
   defined alongside the tokens.

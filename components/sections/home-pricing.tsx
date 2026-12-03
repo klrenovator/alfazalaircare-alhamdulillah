@@ -93,11 +93,11 @@ export function HomePricing({ locale }: { locale: Locale }) {
 
         <div className="mx-auto mt-5 flex max-w-4xl flex-col gap-3 sm:flex-row sm:items-start sm:justify-between">
           <p className="flex items-start gap-2 text-[12px] leading-relaxed text-ink-500">
-            <Info aria-hidden className="mt-0.5 size-3.5 shrink-0 text-amber-600" />
+            <Info aria-hidden className="mt-0.5 size-3.5 shrink-0 text-brand-600" />
             {h.note}
           </p>
           <p className="flex items-start gap-2 text-[12px] leading-relaxed text-ink-500">
-            <ShieldCheck aria-hidden className="mt-0.5 size-3.5 shrink-0 text-teal-600" />
+            <ShieldCheck aria-hidden className="mt-0.5 size-3.5 shrink-0 text-cyan-700" />
             {h.warranty}
           </p>
         </div>

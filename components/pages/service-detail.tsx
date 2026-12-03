@@ -192,15 +192,15 @@ export function ServiceDetailPage({
 
             {/* Includes / excludes */}
             <div className="mt-9 grid gap-4 sm:grid-cols-2">
-              <div className="rounded-2xl border border-teal-600/20 bg-teal-500/[0.05] p-5">
+              <div className="rounded-2xl border border-cyan-700/20 bg-cyan-500/[0.05] p-5">
                 <h2 className="inline-flex items-center gap-2 font-display text-[15px] font-bold text-ink-950">
-                  <Check aria-hidden className="size-4 text-teal-600" />
+                  <Check aria-hidden className="size-4 text-cyan-700" />
                   {u.included}
                 </h2>
                 <ul className="mt-3 space-y-2">
                   {service.includes[locale].map((item) => (
                     <li key={item} className="flex items-start gap-2 text-[13px] leading-relaxed text-ink-700">
-                      <Check aria-hidden className="mt-0.5 size-3.5 shrink-0 text-teal-600" />
+                      <Check aria-hidden className="mt-0.5 size-3.5 shrink-0 text-cyan-700" />
                       <span>{item}</span>
                     </li>
                   ))}
@@ -296,7 +296,7 @@ export function ServiceDetailPage({
                 </Button>
               </div>
               <p className="mt-3 flex items-start gap-1.5 text-[11.5px] leading-relaxed text-ink-500">
-                <Info aria-hidden className="mt-0.5 size-3.5 shrink-0 text-amber-600" />
+                <Info aria-hidden className="mt-0.5 size-3.5 shrink-0 text-brand-600" />
                 {u.priceNote}
               </p>
               <Link

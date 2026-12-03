@@ -166,11 +166,11 @@ export function ServiceAreasPage({ locale }: { locale: Locale }) {
 
             <div className="rounded-2xl border border-border bg-muted/40 p-5">
               <p className="inline-flex items-start gap-2 text-[12.5px] leading-relaxed text-ink-600">
-                <Info aria-hidden className="mt-0.5 size-3.5 shrink-0 text-amber-600" />
+                <Info aria-hidden className="mt-0.5 size-3.5 shrink-0 text-brand-600" />
                 {c.note}
               </p>
               <p className="mt-2.5 inline-flex items-start gap-2 text-[12.5px] leading-relaxed text-ink-600">
-                <Clock aria-hidden className="mt-0.5 size-3.5 shrink-0 text-teal-600" />
+                <Clock aria-hidden className="mt-0.5 size-3.5 shrink-0 text-cyan-700" />
                 {c.travel}
               </p>
             </div>

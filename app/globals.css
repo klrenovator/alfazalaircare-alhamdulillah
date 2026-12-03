@@ -26,33 +26,65 @@
   --color-input: var(--input);
   --color-ring: var(--ring);
 
-  /* Brand palette — deep "air-cond" navy with a cooling teal and warm amber */
-  --color-brand-50: #eef7ff;
-  --color-brand-100: #d9edff;
-  --color-brand-200: #bce0ff;
-  --color-brand-300: #8ecdff;
-  --color-brand-400: #59b0ff;
-  --color-brand-500: #338eff;
-  --color-brand-600: #1b6ef5;
-  --color-brand-700: #1457e1;
-  --color-brand-800: #1748b6;
-  --color-brand-900: #193f8f;
-  --color-brand-950: #14285b;
+  /* ---------------------------------------------------------------------
+     Brand palette — sampled from the logo, not invented.
 
-  --color-ink-50: #f5f7fa;
-  --color-ink-100: #ebeef3;
-  --color-ink-200: #d3dae6;
-  --color-ink-300: #aebacd;
-  --color-ink-400: #8294b0;
-  --color-ink-500: #637795;
-  --color-ink-600: #4e5f7b;
-  --color-ink-700: #414e64;
-  --color-ink-800: #384354;
-  --color-ink-900: #0c1c33;
-  --color-ink-950: #06121f;
+     A k-means pass over public/brand/logo.png returns the artwork's own
+     colours: #010c39 → #02174d → #07296b → #073d93 → #055aba → #077ee5 →
+     #05a2f6 → #23cbf9 → #68e4fa, plus a chrome grey (#ccdae8 / #7d91ad).
+     That is one continuous azure→cyan sweep on a very dark navy-indigo, so
+     the whole site is built from exactly three ramps: `brand` (the blues),
+     `ink` (the navy the artwork's shadows sit on) and `cyan` (the highlight
+     that runs along the swoosh). Nothing else may introduce a hue.
 
-  --color-teal-400: #2dd4bf;
-  --color-teal-500: #14b8a6;
+     Two shades are load-bearing and must not be lightened casually:
+       · brand-600 is the deepest blue that still carries white text at AA
+         (4.70:1) — the logo's #077ee5 only reaches 4.18:1, so fills use this
+         and the brighter #05a2f6 stays for icons, glows and gradients.
+       · brand-700 is the link/text blue on white (5.8:1), which makes it the
+         darkest step safe for 12–13 px copy.
+
+     `amber` survives on purpose, and only for hazard copy (stop using the
+     unit, burning smell, electrical risk). A warning dyed in the logo's blue
+     reads as an ordinary note; .qa/contrast.mjs pins the pairs that matter.
+     --------------------------------------------------------------------- */
+  --color-brand-50: #eef9ff;
+  --color-brand-100: #d9f2ff;
+  --color-brand-200: #b4e7ff;
+  --color-brand-300: #7dd4ff;
+  --color-brand-400: #3fb9f7;
+  --color-brand-500: #109ce4;
+  --color-brand-600: #0776cc;
+  --color-brand-700: #0568ad;
+  --color-brand-800: #0a4f80;
+  --color-brand-900: #0d4066;
+  --color-brand-950: #072a45;
+
+  --color-ink-50: #f4f7fc;
+  --color-ink-100: #e8eef8;
+  --color-ink-200: #d2dcee;
+  --color-ink-300: #adbed8;
+  --color-ink-400: #8195b6;
+  --color-ink-500: #607693;
+  --color-ink-600: #4a5f7a;
+  --color-ink-700: #3c4e64;
+  --color-ink-800: #2b3a52;
+  --color-ink-900: #0b1b3a;
+  --color-ink-950: #050f2b;
+
+  --color-cyan-50: #ecfbff;
+  --color-cyan-100: #d3f5ff;
+  --color-cyan-200: #a8ebff;
+  --color-cyan-300: #6edcfb;
+  --color-cyan-400: #33c9f2;
+  --color-cyan-500: #12b0e2;
+  --color-cyan-600: #0b8fbb;
+  --color-cyan-700: #08708f;
+  --color-cyan-800: #0a5b73;
+  --color-cyan-900: #0b4a5e;
+  --color-cyan-950: #052c38;
+
+  /* Hazard only — see the note above. */
   --color-amber-400: #fbbf24;
   --color-amber-500: #f59e0b;
 
@@ -61,8 +93,8 @@
   --radius-lg: var(--radius);
   --radius-xl: calc(var(--radius) + 4px);
 
-  --shadow-soft: 0 1px 2px rgb(6 18 31 / 0.04), 0 8px 24px -8px rgb(6 18 31 / 0.12);
-  --shadow-lift: 0 2px 4px rgb(6 18 31 / 0.05), 0 18px 40px -12px rgb(6 18 31 / 0.22);
+  --shadow-soft: 0 1px 2px rgb(5 15 43 / 0.04), 0 8px 24px -8px rgb(5 15 43 / 0.12);
+  --shadow-lift: 0 2px 4px rgb(5 15 43 / 0.05), 0 18px 40px -12px rgb(5 15 43 / 0.22);
 
   --animate-fade-up: fade-up 0.7s cubic-bezier(0.16, 1, 0.3, 1) both;
   --animate-marquee: marquee 32s linear infinite;
@@ -102,23 +134,23 @@
 :root {
   --radius: 0.75rem;
   --background: #ffffff;
-  --foreground: #06121f;
+  --foreground: #050f2b;
   --card: #ffffff;
-  --card-foreground: #06121f;
+  --card-foreground: #050f2b;
   --popover: #ffffff;
-  --popover-foreground: #06121f;
-  --primary: #0b2d4f;
-  --primary-foreground: #f6fbff;
-  --secondary: #eef7ff;
-  --secondary-foreground: #14285b;
-  --muted: #f4f7fb;
-  --muted-foreground: #4e5f7b;
-  --accent: #e6f6f3;
-  --accent-foreground: #0f766e;
+  --popover-foreground: #050f2b;
+  --primary: #07296b; /* the artwork's own navy, verbatim */
+  --primary-foreground: #f2f9ff;
+  --secondary: #e9f5ff;
+  --secondary-foreground: #07296b;
+  --muted: #f3f8fd;
+  --muted-foreground: #4a5f7a;
+  --accent: #e4f6ff;
+  --accent-foreground: #08708f;
   --destructive: #dc2626;
-  --border: #e3e9f1;
-  --input: #d5dee9;
-  --ring: #1b6ef5;
+  --border: #dde7f3;
+  --input: #cfdcee;
+  --ring: #0776cc;
 }
 
 @layer base {
@@ -193,11 +225,12 @@
 }
 
 @utility text-gradient {
+  /* The swoosh's own sweep: mid blue → the cyan highlight → its palest tint. */
   background-image: linear-gradient(
     100deg,
     var(--color-brand-300) 0%,
-    var(--color-teal-400) 55%,
-    #bff3ea 100%
+    var(--color-cyan-400) 55%,
+    #d8f6ff 100%
   );
   -webkit-background-clip: text;
   background-clip: text;
@@ -214,8 +247,8 @@
 
 @utility bg-grid-light {
   background-image:
-    linear-gradient(to right, rgb(6 18 31 / 0.045) 1px, transparent 1px),
-    linear-gradient(to bottom, rgb(6 18 31 / 0.045) 1px, transparent 1px);
+    linear-gradient(to right, rgb(5 15 43 / 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgb(5 15 43 / 0.045) 1px, transparent 1px);
   background-size: 44px 44px;
 }
 

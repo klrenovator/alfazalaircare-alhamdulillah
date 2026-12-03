@@ -76,3 +76,41 @@ and says so, rather than silently regenerating the site from an older logo.
 - **The ICO is 32 + 48 only.** Larger layers add bytes nobody requests, and a
   flattened (alpha-less) layer fails the Next image build — `.ensureAlpha()` is
   applied to every layer for that reason.
+
+## The site palette is sampled from this artwork
+
+`app/globals.css` no longer carries an independently invented blue. A k-means
+pass over `public/brand/logo.png` returns the artwork's own colours —
+`#010c39`, `#02174d`, `#07296b`, `#073d93`, `#055aba`, `#077ee5`, `#05a2f6`,
+`#23cbf9`, `#68e4fa`, plus the chrome greys `#ccdae8` / `#7d91ad`. That is one
+continuous azure→cyan sweep sitting on a very dark navy-indigo, so the theme is
+three ramps and nothing else:
+
+| Ramp | Role |
+| --- | --- |
+| `brand` | the blues — buttons, links, eyebrows, glows, gradients |
+| `ink` | the navy the artwork's shadows sit on — body text, dark sections, borders |
+| `cyan` | the swoosh highlight — checkmarks, small accents, badges |
+
+Two steps are load-bearing and should not be lightened casually:
+
+- **`brand-600` is one step deeper than the logo's `#077ee5`.** The artwork's
+  blue only reaches 4.18:1 against white, so solid fills use `#0776cc` (4.70:1)
+  and the brighter `#05a2f6` stays for icons, glows and gradients, where no text
+  sits on top.
+- **`brand-700` (`#0568ad`) is the text blue** on white and on `brand-50`
+  (5.85:1 and 5.47:1), which is what makes 12–13 px links safe.
+
+`npm run qa:contrast` parses the tokens out of the stylesheet and checks every
+foreground/background pair the components actually render, so a future
+re-sample of the logo cannot quietly push copy below WCAG AA.
+
+### Amber is deliberate, and only for hazards
+
+Safety copy — switch the unit off at the breaker, burning smell, electrical
+risk — keeps the warm `amber` treatment. A warning dyed in the logo's blue reads
+as an ordinary note next to the other blue notes, and the whole point of a
+hazard callout is that it looks unlike everything else. Everything that used
+amber merely as decoration or as an information tint (quotation caveats,
+"not included in this estimate" notes, Popular pills, the utility-bar star) is
+now brand blue.

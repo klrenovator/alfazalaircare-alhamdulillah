@@ -119,13 +119,13 @@ export function QuoteForm({ locale, defaultService, className }: QuoteFormProps)
     return (
       <div
         className={cn(
-          "flex flex-col items-start gap-4 rounded-2xl border border-teal-500/25 bg-teal-500/[0.06] p-6 sm:p-8",
+          "flex flex-col items-start gap-4 rounded-2xl border border-cyan-500/25 bg-cyan-500/[0.06] p-6 sm:p-8",
           className,
         )}
         role="status"
         aria-live="polite"
       >
-        <span className="inline-flex size-12 items-center justify-center rounded-full bg-teal-500/15 text-teal-700">
+        <span className="inline-flex size-12 items-center justify-center rounded-full bg-cyan-500/15 text-cyan-800">
           <CheckCircle2 aria-hidden className="size-6" />
         </span>
         <div>
@@ -361,7 +361,7 @@ export function QuoteForm({ locale, defaultService, className }: QuoteFormProps)
         id="quote-form-privacy"
         className="flex items-start gap-2 text-xs leading-relaxed text-ink-500"
       >
-        <ShieldCheck aria-hidden className="mt-0.5 size-3.5 shrink-0 text-teal-600" />
+        <ShieldCheck aria-hidden className="mt-0.5 size-3.5 shrink-0 text-cyan-700" />
         {locale === "en"
           ? "Your details are used only to prepare your quotation. No spam, no sharing, ever. PDPA 2010 compliant."
           : locale === "ms"

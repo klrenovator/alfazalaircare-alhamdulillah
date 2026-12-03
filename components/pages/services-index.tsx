@@ -70,7 +70,7 @@ export function ServicesIndexPage({ locale }: { locale: Locale }) {
                   </p>
                 </div>
                 {service.popular ? (
-                  <span className="shrink-0 rounded-full bg-amber-50 px-2.5 py-1 text-[10px] font-bold uppercase tracking-wide text-amber-700 ring-1 ring-amber-200">
+                  <span className="shrink-0 rounded-full bg-brand-50 px-2.5 py-1 text-[10px] font-bold uppercase tracking-wide text-brand-700 ring-1 ring-brand-200">
                     {locale === "zh" ? "热门" : "Popular"}
                   </span>
                 ) : null}
@@ -96,7 +96,7 @@ export function ServicesIndexPage({ locale }: { locale: Locale }) {
                       key={item}
                       className="flex items-start gap-1.5 text-[12.5px] leading-snug text-ink-600"
                     >
-                      <Check aria-hidden className="mt-0.5 size-3 shrink-0 text-teal-600" />
+                      <Check aria-hidden className="mt-0.5 size-3 shrink-0 text-cyan-700" />
                       <span>{item}</span>
                     </li>
                   ))}

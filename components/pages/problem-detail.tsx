@@ -201,7 +201,7 @@ export function ProblemDetailPage({
             {/* Diagnostic */}
             <div className="mt-9">
               <h2 className="inline-flex items-center gap-2 font-display text-xl font-bold text-ink-950">
-                <Stethoscope aria-hidden className="size-5 text-teal-600" />
+                <Stethoscope aria-hidden className="size-5 text-cyan-700" />
                 {u.diagnostic}
               </h2>
               <ul className="mt-4 grid gap-2 sm:grid-cols-2">
@@ -210,7 +210,7 @@ export function ProblemDetailPage({
                     key={item}
                     className="flex items-start gap-2 rounded-xl bg-muted/60 px-3.5 py-2.5 text-[12.5px] leading-relaxed text-ink-700"
                   >
-                    <span aria-hidden className="mt-1.5 size-1.5 shrink-0 rounded-full bg-teal-600" />
+                    <span aria-hidden className="mt-1.5 size-1.5 shrink-0 rounded-full bg-cyan-700" />
                     <span>{item}</span>
                   </li>
                 ))}
@@ -234,7 +234,7 @@ export function ProblemDetailPage({
               <ul className="mt-4 space-y-2">
                 {problem.prevention[locale].map((item) => (
                   <li key={item} className="flex items-start gap-2 text-[13px] leading-relaxed text-ink-700">
-                    <Check aria-hidden className="mt-0.5 size-3.5 shrink-0 text-teal-600" />
+                    <Check aria-hidden className="mt-0.5 size-3.5 shrink-0 text-cyan-700" />
                     <span>{item}</span>
                   </li>
                 ))}

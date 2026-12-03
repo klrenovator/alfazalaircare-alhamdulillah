@@ -9,8 +9,7 @@ const badgeVariants = cva(
       variant: {
         default: "bg-secondary text-secondary-foreground",
         brand: "bg-brand-50 text-brand-800 ring-1 ring-brand-100",
-        teal: "bg-teal-500/10 text-teal-700 ring-1 ring-teal-500/20",
-        amber: "bg-amber-400/15 text-amber-700 ring-1 ring-amber-500/25",
+        cyan: "bg-cyan-500/10 text-cyan-800 ring-1 ring-cyan-500/20",
         outline: "border border-border text-muted-foreground",
         "outline-light": "border border-white/20 bg-white/5 text-white/90",
       },

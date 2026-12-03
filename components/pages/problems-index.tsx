@@ -55,7 +55,7 @@ export function ProblemsIndexPage({ locale }: { locale: Locale }) {
 
       <section className="bg-white py-14 sm:py-16 lg:py-20">
         <div className="container-page">
-          <p className="mb-7 inline-flex items-start gap-2 rounded-xl border border-amber-500/25 bg-amber-500/[0.06] px-4 py-3 text-[12.5px] leading-relaxed text-amber-900">
+          <p className="mb-7 inline-flex items-start gap-2 rounded-xl border border-brand-200 bg-brand-50/70 px-4 py-3 text-[12.5px] leading-relaxed text-ink-700">
             <AlertTriangle aria-hidden className="mt-0.5 size-3.5 shrink-0" />
             {c.warning}
           </p>

@@ -162,11 +162,11 @@ export function AboutPage({ locale }: { locale: Locale }) {
               {c.valuesTitle}
             </h2>
             <div className="mt-4 grid gap-3 sm:grid-cols-2">
-              <div className="rounded-2xl border border-teal-600/20 bg-teal-500/[0.05] p-5">
+              <div className="rounded-2xl border border-cyan-700/20 bg-cyan-500/[0.05] p-5">
                 <ul className="space-y-2">
                   {c.will.map((item) => (
                     <li key={item} className="flex items-start gap-2 text-[13px] leading-relaxed text-ink-700">
-                      <BadgeCheck aria-hidden className="mt-0.5 size-3.5 shrink-0 text-teal-600" />
+                      <BadgeCheck aria-hidden className="mt-0.5 size-3.5 shrink-0 text-cyan-700" />
                       <span>{item}</span>
                     </li>
                   ))}
@@ -209,7 +209,7 @@ export function AboutPage({ locale }: { locale: Locale }) {
                   </div>
                 </div>
                 <div className="flex items-start gap-2">
-                  <ShieldCheck aria-hidden className="mt-0.5 size-3.5 shrink-0 text-teal-600" />
+                  <ShieldCheck aria-hidden className="mt-0.5 size-3.5 shrink-0 text-cyan-700" />
                   <div>
                     <dt className="font-semibold text-ink-500">{c.warrantyLabel}</dt>
                     <dd className="mt-0.5 leading-relaxed text-ink-700">{c.warranty}</dd>
@@ -221,7 +221,7 @@ export function AboutPage({ locale }: { locale: Locale }) {
             <div className="rounded-2xl border border-border bg-muted/50 p-5">
               <ul className="space-y-2 text-[12.5px] text-ink-600">
                 <li className="flex items-start gap-2">
-                  <FileText aria-hidden className="mt-0.5 size-3.5 shrink-0 text-amber-600" />
+                  <FileText aria-hidden className="mt-0.5 size-3.5 shrink-0 text-brand-600" />
                   {locale === "en"
                     ? "Business registration and certification details are published once verified — we do not display documents we cannot produce."
                     : locale === "ms"
@@ -229,7 +229,7 @@ export function AboutPage({ locale }: { locale: Locale }) {
                       : "营业登记与认证资料会在核实后公布 —— 我们不展示无法出示的文件。"}
                 </li>
                 <li className="flex items-start gap-2">
-                  <Leaf aria-hidden className="mt-0.5 size-3.5 shrink-0 text-teal-600" />
+                  <Leaf aria-hidden className="mt-0.5 size-3.5 shrink-0 text-cyan-700" />
                   {locale === "en"
                     ? "Refrigerant is recovered and reused, not vented. Waste chemical and condensate are disposed of responsibly."
                     : locale === "ms"
