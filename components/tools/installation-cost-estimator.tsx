@@ -229,9 +229,9 @@ export function InstallationCostEstimator({ locale }: { locale: Locale }) {
             </div>
           </>
         ) : (
-          <div className="rounded-2xl border border-amber-600/30 bg-amber-50 p-5">
-            <p className="font-display text-[15px] font-bold text-amber-900">{c.unlistedTitle}</p>
-            <p className="mt-1.5 text-[12.5px] leading-relaxed text-amber-900/90">{c.unlistedBody}</p>
+          <div className="rounded-2xl border border-brand-200 bg-brand-50/70 p-5">
+            <p className="font-display text-[15px] font-bold text-brand-900">{c.unlistedTitle}</p>
+            <p className="mt-1.5 text-[12.5px] leading-relaxed text-ink-700">{c.unlistedBody}</p>
           </div>
         )}
 

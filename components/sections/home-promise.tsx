@@ -147,7 +147,7 @@ export function HomePromise({ locale }: { locale: Locale }) {
               <span className="absolute right-5 top-5 font-display text-[11px] font-bold tabular-nums text-ink-300">
                 {String(index + 1).padStart(2, "0")}
               </span>
-              <span className="inline-flex size-11 items-center justify-center rounded-2xl bg-gradient-to-br from-brand-50 to-teal-50 text-brand-700 ring-1 ring-inset ring-brand-100 transition-transform duration-300 group-hover:-translate-y-0.5">
+              <span className="inline-flex size-11 items-center justify-center rounded-2xl bg-gradient-to-br from-brand-50 to-cyan-50 text-brand-700 ring-1 ring-inset ring-brand-100 transition-transform duration-300 group-hover:-translate-y-0.5">
                 <item.icon aria-hidden className="size-5" />
               </span>
               <h3 className="mt-4 font-display text-[15.5px] font-bold text-ink-950">

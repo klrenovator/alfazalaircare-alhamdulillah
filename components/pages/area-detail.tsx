@@ -239,7 +239,7 @@ export function AreaDetailPage({
                   >
                     <Info
                       aria-hidden
-                      className="mt-0.5 size-4 shrink-0 text-amber-600"
+                      className="mt-0.5 size-4 shrink-0 text-brand-600"
                     />
                     {rule}
                   </li>
@@ -329,7 +329,7 @@ export function AreaDetailPage({
 
               <div className="rounded-2xl border border-border bg-muted/40 p-5">
                 <h2 className="inline-flex items-center gap-2 font-display text-[15px] font-bold text-ink-950">
-                  <Wrench aria-hidden className="size-4 text-teal-600" />
+                  <Wrench aria-hidden className="size-4 text-cyan-700" />
                   {services[0] ? services[0].name[locale] : ""}
                 </h2>
                 <ul className="mt-3 flex flex-col gap-2">

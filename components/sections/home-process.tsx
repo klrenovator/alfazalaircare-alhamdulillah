@@ -120,7 +120,7 @@ export function HomeProcess({ locale }: { locale: Locale }) {
           {c.steps.map((step, index) => (
             <li key={step.title} className="relative">
               <div className="flex items-center gap-3 lg:flex-col lg:items-start">
-                <span className="relative inline-flex size-14 shrink-0 items-center justify-center rounded-2xl bg-gradient-to-br from-brand-500/25 to-teal-500/10 text-brand-200 ring-1 ring-inset ring-white/15 backdrop-blur-sm">
+                <span className="relative inline-flex size-14 shrink-0 items-center justify-center rounded-2xl bg-gradient-to-br from-brand-500/25 to-cyan-500/10 text-brand-200 ring-1 ring-inset ring-white/15 backdrop-blur-sm">
                   <step.icon aria-hidden className="size-6" />
                   <span className="absolute -right-1.5 -top-1.5 inline-flex size-5 items-center justify-center rounded-full bg-white font-display text-[10px] font-extrabold text-ink-950 shadow-sm">
                     {index + 1}

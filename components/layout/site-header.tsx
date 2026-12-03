@@ -62,7 +62,7 @@ export function SiteHeader({ locale }: { locale: Locale }) {
               {t.header.hours}
             </span>
             <span className="inline-flex items-center gap-1.5">
-              <Star aria-hidden className="size-3.5 text-amber-400" />
+              <Star aria-hidden className="size-3.5 text-brand-300" />
               {t.header.promise}
             </span>
           </div>

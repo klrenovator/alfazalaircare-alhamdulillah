@@ -177,7 +177,7 @@ export function ResultHero({
   children?: React.ReactNode;
 }) {
   return (
-    <div className="rounded-2xl border border-brand-200 bg-gradient-to-br from-brand-50 via-white to-teal-50 p-5">
+    <div className="rounded-2xl border border-brand-200 bg-gradient-to-br from-brand-50 via-white to-cyan-50 p-5">
       <p className="text-[11px] font-bold uppercase tracking-[0.14em] text-brand-700">{eyebrow}</p>
       <div className="mt-1.5 flex flex-wrap items-baseline gap-x-2">
         <span className="font-display text-[2.1rem] font-extrabold leading-none tracking-tight text-ink-950 sm:text-[2.5rem]">
@@ -259,9 +259,9 @@ export function ToolActions({
 export function EstimateNote({ locale }: { locale: Locale }) {
   const t = toolUi[locale];
   return (
-    <div className="mt-4 flex items-start gap-2 rounded-xl border border-amber-600/25 bg-amber-50 px-3.5 py-2.5">
-      <Info aria-hidden className="mt-0.5 size-4 shrink-0 text-amber-700" />
-      <p className="text-[12.5px] leading-relaxed text-amber-900">
+    <div className="mt-4 flex items-start gap-2 rounded-xl border border-brand-200 bg-brand-50/70 px-3.5 py-2.5">
+      <Info aria-hidden className="mt-0.5 size-4 shrink-0 text-brand-600" />
+      <p className="text-[12.5px] leading-relaxed text-ink-700">
         <strong className="font-semibold">{t.estimateOnly}</strong> {t.estimateOnlyBody}
       </p>
     </div>

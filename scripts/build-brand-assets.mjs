@@ -53,6 +53,12 @@ const ICON_INSET = 0.9;
 const MARK_HEIGHT = 200;
 
 const WHITE = "#ffffff";
+// Social card colours, kept in step with the tokens in app/globals.css
+// (brand-600 bar, brand-50 card, ink-600 / ink-400 copy).
+const OG_BG = "#eef9ff";
+const OG_BAR = "#0776cc";
+const OG_TEXT = "#4a5f7a";
+const OG_TEXT_MUTED = "#8195b6";
 
 function pickMaster() {
   const master = path.join(brandDir, "logo.png");
@@ -273,14 +279,14 @@ async function main() {
   const ogTop = Math.round((ogH - ogArtH) / 2) - 40;
   const ogSvg = Buffer.from(
     `<svg xmlns="http://www.w3.org/2000/svg" width="${ogW}" height="${ogH}">
-       <rect width="${ogW}" height="${ogH}" fill="#f4f8ff"/>
-       <rect width="${ogW}" height="10" fill="#1b6ef5"/>
+       <rect width="${ogW}" height="${ogH}" fill="${OG_BG}"/>
+       <rect width="${ogW}" height="10" fill="${OG_BAR}"/>
        <g font-family="system-ui,-apple-system,'Segoe UI',sans-serif"
-          text-anchor="middle" fill="#5a7189" font-size="23" font-weight="600">
+          text-anchor="middle" fill="${OG_TEXT}" font-size="23" font-weight="600">
          <text x="${ogW / 2}" y="${ogTop + ogArtH + 62}">
            Air-cond service · Chemical wash · Repair · Installation
          </text>
-         <text x="${ogW / 2}" y="${ogTop + ogArtH + 100}" fill="#92a6bb" font-size="20">
+         <text x="${ogW / 2}" y="${ogTop + ogArtH + 100}" fill="${OG_TEXT_MUTED}" font-size="20">
            Kuala Lumpur &amp; Selangor · www.alfazalaircare.com
          </text>
        </g>

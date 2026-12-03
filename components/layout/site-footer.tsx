@@ -40,7 +40,7 @@ export function SiteFooter({ locale }: { locale: Locale }) {
       />
       <div
         aria-hidden
-        className="pointer-events-none absolute -right-32 bottom-0 size-[26rem] rounded-full bg-teal-500/10 blur-[120px]"
+        className="pointer-events-none absolute -right-32 bottom-0 size-[26rem] rounded-full bg-cyan-500/10 blur-[120px]"
       />
 
       <div className="container-page relative">

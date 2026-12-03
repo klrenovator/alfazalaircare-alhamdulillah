@@ -84,7 +84,7 @@ export function HomeServices({ locale }: { locale: Locale }) {
                     {service.name[locale]}
                   </h3>
                   {service.popular ? (
-                    <span className="shrink-0 rounded-full bg-amber-50 px-2 py-0.5 text-[10px] font-bold uppercase tracking-wide text-amber-700 ring-1 ring-amber-200">
+                    <span className="shrink-0 rounded-full bg-brand-50 px-2 py-0.5 text-[10px] font-bold uppercase tracking-wide text-brand-700 ring-1 ring-brand-200">
                       {t.actions.from === "From" ? "Popular" : locale === "ms" ? "Popular" : "热门"}
                     </span>
                   ) : null}
@@ -95,7 +95,7 @@ export function HomeServices({ locale }: { locale: Locale }) {
                 <ul className="mt-3.5 space-y-1.5">
                   {service.includes[locale].slice(0, 2).map((item) => (
                     <li key={item} className="flex items-start gap-1.5 text-[12px] text-ink-500">
-                      <Check aria-hidden className="mt-0.5 size-3 shrink-0 text-teal-600" />
+                      <Check aria-hidden className="mt-0.5 size-3 shrink-0 text-cyan-700" />
                       <span>{item}</span>
                     </li>
                   ))}

@@ -112,7 +112,7 @@ export default async function SearchPage({
         <div aria-hidden className="pointer-events-none absolute inset-0 overflow-hidden">
           <div className="absolute inset-0 bg-grid opacity-40" />
           <div className="absolute -right-32 -top-32 size-[30rem] rounded-full bg-brand-600/25 blur-[130px]" />
-          <div className="absolute -left-24 bottom-0 size-[22rem] rounded-full bg-teal-500/10 blur-[110px]" />
+          <div className="absolute -left-24 bottom-0 size-[22rem] rounded-full bg-cyan-500/10 blur-[110px]" />
         </div>
 
         <div className="container-page relative py-10 sm:py-14">

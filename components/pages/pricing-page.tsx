@@ -264,9 +264,9 @@ export function PricingPage({ locale }: { locale: Locale }) {
             </table>
           </div>
 
-          <div className="mt-5 flex flex-col gap-2.5 rounded-xl border border-amber-500/25 bg-amber-500/[0.06] px-4 py-3 sm:flex-row sm:items-start">
-            <Info aria-hidden className="mt-0.5 size-4 shrink-0 text-amber-700" />
-            <div className="text-[12.5px] leading-relaxed text-amber-900">
+          <div className="mt-5 flex flex-col gap-2.5 rounded-xl border border-brand-200 bg-brand-50/70 px-4 py-3 sm:flex-row sm:items-start">
+            <Info aria-hidden className="mt-0.5 size-4 shrink-0 text-brand-600" />
+            <div className="text-[12.5px] leading-relaxed text-ink-700">
               <p>{c.disclaimer}</p>
               <p className="mt-1.5 inline-flex items-center gap-1.5 font-semibold">
                 <ShieldCheck aria-hidden className="size-3.5" />

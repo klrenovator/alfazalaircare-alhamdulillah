@@ -166,7 +166,7 @@ export function HomeHero({ locale }: { locale: Locale }) {
       />
       <div
         aria-hidden
-        className="absolute right-[-12rem] top-10 size-[30rem] rounded-full bg-teal-500/15 blur-[120px]"
+        className="absolute right-[-12rem] top-10 size-[30rem] rounded-full bg-cyan-500/15 blur-[120px]"
       />
       <div
         aria-hidden
@@ -178,8 +178,8 @@ export function HomeHero({ locale }: { locale: Locale }) {
         <div className="max-w-xl">
           <span className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/5 px-3.5 py-1.5 text-[12px] font-semibold text-white/80 backdrop-blur">
             <span className="relative flex size-1.5">
-              <span className="absolute inline-flex size-full animate-ping rounded-full bg-teal-400 opacity-75 motion-reduce:hidden" />
-              <span className="relative inline-flex size-1.5 rounded-full bg-teal-400" />
+              <span className="absolute inline-flex size-full animate-ping rounded-full bg-cyan-400 opacity-75 motion-reduce:hidden" />
+              <span className="relative inline-flex size-1.5 rounded-full bg-cyan-400" />
             </span>
             {c.eyebrow}
           </span>
@@ -210,7 +210,7 @@ export function HomeHero({ locale }: { locale: Locale }) {
           <ul className="mt-7 flex flex-col gap-2.5 text-[13.5px] text-white/70 sm:flex-row sm:flex-wrap sm:gap-x-5">
             {c.points.map((point) => (
               <li key={point.label} className="inline-flex items-center gap-2">
-                <point.icon aria-hidden className="size-4 shrink-0 text-teal-400" />
+                <point.icon aria-hidden className="size-4 shrink-0 text-cyan-400" />
                 {point.label}
               </li>
             ))}
@@ -249,11 +249,11 @@ export function HomeHero({ locale }: { locale: Locale }) {
               ))}
             </ul>
 
-            <div className="mt-4 flex items-center justify-between gap-3 rounded-2xl border border-teal-400/25 bg-teal-400/[0.08] px-4 py-3">
+            <div className="mt-4 flex items-center justify-between gap-3 rounded-2xl border border-cyan-400/25 bg-cyan-400/[0.08] px-4 py-3">
               <span className="text-[12.5px] font-semibold text-white/75">
                 {c.responseLabel}
               </span>
-              <span className="inline-flex items-center gap-1.5 text-[12.5px] font-bold text-teal-300">
+              <span className="inline-flex items-center gap-1.5 text-[12.5px] font-bold text-cyan-300">
                 {c.responseValue}
               </span>
             </div>
