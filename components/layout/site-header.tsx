@@ -3,7 +3,7 @@
 import * as React from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { Menu, Phone, X, Clock, Star } from "lucide-react";
+import { Menu, Phone, Search, X, Clock, Star } from "lucide-react";
 import { Logo } from "@/components/brand/logo";
 import { LanguageSwitcher } from "@/components/layout/language-switcher";
 import { WhatsAppIcon } from "@/components/icons/whatsapp";
@@ -19,6 +19,7 @@ import { publishedPhone, telLink, whatsappLink } from "@/lib/site";
 import { dictionaries } from "@/lib/i18n/dictionary";
 import type { Locale } from "@/lib/i18n/config";
 import { href, type RouteKey } from "@/lib/i18n/routes";
+import { searchPath, searchUi } from "@/lib/search/i18n";
 import { cn } from "@/lib/utils";
 
 export function SiteHeader({ locale }: { locale: Locale }) {
@@ -26,6 +27,7 @@ export function SiteHeader({ locale }: { locale: Locale }) {
   const [open, setOpen] = React.useState(false);
   const [scrolled, setScrolled] = React.useState(false);
   const t = dictionaries[locale];
+  const search = searchUi[locale];
 
   React.useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 12);
@@ -125,6 +127,15 @@ export function SiteHeader({ locale }: { locale: Locale }) {
           </nav>
 
           <div className="hidden items-center gap-2.5 lg:flex">
+            <Link
+              href={searchPath(locale)}
+              prefetch={false}
+              aria-label={search.ariaLabel}
+              title={search.pageTitle}
+              className="inline-flex size-9 items-center justify-center rounded-xl border border-border text-ink-700 transition hover:border-brand-300 hover:text-brand-700"
+            >
+              <Search aria-hidden className="size-4" />
+            </Link>
             <LanguageSwitcher locale={locale} />
             <Button asChild variant="outline" size="default" className="px-4">
               <a href={telLink}>
@@ -148,6 +159,14 @@ export function SiteHeader({ locale }: { locale: Locale }) {
           </div>
 
           <div className="flex items-center gap-2 lg:hidden">
+            <Link
+              href={searchPath(locale)}
+              prefetch={false}
+              aria-label={search.ariaLabel}
+              className="inline-flex size-10 items-center justify-center rounded-xl border border-border bg-white text-ink-800 transition hover:bg-muted"
+            >
+              <Search aria-hidden className="size-4" />
+            </Link>
             <LanguageSwitcher locale={locale} />
             <button
               type="button"

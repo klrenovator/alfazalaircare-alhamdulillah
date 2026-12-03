@@ -70,6 +70,10 @@ function englishPaths(): Set<string> {
   for (const service of services) add(routes[service.route].en);
   for (const problem of problems) add(routes[problem.route].en);
 
+  // Search is not a `routes` key (it takes a query string, is noindex, and is
+  // rendered per request), so its English path is listed explicitly.
+  add("search");
+
   // Calculators: the hub plus one page per live tool. Slugs are identical in
   // every locale, so only the English paths need to be listed here.
   add("aircon-calculators");

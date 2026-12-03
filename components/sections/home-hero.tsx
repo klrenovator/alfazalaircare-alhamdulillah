@@ -7,9 +7,12 @@ import {
   CalendarClock,
   CheckCircle2,
   Phone,
+  Sparkles,
   ShieldCheck,
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import { HeroSearch } from "@/components/search/hero-search";
+import { searchPath, searchUi } from "@/lib/search/i18n";
 import { WhatsAppIcon } from "@/components/icons/whatsapp";
 import { dictionaries } from "@/lib/i18n/dictionary";
 import type { Locale } from "@/lib/i18n/config";
@@ -123,7 +126,12 @@ export function HomeHero({ locale }: { locale: Locale }) {
   const c = copy[locale];
 
   return (
-    <section className="relative isolate overflow-hidden bg-ink-950 text-white">
+    <section className="relative isolate bg-ink-950 text-white">
+      {/*
+        Decorative layers sit in their own clipping box so the section itself
+        can stay unclipped — the search suggestions have to escape the hero.
+      */}
+      <div className="pointer-events-none absolute inset-0 overflow-hidden">
       {/*
         Full-bleed backdrop: indoor installation → outdoor compressor →
         water-jet chemical wash, cross-fading like a short loop. Decorative, so
@@ -164,6 +172,7 @@ export function HomeHero({ locale }: { locale: Locale }) {
         aria-hidden
         className="absolute inset-x-0 bottom-0 h-40 bg-gradient-to-t from-ink-950 to-transparent"
       />
+      </div>
 
       <div className="container-page relative z-10 grid items-center gap-10 py-14 sm:py-20 lg:grid-cols-[1.05fr_0.95fr] lg:gap-12 lg:py-24">
         <div className="max-w-xl">
@@ -277,6 +286,35 @@ export function HomeHero({ locale }: { locale: Locale }) {
           <p className="mt-2 text-center text-[10.5px] tracking-wide text-white/30">
             {heroImageryLabel[locale]}
           </p>
+        </div>
+      </div>
+
+      {/*
+        Universal search. Full container width so it stays long on a laptop, and
+        the first interactive element after the headline — the site answers
+        questions directly, it is not only a brochure.
+      */}
+      <div className="relative z-10 border-t border-white/10 bg-ink-950/60 backdrop-blur-md">
+        <div className="container-page py-6 sm:py-8">
+          <div className="mx-auto max-w-4xl">
+            <HeroSearch locale={locale} />
+            <div className="mt-3 flex flex-wrap items-center justify-between gap-2 text-[11.5px] text-white/45">
+              <p>
+                {locale === "en"
+                  ? "Every service, fault, price, calculator and guide on this site — in English, Bahasa Malaysia and Chinese."
+                  : locale === "ms"
+                    ? "Setiap servis, kerosakan, harga, kalkulator dan panduan di laman ini — dalam Bahasa Malaysia, Inggeris dan Cina."
+                    : "本站所有服务、故障、价格、计算器与指南，支持中文、英文与马来文。"}
+              </p>
+              <Link
+                href={`${searchPath(locale)}#assistant`}
+                className="inline-flex items-center gap-1.5 font-semibold text-white/70 underline-offset-4 transition hover:text-white hover:underline"
+              >
+                <Sparkles aria-hidden className="size-3.5" />
+                {searchUi[locale].assistantTitle}
+              </Link>
+            </div>
+          </div>
         </div>
       </div>
 
