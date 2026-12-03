@@ -107,7 +107,7 @@ export function SiteHeader({ locale }: { locale: Locale }) {
                   <Link
                     href={href(locale, link.key)}
                     className={cn(
-                      "relative rounded-lg px-3.5 py-2 text-sm font-semibold transition-colors",
+                      "relative rounded-lg px-2.5 py-2 text-sm font-semibold transition-colors",
                       isActive(link.key)
                         ? "text-brand-800"
                         : "text-ink-600 hover:text-ink-950",
@@ -116,7 +116,7 @@ export function SiteHeader({ locale }: { locale: Locale }) {
                     {link.label}
                     <span
                       className={cn(
-                        "absolute inset-x-3.5 -bottom-0.5 h-0.5 rounded-full bg-brand-600 transition-transform duration-200",
+                        "absolute inset-x-2.5 -bottom-0.5 h-0.5 rounded-full bg-brand-600 transition-transform duration-200",
                         isActive(link.key) ? "scale-x-100" : "scale-x-0",
                       )}
                     />
@@ -127,14 +127,20 @@ export function SiteHeader({ locale }: { locale: Locale }) {
           </nav>
 
           <div className="hidden items-center gap-2.5 lg:flex">
+            {/*
+              A labelled pill rather than a bare 36 px square, matching the
+              phone header. The 56 px it adds is exactly what the nav links gave
+              up above, so the phone and WhatsApp buttons do not shift.
+            */}
             <Link
               href={searchPath(locale)}
               prefetch={false}
               aria-label={search.ariaLabel}
               title={search.pageTitle}
-              className="inline-flex size-9 items-center justify-center rounded-xl border border-border text-ink-700 transition hover:border-brand-300 hover:text-brand-700"
+              className="inline-flex h-9 items-center justify-center gap-1.5 rounded-xl border border-border px-2.5 text-[13px] font-semibold text-ink-700 transition hover:border-brand-300 hover:text-brand-700"
             >
               <Search aria-hidden className="size-4" />
+              <span>{search.searchButton}</span>
             </Link>
             <LanguageSwitcher locale={locale} />
             <Button asChild variant="outline" size="default" className="px-4">
@@ -159,13 +165,25 @@ export function SiteHeader({ locale }: { locale: Locale }) {
           </div>
 
           <div className="flex items-center gap-2 lg:hidden">
+            {/*
+              Search sits immediately beside the language button and reads as a
+              control, not a surprise: the magnifier is joined by the word
+              ("Search" / "Cari" / "搜索") wherever there is room for it. Below
+              384 px — older 360 px and 375 px phones — the logo, this pill, the
+              language pill and the menu no longer fit on one line, so the word
+              drops and the button keeps a slightly wider icon-only shape. The
+              phone and WhatsApp actions live in their own places (desktop
+              cluster / fixed bottom bar) and are not touched by this width.
+            */}
             <Link
               href={searchPath(locale)}
               prefetch={false}
               aria-label={search.ariaLabel}
-              className="inline-flex size-10 items-center justify-center rounded-xl border border-border bg-white text-ink-800 transition hover:bg-muted"
+              title={search.pageTitle}
+              className="inline-flex h-10 w-11 shrink-0 items-center justify-center gap-1.5 rounded-xl border border-border bg-white text-[13px] font-semibold text-ink-700 transition hover:border-brand-300 hover:text-brand-700 min-[384px]:w-auto min-[384px]:px-2.5"
             >
               <Search aria-hidden className="size-4" />
+              <span className="hidden min-[384px]:inline">{search.searchButton}</span>
             </Link>
             <LanguageSwitcher locale={locale} />
             <button
