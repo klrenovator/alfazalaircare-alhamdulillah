@@ -79,7 +79,7 @@ export function SiteFooter({ locale }: { locale: Locale }) {
 
         <div className="grid gap-10 py-12 lg:grid-cols-12">
           <div className="lg:col-span-4">
-            <Logo invert href={href(locale, "home")} tagline={t.brand.tagline} />
+            <Logo invert href={href(locale, "home")} tagline={t.brand.tagline} showTagline />
             <p className="mt-4 max-w-sm text-sm leading-relaxed text-white/60">
               {t.footer.serving}
             </p>
@@ -212,7 +212,11 @@ export function SiteFooter({ locale }: { locale: Locale }) {
           </div>
         </div>
 
-        <div className="flex flex-col gap-4 border-t border-white/10 py-6 text-xs text-white/45 md:flex-row md:items-center md:justify-between">
+        {/*
+          Bottom row gets clearance for the fixed phone/contact bar on mobile,
+          which otherwise sits on top of the copyright.
+        */}
+        <div className="flex flex-col gap-4 border-t border-white/10 pb-24 pt-6 text-xs text-white/60 sm:pb-6 md:flex-row md:items-center md:justify-between">
           <p>
             © {year} {siteConfig.name}. {t.footer.rights} {t.footer.serving}
           </p>

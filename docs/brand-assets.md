@@ -29,9 +29,11 @@ and says so, rather than silently regenerating the site from an older logo.
 
 | File | Size | Used by |
 | --- | --- | --- |
-| `public/brand/logo-mark.png` | 281 × 200 | header + footer mark on light surfaces (`LogoMark`) |
+| `public/brand/logo-lockup.webp` | 1000 × 317 | **the header** and the mobile menu — the full artwork, transparent |
+| `public/brand/logo-lockup-plate.webp` | 1080 × 397 | **the footer** and any dark surface — the same lockup on a rounded white plate |
+| `public/brand/logo-mark.png` | 281 × 200 | emblem only (`LogoMark`) for tight/square contexts |
 | `public/brand/logo-mark.webp` | 281 × 200 | same, WebP, ~20 % smaller for the image optimiser |
-| `public/brand/logo-mark-tile.png` | 512² | footer and any dark surface — emblem on a white plate |
+| `public/brand/logo-mark-tile.png` | 512² | emblem on a white plate, where a square is required |
 | `public/brand/logo-lockup.png` | 1000w | press, invoices, anywhere the wordmark must be baked in (on white) |
 | `app/icon.png` | 1024² | browser tab, PWA, Android home screen |
 | `app/apple-icon.png` | 180² | iOS home screen (flattened onto white — iOS does not honour transparency) |
@@ -47,9 +49,17 @@ and says so, rather than silently regenerating the site from an older logo.
 - **The mark keeps the artwork's own ratio.** 281:200, not a square. Squeezing it
   into a 40 × 40 box would leave the emblem about 29 px wide and muddy; rendered
   at the natural ratio it is 56 × 40 and stays crisp.
-- **The wordmark stays live text.** `AL-FAZAL AIR CARE` and the trilingual tagline
-  are text in the header, so they stay selectable, translatable and legible at
-  any zoom. Only the emblem is an image.
+- **The header shows the artwork, not an approximation of it.** An earlier build
+  paired the emblem with live text set in Manrope, which never matched the
+  wordmark's gradient and bevel and read as a different (and wrong-coloured)
+  logo. `logo-lockup.webp` is the owner's composition at header size, so the
+  wordmark, the airflow swoosh and the tagline pill all render exactly as drawn.
+  The localised tagline survives as real text under the lockup in the footer,
+  where there is room for it.
+- **The lockup is not recoloured for dark surfaces.** The wordmark is navy and
+  would vanish on the footer, so the plated variant seats the identical artwork
+  on the same rounded white plate the emblem tile uses, rather than inverting
+  tones that exist only for light backgrounds.
 - **Dark surfaces get a white plate, not a recolour.** The roof face of the
   emblem is dark navy and disappears against the footer. `logo-mark-tile.png`
   seats the same emblem on the same rounded white plate the app icon uses, so

@@ -98,7 +98,7 @@ export function SiteHeader({ locale }: { locale: Locale }) {
         )}
       >
         <div className="container-page flex h-16 items-center justify-between gap-4 md:h-[4.5rem]">
-          <Logo href={href(locale, "home")} tagline={t.brand.tagline} />
+          <Logo href={href(locale, "home")} />
 
           <nav aria-label={t.nav.mainLabel} className="hidden lg:block">
             <ul className="flex items-center gap-1">
@@ -184,7 +184,7 @@ export function SiteHeader({ locale }: { locale: Locale }) {
       <Sheet open={open} onOpenChange={setOpen}>
         <SheetContent className="flex flex-col">
           <div className="flex items-center justify-between border-b border-border px-5 py-4">
-            <Logo href={href(locale, "home")} tagline={t.brand.tagline} />
+            <Logo href={href(locale, "home")} />
             <SheetClose
               className="inline-flex size-10 items-center justify-center rounded-xl border border-border text-ink-700 transition hover:bg-muted"
               aria-label={t.header.closeMenu}
