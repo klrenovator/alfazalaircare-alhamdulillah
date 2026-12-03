@@ -222,6 +222,35 @@ async function main() {
   });
   writeFileSync(path.join(root, "app/favicon.ico"), Buffer.concat([header, dir, ...images]));
 
+  // ── Web lockups: the full artwork, for the header and footer ─────────────
+  // The site used to pair the emblem with live text, which never matched the
+  // wordmark's gradient and glow. These two files let the real lockup render at
+  // header size: transparent for light surfaces, plated for dark ones.
+  const webW = 1000;
+  const webH = Math.round((webW * lh) / lw);
+  const webArt = await sharp(lockup).resize(webW, webH).png().toBuffer();
+  writeFileSync(
+    path.join(brandDir, "logo-lockup.webp"),
+    await sharp(webArt).webp({ quality: 90, alphaQuality: 100, effort: 6 }).toBuffer(),
+  );
+
+  const platePad = Math.round(webW * 0.04);
+  const lockupPlateW = webW + platePad * 2;
+  const lockupPlateH = webH + platePad * 2;
+  const lockupPlateRadius = Math.round(lockupPlateW * 0.055);
+  const lockupPlate = Buffer.from(
+    `<svg xmlns="http://www.w3.org/2000/svg" width="${lockupPlateW}" height="${lockupPlateH}">
+       <rect width="${lockupPlateW}" height="${lockupPlateH}" rx="${lockupPlateRadius}" fill="${WHITE}"/>
+     </svg>`,
+  );
+  writeFileSync(
+    path.join(brandDir, "logo-lockup-plate.webp"),
+    await sharp(lockupPlate)
+      .composite([{ input: webArt, left: platePad, top: platePad }])
+      .webp({ quality: 90, alphaQuality: 100, effort: 6 })
+      .toBuffer(),
+  );
+
   // ── Press lockup: the full composition, trimmed, on white ────────────────
   const pressW = 1000;
   const pressH = Math.round((pressW * lh) / lw);
@@ -269,6 +298,8 @@ async function main() {
     "public/brand/logo-mark.png",
     "public/brand/logo-mark.webp",
     "public/brand/logo-mark-tile.png",
+    "public/brand/logo-lockup.webp",
+    "public/brand/logo-lockup-plate.webp",
     "public/brand/logo-lockup.png",
     "app/icon.png",
     "app/apple-icon.png",
@@ -278,7 +309,7 @@ async function main() {
   console.log("");
   for (const file of outputs) {
     const bytes = readFileSync(path.join(root, file)).length;
-    console.log(`  ${file.padEnd(32)} ${(bytes / 1024).toFixed(1)} KB`);
+    console.log(`  ${file.padEnd(36)} ${(bytes / 1024).toFixed(1)} KB`);
   }
 }
 
