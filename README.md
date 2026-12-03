@@ -219,6 +219,29 @@ footer, sitemap and the quote form) and a non-blocking consent strip for
 - **SEO**: per-page canonical + OG/Twitter via `lib/seo.ts`, sitemap, robots,
   manifest, and schema.org graph injected server-side.
 
+## Search and the aircon assistant
+
+The hero carries one universal field: services, faults, prices, calculators,
+brands and guides, in English, Bahasa Malaysia and Simplified Chinese — with
+autocomplete, recent searches, and a `/` shortcut. Results render at
+`/search?q=…` (noindex, follow) grouped by intent, with a short answer built
+from the page that matched, published starting rates, the page's own safety
+notice, and a conversion row. The assistant answers follow-up questions from the
+same index and keeps the thread in `sessionStorage`.
+
+Everything runs on the site's own content with no API key. The optional model
+layer is off by default, bounded by a monthly request budget, and falls back to
+the deterministic answer on any failure. Costs, guardrails and the file map are
+in [docs/search-assistant.md](docs/search-assistant.md).
+
+Regression suites:
+
+```bash
+node .qa/search.mjs     # 38 ranking / assistant assertions, three languages
+node .qa/audit-full.mjs # SEO + content audit
+node .qa/a11y.mjs       # accessibility, now including /search
+```
+
 ## License
 
 Private — © Al Fazal Air Care. Fonts are used under the SIL Open Font License

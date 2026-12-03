@@ -28,6 +28,8 @@ const sample = [
   "/faq", "/ms/soalan-lazim", "/zh/faq",
   "/blog", "/blog/chemical-wash-vs-overhaul", "/ms/blog/chemical-wash-vs-overhaul",
   "/privacy", "/ms/terma", "/zh/cookies",
+  "/search", "/search?q=aircon+not+cold", "/ms/search?q=aircond+tidak+sejuk",
+  "/zh/search?q=%E7%A9%BA%E8%B0%83%E4%B8%8D%E5%86%B7",
   "/this-page-does-not-exist",
 ];
 
