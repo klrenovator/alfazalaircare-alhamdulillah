@@ -72,13 +72,26 @@ arithmetic is in `overhaulBreakdown()` and does **not** currently complete — e
 reinstallation row is withheld — so no derived total is shown. See the audit report for
 the comparison and the open question.
 
-**Relocation** is defined as *dismantling + combined labour and moving + transportation +
-installation*. The sheet has no labour-and-moving row and no transportation row, every
-relocation row is a zero placeholder typed "need to change", and the cassette brackets
-(1.0–2.5 / 3.0–4.5 / 5.0–6.0) do not line up with the installation brackets. The package
-therefore cannot be completed, and the site publishes "Please contact our team for a
-quotation" with the four components named. `relocationBreakdown()` holds the per-HP
-component view for internal use.
+**Relocation** is published, and it is computed rather than typed:
+
+```
+relocation = dismantling (by HP) + RM 50 transportation + installation (by HP)
+```
+
+- Transportation is **RM 50 per move** (owner instruction, 30 Nov 2026), held in
+  `RELOCATION_TRANSPORT_RM`; it is added inside `relocationQuotes()`, never typed on a page.
+- **Reinstalling in the same place** is the same dismantling-plus-installation sum without
+  the transport charge (`reinstallationTotal()`); the sheet's reinstallation rows stay
+  withheld and no reinstallation price is published as its own product.
+- Cassette relocation is quoted on the horsepower bands the **installation** table uses,
+  because that is the machine the customer has; the dismantling band is matched by
+  containment. Where two dismantling bands meet inside one installation band — cassette
+  4.0–5.0 — the answer would depend on which side of the join the unit sits, so the row asks
+  for a quotation.
+- Wall 4.0–5.0 appears with a quotation line because both its dismantling and installation
+  rows are withheld.
+
+Published totals: wall 530 / 620 / 690; cassette 640 / 700 / 850 / 1,050.
 
 ## Non-price `RM` figures that are allowed to exist
 

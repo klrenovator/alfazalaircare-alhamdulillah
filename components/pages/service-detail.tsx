@@ -22,6 +22,8 @@ import {
   categoryLabels,
   hasApprovedPrice,
   priceText,
+  relocationQuotes,
+  ringgit,
   rowsInCategory,
   unitGroups,
   unitTypeLabels,
@@ -61,6 +63,12 @@ const priceUi: Record<Locale, {
   price: string;
   seeAll: string;
   pendingNote: string;
+  moveTitle: string;
+  moveBody: string;
+  moveDismantle: string;
+  moveTransport: string;
+  moveInstall: string;
+  moveTotal: string;
 }> = {
   en: {
     title: "Prices for this service",
@@ -72,6 +80,12 @@ const priceUi: Record<Locale, {
     price: "Price",
     seeAll: "See the full price list",
     pendingNote: "Where the rate card has no approved figure, we ask for a quotation instead of showing one.",
+    moveTitle: "Moving an existing unit instead",
+    moveBody: "Dismantling at the old address, RM 50 transport, and a standard installation at the new address — each part priced by horsepower.",
+    moveDismantle: "Dismantling",
+    moveTransport: "Transport",
+    moveInstall: "Installation",
+    moveTotal: "Total",
   },
   ms: {
     title: "Harga untuk perkhidmatan ini",
@@ -83,6 +97,12 @@ const priceUi: Record<Locale, {
     price: "Harga",
     seeAll: "Lihat senarai harga penuh",
     pendingNote: "Jika kad kadar tiada angka yang diluluskan, kami meminta sebut harga dan bukan memaparkan angka.",
+    moveTitle: "Jika memindahkan unit sedia ada",
+    moveBody: "Penanggalan di alamat lama, pengangkutan RM 50, dan pemasangan standard di alamat baharu — setiap bahagian dinilai mengikut kuasa kuda.",
+    moveDismantle: "Tanggal",
+    moveTransport: "Angkut",
+    moveInstall: "Pasang",
+    moveTotal: "Jumlah",
   },
   zh: {
     title: "本项服务的价格",
@@ -94,6 +114,12 @@ const priceUi: Record<Locale, {
     price: "价格",
     seeAll: "查看完整价目表",
     pendingNote: "价目表没有核准金额时，我们请您向我们索取报价，而不是硬给一个数字。",
+    moveTitle: "若是移机",
+    moveBody: "旧地址拆机、RM 50 运输费，以及新地址的标准安装 —— 每一项都按匹数计价。",
+    moveDismantle: "拆机",
+    moveTransport: "运输",
+    moveInstall: "安装",
+    moveTotal: "合计",
   },
 };
 
@@ -378,6 +404,54 @@ export function ServiceDetailPage({
                     <ArrowRight aria-hidden className="size-3" />
                   </Link>
                   <span className="text-[11.5px] text-ink-500">{p.pendingNote}</span>
+                </div>
+              </div>
+            ) : null}
+
+            {/* Relocation — the same components, for a customer moving a unit */}
+            {service.route === "installation" ? (
+              <div className="mt-9">
+                <h2 className="font-display text-xl font-bold text-ink-950">{p.moveTitle}</h2>
+                <p className="mt-1.5 text-[13px] leading-relaxed text-ink-600">{p.moveBody}</p>
+                <div className="mt-4 overflow-x-auto rounded-2xl border border-border bg-white shadow-soft">
+                  <table className="w-full border-collapse text-left">
+                    <thead>
+                      <tr className="bg-ink-950 text-white">
+                        <th scope="col" className="px-4 py-2.5 text-[12px] font-semibold">{p.unit}</th>
+                        <th scope="col" className="px-4 py-2.5 text-[12px] font-semibold">{p.capacity}</th>
+                        <th scope="col" className="px-4 py-2.5 text-right text-[12px] font-semibold">{p.moveDismantle}</th>
+                        <th scope="col" className="px-4 py-2.5 text-right text-[12px] font-semibold">{p.moveTransport}</th>
+                        <th scope="col" className="px-4 py-2.5 text-right text-[12px] font-semibold">{p.moveInstall}</th>
+                        <th scope="col" className="px-4 py-2.5 text-right text-[12px] font-semibold">{p.moveTotal}</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      {relocationQuotes().map((quote) => (
+                        <tr key={`${quote.unitType}-${quote.hp}`} className="border-t border-border">
+                          <th scope="row" className="px-4 py-2 text-[12.5px] font-medium text-ink-700">
+                            {unitTypeLabels[quote.unitType][locale]}
+                          </th>
+                          <td className="px-4 py-2 text-[12px] text-ink-600">{quote.hp} HP</td>
+                          <td className="px-4 py-2 text-right text-[12px] text-ink-700">
+                            {quote.dismantling ? priceText(quote.dismantling, locale) : "—"}
+                          </td>
+                          <td className="px-4 py-2 text-right text-[12px] text-ink-700">{ringgit(quote.transport)}</td>
+                          <td className="px-4 py-2 text-right text-[12px] text-ink-700">
+                            {quote.installation ? priceText(quote.installation, locale) : "—"}
+                          </td>
+                          <td
+                            className={`px-4 py-2 text-right text-[12.5px] ${
+                              quote.complete ? "font-display font-bold text-ink-950" : "italic text-ink-500"
+                            }`}
+                          >
+                            {quote.complete && quote.total !== null
+                              ? ringgit(quote.total)
+                              : CONTACT_FOR_QUOTATION[locale]}
+                          </td>
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
                 </div>
               </div>
             ) : null}

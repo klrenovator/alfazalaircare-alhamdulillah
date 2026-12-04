@@ -301,24 +301,120 @@ export function overhaulBreakdown(unitType: UnitType, hp: string): PackageBreakd
  * package is incomplete and the site asks for a quotation instead of showing a
  * partial total.
  */
-export function relocationBreakdown(unitType: UnitType, hp: string): PackageBreakdown {
+/**
+ * Relocation, as directed by the owner on 30 November 2026.
+ *
+ *   relocation = dismantling (by HP) + transportation + installation (by HP)
+ *
+ * Reinstallation is not a separate product: putting a unit back where it was is
+ * the same dismantling-plus-installation sum without the transport charge, and
+ * the sheet's reinstallation rows stay withheld. The owner fixed transportation
+ * at RM 50 per move.
+ *
+ * The transport figure and the arithmetic live here and nowhere else. Cassette
+ * relocation is quoted on the horsepower bands the installation table uses,
+ * because that is the machine the customer actually has; where two dismantling
+ * bands meet inside one installation band the answer would depend on which side
+ * of the join the unit sits, and the row asks for a quotation instead.
+ */
+export const RELOCATION_TRANSPORT_RM = 50;
+
+function parseHp(hp: string): [number, number] | null {
+  const match = hp.replace(/\s/g, "").match(/^(\d+(?:\.\d+)?)[\u2013-](\d+(?:\.\d+)?)$/);
+  if (!match) return null;
+  return [Number(match[1]), Number(match[2])];
+}
+
+function bandCovers(band: string, range: [number, number]): boolean {
+  const parsed = parseHp(band);
+  return parsed !== null && parsed[0] <= range[0] && parsed[1] >= range[1];
+}
+
+export interface RelocationQuote {
+  unitType: UnitType;
+  hp: string;
+  dismantling: PriceRow | null;
+  installation: PriceRow | null;
+  transport: number;
+  total: number | null;
+  complete: boolean;
+}
+
+/** Every published relocation row, built from the approved components. */
+export function relocationQuotes(): RelocationQuote[] {
+  const quotes: RelocationQuote[] = [];
+  for (const unitType of ["wall", "cassette"] as UnitType[]) {
+    const bands: string[] = [];
+    for (const row of publicRows) {
+      if (row.category !== "New Installation" || row.unitType !== unitType) continue;
+      if (!row.hp || !hasApprovedPrice(row)) continue;
+      if (!bands.includes(row.hp)) bands.push(row.hp);
+    }
+    for (const hp of bands) {
+      const range = parseHp(hp);
+      const installation = findUnitRow("New Installation", unitType, hp);
+      const dismantling =
+        range === null
+          ? null
+          : (publicRows.find(
+              (row) =>
+                row.category === "Dismantling" &&
+                row.unitType === unitType &&
+                row.hp !== null &&
+                hasApprovedPrice(row) &&
+                bandCovers(row.hp, range),
+            ) ?? null);
+      const complete = dismantling !== null && installation !== null;
+      const total = complete
+        ? (dismantling as PriceRow).priceFrom + RELOCATION_TRANSPORT_RM + (installation as PriceRow).priceFrom
+        : null;
+      quotes.push({ unitType, hp, dismantling, installation, transport: RELOCATION_TRANSPORT_RM, total, complete });
+    }
+  }
+  /*
+   * Every horsepower band the sheet lists for relocation must appear, even when
+   * a component inside it is withheld — silence would look like we do not move
+   * those units. A band is only added when no published row already covers it,
+   * which keeps the cassette list from doubling up.
+   */
+  for (const row of allRows) {
+    if (row.category !== "Relocation" || !row.unitType || !row.hp) continue;
+    const range = parseHp(row.hp);
+    if (!range) continue;
+    const covered = quotes.some((quote) => {
+      if (quote.unitType !== row.unitType) return false;
+      const other = parseHp(quote.hp);
+      return other !== null && other[0] <= range[1] && other[1] >= range[0];
+    });
+    if (covered) continue;
+    const dismantling =
+      publicRows.find(
+        (item) => item.category === "Dismantling" && item.unitType === row.unitType && item.hp === row.hp && hasApprovedPrice(item),
+      ) ?? null;
+    const installation =
+      publicRows.find(
+        (item) => item.category === "New Installation" && item.unitType === row.unitType && item.hp === row.hp && hasApprovedPrice(item),
+      ) ?? null;
+    quotes.push({
+      unitType: row.unitType,
+      hp: row.hp,
+      dismantling,
+      installation,
+      transport: RELOCATION_TRANSPORT_RM,
+      total: null,
+      complete: false,
+    });
+  }
+
+  return quotes;
+}
+
+/** Reinstallation in the same place: dismantling plus installation, no transport. */
+export function reinstallationTotal(unitType: UnitType, hp: string): number | null {
   const dismantling = findUnitRow("Dismantling", unitType, hp);
   const installation = findUnitRow("New Installation", unitType, hp);
-  const reinstallation = findUnitRow("Reinstallation", unitType, hp);
-  const { total, complete } = componentTotal([dismantling, installation, reinstallation]);
-  return {
-    hp,
-    unitType,
-    components: [
-      { label: "Dismantling", row: dismantling },
-      { label: "Labor and moving (combined, counted once)", row: null },
-      { label: "Transportation", row: null },
-      { label: "Installation", row: installation },
-    ],
-    total,
-    complete,
-    publishedRow: null,
-  };
+  if (!dismantling || !installation) return null;
+  return dismantling.priceFrom + installation.priceFrom;
 }
 
 /* ── Calculator support ───────────────────────────────────────────────────── */

@@ -102,11 +102,13 @@ Verified absent from the built site: see §6.
 
 ## 7. Needs the owner's approval or a corrected sheet
 
-1. **Relocation.** Rows are `0` with type "need to change", and the Notes tab sentence stops
-   mid-word at "…is tarah adjust karni hy k". There is no labour-and-moving row and no
-   transportation row, and cassette relocation brackets (1.0–2.5 / 3.0–4.5 / 5.0–6.0) do not
-   match the installation brackets. The site therefore shows the four components and asks for
-   a quotation. Needed: the formula, and whether transport is charged.
+1. **Relocation — resolved, two rows still need a figure.** The owner confirmed the rule on
+   30 Nov 2026: dismantling (by HP) + RM 50 transportation + installation (by HP), with
+   reinstallation sold only as dismantling + installation (no separate reinstallation price).
+   Published totals: wall 530 / 620 / 690; cassette 640 / 700 / 850 / 1,050.
+   Still open: **wall 4.0–5.0** (dismantling and installation rows both withheld) and
+   **cassette 4.0–5.0** (the dismantling bands join inside that band at 4.5 HP) show the
+   quotation line. One approved component each would let both rows carry a total.
 2. **Chemical overhaul vs its components.** The brief defines overhaul as dismantling +
    chemical + reinstallation, but the sheet states a package price while *every*
    reinstallation row is withheld. Published as stated (wall 380/450/550, cassette

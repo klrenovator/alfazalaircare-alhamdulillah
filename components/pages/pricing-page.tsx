@@ -18,6 +18,8 @@ import {
   installationInclusions,
   priceListMeta,
   priceText,
+  relocationQuotes,
+  ringgit,
   rowsInCategory,
   unitGroups,
   unitTypeLabels,
@@ -43,13 +45,20 @@ const copy = {
       "An overhaul is three jobs on the same machine: the unit comes off the wall, the coil is chemically cleaned front and back, and the unit goes back on and is tested. The figure below is the approved package price for that combination — you are not charged the three lines separately on top of it.",
     relocationTitle: "Relocation",
     relocationBody:
-      "Moving a unit means dismantling it, carrying it, transporting it and installing it at the new address. Our rate card does not yet carry an approved relocation figure, so we quote it after seeing both addresses instead of publishing a number we would have to change.",
+      "A move is three published parts added together: dismantling at the old address priced by horsepower, a flat RM 50 transport charge, and a standard installation at the new address priced by horsepower. Nothing is rounded and nothing is quoted on the day.",
+    relocationSamePlace:
+      "Reinstalling at the same address is the same job without the transport charge — dismantling plus installation — and we quote it from the same two rows below.",
     relocationComponents: [
-      "Dismantling at the old address",
-      "Labour and moving, counted once",
-      "Transportation",
-      "Installation at the new address",
+      "Dismantling at the old address, by HP",
+      "Transportation, RM 50 per move",
+      "Installation at the new address, by HP",
     ],
+    colDismantle: "Dismantling",
+    colTransport: "Transport",
+    colInstall: "Installation",
+    colTotal: "Total",
+    incompleteNote:
+      "Where the rate card has no approved figure for one of the three parts, the row asks for a quotation instead of a total.",
     gasTitle: "Gas and troubleshooting",
     gasBody:
       "Gas is charged per PSI actually used, after a leak check — never a flat refill price. Diagnosis fees are fixed and stated before work begins.",
@@ -99,13 +108,20 @@ const copy = {
       "Overhaul ialah tiga kerja pada mesin yang sama: unit ditanggalkan, gegelung dicuci secara kimia di depan dan belakang, kemudian dipasang semula dan diuji. Angka di bawah ialah harga pakej yang diluluskan untuk gabungan itu — anda tidak dicaj tiga baris itu secara berasingan di atasnya.",
     relocationTitle: "Pindah unit",
     relocationBody:
-      "Memindahkan unit bermaksud menanggalkannya, membawanya, mengangkutnya dan memasangnya di alamat baharu. Kad kadar kami belum mempunyai angka pindah yang diluluskan, jadi kami sebut harga selepas melihat kedua-dua alamat dan bukan menerbitkan angka yang kemudian perlu diubah.",
+      "Pindah unit ialah tiga bahagian rasmi yang dijumlahkan: penanggalan di alamat lama mengikut kuasa kuda, caj pengangkutan tetap RM 50, dan pemasangan standard di alamat baharu mengikut kuasa kuda. Tiada angka dibundarkan dan tiada harga disebut pada hari kejadian.",
+    relocationSamePlace:
+      "Memasang semula di alamat yang sama ialah kerja yang sama tanpa caj pengangkutan — penanggalan ditambah pemasangan — dan kami sebut harga daripada dua baris yang sama di bawah.",
     relocationComponents: [
-      "Tanggal unit di alamat lama",
-      "Buruh dan pengangkutan barang, dikira sekali",
-      "Pengangkutan",
-      "Pemasangan di alamat baharu",
+      "Penanggalan di alamat lama, ikut HP",
+      "Pengangkutan, RM 50 setiap pindah",
+      "Pemasangan di alamat baharu, ikut HP",
     ],
+    colDismantle: "Tanggal",
+    colTransport: "Angkut",
+    colInstall: "Pasang",
+    colTotal: "Jumlah",
+    incompleteNote:
+      "Jika kad kadar tiada angka yang diluluskan untuk salah satu daripada tiga bahagian, baris itu meminta sebut harga dan bukan jumlah.",
     gasTitle: "Gas dan penyelesaian masalah",
     gasBody:
       "Gas dicaj per PSI yang benar-benar digunakan, selepas semakan kebocoran — bukan harga isi penuh yang rata. Fi diagnosis adalah tetap dan dinyatakan sebelum kerja bermula.",
@@ -155,13 +171,20 @@ const copy = {
       "大修是同一台机器的三项工作：拆下机器、以化学方式清洗盘管正反面、再装回并测试。下方是该组合的核准套餐价 —— 不会在这之上再逐项加收三条费用。",
     relocationTitle: "移机",
     relocationBody:
-      "移机包括拆机、搬运、运输与在新地址安装。我们的价目表目前还没有核准的移机金额，所以我们在看过两个地址后报价，而不是公布一个之后必须更改的数字。",
+      "移机是三项公开费用相加：旧地址按匹数的拆机费、固定 RM 50 的运输费，以及新地址按匹数的标准安装费。不四舍五入，也不在当天才报价。",
+    relocationSamePlace:
+      "在同一地址重新安装，就是同样的工程但不收运输费 —— 拆机加安装 —— 我们依下面同样的两行报价。",
     relocationComponents: [
-      "旧地址拆机",
-      "人工与搬运，只计一次",
-      "运输",
-      "新地址安装",
+      "旧地址拆机（按匹数）",
+      "运输费，每次 RM 50",
+      "新地址安装（按匹数）",
     ],
+    colDismantle: "拆机",
+    colTransport: "运输",
+    colInstall: "安装",
+    colTotal: "合计",
+    incompleteNote:
+      "若三项中任何一项没有核准金额，该行会请您索取报价，而不是给出合计。",
     gasTitle: "冷媒与故障排查",
     gasBody:
       "冷媒按实际使用的 PSI 计费，先做检漏 —— 不是固定的整机充注价。诊断费为固定金额，并在动工前说明。",
@@ -357,7 +380,6 @@ function ItemTable({
 export function PricingPage({ locale }: { locale: Locale }) {
   const t = dictionaries[locale];
   const c = copy[locale];
-  const relocationRows = rowsInCategory("Relocation");
   const materialRows = rowsInCategory("Extra Materials");
   const contractRows = rowsInCategory("Maintenance Contracts");
 
@@ -465,56 +487,84 @@ export function PricingPage({ locale }: { locale: Locale }) {
             </ul>
           </div>
 
-          {/* Relocation — no approved figure, so no figure */}
+          {/* Relocation — dismantling + RM 50 transport + installation, all approved */}
           <div id="relocation">
             <h2 className="font-display text-xl font-extrabold tracking-tight text-ink-950 sm:text-2xl">
               {c.relocationTitle}
             </h2>
             <p className="mt-2.5 max-w-3xl text-[13px] leading-relaxed text-ink-600">{c.relocationBody}</p>
-            <div className="mt-4 grid gap-4 lg:grid-cols-[1.1fr_0.9fr]">
-              <ul className="grid gap-2 sm:grid-cols-2">
-                {c.relocationComponents.map((item) => (
-                  <li key={item} className="flex items-start gap-2 rounded-xl border border-border bg-muted/40 px-4 py-3 text-[13px] text-ink-700">
-                    <Check aria-hidden className="mt-0.5 size-4 shrink-0 text-brand-700" />
-                    <span>{item}</span>
-                  </li>
-                ))}
-              </ul>
-              <div className="flex flex-col justify-center rounded-2xl border border-brand-200 bg-white px-5 py-4">
-                <p className="text-[11.5px] font-semibold uppercase tracking-wide text-ink-500">
-                  {categoryLabels.Relocation[locale]}
-                </p>
-                <p className="mt-1 font-display text-[17px] font-bold text-ink-950">
-                  {CONTACT_FOR_QUOTATION[locale]}
-                </p>
-                <p className="mt-1 text-[12px] text-ink-500">{c.quoteLine}</p>
-              </div>
-            </div>
-            <div className="mt-3 overflow-hidden rounded-2xl border border-border bg-white shadow-soft">
+            <ul className="mt-3 grid gap-2 sm:grid-cols-3">
+              {c.relocationComponents.map((item) => (
+                <li
+                  key={item}
+                  className="flex items-start gap-2 rounded-xl border border-border bg-muted/40 px-4 py-3 text-[13px] text-ink-700"
+                >
+                  <Check aria-hidden className="mt-0.5 size-4 shrink-0 text-brand-700" />
+                  <span>{item}</span>
+                </li>
+              ))}
+            </ul>
+            <div className="mt-4 overflow-x-auto rounded-2xl border border-border bg-white shadow-soft">
               <table className="w-full border-collapse text-left">
                 <caption className="sr-only">{categoryLabels.Relocation[locale]}</caption>
-                <thead className="sr-only">
-                  <tr>
-                    <th scope="col">{c.colUnit}</th>
-                    <th scope="col">{c.colCapacity}</th>
-                    <th scope="col">{c.colPrice}</th>
+                <thead>
+                  <tr className="bg-ink-950 text-white">
+                    <th scope="col" className="px-4 py-3 text-[12px] font-semibold sm:px-5">
+                      {c.colUnit}
+                    </th>
+                    <th scope="col" className="px-4 py-3 text-[12px] font-semibold sm:px-5">
+                      {c.colCapacity}
+                    </th>
+                    <th scope="col" className="px-4 py-3 text-right text-[12px] font-semibold sm:px-5">
+                      {c.colDismantle}
+                    </th>
+                    <th scope="col" className="px-4 py-3 text-right text-[12px] font-semibold sm:px-5">
+                      {c.colTransport}
+                    </th>
+                    <th scope="col" className="px-4 py-3 text-right text-[12px] font-semibold sm:px-5">
+                      {c.colInstall}
+                    </th>
+                    <th scope="col" className="px-4 py-3 text-right text-[12px] font-semibold sm:px-5">
+                      {c.colTotal}
+                    </th>
                   </tr>
                 </thead>
                 <tbody>
-                  {relocationRows.map((row) => (
-                    <tr key={`${row.unitType}-${row.hp}`} className="border-t border-border first:border-t-0">
+                  {relocationQuotes().map((quote) => (
+                    <tr key={`${quote.unitType}-${quote.hp}`} className="border-t border-border">
                       <th scope="row" className="px-4 py-2.5 text-[12.5px] font-medium text-ink-700 sm:px-5">
-                        {row.unitType ? unitTypeLabels[row.unitType][locale] : row.service}
+                        {unitTypeLabels[quote.unitType][locale]}
                       </th>
                       <td className="whitespace-nowrap px-4 py-2.5 text-[12.5px] text-ink-600 sm:px-5">
-                        {row.hp} HP
+                        {quote.hp} HP
                       </td>
-                      <PriceCell row={row} locale={locale} />
+                      <td className="whitespace-nowrap px-4 py-2.5 text-right text-[12.5px] text-ink-700 sm:px-5">
+                        {quote.dismantling ? priceText(quote.dismantling, locale) : "—"}
+                      </td>
+                      <td className="whitespace-nowrap px-4 py-2.5 text-right text-[12.5px] text-ink-700 sm:px-5">
+                        {ringgit(quote.transport)}
+                      </td>
+                      <td className="whitespace-nowrap px-4 py-2.5 text-right text-[12.5px] text-ink-700 sm:px-5">
+                        {quote.installation ? priceText(quote.installation, locale) : "—"}
+                      </td>
+                      <td
+                        className={`whitespace-nowrap px-4 py-2.5 text-right text-[12.5px] sm:px-5 ${
+                          quote.complete ? "font-display font-bold text-ink-950" : "italic text-ink-500"
+                        }`}
+                      >
+                        {quote.complete && quote.total !== null
+                          ? ringgit(quote.total)
+                          : CONTACT_FOR_QUOTATION[locale]}
+                      </td>
                     </tr>
                   ))}
                 </tbody>
               </table>
             </div>
+            <p className="mt-2.5 max-w-3xl text-[12.5px] leading-relaxed text-ink-600">
+              {c.relocationSamePlace}
+            </p>
+            <p className="mt-1.5 text-[11.5px] text-ink-500">{c.incompleteNote}</p>
           </div>
 
           {itemCategories.map((category) => (
