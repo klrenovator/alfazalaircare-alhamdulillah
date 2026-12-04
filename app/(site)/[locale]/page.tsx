@@ -17,7 +17,7 @@ const copy = {
   en: {
     title: "Air-Cond Servicing, Chemical Wash & Installation",
     description:
-      "Air-cond specialist in KL and Selangor. Chemical wash from RM160, servicing RM99, installation RM250. Written quote before work; weekly booking slots Mon–Sat.",
+      "Air-cond specialist in KL and Selangor. Chemical wash RM 160, servicing RM 120, installation RM 360. Written quote before work; Mon–Sat slots.",
     keywords: [
       "aircond service KL",
       "air cond servicing Selangor",
@@ -30,7 +30,7 @@ const copy = {
   ms: {
     title: "Servis Aircond, Cuci Kimia & Pemasangan di KL & Selangor",
     description:
-      "Pakar aircond di KL dan Selangor. Cuci kimia dari RM160, servis RM99, pasang RM250. Sebut harga bertulis sebelum kerja; tempahan Isnin–Sabtu.",
+      "Pakar aircond KL dan Selangor. Cuci kimia RM 160, servis RM 120, pemasangan RM 360. Sebut harga bertulis sebelum kerja; Isnin–Sabtu.",
     keywords: [
       "servis aircond KL",
       "cuci kimia aircond",
@@ -43,7 +43,7 @@ const copy = {
   zh: {
     title: "吉隆坡与雪兰莪空调保养、化学清洗与安装",
     description:
-      "吉隆坡与雪兰莪的空调专家。化学清洗 RM160 起、保养 RM99 起、安装 RM250 起。动工前书面报价，周一至周六接受预约。",
+      "吉隆坡与雪兰莪的空调专家。化学清洗 RM 160 起、保养 RM 120 起、标准安装 RM 360 起。动工前书面报价，周一至周六接受预约。",
     keywords: [
       "吉隆坡空调服务",
       "空调清洗",

@@ -44,7 +44,7 @@ const post: BlogPost = {
       {
         heading: "What we charge",
         paragraphs: [
-          "Our prices are fixed per unit and stated before we start: basic service RM99, chemical wash RM160, chemical overhaul RM220. A gas top-up with R32 is RM130, and a diagnostic visit that ends in no repair is RM88.",
+          "Our prices are fixed per unit and stated before we start: basic service RM 120, chemical wash RM 160, chemical overhaul RM 380 for a wall-mounted 1.0–1.5 HP unit. Gas is charged per PSI actually used, from RM 3 per PSI for R32 and R410A, and a basic troubleshooting visit is RM 120.",
           "Those figures are for a standard wall-mounted unit inside our KL and Selangor coverage. They are the price you pay at the door — not a starting price that grows once the technician is inside your house.",
         ],
       },
@@ -58,7 +58,7 @@ const post: BlogPost = {
         ],
       },
       {
-        heading: "Why the RM49 advertisement is not the same service",
+        heading: "Why the RM 49 advertisement is not the same service",
         paragraphs: [
           "A very cheap advertised price usually buys a rinse of the filters and a wipe of the casing, with the blower wheel untouched. That is not dishonest — it is just a smaller job than you assumed. The honest way to compare is to ask what is removed, whether the coil is washed, and whether the drain line is flushed.",
           "The other common pattern is a low headline price with the difference recovered on site: \"your gas is low\", \"your compressor is weak\". If a technician finds a fault, ask to see it — a pressure reading, a photo of the coil before cleaning, a measurement across the capacitor. A real fault survives being shown to you.",
@@ -79,7 +79,7 @@ const post: BlogPost = {
         ],
       },
       {
-        heading: "The RM99 headline is one row of a longer list",
+        heading: "The RM 120 headline is one row of a longer list",
         paragraphs: [
           "Every price list on the internet opens with a single number, and that number is almost always a 1.0HP wall-mounted unit. It is the most common unit in Malaysia, so it is the honest headline — but it is one row of a table, not the whole table. A 2.5HP wall unit has a bigger coil, a bigger drain pan and a blower that takes longer to strip, and the price follows the work.",
           "Here is the same three-level price list broken down by what is actually hanging on your wall. Cassettes cost more because the panels come off, the condensate pump has to be checked, and the work usually needs a ladder and two hands. Window units are the odd one: cheaper to wash than a split, because everything is in one box, but awkward to lift out without cracking the frame.",
@@ -87,12 +87,14 @@ const post: BlogPost = {
         table: {
           head: ["Unit", "Basic service", "Chemical wash", "Overhaul"],
           rows: [
-            ["Wall-mounted 1.0–1.5 HP", "RM99", "RM160", "RM220"],
-            ["Wall-mounted 2.0–2.5 HP", "RM150", "RM220", "RM280"],
-            ["Wall-mounted 3.0–3.5 HP", "RM180", "RM250", "RM350"],
-            ["Ceiling cassette 1.0–3.0 HP", "RM150–200", "RM220–280", "RM380–480"],
-            ["Floor standing 3.0–5.0 HP", "Quoted", "RM320", "Quoted"],
-            ["Window 1.0–2.0 HP", "Quoted", "RM130", "Quoted"],
+            ["Wall-mounted 1.0–1.5 HP", "RM 120", "RM 160", "RM 380"],
+            ["Wall-mounted 2.0–2.5 HP", "RM 140", "RM 210", "RM 450"],
+            ["Wall-mounted 3.0–3.5 HP", "RM 170", "RM 250", "RM 550"],
+            ["Ceiling cassette 1.0–1.5 HP", "RM 160", "RM 190", "RM 500"],
+            ["Ceiling cassette 2.0–2.5 HP", "RM 200", "RM 230", "RM 600"],
+            ["Ceiling cassette 3.0–3.5 HP", "RM 230", "RM 270", "RM 670"],
+            ["Ceiling cassette 4.0–6.0 HP", "RM 290", "RM 320", "RM 800"],
+            ["Floor standing 3.0–5.0 HP", "RM 350", "RM 400", "Quoted"],
           ],
         },
       },
@@ -122,7 +124,7 @@ const post: BlogPost = {
       {
         heading: "Kadar yang kami kenakan",
         paragraphs: [
-          "Harga kami tetap bagi setiap unit dan dimaklumkan sebelum kerja bermula: servis asas RM99, cucian kimia RM160, overhaul kimia RM220. Tambah gas R32 RM130, dan lawatan diagnostik yang berakhir tanpa pembaikan RM88.",
+          "Harga kami tetap bagi setiap unit dan dimaklumkan sebelum kerja bermula: servis asas RM 120, cucian kimia RM 160, overhaul kimia RM 380 untuk unit dinding 1.0–1.5 HP. Gas dicaj per PSI yang digunakan, dari RM 3 per PSI untuk R32 dan R410A, dan lawatan penyelesaian masalah asas ialah RM 120.",
           "Angka itu untuk unit dinding standard dalam kawasan liputan KL dan Selangor kami. Ia harga yang anda bayar di pintu — bukan harga permulaan yang membesar selepas juruteknik masuk ke rumah anda.",
         ],
       },
@@ -136,7 +138,7 @@ const post: BlogPost = {
         ],
       },
       {
-        heading: "Kenapa iklan RM49 bukan servis yang sama",
+        heading: "Kenapa iklan RM 49 bukan servis yang sama",
         paragraphs: [
           "Harga iklan yang terlalu murah biasanya membeli bilasan penapis dan lap penutup sahaja, kipas blower tidak disentuh. Ia bukan tidak jujur — ia cuma kerja yang lebih kecil daripada yang anda sangkakan. Cara membandingkan dengan jujur ialah tanya apa yang ditanggalkan, sama ada gegelung dicuci, dan sama ada saluran air dikumbah.",
           "Corak kedua yang biasa ialah harga tajuk rendah dengan baki dituntut di lokasi: \"gas anda rendah\", \"kompressor anda lemah\". Jika juruteknik menemui kerosakan, minta ditunjukkan — bacaan tekanan, gambar gegelung sebelum dicuci, ukuran pada kapasitor. Kerosakan sebenar tetap kelihatan walaupun anda minta bukti.",
@@ -157,7 +159,7 @@ const post: BlogPost = {
         ],
       },
       {
-        heading: "Harga RM99 hanyalah satu baris daripada senarai yang lebih panjang",
+        heading: "Harga RM 120 hanyalah satu baris daripada senarai yang lebih panjang",
         paragraphs: [
           "Setiap senarai harga di internet dibuka dengan satu angka, dan angka itu hampir selalu unit dinding 1.0HP. Itulah unit paling biasa di Malaysia, jadi ia tajuk yang jujur — tetapi ia satu baris daripada jadual, bukan seluruh jadual. Unit dinding 2.5HP mempunyai gegelung lebih besar, dulang lebih besar dan blower yang mengambil masa lebih lama untuk dibuka, dan harganya mengikut kerja.",
           "Inilah senarai tiga tahap yang sama, dipecahkan mengikut apa yang sebenarnya tergantung di dinding anda. Cassette lebih mahal kerana panelnya perlu ditanggalkan, pam kondensat perlu diperiksa, dan kerja biasanya memerlukan tangga serta dua tangan. Unit tingkap berbeza: lebih murah dicuci daripada unit split kerana semuanya dalam satu kotak, tetapi berat untuk diturunkan tanpa meretakkan rangkanya.",
@@ -165,12 +167,14 @@ const post: BlogPost = {
         table: {
           head: ["Unit", "Servis asas", "Cucian kimia", "Overhaul"],
           rows: [
-            ["Dinding 1.0–1.5 HP", "RM99", "RM160", "RM220"],
-            ["Dinding 2.0–2.5 HP", "RM150", "RM220", "RM280"],
-            ["Dinding 3.0–3.5 HP", "RM180", "RM250", "RM350"],
-            ["Cassette siling 1.0–3.0 HP", "RM150–200", "RM220–280", "RM380–480"],
-            ["Berdiri lantai 3.0–5.0 HP", "Sebut harga", "RM320", "Sebut harga"],
-            ["Tingkap 1.0–2.0 HP", "Sebut harga", "RM130", "Sebut harga"],
+            ["Dinding 1.0–1.5 HP", "RM 120", "RM 160", "RM 380"],
+            ["Dinding 2.0–2.5 HP", "RM 140", "RM 210", "RM 450"],
+            ["Dinding 3.0–3.5 HP", "RM 170", "RM 250", "RM 550"],
+            ["Cassette siling 1.0–1.5 HP", "RM 160", "RM 190", "RM 500"],
+            ["Cassette siling 2.0–2.5 HP", "RM 200", "RM 230", "RM 600"],
+            ["Cassette siling 3.0–3.5 HP", "RM 230", "RM 270", "RM 670"],
+            ["Cassette siling 4.0–6.0 HP", "RM 290", "RM 320", "RM 800"],
+            ["Berdiri lantai 3.0–5.0 HP", "RM 350", "RM 400", "Sebut harga"],
           ],
         },
       },
@@ -200,7 +204,7 @@ const post: BlogPost = {
       {
         heading: "我们的收费",
         paragraphs: [
-          "我们的价格按台计算，开工前讲清楚：基本保养 RM99、化学清洗 RM160、化学大修 RM220。加 R32 冷媒 RM130；上门检查后确认无需修理，收 RM88 检测费。",
+          "我们的价格按台计算，开工前讲清楚：壁挂 1.0–1.5 匹基本保养 RM 120、化学清洗 RM 160、化学大修 RM 380。冷媒按实际使用的 PSI 计费，R32 与 R410A 每 PSI 起价 RM 3；基础故障排查上门 RM 120。",
           "以上是吉隆坡与雪兰莪服务范围内标准壁挂机的价格。这是您在场时实际付的价钱 —— 不是那种师傅进门后才慢慢往上加的「起价」。",
         ],
       },
@@ -214,7 +218,7 @@ const post: BlogPost = {
         ],
       },
       {
-        heading: "为什么 RM49 的广告不是同一种服务",
+        heading: "为什么 RM 49 的广告不是同一种服务",
         paragraphs: [
           "超低价广告买到的通常只是冲一冲滤网、擦一擦外壳，风轮碰都没碰。这不算骗人 —— 只是这份工比您以为的小。要比较得公平，就问三件事：拆了什么、盘管洗不洗、排水管通不通。",
           "另一种常见套路是低标价、到现场再找回差价：「您的冷媒不够」「压缩机弱了」。师傅说有故障，就请他证明 —— 看压力表读数、看洗盘管前的照片、量一量电容。真故障不怕被您看见。",
@@ -235,7 +239,7 @@ const post: BlogPost = {
         ],
       },
       {
-        heading: "RM99 只是整张价目表里的一行",
+        heading: "RM 120 只是整张价目表里的一行",
         paragraphs: [
           "网上的价目表都从一个数字开始，而这个数字几乎总是 1.0 匹壁挂机。它确实是马来西亚最常见的机型，所以作为标题是诚实的 —— 但它只是表格里的一行，不是整张表。2.5 匹壁挂机的盘管更大、接水盘更大、风轮拆装更久，价格自然跟着工作量走。",
           "这里是同一份三级价目表，按您墙上实际挂着的机型拆开。天花机更贵，因为面板要拆、冷凝水泵要检查，作业通常还要梯子和两个人。窗机是例外：整台在一个箱子里，洗起来比分体机便宜，但要抬下来又不能让机框裂开。",
@@ -243,12 +247,14 @@ const post: BlogPost = {
         table: {
           head: ["机型", "基本保养", "化学清洗", "大修"],
           rows: [
-            ["壁挂 1.0–1.5 匹", "RM99", "RM160", "RM220"],
-            ["壁挂 2.0–2.5 匹", "RM150", "RM220", "RM280"],
-            ["壁挂 3.0–3.5 匹", "RM180", "RM250", "RM350"],
-            ["天花机 1.0–3.0 匹", "RM150–200", "RM220–280", "RM380–480"],
-            ["座地机 3.0–5.0 匹", "另行报价", "RM320", "另行报价"],
-            ["窗机 1.0–2.0 匹", "另行报价", "RM130", "另行报价"],
+            ["壁挂 1.0–1.5 匹", "RM 120", "RM 160", "RM 380"],
+            ["壁挂 2.0–2.5 匹", "RM 140", "RM 210", "RM 450"],
+            ["壁挂 3.0–3.5 匹", "RM 170", "RM 250", "RM 550"],
+            ["天花机 1.0–1.5 匹", "RM 160", "RM 190", "RM 500"],
+            ["天花机 2.0–2.5 匹", "RM 200", "RM 230", "RM 600"],
+            ["天花机 3.0–3.5 匹", "RM 230", "RM 270", "RM 670"],
+            ["天花机 4.0–6.0 匹", "RM 290", "RM 320", "RM 800"],
+            ["座地机 3.0–5.0 匹", "RM 350", "RM 400", "另行报价"],
           ],
         },
       },
@@ -270,44 +276,44 @@ const post: BlogPost = {
   faqs: {
     en: [
       {
-        question: "My neighbour paid RM99 and I was quoted RM220. Is that a different service?",
-        answer: "No — it is a different unit. RM99 is a 1.0 to 1.5HP wall unit; RM220 is a chemical wash on the same wall unit at 2.0HP, or a wash on a cassette. Ask for the price against the model on your sticker and the two figures stop disagreeing.",
+        question: "My neighbour paid RM 120 and I was quoted RM 380. Is that a different service?",
+        answer: "No — it is a different job. RM 120 is a basic service on a 1.0 to 1.5 HP wall unit; RM 380 is a chemical overhaul on the same unit, which includes dismantling, the chemical clean and refitting. Ask for the price against the model on your sticker and the two figures stop disagreeing.",
       },
       {
         question: "Does the service price include gas?",
-        answer: "No, and it should not. Gas is only added after a leak test shows it is low, and the price depends on the refrigerant and the horsepower — R32 on a 1.0 to 1.5HP wall unit is RM130 to RM150. A service that quietly includes gas is a service that charges everyone for something most units do not need.",
+        answer: "No, and it should not. Gas is only added after a leak test shows it is low, and it is charged per PSI actually used — from RM 3 per PSI for R32 and R410A, from RM 2.50 per PSI for R22. A service that quietly includes gas is a service that charges everyone for something most units do not need.",
       },
       {
-        question: "Is the RM88 diagnostic fee deducted from the repair?",
-        answer: "Yes, when the repair goes ahead on the same visit. If you decide to think about it, the RM88 stands as the fee for finding out what is wrong — the diagnosis is the work you received. We never bill both.",
+        question: "Is the RM 120 diagnostic fee deducted from the repair?",
+        answer: "Yes, when the repair goes ahead on the same visit. If you decide to think about it, the RM 120 stands as the fee for finding out what is wrong — the diagnosis is the work you received. We never bill both.",
       },
     ],
     ms: [
       {
-        question: "Jiran saya bayar RM99 tetapi saya disebut RM220. Servisnya berbeza?",
-        answer: "Tidak — unitnya berbeza. RM99 ialah unit dinding 1.0 hingga 1.5HP; RM220 ialah cucian kimia pada unit dinding yang sama pada 2.0HP, atau cucian pada cassette. Minta harga mengikut model pada pelekat anda dan kedua-dua angka itu berhenti bercanggah.",
+        question: "Jiran saya bayar RM 120 tetapi saya disebut RM 380. Servisnya berbeza?",
+        answer: "Tidak — kerjanya berbeza. RM 120 ialah servis asas pada unit dinding 1.0 hingga 1.5 HP; RM 380 ialah overhaul kimia pada unit yang sama, termasuk penanggalan, cucian kimia dan pemasangan semula. Minta harga mengikut model pada pelekat anda dan kedua-dua angka itu berhenti bercanggah.",
       },
       {
         question: "Adakah harga servis termasuk gas?",
-        answer: "Tidak, dan ia tidak sepatutnya. Gas hanya ditambah selepas ujian kebocoran menunjukkan ia rendah, dan harganya bergantung pada refrigeran serta kuasa kuda — R32 pada unit dinding 1.0 hingga 1.5HP ialah RM130 hingga RM150. Servis yang senyap-senyap memasukkan gas ialah servis yang mencaj semua orang untuk sesuatu yang kebanyakan unit tidak perlukan.",
+        answer: "Tidak, dan ia tidak sepatutnya. Gas hanya ditambah selepas ujian kebocoran menunjukkan ia rendah, dan ia dicaj per PSI yang digunakan — dari RM 3 per PSI untuk R32 dan R410A, dari RM 2.50 per PSI untuk R22. Servis yang senyap-senyap memasukkan gas ialah servis yang mencaj semua orang untuk sesuatu yang kebanyakan unit tidak perlukan.",
       },
       {
-        question: "Adakah fi diagnostik RM88 ditolak daripada kos pembaikan?",
-        answer: "Ya, apabila pembaikan diteruskan pada lawatan yang sama. Jika anda mahu berfikir dahulu, RM88 kekal sebagai fi untuk mengetahui apa yang rosak — diagnosis itulah kerja yang anda terima. Kami tidak mengenakan kedua-duanya.",
+        question: "Adakah fi diagnostik RM 120 ditolak daripada kos pembaikan?",
+        answer: "Ya, apabila pembaikan diteruskan pada lawatan yang sama. Jika anda mahu berfikir dahulu, RM 120 kekal sebagai fi untuk mengetahui apa yang rosak — diagnosis itulah kerja yang anda terima. Kami tidak mengenakan kedua-duanya.",
       },
     ],
     zh: [
       {
-        question: "邻居付 RM99，我却报价 RM220，是服务不一样吗？",
-        answer: "不是 —— 是机器不一样。RM99 是 1.0 到 1.5 匹壁挂机；RM220 是同一台壁挂机 2.0 匹的化学清洗，或天花机的清洗。把价格对着标签上的型号来问，两个数字就不再打架。",
+        question: "邻居付 RM 120，我却报价 RM 380，是服务不一样吗？",
+        answer: "不是 —— 是工程不一样。RM 120 是 1.0 到 1.5 匹壁挂机的基础保养；RM 380 是同一台机的化学大修，包含拆机、化学清洗与装回。把价格对着标签上的型号来问，两个数字就不再打架。",
       },
       {
         question: "保养价格含冷媒吗？",
-        answer: "不含，也不应该含。只有检漏确认不足后才加冷媒，价格看冷媒种类和匹数 —— 1.0 到 1.5 匹壁挂机加 R32 是 RM130 到 RM150。悄悄把冷媒包进保养的价格，等于让所有人为大多数人根本不需要的项目付钱。",
+        answer: "不含，也不应该含。只有检漏确认不足后才加冷媒，并按实际使用的 PSI 计费 —— R32 与 R410A 每 PSI 起价 RM 3，R22 每 PSI 起价 RM 2.50。悄悄把冷媒包进保养的价格，等于让所有人为大多数人根本不需要的项目付钱。",
       },
       {
-        question: "RM88 检测费会从维修费里扣掉吗？",
-        answer: "会，前提是同次上门继续维修。如果您想先考虑，RM88 就是查出毛病这件事的费用 —— 诊断本身也是您已经拿到的服务。两项不会同时收。",
+        question: "RM 120 检测费会从维修费里扣掉吗？",
+        answer: "会，前提是同次上门继续维修。如果您想先考虑，RM 120 就是查出毛病这件事的费用 —— 诊断本身也是您已经拿到的服务。两项不会同时收。",
       },
     ],
   },

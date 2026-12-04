@@ -447,7 +447,7 @@ export const ss15SubangJaya: AreaContent = {
       },
       {
         question: "Six student rooms in one walk-up. Can that be one visit?",
-        answer: "Yes, and it is the cheapest way: RM99 per wall unit, filters, drain and blower in the same pass. Book between tenancies — a wet wash leaves a room unusable for a few hours, which is fine when it is empty and not fine mid-semester.",
+        answer: "Yes, and it is the cheapest way: RM 120 per wall unit, filters, drain and blower in the same pass. Book between tenancies — a wet wash leaves a room unusable for a few hours, which is fine when it is empty and not fine mid-semester.",
       },
     ],
     ms: [
@@ -457,7 +457,7 @@ export const ss15SubangJaya: AreaContent = {
       },
       {
         question: "Enam bilik pelajar dalam satu walk-up. Boleh satu lawatan?",
-        answer: "Boleh, dan itu cara paling murah: RM99 seunit dinding, penapis, saliran dan blower dalam satu pusingan. Tempah antara penyewa — cucian basah membuat bilik tidak boleh digunakan beberapa jam, yang tidak mengapa bila kosong tetapi tidak sesuai pertengahan semester.",
+        answer: "Boleh, dan itu cara paling murah: RM 120 seunit dinding, penapis, saliran dan blower dalam satu pusingan. Tempah antara penyewa — cucian basah membuat bilik tidak boleh digunakan beberapa jam, yang tidak mengapa bila kosong tetapi tidak sesuai pertengahan semester.",
       },
     ],
     zh: [
@@ -467,7 +467,7 @@ export const ss15SubangJaya: AreaContent = {
       },
       {
         question: "一栋走楼梯的楼里有六间学生房，能一次做完吗？",
-        answer: "可以，而且最便宜：壁挂机每台 RM99，滤网、排水、风轮一次过。最好在换房客的空档预约 —— 湿洗会让房间几小时不能用，空房时没问题，学期中就不合适。",
+        answer: "可以，而且最便宜：壁挂机每台 RM 120，滤网、排水、风轮一次过。最好在换房客的空档预约 —— 湿洗会让房间几小时不能用，空房时没问题，学期中就不合适。",
       },
     ],
   },

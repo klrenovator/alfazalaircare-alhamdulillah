@@ -71,7 +71,7 @@ const post: BlogPost = {
         heading: "How to get a straight answer",
         paragraphs: [
           "Ask the technician three things: what exactly failed, what caused it to fail, and what the same repair would cost if the part fails again next year. A technician who can answer the second question is diagnosing. One who cannot is parts-swapping.",
-          "Then compare that answer with the four facts above rather than with the size of the quote. A RM600 repair on a four-year-old unit is a bargain; a RM250 repair on a twelve-year-old R22 machine that has been repaired twice may not be.",
+          "Then compare that answer with the four facts above rather than with the size of the quote. A RM 600 repair on a four-year-old unit is a bargain; a RM 250 repair on a twelve-year-old R22 machine that has been repaired twice may not be.",
         ],
       },
       {
@@ -157,7 +157,7 @@ const post: BlogPost = {
         heading: "Cara mendapatkan jawapan yang jujur",
         paragraphs: [
           "Tanya juruteknik tiga perkara: apa sebenarnya yang rosak, apa yang menyebabkan ia rosak, dan berapa kos pembaikan sama jika komponen itu rosak lagi tahun depan. Juruteknik yang boleh menjawab soalan kedua sedang mendiagnosis. Yang tidak boleh hanya menukar alat.",
-          "Kemudian bandingkan jawapan itu dengan empat fakta di atas, bukan dengan saiz sebut harga. Pembaikan RM600 pada unit berusia empat tahun itu murah; pembaikan RM250 pada mesin R22 berusia dua belas tahun yang sudah dibaiki dua kali mungkin bukan.",
+          "Kemudian bandingkan jawapan itu dengan empat fakta di atas, bukan dengan saiz sebut harga. Pembaikan RM 600 pada unit berusia empat tahun itu murah; pembaikan RM 250 pada mesin R22 berusia dua belas tahun yang sudah dibaiki dua kali mungkin bukan.",
         ],
       },
       {
@@ -243,7 +243,7 @@ const post: BlogPost = {
         heading: "怎样得到一个干脆的答案",
         paragraphs: [
           "问技师三件事：到底什么坏了、为什么会坏、如果明年同一个部件再坏一次，这次修理值不值。能答第二题的，是在诊断；答不出的，是在换零件试运气。",
-          "然后拿这个答案去对照上面四个事实，而不是对照报价的大小。四年的机器花 RM600 修，是划算；十二年 R22 的老机、已经修过两次，花 RM250 修，未必。",
+          "然后拿这个答案去对照上面四个事实，而不是对照报价的大小。四年的机器花 RM 600 修，是划算；十二年 R22 的老机、已经修过两次，花 RM 250 修，未必。",
         ],
       },
       {
@@ -306,7 +306,7 @@ const post: BlogPost = {
       },
       {
         question: "The technician says it cannot be repaired without opening it. Is that acceptable?",
-        answer: "No. A diagnosis before a quotation is the whole job: pressures, insulation test, capacitor reading, coil condition. If nothing was measured, you have been given an opinion, and a second opinion costs RM88 rather than a new unit.",
+        answer: "No. A diagnosis before a quotation is the whole job: pressures, insulation test, capacitor reading, coil condition. If nothing was measured, you have been given an opinion, and a second opinion costs RM 120 rather than a new unit.",
       },
     ],
     ms: [
@@ -320,7 +320,7 @@ const post: BlogPost = {
       },
       {
         question: "Juruteknik kata ia tidak boleh dibaiki tanpa membukanya. Adakah itu wajar?",
-        answer: "Tidak. Diagnosis sebelum sebut harga ialah keseluruhan kerja itu: tekanan, ujian penebat, bacaan kapasitor, keadaan gegelung. Jika tiada apa diukur, anda diberi pendapat, dan pendapat kedua berharga RM88 dan bukan sebuah unit baharu.",
+        answer: "Tidak. Diagnosis sebelum sebut harga ialah keseluruhan kerja itu: tekanan, ujian penebat, bacaan kapasitor, keadaan gegelung. Jika tiada apa diukur, anda diberi pendapat, dan pendapat kedua berharga RM 120 dan bukan sebuah unit baharu.",
       },
     ],
     zh: [
@@ -334,7 +334,7 @@ const post: BlogPost = {
       },
       {
         question: "师傅说「不拆开就判断不了」，这说得通吗？",
-        answer: "说不通。报价之前的诊断就是整份工作：压力、绝缘测试、电容读数、盘管状况。什么都没量，您拿到的是意见；第二个意见要 RM88，而不是一台新机。",
+        answer: "说不通。报价之前的诊断就是整份工作：压力、绝缘测试、电容读数、盘管状况。什么都没量，您拿到的是意见；第二个意见要 RM 120，而不是一台新机。",
       },
     ],
   },

@@ -36,7 +36,7 @@ const copy = {
     faqTitle: "Brand questions",
     faqs: [
       { question: "Do you service every brand you list?", answer: "Yes. The brands on this page are the ones we work on with parts we can source. If your brand is not listed, send the model number and we will tell you honestly whether we can help." },
-      { question: "Does the brand change the price?", answer: "The service prices are the same across brands — chemical wash from RM160, overhaul from RM220, diagnostic RM88. Repair prices differ because the part differs. A compressor or control board quote is always given in writing before work starts." },
+      { question: "Does the brand change the price?", answer: "The service prices are the same across brands — chemical wash from RM 160, overhaul from RM 380, troubleshooting from RM 120. Repair prices differ because the part differs. A compressor or control board quote is always given in writing before work starts." },
       { question: "Can you service VRF or VRV systems?", answer: "No. We work on split units — wall-mounted, cassette, ceiling-suspended and floor-standing. If your building runs a VRF outdoor unit, we will tell you and point you to a contractor who handles it." },
     ],
     note: "We do not service VRF or VRV systems. If you are not sure which brand you have, send a photo of the indoor unit's nameplate and we will identify it.",
@@ -65,7 +65,7 @@ const copy = {
     faqTitle: "Soalan jenama",
     faqs: [
       { question: "Adakah anda menservis setiap jenama yang disenaraikan?", answer: "Ya. Jenama di halaman ini ialah jenama yang kami kerjakan dengan alat ganti yang boleh diperoleh. Jika jenama anda tiada dalam senarai, hantar nombor model dan kami akan beritahu dengan jujur sama ada kami boleh membantu." },
-      { question: "Adakah jenama mengubah harga?", answer: "Harga servis sama untuk semua jenama — cuci chemical dari RM160, overhaul dari RM220, diagnostik RM88. Harga pembaikan berbeza kerana alat gantinya berbeza. Sebut harga kompresor atau papan kawalan sentiasa diberikan secara bertulis sebelum kerja bermula." },
+      { question: "Adakah jenama mengubah harga?", answer: "Harga servis sama untuk semua jenama — cuci kimia dari RM 160, overhaul dari RM 380, penyelesaian masalah dari RM 120. Harga pembaikan berbeza kerana alat gantinya berbeza. Sebut harga kompresor atau papan kawalan sentiasa diberikan secara bertulis sebelum kerja bermula." },
       { question: "Bolehkah anda menservis sistem VRF atau VRV?", answer: "Tidak. Kami mengendalikan unit split — dinding, cassette, gantung siling dan berdiri lantai. Jika bangunan anda menggunakan unit luar VRF, kami akan beritahu anda dan cadangkan kontraktor yang mengendalikannya." },
     ],
     note: "Kami tidak menservis sistem VRF atau VRV. Jika anda tidak pasti jenama anda, hantar gambar plat nama unit dalaman dan kami akan mengenal pastinya.",
@@ -94,7 +94,7 @@ const copy = {
     faqTitle: "品牌常见问题",
     faqs: [
       { question: "名单上的每个品牌你们都做吗？", answer: "都做。这一页列的是我们经常处理、而且拿得到零件的品牌。如果你的牌子不在名单上，把型号发给我们，我们会老实告诉你能不能帮上忙。" },
-      { question: "品牌会影响价格吗？", answer: "保养价格各个品牌一样——化学清洗从 RM160 起、深度翻新从 RM220 起、检测 RM88。维修价格不同是因为零件不同。压缩机或电控板的报价，一律在开工前以书面给出。" },
+      { question: "品牌会影响价格吗？", answer: "保养价格各个品牌一样——化学清洗从 RM 160 起、化学大修从 RM 380 起、故障排查从 RM 120 起。维修价格不同是因为零件不同。压缩机或电控板的报价，一律在开工前以书面给出。" },
       { question: "你们做 VRF 或 VRV 系统吗？", answer: "不做。我们只做分体机——壁挂、嵌入式、吊顶式和落地式。如果整栋楼用的是 VRF 室外机，我们会直说，并介绍做这类系统的承包商。" },
     ],
     note: "我们不服务 VRF / VRV 系统。如果不确定自己是哪个牌子，拍一张室内机铭牌的照片给我们，我们来认。",

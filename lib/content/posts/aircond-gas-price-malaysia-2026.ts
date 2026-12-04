@@ -43,8 +43,8 @@ const post: BlogPost = {
       {
         heading: "What we charge for a top-up",
         paragraphs: [
-          "For a standard wall-mounted 1.0–1.5 HP unit on R32, a top-up is RM130, and it includes a leak test before any gas goes in and a recharge to the correct pressure afterwards. That is the price whether the unit takes a small amount or a full charge, because the work — finding out how much is missing and why — is the same.",
-          "R410A and R22 are priced separately on the day, because the gas itself costs differently and the price of R22 in particular moves. Ask for the figure before the visit, not after.",
+          "Gas is charged per PSI actually used, not as a flat per-unit price: from RM 2.50 per PSI for R22, and from RM 3 per PSI for R32 and R410A. The leak test comes before any gas goes in, and the recharge is measured to the correct pressure afterwards. You pay for what the machine took, and the invoice shows the reading it started from.",
+          "The per-PSI rate is fixed for each refrigerant, so the only variable is the amount your circuit needs — and that is a measurement, not an opinion. Ask for the starting pressure reading before the visit, not after.",
         ],
       },
       {
@@ -76,17 +76,17 @@ const post: BlogPost = {
         ],
       },
       {
-        heading: "What each gas costs, by horsepower",
+        heading: "What each gas costs, by PSI",
         paragraphs: [
-          "Horsepower matters because it decides how many grams the circuit holds. A 1.0HP wall unit is charged with roughly 600 to 800 grams; a 3.0HP cassette can hold three times that. So the same gas, in a bigger machine, is a bigger bill — and a quote that gives one price for gas regardless of the unit has not looked at your unit.",
-          "These are the ranges we work to in KL and Selangor. R22 sits at the bottom because it is the oldest and cheapest per kilogram, and at the top of its own range it is catching up with R32 — which is exactly the phase-out working as intended.",
+          "Horsepower matters because it decides how many grams the circuit holds. A 1.0HP wall unit is charged with roughly 600 to 800 grams; a 3.0HP cassette can hold three times that. Two machines can therefore take the same gas and pay different amounts, because they needed different amounts.",
+          "That is why we bill per PSI used rather than quoting one figure per unit. R22 is the cheapest per PSI because it is the oldest refrigerant and the closest to phase-out; R32 and R410A sit one step above it.",
         ],
         table: {
-          head: ["Gas", "1.0–1.5 HP", "2.0–2.5 HP", "3.0–3.5 HP"],
+          head: ["Gas", "Rate", "Basis"],
           rows: [
-            ["R22 (older units)", "RM80–100", "RM100–130", "RM130–160"],
-            ["R410A (2010s units)", "RM100–120", "RM120–150", "RM150–180"],
-            ["R32 (current units)", "RM130–150", "RM150–180", "RM180–200"],
+            ["R22 (older units)", "From RM 2.50", "per PSI used"],
+            ["R410A (2010s units)", "From RM 3", "per PSI used"],
+            ["R32 (current units)", "From RM 3", "per PSI used"],
           ],
         },
       },
@@ -115,8 +115,8 @@ const post: BlogPost = {
       {
         heading: "Kadar yang kami kenakan untuk tambah gas",
         paragraphs: [
-          "Bagi unit dinding standard 1.0–1.5 HP menggunakan R32, tambah gas ialah RM130, termasuk ujian kebocoran sebelum gas dimasukkan dan pengisian semula ke tekanan betul selepasnya. Harga itu sama sama ada unit mengambil sedikit atau penuh, kerana kerjanya — mengetahui berapa banyak hilang dan mengapa — adalah sama.",
-          "R410A dan R22 dinilai berasingan pada hari itu, kerana harga gasnya berbeza dan harga R22 khususnya bergerak. Minta angka sebelum lawatan, bukan selepas.",
+          "Gas dicaj per PSI yang benar-benar digunakan, bukan harga rata seunit: dari RM 2.50 per PSI untuk R22, dan dari RM 3 per PSI untuk R32 dan R410A. Ujian kebocoran dibuat sebelum gas dimasukkan, dan pengisian diukur ke tekanan betul selepasnya. Anda bayar untuk apa yang mesin ambil, dan invois menunjukkan bacaan permulaannya.",
+          "Kadar per PSI tetap untuk setiap refrigeran, jadi satu-satunya pemboleh ubah ialah jumlah yang litar anda perlukan — dan itu ukuran, bukan pendapat. Minta bacaan tekanan permulaan sebelum lawatan, bukan selepas.",
         ],
       },
       {
@@ -151,14 +151,14 @@ const post: BlogPost = {
         heading: "Harga setiap gas, mengikut kuasa kuda",
         paragraphs: [
           "Kuasa kuda penting kerana ia menentukan berapa gram yang dimuatkan dalam litar. Unit dinding 1.0HP diisi kira-kira 600 hingga 800 gram; cassette 3.0HP boleh memuatkan tiga kali ganda. Jadi gas yang sama, dalam mesin lebih besar, ialah bil yang lebih besar — dan sebut harga yang memberi satu harga untuk gas tanpa melihat unit anda sebenarnya belum melihat unit anda.",
-          "Ini julat yang kami gunakan di KL dan Selangor. R22 paling rendah kerana ia paling lama dan paling murah sekilogram, dan pada hujung atas julatnya ia sedang menyamai R32 — itulah penghapusan berperingkat berjalan seperti yang dirancang.",
+          "Sebab itu kami mengenakan bayaran per PSI yang digunakan dan bukan satu angka seunit. R22 paling murah per PSI kerana ia paling lama dan paling hampir dihapuskan; R32 dan R410A satu langkah di atasnya.",
         ],
         table: {
-          head: ["Gas", "1.0–1.5 HP", "2.0–2.5 HP", "3.0–3.5 HP"],
+          head: ["Gas", "Kadar", "Asas"],
           rows: [
-            ["R22 (unit lama)", "RM80–100", "RM100–130", "RM130–160"],
-            ["R410A (unit era 2010-an)", "RM100–120", "RM120–150", "RM150–180"],
-            ["R32 (unit terkini)", "RM130–150", "RM150–180", "RM180–200"],
+            ["R22 (unit lama)", "Dari RM 2.50", "per PSI digunakan"],
+            ["R410A (unit era 2010-an)", "Dari RM 3", "per PSI digunakan"],
+            ["R32 (unit terkini)", "Dari RM 3", "per PSI digunakan"],
           ],
         },
       },
@@ -187,8 +187,8 @@ const post: BlogPost = {
       {
         heading: "我们加气的收费",
         paragraphs: [
-          "标准 1.0–1.5 匹壁挂机、用 R32：加气 RM130，包含加气前的检漏和加完后的压力校正。机型吃多吃少都是这个价 —— 因为真正的工作是查清楚少了多少、为什么少。",
-          "R410A 与 R22 当天另行报价，因为冷媒本身的成本不同，R22 尤其会波动。请在上门前问清数字，不是做完才问。",
+          "冷媒按实际使用的 PSI 计费，不是按台收固定价：R22 每 PSI 起价 RM 2.50，R32 与 R410A 每 PSI 起价 RM 3。加气前先做检漏，加完再按正确压力校正。机器实际用了多少就付多少，发票上会写明起始读数。",
+          "每种冷媒的每 PSI 费率是固定的，唯一的变量是你的系统需要多少 —— 那是量出来的，不是讲出来的。请在动工前先要起始压力读数。",
         ],
       },
       {
@@ -223,14 +223,14 @@ const post: BlogPost = {
         heading: "各种冷媒的价差，按匹数看",
         paragraphs: [
           "匹数重要，因为它决定系统里装多少克。1.0 匹壁挂机大约 600 到 800 克；3.0 匹天花机可能是三倍。同一种冷媒，装进更大的机器，账单就更大 —— 而一句「加气多少钱」就给你一个价的报价，并没有看过你的机器。",
-          "以下是我们在吉隆坡与雪兰莪执行的区间。R22 最低，因为它最老、每公斤最便宜；而它的上限正在追上 R32 —— 这正是逐步淘汰政策在按计划发挥作用。",
+          "所以我们的计费方式是每 PSI，而不是每台一个固定价。R22 每 PSI 最便宜，因为它最老、最接近淘汰；R32 与 R410A 高一级。",
         ],
         table: {
-          head: ["冷媒", "1.0–1.5 匹", "2.0–2.5 匹", "3.0–3.5 匹"],
+          head: ["冷媒", "费率", "计费基础"],
           rows: [
-            ["R22（旧机）", "RM80–100", "RM100–130", "RM130–160"],
-            ["R410A（2010 年代机）", "RM100–120", "RM120–150", "RM150–180"],
-            ["R32（现售机）", "RM130–150", "RM150–180", "RM180–200"],
+            ["R22（旧机）", "起价 RM 2.50", "每 PSI"],
+            ["R410A（2010 年代机）", "起价 RM 3", "每 PSI"],
+            ["R32（现售机）", "起价 RM 3", "每 PSI"],
           ],
         },
       },

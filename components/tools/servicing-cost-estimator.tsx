@@ -36,7 +36,7 @@ const copy = {
     total: "Total",
     unlistedTitle: "This combination is quoted after a look",
     unlistedBody:
-      "The published rate card does not list this unit type at this capacity for this service. The technician confirms the figure after inspecting the unit — it is not guessed here.",
+      "Please contact our team for a quotation. The published rate card carries no approved figure for this unit type at this capacity, and we confirm the price after inspecting the unit rather than guessing it here.",
     includedTitle: "At this price",
     included: [
       "The standard published scope for the service, per unit",
@@ -69,7 +69,7 @@ const copy = {
     total: "Jumlah",
     unlistedTitle: "Gabungan ini disebut selepas pemeriksaan",
     unlistedBody:
-      "Senarai harga rasmi tidak menyenaraikan jenis unit pada kapasiti ini untuk servis ini. Juruteknik mengesahkan angka selepas memeriksa unit — ia tidak diteka di sini.",
+      "Sila hubungi pasukan kami untuk sebut harga. Kad kadar rasmi tiada angka yang diluluskan untuk jenis unit pada kapasiti ini, dan harga disahkan selepas memeriksa unit — bukan diteka di sini.",
     includedTitle: "Pada harga ini",
     included: [
       "Skop standard yang diterbitkan untuk servis ini, seunit",
@@ -101,7 +101,7 @@ const copy = {
     total: "合计",
     unlistedTitle: "此组合须现场查看后报价",
     unlistedBody:
-      "公开价目表未列出此机型在该容量下的此项服务。技师会在查看机器后确认金额 —— 这里不做猜测。",
+      "请联系我们的团队获取报价。公开价目表对此机型在该容量下没有核准金额，务必在查看机器后确认，这里不做猜测。",
     includedTitle: "此价格包含",
     included: [
       "该项服务的公开标准范围（按台计）",
@@ -157,7 +157,7 @@ export function ServicingCostEstimator({ locale }: { locale: Locale }) {
     `Unit: ${state.units} x ${unitLabel}, ${effectiveBracket} HP`,
     result.listed
       ? `Estimate: RM ${result.perUnit} per unit, RM ${result.total} total`
-      : "This combination is not on the published list — please quote after inspection.",
+      : "Please contact our team for a quotation.",
     "Please confirm the earliest slot.",
   ].join("\n");
 

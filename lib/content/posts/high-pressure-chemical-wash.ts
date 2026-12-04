@@ -291,7 +291,7 @@ const post: BlogPost = {
     en: [
       {
         question: "Does a high-pressure wash cost more than a normal chemical wash?",
-        answer: "No — it is a method used inside a chemical wash, not a separate product, so the price stays at the wash rate for your unit type (RM160 for a 1.0–1.5HP wall unit). If a pressure flush is quoted as an upgrade on top of a wash you have already paid for, ask what the wash itself covers.",
+        answer: "No — it is a method used inside a chemical wash, not a separate product, so the price stays at the wash rate for your unit type (RM 160 for a 1.0–1.5HP wall unit). If a pressure flush is quoted as an upgrade on top of a wash you have already paid for, ask what the wash itself covers.",
       },
       {
         question: "Can pressure fix a unit that is dripping inside the room?",
@@ -305,7 +305,7 @@ const post: BlogPost = {
     ms: [
       {
         question: "Adakah cucian tekanan tinggi lebih mahal daripada cucian kimia biasa?",
-        answer: "Tidak — ia kaedah yang digunakan dalam cucian kimia, bukan produk berasingan, jadi harganya kekal pada kadar cucian bagi jenis unit anda (RM160 untuk unit dinding 1.0–1.5HP). Jika kumbahan tekanan disebut sebagai peningkatan di atas cucian yang sudah anda bayar, tanya apa yang sebenarnya diliputi oleh cucian itu.",
+        answer: "Tidak — ia kaedah yang digunakan dalam cucian kimia, bukan produk berasingan, jadi harganya kekal pada kadar cucian bagi jenis unit anda (RM 160 untuk unit dinding 1.0–1.5HP). Jika kumbahan tekanan disebut sebagai peningkatan di atas cucian yang sudah anda bayar, tanya apa yang sebenarnya diliputi oleh cucian itu.",
       },
       {
         question: "Bolehkah tekanan membaiki unit yang menitis di dalam bilik?",
@@ -319,7 +319,7 @@ const post: BlogPost = {
     zh: [
       {
         question: "高压清洗比普通化学清洗贵吗？",
-        answer: "不贵 —— 它是化学清洗里的一种手法，不是另一个产品，所以价格仍是您机型的清洗价（1.0–1.5 匹壁挂机 RM160）。如果有人在您已经付过清洗费之后，再把「高压冲洗」当成升级项目加价，请问清楚那次清洗本身到底包含什么。",
+        answer: "不贵 —— 它是化学清洗里的一种手法，不是另一个产品，所以价格仍是您机型的清洗价（1.0–1.5 匹壁挂机 RM 160）。如果有人在您已经付过清洗费之后，再把「高压冲洗」当成升级项目加价，请问清楚那次清洗本身到底包含什么。",
       },
       {
         question: "压力能修好室内滴水吗？",

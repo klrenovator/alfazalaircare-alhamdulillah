@@ -17,6 +17,15 @@ import { JsonLd } from "@/components/json-ld";
 import { WhatsAppIcon } from "@/components/icons/whatsapp";
 import { Button } from "@/components/ui/button";
 import { problems, services } from "@/lib/content";
+import {
+  CONTACT_FOR_QUOTATION,
+  categoryLabels,
+  hasApprovedPrice,
+  priceText,
+  rowsInCategory,
+  unitGroups,
+  unitTypeLabels,
+} from "@/lib/pricing";
 import { dictionaries } from "@/lib/i18n/dictionary";
 import type { Locale } from "@/lib/i18n/config";
 import { href } from "@/lib/i18n/routes";
@@ -28,6 +37,65 @@ import {
   getServiceSchema,
   graph,
 } from "@/lib/structured-data";
+
+/**
+ * Which master price-list category each service page shows. Everything is read
+ * from `lib/pricing`, so a service page and the pricing page cannot disagree.
+ */
+const priceCategoryByRoute: Record<string, string> = {
+  installation: "New Installation",
+  servicing: "Normal Servicing",
+  chemicalWash: "Chemical Wash",
+  chemicalOverhaul: "Chemical Overhaul",
+  gasTopUp: "Gas & Troubleshooting",
+  maintenance: "Maintenance Contracts",
+};
+
+const priceUi: Record<Locale, {
+  title: string;
+  body: string;
+  unit: string;
+  capacity: string;
+  item: string;
+  basis: string;
+  price: string;
+  seeAll: string;
+  pendingNote: string;
+}> = {
+  en: {
+    title: "Prices for this service",
+    body: "Read from the same rate card as the pricing page and the booking calculator.",
+    unit: "Unit",
+    capacity: "Capacity",
+    item: "Item",
+    basis: "Basis",
+    price: "Price",
+    seeAll: "See the full price list",
+    pendingNote: "Where the rate card has no approved figure, we ask for a quotation instead of showing one.",
+  },
+  ms: {
+    title: "Harga untuk perkhidmatan ini",
+    body: "Dibaca daripada kad kadar yang sama seperti halaman harga dan kalkulator tempahan.",
+    unit: "Unit",
+    capacity: "Kapasiti",
+    item: "Item",
+    basis: "Asas",
+    price: "Harga",
+    seeAll: "Lihat senarai harga penuh",
+    pendingNote: "Jika kad kadar tiada angka yang diluluskan, kami meminta sebut harga dan bukan memaparkan angka.",
+  },
+  zh: {
+    title: "本项服务的价格",
+    body: "与价格页及预约估算器读取同一份价目表。",
+    unit: "机型",
+    capacity: "匹数",
+    item: "项目",
+    basis: "计费方式",
+    price: "价格",
+    seeAll: "查看完整价目表",
+    pendingNote: "价目表没有核准金额时，我们请您向我们索取报价，而不是硬给一个数字。",
+  },
+};
 
 const ui = {
   en: {
@@ -106,6 +174,11 @@ export function ServiceDetailPage({
   service: ServiceContent;
 }) {
   const t = dictionaries[locale];
+  const p = priceUi[locale];
+  const priceCategory = priceCategoryByRoute[service.route];
+  const unitPriceGroups = priceCategory ? unitGroups(priceCategory) : [];
+  const itemPriceRows =
+    priceCategory && unitPriceGroups.length === 0 ? rowsInCategory(priceCategory) : [];
   const u = ui[locale];
   const path = href(locale, service.route);
 
@@ -240,6 +313,74 @@ export function ServiceDetailPage({
                 ))}
               </ol>
             </div>
+
+            {/* Prices for this service — straight from the master list */}
+            {priceCategory && (unitPriceGroups.length > 0 || itemPriceRows.length > 0) ? (
+              <div className="mt-9">
+                <h2 className="font-display text-xl font-bold text-ink-950">{p.title}</h2>
+                <p className="mt-1.5 text-[13px] leading-relaxed text-ink-600">{p.body}</p>
+                <div className="mt-4 overflow-hidden rounded-2xl border border-border bg-white shadow-soft">
+                  <table className="w-full border-collapse text-left">
+                    <caption className="sr-only">{categoryLabels[priceCategory][locale]}</caption>
+                    <thead>
+                      <tr className="bg-ink-950 text-white">
+                        <th scope="col" className="px-4 py-2.5 text-[12px] font-semibold">
+                          {unitPriceGroups.length > 0 ? p.unit : p.item}
+                        </th>
+                        <th scope="col" className="px-4 py-2.5 text-[12px] font-semibold">
+                          {unitPriceGroups.length > 0 ? p.capacity : p.basis}
+                        </th>
+                        <th scope="col" className="px-4 py-2.5 text-right text-[12px] font-semibold">
+                          {p.price}
+                        </th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      {unitPriceGroups.map((group) => (
+                        <tr key={group.unitType} className="border-t border-border">
+                          <th scope="row" className="px-4 py-2 text-[12.5px] font-medium text-ink-700">
+                            {unitTypeLabels[group.unitType][locale]}
+                          </th>
+                          <td className="px-4 py-2 text-[12px] text-ink-600">
+                            {group.rows.map((row) => row.hp).join(" · ")} HP
+                          </td>
+                          <td className="px-4 py-2 text-right font-display text-[12.5px] font-bold text-ink-950">
+                            {group.rows.map((row) => priceText(row, locale)).join(" · ")}
+                          </td>
+                        </tr>
+                      ))}
+                      {itemPriceRows.map((row) => (
+                        <tr key={row.service} className="border-t border-border">
+                          <th scope="row" className="px-4 py-2 text-[12.5px] font-medium text-ink-700">
+                            {row.service}
+                          </th>
+                          <td className="px-4 py-2 text-[12px] text-ink-500">{row.unit}</td>
+                          <td
+                            className={`px-4 py-2 text-right text-[12.5px] ${
+                              hasApprovedPrice(row)
+                                ? "font-display font-bold text-ink-950"
+                                : "italic text-ink-500"
+                            }`}
+                          >
+                            {hasApprovedPrice(row) ? priceText(row, locale) : CONTACT_FOR_QUOTATION[locale]}
+                          </td>
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
+                <div className="mt-2.5 flex flex-wrap items-center gap-x-3 gap-y-1">
+                  <Link
+                    href={href(locale, "pricing")}
+                    className="inline-flex items-center gap-1 text-[12.5px] font-semibold text-brand-700 hover:underline"
+                  >
+                    {p.seeAll}
+                    <ArrowRight aria-hidden className="size-3" />
+                  </Link>
+                  <span className="text-[11.5px] text-ink-500">{p.pendingNote}</span>
+                </div>
+              </div>
+            ) : null}
 
             {/* Related problems */}
             {relatedProblems.length > 0 ? (

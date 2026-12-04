@@ -411,9 +411,9 @@ const legacyPosts: BlogPost[] = [
         {
           heading: "What each one costs, and what should be included",
           paragraphs: [
-            "In the Klang Valley, a chemical wash is typically RM160 and a chemical overhaul RM220 per unit, with a basic service at RM99. Travel inside the covered area should be included; anything above the first floor without a lift, or a cassette in a high ceiling, legitimately costs more.",
+            "On our own rate card a chemical wash is RM 160 for a wall-mounted 1.0–1.5 HP unit, a chemical overhaul is RM 380 and a normal service is RM 120. Travel inside the covered area is included; anything above the first floor without a lift, or a cassette in a high ceiling, legitimately costs more.",
             "For the wash, the price should include the coil, the blower, the drain pan and the drain line. If the quote is for the coil face only, it is a basic service with a fancier name.",
-            "For the overhaul, the price must include the gas: recovery, vacuum and recharge. A quote of RM220 that then adds RM130 for gas is not an overhaul price — it is a wash price plus a top-up. Ask before you book.",
+            "For the overhaul, ask what the price covers: dismantling, the chemical clean, the refit and the test. A quote that names one figure and then adds a gas charge on the day is not an overhaul price — ask for the written scope before you book.",
           ],
         },
         {
@@ -495,9 +495,9 @@ const legacyPosts: BlogPost[] = [
         {
           heading: "Kos setiap satu, dan apa yang patut termasuk",
           paragraphs: [
-            "Di Lembah Klang, cuci kimia lazimnya RM160 dan overhaul kimia RM220 seunit, dengan servis asas RM99. Perjalanan dalam kawasan liputan patut termasuk; apa-apa melebihi tingkat pertama tanpa lif, atau kaset pada siling tinggi, wajar dikenakan tambahan.",
+            "Pada kad kadar kami, cuci kimia ialah RM 160 untuk unit dinding 1.0–1.5 HP, overhaul kimia RM 380 dan servis biasa RM 120. Perjalanan dalam kawasan liputan termasuk; apa-apa melebihi tingkat pertama tanpa lif, atau kaset pada siling tinggi, wajar dikenakan tambahan.",
             "Untuk cucian, harga patut termasuk gegelung, blower, dulang saliran dan talian saliran. Jika sebut harga hanya untuk muka gegelung, itu servis asas dengan nama yang lebih mewah.",
-            "Untuk overhaul, harga mesti termasuk gas: pemulihan, vakum dan isi semula. Sebut harga RM220 yang kemudian menambah RM130 untuk gas bukan harga overhaul — itu harga cucian ditambah tambah gas. Tanya sebelum menempah.",
+            "Untuk overhaul, tanya apa yang diliputi harga: penanggalan, cucian kimia, pemasangan semula dan ujian. Sebut harga yang menyebut satu angka kemudian menambah caj gas pada hari itu bukan harga overhaul — minta skop bertulis sebelum menempah.",
           ],
         },
         {
@@ -579,9 +579,9 @@ const legacyPosts: BlogPost[] = [
         {
           heading: "各自多少钱，价格里该包含什么",
           paragraphs: [
-            "在巴生谷，化学清洗一般每台 RM160，化学大修 RM220，基本保养 RM99。覆盖范围内的车马费应该包含；一楼以上没电梯，或者高吊顶里的卡式机，加价是合理的。",
+            "在我们的价目表上，壁挂 1.0–1.5 匹的化学清洗是 RM 160、化学大修 RM 380、常规保养 RM 120。覆盖范围内的车马费已包含；一楼以上没电梯，或者高吊顶里的卡式机，加价是合理的。",
             "清洗的价，应该包含盘管、风轮、接水盘和排水管。如果报价只写「盘管正面」，那就是基本保养换了个好听的名字。",
-            "大修的价，必须含冷媒：回收、抽真空、充填。报了 RM220 再另外收 RM130 加气的，那不叫大修价 —— 那是清洗价加一次补气。预约前先问清楚。",
+            "大修的价，要写清楚包含什么：拆机、化学清洗、装回与测试。报一个数、当天再加冷媒的，那不叫大修价 —— 预约前先问清楚。",
           ],
         },
         {
@@ -988,9 +988,9 @@ const legacyPosts: BlogPost[] = [
       zh: "化学清洗还是常规保养？两者到底各洗了什么",
     },
     excerpt: {
-      en: "The RM99 job and the RM160 job are not the same job at two prices. Here is exactly where each one stops, so you can tell which one you are being quoted for.",
-      ms: "Kerja RM99 dan kerja RM160 bukan kerja yang sama pada dua harga. Ini dengan tepat di mana setiap satu berhenti, supaya anda tahu yang mana satu disebut harga kepada anda.",
-      zh: "RM99 的活和 RM160 的活，不是同一件事的两个价钱。以下是两者各自停在哪儿，让您看得出对方报的是哪一项。",
+      en: "The RM 120 service and the RM 160 chemical wash are not the same job at two prices. Here is exactly where each one stops, so you can tell which one you are being quoted for.",
+      ms: "Servis RM 120 dan cuci kimia RM 160 bukan kerja yang sama pada dua harga. Ini dengan tepat di mana setiap satu berhenti, supaya anda tahu yang mana satu disebut harga kepada anda.",
+      zh: "RM 120 的保养和 RM 160 的化学清洗，不是同一件事的两个价钱。以下是两者各自停在哪儿，让您看得出对方报的是哪一项。",
     },
     date: "2026-12-01",
     readingMinutes: 7,
@@ -1540,7 +1540,7 @@ const legacyPosts: BlogPost[] = [
           paragraphs: [
             "The control board in your indoor unit runs a self-test continuously. When a sensor reads outside its expected range, or a component does not respond when commanded, or an outdoor unit fails to talk to an indoor unit, the board stores a code and blinks a lamp. The blink is not the fault. It is the machine telling you it has already diagnosed something and wants you to read it.",
             "This matters because the code narrows the search enormously. A technician who arrives without the code tests everything; a technician who arrives with it tests one subsystem. That is the difference between a half-hour visit and a two-hour visit, and it usually shows up in the bill.",
-            "It also protects you from a specific kind of bad advice: 'the board is spoiled, RM800'. A board is one of the last things that fails. Most codes point at a sensor or a motor that costs a fraction of that.",
+            "It also protects you from a specific kind of bad advice: 'the board is spoiled, RM 800'. A board is one of the last things that fails. Most codes point at a sensor or a motor that costs a fraction of that.",
           ],
         },
         {
@@ -1566,7 +1566,7 @@ const legacyPosts: BlogPost[] = [
           paragraphs: [
             "Four things, and no more. Switch the unit off at the isolator and back on after a minute — a genuine transient fault clears, and a real fault comes straight back. Check the remote is not locked or in a mode that looks like a fault. Confirm the outdoor unit has power at its own isolator, because a tripped outdoor supply trips nothing indoors and reads exactly like a board failure.",
             "Look at the drain. A unit that has overflowed onto the wall may blink as a secondary symptom if water has reached a connector or the float switch, and that is a cheap fix if you catch it early.",
-            "What not to do: do not open the indoor unit's electrical cover, do not reset the breaker repeatedly hoping it holds, and do not let anyone talk you into a board replacement before the code has been read and the sensor values measured. Those three are how people spend RM800 on a RM120 fault.",
+            "What not to do: do not open the indoor unit's electrical cover, do not reset the breaker repeatedly hoping it holds, and do not let anyone talk you into a board replacement before the code has been read and the sensor values measured. Those three are how people spend RM 800 on a RM 120 fault.",
           ],
         },
         {
@@ -1597,7 +1597,7 @@ const legacyPosts: BlogPost[] = [
           paragraphs: [
             "Papan kawalan dalam unit dalaman anda menjalankan ujian kendiri secara berterusan. Apabila penderia membaca di luar julat yang dijangkakan, atau komponen tidak bertindak balas apabila diarahkan, atau unit luaran gagal berhubung dengan unit dalaman, papan itu menyimpan kod dan mengelipkan lampu. Kelipan itu bukan kerosakan. Ia mesin memberitahu anda bahawa ia sudah mendiagnosis sesuatu dan mahu anda membacanya.",
             "Ini penting kerana kod itu menyempitkan carian dengan sangat banyak. Juruteknik yang tiba tanpa kod akan menguji semuanya; juruteknik yang tiba dengan kod menguji satu subsistem. Itulah perbezaan antara lawatan setengah jam dan lawatan dua jam, dan biasanya ia kelihatan pada bil.",
-            "Ia juga melindungi anda daripada sejenis nasihat buruk: 'papan rosak, RM800'. Papan ialah antara komponen terakhir yang gagal. Kebanyakan kod menunjuk kepada penderia atau motor yang berharga sebahagian kecil daripada itu.",
+            "Ia juga melindungi anda daripada sejenis nasihat buruk: 'papan rosak, RM 800'. Papan ialah antara komponen terakhir yang gagal. Kebanyakan kod menunjuk kepada penderia atau motor yang berharga sebahagian kecil daripada itu.",
           ],
         },
         {
@@ -1623,7 +1623,7 @@ const legacyPosts: BlogPost[] = [
           paragraphs: [
             "Empat perkara, tidak lebih. Matikan unit pada pengasing dan hidupkan semula selepas seminit — kerosakan sementara yang tulen akan hilang, dan kerosakan sebenar akan kembali serta-merta. Periksa alat kawalan tidak terkunci atau dalam mod yang kelihatan seperti kerosakan. Sahkan unit luaran mempunyai bekalan kuasa pada pengasingnya sendiri, kerana bekalan luaran yang trip tidak men-trip apa-apa di dalam dan kelihatan tepat seperti kegagalan papan.",
             "Lihat saliran. Unit yang telah melimpah ke dinding mungkin berkelip sebagai gejala sekunder jika air telah sampai ke penyambung atau suis pelampung, dan itu pembaikan murah jika anda perasan awal.",
-            "Apa yang tidak patut dilakukan: jangan buka penutup elektrik unit dalaman, jangan reset pemutus litar berulang kali berharap ia bertahan, dan jangan biarkan sesiapa meyakinkan anda menggantikan papan sebelum kod dibaca dan nilai penderia diukur. Ketiga-tiganya ialah cara orang membelanjakan RM800 untuk kerosakan RM120.",
+            "Apa yang tidak patut dilakukan: jangan buka penutup elektrik unit dalaman, jangan reset pemutus litar berulang kali berharap ia bertahan, dan jangan biarkan sesiapa meyakinkan anda menggantikan papan sebelum kod dibaca dan nilai penderia diukur. Ketiga-tiganya ialah cara orang membelanjakan RM 800 untuk kerosakan RM 120.",
           ],
         },
         {
@@ -1654,7 +1654,7 @@ const legacyPosts: BlogPost[] = [
           paragraphs: [
             "室内机的控制板一直在做自检。当某个传感器读数超出预期范围、某个部件接到指令却不响应、或者室外机与室内机失去通讯时，控制板会存下一个码并让灯闪。闪烁本身不是故障 —— 是机器在告诉您：它已经诊断出什么了，请您读出来。",
             "这很重要，因为这个码能把排查范围收得很窄。没带码来的技师要把所有东西都测一遍；带着码来的技师只测一个子系统。那是半小时上门和两小时上门的差别，通常也会体现在账单上。",
-            "它还保护您不被一种特定的坏建议坑到：「板子坏了，RM800」。控制板是最不容易坏的部件之一。大多数码指向的，是一个传感器或一个电机 —— 价钱只有那的零头。",
+            "它还保护您不被一种特定的坏建议坑到：「板子坏了，RM 800」。控制板是最不容易坏的部件之一。大多数码指向的，是一个传感器或一个电机 —— 价钱只有那的零头。",
           ],
         },
         {
@@ -1680,7 +1680,7 @@ const legacyPosts: BlogPost[] = [
           paragraphs: [
             "就四件，不要再多了。在隔离开关处断电，一分钟后重新上电 —— 真正的瞬时故障会消失，真正的故障会立刻回来。检查遥控器有没有被锁住或处在看起来像故障的模式。确认室外机在它自己的隔离开关处有电，因为室外供电跳了而室内什么都没跳，看起来和板子坏了完全一样。",
             "看看排水。已经溢到墙上的机器，如果水碰到了接头或浮子开关，也可能作为次生症状闪灯 —— 早发现的话这是个便宜的修法。",
-            "不该做的：不要打开室内机的电气盖板、不要反复复位断路器指望它能撑住、也不要让任何人在码还没读出来、传感器还没测之前说服您换板子。这三件事，就是人们花 RM800 修一个 RM120 故障的方法。",
+            "不该做的：不要打开室内机的电气盖板、不要反复复位断路器指望它能撑住、也不要让任何人在码还没读出来、传感器还没测之前说服您换板子。这三件事，就是人们花 RM 800 修一个 RM 120 故障的方法。",
           ],
         },
         {
@@ -2073,7 +2073,7 @@ const legacyPosts: BlogPost[] = [
         {
           heading: "Why the checklist matters more than the price",
           paragraphs: [
-            "Two companies quote RM99 for a wall unit. One spends an hour and does twelve things. The other spends twenty minutes, washes the filter and wipes the casing. Both call it 'general servicing' and both are technically telling the truth, because the term has no agreed meaning.",
+            "Two companies quote RM 99 for a wall unit. One spends an hour and does twelve things. The other spends twenty minutes, washes the filter and wipes the casing. Both call it 'general servicing' and both are technically telling the truth, because the term has no agreed meaning.",
             "The checklist below is what we mean by a service. It is not a marketing claim — it is the actual sequence, and you can hold us to it. Use it to interrogate any other quote: ask which of these twelve are included, and watch which ones get skipped in the answer.",
           ],
         },
@@ -2145,7 +2145,7 @@ const legacyPosts: BlogPost[] = [
         {
           heading: "Mengapa senarai semak lebih penting daripada harga",
           paragraphs: [
-            "Dua syarikat menyebut RM99 untuk satu unit dinding. Satu menghabiskan sejam dan melakukan dua belas perkara. Satu lagi menghabiskan dua puluh minit, membasuh penapis dan mengelap selongsong. Kedua-duanya memanggilnya 'servis am' dan kedua-duanya secara teknikal bercakap benar, kerana istilah itu tiada maksud yang dipersetujui.",
+            "Dua syarikat menyebut RM 99 untuk satu unit dinding. Satu menghabiskan sejam dan melakukan dua belas perkara. Satu lagi menghabiskan dua puluh minit, membasuh penapis dan mengelap selongsong. Kedua-duanya memanggilnya 'servis am' dan kedua-duanya secara teknikal bercakap benar, kerana istilah itu tiada maksud yang dipersetujui.",
             "Senarai semak di bawah ialah apa yang kami maksudkan dengan servis. Ia bukan dakwaan pemasaran — ia urutan sebenar, dan anda boleh pegang kami padanya. Gunakannya untuk menyoal mana-mana sebut harga lain: tanya dua belas yang mana termasuk, dan perhatikan yang mana dilangkau dalam jawapannya.",
           ],
         },
@@ -2217,7 +2217,7 @@ const legacyPosts: BlogPost[] = [
         {
           heading: "为什么清单比价钱更重要",
           paragraphs: [
-            "两家公司对一台壁挂机都报 RM99。一家花一小时做十二件事；另一家花二十分钟，洗个滤网、擦个外壳。两家都叫它「常规保养」，而两家在技术上都没有说谎 —— 因为这个说法根本没有公认的含义。",
+            "两家公司对一台壁挂机都报 RM 99。一家花一小时做十二件事；另一家花二十分钟，洗个滤网、擦个外壳。两家都叫它「常规保养」，而两家在技术上都没有说谎 —— 因为这个说法根本没有公认的含义。",
             "下面这份清单就是我们说的「保养」。它不是营销话术，是实际的操作顺序，您可以拿它来追究我们。也请您用它去盘问别的报价：问这十二项里包含哪几项，然后看回答里哪些被跳过了。",
           ],
         },

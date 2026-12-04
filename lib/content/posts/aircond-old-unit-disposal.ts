@@ -31,8 +31,8 @@ const post: BlogPost = {
       {
         heading: "What an old unit is actually worth",
         paragraphs: [
-          "A complete split unit — indoor, outdoor, and the copper between them — carries roughly 2 to 4 kg of copper and a few kilos of aluminium in the coils. At scrap rates that is commonly RM60 to RM150 per set, more if the pipe run is long.",
-          "A window unit is heavier in steel and lighter in copper, and usually fetches RM20 to RM50. Cassettes and floor-standing units vary with size.",
+          "A complete split unit — indoor, outdoor, and the copper between them — carries roughly 2 to 4 kg of copper and a few kilos of aluminium in the coils. At scrap rates that is commonly RM 60 to RM 150 per set, more if the pipe run is long.",
+          "A window unit is heavier in steel and lighter in copper, and usually fetches RM 20 to RM 50. Cassettes and floor-standing units vary with size.",
           "That is the honest range. An installer offering \"free removal\" is not doing you a favour; they are keeping the scrap. That is a fine arrangement if the dismantling is done properly — just know which side the value is on.",
         ],
       },
@@ -63,7 +63,7 @@ const post: BlogPost = {
       {
         heading: "When the old unit is still working",
         paragraphs: [
-          "A working unit has a second life: sell it, donate it, or move it to another room. A used 1 HP split in decent condition sells privately for RM250 to RM600 depending on age and brand, and a dismantle-and-relocate job costs RM150 to RM300 including gas.",
+          "A working unit has a second life: sell it, donate it, or move it to another room. A used 1 HP split in decent condition sells privately for RM 250 to RM 600 depending on age and brand, and a dismantle-and-relocate job costs RM 150 to RM 300 including gas.",
           "If you are moving house, relocating the unit is often cheaper than buying new — but only if the unit is under about seven years old and the new home's pipe route is not dramatically longer.",
           "Never store a removed unit on its side for months without capping the pipes. Moisture gets in, the oil absorbs it, and the compressor you were saving becomes scrap anyway.",
         ],
@@ -98,8 +98,8 @@ const post: BlogPost = {
       {
         heading: "Nilai sebenar unit lama",
         paragraphs: [
-          "Satu set split lengkap — dalaman, luaran, dan tembaga di antaranya — membawa kira-kira 2 hingga 4 kg tembaga dan beberapa kilogram aluminium dalam gegelung. Pada kadar besi buruk, itu lazimnya RM60 hingga RM150 sesetengah, lebih jika larian paip panjang.",
-          "Unit tingkap lebih berat dalam keluli dan lebih ringan dalam tembaga, dan biasanya mendapat RM20 hingga RM50. Kaset dan unit berdiri lantai berbeza mengikut saiz.",
+          "Satu set split lengkap — dalaman, luaran, dan tembaga di antaranya — membawa kira-kira 2 hingga 4 kg tembaga dan beberapa kilogram aluminium dalam gegelung. Pada kadar besi buruk, itu lazimnya RM 60 hingga RM 150 sesetengah, lebih jika larian paip panjang.",
+          "Unit tingkap lebih berat dalam keluli dan lebih ringan dalam tembaga, dan biasanya mendapat RM 20 hingga RM 50. Kaset dan unit berdiri lantai berbeza mengikut saiz.",
           "Itulah julat yang jujur. Pemasang yang menawarkan \"buang percuma\" bukan sedang berbuat baik; mereka menyimpan besi buruk itu. Itu susunan yang wajar jika kerja menanggalkannya betul — cuma ketahui di sebelah mana nilainya.",
         ],
       },
@@ -130,7 +130,7 @@ const post: BlogPost = {
       {
         heading: "Apabila unit lama masih berfungsi",
         paragraphs: [
-          "Unit yang berfungsi ada hayat kedua: jual, derma, atau pindahkan ke bilik lain. Split 1 HP terpakai dalam keadaan baik dijual secara persendirian pada RM250 hingga RM600 bergantung usia dan jenama, dan kerja tanggal-pindah berharga RM150 hingga RM300 termasuk gas.",
+          "Unit yang berfungsi ada hayat kedua: jual, derma, atau pindahkan ke bilik lain. Split 1 HP terpakai dalam keadaan baik dijual secara persendirian pada RM 250 hingga RM 600 bergantung usia dan jenama, dan kerja tanggal-pindah berharga RM 150 hingga RM 300 termasuk gas.",
           "Jika anda berpindah rumah, memindahkan unit selalunya lebih murah daripada membeli baharu — tetapi hanya jika unit itu di bawah kira-kira tujuh tahun dan laluan paip rumah baharu tidak jauh lebih panjang.",
           "Jangan simpan unit yang ditanggalkan mengiring selama berbulan-bulan tanpa menutup paip. Kelembapan masuk, minyak menyerapnya, dan pemampat yang anda cuba selamatkan tetap menjadi besi buruk.",
         ],
@@ -165,8 +165,8 @@ const post: BlogPost = {
       {
         heading: "一台旧机到底值多少",
         paragraphs: [
-          "一整台挂机 —— 室内机、室外机、中间那段铜管 —— 大概有 2 到 4 公斤铜，盘管里还有几公斤铝。按废料价，一套通常 RM60 到 RM150，管路长一点的更多。",
-          "窗机钢多铜少，一般 RM20 到 RM50。卡式机和座地机看尺寸。",
+          "一整台挂机 —— 室内机、室外机、中间那段铜管 —— 大概有 2 到 4 公斤铜，盘管里还有几公斤铝。按废料价，一套通常 RM 60 到 RM 150，管路长一点的更多。",
+          "窗机钢多铜少，一般 RM 20 到 RM 50。卡式机和座地机看尺寸。",
           "这就是诚实的区间。说「免费帮你搬走」的安装师傅不是在帮你忙 —— 他收的是那堆废料。只要拆得规范，这样安排没问题，你只要知道值钱的东西在哪一头。",
         ],
       },
@@ -197,7 +197,7 @@ const post: BlogPost = {
       {
         heading: "旧机还能用的时候",
         paragraphs: [
-          "还能用的机器有第二次生命：卖掉、送人、或者搬到另一个房间。状况不错的二手 1 匹挂机，私人转手 RM250 到 RM600，看年份和品牌；拆装搬迁含加气 RM150 到 RM300。",
+          "还能用的机器有第二次生命：卖掉、送人、或者搬到另一个房间。状况不错的二手 1 匹挂机，私人转手 RM 250 到 RM 600，看年份和品牌；拆装搬迁含加气 RM 150 到 RM 300。",
           "搬家的话，搬机往往比买新机便宜 —— 但前提是机器在七年以内，而且新家的管路不能长太多。",
           "拆下来的机器千万不要侧放几个月又不封管。水气进去、冷冻油吸水，你想保住的那台压缩机，最后还是废料。",
         ],

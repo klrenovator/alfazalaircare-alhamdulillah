@@ -135,7 +135,7 @@ export const ampangJaya: AreaContent = {
     en: [
       {
         question: "Third-floor walk-up, no lift. Is there a stair charge?",
-        answer: "No stair surcharge — the extra time is already inside the quoted figure. One 1.0HP wall unit is RM99 whether it is on the ground floor or the third, though a cassette is a two-person carry and that is priced into the job.",
+        answer: "No stair surcharge — the extra time is already inside the quoted figure. One 1.0HP wall unit is RM 120 whether it is on the ground floor or the third, though a cassette is a two-person carry and that is priced into the job.",
       },
       {
         question: "Rain pours down the slope and soaks our outdoor unit. Is the unit at fault?",
@@ -145,7 +145,7 @@ export const ampangJaya: AreaContent = {
     ms: [
       {
         question: "Rumah walk-up tingkat tiga, tiada lif. Ada caj tangga?",
-        answer: "Tiada caj tangga — masa tambahan sudah termasuk dalam angka yang disebut. Satu unit dinding 1.0HP ialah RM99 sama ada di tingkat bawah atau tingkat tiga, walaupun cassette memerlukan dua orang dan itu sudah dikira dalam kerja.",
+        answer: "Tiada caj tangga — masa tambahan sudah termasuk dalam angka yang disebut. Satu unit dinding 1.0HP ialah RM 120 sama ada di tingkat bawah atau tingkat tiga, walaupun cassette memerlukan dua orang dan itu sudah dikira dalam kerja.",
       },
       {
         question: "Air hujan mencurah menuruni cerun dan membasahi unit luar kami. Unit yang salah?",
@@ -155,7 +155,7 @@ export const ampangJaya: AreaContent = {
     zh: [
       {
         question: "三楼没电梯的走楼梯单位，要加楼梯费吗？",
-        answer: "不收楼梯费 —— 多出的时间已经算在报价里。1.0 匹壁挂机在底层还是三楼都是 RM99；天花机需要两人搬运，这部分已计入工程。",
+        answer: "不收楼梯费 —— 多出的时间已经算在报价里。1.0 匹壁挂机在底层还是三楼都是 RM 120；天花机需要两人搬运，这部分已计入工程。",
       },
       {
         question: "雨水顺着山坡灌下来，把室外机泡了，是机器的问题吗？",
@@ -296,7 +296,7 @@ export const bangi: AreaContent = {
       },
       {
         question: "Ten rooms near the university — can that be done in one day?",
-        answer: "Yes, ten wall units is a full day at RM99 each with filters, drain and blower. Book between semesters: a wet wash leaves a room out of use for a few hours, and that is the one week when nobody minds.",
+        answer: "Yes, ten wall units is a full day at RM 120 each with filters, drain and blower. Book between semesters: a wet wash leaves a room out of use for a few hours, and that is the one week when nobody minds.",
       },
     ],
     ms: [
@@ -306,7 +306,7 @@ export const bangi: AreaContent = {
       },
       {
         question: "Sepuluh bilik berhampiran universiti — boleh selesai sehari?",
-        answer: "Boleh, sepuluh unit dinding ialah sehari penuh pada RM99 seunit termasuk penapis, saliran dan blower. Tempah antara semester: cucian basah membuat bilik tidak boleh digunakan beberapa jam, dan itulah minggu yang tiada siapa kisah.",
+        answer: "Boleh, sepuluh unit dinding ialah sehari penuh pada RM 120 seunit termasuk penapis, saliran dan blower. Tempah antara semester: cucian basah membuat bilik tidak boleh digunakan beberapa jam, dan itulah minggu yang tiada siapa kisah.",
       },
     ],
     zh: [
@@ -316,7 +316,7 @@ export const bangi: AreaContent = {
       },
       {
         question: "大学附近十间房，一天做得完吗？",
-        answer: "可以，十台壁挂机是整整一天，每台 RM99，含滤网、排水和风轮。最好约在学期之间：湿洗会让房间几小时不能用，那一周没人介意。",
+        answer: "可以，十台壁挂机是整整一天，每台 RM 120，含滤网、排水和风轮。最好约在学期之间：湿洗会让房间几小时不能用，那一周没人介意。",
       },
     ],
   },

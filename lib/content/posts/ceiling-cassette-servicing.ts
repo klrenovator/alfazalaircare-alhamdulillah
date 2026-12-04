@@ -55,8 +55,8 @@ const post: BlogPost = {
       {
         heading: "What it should cost",
         paragraphs: [
-          "Expect RM180 to RM250 per cassette for a chemical service, against roughly RM160 for a wall unit. Height, ceiling type, and whether the unit is above furniture or a staircase all affect the price legitimately.",
-          "A basic service — filters, casing, visible coil — is typically RM120 to RM150 each, and for offices running six or more cassettes it is worth asking for a per-unit rate and a written schedule.",
+          "Expect RM 190 to RM 270 per cassette for a chemical wash, against RM 160 for a 1.0–1.5 HP wall unit. Height, ceiling type, and whether the unit is above furniture or a staircase all affect the price legitimately.",
+          "A basic service — filters, casing, visible coil — is typically RM 120 to RM 150 each, and for offices running six or more cassettes it is worth asking for a per-unit rate and a written schedule.",
           "Be careful with the very cheap per-unit rates advertised for offices. They usually assume filters only, and the pan and pump are exactly what an office needs cleaned.",
         ],
       },
@@ -135,8 +135,8 @@ const post: BlogPost = {
       {
         heading: "Berapa kosnya",
         paragraphs: [
-          "Jangkakan RM180 hingga RM250 sekaset untuk servis kimia, berbanding kira-kira RM160 untuk unit dinding. Ketinggian, jenis siling, dan sama ada unit berada di atas perabot atau tangga semuanya mempengaruhi harga secara wajar.",
-          "Servis asas — penapis, selongsong, gegelung kelihatan — lazimnya RM120 hingga RM150 seunit, dan untuk pejabat yang menjalankan enam kaset atau lebih, wajar meminta kadar seunit dan jadual bertulis.",
+          "Jangkakan RM 190 hingga RM 270 sekaset untuk cucian kimia, berbanding RM 160 untuk unit dinding 1.0–1.5 HP. Ketinggian, jenis siling, dan sama ada unit berada di atas perabot atau tangga semuanya mempengaruhi harga secara wajar.",
+          "Servis asas — penapis, selongsong, gegelung kelihatan — lazimnya RM 120 hingga RM 150 seunit, dan untuk pejabat yang menjalankan enam kaset atau lebih, wajar meminta kadar seunit dan jadual bertulis.",
           "Berhati-hati dengan kadar seunit yang sangat murah untuk pejabat. Ia biasanya menganggap penapis sahaja, sedangkan dulang dan pam itulah yang sebenarnya perlu dicuci di pejabat.",
         ],
       },
@@ -215,8 +215,8 @@ const post: BlogPost = {
       {
         heading: "该收多少钱",
         paragraphs: [
-          "卡式机化学清洗每台 RM180 到 RM250，挂机大约 RM160。高度、吊顶类型、机器下方是家具还是楼梯，都会合理影响价格。",
-          "基本保养 —— 滤网、外壳、可见盘管 —— 一般每台 RM120 到 RM150；办公室六台以上，值得谈一个单台价加一份书面排程。",
+          "卡式机化学清洗每台 RM 190 到 RM 270，1.0–1.5 匹挂机 RM 160。高度、吊顶类型、机器下方是家具还是楼梯，都会合理影响价格。",
+          "基本保养 —— 滤网、外壳、可见盘管 —— 一般每台 RM 120 到 RM 150；办公室六台以上，值得谈一个单台价加一份书面排程。",
           "办公室里那种特别便宜的单台报价要小心。它通常默认只洗滤网，而办公室真正需要洗的，恰恰是接水盘和水泵。",
         ],
       },

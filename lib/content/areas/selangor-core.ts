@@ -476,7 +476,7 @@ export const subangJaya: AreaContent = {
     en: [
       {
         question: "Is a USJ house priced the same as an SS15 shop-lot unit?",
-        answer: "The service price is the same per unit — RM99 for a wash and RM160 for a chemical wash — but the job is not identical. A USJ terrace usually has two or three units on one outdoor condenser, while an SS15 shop-lot unit sits above a café and needs the coil degreased. We quote after confirming how many units and what is above them.",
+        answer: "The service price is the same per unit — RM 120 for a wash and RM 160 for a chemical wash — but the job is not identical. A USJ terrace usually has two or three units on one outdoor condenser, while an SS15 shop-lot unit sits above a café and needs the coil degreased. We quote after confirming how many units and what is above them.",
       },
       {
         question: "Do you also cover Putra Heights and Taipan from Subang Jaya?",
@@ -486,7 +486,7 @@ export const subangJaya: AreaContent = {
     ms: [
       {
         question: "Adakah harga rumah USJ sama dengan unit lot kedai SS15?",
-        answer: "Harga servis sama seunit — RM99 untuk cuci dan RM160 untuk cuci kimia — tetapi kerjanya tidak sama. Teres USJ biasanya ada dua atau tiga unit pada satu kondenser luar, manakala unit lot kedai SS15 berada di atas kafe dan gegelungnya perlu dinyahgris. Kami sebut harga selepas mengesahkan bilangan unit dan apa di atasnya.",
+        answer: "Harga servis sama seunit — RM 120 untuk cuci dan RM 160 untuk cuci kimia — tetapi kerjanya tidak sama. Teres USJ biasanya ada dua atau tiga unit pada satu kondenser luar, manakala unit lot kedai SS15 berada di atas kafe dan gegelungnya perlu dinyahgris. Kami sebut harga selepas mengesahkan bilangan unit dan apa di atasnya.",
       },
       {
         question: "Adakah anda juga meliputi Putra Heights dan Taipan dari Subang Jaya?",
@@ -496,7 +496,7 @@ export const subangJaya: AreaContent = {
     zh: [
       {
         question: "USJ 的住家和 SS15 店屋机组的收费一样吗？",
-        answer: "每台清洗价格一样 —— 清洗 RM99、化学清洗 RM160 —— 但工程并不相同。USJ 排屋通常两三台室内机共用一个室外机；SS15 店屋机组在咖啡店上方，盘管要去油。确认台数与上方是什么业态之后我们才报价。",
+        answer: "每台清洗价格一样 —— 清洗 RM 120、化学清洗 RM 160 —— 但工程并不相同。USJ 排屋通常两三台室内机共用一个室外机；SS15 店屋机组在咖啡店上方，盘管要去油。确认台数与上方是什么业态之后我们才报价。",
       },
       {
         question: "从梳邦再也过去，Putra Heights 和 Taipan 你们也做吗？",
@@ -646,7 +646,7 @@ export const puchong: AreaContent = {
       },
       {
         question: "What does a four-unit terrace in Puchong cost to service?",
-        answer: "Four wall-mounted units come to RM396 at RM99 each when they are done in a single visit, and the second and third units are quicker because the access is already set up. A chemical wash is RM160 per unit. We quote the whole house before starting, so the number does not move halfway through.",
+        answer: "Four wall-mounted units come to RM 480 at RM 120 each when they are done in a single visit, and the second and third units are quicker because the access is already set up. A chemical wash is RM 160 per unit. We quote the whole house before starting, so the number does not move halfway through.",
       },
     ],
     ms: [
@@ -656,7 +656,7 @@ export const puchong: AreaContent = {
       },
       {
         question: "Berapa kos servis rumah teres empat unit di Puchong?",
-        answer: "Empat unit dinding berjumlah RM396 pada RM99 seunit jika dibuat dalam satu lawatan, dan unit kedua serta ketiga lebih cepat kerana akses sudah disediakan. Cuci kimia RM160 seunit. Kami sebut harga seluruh rumah sebelum mula, jadi angka tidak berubah di tengah jalan.",
+        answer: "Empat unit dinding berjumlah RM 480 pada RM 120 seunit jika dibuat dalam satu lawatan, dan unit kedua serta ketiga lebih cepat kerana akses sudah disediakan. Cuci kimia RM 160 seunit. Kami sebut harga seluruh rumah sebelum mula, jadi angka tidak berubah di tengah jalan.",
       },
     ],
     zh: [
@@ -666,7 +666,7 @@ export const puchong: AreaContent = {
       },
       {
         question: "蒲种四台机组的排屋清洗要多少钱？",
-        answer: "四台壁挂机组一次上门按每台 RM99 计算，共 RM396；第二、第三台因为现场已铺好，速度更快。化学清洗每台 RM160。开工前我们报整间房子的总价，做到一半不会改价。",
+        answer: "四台壁挂机组一次上门按每台 RM 120 计算，共 RM 480；第二、第三台因为现场已铺好，速度更快。化学清洗每台 RM 160。开工前我们报整间房子的总价，做到一半不会改价。",
       },
     ],
   },

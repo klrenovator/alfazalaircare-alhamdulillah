@@ -57,7 +57,7 @@ const copy = {
     responseLabel: "Working hours",
     responseValue: "Mon–Sat 9am–7pm",
     strip: [
-      { value: "RM 99", label: "Service from" },
+      { value: "RM 120", label: "Service from" },
       { value: "RM 160", label: "Chemical wash from" },
       { value: "Mon–Sat", label: "Working hours" },
       { value: "KL + Selangor", label: "Coverage, confirmed per booking" },
@@ -85,7 +85,7 @@ const copy = {
     responseLabel: "Waktu bekerja",
     responseValue: "Isnin–Sabtu 9 pagi–7 malam",
     strip: [
-      { value: "RM 99", label: "Servis dari" },
+      { value: "RM 120", label: "Servis dari" },
       { value: "RM 160", label: "Cuci kimia dari" },
       { value: "Isnin–Sabtu", label: "Waktu bekerja" },
       { value: "KL + Selangor", label: "Liputan, disahkan setiap tempahan" },
@@ -113,7 +113,7 @@ const copy = {
     responseLabel: "工作时间",
     responseValue: "周一至周六 9am–7pm",
     strip: [
-      { value: "RM 99", label: "保养起价" },
+      { value: "RM 120", label: "保养起价" },
       { value: "RM 160", label: "化学清洗起价" },
       { value: "周一至周六", label: "工作时间" },
       { value: "KL + Selangor", label: "覆盖范围，每次预约确认" },

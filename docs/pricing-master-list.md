@@ -1,0 +1,87 @@
+# Master price list — how pricing works on this site
+
+Every price on alfazalaircare.com comes from one file. No page, card, FAQ, blog post,
+calculator or schema block types an amount of its own.
+
+```
+Google Sheet "Alfazal_Air_Care_Simple_Price_List"
+        │  (id 1mO1dPbcvOs1KWfCTKcZ1qqBgBVK4hr_wJhDv8eYjUdo, tab "Price List")
+        ▼
+scripts/import-master-price-list.py
+        ▼
+lib/pricing/price-list.json          ← verbatim transcription, one object per sheet row
+        ▼
+lib/pricing/index.ts                 ← types, lookups, formatting, calculations
+        ▼
+pricing page · service pages · home page · calculators · search · structured data
+```
+
+## The rules the code enforces
+
+1. **The sheet is the source of truth.** Service names, specifications, price types and
+   units are transcribed exactly. Nothing is rounded, averaged, bucketed or estimated.
+2. **A red cross means withheld.** The owner marks a row with ❌ in column H of the sheet;
+   the importer stores `approved: false`. `publicRows`, `unitGroups`, `findUnitRow` and
+   `calculatorTable()` all filter on it, so a withheld row cannot reach a page even by
+   accident. The ❌ character itself is never rendered.
+3. **Price type is preserved.** `Fixed`, `From`, `Range`, `Annual Package` all format
+   differently (`ringgit`, `priceText`). A starting price is never presented as final.
+4. **No approved figure → no figure.** The surface shows
+   "Please contact our team for a quotation" (localised) instead of an invented number.
+5. **Categories never mix.** A lookup is by category *and* unit shape *and* HP bracket;
+   a 2.0 HP price is never used for a 2.5 HP unit.
+
+## Updating a price
+
+1. Change it in the Google Sheet (keep the red-cross convention for withheld rows).
+2. `npm run import:prices` — regenerates `lib/pricing/price-list.json`.
+3. `npm run audit:prices` — compares every `RM` amount in shipped source with the list.
+4. `npm run build` and spot-check `/pricing`, one service page and one calculator.
+
+Nothing else needs touching. If a *new* category appears in the sheet, add its label to
+`categoryLabels` in `lib/pricing/index.ts` and decide whether it belongs on the pricing
+page (`unitCategories` / `itemCategories`) or a service page (`priceCategoryByRoute`).
+
+## Withheld (red-cross) rows, by category
+
+| Category | Rows | Withheld |
+|---|---|---|
+| Normal Servicing | 11 | 3 (wall 4.0–5.0, wall 5.5–6.0, window) |
+| Chemical Wash | 11 | 3 (wall 4.0–5.0, wall 5.5–6.0, window) |
+| Chemical Overhaul | 8 | 1 (wall 4.0–5.0) |
+| New Installation | 16 | 8 (wall 2.5/3.0/3.5/4.0–4.5/5.0–5.5/6.0, window ×2) |
+| Dismantling | 8 | 2 (wall 4.0–5.0, window) |
+| Reinstallation | 7 | **7 (all)** |
+| Relocation | 7 | 0 — but every row is priced 0 with type "need to change", so none is publishable |
+| Gas & Troubleshooting | 17 | 5 (three full refills, compressor diagnosis ×2) |
+| Parts & Repairs | 16 | 5 |
+| PCB | 5 | 0 |
+| Compressor | 5 | 4 (all replacements) |
+| Extra Materials | 22 | 5 |
+| Additional Charges | 8 | **8 (all)** |
+| Maintenance Contracts | 7 | 0 |
+
+Total: **148 rows, 97 approved, 51 withheld.**
+
+## Calculated packages
+
+**Chemical overhaul** is defined by the owner as *dismantling + chemical service +
+reinstallation*. The sheet also states an approved overhaul price for every wall and
+cassette bracket, and that stated figure is what the site publishes. The component
+arithmetic is in `overhaulBreakdown()` and does **not** currently complete — every
+reinstallation row is withheld — so no derived total is shown. See the audit report for
+the comparison and the open question.
+
+**Relocation** is defined as *dismantling + combined labour and moving + transportation +
+installation*. The sheet has no labour-and-moving row and no transportation row, every
+relocation row is a zero placeholder typed "need to change", and the cassette brackets
+(1.0–2.5 / 3.0–4.5 / 5.0–6.0) do not line up with the installation brackets. The package
+therefore cannot be completed, and the site publishes "Please contact our team for a
+quotation" with the four components named. `relocationBreakdown()` holds the per-HP
+component view for internal use.
+
+## Non-price `RM` figures that are allowed to exist
+
+`: `npm run audit:prices` reports them separately. They are arithmetic, not rates:
+electricity cost per kWh and computed monthly bills, inverter-savings maths,
+repair-versus-replacement examples, and one competitor-ad reference in a blog post.

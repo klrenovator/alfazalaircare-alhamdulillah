@@ -63,7 +63,7 @@ const post: BlogPost = {
       {
         heading: "What an after-hours visit should cost",
         paragraphs: [
-          "For work we can schedule outside normal hours, the call-out premium is RM80 to RM150 on top of the diagnostic fee. A diagnostic visit inside normal hours is RM88, and it is credited against the repair if you proceed on the same visit. What we do not do is promise a middle-of-the-night arrival.",
+          "For work we can schedule outside normal hours, the call-out premium is confirmed with you before anyone travels, on top of the diagnostic fee. A diagnostic visit inside normal hours is RM 120, and it is credited against the repair if you proceed on the same visit. What we do not do is promise a middle-of-the-night arrival.",
           "Be wary of anyone quoting a single large figure before seeing the unit, or demanding a deposit to a personal account at midnight. Desperation pricing is a real thing, and the hours between 11 pm and 2 am are when it happens.",
           "Ask for the call-out charge, the diagnostic charge and the likely repair range in one message before they leave. If they will not put numbers in writing, call the next workshop.",
         ],
@@ -138,7 +138,7 @@ const post: BlogPost = {
       {
         heading: "Berapa kos lawatan luar waktu",
         paragraphs: [
-          "Bagi kerja yang boleh kami jadualkan di luar waktu biasa, premium panggilan ialah RM80 hingga RM150 di atas caj diagnostik. Lawatan diagnostik dalam waktu biasa ialah RM88, dan ia dikreditkan ke dalam pembaikan jika anda meneruskan pada lawatan yang sama. Yang kami tidak lakukan ialah menjanjikan ketibaan tengah malam.",
+          "Bagi kerja yang boleh kami jadualkan di luar waktu biasa, premium panggilan disahkan dengan anda sebelum sesiapa bertolak, di atas caj diagnostik. Lawatan diagnostik dalam waktu biasa ialah RM 120, dan ia dikreditkan ke dalam pembaikan jika anda meneruskan pada lawatan yang sama. Yang kami tidak lakukan ialah menjanjikan ketibaan tengah malam.",
           "Berhati-hati dengan sesiapa yang menyebut satu angka besar sebelum melihat unit, atau meminta deposit ke akaun peribadi pada tengah malam. Harga keputusasaan itu nyata, dan waktu antara 11 malam hingga 2 pagi ialah masanya.",
           "Minta caj panggilan, caj diagnostik dan julat pembaikan dalam satu mesej sebelum mereka bertolak. Jika mereka enggan meletakkan angka secara bertulis, hubungi bengkel seterusnya.",
         ],
@@ -213,7 +213,7 @@ const post: BlogPost = {
       {
         heading: "夜间上门该收多少",
         paragraphs: [
-          "正常诊断费之外，加收 RM80 到 RM150 的上门附加费；晚上十点后或公共假期，工时单价更高。正常时段的诊断约 RM88，如果你接着做维修，通常会折抵。",
+          "正常诊断费之外，加收上门附加费，金额会在任何人出发前与您确认；晚上十点后或公共假期，工时单价更高。正常时段的诊断约 RM 120，如果你接着做维修，通常会折抵。",
           "还没看到机器就报一个很大的总价，或者半夜要你转订金到私人账户的，要小心。「趁急开价」是真事，最容易发生在晚上十一点到凌晨两点。",
           "让他出门前用一条消息写清：上门费、诊断费、可能的维修区间。不肯把数字写下来的，就打下一家。",
         ],
@@ -261,7 +261,7 @@ const post: BlogPost = {
     en: [
       {
         question: "Do you charge more at night?",
-        answer: "For work we can schedule outside normal hours, there is a call-out premium of RM80 to RM150 on top of the RM88 diagnostic, and we will state it before anyone travels. What we do not offer is a middle-of-the-night arrival promise, because we do not run a 24-hour desk and will not pretend to.",
+        answer: "For work we can schedule outside normal hours, the call-out premium is confirmed with you before anyone travels, on top of the RM 120 diagnostic, and we will state it before anyone travels. What we do not offer is a middle-of-the-night arrival promise, because we do not run a 24-hour desk and will not pretend to.",
       },
       {
         question: "The unit is dead and the room is hot. Should I pay for tonight?",
@@ -275,7 +275,7 @@ const post: BlogPost = {
     ms: [
       {
         question: "Adakah anda mengenakan bayaran lebih pada waktu malam?",
-        answer: "Untuk kerja yang boleh dijadualkan di luar waktu biasa, ada premium panggilan RM80 hingga RM150 di atas diagnostik RM88, dan kami akan menyatakannya sebelum sesiapa bertolak. Yang tidak kami tawarkan ialah janji tiba tengah malam, kerana kami tiada meja 24 jam dan tidak akan berpura-pura.",
+        answer: "Untuk kerja yang boleh dijadualkan di luar waktu biasa, premium panggilan disahkan dengan anda sebelum sesiapa bertolak, di atas diagnostik RM 120, dan kami akan menyatakannya sebelum sesiapa bertolak. Yang tidak kami tawarkan ialah janji tiba tengah malam, kerana kami tiada meja 24 jam dan tidak akan berpura-pura.",
       },
       {
         question: "Unit mati dan bilik panas. Patutkah saya bayar untuk malam ini?",
@@ -289,7 +289,7 @@ const post: BlogPost = {
     zh: [
       {
         question: "夜间会加价吗？",
-        answer: "可以安排在正常时段之外的工作，在 RM88 诊断费之上有 RM80 至 RM150 的上门附加费，而且会在任何人出发之前讲明。我们不提供的是「半夜必到」的承诺 —— 我们没有 24 小时值班台，也不会装成有。",
+        answer: "可以安排在正常时段之外的工作，在 RM 120 诊断费之上另有上门附加费，而且会在任何人出发之前讲明金额。我们不提供的是「半夜必到」的承诺 —— 我们没有 24 小时值班台，也不会装成有。",
       },
       {
         question: "机器彻底不工作、房间很热，今晚要不要花钱？",
