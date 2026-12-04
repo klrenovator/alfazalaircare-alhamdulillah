@@ -72,7 +72,7 @@ const copy = {
     ctaBody:
       "Send a photo and your area on WhatsApp. We will confirm the exact bracket and give you a written price.",
     disclaimer:
-      "Prices are in Malaysian Ringgit and cover Kuala Lumpur, Selangor and Putrajaya. Your written quotation is the binding figure.",
+      "Prices are in Malaysian Ringgit and cover Kuala Lumpur, Selangor and Putrajaya. Where a machine type or capacity is not on this card — window units and a few larger capacities, for example — we quote it individually rather than publishing a figure we have not approved. Your written quotation is the binding figure.",
     warranty: "Every job includes a one-month workmanship warranty, written on your quote.",
     quoteLine: "Quoted after inspection",
     policiesTitle: "Three rules that apply to every price on this page",
@@ -128,7 +128,7 @@ const copy = {
     ctaBody:
       "Hantar gambar dan kawasan anda di WhatsApp. Kami sahkan kategori tepat dan beri harga bertulis.",
     disclaimer:
-      "Harga dalam Ringgit Malaysia dan meliputi Kuala Lumpur, Selangor dan Putrajaya. Sebut harga bertulis anda ialah angka yang mengikat.",
+      "Harga dalam Ringgit Malaysia dan meliputi Kuala Lumpur, Selangor dan Putrajaya. Jika jenis atau kapasiti mesin tiada dalam kad ini — contohnya unit tingkap dan beberapa kapasiti lebih besar — kami sebut harga secara individu dan bukan menerbitkan angka yang belum diluluskan. Sebut harga bertulis anda ialah angka yang mengikat.",
     warranty: "Setiap kerja termasuk waranti kerja tangan satu bulan, tertulis dalam sebut harga.",
     quoteLine: "Disebut harga selepas pemeriksaan",
     policiesTitle: "Tiga peraturan yang terpakai pada setiap harga di halaman ini",
@@ -183,7 +183,7 @@ const copy = {
     ctaTitle: "想知道您这台机器的确切价格？",
     ctaBody: "用 WhatsApp 传照片与地区给我们。我们会确认正确档位并给出书面价格。",
     disclaimer:
-      "价格以马币计，涵盖吉隆坡、雪兰莪与布城。您手上的书面报价才是具约束力的金额。",
+      "价格以马币计，涵盖吉隆坡、雪兰莪与布城。若某机型或匹数不在本价目表上 —— 例如窗式机与部分较大匹数 —— 我们会单独报价，而不是公布未经核准的数字。您手上的书面报价才是具约束力的金额。",
     warranty: "每项工程均附一个月工艺保修，写明在报价单上。",
     quoteLine: "看场后报价",
     policiesTitle: "适用于本页所有价格的三条规则",

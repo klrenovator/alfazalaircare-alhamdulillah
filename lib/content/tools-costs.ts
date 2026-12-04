@@ -110,19 +110,19 @@ export const costToolContent: Record<string, ToolContent> = {
     steps: {
       en: [
         "Choose routine service, chemical wash or chemical overhaul.",
-        "Pick the unit type — wall, cassette, floor-standing or window.",
+        "Pick the unit type — wall-mounted, ceiling cassette or floor-standing.",
         "Select the capacity bracket that matches the unit's horsepower.",
         "Set how many units need the same service and read the total.",
       ],
       ms: [
         "Pilih servis rutin, cuci kimia atau overhaul kimia.",
-        "Pilih jenis unit — dinding, cassette, berdiri lantai atau tingkap.",
+        "Pilih jenis unit — dinding, cassette atau berdiri lantai.",
         "Pilih kategori kapasiti yang sepadan dengan kuasa kuda unit.",
         "Tetapkan bilangan unit yang memerlukan servis sama dan baca jumlahnya.",
       ],
       zh: [
         "选择常规保养、化学清洗或化学大修。",
-        "选择机型 —— 壁挂、天花、座地或窗式。",
+        "选择机型 —— 壁挂、天花或座地。",
         "选择与机器匹数对应的容量档。",
         "设定需要同样服务的台数，读取合计。",
       ],
@@ -130,7 +130,7 @@ export const costToolContent: Record<string, ToolContent> = {
     method: {
       en: [
         "Every figure comes from the published rate card: routine service RM 120 for a 1.0–1.5 HP wall unit, chemical wash RM 160, chemical overhaul RM 380. Cassette and larger-capacity units sit higher on the same table. The tool looks up the exact row; it never interpolates between rows or invents a figure for a combination that is not listed.",
-        "When a combination is not on the table — a floor-standing overhaul, for example — the tool returns an explanation instead of a number. In practice those jobs are quoted after the technician has seen the unit, because the work varies with how fouled the coil is and how the unit is mounted.",
+        "When a combination carries no approved figure — a floor-standing overhaul or a window unit, for example — the tool does not offer it as an option, and the pricing page asks for a quotation instead. Those jobs are quoted after the technician has seen the unit, because the work varies with how fouled the coil is and how the unit is mounted.",
       ],
       ms: [
         "Setiap angka datang daripada senarai harga rasmi: servis rutin RM 120 untuk unit dinding 1.0–1.5 HP, cuci kimia RM 160, overhaul kimia RM 380. Unit cassette dan kapasiti lebih besar berada lebih tinggi pada jadual yang sama. Alat ini mencari baris tepat; ia tidak menginterpolasi antara baris atau mereka angka bagi gabungan yang tidak tersenarai.",
