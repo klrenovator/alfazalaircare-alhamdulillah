@@ -63,6 +63,12 @@ page (`unitCategories` / `itemCategories`) or a service page (`priceCategoryByRo
 
 Total: **148 rows, 97 approved, 51 withheld.**
 
+On 30 Nov 2026 the owner asked for the sheet itself to be cleaned to match the website.
+The `Price List` tab now holds **96 live rows** — every withheld row deleted, reinstallation
+retired, wall 4.0–5.0 HP removed and relocation replaced by its six published band totals.
+This repo keeps the full 148-row import (with the `approved` flag) as the audit trail, so
+the withheld figures are still on record even though nothing renders them.
+
 ## Calculated packages
 
 **Chemical overhaul** is defined by the owner as *dismantling + chemical service +
