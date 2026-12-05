@@ -45,7 +45,7 @@ Commands: `npm run import:prices`, `npm run audit:prices`, `npm run build`.
 
 Normal servicing: wall 120 / 140 / 170; cassette 160 / 200 / 230 / 290; floor 350.
 Chemical wash: wall 160 / 210 / 250; cassette 190 / 230 / 270 / 320; floor 400.
-Chemical overhaul: wall 640 / 780 / 890; cassette 780 / 960 / 1,070 / 1,250.
+Chemical overhaul: wall 640 / 780 / 890; cassette 780 / 880 / 1,070 / 1,250.
 Installation: wall 360 / 420 / 460; cassette 390 / 450 / 520 / 580 / 650.
 Dismantling: wall 120 / 150 / 180; cassette 200 / 280 / 350.
 Gas: R22 from RM 2.50 per PSI, R32 and R410A from RM 3 per PSI.
@@ -112,13 +112,12 @@ Verified absent from the built site: see §6.
    wall-mounted units are not manufactured in that size, so the row was removed rather than
    quoted. Nothing about relocation is now waiting on the owner.
 2. **Chemical overhaul — resolved on 30 Nov 2026, sheet wins.** The sheet's own package
-   figures are published: wall 640 / 780 / 890, cassette 780 / 960 / 1,070 / 1,250. They
+   figures are published: wall 640 / 780 / 890, cassette 780 / 880 / 1,070 / 1,250. They
    replace the earlier 380 / 450 / 550 and 500 / 600 / 670 / 800 that the site had carried
    since the first import, and every published claim was re-pointed at the new figures.
-   For wall 1.0–1.5 the package now equals dismantling 120 + wash 160 + installation 360.
-   Cassette 2.0–2.5 is the one row that does not equal its components (200 + 230 + 450 =
-   880 against the published 960); it is published exactly as the sheet states it, and the
-   owner may want to confirm that row.
+   Every package now equals its components exactly: wall 1.0–1.5 is 120 + 160 + 360 = 640,
+   and cassette 2.0–2.5 was corrected from 960 to 880 (200 + 230 + 450) by the owner on the
+   same day, then re-published in all three languages.
 3. **Reinstallation (7 rows, all withheld).** While it stays withheld, relocation cannot be
    computed from components even if rule 1 is settled.
 4. **Gas top-up figures look per-PSI, not per-job.** 2.50 / 3.00 read as ringgit per PSI. If

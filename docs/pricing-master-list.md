@@ -74,8 +74,9 @@ the withheld figures are still on record even though nothing renders them.
 **Chemical overhaul** is defined by the owner as *dismantling + chemical service +
 reinstallation*. The sheet states an approved overhaul package price for every wall and
 cassette bracket, and that stated figure is what the site publishes:
-wall 640 / 780 / 890, cassette 780 / 960 / 1,070 / 1,250 (sheet figures, confirmed as
-master on 30 Nov 2026). The site never derives an overhaul total from the component rows;
+wall 640 / 780 / 890, cassette 780 / 880 / 1,070 / 1,250 (sheet figures, confirmed as
+master on 30 Nov 2026). Each package equals dismantling + chemical wash + installation for
+the same unit and capacity. The site never derives an overhaul total from the component rows;
 `overhaulBreakdown()` exists only to compare them.
 
 **Relocation** is published, and it is computed rather than typed:
