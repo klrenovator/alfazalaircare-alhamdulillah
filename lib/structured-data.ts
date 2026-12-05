@@ -228,7 +228,8 @@ export function getPricingSchema({
 }: {
   locale: Locale;
   path: string;
-  offers: { name: string; description: string; price: string; unit?: string }[];
+  /** `price` is the approved numeric figure from the master price list. */
+  offers: { name: string; description: string; price: number; unit?: string }[];
 }) {
   return {
     "@type": "Service",
@@ -254,12 +255,12 @@ export function getPricingSchema({
         "@type": "Offer",
         name: offer.unit ? `${offer.name} — ${offer.unit}` : offer.name,
         description: offer.description,
-        price: offer.price.replace(/[^0-9.]/g, ""),
+        price: String(offer.price),
         priceCurrency: "MYR",
         availability: "https://schema.org/InStock",
         priceSpecification: {
           "@type": "PriceSpecification",
-          price: offer.price.replace(/[^0-9.]/g, ""),
+          price: String(offer.price),
           priceCurrency: "MYR",
           valueAddedTaxIncluded: true,
         },

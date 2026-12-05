@@ -113,7 +113,7 @@ const post: BlogPost = {
         heading: "The five rules worth remembering",
         paragraphs: [
           "Vacuum, never flush. Charge for the actual pipe length. Drain by gravity, always down. Give the outdoor unit air. Test with instruments, not with a hand in front of the vent.",
-          "None of these adds much to the price of a good installation. All of them add years to the machine — and the difference between a RM250 installation and a RM199 one is usually one of these five.",
+          "None of these adds much to the price of a good installation. All of them add years to the machine — and the difference between a RM 360 installation and a RM 199 one is usually one of these five.",
         ],
       },
       {
@@ -144,7 +144,7 @@ const post: BlogPost = {
             ["Unit not level", "Water at one corner, random stops", "Re-level and re-seal — a short revisit"],
             ["Boxed-in outdoor unit", "Hot air, high current, early failure", "Relocate the unit; quoted per site"],
             ["Light brackets", "Vibration, then a sagging or fallen unit", "New brackets and fixings; quoted"],
-            ["No commissioning", "You discover the fault months later", "A diagnostic visit at RM88"],
+            ["No commissioning", "You discover the fault months later", "A diagnostic visit at RM 120"],
           ],
         },
       },
@@ -231,7 +231,7 @@ const post: BlogPost = {
         heading: "Lima peraturan yang wajar diingat",
         paragraphs: [
           "Vakum, jangan bilas. Cas mengikut panjang paip sebenar. Salirkan secara graviti, sentiasa ke bawah. Beri unit luar udara. Uji dengan alat, bukan dengan tangan di depan lubang angin.",
-          "Tiada satu pun daripada ini menambah banyak pada harga pemasangan yang baik. Semuanya menambah tahun pada mesin — dan perbezaan antara pemasangan RM250 dan RM199 biasanya salah satu daripada lima ini.",
+          "Tiada satu pun daripada ini menambah banyak pada harga pemasangan yang baik. Semuanya menambah tahun pada mesin — dan perbezaan antara pemasangan RM 250 dan RM 199 biasanya salah satu daripada lima ini.",
         ],
       },
       {
@@ -262,7 +262,7 @@ const post: BlogPost = {
             ["Unit tidak rata", "Air di satu sudut, berhenti secara rawak", "Ratakan semula dan tutup semula — lawatan singkat"],
             ["Unit luar terkurung", "Udara panas, arus tinggi, rosak awal", "Pindahkan unit; disebut harga mengikut tapak"],
             ["Braket ringan", "Getaran, kemudian unit melendut atau jatuh", "Braket dan pengikat baharu; disebut harga"],
-            ["Tiada pentauliahan", "Anda temui kerosakan berbulan kemudian", "Lawatan diagnostik RM88"],
+            ["Tiada pentauliahan", "Anda temui kerosakan berbulan kemudian", "Lawatan diagnostik RM 120"],
           ],
         },
       },
@@ -349,7 +349,7 @@ const post: BlogPost = {
         heading: "值得记住的五条",
         paragraphs: [
           "抽真空，别吹管。按实际管长充填。排水靠重力，永远向下。给室外机留风。用仪表验收，不是用手放在出风口前面。",
-          "这五条，好安装里一条也加不了多少钱。它们加的是机器的年份 —— 而 RM250 和 RM199 的差别，通常就是这五条里的某一条。",
+          "这五条，好安装里一条也加不了多少钱。它们加的是机器的年份 —— 而 RM 250 和 RM 199 的差别，通常就是这五条里的某一条。",
         ],
       },
       {
@@ -380,7 +380,7 @@ const post: BlogPost = {
             ["机器没装水平", "一角积水、随机停机", "重新调平并封好 —— 短程回访"],
             ["室外机被围住", "吹热风、电流高、提早坏", "移机；按现场报价"],
             ["支架太轻", "先是震动，后来下垂甚至掉落", "换支架与固定件；另行报价"],
-            ["没做调试交付", "几个月后才发现问题", "RM88 检测上门"],
+            ["没做调试交付", "几个月后才发现问题", "RM 120 检测上门"],
           ],
         },
       },

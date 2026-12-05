@@ -1,16 +1,22 @@
 import type { Localized } from "@/lib/content/types";
+import {
+  publicRows,
+  priceText,
+  unitGroups,
+  unitTypeLabels,
+  priceOf,
+  type PriceRow,
+} from "@/lib/pricing";
 
 /**
- * Preview pricing for the home page.
+ * Pricing content for the home page, the pricing page and the search index.
  *
- * SOURCE: verified from acservice.my/aircond-service-price on 30 Nov 2026,
- * the pricing reference named in the master brief. These are *starting*
- * prices for the smallest wall-mounted unit in each category.
- *
- * STATUS: preview only. The owner must approve the final published price list
- * before this page is treated as final (see docs/phase-1 §11 item 1).
- * Never invent a figure that is not in this table.
+ * EVERY figure is read from `lib/pricing` — the typed transcription of the
+ * owner master price list. Nothing in this file contains a hand-typed amount,
+ * so a price can only ever be correct in one place. Rows the owner withheld are
+ * already filtered out upstream and can never be reached from here.
  */
+
 export interface PricingHighlight {
   key: string;
   service: Localized;
@@ -19,112 +25,82 @@ export interface PricingHighlight {
   price: string;
 }
 
+function amount(row: PriceRow | null, locale: "en" | "ms" | "zh" = "en"): string {
+  if (!row) return "—";
+  const base = priceText(row, locale);
+  return row.unit.startsWith("per ") && row.unit !== "per unit" ? `${base} ${row.unit}` : base;
+}
+
 export const pricingHighlights: PricingHighlight[] = [
   {
     key: "servicing",
     service: { en: "Routine servicing", ms: "Servis berkala", zh: "常规保养" },
-    unit: { en: "Wall 1.0–1.5 HP", ms: "Dinding 1.0–1.5 HP", zh: "壁挂 1.0–1.5 匹" },
+    unit: { en: "Wall mounted · 1.0–1.5 HP", ms: "Dinding · 1.0–1.5 HP", zh: "壁挂 · 1.0–1.5 匹" },
     includes: {
       en: "Filter, blower, coil face, drain flush, gas check",
       ms: "Penapis, blower, permukaan gegelung, saliran, semakan gas",
       zh: "滤网、风轮、盘管表面、排水疏通、冷媒检查",
     },
-    price: "RM 99",
+    price: amount(publicRows.find((row) => row.category === "Normal Servicing" && row.unitType === "wall" && row.hp === "1.0–1.5") ?? null),
   },
   {
     key: "chemical-wash",
     service: { en: "Chemical wash", ms: "Cuci kimia", zh: "化学清洗" },
-    unit: { en: "Wall 1.0–1.5 HP", ms: "Dinding 1.0–1.5 HP", zh: "壁挂 1.0–1.5 匹" },
+    unit: { en: "Wall mounted · 1.0–1.5 HP", ms: "Dinding · 1.0–1.5 HP", zh: "壁挂 · 1.0–1.5 匹" },
     includes: {
       en: "Full dismantle, coil-safe wash, drain treatment, airflow test",
       ms: "Buka penuh, cucian selamat gegelung, rawatan saliran, ujian aliran",
       zh: "整机拆洗、不伤盘管清洁、排水处理、风量测试",
     },
-    price: "RM 160",
+    price: amount(publicRows.find((row) => row.category === "Chemical Wash" && row.unitType === "wall" && row.hp === "1.0–1.5") ?? null),
   },
   {
     key: "chemical-overhaul",
     service: { en: "Chemical overhaul", ms: "Overhaul kimia", zh: "化学大修" },
-    unit: { en: "Wall 1.0–1.5 HP", ms: "Dinding 1.0–1.5 HP", zh: "壁挂 1.0–1.5 匹" },
+    unit: { en: "Wall mounted · 1.0–1.5 HP", ms: "Dinding · 1.0–1.5 HP", zh: "壁挂 · 1.0–1.5 匹" },
     includes: {
-      en: "Unit removed, coil front and back cleaned, recharge to weight",
-      ms: "Unit ditanggalkan, gegelung depan dan belakang dicuci, isi semula ikut berat",
-      zh: "拆机、正反面盘管清洗、按重量充注冷媒",
+      en: "Unit removed, coil front and back cleaned, refitted and tested",
+      ms: "Unit ditanggalkan, gegelung depan dan belakang dicuci, dipasang semula dan diuji",
+      zh: "拆机、正反面盘管清洗、重新安装并测试",
     },
-    price: "RM 220",
+    price: amount(publicRows.find((row) => row.category === "Chemical Overhaul" && row.unitType === "wall" && row.hp === "1.0–1.5") ?? null),
   },
   {
     key: "installation",
-    service: { en: "Installation", ms: "Pemasangan", zh: "安装" },
-    unit: { en: "Wall 1.0–1.5 HP (labour)", ms: "Dinding 1.0–1.5 HP (buruh)", zh: "壁挂 1.0–1.5 匹（人工）" },
+    service: { en: "Standard installation", ms: "Pemasangan standard", zh: "标准安装" },
+    unit: { en: "Wall mounted · 1.0–1.5 HP", ms: "Dinding · 1.0–1.5 HP", zh: "壁挂 · 1.0–1.5 匹" },
     includes: {
-      en: "7 ft pipe + wiring + drain, vacuum, commissioning test",
-      ms: "Paip 7 kaki + pendawaian + saliran, vakum, ujian pentauliahan",
-      zh: "7 英尺铜管＋电线＋排水管、抽真空、调试测试",
+      en: "Bracket, power switch, 7 ft copper, 7 ft wiring, 10 ft drain and insulation",
+      ms: "Braket, suis kuasa, tembaga 7 kaki, pendawaian 7 kaki, saliran dan penebat 10 kaki",
+      zh: "挂架、电源开关、7 英尺铜管、7 英尺电线、10 英尺排水管与保温",
     },
-    price: "RM 250",
+    price: amount(publicRows.find((row) => row.category === "New Installation" && row.unitType === "wall" && row.hp === "1.0–1.5") ?? null),
   },
   {
     key: "gas",
     service: { en: "Gas top-up", ms: "Tambah gas", zh: "充注冷媒" },
-    unit: { en: "R32 · Wall 1.0–1.5 HP", ms: "R32 · Dinding 1.0–1.5 HP", zh: "R32 · 壁挂 1.0–1.5 匹" },
+    unit: { en: "R32 · per PSI", ms: "R32 · per PSI", zh: "R32 · 每 PSI" },
     includes: {
-      en: "Leak test first, then recharge to the correct pressure",
-      ms: "Ujian kebocoran dahulu, kemudian isi semula ke tekanan betul",
-      zh: "先检漏，再按正确压力充注",
+      en: "Leak check first, then recharge — billed per PSI used",
+      ms: "Semakan kebocoran dahulu, kemudian isi semula — dicaj per PSI",
+      zh: "先查漏，再充注 —— 按使用的 PSI 计费",
     },
-    price: "RM 130",
+    price: amount(publicRows.find((row) => row.service === "R32 gas top-up") ?? null),
   },
   {
-    key: "diagnostic",
-    service: { en: "Diagnostic", ms: "Diagnostik", zh: "诊断" },
+    key: "troubleshooting",
+    service: { en: "Basic troubleshooting", ms: "Penyelesaian masalah asas", zh: "基础故障排查" },
     unit: { en: "Any unit", ms: "Mana-mana unit", zh: "任何机型" },
     includes: {
-      en: "Waived when the repair proceeds on the same visit",
-      ms: "Dikreditkan jika pembaikan diteruskan pada lawatan yang sama",
-      zh: "同次上门继续维修则折抵",
+      en: "Fixed call-out fee, confirmed in writing before work starts",
+      ms: "Fi panggilan tetap, disahkan secara bertulis sebelum kerja bermula",
+      zh: "固定上门费，动工前书面确认",
     },
-    price: "RM 88",
+    price: amount(publicRows.find((row) => row.service === "Basic troubleshooting") ?? null),
   },
 ];
 
-/** Conditions that change any published price. Stated honestly, everywhere. */
-export const priceFactors: Localized<string[]> = {
-  en: [
-    "Unit type and capacity — cassette and floor-standing units cost more than wall-mounted units of the same horsepower.",
-    "Condition — heavily fouled or neglected units take longer and may need an overhaul rather than a wash.",
-    "Access — units high on a wall, above stairs, or behind heavy furniture take more time and equipment.",
-    "Pipe runs — copper beyond the first 7 ft is charged per foot; wall hacking, trunking and extra brackets are quoted separately.",
-    "Parts — replacement components are itemised and confirmed with you before ordering.",
-    "Location and travel — all quoted areas in Kuala Lumpur and Selangor are covered; out-of-area jobs are confirmed first.",
-    "Volume — multiple units on the same visit qualify for a discount, confirmed in the quote.",
-  ],
-  ms: [
-    "Jenis dan kapasiti unit — unit cassette dan berdiri lantai lebih mahal daripada unit dinding dengan kuasa kuda yang sama.",
-    "Keadaan — unit yang sangat kotor atau diabaikan mengambil masa lebih lama dan mungkin memerlukan overhaul dan bukan cucian.",
-    "Akses — unit tinggi di dinding, di atas tangga, atau di belakang perabot berat mengambil lebih masa dan peralatan.",
-    "Laluan paip — tembaga melebihi 7 kaki pertama dicaj setiap kaki; pemecahan dinding, trunking dan braket tambahan disebut harga berasingan.",
-    "Alat ganti — komponen pengganti diperincikan dan disahkan dengan anda sebelum pesanan.",
-    "Lokasi dan perjalanan — semua kawasan yang disebut harga di Kuala Lumpur dan Selangor diliputi; kerja luar kawasan disahkan dahulu.",
-    "Isipadu — berbilang unit dalam lawatan sama layak untuk diskaun, disahkan dalam sebut harga.",
-  ],
-  zh: [
-    "机型与匹数 —— 同匹数下，天花机与座地机比壁挂机更贵。",
-    "脏污程度 —— 长期未保养的机器耗时更久，可能需要大修而非清洗。",
-    "施工位置 —— 高墙、楼梯上方或被重家具挡住的机器，需要更多时间与器材。",
-    "管路长度 —— 超出首 7 英尺的铜管按尺计费；打墙、线槽与额外挂架另行报价。",
-    "零件 —— 更换部件会逐项列明，并在订货前与您确认。",
-    "地区与交通 —— 报价范围内吉隆坡与雪兰莪全境覆盖；区外工程须先确认。",
-    "数量 —— 同次上门多台可享折扣，会在报价中注明。",
-  ],
-};
-
-/**
- * Per-unit price table, transcribed from the verified acservice.my table in
- * docs/phase-1-discovery-research.md §4. Same status as the highlights above:
- * preview figures pending owner sign-off. Every figure here appears in that
- * source table — nothing is extrapolated.
- */
+/** Unit shapes in the order the price list presents them. */
 export interface UnitPriceRow {
   unit: Localized;
   hp: string;
@@ -135,68 +111,89 @@ export interface UnitPriceGroup {
   key: string;
   title: Localized;
   rows: UnitPriceRow[];
+  /** Optional line shown under the group — used by relocation and gas. */
+  note?: Localized;
 }
 
-const WALL = { en: "Wall-mounted", ms: "Dinding", zh: "壁挂" };
-const CASSETTE = { en: "Ceiling cassette", ms: "Cassette siling", zh: "天花嵌入式" };
-const FLOOR = { en: "Floor standing", ms: "Berdiri lantai", zh: "座地式" };
-const WINDOW = { en: "Window", ms: "Tingkap", zh: "窗式" };
+function groupsFor(category: string): UnitPriceRow[] {
+  return unitGroups(category).flatMap((group) =>
+    group.rows.map((row) => ({
+      unit: unitTypeLabels[group.unitType],
+      hp: row.hp ?? "",
+      price: amount(row),
+    })),
+  );
+}
 
 export const unitPriceTable: UnitPriceGroup[] = [
   {
     key: "servicing",
-    title: { en: "Routine service", ms: "Servis rutin", zh: "常规保养" },
-    rows: [
-      { unit: WALL, hp: "1.0–1.5", price: "RM 99" },
-      { unit: WALL, hp: "2.0–2.5", price: "RM 150" },
-      { unit: WALL, hp: "3.0–3.5", price: "RM 180" },
-      { unit: CASSETTE, hp: "1.0–1.5", price: "RM 150" },
-      { unit: CASSETTE, hp: "2.0–3.0", price: "RM 200" },
-      { unit: CASSETTE, hp: "3.5–5.0", price: "RM 250" },
-    ],
+    title: { en: "Normal servicing", ms: "Servis biasa", zh: "常规保养" },
+    rows: groupsFor("Normal Servicing"),
   },
   {
     key: "chemicalWash",
     title: { en: "Chemical wash", ms: "Cuci kimia", zh: "化学清洗" },
-    rows: [
-      { unit: WALL, hp: "1.0–1.5", price: "RM 160" },
-      { unit: WALL, hp: "2.0–2.5", price: "RM 220" },
-      { unit: WALL, hp: "3.0–3.5", price: "RM 250" },
-      { unit: CASSETTE, hp: "1.0–1.5", price: "RM 220" },
-      { unit: CASSETTE, hp: "2.0–3.0", price: "RM 280" },
-      { unit: FLOOR, hp: "3.0–5.0", price: "RM 320" },
-      { unit: WINDOW, hp: "1.0–2.0", price: "RM 130" },
-    ],
+    rows: groupsFor("Chemical Wash"),
   },
   {
     key: "chemicalOverhaul",
     title: { en: "Chemical overhaul", ms: "Overhaul kimia", zh: "化学大修" },
-    rows: [
-      { unit: WALL, hp: "1.0–1.5", price: "RM 220" },
-      { unit: WALL, hp: "2.0–2.5", price: "RM 280" },
-      { unit: WALL, hp: "3.0", price: "RM 350" },
-      { unit: CASSETTE, hp: "1.0–3.0", price: "RM 380" },
-    ],
+    rows: groupsFor("Chemical Overhaul"),
   },
   {
     key: "installation",
-    title: { en: "Installation (labour)", ms: "Pemasangan (buruh)", zh: "安装（人工）" },
-    rows: [
-      { unit: WALL, hp: "1.0–1.5", price: "RM 250" },
-      { unit: WALL, hp: "2.0–2.5", price: "RM 280" },
-      { unit: WALL, hp: "3.0–3.5", price: "RM 350" },
-      { unit: CASSETTE, hp: "1.0–1.5", price: "RM 250" },
-      { unit: CASSETTE, hp: "2.0–3.0", price: "RM 350" },
-    ],
+    title: { en: "Standard installation", ms: "Pemasangan standard", zh: "标准安装" },
+    rows: groupsFor("New Installation"),
+  },
+  {
+    key: "dismantling",
+    title: { en: "Dismantling", ms: "Tanggal unit", zh: "拆机" },
+    rows: groupsFor("Dismantling"),
   },
   {
     key: "gas",
     title: { en: "Gas top-up", ms: "Tambah gas", zh: "充注冷媒" },
-    rows: [
-      { unit: { en: "R32", ms: "R32", zh: "R32" }, hp: "1.0–1.5", price: "RM 130–150" },
-      { unit: { en: "R32", ms: "R32", zh: "R32" }, hp: "2.0–2.5", price: "RM 150–180" },
-      { unit: { en: "R410A", ms: "R410A", zh: "R410A" }, hp: "1.0–1.5", price: "RM 100–120" },
-      { unit: { en: "R22", ms: "R22", zh: "R22" }, hp: "1.0–1.5", price: "RM 80–100" },
-    ],
+    rows: publicRows
+      .filter((row) => row.service.endsWith("gas top-up"))
+      .map((row) => ({
+        unit: { en: row.specification, ms: row.specification, zh: row.specification },
+        hp: row.unit,
+        price: amount(row),
+      })),
   },
 ];
+
+/** The call-out fee that replaces the old RM 120 diagnostic claim. */
+export const diagnosticFee = priceOf("Basic troubleshooting");
+
+/** Conditions that change any published price. Stated honestly, everywhere. */
+export const priceFactors: Localized<string[]> = {
+  en: [
+    "Unit type and capacity — cassette and floor-standing units cost more than wall-mounted units of the same horsepower.",
+    "Condition — heavily fouled or neglected units take longer and may need an overhaul rather than a wash.",
+    "Access — units high on a wall, above stairs, or behind heavy furniture take more time and equipment.",
+    "Pipe runs — copper beyond the first 7 ft is charged per foot; wall hacking, trunking and extra brackets are quoted separately.",
+    "Parts — replacement components are itemised and confirmed with you before ordering.",
+    "Location and travel — all quoted areas in Kuala Lumpur and Selangor are covered; out-of-area jobs are confirmed first.",
+    "Number of units — each unit is charged at its own published rate, and the quotation lists every unit separately.",
+  ],
+  ms: [
+    "Jenis dan kapasiti unit — unit cassette dan berdiri lantai lebih mahal daripada unit dinding dengan kuasa kuda yang sama.",
+    "Keadaan — unit yang sangat kotor atau diabaikan mengambil masa lebih lama dan mungkin memerlukan overhaul dan bukan cucian.",
+    "Akses — unit tinggi di dinding, di atas tangga, atau di belakang perabot berat mengambil lebih masa dan peralatan.",
+    "Laluan paip — tembaga melebihi 7 kaki pertama dicaj setiap kaki; pemecahan dinding, trunking dan braket tambahan disebut harga berasingan.",
+    "Alat ganti — komponen pengganti diperincikan dan disahkan dengan anda sebelum pesanan.",
+    "Lokasi dan perjalanan — semua kawasan yang disebut harga di Kuala Lumpur dan Selangor diliputi; kerja luar kawasan disahkan dahulu.",
+    "Bilangan unit — setiap unit dicaj pada kadar yang diterbitkan, dan sebut harga menyenaraikan setiap unit secara berasingan.",
+  ],
+  zh: [
+    "机型与匹数 —— 同匹数下，天花机与座地机比壁挂机更贵。",
+    "脏污程度 —— 长期未保养的机器耗时更久，可能需要大修而非清洗。",
+    "施工位置 —— 高墙、楼梯上方或被重家具挡住的机器，需要更多时间与器材。",
+    "管路长度 —— 超出首 7 英尺的铜管按尺计费；打墙、线槽与额外挂架另行报价。",
+    "零件 —— 更换部件会逐项列明，并在订货前与您确认。",
+    "地区与交通 —— 报价范围内吉隆坡与雪兰莪全境覆盖；区外工程须先确认。",
+    "台数 —— 每台按其公开费率计费，报价单会逐台列明。",
+  ],
+};

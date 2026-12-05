@@ -73,7 +73,7 @@ const post: BlogPost = {
       {
         heading: "What a DIY clean actually reaches",
         paragraphs: [
-          "DIY is not a cheaper version of a chemical wash; it is a different subset of the work. Knowing which subset is the difference between saving RM160 and creating a RM400 problem — the two most common outcomes of a home job that goes one step too far.",
+          "DIY is not a cheaper version of a chemical wash; it is a different subset of the work. Knowing which subset is the difference between saving RM 160 and creating a RM 400 problem — the two most common outcomes of a home job that goes one step too far.",
         ],
         table: {
           head: ["The part", "DIY can reach it", "What it needs"],
@@ -159,7 +159,7 @@ const post: BlogPost = {
       {
         heading: "Apa yang sebenarnya dicapai oleh cucian sendiri",
         paragraphs: [
-          "DIY bukan versi lebih murah bagi cucian kimia; ia subset kerja yang berbeza. Mengetahui subset mana ialah perbezaan antara menjimatkan RM160 dan mencipta masalah RM400 — dua hasil paling biasa daripada kerja rumah yang melangkah satu langkah terlalu jauh.",
+          "DIY bukan versi lebih murah bagi cucian kimia; ia subset kerja yang berbeza. Mengetahui subset mana ialah perbezaan antara menjimatkan RM 160 dan mencipta masalah RM 400 — dua hasil paling biasa daripada kerja rumah yang melangkah satu langkah terlalu jauh.",
         ],
         table: {
           head: ["Bahagian", "DIY boleh capai", "Apa yang diperlukannya"],
@@ -245,7 +245,7 @@ const post: BlogPost = {
       {
         heading: "自己洗，到底洗到了什么",
         paragraphs: [
-          "DIY 不是化学清洗的便宜版，而是另一组更小的工作。知道这组边界在哪，就是「省下 RM160」和「弄出 RM400 的问题」之间的差别 —— 这也是家用清洗多做一步最常见的两种结局。",
+          "DIY 不是化学清洗的便宜版，而是另一组更小的工作。知道这组边界在哪，就是「省下 RM 160」和「弄出 RM 400 的问题」之间的差别 —— 这也是家用清洗多做一步最常见的两种结局。",
         ],
         table: {
           head: ["部位", "DIY 够得着吗", "它真正需要的"],

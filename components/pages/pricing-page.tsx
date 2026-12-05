@@ -4,181 +4,400 @@ import { PageHeader } from "@/components/page-header";
 import { JsonLd } from "@/components/json-ld";
 import { HomeCta } from "@/components/sections/home-cta";
 import { services } from "@/lib/content";
-import { priceFactors, unitPriceTable } from "@/lib/content/pricing";
+import { priceFactors } from "@/lib/content/pricing";
 import { dictionaries } from "@/lib/i18n/dictionary";
 import type { Locale } from "@/lib/i18n/config";
 import { href } from "@/lib/i18n/routes";
 import { getBreadcrumbSchema, getPricingSchema, graph } from "@/lib/structured-data";
+import {
+  CONTACT_FOR_QUOTATION,
+  categoryLabels,
+  hasApprovedPrice,
+  headline,
+  installationExtrasNote,
+  installationInclusions,
+  priceListMeta,
+  priceText,
+  relocationQuotes,
+  ringgit,
+  spanText,
+  rowsInCategory,
+  unitGroups,
+  unitTypeLabels,
+  type PriceRow,
+  type UnitType,
+} from "@/lib/pricing";
 
 const copy = {
   en: {
     eyebrow: "Pricing",
-    title: "What air-cond work actually costs",
+    title: "The full price list, in one place",
     description:
-      "These are starting prices for the most common jobs in Kuala Lumpur and Selangor. Below them you will find what changes the figure — because an honest price list tells you both.",
-    colService: "Service",
-    colIncluded: "What is included",
-    colFrom: "From",
+      "Every figure below comes from one published rate card — the same card that powers our service pages, calculators and quotations. Priced by unit type and horsepower, with the capacity brackets we actually quote.",
+    colUnit: "Unit",
+    colCapacity: "Capacity",
+    colItem: "Item",
+    colSpec: "Applies to",
+    colPrice: "Price",
+    colBasis: "Basis",
+    perUnitNote: "Prices are per unit, for one visit.",
+    overhaulTitle: "How a chemical overhaul is built",
+    overhaulBody:
+      "An overhaul is three jobs on the same machine: the unit comes off the wall, the coil is chemically cleaned front and back, and the unit goes back on and is tested. The figure below is the approved package price for that combination — you are not charged the three lines separately on top of it.",
+    relocationTitle: "Relocation",
+    relocationBody:
+      "A move is three published parts added together: dismantling at the old address priced by horsepower, a flat RM 50 transport charge, and a standard installation at the new address priced by horsepower. Nothing is rounded and nothing is quoted on the day.",
+    relocationSamePlace:
+      "Reinstalling at the same address is the same job without the transport charge — dismantling plus installation — and we quote it from the same two rows below.",
+    relocationComponents: [
+      "Dismantling at the old address, by HP",
+      "Transportation, RM 50 per move",
+      "Installation at the new address, by HP",
+    ],
+    colDismantle: "Dismantling",
+    colTransport: "Transport",
+    colInstall: "Installation",
+    colTotal: "Total",
+    incompleteNote:
+      "Where the rate card has no approved figure for one of the three parts, the row asks for a quotation instead of a total.",
+    rangeNote:
+      "Where one capacity band covers two installation sizes, the installation and the total are shown as a range — the exact figure is the one for your machine.",
+    gasTitle: "Gas and troubleshooting",
+    gasBody:
+      "Gas is charged per PSI actually used, after a leak check — never a flat refill price. Diagnosis fees are fixed and stated before work begins.",
+    partsTitle: "Parts and repairs",
+    partsBody:
+      "Repair prices are ranges because the part and the access decide the figure. We confirm the exact price with you before ordering anything.",
+    materialsTitle: "Extra materials",
+    materialsBody:
+      "Charged per foot, per set or per point at the rates below. Work beyond the standard installation package is quoted from this table before it starts.",
+    contractsTitle: "Maintenance contracts",
+    contractsBody:
+      "Annual packages, priced per year by the number of units covered. Every visit in the package is a normal service at the published rate, scheduled in advance.",
+    inclusionsTitle: "What a standard installation includes",
+    inclusionsBody:
+      "Stated plainly, because a package that promises everything is a package that hides the extras.",
     factorsTitle: "What changes the final price",
     factorsBody:
       "A price that never changes is a price that was not checked. These are the conditions that move the figure, and we confirm every one of them before work starts.",
     ctaTitle: "Want a firm number for your unit?",
     ctaBody:
-      "Send a photo and your area on WhatsApp. We will give you a range immediately and a fixed price on site.",
+      "Send a photo and your area on WhatsApp. We will confirm the exact bracket and give you a written price.",
     disclaimer:
-      "Prices shown are preview figures derived from our market research and are pending final owner approval. Your written quotation is the binding figure.",
+      "Prices are in Malaysian Ringgit and cover Kuala Lumpur, Selangor and Putrajaya. Where a machine type or capacity is not on this card — window units and a few larger capacities, for example — we quote it individually rather than publishing a figure we have not approved. Your written quotation is the binding figure.",
     warranty: "Every job includes a one-month workmanship warranty, written on your quote.",
-    notIncluded: "Not included in these figures",
-    tableTitle: "Price by unit type and capacity",
-    tableBody:
-      "The highlights above are the most common jobs. This is the same price list broken down by the unit you actually have — because a 2.0 HP cassette and a 1.0 HP wall unit are not the same afternoon's work.",
-    colUnit: "Unit",
-    colHp: "Capacity",
-    colPrice: "Price",
+    quoteLine: "Quoted after inspection",
     policiesTitle: "Three rules that apply to every price on this page",
     policies: [
-      "The diagnostic fee is RM 88 and is credited to the bill when the repair goes ahead on the same visit. You are never charged twice for finding out what is wrong.",
-      "Repeated cleaning and annual contracts are priced per site after an assessment, not from a list. Send the unit count and we will quote it in writing.",
-      "Work booked outside our normal hours — Monday to Saturday, 9am to 7pm — is scheduled in advance and quoted separately. Nothing on this page covers an unscheduled night visit, because we do not offer one.",
+      "One rate card. The price on a service page, in a calculator and on your quotation is read from the same table, so they cannot disagree.",
+      "When the rate card carries no approved figure for your machine, we say so and quote it after a look — we do not publish a number we cannot stand behind.",
+      "Extra materials are billed at the published per-foot, per-set or per-point rate, and anything not on this page is priced in writing before it is done.",
     ],
   },
   ms: {
     eyebrow: "Harga",
-    title: "Berapa sebenarnya kos kerja aircond",
+    title: "Senarai harga penuh, di satu tempat",
     description:
-      "Ini harga permulaan untuk kerja paling biasa di Kuala Lumpur dan Selangor. Di bawahnya anda akan dapati apa yang mengubah angka — kerana senarai harga yang jujur memberitahu kedua-duanya.",
-    colService: "Perkhidmatan",
-    colIncluded: "Apa yang termasuk",
-    colFrom: "Dari",
+      "Setiap angka di bawah datang daripada satu kad kadar rasmi — kad yang sama yang menjana halaman perkhidmatan, kalkulator dan sebut harga kami. Dinilai mengikut jenis unit dan kuasa kuda, dengan kategori kapasiti yang benar-benar kami sebut harga.",
+    colUnit: "Unit",
+    colCapacity: "Kapasiti",
+    colItem: "Item",
+    colSpec: "Untuk",
+    colPrice: "Harga",
+    colBasis: "Asas",
+    perUnitNote: "Harga adalah seunit, untuk satu lawatan.",
+    overhaulTitle: "Bagaimana overhaul kimia dibina",
+    overhaulBody:
+      "Overhaul ialah tiga kerja pada mesin yang sama: unit ditanggalkan, gegelung dicuci secara kimia di depan dan belakang, kemudian dipasang semula dan diuji. Angka di bawah ialah harga pakej yang diluluskan untuk gabungan itu — anda tidak dicaj tiga baris itu secara berasingan di atasnya.",
+    relocationTitle: "Pindah unit",
+    relocationBody:
+      "Pindah unit ialah tiga bahagian rasmi yang dijumlahkan: penanggalan di alamat lama mengikut kuasa kuda, caj pengangkutan tetap RM 50, dan pemasangan standard di alamat baharu mengikut kuasa kuda. Tiada angka dibundarkan dan tiada harga disebut pada hari kejadian.",
+    relocationSamePlace:
+      "Memasang semula di alamat yang sama ialah kerja yang sama tanpa caj pengangkutan — penanggalan ditambah pemasangan — dan kami sebut harga daripada dua baris yang sama di bawah.",
+    relocationComponents: [
+      "Penanggalan di alamat lama, ikut HP",
+      "Pengangkutan, RM 50 setiap pindah",
+      "Pemasangan di alamat baharu, ikut HP",
+    ],
+    colDismantle: "Tanggal",
+    colTransport: "Angkut",
+    colInstall: "Pasang",
+    colTotal: "Jumlah",
+    incompleteNote:
+      "Jika kad kadar tiada angka yang diluluskan untuk salah satu daripada tiga bahagian, baris itu meminta sebut harga dan bukan jumlah.",
+    rangeNote:
+      "Jika satu kategori kapasiti meliputi dua saiz pemasangan, pemasangan dan jumlahnya ditunjukkan sebagai julat — angka tepat ialah angka untuk mesin anda.",
+    gasTitle: "Gas dan penyelesaian masalah",
+    gasBody:
+      "Gas dicaj per PSI yang benar-benar digunakan, selepas semakan kebocoran — bukan harga isi penuh yang rata. Fi diagnosis adalah tetap dan dinyatakan sebelum kerja bermula.",
+    partsTitle: "Alat ganti dan pembaikan",
+    partsBody:
+      "Harga pembaikan berbentuk julat kerana alat ganti dan akses menentukan angka. Kami sahkan harga tepat dengan anda sebelum memesan apa-apa.",
+    materialsTitle: "Bahan tambahan",
+    materialsBody:
+      "Dicaj setiap kaki, setiap set atau setiap titik pada kadar di bawah. Kerja melebihi pakej pemasangan standard disebut harga daripada jadual ini sebelum bermula.",
+    contractsTitle: "Kontrak penyelenggaraan",
+    contractsBody:
+      "Pakej tahunan, dinilai setahun mengikut bilangan unit yang dilindungi. Setiap lawatan dalam pakej ialah servis biasa pada kadar rasmi, dijadualkan lebih awal.",
+    inclusionsTitle: "Apa yang termasuk dalam pemasangan standard",
+    inclusionsBody:
+      "Dinyatakan dengan jelas, kerana pakej yang menjanjikan segala-galanya ialah pakej yang menyembunyikan caj tambahan.",
     factorsTitle: "Apa yang mengubah harga akhir",
     factorsBody:
       "Harga yang tidak pernah berubah ialah harga yang tidak diperiksa. Ini syarat yang menggerakkan angka, dan kami sahkan setiap satunya sebelum kerja bermula.",
     ctaTitle: "Mahu angka tetap untuk unit anda?",
     ctaBody:
-      "Hantar gambar dan kawasan anda di WhatsApp. Kami beri julat serta-merta dan harga tetap di lokasi.",
+      "Hantar gambar dan kawasan anda di WhatsApp. Kami sahkan kategori tepat dan beri harga bertulis.",
     disclaimer:
-      "Harga yang dipaparkan ialah angka pratonton daripada kajian pasaran kami dan menunggu kelulusan akhir pemilik. Sebut harga bertulis anda ialah angka yang mengikat.",
+      "Harga dalam Ringgit Malaysia dan meliputi Kuala Lumpur, Selangor dan Putrajaya. Jika jenis atau kapasiti mesin tiada dalam kad ini — contohnya unit tingkap dan beberapa kapasiti lebih besar — kami sebut harga secara individu dan bukan menerbitkan angka yang belum diluluskan. Sebut harga bertulis anda ialah angka yang mengikat.",
     warranty: "Setiap kerja termasuk waranti kerja tangan satu bulan, tertulis dalam sebut harga.",
-    notIncluded: "Tidak termasuk dalam angka ini",
-    tableTitle: "Harga ikut jenis dan kapasiti unit",
-    tableBody:
-      "Sorotan di atas ialah kerja paling biasa. Ini senarai harga yang sama, dipecahkan ikut unit yang anda benar-benar ada — kerana cassette 2.0 HP dan unit dinding 1.0 HP bukan kerja satu petang yang sama.",
-    colUnit: "Unit",
-    colHp: "Kapasiti",
-    colPrice: "Harga",
+    quoteLine: "Disebut harga selepas pemeriksaan",
     policiesTitle: "Tiga peraturan yang terpakai pada setiap harga di halaman ini",
     policies: [
-      "Fi diagnostik ialah RM 88 dan dikreditkan ke bil apabila pembaikan diteruskan pada lawatan yang sama. Anda tidak dicaj dua kali untuk mengetahui apa yang rosak.",
-      "Cucian berulang dan kontrak tahunan dinilai mengikut tapak selepas pemeriksaan, bukan daripada senarai. Beri bilangan unit dan kami akan sebut harga secara bertulis.",
-      "Kerja di luar waktu biasa kami — Isnin hingga Sabtu, 9 pagi hingga 7 malam — dijadualkan lebih awal dan disebut harga berasingan. Tiada apa di halaman ini meliputi lawatan malam tanpa temujanji, kerana kami tidak menawarkannya.",
+      "Satu kad kadar. Harga di halaman perkhidmatan, dalam kalkulator dan dalam sebut harga anda dibaca daripada jadual yang sama, jadi ia tidak boleh bercanggah.",
+      "Apabila kad kadar tiada angka yang diluluskan untuk mesin anda, kami nyatakan dan sebut harga selepas pemeriksaan — kami tidak menerbitkan angka yang tidak dapat kami pertahankan.",
+      "Bahan tambahan dicaj pada kadar rasmi setiap kaki, setiap set atau setiap titik, dan apa-apa yang tiada di halaman ini disebut harga secara bertulis sebelum dibuat.",
     ],
   },
   zh: {
     eyebrow: "价格",
-    title: "空调工程到底要花多少钱",
+    title: "完整价目表，集中在一个页面",
     description:
-      "以下是吉隆坡与雪兰莪最常见工程项目的起价。下方列出会影响金额的条件 —— 因为诚实的价目表必须把两边都说明白。",
-    colService: "服务",
-    colIncluded: "包含内容",
-    colFrom: "起价",
+      "以下每个数字都来自同一份公开价目表 —— 也就是驱动服务页、估算器与报价单的同一份表。按机型与匹数计价，只列出我们实际报价的匹数档。",
+    colUnit: "机型",
+    colCapacity: "匹数",
+    colItem: "项目",
+    colSpec: "适用",
+    colPrice: "价格",
+    colBasis: "计费方式",
+    perUnitNote: "价格为每台、单次上门的费用。",
+    overhaulTitle: "化学大修是怎么组成的",
+    overhaulBody:
+      "大修是同一台机器的三项工作：拆下机器、以化学方式清洗盘管正反面、再装回并测试。下方是该组合的核准套餐价 —— 不会在这之上再逐项加收三条费用。",
+    relocationTitle: "移机",
+    relocationBody:
+      "移机是三项公开费用相加：旧地址按匹数的拆机费、固定 RM 50 的运输费，以及新地址按匹数的标准安装费。不四舍五入，也不在当天才报价。",
+    relocationSamePlace:
+      "在同一地址重新安装，就是同样的工程但不收运输费 —— 拆机加安装 —— 我们依下面同样的两行报价。",
+    relocationComponents: [
+      "旧地址拆机（按匹数）",
+      "运输费，每次 RM 50",
+      "新地址安装（按匹数）",
+    ],
+    colDismantle: "拆机",
+    colTransport: "运输",
+    colInstall: "安装",
+    colTotal: "合计",
+    incompleteNote:
+      "若三项中任何一项没有核准金额，该行会请您索取报价，而不是给出合计。",
+    rangeNote:
+      "若同一档匹数涵盖两种安装尺寸，安装费与合计会以区间表示 —— 精确金额以您机器的尺寸为准。",
+    gasTitle: "冷媒与故障排查",
+    gasBody:
+      "冷媒按实际使用的 PSI 计费，先做检漏 —— 不是固定的整机充注价。诊断费为固定金额，并在动工前说明。",
+    partsTitle: "零件与维修",
+    partsBody:
+      "维修价格以区间表示，因为零件与现场条件决定最终金额。订购任何零件前我们都会先与您确认确切价格。",
+    materialsTitle: "额外材料",
+    materialsBody:
+      "按下方费率以每英尺、每套或每点计费。超出标准安装套餐的工程，会在动工前依此表报价。",
+    contractsTitle: "保养合约",
+    contractsBody:
+      "年度套餐，按保障台数每年计价。套餐内的每次上门都是按公开费率的常规保养，提前排期。",
+    inclusionsTitle: "标准安装包含什么",
+    inclusionsBody:
+      "写清楚，因为承诺一切的套餐，往往就是把额外收费藏起来的套餐。",
     factorsTitle: "什么会改变最终价格",
     factorsBody:
       "从不改变的价格，就是从未核对过的价格。以下是会影响金额的条件，每一项都会在动工前与您确认。",
     ctaTitle: "想知道您这台机器的确切价格？",
-    ctaBody: "用 WhatsApp 传照片与地区给我们。我们会立即给出区间，现场确认固定价格。",
+    ctaBody: "用 WhatsApp 传照片与地区给我们。我们会确认正确档位并给出书面价格。",
     disclaimer:
-      "所示价格为市场调研得出的预览数字，仍待业主最终核准。您手上的书面报价才是具约束力的金额。",
+      "价格以马币计，涵盖吉隆坡、雪兰莪与布城。若某机型或匹数不在本价目表上 —— 例如窗式机与部分较大匹数 —— 我们会单独报价，而不是公布未经核准的数字。您手上的书面报价才是具约束力的金额。",
     warranty: "每项工程均附一个月工艺保修，写明在报价单上。",
-    notIncluded: "以下费用不包含在内",
-    tableTitle: "按机型与匹数计价",
-    tableBody:
-      "上表是最常见的工程。这里是同一份价目表，按您实际使用的机型细分 —— 因为 2.0 匹天花机与 1.0 匹壁挂机并不是同一个下午的活。",
-    colUnit: "机型",
-    colHp: "匹数",
-    colPrice: "价格",
+    quoteLine: "看场后报价",
     policiesTitle: "适用于本页所有价格的三条规则",
     policies: [
-      "检测费为 RM 88，若同次上门继续维修，该费用折抵账单。不会因为查出问题而收您两次钱。",
-      "定期清洗与年度合约在评估现场后按项目报价，不套用价目表。告知台数，我们会书面报价。",
-      "正常时间（周一至周六，上午 9 点至晚上 7 点）以外的工程须提前预约并另行报价。本页任何价格都不包含临时夜间上门，因为我们不提供这类服务。",
+      "只有一份价目表。服务页、估算器与您的报价单都读取同一张表，因此不可能互相矛盾。",
+      "当价目表对您的机器没有核准金额时，我们会明说并在看场后报价 —— 不会公布一个无法负责的数字。",
+      "额外材料按公开的每英尺、每套或每点费率计费；本页未列出的项目，会在施工前书面报价。",
     ],
   },
+} as const;
+
+/** Unit-shaped categories render one table each, grouped by equipment shape. */
+const unitCategories = [
+  "Normal Servicing",
+  "Chemical Wash",
+  "Chemical Overhaul",
+  "New Installation",
+  "Dismantling",
+] as const;
+
+/** Item-shaped categories render a flat table of item, basis and price. */
+const itemCategories = ["Gas & Troubleshooting", "Parts & Repairs", "PCB", "Compressor"] as const;
+
+const routeFor: Record<string, Parameters<typeof href>[1]> = {
+  "Normal Servicing": "servicing",
+  "Chemical Wash": "chemicalWash",
+  "Chemical Overhaul": "chemicalOverhaul",
+  "New Installation": "installation",
+  "Gas & Troubleshooting": "gasTopUp",
+  "Parts & Repairs": "repair",
+  PCB: "repair",
+  Compressor: "repair",
+  Dismantling: "installation",
 };
 
-/** Price rows — each maps to a service route and a verified starting figure. */
-const rows: {
-  route: (typeof services)[number]["route"];
-  price: string;
-  included: Record<Locale, string>;
-}[] = [
-  {
-    route: "servicing",
-    price: "RM 99",
-    included: {
-      en: "Wall 1.0–1.5 HP · filter, blower, coil face, drain flush, gas check",
-      ms: "Dinding 1.0–1.5 HP · penapis, blower, permukaan gegelung, saliran, semakan gas",
-      zh: "壁挂 1.0–1.5 匹 · 滤网、风轮、盘管表面、排水疏通、冷媒检查",
-    },
-  },
-  {
-    route: "chemicalWash",
-    price: "RM 160",
-    included: {
-      en: "Wall 1.0–1.5 HP · full dismantle, coil-safe wash, drain treatment, airflow test",
-      ms: "Dinding 1.0–1.5 HP · buka penuh, cucian selamat gegelung, rawatan saliran, ujian aliran",
-      zh: "壁挂 1.0–1.5 匹 · 整机拆洗、不伤盘管清洁、排水处理、风量测试",
-    },
-  },
-  {
-    route: "chemicalOverhaul",
-    price: "RM 220",
-    included: {
-      en: "Wall 1.0–1.5 HP · unit removed, coil front and back, recharge to weight",
-      ms: "Dinding 1.0–1.5 HP · unit ditanggalkan, gegelung depan dan belakang, isi semula ikut berat",
-      zh: "壁挂 1.0–1.5 匹 · 拆机、正反面盘管、按重量充注",
-    },
-  },
-  {
-    route: "installation",
-    price: "RM 250",
-    included: {
-      en: "Wall 1.0–1.5 HP labour · 7 ft pipe + wiring + drain, vacuum, commissioning",
-      ms: "Buruh dinding 1.0–1.5 HP · paip 7 kaki + pendawaian + saliran, vakum, pentauliahan",
-      zh: "壁挂 1.0–1.5 匹人工 · 7 英尺铜管＋电线＋排水管、抽真空、调试",
-    },
-  },
-  {
-    route: "gasTopUp",
-    price: "RM 130",
-    included: {
-      en: "R32 · wall 1.0–1.5 HP · leak test first, then recharge to pressure",
-      ms: "R32 · dinding 1.0–1.5 HP · ujian kebocoran dahulu, kemudian isi ke tekanan",
-      zh: "R32 · 壁挂 1.0–1.5 匹 · 先检漏，再按压力充注",
-    },
-  },
-  {
-    route: "repair",
-    price: "RM 88",
-    included: {
-      en: "Diagnostic · waived when the repair proceeds on the same visit",
-      ms: "Diagnostik · dikreditkan jika pembaikan diteruskan pada lawatan sama",
-      zh: "诊断 · 同次上门继续维修则折抵",
-    },
-  },
-  {
-    route: "maintenance",
-    price: "—",
-    included: {
-      en: "Annual contracts, priced per site after assessment",
-      ms: "Kontrak tahunan, dinilai mengikut tapak selepas penilaian",
-      zh: "年度合约，现场评估后按项目报价",
-    },
-  },
-];
+function PriceCell({ row, locale }: { row: PriceRow; locale: Locale }) {
+  const approved = hasApprovedPrice(row);
+  return (
+    <td
+      className={`whitespace-nowrap px-4 py-2.5 text-right text-[13px] sm:px-5 ${
+        approved ? "font-display font-bold text-ink-950" : "italic text-ink-500"
+      }`}
+    >
+      {approved ? priceText(row, locale) : CONTACT_FOR_QUOTATION[locale]}
+    </td>
+  );
+}
+
+function UnitTable({
+  category,
+  locale,
+  c,
+}: {
+  category: string;
+  locale: Locale;
+  c: (typeof copy)[Locale];
+}) {
+  const groups = unitGroups(category);
+  if (!groups.length) return null;
+
+  return (
+    <div className="overflow-hidden rounded-2xl border border-border bg-white shadow-soft">
+      <table className="w-full border-collapse text-left">
+        <caption className="sr-only">{categoryLabels[category][locale]}</caption>
+        <thead>
+          <tr className="bg-ink-950 text-white">
+            <th scope="col" className="px-4 py-3 text-[12.5px] font-semibold sm:px-5">
+              {c.colUnit}
+            </th>
+            <th scope="col" className="px-4 py-3 text-[12.5px] font-semibold sm:px-5">
+              {c.colCapacity}
+            </th>
+            <th scope="col" className="px-4 py-3 text-right text-[12.5px] font-semibold sm:px-5">
+              {c.colPrice}
+            </th>
+          </tr>
+        </thead>
+        <tbody>
+          {groups.map((group) => (
+            <GroupRows key={group.unitType} unitType={group.unitType} rows={group.rows} locale={locale} />
+          ))}
+        </tbody>
+      </table>
+    </div>
+  );
+}
+
+function GroupRows({
+  unitType,
+  rows,
+  locale,
+}: {
+  unitType: UnitType;
+  rows: PriceRow[];
+  locale: Locale;
+}) {
+  return (
+    <>
+      <tr className="border-t border-border bg-brand-50/60">
+        <th
+          scope="colgroup"
+          colSpan={3}
+          className="px-4 py-2 text-left text-[11.5px] font-bold uppercase tracking-wide text-brand-800 sm:px-5"
+        >
+          {unitTypeLabels[unitType][locale]}
+        </th>
+      </tr>
+      {rows.map((row) => (
+        <tr key={`${row.service}-${row.hp}`} className="border-t border-border/70">
+          <th
+            scope="row"
+            colSpan={2}
+            className="px-4 py-2.5 text-[12.5px] font-medium text-ink-700 sm:px-5"
+          >
+            {row.hp} HP
+          </th>
+          <PriceCell row={row} locale={locale} />
+        </tr>
+      ))}
+    </>
+  );
+}
+
+function ItemTable({
+  category,
+  locale,
+  c,
+}: {
+  category: string;
+  locale: Locale;
+  c: (typeof copy)[Locale];
+}) {
+  const rows = rowsInCategory(category);
+  if (!rows.length) return null;
+
+  return (
+    <div className="overflow-hidden rounded-2xl border border-border bg-white shadow-soft">
+      <table className="w-full border-collapse text-left">
+        <caption className="sr-only">{categoryLabels[category][locale]}</caption>
+        <thead>
+          <tr className="bg-ink-950 text-white">
+            <th scope="col" className="px-4 py-3 text-[12.5px] font-semibold sm:px-5">
+              {c.colItem}
+            </th>
+            <th scope="col" className="hidden px-4 py-3 text-[12.5px] font-semibold sm:table-cell sm:px-5">
+              {c.colBasis}
+            </th>
+            <th scope="col" className="px-4 py-3 text-right text-[12.5px] font-semibold sm:px-5">
+              {c.colPrice}
+            </th>
+          </tr>
+        </thead>
+        <tbody>
+          {rows.map((row) => (
+            <tr key={`${row.category}-${row.service}-${row.specification}`} className="border-t border-border first:border-t-0">
+              <th scope="row" className="px-4 py-2.5 text-[12.5px] font-medium text-ink-700 sm:px-5">
+                {row.service}
+              </th>
+              <td className="hidden px-4 py-2.5 text-[12px] text-ink-500 sm:table-cell sm:px-5">
+                {row.unit}
+              </td>
+              <PriceCell row={row} locale={locale} />
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  );
+}
 
 export function PricingPage({ locale }: { locale: Locale }) {
   const t = dictionaries[locale];
   const c = copy[locale];
+  const materialRows = rowsInCategory("Extra Materials");
+  const contractRows = rowsInCategory("Maintenance Contracts");
+
+  const offers = [
+    { key: "servicing", row: headline.servicing, route: "servicing" as const },
+    { key: "chemical-wash", row: headline.chemicalWash, route: "chemicalWash" as const },
+    { key: "chemical-overhaul", row: headline.chemicalOverhaul, route: "chemicalOverhaul" as const },
+    { key: "installation", row: headline.installation, route: "installation" as const },
+    { key: "gas", row: headline.gasTopUp, route: "gasTopUp" as const },
+    { key: "troubleshooting", row: headline.troubleshooting, route: "repair" as const },
+  ].filter((offer) => offer.row !== null);
 
   return (
     <>
@@ -188,12 +407,13 @@ export function PricingPage({ locale }: { locale: Locale }) {
           getPricingSchema({
             locale,
             path: href(locale, "pricing"),
-            offers: rows.map((row) => {
-              const service = services.find((item) => item.route === row.route);
+            offers: offers.map((offer) => {
+              const service = services.find((item) => item.route === offer.route);
               return {
-                name: service ? service.name[locale] : row.route,
-                description: row.included[locale],
-                price: row.price,
+                name: service ? service.name[locale] : offer.key,
+                description: categoryLabels[offer.row!.category][locale],
+                price: offer.row!.priceFrom,
+                unit: offer.row!.unit,
               };
             }),
           }),
@@ -217,54 +437,211 @@ export function PricingPage({ locale }: { locale: Locale }) {
       />
 
       <section className="bg-white py-12 sm:py-14 lg:py-16">
-        <div className="container-page">
-          <div className="overflow-hidden rounded-2xl border border-border shadow-soft">
-            <table className="w-full border-collapse text-left">
-              <caption className="sr-only">{c.title}</caption>
-              <thead>
-                <tr className="bg-ink-950 text-white">
-                  <th scope="col" className="px-4 py-3.5 text-[12.5px] font-semibold sm:px-5">
-                    {c.colService}
-                  </th>
-                  <th scope="col" className="hidden px-4 py-3.5 text-[12.5px] font-semibold md:table-cell sm:px-5">
-                    {c.colIncluded}
-                  </th>
-                  <th scope="col" className="px-4 py-3.5 text-right text-[12.5px] font-semibold sm:px-5">
-                    {c.colFrom}
-                  </th>
-                </tr>
-              </thead>
-              <tbody>
-                {rows.map((row, index) => {
-                  const service = services.find((item) => item.route === row.route);
-                  return (
-                    <tr key={row.route} className={index % 2 === 0 ? "bg-white" : "bg-muted/40"}>
-                      <td className="px-4 py-3.5 sm:px-5">
-                        {service ? (
-                          <Link
-                            href={href(locale, row.route)}
-                            className="font-semibold text-ink-900 underline-offset-4 hover:text-brand-700 hover:underline"
-                          >
-                            {service.name[locale]}
-                          </Link>
-                        ) : (
-                          <span className="font-semibold text-ink-900">{row.route}</span>
-                        )}
-                      </td>
-                      <td className="hidden px-4 py-3.5 text-[12.5px] leading-relaxed text-ink-600 md:table-cell sm:px-5">
-                        {row.included[locale]}
-                      </td>
-                      <td className="whitespace-nowrap px-4 py-3.5 text-right font-display text-[15px] font-bold text-ink-950 sm:px-5">
-                        {row.price}
-                      </td>
-                    </tr>
-                  );
-                })}
-              </tbody>
-            </table>
+        <div className="container-page space-y-12">
+          <p className="max-w-3xl text-[13px] leading-relaxed text-ink-600">{c.perUnitNote}</p>
+
+          {unitCategories.map((category) => (
+            <div key={category} id={category.toLowerCase().replace(/\s+/g, "-")}>
+              <h2 className="font-display text-xl font-extrabold tracking-tight text-ink-950 sm:text-2xl">
+                {routeFor[category] ? (
+                  <Link
+                    href={href(locale, routeFor[category])}
+                    className="underline-offset-4 hover:text-brand-700 hover:underline"
+                  >
+                    {categoryLabels[category][locale]}
+                  </Link>
+                ) : (
+                  categoryLabels[category][locale]
+                )}
+              </h2>
+              <div className="mt-4">
+                <UnitTable category={category} locale={locale} c={c} />
+              </div>
+            </div>
+          ))}
+
+          {/* Installation inclusions */}
+          <div className="rounded-2xl border border-brand-200 bg-brand-50/50 p-5 sm:p-6">
+            <h2 className="font-display text-xl font-extrabold tracking-tight text-ink-950">
+              {c.inclusionsTitle}
+            </h2>
+            <p className="mt-2 max-w-3xl text-[13px] leading-relaxed text-ink-700">{c.inclusionsBody}</p>
+            <ul className="mt-4 grid gap-2 sm:grid-cols-2">
+              {installationInclusions[locale].map((item) => (
+                <li key={item} className="flex items-start gap-2 text-[13px] text-ink-800">
+                  <Check aria-hidden className="mt-0.5 size-4 shrink-0 text-brand-700" />
+                  <span>{item}</span>
+                </li>
+              ))}
+            </ul>
+            <p className="mt-4 max-w-3xl text-[12.5px] leading-relaxed text-ink-600">
+              {installationExtrasNote[locale]}
+            </p>
           </div>
 
-          <div className="mt-5 flex flex-col gap-2.5 rounded-xl border border-brand-200 bg-brand-50/70 px-4 py-3 sm:flex-row sm:items-start">
+          {/* Overhaul composition */}
+          <div>
+            <h2 className="font-display text-xl font-extrabold tracking-tight text-ink-950 sm:text-2xl">
+              {c.overhaulTitle}
+            </h2>
+            <p className="mt-2.5 max-w-3xl text-[13px] leading-relaxed text-ink-600">{c.overhaulBody}</p>
+            <ul className="mt-4 grid gap-2 sm:grid-cols-3">
+              {["Dismantling", "Chemical Wash", "Reinstallation"].map((key) => (
+                <li key={key} className="rounded-xl border border-border bg-muted/40 px-4 py-3 text-[13px] text-ink-700">
+                  {categoryLabels[key][locale]}
+                </li>
+              ))}
+            </ul>
+          </div>
+
+          {/* Relocation — dismantling + RM 50 transport + installation, all approved */}
+          <div id="relocation">
+            <h2 className="font-display text-xl font-extrabold tracking-tight text-ink-950 sm:text-2xl">
+              {c.relocationTitle}
+            </h2>
+            <p className="mt-2.5 max-w-3xl text-[13px] leading-relaxed text-ink-600">{c.relocationBody}</p>
+            <ul className="mt-3 grid gap-2 sm:grid-cols-3">
+              {c.relocationComponents.map((item) => (
+                <li
+                  key={item}
+                  className="flex items-start gap-2 rounded-xl border border-border bg-muted/40 px-4 py-3 text-[13px] text-ink-700"
+                >
+                  <Check aria-hidden className="mt-0.5 size-4 shrink-0 text-brand-700" />
+                  <span>{item}</span>
+                </li>
+              ))}
+            </ul>
+            <div className="mt-4 overflow-x-auto rounded-2xl border border-border bg-white shadow-soft">
+              <table className="w-full border-collapse text-left">
+                <caption className="sr-only">{categoryLabels.Relocation[locale]}</caption>
+                <thead>
+                  <tr className="bg-ink-950 text-white">
+                    <th scope="col" className="px-4 py-3 text-[12px] font-semibold sm:px-5">
+                      {c.colUnit}
+                    </th>
+                    <th scope="col" className="px-4 py-3 text-[12px] font-semibold sm:px-5">
+                      {c.colCapacity}
+                    </th>
+                    <th scope="col" className="px-4 py-3 text-right text-[12px] font-semibold sm:px-5">
+                      {c.colDismantle}
+                    </th>
+                    <th scope="col" className="px-4 py-3 text-right text-[12px] font-semibold sm:px-5">
+                      {c.colTransport}
+                    </th>
+                    <th scope="col" className="px-4 py-3 text-right text-[12px] font-semibold sm:px-5">
+                      {c.colInstall}
+                    </th>
+                    <th scope="col" className="px-4 py-3 text-right text-[12px] font-semibold sm:px-5">
+                      {c.colTotal}
+                    </th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {relocationQuotes().map((quote) => (
+                    <tr key={`${quote.unitType}-${quote.hp}`} className="border-t border-border">
+                      <th scope="row" className="px-4 py-2.5 text-[12.5px] font-medium text-ink-700 sm:px-5">
+                        {unitTypeLabels[quote.unitType][locale]}
+                      </th>
+                      <td className="whitespace-nowrap px-4 py-2.5 text-[12.5px] text-ink-600 sm:px-5">
+                        {quote.hp} HP
+                      </td>
+                      <td className="whitespace-nowrap px-4 py-2.5 text-right text-[12.5px] text-ink-700 sm:px-5">
+                        {quote.dismantling ? priceText(quote.dismantling, locale) : "—"}
+                      </td>
+                      <td className="whitespace-nowrap px-4 py-2.5 text-right text-[12.5px] text-ink-700 sm:px-5">
+                        {ringgit(quote.transport)}
+                      </td>
+                      <td className="whitespace-nowrap px-4 py-2.5 text-right text-[12.5px] text-ink-700 sm:px-5">
+                        {spanText(quote.installations.map((row) => row.priceFrom))}
+                      </td>
+                      <td
+                        className={`whitespace-nowrap px-4 py-2.5 text-right text-[12.5px] sm:px-5 ${
+                          quote.complete ? "font-display font-bold text-ink-950" : "italic text-ink-500"
+                        }`}
+                      >
+                        {quote.complete
+                          ? spanText([quote.totalMin, quote.totalMax])
+                          : CONTACT_FOR_QUOTATION[locale]}
+                      </td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            <p className="mt-2.5 max-w-3xl text-[12.5px] leading-relaxed text-ink-600">
+              {c.relocationSamePlace}
+            </p>
+            <p className="mt-1.5 text-[11.5px] text-ink-500">{c.incompleteNote}</p>
+            <p className="mt-1 text-[11.5px] text-ink-500">{c.rangeNote}</p>
+          </div>
+
+          {itemCategories.map((category) => (
+            <div key={category} id={category.toLowerCase().replace(/[^a-z]+/g, "-")}>
+              <h2 className="font-display text-xl font-extrabold tracking-tight text-ink-950 sm:text-2xl">
+                {categoryLabels[category][locale]}
+              </h2>
+              <p className="mt-2.5 max-w-3xl text-[13px] leading-relaxed text-ink-600">
+                {category === "Gas & Troubleshooting"
+                  ? c.gasBody
+                  : category === "Parts & Repairs"
+                    ? c.partsBody
+                    : ""}
+              </p>
+              <div className="mt-4">
+                <ItemTable category={category} locale={locale} c={c} />
+              </div>
+            </div>
+          ))}
+
+          {/* Extra materials */}
+          <div id="extra-materials">
+            <h2 className="font-display text-xl font-extrabold tracking-tight text-ink-950 sm:text-2xl">
+              {c.materialsTitle}
+            </h2>
+            <p className="mt-2.5 max-w-3xl text-[13px] leading-relaxed text-ink-600">{c.materialsBody}</p>
+            <div className="mt-4">
+              <ItemTable category="Extra Materials" locale={locale} c={c} />
+            </div>
+            <p className="mt-2 text-[11.5px] text-ink-500">
+              {materialRows.length} {locale === "ms" ? "kadar diterbitkan" : locale === "zh" ? "项公开费率" : "published rates"}
+            </p>
+          </div>
+
+          {/* Maintenance contracts */}
+          <div id="maintenance-contracts">
+            <h2 className="font-display text-xl font-extrabold tracking-tight text-ink-950 sm:text-2xl">
+              {c.contractsTitle}
+            </h2>
+            <p className="mt-2.5 max-w-3xl text-[13px] leading-relaxed text-ink-600">{c.contractsBody}</p>
+            <div className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+              {contractRows.map((row) => (
+                <div key={row.service} className="rounded-2xl border border-border bg-white p-5 shadow-soft">
+                  <p className="text-[11.5px] font-semibold uppercase tracking-wide text-brand-700">
+                    {row.specification}
+                  </p>
+                  <h3 className="mt-1 font-display text-[15px] font-bold text-ink-950">{row.service}</h3>
+                  <p className="mt-2 font-display text-2xl font-extrabold text-ink-950">
+                    {priceText(row, locale)}
+                  </p>
+                  <p className="mt-1 text-[11.5px] text-ink-500">{row.unit}</p>
+                </div>
+              ))}
+            </div>
+          </div>
+
+          <div className="rounded-2xl border border-border bg-muted/50 p-5">
+            <h3 className="font-display text-[15px] font-bold text-ink-950">{c.policiesTitle}</h3>
+            <ul className="mt-3 space-y-2.5">
+              {c.policies.map((item) => (
+                <li key={item} className="flex items-start gap-2.5 text-[13px] leading-relaxed text-ink-700">
+                  <Check aria-hidden className="mt-0.5 size-4 shrink-0 text-brand-700" />
+                  <span>{item}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
+
+          <div className="flex flex-col gap-2.5 rounded-xl border border-brand-200 bg-brand-50/70 px-4 py-3 sm:flex-row sm:items-start">
             <Info aria-hidden className="mt-0.5 size-4 shrink-0 text-brand-600" />
             <div className="text-[12.5px] leading-relaxed text-ink-700">
               <p>{c.disclaimer}</p>
@@ -272,66 +649,15 @@ export function PricingPage({ locale }: { locale: Locale }) {
                 <ShieldCheck aria-hidden className="size-3.5" />
                 {c.warranty}
               </p>
-            </div>
-          </div>
-
-          {/* Per-unit price table */}
-          <div className="mt-12">
-            <h2 className="font-display text-2xl font-extrabold tracking-tight text-ink-950">
-              {c.tableTitle}
-            </h2>
-            <p className="mt-2.5 max-w-3xl text-[14px] leading-relaxed text-ink-600">{c.tableBody}</p>
-
-            <div className="mt-6 grid gap-5 md:grid-cols-2">
-              {unitPriceTable.map((group) => (
-                <div key={group.key} className="overflow-hidden rounded-2xl border border-border bg-white shadow-soft">
-                  <h3 className="bg-ink-950 px-4 py-2.5 font-display text-[13px] font-bold text-white sm:px-5">
-                    {group.title[locale]}
-                  </h3>
-                  <table className="w-full border-collapse text-left">
-                    <thead className="sr-only">
-                      <tr>
-                        <th scope="col">{c.colUnit}</th>
-                        <th scope="col">{c.colHp}</th>
-                        <th scope="col">{c.colPrice}</th>
-                      </tr>
-                    </thead>
-                    <tbody>
-                      {group.rows.map((row) => (
-                        <tr
-                          key={`${group.key}-${row.unit.en}-${row.hp}`}
-                          className="border-t border-border first:border-t-0"
-                        >
-                          <th scope="row" className="px-4 py-2.5 text-[12.5px] font-medium text-ink-700 sm:px-5">
-                            {row.unit[locale]}
-                          </th>
-                          <td className="whitespace-nowrap px-2 py-2.5 text-[12.5px] text-ink-500">{row.hp}</td>
-                          <td className="whitespace-nowrap px-4 py-2.5 text-right font-display text-[13px] font-bold text-ink-950 sm:px-5">
-                            {row.price}
-                          </td>
-                        </tr>
-                      ))}
-                    </tbody>
-                  </table>
-                </div>
-              ))}
-            </div>
-
-            <div className="mt-8 rounded-2xl border border-border bg-muted/50 p-5">
-              <h3 className="font-display text-[15px] font-bold text-ink-950">{c.policiesTitle}</h3>
-              <ul className="mt-3 space-y-2.5">
-                {c.policies.map((item) => (
-                  <li key={item} className="flex items-start gap-2.5 text-[13px] leading-relaxed text-ink-700">
-                    <Check aria-hidden className="mt-0.5 size-4 shrink-0 text-brand-700" />
-                    <span>{item}</span>
-                  </li>
-                ))}
-              </ul>
+              <p className="mt-1.5 text-[11.5px] text-ink-500">
+                {priceListMeta.currency} · {priceListMeta.coverage} ·{" "}
+                {locale === "ms" ? "dikemas kini" : locale === "zh" ? "更新于" : "updated"} {priceListMeta.retrieved}
+              </p>
             </div>
           </div>
 
           {/* Price factors */}
-          <div className="mt-12 grid gap-6 lg:grid-cols-[0.85fr_1.15fr] lg:gap-12">
+          <div className="grid gap-6 lg:grid-cols-[0.85fr_1.15fr] lg:gap-12">
             <div>
               <h2 className="font-display text-2xl font-extrabold tracking-tight text-ink-950">
                 {c.factorsTitle}
@@ -339,9 +665,7 @@ export function PricingPage({ locale }: { locale: Locale }) {
               <p className="mt-2.5 text-[14px] leading-relaxed text-ink-600">{c.factorsBody}</p>
 
               <div className="mt-6 rounded-2xl border border-border bg-muted/50 p-5">
-                <h3 className="font-display text-[14px] font-bold text-ink-950">
-                  {c.ctaTitle}
-                </h3>
+                <h3 className="font-display text-[14px] font-bold text-ink-950">{c.ctaTitle}</h3>
                 <p className="mt-1.5 text-[12.5px] leading-relaxed text-ink-600">{c.ctaBody}</p>
                 <Link
                   href={href(locale, "contact")}

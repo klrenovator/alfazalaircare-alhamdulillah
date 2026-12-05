@@ -8,13 +8,13 @@
  * price. Changing one figure here updates every tool page in all three
  * languages at the next build.
  *
- * PRICES: the numbers in `servicePrices` are transcribed from
- * `lib/content/pricing.ts` (`unitPriceTable`), which is the verified company
- * price list. If that table changes, change this one with it — the audit
- * script (`.qa/tools.mjs`) fails when the two disagree.
+ * PRICES: `servicePrices.table` is generated at import time from `lib/pricing`,
+ * the typed transcription of the owner spreadsheet. No amount is typed here, so
+ * the calculators and the pricing page cannot disagree.
  */
 
 import type { Locale } from "@/lib/i18n/config";
+import { calculatorTable, priceOf } from "@/lib/pricing";
 
 /** Malaysian domestic tariff assumptions. Editable, and disclosed on-page. */
 export const energyDefaults = {
@@ -102,12 +102,20 @@ export const hpLadder = [0.75, 1, 1.25, 1.5, 1.75, 2, 2.5, 3, 3.5, 4, 5] as cons
 export const BTU_PER_HP = 9000;
 
 /**
- * Verified service prices, per unit, in RM.
+ * Service prices for the estimators, read from the master price list.
  *
- * Key format: `<serviceKey>|<unitType>|<hpBracket>`. Values are the numbers
- * from `unitPriceTable`; where the published table has a range, the lower
- * figure is used and the page says so.
+ * There is no figure typed in this file. `calculatorTable()` builds the
+ * service → unit → HP matrix from `lib/pricing`, which is the typed
+ * transcription of the owner spreadsheet, and withheld rows are absent by
+ * construction — so a calculator can only show a price the owner approved.
  */
+const callOutFee = priceOf("Basic troubleshooting");
+if (callOutFee === null) {
+  throw new Error("Master price list: Basic troubleshooting has no approved price.");
+}
+
+export const unitTypes = ["wall", "cassette", "floor", "window"] as const;
+
 export const servicePrices = {
   key: {
     servicing: "servicing",
@@ -118,39 +126,17 @@ export const servicePrices = {
   /** Service types the servicing estimator offers. */
   serviceTypes: ["servicing", "chemicalWash", "chemicalOverhaul"] as const,
   /** Unit shapes the estimators offer. */
-  unitTypes: ["wall", "cassette", "floor", "window"] as const,
-  /** HP brackets exactly as published on the pricing page. */
-  hpBrackets: ["1.0–1.5", "2.0–2.5", "3.0–3.5", "2.0–3.0", "3.5–5.0", "3.0–5.0", "1.0–2.0", "3.0"] as const,
+  unitTypes,
   /**
-   * `null` means "this combination is not on the published price list" — the
-   * tool then says the figure has to be quoted after a look at the unit
-   * instead of inventing one.
+   * `undefined` means the combination carries no approved price — the tool then
+   * shows the quotation line instead of inventing a figure.
    */
-  table: {
-    servicing: {
-      wall: { "1.0–1.5": 99, "2.0–2.5": 150, "3.0–3.5": 180 },
-      cassette: { "1.0–1.5": 150, "2.0–3.0": 200, "3.5–5.0": 250 },
-    },
-    chemicalWash: {
-      wall: { "1.0–1.5": 160, "2.0–2.5": 220, "3.0–3.5": 250 },
-      cassette: { "1.0–1.5": 220, "2.0–3.0": 280 },
-      floor: { "3.0–5.0": 320 },
-      window: { "1.0–2.0": 130 },
-    },
-    chemicalOverhaul: {
-      wall: { "1.0–1.5": 220, "2.0–2.5": 280, "3.0": 350 },
-      cassette: { "1.0–3.0": 380 },
-    },
-    installation: {
-      wall: { "1.0–1.5": 250, "2.0–2.5": 280, "3.0–3.5": 350 },
-      cassette: { "1.0–1.5": 250, "2.0–3.0": 350 },
-    },
-  } as Record<string, Partial<Record<string, Record<string, number>>>>,
-  /** Diagnostic fee, credited against the repair when the job goes ahead. */
-  diagnosticFee: 88,
-  /** What the installation labour price includes, beyond the first 7 ft. */
+  table: calculatorTable(),
+  /** Call-out fee, credited against the repair when the job goes ahead. */
+  diagnosticFee: callOutFee,
+  /** What the installation price includes, beyond the first 7 ft. */
   includedPipeFeet: 7,
-} as const;
+};
 
 /** Unit-type labels, shared by every estimator. */
 export const unitTypeLabels: Record<(typeof servicePrices.unitTypes)[number], Record<Locale, string>> = {

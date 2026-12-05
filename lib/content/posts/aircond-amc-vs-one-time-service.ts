@@ -42,7 +42,7 @@ const post: BlogPost = {
       {
         heading: "The arithmetic, without the sales pitch",
         paragraphs: [
-          "Take one wall unit in a bedroom. On our list, four services a year at RM99 each is RM396; two services plus one chemical wash is RM358. A contract that charges more than the visits you actually need is not a saving, it is a subscription.",
+          "Take one wall unit in a bedroom. On our list, four services a year at RM 120 each is RM 480; two services plus one chemical wash is RM 400. A contract that charges more than the visits you actually need is not a saving, it is a subscription.",
           "The contract wins when it bundles the chemical wash, because that is the expensive visit and the one people skip. It also wins when you have several units, because scheduling four units separately is the kind of admin that gets postponed for two years.",
         ],
       },
@@ -130,7 +130,7 @@ const post: BlogPost = {
       {
         heading: "Kiraannya, tanpa jualan",
         paragraphs: [
-          "Ambil satu unit dinding di bilik tidur. Pada senarai kami, empat servis setahun pada RM99 setiap satu ialah RM396; dua servis serta satu cucian kimia ialah RM358. Kontrak yang mengenakan lebih daripada lawatan yang anda benar-benar perlukan bukan penjimatan, ia langganan.",
+          "Ambil satu unit dinding di bilik tidur. Pada senarai kami, empat servis setahun pada RM 120 setiap satu ialah RM 480; dua servis serta satu cucian kimia ialah RM 400. Kontrak yang mengenakan lebih daripada lawatan yang anda benar-benar perlukan bukan penjimatan, ia langganan.",
           "Kontrak menang apabila ia menggabungkan cucian kimia, kerana itulah lawatan mahal yang orang selalu langkau. Ia juga menang apabila anda ada beberapa unit, kerana menjadualkan empat unit berasingan ialah kerja pentadbiran yang ditangguh dua tahun.",
         ],
       },
@@ -218,7 +218,7 @@ const post: BlogPost = {
       {
         heading: "算一算，不带推销",
         paragraphs: [
-          "以睡房一台壁挂机为例。按我们的价目，一年四次保养、每次 RM99，是 RM396；两次保养加一次化学清洗，是 RM358。一个收得比您实际需要的次数还贵的合约，不是省钱，是订阅。",
+          "以睡房一台壁挂机为例。按我们的价目，一年四次保养、每次 RM 120，是 RM 480；两次保养加一次化学清洗，是 RM 400。一个收得比您实际需要的次数还贵的合约，不是省钱，是订阅。",
           "合约会在「包含化学清洗」时划算 —— 那是贵的那次，也是大家最爱跳过的那次。多台机器时也划算，因为分四次预约，这种琐事一拖就是两年。",
         ],
       },

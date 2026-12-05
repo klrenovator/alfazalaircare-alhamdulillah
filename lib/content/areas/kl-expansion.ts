@@ -134,7 +134,7 @@ export const bukitJalil: AreaContent = {
       {
         question: "Can you do all eight rooms in one student rental block?",
         answer:
-          "Yes, and it is the cheapest way to do it. Eight wall-mounted units in one block is a half-day job at RM99 per unit, and the filters, drain and blower all get done in the same pass. Booking between tenancies is better than mid-semester, because a wet wash needs the room empty for a few hours.",
+          "Yes, and it is the cheapest way to do it. Eight wall-mounted units in one block is a half-day job at RM 120 per unit, and the filters, drain and blower all get done in the same pass. Booking between tenancies is better than mid-semester, because a wet wash needs the room empty for a few hours.",
       },
       {
         question: "My Bukit Jalil unit is still under the developer's defect period. Should I wait?",
@@ -146,7 +146,7 @@ export const bukitJalil: AreaContent = {
       {
         question: "Bolehkah anda buat kelapan-lapan bilik dalam satu blok sewa pelajar?",
         answer:
-          "Boleh, dan itu cara paling murah. Lapan unit dinding dalam satu blok ialah kerja setengah hari pada RM99 seunit, dan penapis, saliran serta blower dibuat dalam satu pusingan. Menempah antara penyewa lebih baik daripada pertengahan semester, kerana cucian basah memerlukan bilik kosong beberapa jam.",
+          "Boleh, dan itu cara paling murah. Lapan unit dinding dalam satu blok ialah kerja setengah hari pada RM 120 seunit, dan penapis, saliran serta blower dibuat dalam satu pusingan. Menempah antara penyewa lebih baik daripada pertengahan semester, kerana cucian basah memerlukan bilik kosong beberapa jam.",
       },
       {
         question: "Unit saya di Bukit Jalil masih dalam tempoh kecacatan pemaju. Patut tunggu?",
@@ -158,7 +158,7 @@ export const bukitJalil: AreaContent = {
       {
         question: "一整栋学生出租屋的八间房，能一次做完吗？",
         answer:
-          "能，而且这样最便宜。同一栋八台壁挂机是半天工程，每台 RM99，滤网、排水与风轮一次过做完。在换租客之间预约比学期中好，因为水洗后房间要空几个小时。",
+          "能，而且这样最便宜。同一栋八台壁挂机是半天工程，每台 RM 120，滤网、排水与风轮一次过做完。在换租客之间预约比学期中好，因为水洗后房间要空几个小时。",
       },
       {
         question: "我在武吉加里尔的机组还在发展商缺陷保修期内，要不要等？",

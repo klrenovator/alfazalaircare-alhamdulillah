@@ -649,19 +649,19 @@ export const setapak: AreaContent = {
     en: [
       {
         question: "Can you clean a block of student rooms in Setapak in one visit?",
-        answer: "Yes, and Setapak is where it makes the most difference. Rooms around the campus are let individually, each with a 1.0 HP unit, and nobody washes a filter between tenants. Eight rooms in one building is a half-day at RM99 each, and booking between intakes means the rooms are empty while they dry.",
+        answer: "Yes, and Setapak is where it makes the most difference. Rooms around the campus are let individually, each with a 1.0 HP unit, and nobody washes a filter between tenants. Eight rooms in one building is a half-day at RM 120 each, and booking between intakes means the rooms are empty while they dry.",
       },
     ],
     ms: [
       {
         question: "Bolehkah anda mencuci sekumpulan bilik pelajar di Setapak dalam satu lawatan?",
-        answer: "Boleh, dan di Setapak kesannya paling besar. Bilik di sekitar kampus disewakan secara individu, masing-masing dengan unit 1.0 HP, dan tiada siapa mencuci penapis antara penyewa. Lapan bilik dalam satu bangunan ialah setengah hari pada RM99 seunit, dan menempah antara pengambilan bermakna bilik kosong semasa dikeringkan.",
+        answer: "Boleh, dan di Setapak kesannya paling besar. Bilik di sekitar kampus disewakan secara individu, masing-masing dengan unit 1.0 HP, dan tiada siapa mencuci penapis antara penyewa. Lapan bilik dalam satu bangunan ialah setengah hari pada RM 120 seunit, dan menempah antara pengambilan bermakna bilik kosong semasa dikeringkan.",
       },
     ],
     zh: [
       {
         question: "文良港的学生房间可以一趟做一整批吗？",
-        answer: "可以，而且在文良港差别最大。校园周边的房间按间出租，每间一台 1.0 HP，换租客之间没人洗滤网。一栋八间是半天工程，每台 RM99；在一批租客之间做，房间是空的，正好晾干。",
+        answer: "可以，而且在文良港差别最大。校园周边的房间按间出租，每间一台 1.0 HP，换租客之间没人洗滤网。一栋八间是半天工程，每台 RM 120；在一批租客之间做，房间是空的，正好晾干。",
       },
     ],
   },

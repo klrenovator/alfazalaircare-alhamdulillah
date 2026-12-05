@@ -475,7 +475,7 @@ export const cyberjaya: AreaContent = {
       },
       {
         question: "What does a Cyberjaya apartment or office suite cost to service?",
-        answer: "A wall-mounted unit in an apartment or office suite is RM99 to service and RM160 for a chemical wash. Multi-split suites are quoted per indoor unit, and the outdoor unit is priced separately when it needs coil cleaning. The one-month workmanship warranty applies to every unit we touch.",
+        answer: "A wall-mounted unit in an apartment or office suite is RM 120 to service and RM 160 for a chemical wash. Multi-split suites are quoted per indoor unit, and the outdoor unit is priced separately when it needs coil cleaning. The one-month workmanship warranty applies to every unit we touch.",
       },
     ],
     ms: [
@@ -485,7 +485,7 @@ export const cyberjaya: AreaContent = {
       },
       {
         question: "Berapa kos servis apartmen atau bilik pejabat di Cyberjaya?",
-        answer: "Unit dinding di apartmen atau bilik pejabat ialah RM99 untuk servis dan RM160 untuk cuci kimia. Suite multi-split disebut mengikut unit dalaman, dan unit luar disebut berasingan jika gegelungnya perlu dicuci. Waranti kerja tangan satu bulan terpakai pada setiap unit yang kami sentuh.",
+        answer: "Unit dinding di apartmen atau bilik pejabat ialah RM 120 untuk servis dan RM 160 untuk cuci kimia. Suite multi-split disebut mengikut unit dalaman, dan unit luar disebut berasingan jika gegelungnya perlu dicuci. Waranti kerja tangan satu bulan terpakai pada setiap unit yang kami sentuh.",
       },
     ],
     zh: [
@@ -495,7 +495,7 @@ export const cyberjaya: AreaContent = {
       },
       {
         question: "赛城的公寓或办公室套间清洗多少钱？",
-        answer: "公寓或办公室套间的壁挂机组清洗 RM99、化学清洗 RM160。多联机套间按每台室内机计，室外机若需要清洗盘管则另行报价。我们动过的每一台机组都包含一个月的工艺保修。",
+        answer: "公寓或办公室套间的壁挂机组清洗 RM 120、化学清洗 RM 160。多联机套间按每台室内机计，室外机若需要清洗盘管则另行报价。我们动过的每一台机组都包含一个月的工艺保修。",
       },
     ],
   },
@@ -972,7 +972,7 @@ export const sunway: AreaContent = {
       },
       {
         question: "What does a normal Bandar Sunway job cost?",
-        answer: "A wall-mounted unit is RM99 to service, RM160 for a chemical wash and RM220 for a chemical overhaul. Ceiling cassettes take longer because the ceiling void and drain pan both need opening, so they are quoted after we see the installation. The workmanship warranty is one month on every job.",
+        answer: "A wall-mounted unit is RM 120 to service, RM 160 for a chemical wash and RM 640 for a chemical overhaul. Ceiling cassettes take longer because the ceiling void and drain pan both need opening, so they are quoted after we see the installation. The workmanship warranty is one month on every job.",
       },
     ],
     ms: [
@@ -982,7 +982,7 @@ export const sunway: AreaContent = {
       },
       {
         question: "Berapa kos kerja biasa di Bandar Sunway?",
-        answer: "Unit dinding RM99 untuk servis, RM160 cuci kimia dan RM220 overhaul kimia. Kaset siling mengambil masa lebih lama kerana ruang siling dan dulang takungan perlu dibuka, jadi ia disebut harga selepas kami lihat pemasangannya. Waranti kerja tangan ialah satu bulan untuk setiap kerja.",
+        answer: "Unit dinding RM 120 untuk servis, RM 160 cuci kimia dan RM 640 overhaul kimia. Kaset siling mengambil masa lebih lama kerana ruang siling dan dulang takungan perlu dibuka, jadi ia disebut harga selepas kami lihat pemasangannya. Waranti kerja tangan ialah satu bulan untuk setiap kerja.",
       },
     ],
     zh: [
@@ -992,7 +992,7 @@ export const sunway: AreaContent = {
       },
       {
         question: "双威城一般的工程收费多少？",
-        answer: "壁挂式机组清洗 RM99、化学清洗 RM160、化学大修 RM220。天花板嵌入式机组因为要打开天花板夹层与接水盘，耗时更长，看过现场安装后才报价。每一项工程的工艺保修都是一个月。",
+        answer: "壁挂式机组清洗 RM 120、化学清洗 RM 160、化学大修 RM 640。天花板嵌入式机组因为要打开天花板夹层与接水盘，耗时更长，看过现场安装后才报价。每一项工程的工艺保修都是一个月。",
       },
     ],
   },

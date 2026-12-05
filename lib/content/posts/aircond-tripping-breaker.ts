@@ -48,7 +48,7 @@ const post: BlogPost = {
         heading: "Cause two: the run capacitor",
         paragraphs: [
           "A weak capacitor means the compressor cannot start cleanly, so it draws locked-rotor current until the breaker gives up. The symptom is a hum, a click, and no cooling — sometimes after the unit has been fine for years.",
-          "This is one of the cheapest repairs in air-conditioning, usually RM80 to RM150 including labour, and it should be the first thing checked on a unit that trips at start-up.",
+          "This is one of the cheapest repairs in air-conditioning, usually RM 180 to RM 230 including labour, and it should be the first thing checked on a unit that trips at start-up.",
           "Never accept a compressor replacement quote without a capacitor test on the invoice. It is the classic misdiagnosis, and it is not always deliberate — a tired technician guesses.",
         ],
       },
@@ -128,7 +128,7 @@ const post: BlogPost = {
         heading: "Punca dua: kapasitor larian",
         paragraphs: [
           "Kapasitor lemah bermakna pemampat tidak boleh mula dengan bersih, jadi ia menarik arus terkunci sehingga pemutus menyerah. Gejalanya ialah dengung, klik, dan tiada penyejukan — kadangkala selepas unit berfungsi baik bertahun-tahun.",
-          "Ini antara pembaikan termurah dalam penghawa dingin, biasanya RM80 hingga RM150 termasuk buruh, dan ia patut diperiksa pertama pada unit yang trip semasa mula.",
+          "Ini antara pembaikan termurah dalam penghawa dingin, biasanya RM 180 hingga RM 230 termasuk buruh, dan ia patut diperiksa pertama pada unit yang trip semasa mula.",
           "Jangan terima sebut harga penggantian pemampat tanpa ujian kapasitor pada invois. Itu salah diagnosis klasik, dan ia tidak semestinya sengaja — juruteknik yang letih meneka.",
         ],
       },
@@ -208,7 +208,7 @@ const post: BlogPost = {
         heading: "原因二：运行电容",
         paragraphs: [
           "电容弱，压缩机就起不来，会一直拉堵转电流，直到断路器放弃。症状是嗡一声、咔一下，然后不冷 —— 有时机器已经正常用了好几年。",
-          "这是冷气里最便宜的维修之一，连工钱一般 RM80 到 RM150；对「一开就跳」的机器，这应该是第一个查的东西。",
+          "这是冷气里最便宜的维修之一，连工钱一般 RM 180 到 RM 230；对「一开就跳」的机器，这应该是第一个查的东西。",
           "没有电容测试记录就让你换压缩机的报价，不要接。这是最经典的误判，而且不一定是故意的 —— 累了就靠猜。",
         ],
       },

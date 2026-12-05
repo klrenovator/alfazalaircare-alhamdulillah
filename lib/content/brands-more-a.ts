@@ -249,7 +249,7 @@ export const haier: BrandContent = {
       {
         question: "Does a Haier cost more to service than a Daikin?",
         answer:
-          "No. Servicing is priced by the job, not the badge: chemical wash from RM160, overhaul from RM220. Repairs differ because the parts differ.",
+          "No. Servicing is priced by the job, not the badge: chemical wash from RM 160, overhaul from RM 640. Repairs differ because the parts differ.",
       },
     ],
     ms: [
@@ -266,7 +266,7 @@ export const haier: BrandContent = {
       {
         question: "Adakah Haier lebih mahal untuk diservis berbanding Daikin?",
         answer:
-          "Tidak. Servis dihargakan mengikut kerja, bukan jenama: cuci chemical dari RM160, overhaul dari RM220. Pembaikan berbeza kerana alat gantinya berbeza.",
+          "Tidak. Servis dihargakan mengikut kerja, bukan jenama: cuci kimia dari RM 160, overhaul dari RM 640. Pembaikan berbeza kerana alat gantinya berbeza.",
       },
     ],
     zh: [
@@ -283,7 +283,7 @@ export const haier: BrandContent = {
       {
         question: "海尔保养会比大金贵吗？",
         answer:
-          "不会。保养是按活收费，不是按牌子：化学清洗 RM160 起，深度翻新 RM220 起。维修价钱不同，是因为零件不同。",
+          "不会。保养是按活收费，不是按牌子：化学清洗 RM 160 起，化学大修 RM 640 起。维修价钱不同，是因为零件不同。",
       },
     ],
   },

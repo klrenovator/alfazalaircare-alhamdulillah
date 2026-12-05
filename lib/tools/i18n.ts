@@ -211,7 +211,7 @@ export function fmt(value: number, locale: Locale, decimals = 0): string {
   }).format(value);
 }
 
-/** Format ringgit, e.g. `RM 1,647.36`. */
+/** Format ringgit: whole values keep their value, decimals keep two places. */
 export function ringgit(value: number, locale: Locale, decimals = 2): string {
   return `RM ${fmt(value, locale, decimals)}`;
 }

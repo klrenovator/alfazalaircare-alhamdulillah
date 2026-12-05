@@ -47,7 +47,7 @@ const post: BlogPost = {
       {
         heading: "What it costs",
         paragraphs: [
-          "A chemical service on a window unit is typically RM120 to RM160, usually done at your premises with the unit on a sheet, or at the workshop if you can carry it. A basic clean is around RM90 to RM110.",
+          "Window units are priced separately from splits, and our rate card does not yet carry an approved window figure — so we quote it after seeing the unit rather than publishing a number we would have to change. The work is usually done at your premises with the unit on a sheet, or at the workshop if you can carry it in.",
           "Repairs are usually cheaper than on a split: a capacitor, a fan motor, a thermostat or a starting relay are all accessible without opening a sealed system, which is why window units can be kept alive for years.",
           "The exception is a gas leak. Once a window unit loses its charge, the repair involves finding the leak in a rusty coil, and on an older machine that is rarely worth it.",
         ],
@@ -63,9 +63,9 @@ const post: BlogPost = {
       {
         heading: "Replacing or keeping",
         paragraphs: [
-          "The rule of thumb: if the chassis is sound and the repair is under about RM250, repair it. A window unit that cools is worth more than the scrap value of its copper.",
+          "The rule of thumb: if the chassis is sound and the repair is under about RM 250, repair it. A window unit that cools is worth more than the scrap value of its copper.",
           "If the casing is rusted through, the coil is leaking, or the compressor has failed on a unit over eight years old, replace it. At that point you are paying for a repair on a machine that will need another one next year.",
-          "When you replace, consider a 1.0 HP inverter split if the room is used daily. The purchase price is higher, but the running cost difference of roughly RM40 to RM50 a month pays it back within a few years, and the noise difference is immediate.",
+          "When you replace, consider a 1.0 HP inverter split if the room is used daily. The purchase price is higher, but the running cost difference of roughly RM 40 to RM 50 a month pays it back within a few years, and the noise difference is immediate.",
         ],
       },
       {
@@ -127,7 +127,7 @@ const post: BlogPost = {
       {
         heading: "Berapa kosnya",
         paragraphs: [
-          "Servis kimia unit tingkap lazimnya RM120 hingga RM160, biasanya dilakukan di premis anda dengan unit di atas sheet, atau di bengkel jika anda boleh membawanya. Cucian asas sekitar RM90 hingga RM110.",
+          "Unit tingkap dinilai berasingan daripada split, dan kad kadar kami belum mempunyai angka tingkap yang diluluskan — jadi kami sebut harga selepas melihat unit dan bukan menerbitkan angka yang perlu diubah kemudian. Kerja biasanya dibuat di premis anda dengan unit di atas alas, atau di bengkel jika anda boleh membawanya.",
           "Pembaikan biasanya lebih murah daripada split: kapasitor, motor kipas, termostat atau relay permulaan semuanya boleh dicapai tanpa membuka sistem tertutup, sebab itu unit tingkap boleh dihidupkan bertahun-tahun.",
           "Pengecualiannya ialah kebocoran gas. Sebaik unit tingkap kehilangan cas, pembaikan melibatkan pencarian kebocoran dalam gegelung berkarat, dan pada mesin lama itu jarang berbaloi.",
         ],
@@ -143,9 +143,9 @@ const post: BlogPost = {
       {
         heading: "Mengganti atau menyimpan",
         paragraphs: [
-          "Petua mudah: jika casis kukuh dan pembaikan di bawah kira-kira RM250, baiki. Unit tingkap yang menyejukkan lebih bernilai daripada nilai besi buruk tembaganya.",
+          "Petua mudah: jika casis kukuh dan pembaikan di bawah kira-kira RM 250, baiki. Unit tingkap yang menyejukkan lebih bernilai daripada nilai besi buruk tembaganya.",
           "Jika selongsong berkarat habis, gegelung bocor, atau pemampat gagal pada unit berusia lebih lapan tahun, ganti. Pada tahap itu anda membayar pembaikan pada mesin yang akan perlukan satu lagi tahun depan.",
-          "Apabila mengganti, pertimbangkan split inverter 1.0 HP jika bilik digunakan setiap hari. Harga belian lebih tinggi, tetapi perbezaan kos operasi sekitar RM40 hingga RM50 sebulan membayarnya balik dalam beberapa tahun, dan perbezaan bunyinya serta-merta.",
+          "Apabila mengganti, pertimbangkan split inverter 1.0 HP jika bilik digunakan setiap hari. Harga belian lebih tinggi, tetapi perbezaan kos operasi sekitar RM 40 hingga RM 50 sebulan membayarnya balik dalam beberapa tahun, dan perbezaan bunyinya serta-merta.",
         ],
       },
       {
@@ -207,7 +207,7 @@ const post: BlogPost = {
       {
         heading: "多少钱",
         paragraphs: [
-          "窗机化学清洗一般 RM120 到 RM160，通常在你家铺张布就地做，你能搬的话也可以送到工场。基本清洗约 RM90 到 RM110。",
+          "窗机与分体机分开计价，而我们的价目表目前还没有核准的窗机金额 —— 所以看过机器后才报价，而不是公布一个之后必须更改的数字。工程通常在你家铺张布就地做，你能搬的话也可以送到工场。",
           "维修通常比挂机便宜：电容、风扇马达、温控器、启动继电器，都不用开密闭系统就能换 —— 所以窗机可以一年一年地活着。",
           "例外是漏冷媒。窗机一掉压，就得在锈掉的盘管里找漏点；老机器上，这件事几乎不值得做。",
         ],
@@ -223,9 +223,9 @@ const post: BlogPost = {
       {
         heading: "修还是换",
         paragraphs: [
-          "经验法则：机壳还好、维修费在 RM250 以内，就修。一台还会冷的窗机，比它那点铜的废料价有价值得多。",
+          "经验法则：机壳还好、维修费在 RM 250 以内，就修。一台还会冷的窗机，比它那点铜的废料价有价值得多。",
           "机壳锈穿、盘管漏、八年以上的机器压缩机坏了，就换。到了那一步，你是在替一台明年还要再修一次的机器付钱。",
-          "换的时候，房间天天用就考虑 1.0 匹变频挂机。买价高，但每月大约 RM40 到 RM50 的电费差，几年就回来了；安静这件事，是立刻感觉得到的。",
+          "换的时候，房间天天用就考虑 1.0 匹变频挂机。买价高，但每月大约 RM 40 到 RM 50 的电费差，几年就回来了；安静这件事，是立刻感觉得到的。",
         ],
       },
       {

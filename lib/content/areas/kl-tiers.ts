@@ -124,7 +124,7 @@ export const sentul: AreaContent = {
     en: [
       {
         question: "Do PPR flats and the new towers here cost different prices?",
-        answer: "No. Price follows unit type, capacity and access — not the postcode. A 1.0HP wall unit in a PPR block is the same RM99 as one in a new tower; what changes is how long the visit takes, because a tower needs a lift booking and a walk-up does not.",
+        answer: "No. Price follows unit type, capacity and access — not the postcode. A 1.0HP wall unit in a PPR block is the same RM 120 as one in a new tower; what changes is how long the visit takes, because a tower needs a lift booking and a walk-up does not.",
       },
       {
         question: "The wiring in these old quarters looks original. Is it safe to wash the unit?",
@@ -134,7 +134,7 @@ export const sentul: AreaContent = {
     ms: [
       {
         question: "Adakah flat PPR dan menara baharu di sini berbeza harga?",
-        answer: "Tidak. Harga mengikut jenis unit, kapasiti dan akses — bukan poskod. Unit dinding 1.0HP di blok PPR ialah RM99 yang sama seperti di menara baharu; yang berubah ialah tempoh lawatan, kerana menara perlukan tempahan lif dan rumah walk-up tidak.",
+        answer: "Tidak. Harga mengikut jenis unit, kapasiti dan akses — bukan poskod. Unit dinding 1.0HP di blok PPR ialah RM 120 yang sama seperti di menara baharu; yang berubah ialah tempoh lawatan, kerana menara perlukan tempahan lif dan rumah walk-up tidak.",
       },
       {
         question: "Pendawaian di kuarters lama ini nampak asal. Selamatkah dicuci?",
@@ -144,7 +144,7 @@ export const sentul: AreaContent = {
     zh: [
       {
         question: "PPR 组屋和新的高楼，价格不一样吗？",
-        answer: "一样。价格看机型、匹数和进场难度，不看地址。PPR 组屋的 1.0 匹壁挂机是 RM99，新大楼里也是 RM99；差别在耗时 —— 大楼要预约电梯，走楼梯的组屋不用。",
+        answer: "一样。价格看机型、匹数和进场难度，不看地址。PPR 组屋的 1.0 匹壁挂机是 RM 120，新大楼里也是 RM 120；差别在耗时 —— 大楼要预约电梯，走楼梯的组屋不用。",
       },
       {
         question: "这些老街区的电线看起来还是原装的，能安全清洗吗？",

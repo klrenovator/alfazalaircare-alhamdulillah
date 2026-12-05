@@ -73,7 +73,7 @@ const post: BlogPost = {
         paragraphs: [
           "\"Best air-cond service near me\" is answered online mostly by listicles that were paid for. Treat every list that ranks a company first while describing it in the same words as its own website as an advertisement.",
           "The honest test of best is boring: did they diagnose before quoting, did the price match the invoice, did the fault stay fixed, and would you call them again? That is what the three-star reviews are telling you.",
-          "Start a new workshop with one unit and a basic service. If they are careful with a RM99 job, they will be careful with a RM220 overhaul. If they are careless with the small job, no discount is worth the risk.",
+          "Start a new workshop with one unit and a basic service. If they are careful with a RM 120 job, they will be careful with a RM 640 overhaul. If they are careless with the small job, no discount is worth the risk.",
         ],
       },
       {
@@ -100,7 +100,7 @@ const post: BlogPost = {
           rows: [
             ["A map with a 20 km circle", "A template, generated for every city", "Which street did you last work on here?"],
             ["\"Serving all of Klang Valley\"", "No stated boundary", "Do you charge travel to my postcode?"],
-            ["Prices \"from RM49\"", "A filter rinse, not a service", "What exactly is included at that price?"],
+            ["Prices \"from RM 49\"", "A filter rinse, not a service", "What exactly is included at that price?"],
             ["No address, no registration", "A lead broker or a one-man operation", "Can the invoice carry a company number?"],
             ["A named technician and a vehicle", "A workshop with its own crew", "Is that the person coming to my unit?"],
           ],
@@ -153,7 +153,7 @@ const post: BlogPost = {
         paragraphs: [
           "\"Servis aircond terbaik berhampiran saya\" dijawab dalam talian kebanyakannya oleh senarai yang dibayar. Anggap setiap senarai yang meletakkan sebuah syarikat di tempat pertama sambil menerangkannya dengan kata-kata yang sama seperti laman webnya sendiri sebagai iklan.",
           "Ujian jujur untuk terbaik itu membosankan: adakah mereka mendiagnosis sebelum menyebut harga, adakah harga sepadan dengan invois, adakah kerosakan kekal dibaiki, dan adakah anda akan menghubungi mereka lagi? Itulah yang diberitahu oleh ulasan tiga bintang.",
-          "Mulakan bengkel baharu dengan satu unit dan servis asas. Jika mereka berhati-hati dengan kerja RM99, mereka akan berhati-hati dengan overhaul RM220. Jika mereka cuai dengan kerja kecil, tiada diskaun yang berbaloi dengan risikonya.",
+          "Mulakan bengkel baharu dengan satu unit dan servis asas. Jika mereka berhati-hati dengan kerja RM 120, mereka akan berhati-hati dengan overhaul RM 640. Jika mereka cuai dengan kerja kecil, tiada diskaun yang berbaloi dengan risikonya.",
         ],
       },
       {
@@ -180,7 +180,7 @@ const post: BlogPost = {
           rows: [
             ["Peta dengan bulatan 20 km", "Templat, dijana untuk setiap bandar", "Jalan mana yang terakhir anda kerja di sini?"],
             ["Meliputi seluruh Lembah Klang", "Tiada sempadan yang dinyatakan", "Adakah anda caj perjalanan ke poskod saya?"],
-            ["Harga dari RM49", "Bilasan penapis, bukan servis", "Apa sebenarnya termasuk pada harga itu?"],
+            ["Harga dari RM 49", "Bilasan penapis, bukan servis", "Apa sebenarnya termasuk pada harga itu?"],
             ["Tiada alamat, tiada pendaftaran", "Broker prospek atau pengusaha seorang", "Bolehkah invois membawa nombor syarikat?"],
             ["Juruteknik bernama dan kenderaan", "Bengkel dengan krew sendiri", "Adakah orang itu yang datang ke unit saya?"],
           ],
@@ -233,7 +233,7 @@ const post: BlogPost = {
         paragraphs: [
           "网上回答「附近最好的冷气维修」的，多半是收了钱的榜单。凡是把某家公司排第一、用的形容词又跟那家公司自己网站一模一样的，就当广告看。",
           "真正判断「好」的标准其实很闷：有没有先诊断再报价、发票金额对不对得上、同一个故障有没有真的修好、你还会不会再打给他。这些答案，都在三星评价里。",
-          "新找一家店，先用一台机、一个基本保养试。RM99 的小活他都仔细，RM220 的大修也会仔细；小活都随便，那点折扣不值得冒这个险。",
+          "新找一家店，先用一台机、一个基本保养试。RM 120 的小活他都仔细，RM 640 的大修也会仔细；小活都随便，那点折扣不值得冒这个险。",
         ],
       },
       {
@@ -260,7 +260,7 @@ const post: BlogPost = {
           rows: [
             ["画着 20 公里圆圈的地图", "模板，每个城市自动生成一份", "你们上一次在这边做的是哪条街？"],
             ["服务整个巴生谷", "没有说出边界", "到我这个邮区收车马费吗？"],
-            ["价格「从 RM49 起」", "那是冲滤网，不是保养", "这个价钱具体包含什么？"],
+            ["价格「从 RM 49 起」", "那是冲滤网，不是保养", "这个价钱具体包含什么？"],
             ["没有地址、没有注册号", "卖名单的中介或个人接单", "单据能写公司注册号吗？"],
             ["写明技师名字和车牌", "有自己班组的工场", "来的就是这位吗？"],
           ],

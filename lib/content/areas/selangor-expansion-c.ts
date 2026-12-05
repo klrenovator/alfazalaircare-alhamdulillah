@@ -624,7 +624,7 @@ export const serdang: AreaContent = {
       {
         question: "Do you clean student rooms in Serdang between semesters?",
         answer:
-          "Yes, and that is the right time to do it. Rooms are empty, a wet wash can dry properly, and eight units in one block can be done in a single half-day at RM99 each. Mid-semester bookings are possible but need the tenant present and a few hours of drying time.",
+          "Yes, and that is the right time to do it. Rooms are empty, a wet wash can dry properly, and eight units in one block can be done in a single half-day at RM 120 each. Mid-semester bookings are possible but need the tenant present and a few hours of drying time.",
       },
     ],
     ms: [
@@ -636,7 +636,7 @@ export const serdang: AreaContent = {
       {
         question: "Adakah anda mencuci bilik pelajar di Serdang antara semester?",
         answer:
-          "Ya, dan itulah masa yang betul. Bilik kosong, cucian basah boleh kering dengan betul, dan lapan unit dalam satu blok boleh dibuat dalam satu setengah hari pada RM99 seunit. Tempahan pertengahan semester boleh dibuat tetapi memerlukan penyewa hadir dan beberapa jam masa mengering.",
+          "Ya, dan itulah masa yang betul. Bilik kosong, cucian basah boleh kering dengan betul, dan lapan unit dalam satu blok boleh dibuat dalam satu setengah hari pada RM 120 seunit. Tempahan pertengahan semester boleh dibuat tetapi memerlukan penyewa hadir dan beberapa jam masa mengering.",
       },
     ],
     zh: [
@@ -648,7 +648,7 @@ export const serdang: AreaContent = {
       {
         question: "学期之间你们会洗沙登的学生房吗？",
         answer:
-          "会，那正是该做的时候。房间空着、水洗能正常干，一栋八台机半天做完，每台 RM99。学期中也可以做，但要租客在场，还要留几个小时晾干。",
+          "会，那正是该做的时候。房间空着、水洗能正常干，一栋八台机半天做完，每台 RM 120。学期中也可以做，但要租客在场，还要留几个小时晾干。",
       },
     ],
   },

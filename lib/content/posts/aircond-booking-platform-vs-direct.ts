@@ -44,7 +44,7 @@ const post: BlogPost = {
         heading: "What you genuinely get",
         paragraphs: [
           "Choice, fast. On a Saturday morning with a dripping unit, a marketplace can put three providers in front of you in ten minutes, which is genuinely useful when you have no preferred company yet.",
-          "Price transparency is real too. Seeing RM99, RM120 and RM180 quoted for the same stated service tells you something about the market — even if the cheapest one is quoting for a smaller job.",
+          "Price transparency is real too. Seeing RM 99, RM 120 and RM 180 quoted for the same stated service tells you something about the market — even if the cheapest one is quoting for a smaller job.",
           "Some platforms hold payment until completion, which gives you leverage that a cash-on-completion arrangement does not.",
         ],
       },
@@ -59,7 +59,7 @@ const post: BlogPost = {
         heading: "The quote problem nobody mentions",
         paragraphs: [
           "When several providers compete for the same job and the customer picks on price, the winner is the one who quoted the smallest job. Not the cheapest honest provider — the one who defined \"servis\" most narrowly.",
-          "That is why the comparison that matters is not the headline price but what each quote says is included: is the blower cleaned, is the coil washed, is the drain flushed, is gas checked. A RM99 wash that includes all four is cheaper than an RM70 wash that includes one.",
+          "That is why the comparison that matters is not the headline price but what each quote says is included: is the blower cleaned, is the coil washed, is the drain flushed, is gas checked. A RM 99 wash that includes all four is cheaper than an RM 70 wash that includes one.",
         ],
       },
       {
@@ -124,7 +124,7 @@ const post: BlogPost = {
         heading: "Apa yang anda benar-benar dapat",
         paragraphs: [
           "Pilihan, dengan cepat. Pada pagi Sabtu dengan unit yang menitis, platform boleh memberikan tiga penyedia dalam sepuluh minit, yang memang berguna apabila anda belum ada syarikat pilihan.",
-          "Ketelusan harga juga nyata. Melihat RM99, RM120 dan RM180 untuk servis yang sama dinyatakan memberitahu sesuatu tentang pasaran — walaupun yang termurah sedang menyebut kerja yang lebih kecil.",
+          "Ketelusan harga juga nyata. Melihat RM 99, RM 120 dan RM 180 untuk servis yang sama dinyatakan memberitahu sesuatu tentang pasaran — walaupun yang termurah sedang menyebut kerja yang lebih kecil.",
           "Sebahagian platform memegang bayaran sehingga kerja selesai, yang memberi anda kuasa yang tidak ada pada bayaran tunai selepas siap.",
         ],
       },
@@ -139,7 +139,7 @@ const post: BlogPost = {
         heading: "Masalah sebut harga yang tiada siapa sebut",
         paragraphs: [
           "Apabila beberapa penyedia bersaing untuk kerja yang sama dan pelanggan memilih ikut harga, pemenangnya ialah yang menganggarkan kerja paling kecil. Bukan penyedia jujur yang termurah — tetapi yang mentakrifkan \"servis\" paling sempit.",
-          "Sebab itulah perbandingan yang penting bukan harga tajuk tetapi apa yang setiap sebut harga kata termasuk: blower dicuci ke tidak, gegelung dicuci ke tidak, saliran dikumbah ke tidak, gas diperiksa ke tidak. Cucian RM99 yang merangkumi keempat-empatnya lebih murah daripada cucian RM70 yang merangkumi satu.",
+          "Sebab itulah perbandingan yang penting bukan harga tajuk tetapi apa yang setiap sebut harga kata termasuk: blower dicuci ke tidak, gegelung dicuci ke tidak, saliran dikumbah ke tidak, gas diperiksa ke tidak. Cucian RM 99 yang merangkumi keempat-empatnya lebih murah daripada cucian RM 70 yang merangkumi satu.",
         ],
       },
       {
@@ -204,7 +204,7 @@ const post: BlogPost = {
         heading: "您确实拿得到的",
         paragraphs: [
           "快速的「选择权」。星期六早上机器在滴水，平台十分钟内给您三个师傅 —— 在您还没有固定信任的公司时，这真的有用。",
-          "价格透明也是真的。同一项服务看到 RM99、RM120、RM180，本身就在告诉您市场行情 —— 即使最便宜那个报的是更小的一份工。",
+          "价格透明也是真的。同一项服务看到 RM 99、RM 120、RM 180，本身就在告诉您市场行情 —— 即使最便宜那个报的是更小的一份工。",
           "有些平台会把款项押到完工才放，这份筹码，做完再付现金是拿不到的。",
         ],
       },
@@ -219,7 +219,7 @@ const post: BlogPost = {
         heading: "没人提的报价问题",
         paragraphs: [
           "几个师傅抢同一单、客户按价钱挑，赢的永远是「把工作定义得最小」的那位 —— 不是最便宜的老实人，是最会缩范围的人。",
-          "所以该比的不是标价，而是每份报价写了包含什么：风轮洗不洗、盘管洗不洗、排水通不通、冷媒查不查。包了这四样的 RM99，比只包一样的 RM70 便宜。",
+          "所以该比的不是标价，而是每份报价写了包含什么：风轮洗不洗、盘管洗不洗、排水通不通、冷媒查不查。包了这四样的 RM 99，比只包一样的 RM 70 便宜。",
         ],
       },
       {

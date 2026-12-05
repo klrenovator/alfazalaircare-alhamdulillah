@@ -72,7 +72,7 @@ const post: BlogPost = {
         heading: "How to decide",
         paragraphs: [
           "If you are buying for a rental or a unit you intend to keep well past ten years, choose the one whose parts are stocked near you — in most of Malaysia that is Daikin. If you are buying for your own room and quietness at night matters more than repairability, Panasonic's entry models are a reasonable pick.",
-          "Whatever you choose, budget for the installation and the servicing, not just the box. A RM1,700 unit installed badly costs more over ten years than a RM1,900 unit installed properly.",
+          "Whatever you choose, budget for the installation and the servicing, not just the box. A RM 1,700 unit installed badly costs more over ten years than a RM 1,900 unit installed properly.",
         ],
       },
       {
@@ -100,7 +100,7 @@ const post: BlogPost = {
         bullets: [
           "Installation: a proper vacuum, a flare torqued to spec and a drain with the right fall. Skipping any of them costs a repair within two years, on either brand.",
           "Pipe run: the first 7 ft is included; beyond that, copper is charged per foot. A long run that is not topped up with gas runs weak forever.",
-          "Servicing: RM99 to RM160 twice a year beats RM220 once every four years, on both brands, every time.",
+          "Servicing: RM 120 to RM 160 twice a year beats RM 640 once every four years, on both brands, every time.",
           "Parts: a board is the expensive part on either brand; a capacitor is the cheap one. Knowledge of which you are being quoted for matters more than the logo.",
           "Warranty: ours is one month on workmanship, written on the quote. The manufacturer's warranty is separate and does not cover a bad installation.",
         ],
@@ -146,7 +146,7 @@ const post: BlogPost = {
         heading: "Cara membuat pilihan",
         paragraphs: [
           "Jika anda membeli untuk disewa atau untuk unit yang mahu disimpan melebihi sepuluh tahun, pilih jenama yang alat gantinya ada berhampiran anda — di kebanyakan tempat di Malaysia itu Daikin. Jika anda membeli untuk bilik sendiri dan kesenyapan malam lebih penting daripada kebolehbaikan, model permulaan Panasonic ialah pilihan yang wajar.",
-          "Apa pun pilihan anda, peruntukkan bajet untuk pemasangan dan servis, bukan kotak sahaja. Unit RM1,700 yang dipasang teruk menelan kos lebih besar dalam sepuluh tahun daripada unit RM1,900 yang dipasang dengan betul.",
+          "Apa pun pilihan anda, peruntukkan bajet untuk pemasangan dan servis, bukan kotak sahaja. Unit RM 1,700 yang dipasang teruk menelan kos lebih besar dalam sepuluh tahun daripada unit RM 1,900 yang dipasang dengan betul.",
         ],
       },
       {
@@ -174,7 +174,7 @@ const post: BlogPost = {
         bullets: [
           "Pemasangan: vakum yang betul, flare diketatkan mengikut spesifikasi dan saliran dengan cerun yang betul. Tersilap mana-mana satu, pembaikan dalam dua tahun, pada kedua-dua jenama.",
           "Laluan paip: 7 kaki pertama termasuk; selebihnya, tembaga dicaj setiap kaki. Laluan panjang yang tidak ditambah gas akan lemah selamanya.",
-          "Servis: RM99 hingga RM160 dua kali setahun mengalahkan RM220 sekali setiap empat tahun, pada kedua-dua jenama, setiap kali.",
+          "Servis: RM 120 hingga RM 160 dua kali setahun mengalahkan RM 640 sekali setiap empat tahun, pada kedua-dua jenama, setiap kali.",
           "Alat ganti: papan ialah bahagian mahal pada kedua-dua jenama; kapasitor yang murah. Mengetahui yang mana satu anda disebut harga lebih penting daripada logo.",
           "Waranti: kerja tangan kami sebulan, tertulis dalam sebut harga. Waranti pengeluar berasingan dan tidak melindungi pemasangan yang buruk.",
         ],
@@ -220,7 +220,7 @@ const post: BlogPost = {
         heading: "怎么决定",
         paragraphs: [
           "如果是买来出租，或打算用超过十年，选附近零件充足的牌子 —— 在马来西亚大部分地区就是 Daikin。如果是自己房间、夜里安静比可修性更重要，Panasonic 的入门机是合理的选择。",
-          "不管选哪个，预算要留给安装和保养，不是只留给那台机器。装得烂的 RM1,700，十年下来比装得好的 RM1,900 更贵。",
+          "不管选哪个，预算要留给安装和保养，不是只留给那台机器。装得烂的 RM 1,700，十年下来比装得好的 RM 1,900 更贵。",
         ],
       },
       {
@@ -248,7 +248,7 @@ const post: BlogPost = {
         bullets: [
           "安装：该抽的真空、该按规格上的扭力、该有的排水坡度。少任何一项，两年内就要修，两个牌子都一样。",
           "管线：首 7 英尺含在价内，之后铜管按尺计费。长管路若不补冷媒，会一直冷得软弱。",
-          "保养：一年两次 RM99 到 RM160，永远胜过四年一次 RM220，两个牌子都一样。",
+          "保养：一年两次 RM 120 到 RM 160，永远胜过四年一次 RM 640，两个牌子都一样。",
           "零件：电板是两家的贵零件，电容是便宜的那个。知道报价报的是哪一个，比看商标重要。",
           "保修：我们的工艺保修是一个月，写在报价单上。原厂保修是另一回事，并不保障装得不好的工程。",
         ],

@@ -39,22 +39,22 @@ export const costToolContent: Record<string, ToolContent> = {
     },
     method: {
       en: [
-        "The labour figure is read directly from the published per-unit price table: wall-mounted 1.0–1.5 HP at RM 250, 2.0–2.5 HP at RM 280 and 3.0–3.5 HP at RM 350; ceiling cassette 1.0–1.5 HP at RM 250 and 2.0–3.0 HP at RM 350. That price includes up to seven feet of copper pipe, drain hose and interconnection cable, bracket fixing onto a standard wall, vacuum and commissioning.",
+        "The labour figure is read directly from the published per-unit price table: wall-mounted 1.0–1.5 HP at RM 360, 2.0–2.5 HP at RM 420 and 3.0–3.5 HP at RM 460; ceiling cassette 1.0–1.5 HP at RM 390, 2.0–2.5 HP at RM 450 and 3.0–3.5 HP at RM 520. That price includes up to seven feet of copper pipe, drain hose and interconnection cable, bracket fixing onto a standard wall, vacuum and commissioning.",
         "Everything beyond that is site-dependent. Copper is charged per foot beyond seven, wall hacking and trunking depend on the wall, and a new electrical point depends on the consumer unit. The estimator lists those items so nothing is a surprise, but it does not put a ringgit figure on them, because a figure invented here would be a figure the technician has to argue with at the door.",
       ],
       ms: [
-        "Angka buruh dibaca terus daripada jadual harga seunit yang diterbitkan: dinding 1.0–1.5 HP pada RM 250, 2.0–2.5 HP pada RM 280 dan 3.0–3.5 HP pada RM 350; cassette siling 1.0–1.5 HP pada RM 250 dan 2.0–3.0 HP pada RM 350. Harga itu termasuk sehingga tujuh kaki paip tembaga, hos saliran dan kabel sambungan, pemasangan braket pada dinding standard, vakum dan pentauliahan.",
+        "Angka buruh dibaca terus daripada jadual harga seunit yang diterbitkan: dinding 1.0–1.5 HP pada RM 360, 2.0–2.5 HP pada RM 420 dan 3.0–3.5 HP pada RM 460; cassette siling 1.0–1.5 HP pada RM 390, 2.0–2.5 HP pada RM 450 dan 3.0–3.5 HP pada RM 520. Harga itu termasuk sehingga tujuh kaki paip tembaga, hos saliran dan kabel sambungan, pemasangan braket pada dinding standard, vakum dan pentauliahan.",
         "Selain itu bergantung pada tapak. Tembaga dicaj setiap kaki melebihi tujuh, pemecahan dinding dan trunking bergantung pada dinding, dan titik elektrik baharu bergantung pada papan agihan. Penganggar menyenaraikan item itu supaya tiada kejutan, tetapi tidak meletakkan angka ringgit kerana angka yang direka di sini akan menjadi angka yang perlu dipertikaikan juruteknik di pintu.",
       ],
       zh: [
-        "工费直接取自公开的单台价目表：壁挂 1.0–1.5 匹 RM 250、2.0–2.5 匹 RM 280、3.0–3.5 匹 RM 350；天花机 1.0–1.5 匹 RM 250、2.0–3.0 匹 RM 350。该价格包含最多七英尺铜管、排水管与连接线、标准墙面的挂架安装、抽真空与调试。",
+        "工费直接取自公开的单台价目表：壁挂 1.0–1.5 匹 RM 360、2.0–2.5 匹 RM 420、3.0–3.5 匹 RM 460；天花机 1.0–1.5 匹 RM 390、2.0–2.5 匹 RM 450、3.0–3.5 匹 RM 520。该价格包含最多七英尺铜管、排水管与连接线、标准墙面的挂架安装、抽真空与调试。",
         "超出部分取决于现场：铜管按超出七英尺的部分按尺计费，打墙与线槽看墙体，新增电源点看配电箱。估算器把这些项目列清楚，免得到现场才发现，但不会给出金额 —— 这里编出来的数字，最后会在门口变成争执。",
       ],
     },
     example: {
-      en: "Two wall-mounted 1.0–1.5 HP units come to RM 250 each, RM 500 in labour. If one of them sits behind a wardrobe on a wall that needs hacking, that extra work is quoted after the technician sees it — the labour total stays RM 500, and the quotation states the rest separately.",
-      ms: "Dua unit dinding 1.0–1.5 HP berjumlah RM 250 setiap satu, RM 500 buruh. Jika salah satunya di belakang almari pada dinding yang perlu dipecah, kerja tambahan itu disebut selepas juruteknik melihatnya — jumlah buruh kekal RM 500, dan sebut harga menyatakan selebihnya secara berasingan.",
-      zh: "两台壁挂 1.0–1.5 匹，每台 RM 250，工费共 RM 500。若其中一台在衣柜后方、需要打墙，那部分会在技师看场后另行报价 —— 工费合计仍是 RM 500，其余在报价单上单独列明。",
+      en: "Two wall-mounted 1.0–1.5 HP units come to RM 360 each, RM 720 in labour. If one of them sits behind a wardrobe on a wall that needs hacking, that extra work is quoted after the technician sees it — the labour total stays RM 720, and the quotation states the rest separately.",
+      ms: "Dua unit dinding 1.0–1.5 HP berjumlah RM 360 setiap satu, RM 720 buruh. Jika salah satunya di belakang almari pada dinding yang perlu dipecah, kerja tambahan itu disebut selepas juruteknik melihatnya — jumlah buruh kekal RM 720, dan sebut harga menyatakan selebihnya secara berasingan.",
+      zh: "两台壁挂 1.0–1.5 匹，每台 RM 360，工费共 RM 720。若其中一台在衣柜后方、需要打墙，那部分会在技师看场后另行报价 —— 工费合计仍是 RM 720，其余在报价单上单独列明。",
     },
     notes: {
       en: [
@@ -110,41 +110,41 @@ export const costToolContent: Record<string, ToolContent> = {
     steps: {
       en: [
         "Choose routine service, chemical wash or chemical overhaul.",
-        "Pick the unit type — wall, cassette, floor-standing or window.",
+        "Pick the unit type — wall-mounted, ceiling cassette or floor-standing.",
         "Select the capacity bracket that matches the unit's horsepower.",
         "Set how many units need the same service and read the total.",
       ],
       ms: [
         "Pilih servis rutin, cuci kimia atau overhaul kimia.",
-        "Pilih jenis unit — dinding, cassette, berdiri lantai atau tingkap.",
+        "Pilih jenis unit — dinding, cassette atau berdiri lantai.",
         "Pilih kategori kapasiti yang sepadan dengan kuasa kuda unit.",
         "Tetapkan bilangan unit yang memerlukan servis sama dan baca jumlahnya.",
       ],
       zh: [
         "选择常规保养、化学清洗或化学大修。",
-        "选择机型 —— 壁挂、天花、座地或窗式。",
+        "选择机型 —— 壁挂、天花或座地。",
         "选择与机器匹数对应的容量档。",
         "设定需要同样服务的台数，读取合计。",
       ],
     },
     method: {
       en: [
-        "Every figure comes from the published rate card: routine service from RM 99 for a 1.0–1.5 HP wall unit, chemical wash from RM 160, chemical overhaul from RM 220. Cassette and larger-capacity units sit higher on the same table. The tool looks up the exact row; it never interpolates between rows or invents a figure for a combination that is not listed.",
-        "When a combination is not on the table — a floor-standing overhaul, for example — the tool returns an explanation instead of a number. In practice those jobs are quoted after the technician has seen the unit, because the work varies with how fouled the coil is and how the unit is mounted.",
+        "Every figure comes from the published rate card: routine service RM 120 for a 1.0–1.5 HP wall unit, chemical wash RM 160, chemical overhaul RM 640. Cassette and larger-capacity units sit higher on the same table. The tool looks up the exact row; it never interpolates between rows or invents a figure for a combination that is not listed.",
+        "When a combination carries no approved figure — a floor-standing overhaul or a window unit, for example — the tool does not offer it as an option, and the pricing page asks for a quotation instead. Those jobs are quoted after the technician has seen the unit, because the work varies with how fouled the coil is and how the unit is mounted.",
       ],
       ms: [
-        "Setiap angka datang daripada senarai harga rasmi: servis rutin dari RM 99 untuk unit dinding 1.0–1.5 HP, cuci kimia dari RM 160, overhaul kimia dari RM 220. Unit cassette dan kapasiti lebih besar berada lebih tinggi pada jadual yang sama. Alat ini mencari baris tepat; ia tidak menginterpolasi antara baris atau mereka angka bagi gabungan yang tidak tersenarai.",
+        "Setiap angka datang daripada senarai harga rasmi: servis rutin RM 120 untuk unit dinding 1.0–1.5 HP, cuci kimia RM 160, overhaul kimia RM 640. Unit cassette dan kapasiti lebih besar berada lebih tinggi pada jadual yang sama. Alat ini mencari baris tepat; ia tidak menginterpolasi antara baris atau mereka angka bagi gabungan yang tidak tersenarai.",
         "Apabila gabungan tiada dalam jadual — contohnya overhaul unit berdiri lantai — alat ini memulangkan penerangan, bukan angka. Dalam praktik kerja itu disebut selepas juruteknik melihat unit, kerana kerja berbeza mengikut kekotoran gegelung dan cara unit dipasang.",
       ],
       zh: [
-        "所有数字都来自公开价目表：壁挂 1.0–1.5 匹常规保养 RM 99 起、化学清洗 RM 160 起、化学大修 RM 220 起；天花机与大容量机型在同一张表上价格更高。工具只查对应行，不在行与行之间插值，也不为未列出的组合编数字。",
+        "所有数字都来自公开价目表：壁挂 1.0–1.5 匹常规保养 RM 120、化学清洗 RM 160、化学大修 RM 640；天花机与大容量机型在同一张表上价格更高。工具只查对应行，不在行与行之间插值，也不为未列出的组合编数字。",
         "当某组合不在表上（例如座地机大修），工具会给出说明而不是数字。实务上这类工程要等技师看过机器再报价，因为工作量取决于盘管脏污程度与安装方式。",
       ],
     },
     example: {
-      en: "Three wall-mounted 1.0–1.5 HP units booked for a routine service come to RM 99 each, RM 297 total, in one visit. The same three units a year later, with a coil that has gone grey and a musty smell, are a chemical wash at RM 160 each — RM 480 — because the service no longer reaches the problem.",
-      ms: "Tiga unit dinding 1.0–1.5 HP untuk servis rutin berjumlah RM 99 setiap satu, RM 297 jumlah, dalam satu lawatan. Unit yang sama setahun kemudian, dengan gegelung kelabu dan bau hapak, memerlukan cuci kimia pada RM 160 setiap satu — RM 480 — kerana servis biasa tidak lagi mencapai punca.",
-      zh: "三台壁挂 1.0–1.5 匹做常规保养，每台 RM 99，一次上门共 RM 297。一年后同样三台，盘管发灰并出现霉味，就需要化学清洗，每台 RM 160，共 RM 480 —— 因为常规保养已经处理不到问题根源。",
+      en: "Three wall-mounted 1.0–1.5 HP units booked for a routine service come to RM 120 each, RM 360 total, in one visit. The same three units a year later, with a coil that has gone grey and a musty smell, are a chemical wash at RM 160 each — RM 480 — because the service no longer reaches the problem.",
+      ms: "Tiga unit dinding 1.0–1.5 HP untuk servis rutin berjumlah RM 120 setiap satu, RM 360 jumlah, dalam satu lawatan. Unit yang sama setahun kemudian, dengan gegelung kelabu dan bau hapak, memerlukan cuci kimia pada RM 160 setiap satu — RM 480 — kerana servis biasa tidak lagi mencapai punca.",
+      zh: "三台壁挂 1.0–1.5 匹做常规保养，每台 RM 120，一次上门共 RM 360。一年后同样三台，盘管发灰并出现霉味，就需要化学清洗，每台 RM 160，共 RM 480 —— 因为常规保养已经处理不到问题根源。",
     },
     notes: {
       en: [
@@ -240,17 +240,17 @@ export const costToolContent: Record<string, ToolContent> = {
       en: [
         "A leaking indoor coil or a failing compressor on an old unit usually tips the decision to replacement even when the numbers are close.",
         "If you are moving within a year, repair is almost always the right call — the next owner inherits the new machine, not you.",
-        "Ask for the diagnostic first. A RM 88 diagnostic that identifies a blocked drain is cheaper than a repair quote built on a guess.",
+        "Ask for the diagnosis first. A fixed troubleshooting fee that identifies a blocked drain is cheaper than a repair quote built on a guess.",
       ],
       ms: [
         "Gegelung dalaman bocor atau pemampat gagal pada unit lama biasanya memiringkan keputusan kepada penggantian walaupun angka hampir sama.",
         "Jika anda berpindah dalam setahun, membaiki hampir selalu pilihan betul — pemilik seterusnya mewarisi mesin baharu, bukan anda.",
-        "Minta diagnostik dahulu. Diagnostik RM 88 yang mengenal pasti saliran tersumbat lebih murah daripada sebut harga baiki berdasarkan tekaan.",
+        "Minta diagnosis dahulu. Fi penyelesaian masalah yang tetap dan mengenal pasti saliran tersumbat lebih murah daripada sebut harga baiki berdasarkan tekaan.",
       ],
       zh: [
         "老旧机器的室内盘管泄漏或压缩机损坏，即便数字接近，通常也会把结论推向更换。",
         "若一年内要搬家，几乎总是修更划算 —— 新机留给下一位屋主，不是你。",
-        "先做诊断。RM 88 的诊断找出排水堵塞，比建立在猜测上的维修报价更便宜。",
+        "先做诊断。固定的故障排查费若能找出排水堵塞，比建立在猜测上的维修报价更便宜。",
       ],
     },
     faqs: {

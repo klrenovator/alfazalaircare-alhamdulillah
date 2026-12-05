@@ -399,7 +399,7 @@ export const bandarSriDamansara: AreaContent = {
       },
       {
         title: "Grease on a first-floor shop unit",
-        body: "A restaurant below and an office above is the standard arrangement here. That office unit is breathing cooking vapour daily, and a wash every year is maintenance, not a repair. Skipping it turns a RM160 job into a RM220 overhaul.",
+        body: "A restaurant below and an office above is the standard arrangement here. That office unit is breathing cooking vapour daily, and a wash every year is maintenance, not a repair. Skipping it turns a RM 160 job into a RM 640 overhaul.",
       },
     ],
     ms: [
@@ -413,7 +413,7 @@ export const bandarSriDamansara: AreaContent = {
       },
       {
         title: "Minyak pada unit kedai tingkat satu",
-        body: "Restoran di bawah dan pejabat di atas ialah susunan biasa di sini. Unit pejabat itu menghirup wap masakan setiap hari, dan cucian tahunan ialah penyelenggaraan, bukan pembaikan. Melangkaunya menukar kerja RM160 kepada overhaul RM220.",
+        body: "Restoran di bawah dan pejabat di atas ialah susunan biasa di sini. Unit pejabat itu menghirup wap masakan setiap hari, dan cucian tahunan ialah penyelenggaraan, bukan pembaikan. Melangkaunya menukar kerja RM 160 kepada overhaul RM 640.",
       },
     ],
     zh: [
@@ -427,7 +427,7 @@ export const bandarSriDamansara: AreaContent = {
       },
       {
         title: "一楼店屋的油垢",
-        body: "楼下餐厅、楼上办公室，是这里的标准组合。楼上那台机天天吸油烟，每年清洗属于保养，不是修理。跳过它，RM160 的活就变成 RM220 的大修。",
+        body: "楼下餐厅、楼上办公室，是这里的标准组合。楼上那台机天天吸油烟，每年清洗属于保养，不是修理。跳过它，RM 160 的活就变成 RM 640 的大修。",
       },
     ],
   },
@@ -514,17 +514,17 @@ export const damansaraDamai: AreaContent = {
     en: [
       "Damansara Damai is a working neighbourhood, not a showpiece. Four- and five-storey walk-ups, low-cost apartments and a few terrace rows, all built to house people who commute into Petaling Jaya and Kuala Lumpur every morning. The flats are small, the units are 1.0 HP, and the run hours are long because the rooms are hot by mid-morning.",
       "The technical reality of a five-storey walk-up is that everything is manual. There is no lift for the vacuum, no service shaft, no roof access for the condenser pipe and often no external drain. Wash water has to be carried out in containers and the outdoor unit is worked on from a window with the machine secured.",
-      "The rental market adds its own pattern. Tenants change every twelve to eighteen months, and each new tenant arrives with a unit that has not been cleaned since the last one. The landlord's calculation is usually simple: a RM99 wash between tenancies costs less than one complaint, one lost month of rent, or one emergency call.",
+      "The rental market adds its own pattern. Tenants change every twelve to eighteen months, and each new tenant arrives with a unit that has not been cleaned since the last one. The landlord's calculation is usually simple: a RM 120 wash between tenancies costs less than one complaint, one lost month of rent, or one emergency call.",
     ],
     ms: [
       "Damansara Damai ialah kejiranan pekerja, bukan pameran. Rumah bertingkat empat dan lima tingkat, apartmen kos rendah dan beberapa deretan teres, semuanya dibina untuk menempatkan mereka yang berulang-alik ke Petaling Jaya dan Kuala Lumpur setiap pagi. Flatnya kecil, unitnya 1.0 HP, dan jam operasinya panjang kerana bilik sudah panas menjelang pertengahan pagi.",
       "Realiti teknikal rumah bertingkat lima tingkat ialah semuanya manual. Tiada lif untuk pembersih vakum, tiada syaf servis, tiada akses bumbung untuk paip kondenser dan selalunya tiada saliran luar. Air cucian perlu diusung keluar dalam bekas dan unit luar dikerjakan dari tingkap dengan mesin dikunci.",
-      "Pasaran sewa menambah coraknya sendiri. Penyewa bertukar setiap dua belas hingga lapan belas bulan, dan setiap penyewa baharu tiba dengan unit yang tidak dicuci sejak yang sebelumnya. Kiraan tuan rumah biasanya mudah: cucian RM99 antara penyewa lebih murah daripada satu aduan, satu bulan sewa hilang, atau satu panggilan kecemasan.",
+      "Pasaran sewa menambah coraknya sendiri. Penyewa bertukar setiap dua belas hingga lapan belas bulan, dan setiap penyewa baharu tiba dengan unit yang tidak dicuci sejak yang sebelumnya. Kiraan tuan rumah biasanya mudah: cucian RM 120 antara penyewa lebih murah daripada satu aduan, satu bulan sewa hilang, atau satu panggilan kecemasan.",
     ],
     zh: [
       "白沙罗达迈是劳动阶层的社区，不是展示品。四五层的无升降机楼、廉价公寓，加几排排屋，都是建给每天早上通勤到八打灵再也和吉隆坡的人。单位小、机组是 1.0 HP，而且运转时间长，因为房间到上午就热了。",
       "五层无升降机楼的技术现实就是：全靠人手。吸尘机没有电梯可搭，没有管井，冷凝水管上不了屋顶，往往也没有室外排水。清洗水要用桶抬出去，室外机是从窗口作业、机器先固定好。",
-      "租赁市场又加了它自己的一套。租客每十二到十八个月换一次，每个新租客接手的是上一个租客之后就没洗过的机。房东的算法通常很简单：换租客之间花 RM99 洗一次，比一宗投诉、一个月空租、或一通紧急电话都便宜。",
+      "租赁市场又加了它自己的一套。租客每十二到十八个月换一次，每个新租客接手的是上一个租客之后就没洗过的机。房东的算法通常很简单：换租客之间花 RM 120 洗一次，比一宗投诉、一个月空租、或一通紧急电话都便宜。",
     ],
   },
   buildings: {
@@ -624,7 +624,7 @@ export const damansaraDamai: AreaContent = {
       {
         question: "I rent out a flat here. How often should I book a wash?",
         answer:
-          "Once every twelve months, or between tenancies if they turn over more often. A unit cleaned on schedule does not smell, does not drip and does not produce the complaint call that costs you a month of rent. At RM99 for a wash it is the cheapest line in the whole tenancy.",
+          "Once every twelve months, or between tenancies if they turn over more often. A unit cleaned on schedule does not smell, does not drip and does not produce the complaint call that costs you a month of rent. At RM 120 for a wash it is the cheapest line in the whole tenancy.",
       },
     ],
     ms: [
@@ -636,7 +636,7 @@ export const damansaraDamai: AreaContent = {
       {
         question: "Saya menyewakan flat di sini. Berapa kerap perlu tempah cucian?",
         answer:
-          "Sekali setiap dua belas bulan, atau antara penyewa jika bertukar lebih kerap. Unit yang dicuci mengikut jadual tidak berbau, tidak menitis dan tidak menghasilkan panggilan aduan yang merugikan sebulan sewa. Pada RM99 untuk cucian, ia baris termurah dalam seluruh tenansi.",
+          "Sekali setiap dua belas bulan, atau antara penyewa jika bertukar lebih kerap. Unit yang dicuci mengikut jadual tidak berbau, tidak menitis dan tidak menghasilkan panggilan aduan yang merugikan sebulan sewa. Pada RM 120 untuk cucian, ia baris termurah dalam seluruh tenansi.",
       },
     ],
     zh: [
@@ -648,7 +648,7 @@ export const damansaraDamai: AreaContent = {
       {
         question: "我在这里出租单位，多久该约一次清洗？",
         answer:
-          "每十二个月一次；如果换租客更频繁，就在换租客之间做。按时的单位不会臭、不会滴水，也不会带来那通让您损失一个月租金的投诉电话。一次清洗 RM99，是整份租约里最便宜的一项。",
+          "每十二个月一次；如果换租客更频繁，就在换租客之间做。按时的单位不会臭、不会滴水，也不会带来那通让您损失一个月租金的投诉电话。一次清洗 RM 120，是整份租约里最便宜的一项。",
       },
     ],
   },

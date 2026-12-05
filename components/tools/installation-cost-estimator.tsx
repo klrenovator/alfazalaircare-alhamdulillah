@@ -47,7 +47,7 @@ const copy = {
     ],
     unlistedTitle: "This capacity is quoted on site",
     unlistedBody:
-      "The published table covers this unit type at 1.0–1.5, 2.0–2.5 and 3.0–3.5 HP only for wall units, and 1.0–1.5 / 2.0–3.0 HP for cassettes. Anything outside that is confirmed after a site check.",
+      "Please contact our team for a quotation. The published rate card carries no approved figure for this combination, so the price is confirmed after a site check.",
   },
   ms: {
     intro:
@@ -79,7 +79,7 @@ const copy = {
     ],
     unlistedTitle: "Kapasiti ini disebut di tapak",
     unlistedBody:
-      "Jadual rasmi meliputi unit dinding 1.0–1.5, 2.0–2.5 dan 3.0–3.5 HP sahaja, dan cassette 1.0–1.5 / 2.0–3.0 HP. Di luar itu disahkan selepas pemeriksaan tapak.",
+      "Sila hubungi pasukan kami untuk sebut harga. Kad kadar rasmi tiada angka yang diluluskan untuk gabungan ini, jadi harga disahkan selepas pemeriksaan tapak.",
   },
   zh: {
     intro:
@@ -110,7 +110,7 @@ const copy = {
     ],
     unlistedTitle: "此容量须现场报价",
     unlistedBody:
-      "公开表仅涵盖壁挂机 1.0–1.5、2.0–2.5、3.0–3.5 匹，以及天花机 1.0–1.5 / 2.0–3.0 匹。超出范围须现场确认。",
+      "请联系我们的团队获取报价。公开价目表对此组合没有核准金额，价格会在看场后确认。",
   },
 } as const;
 
@@ -151,7 +151,7 @@ export function InstallationCostEstimator({ locale }: { locale: Locale }) {
     `Unit: ${state.units} x ${unitLabel}, ${effectiveBracket} HP`,
     result.listed
       ? `Labour estimate: RM ${result.perUnit} per unit, RM ${result.total} total`
-      : "This capacity is not on the published table — please quote after a site check.",
+      : "Please contact our team for a quotation.",
     state.extras.length
       ? `Extra work: ${state.extras.map((key) => c.extras[key as keyof typeof c.extras]).join("; ")}`
       : "No extra work ticked.",

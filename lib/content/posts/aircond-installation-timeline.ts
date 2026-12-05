@@ -77,7 +77,7 @@ const post: BlogPost = {
       {
         heading: "What to expect on the invoice",
         paragraphs: [
-          "Our standard installation is RM250 for a wall unit, which includes seven feet of pipe, wiring and drain, the vacuum, and the commissioning test. Beyond seven feet, or with a bracket, an extra electrical point or a second-storey outdoor position, those are separate line items.",
+          "Our standard installation is RM 250 for a wall unit, which includes seven feet of pipe, wiring and drain, the vacuum, and the commissioning test. Beyond seven feet, or with a bracket, an extra electrical point or a second-storey outdoor position, those are separate line items.",
           "Ask for those extras to be quoted before the visit, not discovered at 4 pm when the room is already drilled.",
         ],
       },
@@ -158,7 +158,7 @@ const post: BlogPost = {
       {
         heading: "Apa yang dijangka pada invois",
         paragraphs: [
-          "Pemasangan standard kami RM250 untuk unit dinding, termasuk tujuh kaki paip, pendawaian dan saliran, vakum, serta ujian pentauliahan. Melebihi tujuh kaki, atau dengan braket, titik elektrik tambahan atau kedudukan unit luar di tingkat dua, itu item berasingan.",
+          "Pemasangan standard kami RM 250 untuk unit dinding, termasuk tujuh kaki paip, pendawaian dan saliran, vakum, serta ujian pentauliahan. Melebihi tujuh kaki, atau dengan braket, titik elektrik tambahan atau kedudukan unit luar di tingkat dua, itu item berasingan.",
           "Minta item tambahan itu disebut harga sebelum lawatan, bukan ditemui pada pukul 4 petang ketika bilik sudah digerudi.",
         ],
       },
@@ -239,7 +239,7 @@ const post: BlogPost = {
       {
         heading: "单子上该有什么",
         paragraphs: [
-          "我们的标准安装是 RM250，壁挂机，含七英尺铜管、电线、排水、抽真空和调试。超过七英尺，或者要支架、加电源点、室外机装到二楼，都是另外列的项目。",
+          "我们的标准安装是 RM 250，壁挂机，含七英尺铜管、电线、排水、抽真空和调试。超过七英尺，或者要支架、加电源点、室外机装到二楼，都是另外列的项目。",
           "请在上门前把这些加项问清楚价，不要等到下午四点、墙已经打了才发现。",
         ],
       },

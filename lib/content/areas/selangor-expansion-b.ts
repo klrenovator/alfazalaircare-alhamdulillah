@@ -298,7 +298,7 @@ export const gombakSetia: AreaContent = {
       {
         question: "Can eight rented rooms be done in one visit?",
         answer:
-          "Yes, and it is the cheapest way. Eight units in one house is a half-day job at RM99 each, with the access set up once. Booking between intakes means the rooms are empty, which is better than working around tenants who are asleep after a night shift.",
+          "Yes, and it is the cheapest way. Eight units in one house is a half-day job at RM 120 each, with the access set up once. Booking between intakes means the rooms are empty, which is better than working around tenants who are asleep after a night shift.",
       },
     ],
     ms: [
@@ -310,7 +310,7 @@ export const gombakSetia: AreaContent = {
       {
         question: "Bolehkah lapan bilik sewa dibuat dalam satu lawatan?",
         answer:
-          "Boleh, dan itu cara paling murah. Lapan unit dalam satu rumah ialah kerja setengah hari pada RM99 seunit, dengan akses disediakan sekali. Menempah antara pengambilan bermakna bilik kosong, lebih baik daripada bekerja di sekeliling penyewa yang tidur selepas syif malam.",
+          "Boleh, dan itu cara paling murah. Lapan unit dalam satu rumah ialah kerja setengah hari pada RM 120 seunit, dengan akses disediakan sekali. Menempah antara pengambilan bermakna bilik kosong, lebih baik daripada bekerja di sekeliling penyewa yang tidur selepas syif malam.",
       },
     ],
     zh: [
@@ -322,7 +322,7 @@ export const gombakSetia: AreaContent = {
       {
         question: "八间出租房可以一趟做完吗？",
         answer:
-          "可以，而且最便宜。一栋房子八台机是半天工程，每台 RM99，进出布置只做一次。在一批租客之间做，房间是空的，比绕着夜班回来在睡觉的租客施工好得多。",
+          "可以，而且最便宜。一栋房子八台机是半天工程，每台 RM 120，进出布置只做一次。在一批租客之间做，房间是空的，比绕着夜班回来在睡觉的租客施工好得多。",
       },
     ],
   },

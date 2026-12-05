@@ -32,7 +32,7 @@ const post: BlogPost = {
         heading: "The only formula you need",
         paragraphs: [
           "Cost per hour = (watts drawn ÷ 1,000) × hours × your rate per kWh. That is all. Everything else is a question of getting the two inputs right.",
-          "Your rate is on the bill: take the total amount charged and divide it by the total kWh used that month. That blended figure already includes the energy charge, capacity charge, network charge and, for domestic accounts, the retail charge where it applies. For most households it lands somewhere around RM0.50 to RM0.55 per kWh; heavy users and businesses differ.",
+          "Your rate is on the bill: take the total amount charged and divide it by the total kWh used that month. That blended figure already includes the energy charge, capacity charge, network charge and, for domestic accounts, the retail charge where it applies. For most households it lands somewhere around RM 0.50 to RM 0.55 per kWh; heavy users and businesses differ.",
           "The watts are the hard part, because a unit does not draw one constant number. It draws a high figure at start-up and while pulling the room down, then settles into a much lower figure once the setpoint is reached.",
         ],
       },
@@ -47,9 +47,9 @@ const post: BlogPost = {
       {
         heading: "The numbers, worked out",
         paragraphs: [
-          "At RM0.52 per kWh, a 1.0 HP inverter averaging 0.45 kW for eight hours uses 3.6 kWh — about RM1.87 a night, or roughly RM56 a month at 30 nights.",
-          "The same room with a 1.0 HP non-inverter averaging 0.85 kW uses 6.8 kWh a night: about RM3.54, or roughly RM106 a month. That gap — around RM50 a month, RM600 a year — is the entire case for an inverter in a bedroom used every night.",
-          "A 1.5 HP inverter in a living room, 0.62 kW for eight hours, uses 4.96 kWh: about RM2.58 a night, RM77 a month. A 4-hour night on the 1.0 HP inverter is only 54 kWh a month, around RM28.",
+          "At RM 0.52 per kWh, a 1.0 HP inverter averaging 0.45 kW for eight hours uses 3.6 kWh — about RM 1.87 a night, or roughly RM 56 a month at 30 nights.",
+          "The same room with a 1.0 HP non-inverter averaging 0.85 kW uses 6.8 kWh a night: about RM 3.54, or roughly RM 106 a month. That gap — around RM 50 a month, RM 600 a year — is the entire case for an inverter in a bedroom used every night.",
+          "A 1.5 HP inverter in a living room, 0.62 kW for eight hours, uses 4.96 kWh: about RM 2.58 a night, RM 77 a month. A 4-hour night on the 1.0 HP inverter is only 54 kWh a month, around RM 28.",
         ],
       },
       {
@@ -65,7 +65,7 @@ const post: BlogPost = {
         paragraphs: [
           "Setting 24 to 25 °C instead of 20 °C, running the fan on auto, and closing the curtains before 4 pm will each do more than any gadget.",
           "Use the timer so the unit switches off an hour after you fall asleep, and use sleep mode where the unit ramps the setpoint up overnight. Both are free and both cut the tail end of the night, which is when the room is coolest anyway.",
-          "If you are choosing between repairing and replacing, the arithmetic is worth doing on the annual figure rather than the hourly one: a 10-year-old non-inverter at RM106 a month versus a new inverter at RM56 is RM600 a year, which is a meaningful part of a replacement unit's price.",
+          "If you are choosing between repairing and replacing, the arithmetic is worth doing on the annual figure rather than the hourly one: a 10-year-old non-inverter at RM 106 a month versus a new inverter at RM 56 is RM 600 a year, which is a meaningful part of a replacement unit's price.",
         ],
       },
       {
@@ -110,7 +110,7 @@ const post: BlogPost = {
         heading: "Satu-satunya formula yang anda perlukan",
         paragraphs: [
           "Kos sejam = (watt digunakan ÷ 1,000) × jam × kadar anda per kWh. Itu sahaja. Selebihnya soal mendapatkan dua input itu dengan betul.",
-          "Kadar anda ada pada bil: ambil jumlah keseluruhan dan bahagikan dengan jumlah kWh digunakan bulan itu. Angka campuran itu sudah termasuk caj tenaga, caj kapasiti, caj rangkaian dan, untuk akaun domestik, caj runcit jika terpakai. Bagi kebanyakan isi rumah ia sekitar RM0.50 hingga RM0.55 per kWh; pengguna berat dan perniagaan berbeza.",
+          "Kadar anda ada pada bil: ambil jumlah keseluruhan dan bahagikan dengan jumlah kWh digunakan bulan itu. Angka campuran itu sudah termasuk caj tenaga, caj kapasiti, caj rangkaian dan, untuk akaun domestik, caj runcit jika terpakai. Bagi kebanyakan isi rumah ia sekitar RM 0.50 hingga RM 0.55 per kWh; pengguna berat dan perniagaan berbeza.",
           "Watt ialah bahagian yang sukar, kerana unit tidak menarik satu nombor tetap. Ia menarik angka tinggi semasa mula dan ketika menyejukkan bilik, kemudian menetap pada angka jauh lebih rendah selepas suhu sasaran dicapai.",
         ],
       },
@@ -125,9 +125,9 @@ const post: BlogPost = {
       {
         heading: "Nombornya, dikira",
         paragraphs: [
-          "Pada RM0.52 per kWh, inverter 1.0 HP dengan purata 0.45 kW selama lapan jam menggunakan 3.6 kWh — kira-kira RM1.87 semalam, atau sekitar RM56 sebulan untuk 30 malam.",
-          "Bilik yang sama dengan bukan inverter 1.0 HP purata 0.85 kW menggunakan 6.8 kWh semalam: kira-kira RM3.54, atau sekitar RM106 sebulan. Jurang itu — sekitar RM50 sebulan, RM600 setahun — ialah keseluruhan hujah untuk inverter di bilik tidur yang digunakan setiap malam.",
-          "Inverter 1.5 HP di ruang tamu, 0.62 kW selama lapan jam, menggunakan 4.96 kWh: kira-kira RM2.58 semalam, RM77 sebulan. Malam empat jam pada inverter 1.0 HP hanya 54 kWh sebulan, sekitar RM28.",
+          "Pada RM 0.52 per kWh, inverter 1.0 HP dengan purata 0.45 kW selama lapan jam menggunakan 3.6 kWh — kira-kira RM 1.87 semalam, atau sekitar RM 56 sebulan untuk 30 malam.",
+          "Bilik yang sama dengan bukan inverter 1.0 HP purata 0.85 kW menggunakan 6.8 kWh semalam: kira-kira RM 3.54, atau sekitar RM 106 sebulan. Jurang itu — sekitar RM 50 sebulan, RM 600 setahun — ialah keseluruhan hujah untuk inverter di bilik tidur yang digunakan setiap malam.",
+          "Inverter 1.5 HP di ruang tamu, 0.62 kW selama lapan jam, menggunakan 4.96 kWh: kira-kira RM 2.58 semalam, RM 77 sebulan. Malam empat jam pada inverter 1.0 HP hanya 54 kWh sebulan, sekitar RM 28.",
         ],
       },
       {
@@ -143,7 +143,7 @@ const post: BlogPost = {
         paragraphs: [
           "Menetapkan 24 hingga 25 °C dan bukan 20 °C, menjalankan kipas pada auto, dan menutup langsir sebelum pukul 4 petang masing-masing berbuat lebih daripada mana-mana alat.",
           "Gunakan pemasa supaya unit mati sejam selepas anda tidur, dan gunakan mod tidur di mana unit menaikkan suhu sasaran sepanjang malam. Kedua-duanya percuma dan kedua-duanya memotong hujung malam, ketika bilik paling sejuk.",
-          "Jika anda memilih antara membaiki dan mengganti, kira angka tahunan dan bukan setiap jam: bukan inverter berusia 10 tahun pada RM106 sebulan berbanding inverter baharu pada RM56 ialah RM600 setahun, sebahagian besar daripada harga unit pengganti.",
+          "Jika anda memilih antara membaiki dan mengganti, kira angka tahunan dan bukan setiap jam: bukan inverter berusia 10 tahun pada RM 106 sebulan berbanding inverter baharu pada RM 56 ialah RM 600 setahun, sebahagian besar daripada harga unit pengganti.",
         ],
       },
       {
@@ -188,7 +188,7 @@ const post: BlogPost = {
         heading: "你只需要这一条公式",
         paragraphs: [
           "每小时电费 =（实际瓦数 ÷ 1000）× 小时 × 你的每度电价。就这一条。剩下全是「把两个输入搞对」的功夫。",
-          "电价在账单上：把当月总金额除以当月总度数。这个混合单价已经含了电能量费、容量费、网络费，家用账户还可能有零售费。多数家庭落在每度 RM0.50 到 RM0.55；用电大户和商业用户不一样。",
+          "电价在账单上：把当月总金额除以当月总度数。这个混合单价已经含了电能量费、容量费、网络费，家用账户还可能有零售费。多数家庭落在每度 RM 0.50 到 RM 0.55；用电大户和商业用户不一样。",
           "难的是瓦数，因为机器不会一直吃同一个数。刚开机、正在把房间拉下来的时候很高，到温之后就掉到一个低得多的数。",
         ],
       },
@@ -203,9 +203,9 @@ const post: BlogPost = {
       {
         heading: "算给你看",
         paragraphs: [
-          "每度 RM0.52，一台 1.0 匹变频平均 0.45 kW 跑八小时，用 3.6 度 —— 一晚约 RM1.87，30 晚大约 RM56。",
-          "同一个房间换成 1.0 匹定频、平均 0.85 kW，一晚 6.8 度：约 RM3.54，一个月约 RM106。这个差距 —— 每月约 RM50、每年 RM600 —— 就是「卧室每晚都开，就该买变频」的全部理由。",
-          "客厅一台 1.5 匹变频，0.62 kW 跑八小时，用 4.96 度：一晚约 RM2.58，一个月 RM77。1.0 匹变频只开四小时，一个月 54 度，大约 RM28。",
+          "每度 RM 0.52，一台 1.0 匹变频平均 0.45 kW 跑八小时，用 3.6 度 —— 一晚约 RM 1.87，30 晚大约 RM 56。",
+          "同一个房间换成 1.0 匹定频、平均 0.85 kW，一晚 6.8 度：约 RM 3.54，一个月约 RM 106。这个差距 —— 每月约 RM 50、每年 RM 600 —— 就是「卧室每晚都开，就该买变频」的全部理由。",
+          "客厅一台 1.5 匹变频，0.62 kW 跑八小时，用 4.96 度：一晚约 RM 2.58，一个月 RM 77。1.0 匹变频只开四小时，一个月 54 度，大约 RM 28。",
         ],
       },
       {
@@ -221,7 +221,7 @@ const post: BlogPost = {
         paragraphs: [
           "设 24 到 25 °C 而不是 20 °C、风扇用自动、下午四点前拉上窗帘 —— 任何一件小工具都不如这三件。",
           "用定时，让你睡着后一小时自动关；或者用睡眠模式，让设定温度整晚慢慢上抬。两者都免费，砍掉的都是后半夜 —— 房间本来就最凉的时候。",
-          "在「修还是换」之间犹豫时，用年度数字算，不用每小时数字：十年旧定频每月 RM106，新变频每月 RM56，一年 RM600 —— 这是新机价格里相当大的一块。",
+          "在「修还是换」之间犹豫时，用年度数字算，不用每小时数字：十年旧定频每月 RM 106，新变频每月 RM 56，一年 RM 600 —— 这是新机价格里相当大的一块。",
         ],
       },
       {
