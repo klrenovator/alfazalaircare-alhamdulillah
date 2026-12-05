@@ -44,7 +44,7 @@ const post: BlogPost = {
       {
         heading: "What we charge",
         paragraphs: [
-          "Our prices are fixed per unit and stated before we start: basic service RM 120, chemical wash RM 160, chemical overhaul RM 380 for a wall-mounted 1.0–1.5 HP unit. Gas is charged per PSI actually used, from RM 3 per PSI for R32 and R410A, and a basic troubleshooting visit is RM 120.",
+          "Our prices are fixed per unit and stated before we start: basic service RM 120, chemical wash RM 160, chemical overhaul RM 640 for a wall-mounted 1.0–1.5 HP unit. Gas is charged per PSI actually used, from RM 3 per PSI for R32 and R410A, and a basic troubleshooting visit is RM 120.",
           "Those figures are for a standard wall-mounted unit inside our KL and Selangor coverage. They are the price you pay at the door — not a starting price that grows once the technician is inside your house.",
         ],
       },
@@ -87,13 +87,13 @@ const post: BlogPost = {
         table: {
           head: ["Unit", "Basic service", "Chemical wash", "Overhaul"],
           rows: [
-            ["Wall-mounted 1.0–1.5 HP", "RM 120", "RM 160", "RM 380"],
-            ["Wall-mounted 2.0–2.5 HP", "RM 140", "RM 210", "RM 450"],
-            ["Wall-mounted 3.0–3.5 HP", "RM 170", "RM 250", "RM 550"],
-            ["Ceiling cassette 1.0–1.5 HP", "RM 160", "RM 190", "RM 500"],
-            ["Ceiling cassette 2.0–2.5 HP", "RM 200", "RM 230", "RM 600"],
-            ["Ceiling cassette 3.0–3.5 HP", "RM 230", "RM 270", "RM 670"],
-            ["Ceiling cassette 4.0–6.0 HP", "RM 290", "RM 320", "RM 800"],
+            ["Wall-mounted 1.0–1.5 HP", "RM 120", "RM 160", "RM 640"],
+            ["Wall-mounted 2.0–2.5 HP", "RM 140", "RM 210", "RM 780"],
+            ["Wall-mounted 3.0–3.5 HP", "RM 170", "RM 250", "RM 890"],
+            ["Ceiling cassette 1.0–1.5 HP", "RM 160", "RM 190", "RM 780"],
+            ["Ceiling cassette 2.0–2.5 HP", "RM 200", "RM 230", "RM 960"],
+            ["Ceiling cassette 3.0–3.5 HP", "RM 230", "RM 270", "RM 1,070"],
+            ["Ceiling cassette 4.0–6.0 HP", "RM 290", "RM 320", "RM 1,250"],
             ["Floor standing 3.0–5.0 HP", "RM 350", "RM 400", "Quoted"],
           ],
         },
@@ -124,7 +124,7 @@ const post: BlogPost = {
       {
         heading: "Kadar yang kami kenakan",
         paragraphs: [
-          "Harga kami tetap bagi setiap unit dan dimaklumkan sebelum kerja bermula: servis asas RM 120, cucian kimia RM 160, overhaul kimia RM 380 untuk unit dinding 1.0–1.5 HP. Gas dicaj per PSI yang digunakan, dari RM 3 per PSI untuk R32 dan R410A, dan lawatan penyelesaian masalah asas ialah RM 120.",
+          "Harga kami tetap bagi setiap unit dan dimaklumkan sebelum kerja bermula: servis asas RM 120, cucian kimia RM 160, overhaul kimia RM 640 untuk unit dinding 1.0–1.5 HP. Gas dicaj per PSI yang digunakan, dari RM 3 per PSI untuk R32 dan R410A, dan lawatan penyelesaian masalah asas ialah RM 120.",
           "Angka itu untuk unit dinding standard dalam kawasan liputan KL dan Selangor kami. Ia harga yang anda bayar di pintu — bukan harga permulaan yang membesar selepas juruteknik masuk ke rumah anda.",
         ],
       },
@@ -167,13 +167,13 @@ const post: BlogPost = {
         table: {
           head: ["Unit", "Servis asas", "Cucian kimia", "Overhaul"],
           rows: [
-            ["Dinding 1.0–1.5 HP", "RM 120", "RM 160", "RM 380"],
-            ["Dinding 2.0–2.5 HP", "RM 140", "RM 210", "RM 450"],
-            ["Dinding 3.0–3.5 HP", "RM 170", "RM 250", "RM 550"],
-            ["Cassette siling 1.0–1.5 HP", "RM 160", "RM 190", "RM 500"],
-            ["Cassette siling 2.0–2.5 HP", "RM 200", "RM 230", "RM 600"],
-            ["Cassette siling 3.0–3.5 HP", "RM 230", "RM 270", "RM 670"],
-            ["Cassette siling 4.0–6.0 HP", "RM 290", "RM 320", "RM 800"],
+            ["Dinding 1.0–1.5 HP", "RM 120", "RM 160", "RM 640"],
+            ["Dinding 2.0–2.5 HP", "RM 140", "RM 210", "RM 780"],
+            ["Dinding 3.0–3.5 HP", "RM 170", "RM 250", "RM 890"],
+            ["Cassette siling 1.0–1.5 HP", "RM 160", "RM 190", "RM 780"],
+            ["Cassette siling 2.0–2.5 HP", "RM 200", "RM 230", "RM 960"],
+            ["Cassette siling 3.0–3.5 HP", "RM 230", "RM 270", "RM 1,070"],
+            ["Cassette siling 4.0–6.0 HP", "RM 290", "RM 320", "RM 1,250"],
             ["Berdiri lantai 3.0–5.0 HP", "RM 350", "RM 400", "Sebut harga"],
           ],
         },
@@ -204,7 +204,7 @@ const post: BlogPost = {
       {
         heading: "我们的收费",
         paragraphs: [
-          "我们的价格按台计算，开工前讲清楚：壁挂 1.0–1.5 匹基本保养 RM 120、化学清洗 RM 160、化学大修 RM 380。冷媒按实际使用的 PSI 计费，R32 与 R410A 每 PSI 起价 RM 3；基础故障排查上门 RM 120。",
+          "我们的价格按台计算，开工前讲清楚：壁挂 1.0–1.5 匹基本保养 RM 120、化学清洗 RM 160、化学大修 RM 640。冷媒按实际使用的 PSI 计费，R32 与 R410A 每 PSI 起价 RM 3；基础故障排查上门 RM 120。",
           "以上是吉隆坡与雪兰莪服务范围内标准壁挂机的价格。这是您在场时实际付的价钱 —— 不是那种师傅进门后才慢慢往上加的「起价」。",
         ],
       },
@@ -247,13 +247,13 @@ const post: BlogPost = {
         table: {
           head: ["机型", "基本保养", "化学清洗", "大修"],
           rows: [
-            ["壁挂 1.0–1.5 匹", "RM 120", "RM 160", "RM 380"],
-            ["壁挂 2.0–2.5 匹", "RM 140", "RM 210", "RM 450"],
-            ["壁挂 3.0–3.5 匹", "RM 170", "RM 250", "RM 550"],
-            ["天花机 1.0–1.5 匹", "RM 160", "RM 190", "RM 500"],
-            ["天花机 2.0–2.5 匹", "RM 200", "RM 230", "RM 600"],
-            ["天花机 3.0–3.5 匹", "RM 230", "RM 270", "RM 670"],
-            ["天花机 4.0–6.0 匹", "RM 290", "RM 320", "RM 800"],
+            ["壁挂 1.0–1.5 匹", "RM 120", "RM 160", "RM 640"],
+            ["壁挂 2.0–2.5 匹", "RM 140", "RM 210", "RM 780"],
+            ["壁挂 3.0–3.5 匹", "RM 170", "RM 250", "RM 890"],
+            ["天花机 1.0–1.5 匹", "RM 160", "RM 190", "RM 780"],
+            ["天花机 2.0–2.5 匹", "RM 200", "RM 230", "RM 960"],
+            ["天花机 3.0–3.5 匹", "RM 230", "RM 270", "RM 1,070"],
+            ["天花机 4.0–6.0 匹", "RM 290", "RM 320", "RM 1,250"],
             ["座地机 3.0–5.0 匹", "RM 350", "RM 400", "另行报价"],
           ],
         },
@@ -276,8 +276,8 @@ const post: BlogPost = {
   faqs: {
     en: [
       {
-        question: "My neighbour paid RM 120 and I was quoted RM 380. Is that a different service?",
-        answer: "No — it is a different job. RM 120 is a basic service on a 1.0 to 1.5 HP wall unit; RM 380 is a chemical overhaul on the same unit, which includes dismantling, the chemical clean and refitting. Ask for the price against the model on your sticker and the two figures stop disagreeing.",
+        question: "My neighbour paid RM 120 and I was quoted RM 640. Is that a different service?",
+        answer: "No — it is a different job. RM 120 is a basic service on a 1.0 to 1.5 HP wall unit; RM 640 is a chemical overhaul on the same unit, which includes dismantling, the chemical clean and refitting. Ask for the price against the model on your sticker and the two figures stop disagreeing.",
       },
       {
         question: "Does the service price include gas?",
@@ -290,8 +290,8 @@ const post: BlogPost = {
     ],
     ms: [
       {
-        question: "Jiran saya bayar RM 120 tetapi saya disebut RM 380. Servisnya berbeza?",
-        answer: "Tidak — kerjanya berbeza. RM 120 ialah servis asas pada unit dinding 1.0 hingga 1.5 HP; RM 380 ialah overhaul kimia pada unit yang sama, termasuk penanggalan, cucian kimia dan pemasangan semula. Minta harga mengikut model pada pelekat anda dan kedua-dua angka itu berhenti bercanggah.",
+        question: "Jiran saya bayar RM 120 tetapi saya disebut RM 640. Servisnya berbeza?",
+        answer: "Tidak — kerjanya berbeza. RM 120 ialah servis asas pada unit dinding 1.0 hingga 1.5 HP; RM 640 ialah overhaul kimia pada unit yang sama, termasuk penanggalan, cucian kimia dan pemasangan semula. Minta harga mengikut model pada pelekat anda dan kedua-dua angka itu berhenti bercanggah.",
       },
       {
         question: "Adakah harga servis termasuk gas?",
@@ -304,8 +304,8 @@ const post: BlogPost = {
     ],
     zh: [
       {
-        question: "邻居付 RM 120，我却报价 RM 380，是服务不一样吗？",
-        answer: "不是 —— 是工程不一样。RM 120 是 1.0 到 1.5 匹壁挂机的基础保养；RM 380 是同一台机的化学大修，包含拆机、化学清洗与装回。把价格对着标签上的型号来问，两个数字就不再打架。",
+        question: "邻居付 RM 120，我却报价 RM 640，是服务不一样吗？",
+        answer: "不是 —— 是工程不一样。RM 120 是 1.0 到 1.5 匹壁挂机的基础保养；RM 640 是同一台机的化学大修，包含拆机、化学清洗与装回。把价格对着标签上的型号来问，两个数字就不再打架。",
       },
       {
         question: "保养价格含冷媒吗？",

@@ -26,9 +26,9 @@ for spec,p,red in [("1.0\u20131.5 HP",160,0),("2.0\u20132.5 HP",210,0),("3.0\u20
     r(CW,"Chemical wash",W%spec,p,"","Fixed","per unit",red)
 for spec,p in [("1.0\u20131.5 HP",190),("2.0\u20132.5 HP",230),("3.0\u20133.5HP",270),("4.0\u20136.0 HP",320)]:
     r(CW,"Chemical wash",C%spec,p,"","Fixed","per unit")
-for spec,p,red in [("1.0\u20131.5 HP",380,0),("2.0\u20132.5 HP",450,0),("3.0\u20133.5 HP",550,0),("4.0\u20135.0 HP",650,1)]:
+for spec,p,red in [("1.0\u20131.5 HP",640,0),("2.0\u20132.5 HP",780,0),("3.0\u20133.5 HP",890,0),("4.0\u20135.0 HP",650,1)]:
     r(CO,"Chemical overhaul",W%spec,p,"","Fixed","per unit",red)
-for spec,p in [("1.0\u20131.5 HP",500),("2.0\u20132.5 HP",600),("3.0\u20133.5 HP",670),("4.0\u20136.0 HP",800)]:
+for spec,p in [("1.0\u20131.5 HP",780),("2.0\u20132.5 HP",960),("3.0\u20133.5 HP",1070),("4.0\u20136.0 HP",1250)]:
     r(CO,"Chemical overhaul",C%spec,p,"","Fixed","per unit")
 for spec,p in [("1.0 -1.5 HP ",360),("2.0-2.5 HP",420),("3.0-3.5 HP",460)]:
     r(NI,"Standard installation",W%spec,p,"","Fixed","per unit")

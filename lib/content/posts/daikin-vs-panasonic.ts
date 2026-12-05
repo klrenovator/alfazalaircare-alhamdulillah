@@ -100,7 +100,7 @@ const post: BlogPost = {
         bullets: [
           "Installation: a proper vacuum, a flare torqued to spec and a drain with the right fall. Skipping any of them costs a repair within two years, on either brand.",
           "Pipe run: the first 7 ft is included; beyond that, copper is charged per foot. A long run that is not topped up with gas runs weak forever.",
-          "Servicing: RM 120 to RM 160 twice a year beats RM 380 once every four years, on both brands, every time.",
+          "Servicing: RM 120 to RM 160 twice a year beats RM 640 once every four years, on both brands, every time.",
           "Parts: a board is the expensive part on either brand; a capacitor is the cheap one. Knowledge of which you are being quoted for matters more than the logo.",
           "Warranty: ours is one month on workmanship, written on the quote. The manufacturer's warranty is separate and does not cover a bad installation.",
         ],
@@ -174,7 +174,7 @@ const post: BlogPost = {
         bullets: [
           "Pemasangan: vakum yang betul, flare diketatkan mengikut spesifikasi dan saliran dengan cerun yang betul. Tersilap mana-mana satu, pembaikan dalam dua tahun, pada kedua-dua jenama.",
           "Laluan paip: 7 kaki pertama termasuk; selebihnya, tembaga dicaj setiap kaki. Laluan panjang yang tidak ditambah gas akan lemah selamanya.",
-          "Servis: RM 120 hingga RM 160 dua kali setahun mengalahkan RM 380 sekali setiap empat tahun, pada kedua-dua jenama, setiap kali.",
+          "Servis: RM 120 hingga RM 160 dua kali setahun mengalahkan RM 640 sekali setiap empat tahun, pada kedua-dua jenama, setiap kali.",
           "Alat ganti: papan ialah bahagian mahal pada kedua-dua jenama; kapasitor yang murah. Mengetahui yang mana satu anda disebut harga lebih penting daripada logo.",
           "Waranti: kerja tangan kami sebulan, tertulis dalam sebut harga. Waranti pengeluar berasingan dan tidak melindungi pemasangan yang buruk.",
         ],
@@ -248,7 +248,7 @@ const post: BlogPost = {
         bullets: [
           "安装：该抽的真空、该按规格上的扭力、该有的排水坡度。少任何一项，两年内就要修，两个牌子都一样。",
           "管线：首 7 英尺含在价内，之后铜管按尺计费。长管路若不补冷媒，会一直冷得软弱。",
-          "保养：一年两次 RM 120 到 RM 160，永远胜过四年一次 RM 380，两个牌子都一样。",
+          "保养：一年两次 RM 120 到 RM 160，永远胜过四年一次 RM 640，两个牌子都一样。",
           "零件：电板是两家的贵零件，电容是便宜的那个。知道报价报的是哪一个，比看商标重要。",
           "保修：我们的工艺保修是一个月，写在报价单上。原厂保修是另一回事，并不保障装得不好的工程。",
         ],

@@ -399,7 +399,7 @@ export const bandarSriDamansara: AreaContent = {
       },
       {
         title: "Grease on a first-floor shop unit",
-        body: "A restaurant below and an office above is the standard arrangement here. That office unit is breathing cooking vapour daily, and a wash every year is maintenance, not a repair. Skipping it turns a RM 160 job into a RM 380 overhaul.",
+        body: "A restaurant below and an office above is the standard arrangement here. That office unit is breathing cooking vapour daily, and a wash every year is maintenance, not a repair. Skipping it turns a RM 160 job into a RM 640 overhaul.",
       },
     ],
     ms: [
@@ -413,7 +413,7 @@ export const bandarSriDamansara: AreaContent = {
       },
       {
         title: "Minyak pada unit kedai tingkat satu",
-        body: "Restoran di bawah dan pejabat di atas ialah susunan biasa di sini. Unit pejabat itu menghirup wap masakan setiap hari, dan cucian tahunan ialah penyelenggaraan, bukan pembaikan. Melangkaunya menukar kerja RM 160 kepada overhaul RM 380.",
+        body: "Restoran di bawah dan pejabat di atas ialah susunan biasa di sini. Unit pejabat itu menghirup wap masakan setiap hari, dan cucian tahunan ialah penyelenggaraan, bukan pembaikan. Melangkaunya menukar kerja RM 160 kepada overhaul RM 640.",
       },
     ],
     zh: [
@@ -427,7 +427,7 @@ export const bandarSriDamansara: AreaContent = {
       },
       {
         title: "一楼店屋的油垢",
-        body: "楼下餐厅、楼上办公室，是这里的标准组合。楼上那台机天天吸油烟，每年清洗属于保养，不是修理。跳过它，RM 160 的活就变成 RM 380 的大修。",
+        body: "楼下餐厅、楼上办公室，是这里的标准组合。楼上那台机天天吸油烟，每年清洗属于保养，不是修理。跳过它，RM 160 的活就变成 RM 640 的大修。",
       },
     ],
   },

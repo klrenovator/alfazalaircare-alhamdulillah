@@ -14,7 +14,7 @@ export const faqs: Localized<Faq[]> = {
     {
       question: "How much does air-cond servicing cost in Kuala Lumpur?",
       answer:
-        "Routine servicing for a 1.0–1.5 HP wall-mounted unit is RM 120. A chemical wash for the same unit is RM 160, and a chemical overhaul is RM 380. Cassette and higher-capacity units cost more. Every price is confirmed in writing before work starts, and the final figure depends on the unit type, its condition and access.",
+        "Routine servicing for a 1.0–1.5 HP wall-mounted unit is RM 120. A chemical wash for the same unit is RM 160, and a chemical overhaul is RM 640. Cassette and higher-capacity units cost more. Every price is confirmed in writing before work starts, and the final figure depends on the unit type, its condition and access.",
     },
     {
       question: "What is the difference between servicing and a chemical wash?",
@@ -76,7 +76,7 @@ export const faqs: Localized<Faq[]> = {
     {
       question: "Berapa kos servis aircond di Kuala Lumpur?",
       answer:
-        "Servis berkala untuk unit dinding 1.0–1.5 HP ialah RM 120. Cuci kimia untuk unit yang sama ialah RM 160, dan overhaul kimia ialah RM 380. Unit cassette dan kapasiti lebih tinggi lebih mahal. Setiap harga disahkan secara bertulis sebelum kerja bermula, dan jumlah akhir bergantung pada jenis unit, keadaannya dan akses.",
+        "Servis berkala untuk unit dinding 1.0–1.5 HP ialah RM 120. Cuci kimia untuk unit yang sama ialah RM 160, dan overhaul kimia ialah RM 640. Unit cassette dan kapasiti lebih tinggi lebih mahal. Setiap harga disahkan secara bertulis sebelum kerja bermula, dan jumlah akhir bergantung pada jenis unit, keadaannya dan akses.",
     },
     {
       question: "Apakah perbezaan antara servis dan cuci kimia?",
@@ -138,7 +138,7 @@ export const faqs: Localized<Faq[]> = {
     {
       question: "在吉隆坡，空调保养要多少钱？",
       answer:
-        "1.0–1.5 匹壁挂机的常规保养为 RM 120。同型机的化学清洗为 RM 160，化学大修为 RM 380。天花机与大匹数机型费用更高。所有价格会在动工前以书面确认，最终金额取决于机型、状况与施工位置。",
+        "1.0–1.5 匹壁挂机的常规保养为 RM 120。同型机的化学清洗为 RM 160，化学大修为 RM 640。天花机与大匹数机型费用更高。所有价格会在动工前以书面确认，最终金额取决于机型、状况与施工位置。",
     },
     {
       question: "常规保养和化学清洗有什么差别？",

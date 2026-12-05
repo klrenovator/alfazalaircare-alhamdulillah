@@ -66,11 +66,11 @@ Total: **148 rows, 97 approved, 51 withheld.**
 ## Calculated packages
 
 **Chemical overhaul** is defined by the owner as *dismantling + chemical service +
-reinstallation*. The sheet also states an approved overhaul price for every wall and
-cassette bracket, and that stated figure is what the site publishes. The component
-arithmetic is in `overhaulBreakdown()` and does **not** currently complete — every
-reinstallation row is withheld — so no derived total is shown. See the audit report for
-the comparison and the open question.
+reinstallation*. The sheet states an approved overhaul package price for every wall and
+cassette bracket, and that stated figure is what the site publishes:
+wall 640 / 780 / 890, cassette 780 / 960 / 1,070 / 1,250 (sheet figures, confirmed as
+master on 30 Nov 2026). The site never derives an overhaul total from the component rows;
+`overhaulBreakdown()` exists only to compare them.
 
 **Relocation** is published, and it is computed rather than typed:
 

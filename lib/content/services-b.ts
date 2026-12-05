@@ -28,7 +28,7 @@ export const chemicalOverhaul: ServiceContent = {
       "The job itself is deliberately unhurried: recover the charge, cap the pipes, take the indoor unit down, separate casing, blower wheel and coil, clean each part in a bath or with controlled pressure, reassemble, pressure-test, vacuum to below 500 microns, then recharge by weight to the figure on the nameplate. Budget three to five hours, and accept that the room is unusable while it happens.",
       "What should appear on the invoice: the refrigerant recovered and the weight recharged, the pressure readings before and after, photographs of the dismantled blower and both faces of the coil, and the workmanship warranty. If the unit never left the wall, none of that is true, whatever the receipt says.",
       "A cheap overhaul is expensive later. Opening a system without recovering the gas dumps the charge into the room; skipping the vacuum leaves moisture that turns refrigerant acidic; a high-pressure rinse aimed too close bends the aluminium fins and permanently reduces the coil's ability to transfer heat. All three are invisible on the day and obvious within a season.",
-      "A chemical overhaul on a wall-mounted 1.0–1.5 HP unit is RM 380, and that includes dismantling the unit, the chemical clean and refitting it. Larger capacities cost more because the coil is bigger and the access is harder. Anything quoted well below that is a wash with a bigger name.",
+      "A chemical overhaul on a wall-mounted 1.0–1.5 HP unit is RM 640, and that includes dismantling the unit, the chemical clean and refitting it. Larger capacities cost more because the coil is bigger and the access is harder. Anything quoted well below that is a wash with a bigger name.",
       "Afterwards, expect a faint chemical smell for a day or two as residual cleaner dries out, and slightly better airflow within the first hour. Wash the filters a fortnight later, and book the next deep clean in twelve to eighteen months — or sooner if the unit is in a kitchen or a workshop, where grease sets on the coil like a shell.",
 
     ],
@@ -40,7 +40,7 @@ export const chemicalOverhaul: ServiceContent = {
       "Kerjanya sengaja tidak tergesa-gesa: pulihkan cas, tutup paip, turunkan unit dalaman, asingkan selongsong, roda blower dan gegelung, cuci setiap bahagian dalam tab atau dengan tekanan terkawal, pasang semula, uji tekanan, vakum bawah 500 mikron, kemudian isi mengikut berat pada plat nama. Peruntukkan tiga hingga lima jam, dan terima bahawa bilik tidak boleh digunakan sepanjang itu.",
       "Apa yang patut ada pada invois: refrigeran yang dipulihkan dan berat yang diisi semula, bacaan tekanan sebelum dan selepas, gambar blower yang dibuka dan kedua-dua muka gegelung, serta waranti kerja. Jika unit tidak pernah meninggalkan dinding, tiada satu pun itu benar, walau apa pun tertulis pada resit.",
       "Overhaul murah menjadi mahal kemudian. Membuka sistem tanpa memulihkan gas melepaskan cas ke dalam bilik; melangkau vakum meninggalkan kelembapan yang menjadikan refrigeran berasid; bilasan tekanan tinggi yang terlalu dekat membengkokkan sirip aluminium dan mengurangkan keupayaan gegelung memindahkan haba secara kekal. Ketiga-tiganya tidak kelihatan pada hari itu dan jelas dalam satu musim.",
-      "Overhaul kimia pada unit dinding 1.0–1.5 HP ialah RM 380, termasuk menanggalkan unit, cucian kimia dan memasangnya semula. Kapasiti lebih besar berharga lebih kerana gegelung lebih besar dan akses lebih sukar. Apa-apa yang disebut jauh lebih rendah ialah cucian dengan nama lebih besar.",
+      "Overhaul kimia pada unit dinding 1.0–1.5 HP ialah RM 640, termasuk menanggalkan unit, cucian kimia dan memasangnya semula. Kapasiti lebih besar berharga lebih kerana gegelung lebih besar dan akses lebih sukar. Apa-apa yang disebut jauh lebih rendah ialah cucian dengan nama lebih besar.",
       "Selepas itu, jangkakan bau kimia samar selama sehari dua semasa pencuci sisa kering, dan aliran udara sedikit lebih baik dalam jam pertama. Cuci penapis dua minggu kemudian, dan tempah cucian mendalam seterusnya dalam dua belas hingga lapan belas bulan — atau lebih awal jika unit berada di dapur atau bengkel, di mana minyak mengeras pada gegelung seperti cangkerang.",
 
     ],
@@ -52,7 +52,7 @@ export const chemicalOverhaul: ServiceContent = {
       "这道工序是故意做慢的：收冷媒、封管、把室内机拆下来、分离外壳、风轮和盘管、逐件在洗槽里或控制水压下清洗、装回、打压、抽到 500 微米以下、再按铭牌重量充填。预算三到五小时，并且接受这期间房间不能用。",
       "发票上该出现的东西：回收了多少冷媒、重新充了多少克、前后压力读数、拆开的风轮和盘管两面的照片、以及工期保用。机器从头到尾没离开过墙，这些就都不是真的 —— 不管收据怎么写。",
       "便宜的大修，后面更贵。不收冷媒就开系统，整份冷媒直接排进房间；不抽真空，水气会把冷媒变成酸；高压水枪贴太近，把铝翅片打弯，盘管的换热能力永久下降。这三样当天都看不出来，一个季节之后就都明显了。",
-      "壁挂 1.0–1.5 匹的化学大修是 RM 380，包含拆机、化学清洗与装回。匹数越大越贵，因为盘管更大、位置更难。报价远低于这个数的，是清洗换了个更大的名字。",
+      "壁挂 1.0–1.5 匹的化学大修是 RM 640，包含拆机、化学清洗与装回。匹数越大越贵，因为盘管更大、位置更难。报价远低于这个数的，是清洗换了个更大的名字。",
       "做完之后，残药在干的一两天内会有一点化学味，第一个小时内风量会略好。两周后再洗一次滤网，下一趟深度清洗约在十二到十八个月后 —— 厨房或工场里的机器要更早，那里的油会在盘管上结成壳。",
 
     ],

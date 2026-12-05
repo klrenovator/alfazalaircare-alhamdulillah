@@ -972,7 +972,7 @@ export const sunway: AreaContent = {
       },
       {
         question: "What does a normal Bandar Sunway job cost?",
-        answer: "A wall-mounted unit is RM 120 to service, RM 160 for a chemical wash and RM 380 for a chemical overhaul. Ceiling cassettes take longer because the ceiling void and drain pan both need opening, so they are quoted after we see the installation. The workmanship warranty is one month on every job.",
+        answer: "A wall-mounted unit is RM 120 to service, RM 160 for a chemical wash and RM 640 for a chemical overhaul. Ceiling cassettes take longer because the ceiling void and drain pan both need opening, so they are quoted after we see the installation. The workmanship warranty is one month on every job.",
       },
     ],
     ms: [
@@ -982,7 +982,7 @@ export const sunway: AreaContent = {
       },
       {
         question: "Berapa kos kerja biasa di Bandar Sunway?",
-        answer: "Unit dinding RM 120 untuk servis, RM 160 cuci kimia dan RM 380 overhaul kimia. Kaset siling mengambil masa lebih lama kerana ruang siling dan dulang takungan perlu dibuka, jadi ia disebut harga selepas kami lihat pemasangannya. Waranti kerja tangan ialah satu bulan untuk setiap kerja.",
+        answer: "Unit dinding RM 120 untuk servis, RM 160 cuci kimia dan RM 640 overhaul kimia. Kaset siling mengambil masa lebih lama kerana ruang siling dan dulang takungan perlu dibuka, jadi ia disebut harga selepas kami lihat pemasangannya. Waranti kerja tangan ialah satu bulan untuk setiap kerja.",
       },
     ],
     zh: [
@@ -992,7 +992,7 @@ export const sunway: AreaContent = {
       },
       {
         question: "双威城一般的工程收费多少？",
-        answer: "壁挂式机组清洗 RM 120、化学清洗 RM 160、化学大修 RM 380。天花板嵌入式机组因为要打开天花板夹层与接水盘，耗时更长，看过现场安装后才报价。每一项工程的工艺保修都是一个月。",
+        answer: "壁挂式机组清洗 RM 120、化学清洗 RM 160、化学大修 RM 640。天花板嵌入式机组因为要打开天花板夹层与接水盘，耗时更长，看过现场安装后才报价。每一项工程的工艺保修都是一个月。",
       },
     ],
   },

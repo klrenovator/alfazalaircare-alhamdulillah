@@ -45,7 +45,7 @@ Commands: `npm run import:prices`, `npm run audit:prices`, `npm run build`.
 
 Normal servicing: wall 120 / 140 / 170; cassette 160 / 200 / 230 / 290; floor 350.
 Chemical wash: wall 160 / 210 / 250; cassette 190 / 230 / 270 / 320; floor 400.
-Chemical overhaul: wall 380 / 450 / 550; cassette 500 / 600 / 670 / 800.
+Chemical overhaul: wall 640 / 780 / 890; cassette 780 / 960 / 1,070 / 1,250.
 Installation: wall 360 / 420 / 460; cassette 390 / 450 / 520 / 580 / 650.
 Dismantling: wall 120 / 150 / 180; cassette 200 / 280 / 350.
 Gas: R22 from RM 2.50 per PSI, R32 and R410A from RM 3 per PSI.
@@ -60,15 +60,15 @@ Every company-owned price claim was rewritten. The ones that mattered most:
 | Where | Was | Now |
 |---|---|---|
 | Home page hero + meta | RM 99 / RM 250 | RM 120 / RM 360 |
-| Home highlights, pricing page | 99 / 160 / 220 / 250 / 130 / 88 | 120 / 160 / 380 / 360 / from RM 3 per PSI / 120 |
-| Servicing FAQ (3 languages) | RM 99 / 160 / 220 | RM 120 / 160 / 380 |
-| Service page: overhaul | "around RM 220 … budget RM 300–350" | RM 380, scope spelled out |
+| Home highlights, pricing page | 99 / 160 / 220 / 250 / 130 / 88 | 120 / 160 / 640 / 360 / from RM 3 per PSI / 120 |
+| Servicing FAQ (3 languages) | RM 99 / 160 / 220 | RM 120 / 160 / 640 |
+| Service page: overhaul | "around RM 220 … budget RM 300–350" | RM 640, scope spelled out |
 | Service page: repairs | capacitor 80–150, fan motor 180–350, board 300–600, drain pump 150–250, compressor 700–1,400 | 180–230, 550–1,050, 250–1,500, 350–550, compressor repair 450–800 |
 | Service page: gas | "top-up around RM 130" | per PSI: 2.50 (R22), 3 (R32/R410A) |
 | Diagnostic "RM 88, credited against the repair" | invented waiver | fixed troubleshooting fee 120 / 150 / 180, nothing credited |
 | After-hours surcharge "RM 80–150" | invented | "confirmed before anyone travels" (surcharge rows are withheld) |
 | "Multiple units qualify for a discount" | invented discount | each unit charged at its own published rate |
-| Area pages (10 files) | RM 99 / RM 220 / four units RM 396 | RM 120 / RM 380 / RM 480 |
+| Area pages (10 files) | RM 99 / RM 220 / four units RM 396 | RM 120 / RM 640 / RM 480 |
 | Blog: service price guide | table of 6 rows, 3 languages | rebuilt from the master list, 8 rows |
 | Blog: gas price guide | per-HP market table | per-PSI rate table |
 | Blog: AMC, Daikin, cassette, window, tripping breaker, near-me | stale figures | matched to the list, or replaced with the quotation line where the category is withheld |
@@ -111,12 +111,14 @@ Verified absent from the built site: see §6.
    **Wall-mounted 4.0–5.0 HP is no longer published at all** — the owner confirmed that
    wall-mounted units are not manufactured in that size, so the row was removed rather than
    quoted. Nothing about relocation is now waiting on the owner.
-2. **Chemical overhaul vs its components.** The brief defines overhaul as dismantling +
-   chemical + reinstallation, but the sheet states a package price while *every*
-   reinstallation row is withheld. Published as stated (wall 380/450/550, cassette
-   500/600/670/800). For wall 1.0–1.5 the components add to 280, so the package carries a
-   100 premium over the parts — please confirm the package price is intended to stand
-   independently of the component rows.
+2. **Chemical overhaul — resolved on 30 Nov 2026, sheet wins.** The sheet's own package
+   figures are published: wall 640 / 780 / 890, cassette 780 / 960 / 1,070 / 1,250. They
+   replace the earlier 380 / 450 / 550 and 500 / 600 / 670 / 800 that the site had carried
+   since the first import, and every published claim was re-pointed at the new figures.
+   For wall 1.0–1.5 the package now equals dismantling 120 + wash 160 + installation 360.
+   Cassette 2.0–2.5 is the one row that does not equal its components (200 + 230 + 450 =
+   880 against the published 960); it is published exactly as the sheet states it, and the
+   owner may want to confirm that row.
 3. **Reinstallation (7 rows, all withheld).** While it stays withheld, relocation cannot be
    computed from components even if rule 1 is settled.
 4. **Gas top-up figures look per-PSI, not per-job.** 2.50 / 3.00 read as ringgit per PSI. If

@@ -411,7 +411,7 @@ const legacyPosts: BlogPost[] = [
         {
           heading: "What each one costs, and what should be included",
           paragraphs: [
-            "On our own rate card a chemical wash is RM 160 for a wall-mounted 1.0–1.5 HP unit, a chemical overhaul is RM 380 and a normal service is RM 120. Travel inside the covered area is included; anything above the first floor without a lift, or a cassette in a high ceiling, legitimately costs more.",
+            "On our own rate card a chemical wash is RM 160 for a wall-mounted 1.0–1.5 HP unit, a chemical overhaul is RM 640 and a normal service is RM 120. Travel inside the covered area is included; anything above the first floor without a lift, or a cassette in a high ceiling, legitimately costs more.",
             "For the wash, the price should include the coil, the blower, the drain pan and the drain line. If the quote is for the coil face only, it is a basic service with a fancier name.",
             "For the overhaul, ask what the price covers: dismantling, the chemical clean, the refit and the test. A quote that names one figure and then adds a gas charge on the day is not an overhaul price — ask for the written scope before you book.",
           ],
@@ -495,7 +495,7 @@ const legacyPosts: BlogPost[] = [
         {
           heading: "Kos setiap satu, dan apa yang patut termasuk",
           paragraphs: [
-            "Pada kad kadar kami, cuci kimia ialah RM 160 untuk unit dinding 1.0–1.5 HP, overhaul kimia RM 380 dan servis biasa RM 120. Perjalanan dalam kawasan liputan termasuk; apa-apa melebihi tingkat pertama tanpa lif, atau kaset pada siling tinggi, wajar dikenakan tambahan.",
+            "Pada kad kadar kami, cuci kimia ialah RM 160 untuk unit dinding 1.0–1.5 HP, overhaul kimia RM 640 dan servis biasa RM 120. Perjalanan dalam kawasan liputan termasuk; apa-apa melebihi tingkat pertama tanpa lif, atau kaset pada siling tinggi, wajar dikenakan tambahan.",
             "Untuk cucian, harga patut termasuk gegelung, blower, dulang saliran dan talian saliran. Jika sebut harga hanya untuk muka gegelung, itu servis asas dengan nama yang lebih mewah.",
             "Untuk overhaul, tanya apa yang diliputi harga: penanggalan, cucian kimia, pemasangan semula dan ujian. Sebut harga yang menyebut satu angka kemudian menambah caj gas pada hari itu bukan harga overhaul — minta skop bertulis sebelum menempah.",
           ],
@@ -579,7 +579,7 @@ const legacyPosts: BlogPost[] = [
         {
           heading: "各自多少钱，价格里该包含什么",
           paragraphs: [
-            "在我们的价目表上，壁挂 1.0–1.5 匹的化学清洗是 RM 160、化学大修 RM 380、常规保养 RM 120。覆盖范围内的车马费已包含；一楼以上没电梯，或者高吊顶里的卡式机，加价是合理的。",
+            "在我们的价目表上，壁挂 1.0–1.5 匹的化学清洗是 RM 160、化学大修 RM 640、常规保养 RM 120。覆盖范围内的车马费已包含；一楼以上没电梯，或者高吊顶里的卡式机，加价是合理的。",
             "清洗的价，应该包含盘管、风轮、接水盘和排水管。如果报价只写「盘管正面」，那就是基本保养换了个好听的名字。",
             "大修的价，要写清楚包含什么：拆机、化学清洗、装回与测试。报一个数、当天再加冷媒的，那不叫大修价 —— 预约前先问清楚。",
           ],

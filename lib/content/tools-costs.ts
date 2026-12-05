@@ -129,15 +129,15 @@ export const costToolContent: Record<string, ToolContent> = {
     },
     method: {
       en: [
-        "Every figure comes from the published rate card: routine service RM 120 for a 1.0–1.5 HP wall unit, chemical wash RM 160, chemical overhaul RM 380. Cassette and larger-capacity units sit higher on the same table. The tool looks up the exact row; it never interpolates between rows or invents a figure for a combination that is not listed.",
+        "Every figure comes from the published rate card: routine service RM 120 for a 1.0–1.5 HP wall unit, chemical wash RM 160, chemical overhaul RM 640. Cassette and larger-capacity units sit higher on the same table. The tool looks up the exact row; it never interpolates between rows or invents a figure for a combination that is not listed.",
         "When a combination carries no approved figure — a floor-standing overhaul or a window unit, for example — the tool does not offer it as an option, and the pricing page asks for a quotation instead. Those jobs are quoted after the technician has seen the unit, because the work varies with how fouled the coil is and how the unit is mounted.",
       ],
       ms: [
-        "Setiap angka datang daripada senarai harga rasmi: servis rutin RM 120 untuk unit dinding 1.0–1.5 HP, cuci kimia RM 160, overhaul kimia RM 380. Unit cassette dan kapasiti lebih besar berada lebih tinggi pada jadual yang sama. Alat ini mencari baris tepat; ia tidak menginterpolasi antara baris atau mereka angka bagi gabungan yang tidak tersenarai.",
+        "Setiap angka datang daripada senarai harga rasmi: servis rutin RM 120 untuk unit dinding 1.0–1.5 HP, cuci kimia RM 160, overhaul kimia RM 640. Unit cassette dan kapasiti lebih besar berada lebih tinggi pada jadual yang sama. Alat ini mencari baris tepat; ia tidak menginterpolasi antara baris atau mereka angka bagi gabungan yang tidak tersenarai.",
         "Apabila gabungan tiada dalam jadual — contohnya overhaul unit berdiri lantai — alat ini memulangkan penerangan, bukan angka. Dalam praktik kerja itu disebut selepas juruteknik melihat unit, kerana kerja berbeza mengikut kekotoran gegelung dan cara unit dipasang.",
       ],
       zh: [
-        "所有数字都来自公开价目表：壁挂 1.0–1.5 匹常规保养 RM 120、化学清洗 RM 160、化学大修 RM 380；天花机与大容量机型在同一张表上价格更高。工具只查对应行，不在行与行之间插值，也不为未列出的组合编数字。",
+        "所有数字都来自公开价目表：壁挂 1.0–1.5 匹常规保养 RM 120、化学清洗 RM 160、化学大修 RM 640；天花机与大容量机型在同一张表上价格更高。工具只查对应行，不在行与行之间插值，也不为未列出的组合编数字。",
         "当某组合不在表上（例如座地机大修），工具会给出说明而不是数字。实务上这类工程要等技师看过机器再报价，因为工作量取决于盘管脏污程度与安装方式。",
       ],
     },
