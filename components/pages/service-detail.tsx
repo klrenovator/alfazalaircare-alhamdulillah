@@ -24,6 +24,7 @@ import {
   priceText,
   relocationQuotes,
   ringgit,
+  spanText,
   rowsInCategory,
   unitGroups,
   unitTypeLabels,
@@ -437,15 +438,15 @@ export function ServiceDetailPage({
                           </td>
                           <td className="px-4 py-2 text-right text-[12px] text-ink-700">{ringgit(quote.transport)}</td>
                           <td className="px-4 py-2 text-right text-[12px] text-ink-700">
-                            {quote.installation ? priceText(quote.installation, locale) : "—"}
+                            {spanText(quote.installations.map((row) => row.priceFrom))}
                           </td>
                           <td
                             className={`px-4 py-2 text-right text-[12.5px] ${
                               quote.complete ? "font-display font-bold text-ink-950" : "italic text-ink-500"
                             }`}
                           >
-                            {quote.complete && quote.total !== null
-                              ? ringgit(quote.total)
+                            {quote.complete
+                              ? spanText([quote.totalMin, quote.totalMax])
                               : CONTACT_FOR_QUOTATION[locale]}
                           </td>
                         </tr>

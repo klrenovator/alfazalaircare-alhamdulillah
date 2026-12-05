@@ -105,10 +105,12 @@ Verified absent from the built site: see §6.
 1. **Relocation — resolved, two rows still need a figure.** The owner confirmed the rule on
    30 Nov 2026: dismantling (by HP) + RM 50 transportation + installation (by HP), with
    reinstallation sold only as dismantling + installation (no separate reinstallation price).
-   Published totals: wall 530 / 620 / 690; cassette 640 / 700 / 850 / 1,050.
-   Still open: **wall 4.0–5.0** (dismantling and installation rows both withheld) and
-   **cassette 4.0–5.0** (the dismantling bands join inside that band at 4.5 HP) show the
-   quotation line. One approved component each would let both rows carry a total.
+   Published totals: wall 530 / 620 / 690; cassette 640–700 / 850–910 / 1,050.
+   Cassette rows keep the sheet's own bands (1.0–2.5, 3.0–4.5, 5.0–6.0) with the sheet's
+   dismantling figure, and show a range where the band spans two installation sizes.
+   **Wall-mounted 4.0–5.0 HP is no longer published at all** — the owner confirmed that
+   wall-mounted units are not manufactured in that size, so the row was removed rather than
+   quoted. Nothing about relocation is now waiting on the owner.
 2. **Chemical overhaul vs its components.** The brief defines overhaul as dismantling +
    chemical + reinstallation, but the sheet states a package price while *every*
    reinstallation row is withheld. Published as stated (wall 380/450/550, cassette

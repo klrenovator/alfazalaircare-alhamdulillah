@@ -46,9 +46,9 @@ page (`unitCategories` / `itemCategories`) or a service page (`priceCategoryByRo
 
 | Category | Rows | Withheld |
 |---|---|---|
-| Normal Servicing | 11 | 3 (wall 4.0–5.0, wall 5.5–6.0, window) |
+| Normal Servicing | 11 | 3 (wall 4.0–5.0 — no such unit size, wall 5.5–6.0, window) |
 | Chemical Wash | 11 | 3 (wall 4.0–5.0, wall 5.5–6.0, window) |
-| Chemical Overhaul | 8 | 1 (wall 4.0–5.0) |
+| Chemical Overhaul | 8 | 1 (wall 4.0–5.0 — no such unit size) |
 | New Installation | 16 | 8 (wall 2.5/3.0/3.5/4.0–4.5/5.0–5.5/6.0, window ×2) |
 | Dismantling | 8 | 2 (wall 4.0–5.0, window) |
 | Reinstallation | 7 | **7 (all)** |
@@ -83,15 +83,17 @@ relocation = dismantling (by HP) + RM 50 transportation + installation (by HP)
 - **Reinstalling in the same place** is the same dismantling-plus-installation sum without
   the transport charge (`reinstallationTotal()`); the sheet's reinstallation rows stay
   withheld and no reinstallation price is published as its own product.
-- Cassette relocation is quoted on the horsepower bands the **installation** table uses,
-  because that is the machine the customer has; the dismantling band is matched by
-  containment. Where two dismantling bands meet inside one installation band — cassette
-  4.0–5.0 — the answer would depend on which side of the join the unit sits, so the row asks
-  for a quotation.
-- Wall 4.0–5.0 appears with a quotation line because both its dismantling and installation
-  rows are withheld.
+- **Rows follow the sheet's own relocation bands**, written exactly as the owner wrote them:
+  cassette `1.0–2.5`, `3.0–4.5`, `5.0–6.0`. The dismantling figure shown against each band
+  is the sheet's dismantling row for that same band (200 / 280 / 350).
+- Where one relocation band contains more than one installation band (cassette 1.0–2.5 holds
+  1.0–1.5 and 2.0–2.5), the installation price and the total are shown as a **range** rather
+  than inventing a single figure.
+- **Wall-mounted 4.0–5.0 HP is not published at all**: wall-mounted units are not made in
+  that size (owner instruction, 30 Nov 2026). `NON_EXISTENT_BANDS` in the engine keeps the
+  row off every surface.
 
-Published totals: wall 530 / 620 / 690; cassette 640 / 700 / 850 / 1,050.
+Published totals: wall 530 / 620 / 690; cassette 640–700 / 850–910 / 1,050.
 
 ## Non-price `RM` figures that are allowed to exist
 

@@ -20,6 +20,7 @@ import {
   priceText,
   relocationQuotes,
   ringgit,
+  spanText,
   rowsInCategory,
   unitGroups,
   unitTypeLabels,
@@ -59,6 +60,8 @@ const copy = {
     colTotal: "Total",
     incompleteNote:
       "Where the rate card has no approved figure for one of the three parts, the row asks for a quotation instead of a total.",
+    rangeNote:
+      "Where one capacity band covers two installation sizes, the installation and the total are shown as a range — the exact figure is the one for your machine.",
     gasTitle: "Gas and troubleshooting",
     gasBody:
       "Gas is charged per PSI actually used, after a leak check — never a flat refill price. Diagnosis fees are fixed and stated before work begins.",
@@ -122,6 +125,8 @@ const copy = {
     colTotal: "Jumlah",
     incompleteNote:
       "Jika kad kadar tiada angka yang diluluskan untuk salah satu daripada tiga bahagian, baris itu meminta sebut harga dan bukan jumlah.",
+    rangeNote:
+      "Jika satu kategori kapasiti meliputi dua saiz pemasangan, pemasangan dan jumlahnya ditunjukkan sebagai julat — angka tepat ialah angka untuk mesin anda.",
     gasTitle: "Gas dan penyelesaian masalah",
     gasBody:
       "Gas dicaj per PSI yang benar-benar digunakan, selepas semakan kebocoran — bukan harga isi penuh yang rata. Fi diagnosis adalah tetap dan dinyatakan sebelum kerja bermula.",
@@ -185,6 +190,8 @@ const copy = {
     colTotal: "合计",
     incompleteNote:
       "若三项中任何一项没有核准金额，该行会请您索取报价，而不是给出合计。",
+    rangeNote:
+      "若同一档匹数涵盖两种安装尺寸，安装费与合计会以区间表示 —— 精确金额以您机器的尺寸为准。",
     gasTitle: "冷媒与故障排查",
     gasBody:
       "冷媒按实际使用的 PSI 计费，先做检漏 —— 不是固定的整机充注价。诊断费为固定金额，并在动工前说明。",
@@ -545,15 +552,15 @@ export function PricingPage({ locale }: { locale: Locale }) {
                         {ringgit(quote.transport)}
                       </td>
                       <td className="whitespace-nowrap px-4 py-2.5 text-right text-[12.5px] text-ink-700 sm:px-5">
-                        {quote.installation ? priceText(quote.installation, locale) : "—"}
+                        {spanText(quote.installations.map((row) => row.priceFrom))}
                       </td>
                       <td
                         className={`whitespace-nowrap px-4 py-2.5 text-right text-[12.5px] sm:px-5 ${
                           quote.complete ? "font-display font-bold text-ink-950" : "italic text-ink-500"
                         }`}
                       >
-                        {quote.complete && quote.total !== null
-                          ? ringgit(quote.total)
+                        {quote.complete
+                          ? spanText([quote.totalMin, quote.totalMax])
                           : CONTACT_FOR_QUOTATION[locale]}
                       </td>
                     </tr>
@@ -565,6 +572,7 @@ export function PricingPage({ locale }: { locale: Locale }) {
               {c.relocationSamePlace}
             </p>
             <p className="mt-1.5 text-[11.5px] text-ink-500">{c.incompleteNote}</p>
+            <p className="mt-1 text-[11.5px] text-ink-500">{c.rangeNote}</p>
           </div>
 
           {itemCategories.map((category) => (

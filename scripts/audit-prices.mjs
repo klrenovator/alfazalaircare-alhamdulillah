@@ -28,32 +28,40 @@ for (const row of dataset.rows) {
 }
 for (const value of approvedValues) approved.add(Number(value).toString());
 /*
- * Relocation totals are computed, not typed: dismantling + RM 50 transport +
- * installation, all from approved rows. Add every published total so the audit
- * does not flag the derived figure as an unapproved price.
+ * Relocation totals are computed, not typed: dismantling (sheet band) + RM 50
+ * transport + the installation rows whose capacity opens inside that band.
+ * Every resulting endpoint is allowed, including the ends of a range.
  */
 const TRANSPORT = 50;
+const parseHp = (hp) => {
+  const match = String(hp ?? "").replace(/\s/g, "").match(/^(\d+(?:\.\d+)?)[\u2013-](\d+(?:\.\d+)?)$/);
+  return match ? [Number(match[1]), Number(match[2])] : null;
+};
 for (const unitType of ["wall", "cassette"]) {
-  const install = dataset.rows.filter(
-    (row) => row.approved && row.category === "New Installation" && row.unitType === unitType && row.hp,
-  );
+  const bands = dataset.rows
+    .filter((row) => row.category === "Relocation" && row.unitType === unitType && row.hp)
+    .map((row) => row.hp)
+    .filter((hp, index, all) => all.indexOf(hp) === index);
   const dismantle = dataset.rows.filter(
     (row) => row.approved && row.category === "Dismantling" && row.unitType === unitType && row.hp,
   );
-  const parse = (hp) => {
-    const match = hp.replace(/\s/g, "").match(/^(\d+(?:\.\d+)?)[\u2013-](\d+(?:\.\d+)?)$/);
-    return match ? [Number(match[1]), Number(match[2])] : null;
-  };
-  for (const row of install) {
-    const range = parse(row.hp);
-    if (!range) continue;
-    const match = dismantle.find((item) => {
-      const band = parse(item.hp);
-      return band && band[0] <= range[0] && band[1] >= range[1];
-    });
-    if (match) approved.add(String(match.priceFrom + TRANSPORT + row.priceFrom));
+  const install = dataset.rows.filter(
+    (row) => row.approved && row.category === "New Installation" && row.unitType === unitType && row.hp,
+  );
+  for (const hp of bands) {
+    const range = parseHp(hp);
+    const ds = dismantle.find((row) => row.hp === hp);
+    if (!range || !ds) continue;
+    for (const row of install) {
+      const band = parseHp(row.hp);
+      if (!band) continue;
+      if (band[0] >= range[0] && band[0] < range[1]) {
+        approved.add(String(ds.priceFrom + TRANSPORT + row.priceFrom));
+      }
+    }
   }
 }
+approved.add(String(TRANSPORT));
 
 /* Bundle totals are sums of approved rows, so allow whole multiples of them. */
 for (const value of approvedValues) {
