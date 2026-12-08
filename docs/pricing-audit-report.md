@@ -120,23 +120,25 @@ Verified absent from the built site: see §6.
    same day, then re-published in all three languages.
 3. **Reinstallation (7 rows, all withheld).** While it stays withheld, relocation cannot be
    computed from components even if rule 1 is settled.
-4. **Gas top-up figures look per-PSI, not per-job.** 2.50 / 3.00 read as ringgit per PSI. If
-   the intent was "per 100 PSI" or a per-job minimum, the sheet needs that stated — as it
-   stands a 60 PSI top-up bills RM 180, which may not be the intent.
-5. **Additional charges (8 rows, all withheld).** Inspection visit, emergency, after-hours,
-   public-holiday, difficult access, high-rise access, old-unit disposal, additional
-   technician. Nothing is shown; if any should be public, unmark it in the sheet.
-6. **Window units.** Servicing, chemical wash, dismantling and installation are all withheld,
-   so the window-servicing article now carries no window figure. Confirm whether window work
-   is offered.
-7. **Maintenance contracts** are published as annual packages (399 / 599 / 999 / 1,499 /
-   1,299 / 2,199 / 3,999). The sheet does not say how many visits each unit gets per year —
-   worth one line in the Notes tab, since customers will ask.
-8. **Notes tab typo:** "Jin prices k agy red color ka cross lga hy…" is the only written
-   statement of the red-cross rule; it is truncated, does not finish, and should be completed
-   so future editors do not have to infer it.
-9. **No `llms.txt`** exists in the project, so there was no AI-facing price file to align. If
-   one is added later it should import from `lib/pricing`, like every other surface.
+4. **Gas — settled: per PSI stands.** The owner confirmed on 30 Nov 2026 that 2.50 / 3.00
+   are ringgit per PSI as written, so gas is quoted per PSI actually used after a leak check.
+   No flat refill price is published (the three full-refill rows stay withheld).
+5. **Additional charges — settled: nothing published.** All eight rows (inspection visit,
+   emergency, after-hours, public holiday, difficult access, high-rise access, old-unit
+   disposal, additional technician) stay withheld. They are quoted per job when they apply.
+6. **Window units — settled: not offered.** "Window unit ni rakhna" (owner, 30 Nov 2026).
+   The four window rows stay withheld, and the window-servicing article was removed from the
+   blog in all three languages rather than left describing a service we do not sell.
+7. **Maintenance contracts — settled: keep the Malaysian convention.** The seven annual
+   packages are published as they stand, priced by the number of units covered; visits are
+   scheduled normal services at the published rate. No visit count is invented in the sheet.
+8. **Notes tab — rewritten.** The truncated red-cross note is gone. The tab now carries seven
+   numbered rules (withheld prices, relocation formula, relocation bands, reinstallation,
+   overhaul, wall 4.0–5.0 HP, one source) plus a dated changelog.
+9. **AI price file — shipped.** `/llms.txt` is generated from `lib/pricing` at build time, so
+   its figures cannot drift from the pages. It lists every published row, the relocation
+   formula and totals, and states plainly that window units are not serviced and that anything
+   without an approved figure is a quotation. Withheld rows are filtered before rendering.
 
 ## 8. How to change a price from now on
 

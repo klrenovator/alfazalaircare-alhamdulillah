@@ -102,6 +102,13 @@ relocation = dismantling (by HP) + RM 50 transportation + installation (by HP)
 
 Published totals: wall 530 / 620 / 690; cassette 640–700 / 850–910 / 1,050.
 
+## AI-facing price file
+
+`/llms.txt` (served by `app/llms.txt/route.ts`) is generated from this dataset at build
+time — same helpers, same rows, no hand-typed figures. It carries every published table, the
+relocation formula and totals, the rules about `From` / `Range` prices, and two refusals: no
+window-unit work, and a quotation instead of a guess wherever the sheet has no approved row.
+
 ## Non-price `RM` figures that are allowed to exist
 
 `: `npm run audit:prices` reports them separately. They are arithmetic, not rates:

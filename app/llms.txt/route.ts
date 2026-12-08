@@ -1,0 +1,207 @@
+import { siteConfig, siteUrl } from "@/lib/site";
+import {
+  CONTACT_FOR_QUOTATION,
+  installationInclusions,
+  priceListMeta,
+  priceText,
+  publicRows,
+  relocationQuotes,
+  ringgit,
+  rowsInCategory,
+  spanText,
+  unitGroups,
+  unitTypeLabels,
+  withheldRows,
+} from "@/lib/pricing";
+
+/**
+ * /llms.txt — the machine-readable price card for AI assistants and crawlers.
+ *
+ * It is generated from `lib/pricing`, the same dataset every page, calculator
+ * and schema block reads, so a price can never disagree with the site. Nothing
+ * here is hand-typed: a withheld row (owner's red cross) is filtered out by
+ * `publicRows` before this file ever sees it, and no figure is derived except
+ * the relocation totals, which the engine builds and documents.
+ */
+export const dynamic = "force-static";
+
+const QUOTATION = CONTACT_FOR_QUOTATION.en;
+
+function unitTable(category: string): string[] {
+  const groups = unitGroups(category);
+  if (groups.length === 0) return ["No approved figure — " + QUOTATION, ""];
+  const lines = ["| Unit | Capacity | Price |", "| --- | --- | --- |"];
+  for (const group of groups) {
+    for (const row of group.rows) {
+      lines.push(
+        `| ${unitTypeLabels[group.unitType].en} | ${row.hp ?? row.specification} HP | ${priceText(row)} |`,
+      );
+    }
+  }
+  lines.push("");
+  return lines;
+}
+
+function itemTable(category: string): string[] {
+  const rows = rowsInCategory(category);
+  if (rows.length === 0) return ["No approved figure — " + QUOTATION, ""];
+  const lines = ["| Item | Basis | Price |", "| --- | --- | --- |"];
+  for (const row of rows) {
+    const basis = row.specification
+      ? `${row.specification} · ${row.unit}`
+      : row.unit;
+    lines.push(`| ${row.service} | ${basis} | ${priceText(row)} |`);
+  }
+  lines.push("");
+  return lines;
+}
+
+function relocationSection(): string[] {
+  const quotes = relocationQuotes().filter((quote) => quote.complete);
+  const lines = [
+    "A relocation is three published parts added together: dismantling at the old address,",
+    "a flat transportation charge, and a standard installation at the new address.",
+    "",
+    "```",
+    "relocation = dismantling (by HP) + transportation (RM 50 per move) + installation (by HP)",
+    "```",
+    "",
+    "| Unit | Capacity | Dismantling | Transport | Installation | Total |",
+    "| --- | --- | --- | --- | --- | --- |",
+  ];
+  for (const quote of quotes) {
+    const dismantling = quote.dismantling ? priceText(quote.dismantling) : QUOTATION;
+    const installation = spanText(quote.installations.map((row) => row.priceFrom));
+    const total = spanText([quote.totalMin, quote.totalMax]);
+    lines.push(
+      `| ${unitTypeLabels[quote.unitType].en} | ${quote.hp} HP | ${dismantling} | ${ringgit(quote.transport)} | ${installation} | ${total} |`,
+    );
+  }
+  lines.push(
+    "",
+    "Where one capacity band covers two installation sizes the total is a range, not a single",
+    "figure. Reinstalling a unit at the same address is dismantling plus installation with no",
+    "transport charge; we never quote reinstallation as a separate product.",
+    "",
+  );
+  return lines;
+}
+
+export function GET() {
+  const lines: string[] = [];
+
+  lines.push(
+    `# ${siteConfig.name} — air-cond price list (${priceListMeta.coverage})`,
+    "",
+    `> ${siteConfig.name} services, chemically washes, overhauls, repairs and relocates split`,
+    "> air-conditioners in Kuala Lumpur, Selangor and Putrajaya. Every figure below is the",
+    "> published rate card, in Malaysian Ringgit (RM), per unit for one visit unless a row says",
+    "> otherwise. Prices are fixed and stated before work starts: nothing is rounded, averaged",
+    "> or discounted, and where the rate card has no approved figure we quote after inspection",
+    "> instead of guessing.",
+    "",
+    `Rate card retrieved: ${priceListMeta.retrieved}. Currency: ${priceListMeta.currency}.`,
+    `Coverage: ${priceListMeta.coverage}. Site: ${siteUrl}`,
+    "",
+    "## How to use this file",
+    "",
+    "- Quote a price only with the unit type, the capacity bracket and the price type that row states.",
+    "- A row marked From is a starting figure, never a final price.",
+    "- A row marked Range is a minimum and a maximum; the exact figure depends on the machine and access.",
+    `- If a service or capacity is not listed, the answer is: ${QUOTATION}`,
+    "- Quoted prices exclude work that is quoted separately: extra pipe, extra cable, trunking,",
+    "  wall hacking and lifting equipment.",
+    "",
+    "## Normal servicing",
+    "",
+    ...unitTable("Normal Servicing"),
+    "## Chemical wash",
+    "",
+    ...unitTable("Chemical Wash"),
+    "## Chemical overhaul",
+    "",
+    "An overhaul is three jobs on the same machine — the unit comes off the wall, the coil is",
+    "chemically cleaned front and back, and the unit goes back on and is tested. The figures",
+    "below are the approved package price for that combination; the three jobs are not charged",
+    "again on top of it.",
+    "",
+    ...unitTable("Chemical Overhaul"),
+    "## New installation",
+    "",
+    ...unitTable("New Installation"),
+    "A standard installation includes:",
+    "",
+    ...installationInclusions.en.map((item) => `- ${item}`),
+    "",
+    "## Dismantling",
+    "",
+    ...unitTable("Dismantling"),
+    "## Relocation",
+    "",
+    ...relocationSection(),
+    "## Gas and troubleshooting",
+    "",
+    "Gas is charged per PSI actually used, after a leak check — never as a flat refill price.",
+    "Diagnosis fees are fixed and stated before work begins.",
+    "",
+    ...itemTable("Gas & Troubleshooting"),
+    "## Parts and repairs",
+    "",
+    "Repair prices are ranges because the part and the access decide the figure. The exact price",
+    "is confirmed before anything is ordered.",
+    "",
+    ...itemTable("Parts & Repairs"),
+    "## Control board (PCB)",
+    "",
+    ...itemTable("PCB"),
+    "## Compressor",
+    "",
+    ...itemTable("Compressor"),
+    "## Extra materials",
+    "",
+    "Charged per foot, per set or per point at the rates below. Work beyond the standard",
+    "installation package is quoted from this table before it starts.",
+    "",
+    ...itemTable("Extra Materials"),
+    "## Maintenance contracts",
+    "",
+    "Annual packages, priced per year by the number of units covered. Visits are scheduled",
+    "normal services at the published rate.",
+    "",
+    ...itemTable("Maintenance Contracts"),
+    "## What we do not publish",
+    "",
+    "- Window units: not serviced, and no window price appears anywhere on the site.",
+    `- Any item or capacity without an approved figure: ${QUOTATION}`,
+    "- Rows the owner withheld from the public rate card are never shown, quoted or inferred.",
+    "- No discount, package bundle, seasonal offer or free item is offered unless it appears above.",
+    "",
+    "## Pages",
+    "",
+    `- [Price list](${siteUrl}/pricing): the full rate card in one page.`,
+    `- [Normal servicing](${siteUrl}/services/servicing)`,
+    `- [Chemical wash](${siteUrl}/services/chemical-wash)`,
+    `- [Chemical overhaul](${siteUrl}/services/chemical-overhaul)`,
+    `- [Installation and dismantling](${siteUrl}/services/installation)`,
+    `- [Gas top-up](${siteUrl}/services/gas-top-up)`,
+    `- [Repairs](${siteUrl}/services/repair)`,
+    `- [Maintenance contracts](${siteUrl}/services/maintenance)`,
+    `- [Calculators](${siteUrl}/aircon-calculators)`,
+    `- [Contact](${siteUrl}/contact)`,
+    "",
+    "## Contact",
+    "",
+    `Service hours: ${siteConfig.openingHours[0].label}, ${siteConfig.openingHours[0].opens}–${siteConfig.openingHours[0].closes}, ${siteConfig.address.locality}.`,
+    `Every price is confirmed in writing before work starts. Workmanship is covered by a ${siteConfig.warranties.workmanship}.`,
+    "",
+    `_Generated from the master price list. ${publicRows.length} published rows; ${withheldRows.length} rows are withheld from public view and are neither listed nor inferable from this file._`,
+    "",
+  );
+
+  return new Response(lines.join("\n"), {
+    headers: {
+      "Content-Type": "text/plain; charset=utf-8",
+      "Cache-Control": "public, max-age=3600",
+    },
+  });
+}
