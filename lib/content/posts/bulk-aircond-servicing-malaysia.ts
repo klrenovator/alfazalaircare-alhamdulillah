@@ -110,7 +110,7 @@ const post: BlogPost = {
         heading: "Why one rate cannot cover every unit type",
         paragraphs: [
           "A cassette takes longer than a wall-mounted unit of the same horsepower: the cover, the filters and often the drain pump are in a different place, and the working position above a ceiling is slower. A window unit is different again, and a ducted system is a different job entirely.",
-          "So the published bulk rates apply to standard wall-mounted units up to 3.5 HP, on the same ladder for every capacity band. Cassettes are priced from their own rows — for example RM 160 per unit for a normal service on a 1.0–1.5 HP cassette and RM 190 for a chemical wash — and anything without an approved figure is quoted after inspection. A supplier who quotes one flat rate for a mixed building is either guessing or planning to re-price later.",
+          "So the published bulk rates apply to standard wall-mounted units in the three approved capacity bands — 1.0–1.5, 2.0–2.5 and 3.0–3.5 HP — on the same ladder for each. Cassettes are priced from their own rows — for example RM 160 per unit for a normal service on a 1.0–1.5 HP cassette and RM 190 for a chemical wash — and anything without an approved figure is quoted after inspection. A supplier who quotes one flat rate for a mixed building is either guessing or planning to re-price later.",
         ],
       },
       {
@@ -260,7 +260,7 @@ const post: BlogPost = {
         heading: "Mengapa satu kadar tidak boleh meliputi semua jenis unit",
         paragraphs: [
           "Cassette mengambil masa lebih lama daripada unit dinding dengan kuasa kuda yang sama: penutup, penapis dan selalunya pam saliran berada di tempat berbeza, dan posisi kerja di atas siling lebih lambat. Unit tingkap lain lagi, dan sistem ducted ialah kerja yang berbeza sama sekali.",
-          "Jadi kadar pukal yang diterbitkan terpakai untuk unit dinding standard sehingga 3.5 HP, pada tangga yang sama bagi setiap jalur kapasiti. Cassette dihargakan daripada barisnya sendiri — contohnya RM 160 seunit untuk servis biasa cassette 1.0–1.5 HP dan RM 190 untuk cuci kimia — dan apa-apa tanpa angka yang diluluskan disebut selepas pemeriksaan. Pembekal yang memberi satu kadar rata untuk bangunan bercampur sama ada meneka atau merancang untuk menukar harga kemudian.",
+          "Jadi kadar pukal yang diterbitkan terpakai untuk unit dinding standard dalam tiga jalur kapasiti yang diluluskan — 1.0–1.5, 2.0–2.5 dan 3.0–3.5 HP — pada tangga yang sama bagi setiap jalur. Cassette dihargakan daripada barisnya sendiri — contohnya RM 160 seunit untuk servis biasa cassette 1.0–1.5 HP dan RM 190 untuk cuci kimia — dan apa-apa tanpa angka yang diluluskan disebut selepas pemeriksaan. Pembekal yang memberi satu kadar rata untuk bangunan bercampur sama ada meneka atau merancang untuk menukar harga kemudian.",
         ],
       },
       {
@@ -410,7 +410,7 @@ const post: BlogPost = {
         heading: "为什么一个价格盖不住所有机型",
         paragraphs: [
           "同匹数的天花机比壁挂机费时：外壳、滤网、常常还有排水泵位置都不同，站在天花板上的姿势更慢。窗口机又不一样，风管机完全是另一回事。",
-          "所以公布的批量价只适用于 3.5 匹及以下的标准壁挂机，每个匹数区间走同一条阶梯。天花机按自己的价目行计价 —— 例如 1.0–1.5 匹天花机常规保养 RM 160／台、化学清洗 RM 190 —— 任何没有核准价目的都先看现场再报。对一栋混合机型的大楼只报一个统一价的供应商，不是在猜，就是准备之后改价。",
+          "所以公布的批量价适用于三个已核准匹数区间（1.0–1.5、2.0–2.5、3.0–3.5 匹）的标准壁挂机，每个区间走同一条阶梯。天花机按自己的价目行计价 —— 例如 1.0–1.5 匹天花机常规保养 RM 160／台、化学清洗 RM 190 —— 任何没有核准价目的都先看现场再报。对一栋混合机型的大楼只报一个统一价的供应商，不是在猜，就是准备之后改价。",
         ],
       },
       {

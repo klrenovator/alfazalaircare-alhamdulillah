@@ -46,9 +46,11 @@ derived and rounded to the nearest ringgit.
 | 500+ | Quotation | Quotation | Quotation | Enterprise quotation |
 
 Rates are normal service / chemical wash, per unit, one visit. Wall-mounted
-4.0–5.0 HP and 5.5–6.0 HP rows exist in the master list but are `approved: false`,
-so they are **not** in the ladder: those units are quoted after inspection. The
-audit script fails if an unapproved HP ever appears as a capacity band.
+units above 3.5 HP (the master list's 4.0–5.0 and 5.5–6.0 HP rows) do not exist
+as a product, so the site does not publish, quote or even mention them: every
+wall-mounted row above 3.5 HP is filtered out by `isNonExistentBand()` in
+`lib/pricing/index.ts` (owner instruction, 1 Dec 2026). The audit script fails if
+an unapproved HP ever appears as a capacity band.
 
 Rules enforced in code:
 
@@ -183,10 +185,11 @@ must contain, phasing, frequency, contract red flags, comparing two quotes.
    `QUOTE_FROM_EMAIL`) must be set in Vercel for bulk requests to arrive by
    e-mail; until then they are only in the function logs.
 3. **Wall-mounted capacity bands.** Done (owner decision, 30 Nov 2026): the
-   ladder now applies to 1.0–1.5, 2.0–2.5 and 3.0–3.5 HP wall-mounted units at
-   the same percentage off each band's own standard rate. The 4.0–5.0 and
-   5.5–6.0 HP wall rows are still `approved: false` in the master list, so they
-   remain quotation-only until you approve those two standard rates.
+   ladder applies to 1.0–1.5, 2.0–2.5 and 3.0–3.5 HP wall-mounted units at the
+   same percentage off each band's own standard rate. Wall-mounted rows above
+   3.5 HP were then removed from the website entirely (owner instruction,
+   1 Dec 2026) — they are filtered out of every public surface, so there is no
+   "quoted after inspection" wording for them either.
 4. **Cassette / ceiling / floor bulk bands.** The page states the published bulk
    rate is for approved wall-mounted bands and that other types are priced from
    their own rows. If you want volume bands for cassette units, that is a new
