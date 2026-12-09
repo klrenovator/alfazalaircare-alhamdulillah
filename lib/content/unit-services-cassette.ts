@@ -272,7 +272,7 @@ export const cassetteServiceCopy: Record<UnitServiceKey, Record<Locale, UnitServ
         {
           title: "Evaporator treated and flushed",
           body:
-            "A coil-safe cleaner is applied to the evaporator, allowed to dwell, then flushed until the water runs clear. Mildrew-prone areas behind the panel are treated, and the loosened dirt leaves through the drain rather than settling in the pan.",
+            "A coil-safe cleaner is applied to the evaporator, allowed to dwell, then flushed until the water runs clear. Mildew-prone areas behind the panel are treated, and the loosened dirt leaves through the drain rather than settling in the pan.",
         },
         {
           title: "Blower assembly cleaned",
