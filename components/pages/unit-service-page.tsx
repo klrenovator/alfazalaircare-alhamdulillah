@@ -10,7 +10,14 @@ import { Button } from "@/components/ui/button";
 import { type UnitSystemKey, unitSystemCopy, unitSystems } from "@/lib/content/unit-systems";
 import { type UnitServiceKey, unitServiceMeta } from "@/lib/content/unit-services";
 import { unitServiceCopyTable } from "@/lib/content/unit-services-index";
-import { hasApprovedPrice, priceText, publicRows, unitTypeLabels, type PriceRow } from "@/lib/pricing";
+import {
+  categoryLabels,
+  hasApprovedPrice,
+  priceText,
+  publicRows,
+  unitTypeLabels,
+  type PriceRow,
+} from "@/lib/pricing";
 import { graph, getBreadcrumbSchema, getFaqSchema, getServiceSchema } from "@/lib/structured-data";
 import { href } from "@/lib/i18n/routes";
 import { dictionaries } from "@/lib/i18n/dictionary";
@@ -192,7 +199,8 @@ export function UnitServicePage({
               <div key={table.category} className="overflow-hidden rounded-2xl border border-border bg-white">
                 <div className="flex items-center justify-between gap-3 border-b border-border bg-ink-950 px-4 py-3">
                   <h3 className="font-display text-[13.5px] font-bold text-white">
-                    {unitTypeLabels[system.unitType][locale]} · {table.category}
+                    {unitTypeLabels[system.unitType][locale]} ·{" "}
+                    {categoryLabels[table.category]?.[locale] ?? table.category}
                   </h3>
                   <span className="text-[11px] font-semibold uppercase tracking-wide text-white/60">
                     {copy.perUnit}
