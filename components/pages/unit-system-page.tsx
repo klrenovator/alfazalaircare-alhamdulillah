@@ -67,7 +67,7 @@ export function UnitSystemPage({
       capacity: "Capacity",
       price: "Price",
       units: "Units",
-      bulkBands: "Every wall-mounted band takes the same percentage off its own rate. The table above shows the 1.0–1.5 HP band; 2.0–2.5 HP and 3.0–3.5 HP step up in the same proportion.",
+      bulkBands: "Rates are per unit, per visit, normal service / chemical wash. Each band keeps its own base rate; 100 units and above are quoted in writing after a site check.",
       call: "Call",
       whatsapp: "WhatsApp",
       coverage: "Coverage",
@@ -79,7 +79,7 @@ export function UnitSystemPage({
       capacity: "Kapasiti",
       price: "Harga",
       units: "Unit",
-      bulkBands: "Setiap kelas unit dinding mengambil peratusan yang sama daripada kadarnya sendiri. Jadual di atas menunjukkan kelas 1.0–1.5 HP; 2.0–2.5 HP dan 3.0–3.5 HP naik dalam nisbah yang sama.",
+      bulkBands: "Kadar seunit, setiap lawatan, servis biasa / cuci kimia. Setiap kelas kekal dengan kadar asasnya sendiri; 100 unit ke atas disebut harga secara bertulis selepas pemeriksaan tapak.",
       call: "Panggil",
       whatsapp: "WhatsApp",
       coverage: "Liputan",
@@ -91,7 +91,7 @@ export function UnitSystemPage({
       capacity: "匹数",
       price: "价格",
       units: "台",
-      bulkBands: "壁挂机每个匹数段都在自己的价格上打同样的百分比。上表为 1.0–1.5 HP 段；2.0–2.5 HP 与 3.0–3.5 HP 按同一比例上调。",
+      bulkBands: "以上为每台、每次上门的常规保养 / 化学清洗价格。每个匹数段保持自己的基础价；100 台以上在现场查看后书面报价。",
       call: "致电",
       whatsapp: "WhatsApp",
       coverage: "覆盖范围",
@@ -254,14 +254,14 @@ export function UnitSystemPage({
         <div className="container-page grid gap-10 lg:grid-cols-[0.9fr_1.1fr]">
           <div>
             <SectionHeading title={c.flowTitle} />
-            <ol className="mt-6 space-y-4">
+            <ul className="mt-6 space-y-4">
               {c.flow.map((step) => (
                 <li key={step.title} className="rounded-xl border border-border bg-white p-4">
                   <h3 className="font-display text-[13.5px] font-bold text-ink-950">{step.title}</h3>
                   <p className="mt-1 text-[13px] leading-relaxed text-ink-600">{step.body}</p>
                 </li>
               ))}
-            </ol>
+            </ul>
           </div>
           <div>
             <SectionHeading title={c.frequencyTitle} />
@@ -299,7 +299,7 @@ export function UnitSystemPage({
                     <th scope="col" className="px-4 py-3 font-semibold">{copy.capacity}</th>
                     {tiers.map((tier) => (
                       <th key={tier.id} scope="col" className="px-4 py-3 font-semibold">
-                        {tierRange(tier)} {copy.units}
+                        {`${tierRange(tier)} ${copy.units}`}
                       </th>
                     ))}
                   </tr>
@@ -308,7 +308,7 @@ export function UnitSystemPage({
                   {bulkCapacities.map((band) => (
                     <tr key={band.id}>
                       <th scope="row" className="px-4 py-2.5 text-left font-semibold text-ink-950">
-                        {band.label} HP
+                        {band.label}
                       </th>
                       {tiers.map((tier) => {
                         const entry = tier.byCapacity.find((row) => row.capacity.id === band.id);
