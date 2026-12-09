@@ -427,8 +427,10 @@ export function BulkQuoteForm({ locale }: { locale: Locale }) {
         />
       </Field>
 
-      {/* Honeypot: hidden from people, irresistible to naive bots. */}
-      <div aria-hidden className="absolute left-[-9999px] top-auto h-px w-px overflow-hidden">
+      {/* Honeypot: hidden from people, irresistible to naive bots. Same
+          approach as the single-unit quote form — display:none, not an
+          off-screen element that a screen reader could still reach. */}
+      <div aria-hidden className="hidden">
         <label htmlFor="bulk-website">Website</label>
         <input
           id="bulk-website"
