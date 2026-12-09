@@ -1,0 +1,1303 @@
+import type { Faq } from "@/lib/content/types";
+import type { Locale } from "@/lib/i18n/config";
+
+/**
+ * Copy for the bulk servicing landing page.
+ *
+ * The figures here are never typed freehand: the page imports the rates from
+ * `lib/pricing/bulk.ts` and these strings only describe them. Anything that
+ * reads as a promise (warranty, hours, coverage) matches the rest of the site,
+ * and nothing claims experience, certifications or customer numbers the owner
+ * has not supplied.
+ */
+
+export interface BulkPageCopy {
+  eyebrow: string;
+  title: string;
+  description: string;
+  heroPrimary: string;
+  heroSecondary: string;
+  heroNote: string;
+  heroFacts: string[];
+
+  ladderEyebrow: string;
+  ladderTitle: string;
+  ladderBody: string;
+  ladderQuantity: string;
+  ladderPricing: string;
+  ladderNormal: string;
+  ladderWash: string;
+  ladderRows: {
+    standard: string;
+    five: string;
+    ten: string;
+    bulk20: string;
+    bulk50: string;
+    custom: string;
+  };
+  ladderStandardValue: string;
+  ladderNote1: string;
+  ladderNote2: string;
+
+  cardsEyebrow: string;
+  cardsTitle: string;
+  cardsBody: string;
+  cardCtaQuotation: string;
+  cardCtaCorporate: string;
+  cardCtaProject: string;
+  cardCtaTeam: string;
+  cardNormalLabel: string;
+  cardWashLabel: string;
+  cardPerUnit: string;
+  cardBulkTag: string;
+  cardCustomTag: string;
+  cardsFootnote: string;
+  cardsBasis: string;
+
+  calculatorEyebrow: string;
+  calculatorTitle: string;
+  calculatorBody: string;
+  calculatorUnits: string;
+  calculatorService: string;
+  calculatorNormal: string;
+  calculatorWash: string;
+  calculatorPerUnit: string;
+  calculatorTotal: string;
+  calculatorTier: string;
+  calculatorCustomTitle: string;
+  calculatorCustomBody: string;
+  calculatorNote: string;
+  calculatorCta: string;
+
+  scopeEyebrow: string;
+  scopeTitle: string;
+  scopeBody: string;
+  scopeIncluded: string;
+  scopeIncludedItems: string[];
+  scopeExcluded: string;
+  scopeExcludedItems: string[];
+  scopeEligibleTitle: string;
+  scopeEligibleBody: string;
+
+  segmentsEyebrow: string;
+  segmentsTitle: string;
+  segmentsBody: string;
+  segments: { title: string; body: string }[];
+  segmentsFootnote: string;
+
+  processEyebrow: string;
+  processTitle: string;
+  processBody: string;
+  processSteps: { title: string; body: string }[];
+
+  coverageEyebrow: string;
+  coverageTitle: string;
+  coverageBody: string;
+  coverageKl: string;
+  coverageSelangor: string;
+  coverageNote: string;
+
+  formEyebrow: string;
+  formTitle: string;
+  formBody: string;
+  formReassurance: string[];
+
+  faqEyebrow: string;
+  faqTitle: string;
+  faqBody: string;
+
+  relatedTitle: string;
+  relatedLinks: { label: string; href: "pricing" | "servicing" | "chemicalWash" | "commercial" | "serviceAreas" | "contact" | "maintenance" | "blog" }[];
+}
+
+const en: BulkPageCopy = {
+  eyebrow: "Bulk servicing · 20 units and above",
+  title: "Premium bulk aircond servicing for residential and commercial properties",
+  description:
+    "Planned air-cond maintenance for 20 units and above — condominiums, offices, shops, restaurants, factories and multi-branch businesses across Kuala Lumpur and Selangor. Published rates for 20–49 and 50–99 units, written quotations above that.",
+  heroPrimary: "Get a bulk servicing quotation",
+  heroSecondary: "Chat with our team on WhatsApp",
+  heroNote:
+    "Bulk rates start at 20 units. Below that, the standard rate and the usual 5% and 10% quantity discounts still apply.",
+  heroFacts: [
+    "From 20 units",
+    "Published 20–49 and 50–99 rates",
+    "Custom quotation from 100 units",
+    "Kuala Lumpur + Selangor",
+  ],
+
+  ladderEyebrow: "One ladder, no surprises",
+  ladderTitle: "How quantity pricing works across the whole site",
+  ladderBody:
+    "Our quantity pricing is designed to give better value as the number of units grows. Below 20 units a percentage discount applies to the standard rate. From 20 units the bulk rates take over. The two systems never combine — a bulk rate is never discounted again on top.",
+  ladderQuantity: "Number of units",
+  ladderPricing: "Basis",
+  ladderNormal: "Normal service",
+  ladderWash: "Chemical wash",
+  ladderRows: {
+    standard: "1–4 units",
+    five: "5–9 units",
+    ten: "10–19 units",
+    bulk20: "20–49 units",
+    bulk50: "50–99 units",
+    custom: "100+ units",
+  },
+  ladderStandardValue: "Standard rate",
+  ladderNote1:
+    "The 5% and 10% discounts apply to the standard rate and are not cumulative with each other or with the bulk rates.",
+  ladderNote2:
+    "From 100 units we do not publish a fixed figure. Site access, unit type, HP mix and schedule decide the price, so it is quoted in writing after we have seen the scope.",
+
+  cardsEyebrow: "Bulk rates",
+  cardsTitle: "Five bands, two published rates",
+  cardsBody:
+    "Both published rates are per unit, for a standard wall-mounted unit, and cover one visit. Normal service and chemical wash are separate services with separate rates — never mixed into one figure.",
+  cardCtaQuotation: "Request a quotation",
+  cardCtaCorporate: "Request corporate quotation",
+  cardCtaProject: "Discuss your project",
+  cardCtaTeam: "Contact our team",
+  cardNormalLabel: "Normal aircond service",
+  cardWashLabel: "Chemical wash",
+  cardPerUnit: "per unit",
+  cardBulkTag: "Published bulk rate",
+  cardCustomTag: "Quotation only",
+  cardsFootnote:
+    "Cassette, ceiling-mounted and higher-capacity units are priced from their own rows, because the work is longer. We never apply wall-mounted rates to a cassette job.",
+  cardsBasis:
+    "Standard wall-mounted unit, one visit, price per unit. Normal service and chemical wash are priced separately.",
+
+  calculatorEyebrow: "Plan the budget",
+  calculatorTitle: "Bulk servicing estimate",
+  calculatorBody:
+    "Enter the number of standard wall-mounted units and the service you need. The figure is the published per-unit rate for that band, with no stacking and no rounding tricks.",
+  calculatorUnits: "Number of units",
+  calculatorService: "Service",
+  calculatorNormal: "Normal service",
+  calculatorWash: "Chemical wash",
+  calculatorPerUnit: "Per unit",
+  calculatorTotal: "Indicative total",
+  calculatorTier: "Band applied",
+  calculatorCustomTitle: "Quotation required",
+  calculatorCustomBody:
+    "Above 99 units we quote in writing instead of publishing a figure. Send the details and we will come back with a written proposal.",
+  calculatorNote:
+    "Standard wall-mounted units only. Cassette, floor-standing, ducted and high-HP units are quoted from their own rates after we know the exact mix.",
+  calculatorCta: "Request this quotation",
+
+  scopeEyebrow: "Scope",
+  scopeTitle: "What a bulk visit covers — and what it does not",
+  scopeBody:
+    "A bulk normal service is the same work as a single-unit service, repeated in sequence with one schedule, one crew and one invoice. Nothing is thinned out because the job is large.",
+  scopeIncluded: "Included in a normal service",
+  scopeIncludedItems: [
+    "Filter removal and wash",
+    "Blower wheel and casing clean",
+    "Coil face clean and drain flush",
+    "Drain pan clean and water test",
+    "Gas pressure check (no top-up)",
+    "Cooling and drainage test before we leave",
+  ],
+  scopeExcluded: "Not included — quoted separately",
+  scopeExcludedItems: [
+    "Chemical wash or overhaul (priced per unit, per service)",
+    "Gas top-up, which only follows a leak check",
+    "Parts, repairs and electrical works",
+    "Lifting equipment, scaffolding or gondola access",
+    "Making good after wall hacking or trunking changes",
+  ],
+  scopeEligibleTitle: "Which units qualify for the published bulk rate",
+  scopeEligibleBody:
+    "The 20–49 and 50–99 rates apply to standard wall-mounted units. Cassette, ceiling-mounted, floor-standing and high-HP systems are priced from their own published rows, and anything outside that is quoted after inspection. If a building mixes types, we price each type on its own line rather than averaging them.",
+
+  segmentsEyebrow: "Who we work with",
+  segmentsTitle: "Built for buildings, not one-off bookings",
+  segmentsBody:
+    "Bulk servicing exists because a building with 40 units is not 40 separate customers. It is one schedule, one access arrangement and one record of what was done in every room.",
+  segments: [
+    { title: "Condominium management", body: "Block-by-block scheduling, with access coordinated with the management office." },
+    { title: "Apartment management", body: "Common-area and unit servicing planned around lift and parking restrictions." },
+    { title: "Property management companies", body: "One supplier, one invoice and per-unit records for every building you manage." },
+    { title: "Office buildings", body: "Servicing outside core hours so the work does not stop anyone working." },
+    { title: "Corporate offices", body: "Scheduled maintenance with a written record suitable for facilities files." },
+    { title: "Retail outlets", body: "Work planned around trading hours, including early-morning slots." },
+    { title: "Restaurants and cafes", body: "Grease-heavy coils cleaned on a schedule that matches kitchen use." },
+    { title: "Hotels and hospitality", body: "Room clusters serviced in phases so occupancy is never blocked." },
+    { title: "Schools and institutions", body: "Holiday and weekend windows, with child-safe working areas." },
+    { title: "Clinics and commercial facilities", body: "Quiet, contained work, with the room handed back cleaned and in use before we leave." },
+    { title: "Factories and industrial sites", body: "Production-area units scheduled around shift patterns and permits." },
+    { title: "Warehouses", body: "High-mounted and hard-to-reach units planned with the right access equipment." },
+    { title: "Property developers", body: "Handover and defect-stage servicing for whole blocks." },
+    { title: "Facility management companies", body: "Recurring cycles, one point of contact and consistent reporting." },
+    { title: "Multi-branch businesses", body: "The same scope and rate applied branch by branch, on one schedule." },
+    { title: "Landlords with portfolios", body: "Per-unit records that answer the deposit question at the end of a tenancy." },
+  ],
+  segmentsFootnote:
+    "We do not claim partnerships with any organisation listed here. These are the types of property we are set up to serve.",
+
+  processEyebrow: "How a bulk project runs",
+  processTitle: "Five steps from enquiry to signed-off work",
+  processBody:
+    "Large jobs fail on coordination, not on cleaning. Every bulk project follows the same sequence so the building manager always knows what happens next.",
+  processSteps: [
+    {
+      title: "Enquiry and scope",
+      body: "Send the address, the number of units, the unit types and the service you need. A photo of a typical unit or the plant room helps more than a long description.",
+    },
+    {
+      title: "Site check",
+      body: "For 100 units and above, or any mixed or high-level installation, we look at access, lift booking rules, power points and working hours before pricing.",
+    },
+    {
+      title: "Written quotation",
+      body: "One document: units, type, service, rate, total, exclusions and the dates proposed. Nothing starts until you approve it in writing.",
+    },
+    {
+      title: "Scheduled work",
+      body: "We work in phases that match your building — by block, by floor, by outlet or by shift — and confirm each phase before it begins.",
+    },
+    {
+      title: "Handover record",
+      body: "Per-unit notes on what was done, what was found and what needs attention next, so the next cycle is planned from facts.",
+    },
+  ],
+
+  coverageEyebrow: "Coverage",
+  coverageTitle: "Kuala Lumpur and Selangor, confirmed at booking",
+  coverageBody:
+    "Bulk projects are scheduled by location and route. Tell us the postcode at enquiry stage and the date is confirmed against the area, not guessed.",
+  coverageKl: "Kuala Lumpur",
+  coverageSelangor: "Selangor",
+  coverageNote:
+    "Coverage is confirmed in writing for each project. A site outside the list is still worth asking about — we will say plainly whether we can hold the date.",
+
+  formEyebrow: "Quotation",
+  formTitle: "Request your bulk aircond servicing quotation",
+  formBody:
+    "The more of this you fill in, the more precise the first reply. Nothing is charged for a quotation and nothing is booked until you approve it.",
+  formReassurance: [
+    "Written quotation, no obligation",
+    "One point of contact for the whole project",
+    "Your details are used for this quotation only",
+  ],
+
+  faqEyebrow: "Questions",
+  faqTitle: "Bulk servicing questions, answered plainly",
+  faqBody:
+    "The questions property managers, office administrators and business owners actually ask before a large job is approved.",
+
+  relatedTitle: "Related pages",
+  relatedLinks: [
+    { label: "Full price list", href: "pricing" },
+    { label: "Normal aircond servicing", href: "servicing" },
+    { label: "Chemical wash", href: "chemicalWash" },
+    { label: "Commercial aircond services", href: "commercial" },
+    { label: "Maintenance contracts", href: "maintenance" },
+    { label: "Service areas", href: "serviceAreas" },
+    { label: "Contact us", href: "contact" },
+  ],
+};
+
+const ms: BulkPageCopy = {
+  eyebrow: "Servis pukal · 20 unit ke atas",
+  title: "Servis aircond pukal premium untuk kediaman dan premis komersial",
+  description:
+    "Penyelenggaraan aircond terancang untuk 20 unit ke atas — kondominium, pejabat, kedai, restoran, kilang dan perniagaan berbilang cawangan di Kuala Lumpur dan Selangor. Kadar diterbitkan untuk 20–49 dan 50–99 unit, sebut harga bertulis selepas itu.",
+  heroPrimary: "Dapatkan sebut harga servis pukal",
+  heroSecondary: "Sembang dengan pasukan kami di WhatsApp",
+  heroNote:
+    "Kadar pukal bermula pada 20 unit. Di bawahnya, kadar standard dan diskaun kuantiti 5% serta 10% yang biasa masih terpakai.",
+  heroFacts: ["Dari 20 unit", "Kadar 20–49 dan 50–99 diterbitkan", "Sebut harga tersuai dari 100 unit", "Kuala Lumpur + Selangor"],
+
+  ladderEyebrow: "Satu tangga harga, tiada kejutan",
+  ladderTitle: "Cara harga kuantiti berfungsi di seluruh laman ini",
+  ladderBody:
+    "Harga kuantiti kami direka supaya lebih banyak unit memberi nilai lebih baik. Di bawah 20 unit, diskaun peratus dikenakan pada kadar standard. Dari 20 unit, kadar pukal mengambil alih. Kedua-dua sistem tidak pernah bergabung — kadar pukal tidak didiskaun lagi di atasnya.",
+  ladderQuantity: "Bilangan unit",
+  ladderPricing: "Asas",
+  ladderNormal: "Servis biasa",
+  ladderWash: "Cuci kimia",
+  ladderRows: {
+    standard: "1–4 unit",
+    five: "5–9 unit",
+    ten: "10–19 unit",
+    bulk20: "20–49 unit",
+    bulk50: "50–99 unit",
+    custom: "100+ unit",
+  },
+  ladderStandardValue: "Kadar standard",
+  ladderNote1:
+    "Diskaun 5% dan 10% dikenakan pada kadar standard dan tidak bertambah sesama sendiri atau dengan kadar pukal.",
+  ladderNote2:
+    "Dari 100 unit kami tidak menerbitkan angka tetap. Akses tapak, jenis unit, campuran HP dan jadual menentukan harga, jadi ia disebut secara bertulis selepas kami melihat skop.",
+
+  cardsEyebrow: "Kadar pukal",
+  cardsTitle: "Lima jalur, dua kadar diterbitkan",
+  cardsBody:
+    "Kedua-dua kadar yang diterbitkan adalah seunit, untuk unit dinding standard, dan meliputi satu lawatan. Servis biasa dan cuci kimia ialah perkhidmatan berasingan dengan kadar berasingan — tidak sekali-kali dicampur menjadi satu angka.",
+  cardCtaQuotation: "Minta sebut harga",
+  cardCtaCorporate: "Minta sebut harga korporat",
+  cardCtaProject: "Bincang projek anda",
+  cardCtaTeam: "Hubungi pasukan kami",
+  cardNormalLabel: "Servis aircond biasa",
+  cardWashLabel: "Cuci kimia",
+  cardPerUnit: "seunit",
+  cardBulkTag: "Kadar pukal diterbitkan",
+  cardCustomTag: "Sebut harga sahaja",
+  cardsFootnote:
+    "Unit cassette, siling dan kapasiti lebih tinggi dihargakan daripada barisnya sendiri, kerana kerjanya lebih lama. Kami tidak sekali-kali mengenakan kadar unit dinding pada kerja cassette.",
+  cardsBasis:
+    "Unit dinding standard, satu lawatan, harga seunit. Servis biasa dan cuci kimia dihargakan berasingan.",
+
+  calculatorEyebrow: "Rancang bajet",
+  calculatorTitle: "Anggaran servis pukal",
+  calculatorBody:
+    "Masukkan bilangan unit dinding standard dan perkhidmatan yang diperlukan. Angka yang keluar ialah kadar seunit yang diterbitkan untuk jalur itu, tanpa tambahan bertindih dan tanpa pembundaran tersembunyi.",
+  calculatorUnits: "Bilangan unit",
+  calculatorService: "Perkhidmatan",
+  calculatorNormal: "Servis biasa",
+  calculatorWash: "Cuci kimia",
+  calculatorPerUnit: "Seunit",
+  calculatorTotal: "Jumlah indikatif",
+  calculatorTier: "Jalur digunakan",
+  calculatorCustomTitle: "Sebut harga diperlukan",
+  calculatorCustomBody:
+    "Melebihi 99 unit kami menyebut secara bertulis dan bukan menerbitkan angka. Hantar butiran dan kami akan kembali dengan cadangan bertulis.",
+  calculatorNote:
+    "Unit dinding standard sahaja. Unit cassette, berdiri lantai, ducted dan HP tinggi disebut daripada kadar masing-masing selepas kami tahu campuran sebenar.",
+  calculatorCta: "Minta sebut harga ini",
+
+  scopeEyebrow: "Skop",
+  scopeTitle: "Apa yang diliputi lawatan pukal — dan apa yang tidak",
+  scopeBody:
+    "Servis biasa pukal ialah kerja yang sama seperti servis satu unit, diulang mengikut urutan dengan satu jadual, satu krew dan satu invois. Tiada apa yang dicairkan hanya kerana kerja itu besar.",
+  scopeIncluded: "Termasuk dalam servis biasa",
+  scopeIncludedItems: [
+    "Buka dan cuci penapis",
+    "Cuci roda blower dan selongsong",
+    "Cuci permukaan gegelung dan kumbah saliran",
+    "Cuci dulang saliran dan ujian air",
+    "Semakan tekanan gas (tanpa tambah)",
+    "Ujian penyejukan dan saliran sebelum beredar",
+  ],
+  scopeExcluded: "Tidak termasuk — disebut berasingan",
+  scopeExcludedItems: [
+    "Cuci kimia atau overhaul (seunit, mengikut perkhidmatan)",
+    "Tambah gas, hanya selepas ujian kebocoran",
+    "Alat ganti, pembaikan dan kerja elektrik",
+    "Peralatan mengangkat, perancah atau akses gondola",
+    "Kerja membaik pulih selepas tebuk dinding atau ubah trunking",
+  ],
+  scopeEligibleTitle: "Unit mana yang layak untuk kadar pukal yang diterbitkan",
+  scopeEligibleBody:
+    "Kadar 20–49 dan 50–99 terpakai untuk unit dinding standard. Unit cassette, siling, berdiri lantai dan sistem HP tinggi dihargakan daripada baris masing-masing, dan apa-apa di luar itu disebut selepas pemeriksaan. Jika sesebuah bangunan mencampurkan jenis, kami menhargakan setiap jenis pada barisnya sendiri dan bukan mengambil purata.",
+
+  segmentsEyebrow: "Siapa yang kami layani",
+  segmentsTitle: "Dibina untuk bangunan, bukan tempahan sekali-sekala",
+  segmentsBody:
+    "Servis pukal wujud kerana bangunan dengan 40 unit bukanlah 40 pelanggan berasingan. Ia satu jadual, satu urusan akses dan satu rekod tentang apa yang dibuat di setiap bilik.",
+  segments: [
+    { title: "Pengurusan kondominium", body: "Penjadualan blok demi blok, dengan akses diselaraskan bersama pejabat pengurusan." },
+    { title: "Pengurusan apartmen", body: "Servis kawasan awam dan unit dirancang mengikut kekangan lif dan parkir." },
+    { title: "Syarikat pengurusan hartanah", body: "Satu pembekal, satu invois dan rekod setiap unit untuk setiap bangunan yang anda uruskan." },
+    { title: "Bangunan pejabat", body: "Servis di luar waktu puncak supaya kerja tidak menghentikan sesiapa." },
+    { title: "Pejabat korporat", body: "Penyelenggaraan berjadual dengan rekod bertulis sesuai untuk fail fasiliti." },
+    { title: "Kedai runcit", body: "Kerja dirancang mengikut waktu perniagaan, termasuk slot awal pagi." },
+    { title: "Restoran dan kafe", body: "Gegelung berminyak dicuci mengikut jadual yang padan dengan penggunaan dapur." },
+    { title: "Hotel dan hospitaliti", body: "Kelompok bilik diservis berperingkat supaya kadar penghunian tidak terganggu." },
+    { title: "Sekolah dan institusi", body: "Slot cuti dan hujung minggu, dengan kawasan kerja yang selamat untuk kanak-kanak." },
+    { title: "Klinik dan fasiliti komersial", body: "Kerja tenang dan terkawal, bilik diserahkan semula dalam keadaan bersih sebelum kami beredar." },
+    { title: "Kilang dan tapak industri", body: "Unit kawasan pengeluaran dijadualkan mengikut syif dan permit." },
+    { title: "Gudang", body: "Unit dipasang tinggi dan sukar dicapai dirancang dengan peralatan akses yang betul." },
+    { title: "Pemaju hartanah", body: "Servis peringkat serah kunci dan kecacatan untuk seluruh blok." },
+    { title: "Syarikat pengurusan fasiliti", body: "Kitaran berulang, satu titik hubungan dan pelaporan yang konsisten." },
+    { title: "Perniagaan berbilang cawangan", body: "Skop dan kadar yang sama digunakan cawangan demi cawangan, atas satu jadual." },
+    { title: "Tuan tanah berportfolio", body: "Rekod setiap unit yang menjawab persoalan deposit pada akhir tenansi." },
+  ],
+  segmentsFootnote:
+    "Kami tidak mendakwa mempunyai perkongsian dengan mana-mana organisasi yang disenaraikan di sini. Ini ialah jenis hartanah yang kami sedia untuk layani.",
+
+  processEyebrow: "Cara projek pukal berjalan",
+  processTitle: "Lima langkah dari pertanyaan ke kerja yang disahkan",
+  processBody:
+    "Kerja besar gagal pada penyelarasan, bukan pada cucian. Setiap projek pukal mengikut urutan yang sama supaya pengurus bangunan sentiasa tahu apa seterusnya.",
+  processSteps: [
+    {
+      title: "Pertanyaan dan skop",
+      body: "Hantar alamat, bilangan unit, jenis unit dan perkhidmatan yang diperlukan. Gambar satu unit biasa atau bilik mesin lebih membantu daripada penerangan panjang.",
+    },
+    {
+      title: "Semakan tapak",
+      body: "Untuk 100 unit ke atas, atau sebarang pemasangan bercampur atau tinggi, kami lihat akses, peraturan tempahan lif, titik kuasa dan waktu kerja sebelum menhargakan.",
+    },
+    {
+      title: "Sebut harga bertulis",
+      body: "Satu dokumen: unit, jenis, perkhidmatan, kadar, jumlah, pengecualian dan tarikh yang dicadangkan. Tiada kerja bermula sehingga anda meluluskannya secara bertulis.",
+    },
+    {
+      title: "Kerja mengikut jadual",
+      body: "Kami bekerja berperingkat mengikut bangunan anda — ikut blok, aras, cawangan atau syif — dan mengesahkan setiap fasa sebelum ia bermula.",
+    },
+    {
+      title: "Rekod serahan",
+      body: "Nota setiap unit tentang apa yang dibuat, apa yang ditemui dan apa yang perlu diberi perhatian seterusnya, supaya kitaran berikutnya dirancang berdasarkan fakta.",
+    },
+  ],
+
+  coverageEyebrow: "Liputan",
+  coverageTitle: "Kuala Lumpur dan Selangor, disahkan semasa tempahan",
+  coverageBody:
+    "Projek pukal dijadualkan mengikut lokasi dan laluan. Beritahu poskod semasa pertanyaan dan tarikh akan disahkan berdasarkan kawasan, bukan diagak.",
+  coverageKl: "Kuala Lumpur",
+  coverageSelangor: "Selangor",
+  coverageNote:
+    "Liputan disahkan secara bertulis untuk setiap projek. Tapak di luar senarai masih wajar ditanya — kami akan beritahu terus sama ada tarikh boleh dipegang.",
+
+  formEyebrow: "Sebut harga",
+  formTitle: "Minta sebut harga servis aircond pukal anda",
+  formBody:
+    "Lebih banyak yang anda isi, lebih tepat jawapan pertama. Tiada bayaran untuk sebut harga dan tiada tempahan dibuat sehingga anda meluluskannya.",
+  formReassurance: [
+    "Sebut harga bertulis, tiada kewajipan",
+    "Satu titik hubungan untuk seluruh projek",
+    "Maklumat anda digunakan untuk sebut harga ini sahaja",
+  ],
+
+  faqEyebrow: "Soalan",
+  faqTitle: "Soalan servis pukal, dijawab terus",
+  faqBody:
+    "Soalan yang benar-benar ditanya oleh pengurus hartanah, pentadbir pejabat dan pemilik perniagaan sebelum kerja besar diluluskan.",
+
+  relatedTitle: "Halaman berkaitan",
+  relatedLinks: [
+    { label: "Senarai harga penuh", href: "pricing" },
+    { label: "Servis aircond biasa", href: "servicing" },
+    { label: "Cuci kimia", href: "chemicalWash" },
+    { label: "Perkhidmatan aircond komersial", href: "commercial" },
+    { label: "Kontrak penyelenggaraan", href: "maintenance" },
+    { label: "Kawasan servis", href: "serviceAreas" },
+    { label: "Hubungi kami", href: "contact" },
+  ],
+};
+
+const zh: BulkPageCopy = {
+  eyebrow: "批量保养 · 20 台起",
+  title: "住宅与商业物业的优质批量空调保养",
+  description:
+    "为 20 台以上的空调提供计划性保养 —— 公寓、办公室、店铺、餐厅、工厂与多分店企业，覆盖吉隆坡与雪兰莪。20–49 台与 50–99 台公布单价，100 台以上提供书面报价。",
+  heroPrimary: "索取批量保养报价",
+  heroSecondary: "在 WhatsApp 与我们的团队对话",
+  heroNote: "批量价格从 20 台起。低于 20 台仍按标准价与原有的 5%、10% 数量折扣计算。",
+  heroFacts: ["20 台起", "公布 20–49 与 50–99 台单价", "100 台起单独报价", "吉隆坡 + 雪兰莪"],
+
+  ladderEyebrow: "一条价格阶梯，没有意外",
+  ladderTitle: "全站统一的数量计价方式",
+  ladderBody:
+    "数量计价的设计是：台数越多，单价越低。20 台以下在标准价上给百分比折扣；从 20 台起改用批量单价。两套机制不叠加 —— 批量价不会再打折。",
+  ladderQuantity: "台数",
+  ladderPricing: "计价基础",
+  ladderNormal: "常规保养",
+  ladderWash: "化学清洗",
+  ladderRows: {
+    standard: "1–4 台",
+    five: "5–9 台",
+    ten: "10–19 台",
+    bulk20: "20–49 台",
+    bulk50: "50–99 台",
+    custom: "100 台以上",
+  },
+  ladderStandardValue: "标准价",
+  ladderNote1: "5% 与 10% 折扣只适用于标准价，两者之间不叠加，也不与批量价叠加。",
+  ladderNote2:
+    "100 台以上我们不公布固定数字。进出条件、机型、匹数组合与工期决定价格，因此要看过现场后书面报价。",
+
+  cardsEyebrow: "批量单价",
+  cardsTitle: "五个区间，两个公布单价",
+  cardsBody:
+    "公布的单价均为每台、标准壁挂机、含一次上门。常规保养与化学清洗是两项不同服务、两个不同单价 —— 不会混成一个数字。",
+  cardCtaQuotation: "索取报价",
+  cardCtaCorporate: "索取企业报价",
+  cardCtaProject: "讨论您的项目",
+  cardCtaTeam: "联系我们的团队",
+  cardNormalLabel: "常规空调保养",
+  cardWashLabel: "化学清洗",
+  cardPerUnit: "每台",
+  cardBulkTag: "已公布批量价",
+  cardCustomTag: "仅接受报价",
+  cardsFootnote:
+    "天花机、嵌入式与更大匹数的机器按各自的价目行计算，因为工时更长。我们不会把壁挂机的价格套到天花机上。",
+  cardsBasis: "标准壁挂机、单次上门、按台计价。常规保养与化学清洗分别计价。",
+
+  calculatorEyebrow: "预算规划",
+  calculatorTitle: "批量保养估算",
+  calculatorBody:
+    "输入标准壁挂机台数与需要的服务。显示的就是该区间公布的每台单价，不叠加、不做四舍五入的花样。",
+  calculatorUnits: "台数",
+  calculatorService: "服务",
+  calculatorNormal: "常规保养",
+  calculatorWash: "化学清洗",
+  calculatorPerUnit: "每台",
+  calculatorTotal: "参考总额",
+  calculatorTier: "适用区间",
+  calculatorCustomTitle: "需要单独报价",
+  calculatorCustomBody:
+    "超过 99 台我们以书面报价代替公布数字。把资料发给我们，我们会回一份书面方案。",
+  calculatorNote:
+    "仅适用于标准壁挂机。天花机、座地机、风管机与高匹数机型，在知道实际组合后按各自价目报价。",
+  calculatorCta: "索取这份报价",
+
+  scopeEyebrow: "服务范围",
+  scopeTitle: "批量上门包含什么 —— 不包含什么",
+  scopeBody:
+    "批量常规保养与单台保养是同样的工序，只是按顺序重复，配一张排期、一组人和一张单。不会因为数量多就缩水。",
+  scopeIncluded: "常规保养包含",
+  scopeIncludedItems: [
+    "拆洗滤网",
+    "清洗风轮与外壳",
+    "清洗盘管表面并疏通排水",
+    "清洗接水盘并做通水测试",
+    "检查冷媒压力（不含充注）",
+    "离开前测试制冷与排水",
+  ],
+  scopeExcluded: "不包含 —— 另行报价",
+  scopeExcludedItems: [
+    "化学清洗或大修（按台、按服务计价）",
+    "充注冷媒，必须先在查漏之后",
+    "零件、维修与电路工程",
+    "吊装设备、脚手架或吊篮进出",
+    "打墙或改线槽后的修补工程",
+  ],
+  scopeEligibleTitle: "哪些机器适用公布的批量价",
+  scopeEligibleBody:
+    "20–49 与 50–99 台的单价适用于标准壁挂机。天花机、嵌入式、座地机与高匹数系统按各自公布的行计价；超出范围的，看过现场后报价。一栋楼混合机型时，我们每种机型单独列价，不取平均。",
+
+  segmentsEyebrow: "服务对象",
+  segmentsTitle: "为整栋物业设计，而不是为一次性预约",
+  segmentsBody:
+    "批量保养存在的理由很简单：一栋有 40 台机的楼，不是 40 个独立客户，而是一张排期、一套进出安排、一份每间房都记录在案的档案。",
+  segments: [
+    { title: "公寓管理", body: "按楼栋排期，进出与管理处协调。" },
+    { title: "共管公寓管理", body: "公共区域与单位保养，配合电梯与停车限制安排。" },
+    { title: "物业管理公司", body: "一个供应商、一张发票、每栋楼逐台记录。" },
+    { title: "办公大楼", body: "在核心时段之外作业，不打断任何人上班。" },
+    { title: "企业办公室", body: "定期保养，书面记录可直接归入设施档案。" },
+    { title: "零售店铺", body: "配合营业时间安排，包括清晨时段。" },
+    { title: "餐厅与咖啡馆", body: "油污重的盘管，按厨房使用节奏安排清洗周期。" },
+    { title: "酒店与住宿业", body: "客房分区分批保养，不影响入住。" },
+    { title: "学校与机构", body: "假期与周末窗口，作业区域对孩子安全。" },
+    { title: "诊所与商业设施", body: "安静、围挡作业，收工前把房间清理干净交还使用。" },
+    { title: "工厂与工业场地", body: "生产区机器按班次与许可证安排。" },
+    { title: "仓库", body: "高位与难触及的机器，配相应的登高设备。" },
+    { title: "房地产开发商", body: "交楼与缺陷责任期的整栋保养。" },
+    { title: "设施管理公司", body: "固定周期、单一对接人、一致的报告格式。" },
+    { title: "多分店企业", body: "同一范围、同一单价，按分店排期执行。" },
+    { title: "持有多套房产的房东", body: "逐台记录，退租时直接回答押金争议。" },
+  ],
+  segmentsFootnote: "我们不声称与以上任何机构存在合作关系。这些是我们有能力服务的物业类型。",
+
+  processEyebrow: "批量项目怎么走",
+  processTitle: "从询问到验收的五个步骤",
+  processBody:
+    "大工程出问题多半在协调，不在清洗。每个批量项目都走同一套流程，让物业经理永远知道下一步是什么。",
+  processSteps: [
+    {
+      title: "询问与范围",
+      body: "发来地址、台数、机型与需要的服务。一张典型机器或机房的照片，比一大段文字更有用。",
+    },
+    {
+      title: "现场查看",
+      body: "100 台以上，或任何混装、高位安装的项目，我们看进出通道、电梯预约规定、电源点与作业时间，然后再报价。",
+    },
+    {
+      title: "书面报价",
+      body: "一份文件：台数、机型、服务、单价、总额、不含项目与建议日期。您书面确认之前不会开工。",
+    },
+    {
+      title: "按排期施工",
+      body: "按您的物业分批：按楼栋、按楼层、按门店或按班次，每一阶段开始前都再确认一次。",
+    },
+    {
+      title: "交付记录",
+      body: "逐台记录做了什么、发现什么、下次要注意什么，下一个周期就按事实来排。",
+    },
+  ],
+
+  coverageEyebrow: "覆盖范围",
+  coverageTitle: "吉隆坡与雪兰莪，预约时书面确认",
+  coverageBody:
+    "批量项目按地点与路线排期。询问时把邮区告诉我们，日期按区域确认，不靠猜。",
+  coverageKl: "吉隆坡",
+  coverageSelangor: "雪兰莪",
+  coverageNote:
+    "每个项目的覆盖都以书面确认。不在名单上的地点也值得问一句 —— 能不能保住这个日期，我们会直接说。",
+
+  formEyebrow: "报价",
+  formTitle: "索取您的批量空调保养报价",
+  formBody: "填得越具体，第一封回信就越准确。报价不收费，您确认之前不会排期。",
+  formReassurance: ["书面报价，无义务", "整个项目一个对接人", "您的资料只用于这份报价"],
+
+  faqEyebrow: "常见问题",
+  faqTitle: "批量保养的问题，直接回答",
+  faqBody: "物业经理、行政人员与企业主在批准大工程之前，真正会问的那些问题。",
+
+  relatedTitle: "相关页面",
+  relatedLinks: [
+    { label: "完整价目表", href: "pricing" },
+    { label: "常规空调保养", href: "servicing" },
+    { label: "化学清洗", href: "chemicalWash" },
+    { label: "商业空调服务", href: "commercial" },
+    { label: "保养合约", href: "maintenance" },
+    { label: "服务地区", href: "serviceAreas" },
+    { label: "联系我们", href: "contact" },
+  ],
+};
+
+export const bulkPageCopy: Record<Locale, BulkPageCopy> = { en, ms, zh };
+
+/* ── FAQs ─────────────────────────────────────────────────────────────────── */
+
+const enFaqs: Faq[] = [
+  {
+    question: "What is bulk air-cond servicing?",
+    answer:
+      "It is the same servicing we do for one unit, planned for a whole building or site: one schedule, one crew, one written quotation and a per-unit record of the work. It exists because a property with 40 units is one arrangement, not 40 appointments.",
+  },
+  {
+    question: "How many units are required for bulk servicing?",
+    answer:
+      "Twenty or more. Below that, the standard rate applies, with 5% off for 5–9 units and 10% off for 10–19 units.",
+  },
+  {
+    question: "Do you offer bulk servicing for 20 units?",
+    answer:
+      "Yes. 20 units sits at the start of the 20–49 band: RM 105 per unit for a normal service and RM 140 per unit for a chemical wash, for standard wall-mounted units.",
+  },
+  {
+    question: "What is the price for 20 units?",
+    answer:
+      "At the 20–49 rate, 20 wall-mounted units come to RM 2,100 for a normal service (20 × RM 105) or RM 2,800 for a chemical wash (20 × RM 140). Cassette or higher-capacity units are priced from their own rows.",
+  },
+  {
+    question: "What is the price for 50 units?",
+    answer:
+      "At the 50–99 rate, 50 wall-mounted units come to RM 5,000 for a normal service (50 × RM 100) or RM 6,750 for a chemical wash (50 × RM 135).",
+  },
+  {
+    question: "Do you offer special rates for 100 or more units?",
+    answer:
+      "We quote them individually rather than publishing a number. Site access, the mix of unit types and HP, phasing and frequency all move the figure, so a written quotation after a site check is more honest than a headline rate.",
+  },
+  {
+    question: "What is the difference between normal servicing and a chemical wash?",
+    answer:
+      "A normal service cleans what you can reach: filters, blower, coil face, drain pan and drain line, plus a gas pressure check. A chemical wash goes further — the coil is cleaned with a coil-safe chemical at controlled pressure, which is what fixes a unit that smells, drips or cools weakly.",
+  },
+  {
+    question: "Can we combine normal servicing and chemical wash in one project?",
+    answer:
+      "Yes, and it is common: a full normal service across the building plus a chemical wash on the units that need it. Each service is priced on its own quantity, so the two services never share a discount.",
+  },
+  {
+    question: "Do you service commercial air-cond systems?",
+    answer:
+      "We service wall-mounted and ceiling cassette units in commercial premises, including shops, offices, restaurants and clinics. Central plant, ducted and VRV systems are looked at case by case, and we will say plainly if a system is outside what we do.",
+  },
+  {
+    question: "Do you provide air-cond servicing for offices?",
+    answer:
+      "Yes. Office work is scheduled around core hours — early morning, after closing or at weekends — so staff are not working around a technician.",
+  },
+  {
+    question: "Do you service condominiums and apartments?",
+    answer:
+      "Yes, including block-by-block scheduling, lift bookings and management-office access rules. Common-area units and individual units can be handled in the same project.",
+  },
+  {
+    question: "Can property management companies request bulk quotations?",
+    answer:
+      "Yes, and they are the usual route for this work. One quotation can cover several buildings, with per-unit records kept separately for each address.",
+  },
+  {
+    question: "Do you provide recurring maintenance?",
+    answer:
+      "Yes. Recurring cycles are planned around your calendar, typically on a fixed number of visits per year. Annual maintenance contracts are published separately on the maintenance page.",
+  },
+  {
+    question: "Can servicing be arranged after office hours?",
+    answer:
+      "Early-morning, evening and weekend slots can be proposed for commercial sites. The exact slot is confirmed in writing before the visit, because building access rules decide what is possible.",
+  },
+  {
+    question: "Do you service cassette air-cond units?",
+    answer:
+      "Yes. Cassettes are priced from their own rows — for example RM 160 per unit for a normal service on a 1.0–1.5 HP cassette, and RM 190 for a chemical wash — not from the wall-mounted bulk rate.",
+  },
+  {
+    question: "Do you service high-HP air-cond systems?",
+    answer:
+      "Cassette units up to 6.0 HP have published rates. For wall-mounted units above 3.5 HP, and for any capacity without an approved figure, we quote after inspection rather than guessing.",
+  },
+  {
+    question: "Which areas in Kuala Lumpur do you cover?",
+    answer:
+      "Bangsar, Cheras, Ampang, Setapak, Wangsa Maju, Kepong, Mont Kiara, Sri Petaling, Bukit Jalil, Desa Petaling, Taman Melawati and KL City Centre. Coverage for a specific address is confirmed in writing.",
+  },
+  {
+    question: "Which areas in Selangor do you cover?",
+    answer:
+      "Petaling Jaya, Subang Jaya, Puchong, Shah Alam, Klang, Cheras Selatan, Kajang, Bangi, Seri Kembangan, Cyberjaya, Putrajaya, Semenyih, Rawang and Kota Damansara. If your site is just outside this list, ask — we will tell you honestly whether the date can be held.",
+  },
+  {
+    question: "How can I request a bulk quotation?",
+    answer:
+      "Use the form on this page. Give the address, the number of units, the unit types and the service you need, and we reply with a written quotation. WhatsApp is available if you prefer to send photos first.",
+  },
+  {
+    question: "Can you inspect the site before providing a quotation?",
+    answer:
+      "Yes, and for 100 units and above, or any mixed or high-level installation, we ask to. Access, lift rules, power points and working hours change the plan more than the cleaning does.",
+  },
+  {
+    question: "Can we schedule servicing in multiple phases?",
+    answer:
+      "Yes. Most large buildings run in phases — by block, by floor, by outlet or by shift — so occupancy, trading or production is never stopped. Each phase is confirmed before it begins.",
+  },
+  {
+    question: "How long does a large servicing project take?",
+    answer:
+      "It depends on access, unit condition and how many hours a day the building allows. We set the daily allocation at the site check and give dates for each phase in the quotation, rather than promising a total up front.",
+  },
+  {
+    question: "Are chemical wash prices the same for all HP sizes?",
+    answer:
+      "No. The rate rises with capacity and unit type — a cassette costs more than a wall-mounted unit of the same HP because there is more to open. The published bulk rate is the rate for standard wall-mounted units.",
+  },
+  {
+    question: "Can I request a quotation for 200 or more units?",
+    answer:
+      "Yes. Projects at 200 units and above are handled as corporate or enterprise work: a site assessment, a phased plan, and a written proposal covering scheduling, reporting and renewal.",
+  },
+];
+
+const msFaqs: Faq[] = [
+  {
+    question: "Apakah servis aircond pukal?",
+    answer:
+      "Ia servis yang sama seperti untuk satu unit, tetapi dirancang untuk seluruh bangunan atau tapak: satu jadual, satu krew, satu sebut harga bertulis dan rekod setiap unit. Ia wujud kerana hartanah dengan 40 unit ialah satu urusan, bukan 40 temujanji.",
+  },
+  {
+    question: "Berapa unit diperlukan untuk servis pukal?",
+    answer:
+      "Dua puluh atau lebih. Di bawahnya, kadar standard terpakai, dengan diskaun 5% untuk 5–9 unit dan 10% untuk 10–19 unit.",
+  },
+  {
+    question: "Adakah anda menawarkan servis pukal untuk 20 unit?",
+    answer:
+      "Ya. 20 unit berada di permulaan jalur 20–49: RM 105 seunit untuk servis biasa dan RM 140 seunit untuk cuci kimia, bagi unit dinding standard.",
+  },
+  {
+    question: "Berapakah harga untuk 20 unit?",
+    answer:
+      "Pada kadar 20–49, 20 unit dinding berjumlah RM 2,100 untuk servis biasa (20 × RM 105) atau RM 2,800 untuk cuci kimia (20 × RM 140). Unit cassette atau kapasiti lebih tinggi dihargakan daripada barisnya sendiri.",
+  },
+  {
+    question: "Berapakah harga untuk 50 unit?",
+    answer:
+      "Pada kadar 50–99, 50 unit dinding berjumlah RM 5,000 untuk servis biasa (50 × RM 100) atau RM 6,750 untuk cuci kimia (50 × RM 135).",
+  },
+  {
+    question: "Adakah anda memberi kadar istimewa untuk 100 unit ke atas?",
+    answer:
+      "Kami menyebut secara individu dan bukan menerbitkan angka. Akses tapak, campuran jenis unit dan HP, fasa kerja serta kekerapan semuanya mengubah angka, jadi sebut harga bertulis selepas semakan tapak lebih jujur daripada kadar tajuk.",
+  },
+  {
+    question: "Apakah beza servis biasa dan cuci kimia?",
+    answer:
+      "Servis biasa mencuci apa yang boleh dicapai: penapis, blower, permukaan gegelung, dulang dan saliran, serta semakan tekanan gas. Cuci kimia lebih jauh — gegelung dicuci dengan bahan kimia selamat gegelung pada tekanan terkawal, dan itulah yang memulihkan unit yang berbau, menitis atau kurang sejuk.",
+  },
+  {
+    question: "Bolehkah servis biasa dan cuci kimia digabungkan dalam satu projek?",
+    answer:
+      "Boleh, dan itu biasa: servis biasa untuk seluruh bangunan serta cuci kimia pada unit yang memerlukan. Setiap perkhidmatan dihargakan mengikut kuantitinya sendiri, jadi kedua-duanya tidak berkongsi diskaun.",
+  },
+  {
+    question: "Adakah anda menservis sistem aircond komersial?",
+    answer:
+      "Kami menservis unit dinding dan cassette siling di premis komersial, termasuk kedai, pejabat, restoran dan klinik. Sistem pusat, ducted dan VRV dinilai satu per satu, dan kami akan beritahu terus jika sesuatu sistem di luar kemampuan kami.",
+  },
+  {
+    question: "Adakah anda menyediakan servis aircond untuk pejabat?",
+    answer:
+      "Ya. Kerja pejabat dijadualkan di luar waktu puncak — awal pagi, selepas tutup atau hujung minggu — supaya kakitangan tidak perlu bekerja mengelilingi juruteknik.",
+  },
+  {
+    question: "Adakah anda menservis kondominium dan apartmen?",
+    answer:
+      "Ya, termasuk penjadualan blok demi blok, tempahan lif dan peraturan akses pejabat pengurusan. Unit kawasan awam dan unit individu boleh dibuat dalam projek yang sama.",
+  },
+  {
+    question: "Bolehkah syarikat pengurusan hartanah meminta sebut harga pukal?",
+    answer:
+      "Boleh, dan mereka ialah laluan biasa untuk kerja ini. Satu sebut harga boleh meliputi beberapa bangunan, dengan rekod setiap unit disimpan berasingan mengikut alamat.",
+  },
+  {
+    question: "Adakah anda menyediakan penyelenggaraan berulang?",
+    answer:
+      "Ya. Kitaran berulang dirancang mengikut kalendar anda, biasanya dengan bilangan lawatan tetap setahun. Kontrak penyelenggaraan tahunan diterbitkan berasingan di halaman penyelenggaraan.",
+  },
+  {
+    question: "Bolehkah servis diatur selepas waktu pejabat?",
+    answer:
+      "Slot awal pagi, petang dan hujung minggu boleh dicadangkan untuk tapak komersial. Slot tepat disahkan secara bertulis sebelum lawatan, kerana peraturan akses bangunan menentukan apa yang mungkin.",
+  },
+  {
+    question: "Adakah anda menservis unit cassette?",
+    answer:
+      "Ya. Cassette dihargakan daripada barisnya sendiri — contohnya RM 160 seunit untuk servis biasa cassette 1.0–1.5 HP, dan RM 190 untuk cuci kimia — bukan daripada kadar pukal unit dinding.",
+  },
+  {
+    question: "Adakah anda menservis sistem HP tinggi?",
+    answer:
+      "Unit cassette hingga 6.0 HP mempunyai kadar diterbitkan. Untuk unit dinding melebihi 3.5 HP, dan untuk mana-mana kapasiti tanpa angka yang diluluskan, kami menyebut selepas pemeriksaan dan bukan meneka.",
+  },
+  {
+    question: "Kawasan mana di Kuala Lumpur yang anda liputi?",
+    answer:
+      "Bangsar, Cheras, Ampang, Setapak, Wangsa Maju, Kepong, Mont Kiara, Sri Petaling, Bukit Jalil, Desa Petaling, Taman Melawati dan KL City Centre. Liputan bagi alamat tertentu disahkan secara bertulis.",
+  },
+  {
+    question: "Kawasan mana di Selangor yang anda liputi?",
+    answer:
+      "Petaling Jaya, Subang Jaya, Puchong, Shah Alam, Klang, Cheras Selatan, Kajang, Bangi, Seri Kembangan, Cyberjaya, Putrajaya, Semenyih, Rawang dan Kota Damansara. Jika tapak anda sedikit di luar senarai ini, tanyalah — kami akan beritahu dengan jujur sama ada tarikh boleh dipegang.",
+  },
+  {
+    question: "Bagaimana saya boleh meminta sebut harga pukal?",
+    answer:
+      "Gunakan borang di halaman ini. Berikan alamat, bilangan unit, jenis unit dan perkhidmatan yang diperlukan, dan kami balas dengan sebut harga bertulis. WhatsApp tersedia jika anda mahu menghantar gambar dahulu.",
+  },
+  {
+    question: "Bolehkah anda memeriksa tapak sebelum memberi sebut harga?",
+    answer:
+      "Boleh, dan untuk 100 unit ke atas, atau mana-mana pemasangan bercampur atau tinggi, kami memintanya. Akses, peraturan lif, titik kuasa dan waktu kerja mengubah pelan lebih daripada kerja cucian itu sendiri.",
+  },
+  {
+    question: "Bolehkah servis dijadualkan dalam beberapa fasa?",
+    answer:
+      "Boleh. Kebanyakan bangunan besar dibuat berperingkat — ikut blok, aras, cawangan atau syif — supaya penghunian, perniagaan atau pengeluaran tidak terhenti. Setiap fasa disahkan sebelum bermula.",
+  },
+  {
+    question: "Berapa lama projek servis besar diambil masa?",
+    answer:
+      "Bergantung pada akses, keadaan unit dan berapa jam sehari bangunan membenarkan. Kami menetapkan peruntukan harian semasa semakan tapak dan memberi tarikh bagi setiap fasa dalam sebut harga, bukan menjanjikan jumlah di awal.",
+  },
+  {
+    question: "Adakah harga cuci kimia sama untuk semua saiz HP?",
+    answer:
+      "Tidak. Kadar meningkat mengikut kapasiti dan jenis unit — cassette lebih mahal daripada unit dinding pada HP yang sama kerana lebih banyak yang perlu dibuka. Kadar pukal yang diterbitkan ialah kadar untuk unit dinding standard.",
+  },
+  {
+    question: "Bolehkah saya meminta sebut harga untuk 200 unit ke atas?",
+    answer:
+      "Boleh. Projek 200 unit ke atas dikendalikan sebagai kerja korporat atau enterprise: penilaian tapak, pelan berperingkat dan cadangan bertulis yang meliputi penjadualan, pelaporan dan pembaharuan.",
+  },
+];
+
+const zhFaqs: Faq[] = [
+  {
+    question: "什么是批量空调保养？",
+    answer:
+      "工序与单台保养完全相同，只是按整栋楼或整个场地来安排：一张排期、一组人、一份书面报价，以及逐台记录。理由很简单：一栋有 40 台机的物业是一次安排，不是 40 次预约。",
+  },
+  {
+    question: "多少台才算批量保养？",
+    answer: "20 台起。低于 20 台按标准价，5–9 台有 5% 折扣，10–19 台有 10% 折扣。",
+  },
+  {
+    question: "20 台可以做批量保养吗？",
+    answer:
+      "可以。20 台正好是 20–49 台区间的起点：标准壁挂机的常规保养 RM 105／台，化学清洗 RM 140／台。",
+  },
+  {
+    question: "20 台要多少钱？",
+    answer:
+      "按 20–49 台的单价，20 台壁挂机常规保养共 RM 2,100（20 × RM 105），化学清洗共 RM 2,800（20 × RM 140）。天花机或更大匹数按各自的价目行计算。",
+  },
+  {
+    question: "50 台要多少钱？",
+    answer:
+      "按 50–99 台的单价，50 台壁挂机常规保养共 RM 5,000（50 × RM 100），化学清洗共 RM 6,750（50 × RM 135）。",
+  },
+  {
+    question: "100 台以上有特别价吗？",
+    answer:
+      "100 台以上我们不做公开定价，而是逐个报价。进出条件、机型与匹数组合、分期方式与频率都会改变金额，看过现场后给书面报价，比一个漂亮的标题价诚实。",
+  },
+  {
+    question: "常规保养和化学清洗有什么区别？",
+    answer:
+      "常规保养清理手能触及的部分：滤网、风轮、盘管表面、接水盘与排水管，外加冷媒压力检查。化学清洗更进一步 —— 用不伤盘管的药剂、在控制压力下清洗盘管，这才是解决异味、滴水与风弱的工序。",
+  },
+  {
+    question: "一个项目里可以同时做常规保养和化学清洗吗？",
+    answer:
+      "可以，而且很常见：整栋做常规保养，需要的那几台加做化学清洗。两项服务各按自己的台数计价，所以不会共用同一个折扣。",
+  },
+  {
+    question: "商业空调系统你们做吗？",
+    answer:
+      "商业场所的壁挂机与天花机我们做，包括店铺、办公室、餐厅与诊所。中央冷源、风管机与 VRV 系统逐案评估；超出我们范围的系统，我们会直接说明。",
+  },
+  {
+    question: "办公室空调保养你们提供吗？",
+    answer:
+      "提供。办公场所安排在核心时段之外 —— 清晨、打烊后或周末，员工不必绕着技师工作。",
+  },
+  {
+    question: "公寓和共管公寓你们服务吗？",
+    answer:
+      "服务，包括按楼栋排期、预约电梯，以及配合管理处的进出规定。公共区域与各单位可以放在同一个项目里。",
+  },
+  {
+    question: "物业管理公司可以索取批量报价吗？",
+    answer:
+      "可以，而且这类工作多半就是走这条路。一份报价可以覆盖多栋楼，每个地址的逐台记录分开保存。",
+  },
+  {
+    question: "你们提供定期维护吗？",
+    answer:
+      "提供。周期按您的日历来排，通常是一年固定次数。年度保养合约在保养页单独公布。",
+  },
+  {
+    question: "可以安排在下班后吗？",
+    answer:
+      "商业场地可以提议清晨、傍晚与周末时段。确切时段在出发前书面确认，因为能不能做，取决于大楼的进出规定。",
+  },
+  {
+    question: "天花机你们做吗？",
+    answer:
+      "做。天花机按自己的价目行计算 —— 例如 1.0–1.5 匹天花机常规保养 RM 160／台、化学清洗 RM 190 —— 不使用壁挂机的批量价。",
+  },
+  {
+    question: "高匹数系统你们做吗？",
+    answer:
+      "天花机到 6.0 匹都有公布价。壁挂机超过 3.5 匹，以及任何没有核准价目的匹数，我们看过现场后报价，不猜。",
+  },
+  {
+    question: "吉隆坡覆盖哪些地区？",
+    answer:
+      "Bangsar、Cheras、Ampang、Setapak、Wangsa Maju、Kepong、Mont Kiara、Sri Petaling、Bukit Jalil、Desa Petaling、Taman Melawati 与 KL City Centre。具体地址的覆盖以书面确认。",
+  },
+  {
+    question: "雪兰莪覆盖哪些地区？",
+    answer:
+      "Petaling Jaya、Subang Jaya、Puchong、Shah Alam、Klang、Cheras Selatan、Kajang、Bangi、Seri Kembangan、Cyberjaya、Putrajaya、Semenyih、Rawang 与 Kota Damansara。如果场地正好在名单外，也值得问一句 —— 日期能不能保住，我们会直说。",
+  },
+  {
+    question: "怎么索取批量报价？",
+    answer:
+      "用本页的表格。写上地址、台数、机型与需要的服务，我们会回一份书面报价。想先发照片的话，用 WhatsApp 也可以。",
+  },
+  {
+    question: "报价之前可以来看现场吗？",
+    answer:
+      "可以，而且 100 台以上、或任何混装、高位安装的项目，我们会主动要求看现场。进出、电梯规定、电源点与作业时间，对方案的影响比清洗本身更大。",
+  },
+  {
+    question: "可以分几期来做吗？",
+    answer:
+      "可以。大型物业多按楼栋、楼层、门店或班次分批，入住、营业或生产都不停。每一期开始前都会再确认一次。",
+  },
+  {
+    question: "大型保养项目要做多久？",
+    answer:
+      "取决于进出条件、机器状况，以及大楼每天允许作业几小时。每天的工作量在现场查看时定下，报价里给出每一期的日期，而不是先承诺一个总工期。",
+  },
+  {
+    question: "化学清洗的价格是不是所有匹数都一样？",
+    answer:
+      "不一样。单价随匹数与机型上升 —— 同匹数的天花机比壁挂机贵，因为要拆开的部分更多。公布的批量价是标准壁挂机的价格。",
+  },
+  {
+    question: "200 台以上可以报价吗？",
+    answer:
+      "可以。200 台以上的项目按企业级处理：现场评估、分期方案，以及一份涵盖排期、报告与续约的书面提案。",
+  },
+];
+
+export const bulkFaqs: Record<Locale, Faq[]> = { en: enFaqs, ms: msFaqs, zh: zhFaqs };
+
+/* ── Quotation form copy ──────────────────────────────────────────────────── */
+
+export interface BulkFormCopy {
+  name: string;
+  namePlaceholder: string;
+  company: string;
+  companyPlaceholder: string;
+  phone: string;
+  phonePlaceholder: string;
+  whatsapp: string;
+  whatsappPlaceholder: string;
+  email: string;
+  emailPlaceholder: string;
+  location: string;
+  locationPlaceholder: string;
+  propertyType: string;
+  propertyTypePlaceholder: string;
+  units: string;
+  unitsPlaceholder: string;
+  service: string;
+  servicePlaceholder: string;
+  acType: string;
+  acTypePlaceholder: string;
+  hp: string;
+  hpPlaceholder: string;
+  date: string;
+  dateHint: string;
+  frequency: string;
+  frequencyOne: string;
+  frequencyRecurring: string;
+  details: string;
+  detailsPlaceholder: string;
+  consent: string;
+  submit: string;
+  submitting: string;
+  successTitle: string;
+  successBody: string;
+  successAgain: string;
+  whatsappFallback: string;
+  errorBody: string;
+  privacy: string;
+  optional: string;
+  propertyTypes: Record<string, string>;
+  serviceTypes: Record<string, string>;
+  acTypes: Record<string, string>;
+  unitBands: Record<string, string>;
+}
+
+const enForm: BulkFormCopy = {
+  name: "Full name",
+  namePlaceholder: "e.g. Ahmad Faiz",
+  company: "Company or organisation",
+  companyPlaceholder: "e.g. Sri Damai Management Sdn Bhd",
+  phone: "Contact number",
+  phonePlaceholder: "e.g. 012-345 6789",
+  whatsapp: "WhatsApp number",
+  whatsappPlaceholder: "If different from above",
+  email: "Email address",
+  emailPlaceholder: "you@company.com",
+  location: "Project location",
+  locationPlaceholder: "Building name, area and postcode",
+  propertyType: "Property type",
+  propertyTypePlaceholder: "Select a property type",
+  units: "Total number of aircond units",
+  unitsPlaceholder: "Select a range",
+  service: "Preferred service",
+  servicePlaceholder: "Select a service",
+  acType: "Aircond type",
+  acTypePlaceholder: "Select the unit type",
+  hp: "Horsepower (if known)",
+  hpPlaceholder: "e.g. mostly 1.0 and 1.5 HP",
+  date: "Preferred service date",
+  dateHint: "Leave blank if you are still deciding",
+  frequency: "One-time or recurring",
+  frequencyOne: "One-time service",
+  frequencyRecurring: "Recurring maintenance",
+  details: "Additional project details",
+  detailsPlaceholder:
+    "How many floors or blocks, lift access, working hours allowed, any units already known to be faulty",
+  consent: "I agree to be contacted about this enquiry and have read the privacy notice.",
+  submit: "Request my bulk quotation",
+  submitting: "Sending…",
+  successTitle: "Request received",
+  successBody:
+    "Your bulk quotation request is with our team. We reply during working hours (Mon–Sat 9am–7pm) with the next questions and a written quotation.",
+  successAgain: "Submit another request",
+  whatsappFallback: "Continue on WhatsApp",
+  errorBody: "Something went wrong. Please try again, or WhatsApp us directly.",
+  privacy: "Your details are used only to prepare this quotation and are never sold or shared.",
+  optional: "optional",
+  propertyTypes: {
+    condominium: "Condominium / apartment",
+    residential: "Residential building",
+    office: "Office",
+    commercial: "Commercial building",
+    retail: "Retail shop",
+    restaurant: "Restaurant",
+    hotel: "Hotel",
+    factory: "Factory / warehouse",
+    school: "School / institution",
+    other: "Other",
+  },
+  serviceTypes: {
+    normal: "Normal servicing",
+    chemical: "Chemical wash",
+    both: "Both services",
+    advice: "Need professional recommendation",
+  },
+  acTypes: {
+    wall: "Wall-mounted",
+    cassette: "Ceiling cassette",
+    floor: "Floor standing",
+    mixed: "Mixed types",
+    unsure: "Not sure",
+  },
+  unitBands: {
+    "20-49": "20–49 units",
+    "50-99": "50–99 units",
+    "100-199": "100–199 units",
+    "200-499": "200–499 units",
+    "500+": "500+ units",
+  },
+};
+
+const msForm: BulkFormCopy = {
+  name: "Nama penuh",
+  namePlaceholder: "cth. Ahmad Faiz",
+  company: "Syarikat atau organisasi",
+  companyPlaceholder: "cth. Sri Damai Management Sdn Bhd",
+  phone: "Nombor untuk dihubungi",
+  phonePlaceholder: "cth. 012-345 6789",
+  whatsapp: "Nombor WhatsApp",
+  whatsappPlaceholder: "Jika berbeza daripada di atas",
+  email: "Alamat e-mel",
+  emailPlaceholder: "anda@syarikat.com",
+  location: "Lokasi projek",
+  locationPlaceholder: "Nama bangunan, kawasan dan poskod",
+  propertyType: "Jenis hartanah",
+  propertyTypePlaceholder: "Pilih jenis hartanah",
+  units: "Jumlah unit aircond",
+  unitsPlaceholder: "Pilih julat",
+  service: "Perkhidmatan pilihan",
+  servicePlaceholder: "Pilih perkhidmatan",
+  acType: "Jenis aircond",
+  acTypePlaceholder: "Pilih jenis unit",
+  hp: "Kuasa kuda (jika diketahui)",
+  hpPlaceholder: "cth. kebanyakannya 1.0 dan 1.5 HP",
+  date: "Tarikh servis pilihan",
+  dateHint: "Biarkan kosong jika belum pasti",
+  frequency: "Sekali atau berulang",
+  frequencyOne: "Servis sekali",
+  frequencyRecurring: "Penyelenggaraan berulang",
+  details: "Butiran tambahan projek",
+  detailsPlaceholder:
+    "Berapa tingkat atau blok, akses lif, waktu kerja yang dibenarkan, unit yang sudah diketahui rosak",
+  consent: "Saya bersetuju untuk dihubungi berkenaan pertanyaan ini dan telah membaca notis privasi.",
+  submit: "Minta sebut harga pukal saya",
+  submitting: "Menghantar…",
+  successTitle: "Permintaan diterima",
+  successBody:
+    "Permintaan sebut harga pukal anda sudah sampai kepada pasukan kami. Kami membalas pada waktu bekerja (Isnin–Sabtu 9 pagi–7 malam) dengan soalan seterusnya dan sebut harga bertulis.",
+  successAgain: "Hantar permintaan lain",
+  whatsappFallback: "Teruskan di WhatsApp",
+  errorBody: "Ada masalah. Sila cuba lagi, atau WhatsApp kami terus.",
+  privacy: "Maklumat anda digunakan hanya untuk menyediakan sebut harga ini dan tidak pernah dijual atau dikongsi.",
+  optional: "pilihan",
+  propertyTypes: {
+    condominium: "Kondominium / apartmen",
+    residential: "Bangunan kediaman",
+    office: "Pejabat",
+    commercial: "Bangunan komersial",
+    retail: "Kedai runcit",
+    restaurant: "Restoran",
+    hotel: "Hotel",
+    factory: "Kilang / gudang",
+    school: "Sekolah / institusi",
+    other: "Lain-lain",
+  },
+  serviceTypes: {
+    normal: "Servis biasa",
+    chemical: "Cuci kimia",
+    both: "Kedua-dua perkhidmatan",
+    advice: "Perlukan cadangan profesional",
+  },
+  acTypes: {
+    wall: "Dinding",
+    cassette: "Cassette siling",
+    floor: "Berdiri lantai",
+    mixed: "Jenis bercampur",
+    unsure: "Tidak pasti",
+  },
+  unitBands: {
+    "20-49": "20–49 unit",
+    "50-99": "50–99 unit",
+    "100-199": "100–199 unit",
+    "200-499": "200–499 unit",
+    "500+": "500+ unit",
+  },
+};
+
+const zhForm: BulkFormCopy = {
+  name: "姓名",
+  namePlaceholder: "例如 陈先生",
+  company: "公司／机构",
+  companyPlaceholder: "例如 Sri Damai Management Sdn Bhd",
+  phone: "联络电话",
+  phonePlaceholder: "例如 012-345 6789",
+  whatsapp: "WhatsApp 号码",
+  whatsappPlaceholder: "若与上方不同",
+  email: "电子邮件",
+  emailPlaceholder: "you@company.com",
+  location: "项目地点",
+  locationPlaceholder: "大楼名称、地区与邮区",
+  propertyType: "物业类型",
+  propertyTypePlaceholder: "选择物业类型",
+  units: "空调总台数",
+  unitsPlaceholder: "选择区间",
+  service: "需要的服务",
+  servicePlaceholder: "选择服务",
+  acType: "空调机型",
+  acTypePlaceholder: "选择机型",
+  hp: "匹数（如知道）",
+  hpPlaceholder: "例如 多为 1.0 与 1.5 匹",
+  date: "希望的施工日期",
+  dateHint: "还没决定可留空",
+  frequency: "一次性或定期",
+  frequencyOne: "一次性服务",
+  frequencyRecurring: "定期维护",
+  details: "项目补充说明",
+  detailsPlaceholder: "几层或几栋、电梯进出、允许的作业时间、已知故障的机器",
+  consent: "我同意就本次询问与我联络，并已阅读隐私声明。",
+  submit: "索取批量报价",
+  submitting: "提交中…",
+  successTitle: "已收到",
+  successBody:
+    "您的批量报价请求已交给我们的团队。我们会在工作时间（周一至周六 上午9点–晚上7点）回复，附上需要进一步确认的问题与书面报价。",
+  successAgain: "再提交一次",
+  whatsappFallback: "在 WhatsApp 继续",
+  errorBody: "出了点问题。请再试一次，或直接用 WhatsApp 联络我们。",
+  privacy: "您的资料只用于准备这份报价，绝不出售或外传。",
+  optional: "选填",
+  propertyTypes: {
+    condominium: "公寓／共管公寓",
+    residential: "住宅楼",
+    office: "办公室",
+    commercial: "商业大楼",
+    retail: "零售店铺",
+    restaurant: "餐厅",
+    hotel: "酒店",
+    factory: "工厂／仓库",
+    school: "学校／机构",
+    other: "其他",
+  },
+  serviceTypes: {
+    normal: "常规保养",
+    chemical: "化学清洗",
+    both: "两项都要",
+    advice: "需要专业建议",
+  },
+  acTypes: {
+    wall: "壁挂式",
+    cassette: "天花嵌入式",
+    floor: "座地式",
+    mixed: "混合机型",
+    unsure: "不确定",
+  },
+  unitBands: {
+    "20-49": "20–49 台",
+    "50-99": "50–99 台",
+    "100-199": "100–199 台",
+    "200-499": "200–499 台",
+    "500+": "500 台以上",
+  },
+};
+
+export const bulkFormCopy: Record<Locale, BulkFormCopy> = { en: enForm, ms: msForm, zh: zhForm };

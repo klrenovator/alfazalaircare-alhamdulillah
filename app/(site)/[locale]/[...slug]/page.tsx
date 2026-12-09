@@ -7,6 +7,7 @@ import { BlogPostPage } from "@/components/pages/blog-post";
 import { ContactPage } from "@/components/pages/contact-page";
 import { FaqPage } from "@/components/pages/faq-page";
 import { LegalPage } from "@/components/pages/legal-page";
+import { BulkServicingPage } from "@/components/pages/bulk-servicing-page";
 import { PricingPage } from "@/components/pages/pricing-page";
 import { ProblemDetailPage } from "@/components/pages/problem-detail";
 import { ProblemsIndexPage } from "@/components/pages/problems-index";
@@ -49,6 +50,7 @@ type PageKind =
   | { kind: "contact" }
   | { kind: "faq" }
   | { kind: "pricing" }
+  | { kind: "bulk" }
   | { kind: "services" }
   | { kind: "service"; route: RouteKey }
   | { kind: "problems" }
@@ -80,6 +82,8 @@ function resolve(locale: Locale, slug: string[]): PageKind | null {
         return { kind: "faq" };
       case "pricing":
         return { kind: "pricing" };
+      case "bulkServicing":
+        return { kind: "bulk" };
       case "services":
         return { kind: "services" };
       case "problems":
@@ -265,6 +269,26 @@ const staticMeta: Record<
         title: "空调服务价目表 — 吉隆坡与雪兰莪",
         description:
           "保养、化学清洗、化学大修、安装与充填冷媒的起价，以及所有会改变最终金额的条件：机型、脏污程度、进出难度、管长、零件与地区。",
+      },
+    },
+  },
+  bulk: {
+    key: "bulkServicing",
+    copy: {
+      en: {
+        title: "Bulk Aircond Servicing, 20+ Units — KL & Selangor",
+        description:
+          "Bulk air-cond servicing for 20 units and above in KL and Selangor. Published 20–49 and 50–99 unit rates, written quotations from 100 units, phased scheduling.",
+      },
+      ms: {
+        title: "Servis Aircond Pukal 20+ Unit — KL & Selangor",
+        description:
+          "Servis aircond pukal untuk 20 unit ke atas di KL dan Selangor. Kadar 20–49 dan 50–99 unit diterbitkan, sebut harga bertulis dari 100 unit, jadual berperingkat.",
+      },
+      zh: {
+        title: "批量空调保养 20 台以上 — 吉隆坡与雪兰莪",
+        description:
+          "吉隆坡与雪兰莪 20 台以上批量空调保养。公布 20–49 与 50–99 台单价，100 台起书面报价，可分楼栋或分段施工。",
       },
     },
   },
@@ -561,6 +585,8 @@ export default async function InnerPage({
       return <FaqPage locale={locale} />;
     case "pricing":
       return <PricingPage locale={locale} />;
+    case "bulk":
+      return <BulkServicingPage locale={locale} />;
     case "services":
       return <ServicesIndexPage locale={locale} />;
     case "service": {

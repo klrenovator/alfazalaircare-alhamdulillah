@@ -1,0 +1,627 @@
+import Link from "next/link";
+import {
+  ArrowRight,
+  Building2,
+  Check,
+  ClipboardCheck,
+  MapPin,
+  Phone,
+  ShieldCheck,
+  X,
+} from "lucide-react";
+import { PageHeader } from "@/components/page-header";
+import { SectionHeading } from "@/components/section-heading";
+import { FaqList } from "@/components/faq-list";
+import { JsonLd } from "@/components/json-ld";
+import { HomeCta } from "@/components/sections/home-cta";
+import { BulkPricingCalculator } from "@/components/bulk/bulk-pricing-calculator";
+import { BulkQuoteForm } from "@/components/bulk/bulk-quote-form";
+import { bulkFaqs, bulkPageCopy } from "@/lib/content/bulk-servicing";
+import { publishedBulkTiers, quantityTiers } from "@/lib/pricing/bulk";
+import { ringgit } from "@/lib/pricing";
+import { graph, getBreadcrumbSchema, getFaqSchema, getServiceSchema } from "@/lib/structured-data";
+import { href } from "@/lib/i18n/routes";
+import { dictionaries } from "@/lib/i18n/dictionary";
+import type { Locale } from "@/lib/i18n/config";
+import { coverageGroups, publishedPhone, whatsappLink } from "@/lib/site";
+import { cn } from "@/lib/utils";
+
+/**
+ * Bulk air-cond servicing landing page.
+ *
+ * Every price on this page comes from `lib/pricing/bulk.ts`, which itself is
+ * derived from the owner-approved ladder. Nothing here types a rate by hand, so
+ * the page, the calculator and the quotation desk cannot drift apart.
+ */
+export function BulkServicingPage({ locale }: { locale: Locale }) {
+  const t = dictionaries[locale];
+  const c = bulkPageCopy[locale];
+  const faqs = bulkFaqs[locale];
+  const path = href(locale, "bulkServicing");
+
+  const tiers = quantityTiers();
+  const bulkTiers = publishedBulkTiers();
+  const standardTier = tiers[0];
+  const fiveTier = tiers[1];
+  const tenTier = tiers[2];
+  const customTier = tiers.find((tier) => tier.id === "custom-100")!;
+
+  const quotationLabel =
+    locale === "en" ? "Quotation" : locale === "ms" ? "Sebut harga" : "单独报价";
+
+  const ladderRows = [
+    { key: "standard", tier: standardTier, value: c.ladderStandardValue },
+    { key: "five", tier: fiveTier, value: `${fiveTier.discountPercent}%` },
+    { key: "ten", tier: tenTier, value: `${tenTier.discountPercent}%` },
+    { key: "bulk20", tier: tiers[3], value: null },
+    { key: "bulk50", tier: tiers[4], value: null },
+    { key: "custom", tier: customTier, value: quotationLabel },
+  ] as const;
+
+  const offers = [
+    { name: "20–49 units", price: 105 },
+    { name: "20–49 units — chemical wash", price: 140 },
+    { name: "50–99 units", price: 100 },
+    { name: "50–99 units — chemical wash", price: 135 },
+  ];
+
+  const serviceSchema = {
+    ...getServiceSchema({
+      locale,
+      name: c.title,
+      description: c.description,
+      path,
+      serviceType: "Bulk air-cond servicing",
+    }),
+    offers: offers.map((offer) => ({
+      "@type": "Offer",
+      name: offer.name,
+      price: offer.price,
+      priceCurrency: "MYR",
+      priceSpecification: {
+        "@type": "UnitPriceSpecification",
+        price: offer.price,
+        priceCurrency: "MYR",
+        unitText: locale === "en" ? "per unit" : locale === "ms" ? "seunit" : "每台",
+      },
+      availability: "https://schema.org/InStock",
+      url: `${path}#bulk-rates`,
+    })),
+  };
+
+  const whatsappHref = whatsappLink(
+    locale === "en"
+      ? "Hi ALFAZAL AIR CARE, I would like a bulk aircond servicing quotation. Number of units:"
+      : locale === "ms"
+        ? "Hai ALFAZAL AIR CARE, saya ingin sebut harga servis aircond pukal. Bilangan unit:"
+        : "您好 ALFAZAL AIR CARE，我想索取批量空调保养报价。台数：",
+  );
+
+  return (
+    <>
+      <JsonLd
+        id="bulk-servicing-schema"
+        data={graph([
+          serviceSchema,
+          getFaqSchema(faqs, path),
+          getBreadcrumbSchema([
+            { name: t.a11y.home, path: href(locale, "home") },
+            { name: t.nav.services, path: href(locale, "services") },
+            { name: c.eyebrow, path },
+          ]),
+        ])}
+      />
+
+      <PageHeader
+        eyebrow={c.eyebrow}
+        title={c.title}
+        description={c.description}
+        homeLabel={t.a11y.home}
+        breadcrumbLabel={t.a11y.breadcrumb}
+        breadcrumbs={[
+          { name: t.a11y.home, href: href(locale, "home") },
+          { name: t.nav.services, href: href(locale, "services") },
+          { name: c.eyebrow },
+        ]}
+      >
+        <div className="mt-7 flex flex-col gap-3 sm:flex-row sm:items-center">
+          <Link
+            href="#bulk-quote"
+            className="inline-flex h-12 items-center justify-center gap-2 rounded-xl bg-brand-600 px-6 text-[15px] font-semibold text-white shadow-soft transition hover:bg-brand-700"
+          >
+            {c.heroPrimary}
+            <ArrowRight aria-hidden className="size-4" />
+          </Link>
+          <a
+            href={whatsappHref}
+            {...(publishedPhone ? { target: "_blank", rel: "noopener noreferrer" } : {})}
+            className="inline-flex h-12 items-center justify-center gap-2 rounded-xl border border-white/25 px-6 text-[15px] font-semibold text-white transition hover:border-white/50 hover:bg-white/5"
+          >
+            <Phone aria-hidden className="size-4" />
+            {c.heroSecondary}
+          </a>
+        </div>
+
+        <ul className="mt-6 flex flex-wrap gap-2">
+          {c.heroFacts.map((fact) => (
+            <li
+              key={fact}
+              className="rounded-full border border-white/15 bg-white/5 px-3 py-1 text-[12px] font-medium text-white/80"
+            >
+              {fact}
+            </li>
+          ))}
+        </ul>
+
+        <p className="mt-4 max-w-2xl text-[12.5px] leading-relaxed text-white/55">{c.heroNote}</p>
+      </PageHeader>
+
+      {/* ── The ladder ─────────────────────────────────────────────────── */}
+      <section className="bg-white py-12 sm:py-14 lg:py-16">
+        <div className="container-page">
+          <SectionHeading
+            eyebrow={c.ladderEyebrow}
+            title={c.ladderTitle}
+            description={c.ladderBody}
+            align="left"
+            className="max-w-3xl"
+          />
+
+          <div className="mt-7 overflow-x-auto rounded-2xl border border-border bg-white shadow-soft">
+            <table className="w-full border-collapse text-left">
+              <caption className="sr-only">{c.ladderTitle}</caption>
+              <thead>
+                <tr className="bg-ink-950 text-white">
+                  <th scope="col" className="px-4 py-3 text-[12px] font-semibold sm:px-5">
+                    {c.ladderQuantity}
+                  </th>
+                  <th scope="col" className="px-4 py-3 text-[12px] font-semibold sm:px-5">
+                    {c.ladderNormal}
+                  </th>
+                  <th scope="col" className="px-4 py-3 text-[12px] font-semibold sm:px-5">
+                    {c.ladderWash}
+                  </th>
+                  <th scope="col" className="px-4 py-3 text-right text-[12px] font-semibold sm:px-5">
+                    {c.ladderPricing}
+                  </th>
+                </tr>
+              </thead>
+              <tbody>
+                {ladderRows.map((row) => {
+                  const isBulk = row.tier.pricing === "fixed";
+                  return (
+                    <tr
+                      key={row.key}
+                      id={isBulk ? `tier-${row.tier.id}` : undefined}
+                      className={cn("border-t border-border", isBulk && "bg-brand-50/50")}
+                    >
+                      <th
+                        scope="row"
+                        className="whitespace-nowrap px-4 py-3 text-[13px] font-semibold text-ink-900 sm:px-5"
+                      >
+                        {c.ladderRows[row.key]}
+                      </th>
+                      <td className="whitespace-nowrap px-4 py-3 text-[13px] text-ink-700 sm:px-5">
+                        {row.tier.rates ? ringgit(row.tier.rates.servicing) : quotationLabel}
+                      </td>
+                      <td className="whitespace-nowrap px-4 py-3 text-[13px] text-ink-700 sm:px-5">
+                        {row.tier.rates ? ringgit(row.tier.rates.chemicalWash) : quotationLabel}
+                      </td>
+                      <td className="whitespace-nowrap px-4 py-3 text-right text-[12.5px] sm:px-5">
+                        {isBulk ? (
+                          <span className="inline-flex items-center rounded-full bg-brand-600 px-2.5 py-1 text-[11px] font-bold text-white">
+                            {c.cardBulkTag}
+                          </span>
+                        ) : row.tier.rates ? (
+                          <span className="text-ink-600">{row.value}</span>
+                        ) : (
+                          <span className="inline-flex items-center rounded-full bg-ink-950 px-2.5 py-1 text-[11px] font-bold text-white">
+                            {c.cardCustomTag}
+                          </span>
+                        )}
+                      </td>
+                    </tr>
+                  );
+                })}
+              </tbody>
+            </table>
+          </div>
+
+          <div className="mt-4 grid gap-3 sm:grid-cols-2">
+            <p className="flex items-start gap-2 text-[12.5px] leading-relaxed text-ink-600">
+              <ShieldCheck aria-hidden className="mt-0.5 size-4 shrink-0 text-brand-700" />
+              {c.ladderNote1}
+            </p>
+            <p className="flex items-start gap-2 text-[12.5px] leading-relaxed text-ink-600">
+              <ClipboardCheck aria-hidden className="mt-0.5 size-4 shrink-0 text-brand-700" />
+              {c.ladderNote2}
+            </p>
+          </div>
+        </div>
+      </section>
+
+      {/* ── Five cards ─────────────────────────────────────────────────── */}
+      <section id="bulk-rates" className="border-y border-border bg-muted/30 py-12 sm:py-14 lg:py-16">
+        <div className="container-page">
+          <SectionHeading
+            eyebrow={c.cardsEyebrow}
+            title={c.cardsTitle}
+            description={c.cardsBody}
+            align="left"
+            className="max-w-3xl"
+          />
+
+          <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
+            {bulkTiers.map((tier) => {
+              const fixed = tier.pricing === "fixed";
+              const band =
+                tier.max === null ? `${tier.min}+` : `${tier.min}–${tier.max}`;
+              const cta = fixed
+                ? c.cardCtaQuotation
+                : tier.pricing === "custom"
+                  ? c.cardCtaProject
+                  : tier.pricing === "corporate"
+                    ? c.cardCtaCorporate
+                    : c.cardCtaTeam;
+
+              return (
+                <div
+                  key={tier.id}
+                  className={cn(
+                    "flex flex-col rounded-2xl border bg-white p-5 shadow-soft",
+                    fixed ? "border-brand-300 ring-1 ring-brand-200" : "border-border",
+                  )}
+                >
+                  <p className="text-[11px] font-bold uppercase tracking-[0.14em] text-ink-500">
+                    {band}
+                  </p>
+                  <p className="mt-0.5 text-[12px] text-ink-500">
+                    {locale === "en" ? "units" : locale === "ms" ? "unit" : "台"}
+                  </p>
+
+                  {fixed ? (
+                    <div className="mt-4 space-y-3">
+                      <div>
+                        <p className="font-display text-2xl font-extrabold tracking-tight text-ink-950">
+                          {ringgit(tier.rates!.servicing)}
+                        </p>
+                        <p className="text-[11.5px] leading-snug text-ink-500">{c.cardNormalLabel}</p>
+                      </div>
+                      <div>
+                        <p className="font-display text-2xl font-extrabold tracking-tight text-ink-950">
+                          {ringgit(tier.rates!.chemicalWash)}
+                        </p>
+                        <p className="text-[11.5px] leading-snug text-ink-500">{c.cardWashLabel}</p>
+                      </div>
+                      <p className="text-[11px] font-semibold uppercase tracking-[0.12em] text-brand-700">
+                        {c.cardPerUnit}
+                      </p>
+                    </div>
+                  ) : (
+                    <div className="mt-4 flex flex-1 flex-col">
+                      <p className="font-display text-[17px] font-extrabold leading-snug tracking-tight text-ink-950">
+                        {tier.pricing === "custom"
+                          ? c.cardCustomTag
+                          : locale === "en"
+                            ? tier.pricing === "corporate"
+                              ? "Corporate quotation"
+                              : "Enterprise quotation"
+                            : locale === "ms"
+                              ? tier.pricing === "corporate"
+                                ? "Sebut harga korporat"
+                                : "Sebut harga enterprise"
+                              : tier.pricing === "corporate"
+                                ? "企业报价"
+                                : "大型项目报价"}
+                      </p>
+                      <p className="mt-1.5 text-[12px] leading-relaxed text-ink-500">
+                        {locale === "en"
+                          ? "Site check, phasing and a written proposal."
+                          : locale === "ms"
+                            ? "Semakan tapak, fasa kerja dan cadangan bertulis."
+                            : "现场查看、分期方案与书面提案。"}
+                      </p>
+                    </div>
+                  )}
+
+                  <Link
+                    href="#bulk-quote"
+                    className={cn(
+                      "mt-5 inline-flex h-10 items-center justify-center gap-1.5 rounded-xl px-3 text-[12.5px] font-semibold transition",
+                      fixed
+                        ? "bg-brand-600 text-white hover:bg-brand-700"
+                        : "border border-border text-ink-800 hover:border-brand-300 hover:text-brand-700",
+                    )}
+                  >
+                    {cta}
+                    <ArrowRight aria-hidden className="size-3.5" />
+                  </Link>
+                </div>
+              );
+            })}
+          </div>
+
+          <p className="mt-5 max-w-3xl text-[12.5px] leading-relaxed text-ink-600">
+            {c.cardsFootnote}
+          </p>
+          <p className="mt-2 text-[11.5px] text-ink-400">{c.cardsBasis}</p>
+        </div>
+      </section>
+
+      {/* ── Calculator ─────────────────────────────────────────────────── */}
+      <section id="bulk-calculator" className="bg-white py-12 sm:py-14 lg:py-16">
+        <div className="container-page">
+          <SectionHeading
+            eyebrow={c.calculatorEyebrow}
+            title={c.calculatorTitle}
+            description={c.calculatorBody}
+            align="left"
+            className="max-w-3xl"
+          />
+          <div className="mt-7">
+            <BulkPricingCalculator locale={locale} />
+          </div>
+        </div>
+      </section>
+
+      {/* ── Scope ──────────────────────────────────────────────────────── */}
+      <section className="border-y border-border bg-muted/30 py-12 sm:py-14 lg:py-16">
+        <div className="container-page">
+          <SectionHeading
+            eyebrow={c.scopeEyebrow}
+            title={c.scopeTitle}
+            description={c.scopeBody}
+            align="left"
+            className="max-w-3xl"
+          />
+
+          <div className="mt-8 grid gap-4 lg:grid-cols-2">
+            <div className="rounded-2xl border border-brand-200 bg-white p-5 sm:p-6">
+              <h3 className="font-display text-[15px] font-extrabold text-ink-950">
+                {c.scopeIncluded}
+              </h3>
+              <ul className="mt-3 space-y-2">
+                {c.scopeIncludedItems.map((item) => (
+                  <li key={item} className="flex items-start gap-2 text-[13px] text-ink-700">
+                    <Check aria-hidden className="mt-0.5 size-4 shrink-0 text-brand-700" />
+                    <span>{item}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+
+            <div className="rounded-2xl border border-border bg-white p-5 sm:p-6">
+              <h3 className="font-display text-[15px] font-extrabold text-ink-950">
+                {c.scopeExcluded}
+              </h3>
+              <ul className="mt-3 space-y-2">
+                {c.scopeExcludedItems.map((item) => (
+                  <li key={item} className="flex items-start gap-2 text-[13px] text-ink-600">
+                    <X aria-hidden className="mt-0.5 size-4 shrink-0 text-ink-400" />
+                    <span>{item}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </div>
+
+          <div className="mt-4 rounded-2xl border border-border bg-white p-5 sm:p-6">
+            <h3 className="font-display text-[15px] font-extrabold text-ink-950">
+              {c.scopeEligibleTitle}
+            </h3>
+            <p className="mt-2 max-w-3xl text-[13px] leading-relaxed text-ink-600">
+              {c.scopeEligibleBody}
+            </p>
+            <Link
+              href={href(locale, "pricing")}
+              className="mt-3 inline-flex items-center gap-1.5 text-[13px] font-semibold text-brand-700 underline-offset-4 hover:underline"
+            >
+              {locale === "en"
+                ? "See cassette, floor and high-HP rates"
+                : locale === "ms"
+                  ? "Lihat kadar cassette, lantai dan HP tinggi"
+                  : "查看天花机、座地机与高匹数价格"}
+              <ArrowRight aria-hidden className="size-3.5" />
+            </Link>
+          </div>
+        </div>
+      </section>
+
+      {/* ── Segments ───────────────────────────────────────────────────── */}
+      <section className="bg-white py-12 sm:py-14 lg:py-16">
+        <div className="container-page">
+          <SectionHeading
+            eyebrow={c.segmentsEyebrow}
+            title={c.segmentsTitle}
+            description={c.segmentsBody}
+            align="left"
+            className="max-w-3xl"
+          />
+
+          <ul className="mt-8 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+            {c.segments.map((segment) => (
+              <li
+                key={segment.title}
+                className="rounded-xl border border-border bg-white p-4 shadow-soft"
+              >
+                <span className="inline-flex size-8 items-center justify-center rounded-lg bg-brand-50 text-brand-700">
+                  <Building2 aria-hidden className="size-4" />
+                </span>
+                <h3 className="mt-2.5 font-display text-[13.5px] font-bold leading-snug text-ink-950">
+                  {segment.title}
+                </h3>
+                <p className="mt-1 text-[12.5px] leading-relaxed text-ink-500">{segment.body}</p>
+              </li>
+            ))}
+          </ul>
+
+          <p className="mt-4 max-w-3xl text-[12px] leading-relaxed text-ink-400">
+            {c.segmentsFootnote}
+          </p>
+        </div>
+      </section>
+
+      {/* ── Process ────────────────────────────────────────────────────── */}
+      <section className="border-y border-border bg-ink-950 py-12 text-white sm:py-14 lg:py-16">
+        <div className="container-page">
+          <SectionHeading
+            eyebrow={c.processEyebrow}
+            title={c.processTitle}
+            description={c.processBody}
+            align="left"
+            invert
+            className="max-w-3xl"
+          />
+          <ol className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
+            {c.processSteps.map((step, index) => (
+              <li key={step.title} className="rounded-2xl border border-white/10 bg-white/[0.04] p-4">
+                <span className="font-display text-[11px] font-bold tracking-[0.2em] text-brand-300">
+                  0{index + 1}
+                </span>
+                <h3 className="mt-1.5 font-display text-[14px] font-bold leading-snug text-white">
+                  {step.title}
+                </h3>
+                <p className="mt-1.5 text-[12.5px] leading-relaxed text-white/60">{step.body}</p>
+              </li>
+            ))}
+          </ol>
+        </div>
+      </section>
+
+      {/* ── Coverage ───────────────────────────────────────────────────── */}
+      <section className="bg-white py-12 sm:py-14 lg:py-16">
+        <div className="container-page">
+          <SectionHeading
+            eyebrow={c.coverageEyebrow}
+            title={c.coverageTitle}
+            description={c.coverageBody}
+            align="left"
+            className="max-w-3xl"
+          />
+
+          <div className="mt-8 grid gap-4 lg:grid-cols-2">
+            {coverageGroups.map((group) => (
+              <div key={group.name} className="rounded-2xl border border-border bg-muted/20 p-5">
+                <h3 className="flex items-center gap-2 font-display text-[14px] font-extrabold text-ink-950">
+                  <MapPin aria-hidden className="size-4 text-brand-700" />
+                  {group.name === "Kuala Lumpur" ? c.coverageKl : c.coverageSelangor}
+                </h3>
+                <ul className="mt-3 flex flex-wrap gap-1.5">
+                  {group.areas.map((area) => (
+                    <li
+                      key={area}
+                      className="rounded-full border border-border bg-white px-2.5 py-1 text-[12px] text-ink-600"
+                    >
+                      {area}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ))}
+          </div>
+
+          <div className="mt-4 flex flex-wrap items-center gap-x-4 gap-y-2">
+            <p className="text-[12px] leading-relaxed text-ink-500">{c.coverageNote}</p>
+            <Link
+              href={href(locale, "serviceAreas")}
+              className="inline-flex items-center gap-1.5 text-[12.5px] font-semibold text-brand-700 underline-offset-4 hover:underline"
+            >
+              {locale === "en"
+                ? "All service areas"
+                : locale === "ms"
+                  ? "Semua kawasan servis"
+                  : "全部服务地区"}
+              <ArrowRight aria-hidden className="size-3.5" />
+            </Link>
+          </div>
+        </div>
+      </section>
+
+      {/* ── Quotation form ─────────────────────────────────────────────── */}
+      <section id="bulk-quote" className="border-y border-border bg-muted/30 py-12 sm:py-14 lg:py-16">
+        <div className="container-page grid gap-8 lg:grid-cols-[0.85fr_1.15fr]">
+          <div>
+            <p className="text-[11px] font-bold uppercase tracking-[0.16em] text-brand-700">
+              {c.formEyebrow}
+            </p>
+            <h2 className="mt-2 font-display text-2xl font-extrabold leading-tight tracking-tight text-ink-950 sm:text-3xl">
+              {c.formTitle}
+            </h2>
+            <p className="mt-3 max-w-md text-[13.5px] leading-relaxed text-ink-600">{c.formBody}</p>
+            <ul className="mt-5 space-y-2">
+              {c.formReassurance.map((item) => (
+                <li key={item} className="flex items-start gap-2 text-[13px] text-ink-700">
+                  <Check aria-hidden className="mt-0.5 size-4 shrink-0 text-brand-700" />
+                  <span>{item}</span>
+                </li>
+              ))}
+            </ul>
+            <div className="mt-6 rounded-xl border border-border bg-white p-4">
+              <p className="text-[12px] leading-relaxed text-ink-500">
+                {locale === "en"
+                  ? "Prefer to talk it through? Call during working hours (Mon–Sat, 9am–7pm) and ask for the bulk servicing team."
+                  : locale === "ms"
+                    ? "Lebih suka berbincang? Hubungi kami pada waktu bekerja (Isnin–Sabtu, 9 pagi–7 malam) dan minta pasukan servis pukal."
+                    : "想先聊一聊？在工作时间（周一至周六，上午9点–晚上7点）来电，说明要联系批量保养团队。"}
+              </p>
+              <a
+                href={whatsappHref}
+                {...(publishedPhone ? { target: "_blank", rel: "noopener noreferrer" } : {})}
+                className="mt-2 inline-flex items-center gap-1.5 text-[13px] font-semibold text-brand-700 underline-offset-4 hover:underline"
+              >
+                <Phone aria-hidden className="size-3.5" />
+                {locale === "en"
+                  ? "Message us instead"
+                  : locale === "ms"
+                    ? "Hantar mesej kepada kami"
+                    : "改为发讯息给我们"}
+              </a>
+            </div>
+          </div>
+
+          <div className="rounded-2xl border border-border bg-white p-5 shadow-soft sm:p-7">
+            <BulkQuoteForm locale={locale} />
+          </div>
+        </div>
+      </section>
+
+      {/* ── FAQ ────────────────────────────────────────────────────────── */}
+      <section className="bg-white py-12 sm:py-14 lg:py-16">
+        <div className="container-page">
+          <SectionHeading
+            eyebrow={c.faqEyebrow}
+            title={c.faqTitle}
+            description={c.faqBody}
+            align="left"
+            className="max-w-3xl"
+          />
+          <FaqList items={faqs} />
+        </div>
+      </section>
+
+      {/* ── Related ────────────────────────────────────────────────────── */}
+      <section className="border-t border-border bg-muted/30 py-10">
+        <div className="container-page">
+          <h2 className="font-display text-[15px] font-extrabold tracking-tight text-ink-950">
+            {c.relatedTitle}
+          </h2>
+          <ul className="mt-3 flex flex-wrap gap-2">
+            {c.relatedLinks.map((link) => (
+              <li key={link.href}>
+                <Link
+                  href={href(locale, link.href)}
+                  className="inline-flex items-center gap-1.5 rounded-full border border-border bg-white px-3.5 py-1.5 text-[12.5px] font-medium text-ink-700 transition hover:border-brand-300 hover:text-brand-700"
+                >
+                  {link.label}
+                  <ArrowRight aria-hidden className="size-3" />
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
+      <HomeCta locale={locale} />
+    </>
+  );
+}

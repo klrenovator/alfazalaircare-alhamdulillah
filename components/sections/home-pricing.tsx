@@ -15,6 +15,7 @@ const heading = {
     cta: "See the full price list",
     note: "Every figure is per unit, in Ringgit Malaysia, and confirmed in writing before work starts. Conditions that change the price are listed on the price page.",
     warranty: "Written workmanship warranty on every job",
+    bulk: "Servicing 20 units or more? See bulk servicing rates",
   },
   ms: {
     eyebrow: "Harga jelas",
@@ -24,6 +25,7 @@ const heading = {
     cta: "Lihat senarai harga penuh",
     note: "Setiap angka adalah seunit, dalam Ringgit Malaysia, dan disahkan secara bertulis sebelum kerja bermula. Syarat yang mengubah harga disenaraikan di halaman harga.",
     warranty: "Waranti kerja bertulis pada setiap kerja",
+    bulk: "Servis 20 unit atau lebih? Lihat kadar servis pukal",
   },
   zh: {
     eyebrow: "价格透明",
@@ -33,6 +35,7 @@ const heading = {
     cta: "查看完整价目表",
     note: "所有价格以马币按台计算，动工前以书面确认。影响价格的条件列在价格页。",
     warranty: "每项工程均附书面施工保修",
+    bulk: "20 台以上？查看批量保养价格",
   },
 };
 
@@ -110,6 +113,15 @@ export function HomePricing({ locale }: { locale: Locale }) {
             </Link>
           </Button>
         </div>
+
+        <p className="mt-4 text-center text-[12.5px] text-ink-500">
+          <Link
+            href={href(locale, "bulkServicing")}
+            className="font-semibold text-brand-700 underline-offset-4 hover:underline"
+          >
+            {h.bulk}
+          </Link>
+        </p>
       </div>
     </section>
   );
