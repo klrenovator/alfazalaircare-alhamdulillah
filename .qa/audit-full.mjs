@@ -61,6 +61,8 @@ const FAMILY_OF_KEY = {
   maintenance: "service",
   residential: "service",
   commercial: "service",
+  wallMountServicing: "service",
+  cassetteServicing: "service",
   notCooling: "problem",
   waterLeaking: "problem",
   notTurningOn: "problem",

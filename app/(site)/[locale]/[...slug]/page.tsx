@@ -15,6 +15,7 @@ import { ServiceAreasPage } from "@/components/pages/service-areas-page";
 import { BrandsIndexPage } from "@/components/pages/brands-index";
 import { BrandDetailPage } from "@/components/pages/brand-detail";
 import { ServiceDetailPage } from "@/components/pages/service-detail";
+import { UnitSystemPage } from "@/components/pages/unit-system-page";
 import { ServicesIndexPage } from "@/components/pages/services-index";
 import { categories, getCategory, postBySlug, posts } from "@/lib/content/blog";
 import { getArea, publishedAreas, problemByRoute, services, serviceByRoute } from "@/lib/content";
@@ -30,6 +31,7 @@ import {
   serviceDescriptionFallback,
 } from "@/lib/i18n/description";
 import { routes, type RouteKey } from "@/lib/i18n/routes";
+import { unitSystemByRoute, unitSystemCopy, unitSystems, type UnitSystemKey } from "@/lib/content/unit-systems";
 
 /**
  * Single catch-all route for every inner page in every language.
@@ -53,6 +55,7 @@ type PageKind =
   | { kind: "bulk" }
   | { kind: "services" }
   | { kind: "service"; route: RouteKey }
+  | { kind: "unitSystem"; system: UnitSystemKey }
   | { kind: "problems" }
   | { kind: "problem"; route: RouteKey }
   | { kind: "brands" }
@@ -100,6 +103,11 @@ function resolve(locale: Locale, slug: string[]): PageKind | null {
         return { kind: "legal", doc: "terms" };
       case "cookies":
         return { kind: "legal", doc: "cookies" };
+      case "wallMountServicing":
+      case "cassetteServicing": {
+        const system = unitSystemByRoute(key);
+        return system ? { kind: "unitSystem", system } : null;
+      }
       default:
         if (serviceByRoute[key]) return { kind: "service", route: key };
         if (problemByRoute[key]) return { kind: "problem", route: key };
@@ -188,7 +196,7 @@ export function generateStaticParams() {
 const staticMeta: Record<
   Exclude<
     PageKind["kind"],
-    "service" | "problem" | "post" | "legal" | "area" | "category" | "brand"
+    "service" | "problem" | "post" | "legal" | "area" | "category" | "brand" | "unitSystem"
   >,
   { key: RouteKey; copy: Record<Locale, { title: string; description: string }> }
 > = {
@@ -420,6 +428,16 @@ export async function generateMetadata({
         }),
       });
     }
+    case "unitSystem": {
+      const system = unitSystems[page.system];
+      const copy = unitSystemCopy[page.system][locale];
+      return localizedMetadata({
+        locale,
+        key: system.route,
+        title: serpTitle(copy.title),
+        description: serpDescription({ primary: copy.description }),
+      });
+    }
     case "problem": {
       const problem = problemByRoute[page.route];
       if (!problem) return {};
@@ -589,6 +607,8 @@ export default async function InnerPage({
       return <BulkServicingPage locale={locale} />;
     case "services":
       return <ServicesIndexPage locale={locale} />;
+    case "unitSystem":
+      return <UnitSystemPage locale={locale} systemKey={page.system} />;
     case "service": {
       const service = serviceByRoute[page.route];
       if (!service) notFound();
