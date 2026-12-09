@@ -7,9 +7,13 @@ calculator or schema block types an amount of its own.
 Google Sheet "Alfazal_Air_Care_Simple_Price_List"
         │  (id 1mO1dPbcvOs1KWfCTKcZ1qqBgBVK4hr_wJhDv8eYjUdo, tab "Price List")
         ▼
-scripts/import-master-price-list.py
+scripts/data/price-list-sheet.tsv    ← the tab, copied out as TSV (columns A:G, nothing typed)
+        │
         ▼
-lib/pricing/price-list.json          ← verbatim transcription, one object per sheet row
+scripts/import-master-price-list.mjs ← npm run import:prices
+        ▼
+lib/pricing/price-list.json          ← verbatim, one object per sheet row, 96 rows
+lib/pricing/price-list-retired.json  ← rows removed on 30 Nov 2026, each with a reason (not imported)
         ▼
 lib/pricing/index.ts                 ← types, lookups, formatting, calculations
         ▼
@@ -20,10 +24,11 @@ pricing page · service pages · home page · calculators · search · structure
 
 1. **The sheet is the source of truth.** Service names, specifications, price types and
    units are transcribed exactly. Nothing is rounded, averaged, bucketed or estimated.
-2. **A red cross means withheld.** The owner marks a row with ❌ in column H of the sheet;
-   the importer stores `approved: false`. `publicRows`, `unitGroups`, `findUnitRow` and
-   `calculatorTable()` all filter on it, so a withheld row cannot reach a page even by
-   accident. The ❌ character itself is never rendered.
+2. **The tab and the site hold the same rows.** Since the 30 Nov 2026 cleanup the sheet's
+   `Price List` tab no longer carries red-cross rows at all, and neither does the JSON: a
+   withheld row is not imported. `approved` and the `publicRows` filter remain as a second
+   lock, and the importer refuses to run if a wall-mounted row above 3.5 HP ever reappears,
+   so a size that is not manufactured cannot get back onto a page.
 3. **Price type is preserved.** `Fixed`, `From`, `Range`, `Annual Package` all format
    differently (`ringgit`, `priceText`). A starting price is never presented as final.
 4. **No approved figure → no figure.** The surface shows
@@ -33,41 +38,40 @@ pricing page · service pages · home page · calculators · search · structure
 
 ## Updating a price
 
-1. Change it in the Google Sheet (keep the red-cross convention for withheld rows).
-2. `npm run import:prices` — regenerates `lib/pricing/price-list.json`.
-3. `npm run audit:prices` — compares every `RM` amount in shipped source with the list.
-4. `npm run build` and spot-check `/pricing`, one service page and one calculator.
+1. Change it in the Google Sheet. A row that should not be published is deleted from the
+   tab, not left with a cross.
+2. Download the tab (Sheets → File → Download → Tab separated values) over
+   `scripts/data/price-list-sheet.tsv`.
+3. `npm run import:prices` — regenerates `lib/pricing/price-list.json` from that file.
+4. `npm run audit:prices` — compares every `RM` amount in shipped source with the list.
+5. `npm run build` and spot-check `/pricing`, one service page and one calculator.
 
 Nothing else needs touching. If a *new* category appears in the sheet, add its label to
 `categoryLabels` in `lib/pricing/index.ts` and decide whether it belongs on the pricing
 page (`unitCategories` / `itemCategories`) or a service page (`priceCategoryByRoute`).
 
-## Withheld (red-cross) rows, by category
+## Retired rows
 
-| Category | Rows | Withheld |
-|---|---|---|
-| Normal Servicing | 11 | 3 (wall 4.0–5.0 — no such unit size, wall 5.5–6.0, window) |
-| Chemical Wash | 11 | 3 (wall 4.0–5.0, wall 5.5–6.0, window) |
-| Chemical Overhaul | 8 | 1 (wall 4.0–5.0 — no such unit size) |
-| New Installation | 16 | 8 (wall 2.5/3.0/3.5/4.0–4.5/5.0–5.5/6.0, window ×2) |
-| Dismantling | 8 | 2 (wall 4.0–5.0, window) |
-| Reinstallation | 7 | **7 (all)** |
-| Relocation | 7 | 0 — but every row is priced 0 with type "need to change", so none is publishable |
-| Gas & Troubleshooting | 17 | 5 (three full refills, compressor diagnosis ×2) |
-| Parts & Repairs | 16 | 5 |
-| PCB | 5 | 0 |
-| Compressor | 5 | 4 (all replacements) |
-| Extra Materials | 22 | 5 |
-| Additional Charges | 8 | **8 (all)** |
-| Maintenance Contracts | 7 | 0 |
+The 148-row import that this repo started with contained 52 rows that are not on the
+website. All 52 were removed from the live dataset on 30 November 2026 and are recorded,
+with the reason attached to each row, in `lib/pricing/price-list-retired.json` — a file
+nothing imports.
 
-Total: **148 rows, 97 approved, 51 withheld.**
+| Reason they are not published | Rows |
+|---|---|
+| Wall-mounted 4.0 HP and above: units that size are not manufactured | 11 |
+| Window units: not a service this business offers | 5 |
+| Reinstallation: retired, priced as dismantling + installation | 6 |
+| Flat gas refills: superseded by per-PSI pricing after a leak check | 3 |
+| Additional charges (inspection, surcharge, disposal, access): confirmed per booking | 8 |
+| Other rows the owner never approved (compressor replacement bands, extra materials, wall installation at 2.5–3.5 HP) | 19 |
+| **Total** | **52** |
 
-On 30 Nov 2026 the owner asked for the sheet itself to be cleaned to match the website.
-The `Price List` tab now holds **96 live rows** — every withheld row deleted, reinstallation
-retired, wall 4.0–5.0 HP removed and relocation replaced by its six published band totals.
-This repo keeps the full 148-row import (with the `approved` flag) as the audit trail, so
-the withheld figures are still on record even though nothing renders them.
+Live dataset today: **96 rows**, which is exactly what the sheet's `Price List` tab holds —
+8 normal servicing, 8 chemical wash, 7 overhaul, 8 installation, 6 dismantling, 6 relocation,
+12 gas and troubleshooting, 11 parts and repairs, 5 PCB, 1 compressor, 17 extra materials and
+7 maintenance contracts. `/llms.txt` states the same count, so the AI price file, the site
+and the sheet can be compared line for line.
 
 ## Calculated packages
 
@@ -88,19 +92,21 @@ relocation = dismantling (by HP) + RM 50 transportation + installation (by HP)
 - Transportation is **RM 50 per move** (owner instruction, 30 Nov 2026), held in
   `RELOCATION_TRANSPORT_RM`; it is added inside `relocationQuotes()`, never typed on a page.
 - **Reinstalling in the same place** is the same dismantling-plus-installation sum without
-  the transport charge (`reinstallationTotal()`); the sheet's reinstallation rows stay
-  withheld and no reinstallation price is published as its own product.
+  the transport charge (`reinstallationTotal()`); the sheet's reinstallation rows were
+  retired on 30 Nov 2026 and no reinstallation price is published as its own product.
 - **Rows follow the sheet's own relocation bands**, written exactly as the owner wrote them:
   cassette `1.0–2.5`, `3.0–4.5`, `5.0–6.0`. The dismantling figure shown against each band
   is the sheet's dismantling row for that same band (200 / 280 / 350).
 - Where one relocation band contains more than one installation band (cassette 1.0–2.5 holds
   1.0–1.5 and 2.0–2.5), the installation price and the total are shown as a **range** rather
   than inventing a single figure.
-- **Wall-mounted 4.0–5.0 HP is not published at all**: wall-mounted units are not made in
-  that size (owner instruction, 30 Nov 2026). `NON_EXISTENT_BANDS` in the engine keeps the
-  row off every surface.
+- **Wall-mounted 4.0 HP and above does not exist**: those units are not manufactured (owner
+  instruction, 30 Nov 2026), so every such row was deleted from the sheet, from the dataset
+  and from the site. `MAX_PUBLISHED_WALL_HP` still blocks such a row at render time, and the
+  importer refuses to load one, in case a future edit reintroduces it.
 
-Published totals: wall 530 / 620 / 690; cassette 640–700 / 850–910 / 1,050.
+Published totals: wall 530 / 620 / 690; cassette 640–700 / 850–910 / 1,050 — the same
+figures the sheet's own Relocation column now carries, and each one equals its three parts.
 
 ## AI-facing price file
 

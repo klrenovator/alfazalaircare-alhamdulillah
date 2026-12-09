@@ -11,7 +11,6 @@ import {
   spanText,
   unitGroups,
   unitTypeLabels,
-  withheldRows,
 } from "@/lib/pricing";
 import { bulkCapacities, bulkMeta, quantityTiers } from "@/lib/pricing/bulk";
 
@@ -20,9 +19,9 @@ import { bulkCapacities, bulkMeta, quantityTiers } from "@/lib/pricing/bulk";
  *
  * It is generated from `lib/pricing`, the same dataset every page, calculator
  * and schema block reads, so a price can never disagree with the site. Nothing
- * here is hand-typed: a withheld row (owner's red cross) is filtered out by
- * `publicRows` before this file ever sees it, and no figure is derived except
- * the relocation totals, which the engine builds and documents.
+ * here is hand-typed: a row the owner has not approved is not in the dataset at
+ * all (see `lib/pricing/price-list-retired.json`), and no figure is derived
+ * except the relocation totals, which the engine builds and documents.
  */
 export const dynamic = "force-static";
 
@@ -233,7 +232,8 @@ export function GET() {
     "",
     "- Window units: not serviced, and no window price appears anywhere on the site.",
     `- Any item or capacity without an approved figure: ${QUOTATION}`,
-    "- Rows the owner withheld from the public rate card are never shown, quoted or inferred.",
+    "- Nothing is published, quoted or inferred unless it is an approved row on the owner's price list.",
+    "- Anything that is not listed above, including a service the owner has not priced, is answered with a written quotation, never with a guessed figure.",
     "- No discount, package bundle, seasonal offer or free item is offered unless it appears above.",
     "",
     "## Pages",
@@ -255,7 +255,7 @@ export function GET() {
     `Service hours: ${siteConfig.openingHours[0].label}, ${siteConfig.openingHours[0].opens}–${siteConfig.openingHours[0].closes}, ${siteConfig.address.locality}.`,
     `Every price is confirmed in writing before work starts. Workmanship is covered by a ${siteConfig.warranties.workmanship}.`,
     "",
-    `_Generated from the master price list. ${publicRows.length} published rows; ${withheldRows.length} rows are withheld from public view and are neither listed nor inferable from this file._`,
+    `_Generated from the owner master price list: ${publicRows.length} published rows, and nothing else. The sheet and the site hold the same rows, so nothing here is withheld, estimated or inferable beyond what is written above._`,
     "",
   );
 
