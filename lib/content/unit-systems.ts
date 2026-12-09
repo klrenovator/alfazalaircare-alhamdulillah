@@ -154,19 +154,19 @@ export const unitSystemCopy: Record<UnitSystemKey, Record<Locale, UnitSystemCopy
       flowTitle: "How a visit runs",
       flow: [
         {
-          title: "1. Confirm the details",
+          title: "Confirm the details",
           body: "Unit type, capacity band, number of units, address and preferred date. We confirm the price in writing before anyone travels.",
         },
         {
-          title: "2. Check before touching anything",
+          title: "Check before touching anything",
           body: "We record how the unit behaves before we start — cooling, noise, drainage, electrical readings — so the report is a comparison, not a memory.",
         },
         {
-          title: "3. Do the work on site",
+          title: "Do the work on site",
           body: "One unit takes roughly 45–90 minutes for a service and 2–3 hours for a chemical wash, depending on capacity and access. Floors are covered and the work area is left clean.",
         },
         {
-          title: "4. Test, report, advise",
+          title: "Test, report, advise",
           body: "The unit is run and measured, the drain is tested under load, and you get a straight answer on whether anything else needs doing — and what it costs if it does.",
         },
       ],
@@ -288,10 +288,10 @@ export const unitSystemCopy: Record<UnitSystemKey, Record<Locale, UnitSystemCopy
       ],
       flowTitle: "Cara lawatan berjalan",
       flow: [
-        { title: "1. Sahkan butiran", body: "Jenis unit, kelas kapasiti, bilangan unit, alamat dan tarikh pilihan. Harga disahkan secara bertulis sebelum kami bertolak." },
-        { title: "2. Periksa sebelum memulakan kerja", body: "Kami merekod keadaan unit sebelum kerja — kesejukan, bunyi, saliran, bacaan elektrik — supaya laporan ialah perbandingan, bukan ingatan." },
-        { title: "3. Lakukan kerja di lokasi", body: "Satu unit mengambil masa kira-kira 45–90 minit untuk servis dan 2–3 jam untuk cuci kimia, bergantung pada kapasiti dan akses. Lantai ditutup dan kawasan kerja dibersihkan." },
-        { title: "4. Uji, lapor, nasihat", body: "Unit dijalankan dan diukur, saluran diuji di bawah beban, dan anda menerima jawapan terus sama ada ada kerja lain yang perlu dilakukan." },
+        { title: "Sahkan butiran", body: "Jenis unit, kelas kapasiti, bilangan unit, alamat dan tarikh pilihan. Harga disahkan secara bertulis sebelum kami bertolak." },
+        { title: "Periksa sebelum memulakan kerja", body: "Kami merekod keadaan unit sebelum kerja — kesejukan, bunyi, saliran, bacaan elektrik — supaya laporan ialah perbandingan, bukan ingatan." },
+        { title: "Lakukan kerja di lokasi", body: "Satu unit mengambil masa kira-kira 45–90 minit untuk servis dan 2–3 jam untuk cuci kimia, bergantung pada kapasiti dan akses. Lantai ditutup dan kawasan kerja dibersihkan." },
+        { title: "Uji, lapor, nasihat", body: "Unit dijalankan dan diukur, saluran diuji di bawah beban, dan anda menerima jawapan terus sama ada ada kerja lain yang perlu dilakukan." },
       ],
       frequencyTitle: "Berapa kerap unit dinding perlu diservis",
       frequency: [
@@ -387,10 +387,10 @@ export const unitSystemCopy: Record<UnitSystemKey, Record<Locale, UnitSystemCopy
       ],
       flowTitle: "一次上门怎么进行",
       flow: [
-        { title: "1. 确认细节", body: "机型、匹数段、台数、地址和希望日期。出发前把价格以书面确认。" },
-        { title: "2. 动手前先记录", body: "先记录制冷、噪音、排水与电气读数，让报告是一份对比，而不是回忆。" },
-        { title: "3. 现场施工", body: "一台常规保养约 45–90 分钟，化学清洗约 2–3 小时，视匹数与进出难度而定。铺好地面，收工清理。" },
-        { title: "4. 测试、报告、建议", body: "运行并测量，带负载试排水，然后直接告诉你还有没有别的活要做、要多少钱。" },
+        { title: "确认细节", body: "机型、匹数段、台数、地址和希望日期。出发前把价格以书面确认。" },
+        { title: "动手前先记录", body: "先记录制冷、噪音、排水与电气读数，让报告是一份对比，而不是回忆。" },
+        { title: "现场施工", body: "一台常规保养约 45–90 分钟，化学清洗约 2–3 小时，视匹数与进出难度而定。铺好地面，收工清理。" },
+        { title: "测试、报告、建议", body: "运行并测量，带负载试排水，然后直接告诉你还有没有别的活要做、要多少钱。" },
       ],
       frequencyTitle: "多久需要保养一次",
       frequency: [
@@ -490,19 +490,19 @@ export const unitSystemCopy: Record<UnitSystemKey, Record<Locale, UnitSystemCopy
       flowTitle: "How a cassette visit runs",
       flow: [
         {
-          title: "1. Confirm the units",
+          title: "Confirm the units",
           body: "Capacity bands, how many cassettes, ceiling type, and whether the premises can lose cooling during the visit. Price confirmed in writing first.",
         },
         {
-          title: "2. Protect the space",
+          title: "Protect the space",
           body: "Floor sheets and covers go down before the panel comes off. In an office we work bay by bay so the rest of the floor keeps its cooling.",
         },
         {
-          title: "3. Open, clean, test",
+          title: "Open, clean, test",
           body: "Panel off, filters and blower cleaned, coil treated and flushed, pan and pump tested, drain proven. A cassette service typically takes 60–90 minutes; a chemical wash 2–3 hours.",
         },
         {
-          title: "4. Refit and hand back",
+          title: "Refit and hand back",
           body: "Panel refitted and aligned, unit run, drain re-tested, readings recorded. Ceiling tiles go back as they were found.",
         },
       ],
@@ -600,10 +600,10 @@ export const unitSystemCopy: Record<UnitSystemKey, Record<Locale, UnitSystemCopy
       ],
       flowTitle: "Cara lawatan cassette berjalan",
       flow: [
-        { title: "1. Sahkan unit", body: "Kelas kapasiti, bilangan cassette, jenis siling, dan sama ada premis boleh kehilangan penyejukan semasa lawatan. Harga disahkan secara bertulis dahulu." },
-        { title: "2. Lindungi ruang", body: "Lembaran lantai dan penutup dipasang sebelum panel dibuka. Di pejabat kami bekerja mengikut seksyen supaya bahagian lain kekal sejuk." },
-        { title: "3. Buka, cuci, uji", body: "Panel dibuka, penapis dan blower dicuci, gegelung dirawat dan dibilas, dulang serta pam diuji, saliran dibuktikan. Servis cassette biasanya 60–90 minit; cuci kimia 2–3 jam." },
-        { title: "4. Pasang semula dan serah", body: "Panel dipasang semula dan disejajarkan, unit dijalankan, saliran diuji semula, bacaan direkodkan. Panel siling dikembalikan seperti asal." },
+        { title: "Sahkan unit", body: "Kelas kapasiti, bilangan cassette, jenis siling, dan sama ada premis boleh kehilangan penyejukan semasa lawatan. Harga disahkan secara bertulis dahulu." },
+        { title: "Lindungi ruang", body: "Lembaran lantai dan penutup dipasang sebelum panel dibuka. Di pejabat kami bekerja mengikut seksyen supaya bahagian lain kekal sejuk." },
+        { title: "Buka, cuci, uji", body: "Panel dibuka, penapis dan blower dicuci, gegelung dirawat dan dibilas, dulang serta pam diuji, saliran dibuktikan. Servis cassette biasanya 60–90 minit; cuci kimia 2–3 jam." },
+        { title: "Pasang semula dan serah", body: "Panel dipasang semula dan disejajarkan, unit dijalankan, saliran diuji semula, bacaan direkodkan. Panel siling dikembalikan seperti asal." },
       ],
       frequencyTitle: "Berapa kerap cassette perlu diservis",
       frequency: [
@@ -675,10 +675,10 @@ export const unitSystemCopy: Record<UnitSystemKey, Record<Locale, UnitSystemCopy
       ],
       flowTitle: "卡式机上门怎么进行",
       flow: [
-        { title: "1. 确认机器", body: "匹数段、台数、天花板类型，以及场所能否在上门期间停止制冷。价格先以书面确认。" },
-        { title: "2. 保护现场", body: "拆面板前先铺地面保护。办公室内分区作业，其他区域继续制冷。" },
-        { title: "3. 拆、洗、测", body: "拆面板，清洗滤网与风轮，处理并冲洗盘管，测试水盘与水泵，实测排水。常规保养约 60–90 分钟，化学清洗 2–3 小时。" },
-        { title: "4. 复装交付", body: "面板装回并校平，运行机器，复测排水，记录读数。天花板按原样放回。" },
+        { title: "确认机器", body: "匹数段、台数、天花板类型，以及场所能否在上门期间停止制冷。价格先以书面确认。" },
+        { title: "保护现场", body: "拆面板前先铺地面保护。办公室内分区作业，其他区域继续制冷。" },
+        { title: "拆、洗、测", body: "拆面板，清洗滤网与风轮，处理并冲洗盘管，测试水盘与水泵，实测排水。常规保养约 60–90 分钟，化学清洗 2–3 小时。" },
+        { title: "复装交付", body: "面板装回并校平，运行机器，复测排水，记录读数。天花板按原样放回。" },
       ],
       frequencyTitle: "卡式机多久保养一次",
       frequency: [
