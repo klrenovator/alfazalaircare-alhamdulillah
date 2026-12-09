@@ -78,7 +78,7 @@ export const unitSystems: Record<UnitSystemKey, UnitSystem> = {
     key: "cassette",
     unitType: "cassette",
     route: "cassetteServicing",
-    hasBulkLadder: false,
+    hasBulkLadder: true,
     priceCategories: [
       { category: "Normal Servicing", heading: { en: "Normal servicing", ms: "Servis biasa", zh: "常规保养" } },
       { category: "Chemical Wash", heading: { en: "Chemical wash", ms: "Cuci kimia", zh: "化学清洗" } },
@@ -513,7 +513,7 @@ export const unitSystemCopy: Record<UnitSystemKey, Record<Locale, UnitSystemCopy
       ],
       bulkTitle: "Twenty cassettes or more",
       bulkBody:
-        "For 5–9 cassettes a five per cent discount applies to each band's own rate, and ten per cent for 10–19. From 20 units we quote cassette servicing in writing after a site check, because access, ceiling height, lift availability and after-hours work change the cost far more than the unit count does. The published wall-mounted bulk rates do not apply to cassettes and are never averaged across the two systems.",
+        "For 5–9 cassettes a five per cent discount applies to each band's own rate, and ten per cent for 10–19. From 20 cassettes the published cassette bulk rates take over: RM 145 per unit for a 1.0–1.5 HP normal service and RM 265 for a 4.0–6.0 HP one at 20–49 units, dropping again at 50–99. From 100 units the job is quoted in writing after a site check, because access, ceiling height, lift availability and after-hours work change the cost far more than the unit count does. These rates are the cassette ladder: the wall-mounted figures never apply to a cassette, and the two are never averaged.",
       bulkCta: "Bulk servicing and quotation options",
       faqTitle: "Ceiling cassette questions",
       faqs: [
@@ -612,7 +612,7 @@ export const unitSystemCopy: Record<UnitSystemKey, Record<Locale, UnitSystemCopy
       ],
       bulkTitle: "Dua puluh cassette atau lebih",
       bulkBody:
-        "Untuk 5–9 cassette, diskaun lima peratus dikenakan pada kadar setiap kelas, dan sepuluh peratus untuk 10–19. Dari 20 unit, servis cassette disebut harga secara bertulis selepas pemeriksaan tapak, kerana akses, ketinggian siling, ketersediaan lif dan kerja luar waktu mengubah kos lebih daripada bilangan unit. Kadar pukal unit dinding tidak terpakai untuk cassette dan tidak pernah dipuratakan antara dua sistem.",
+        "Untuk 5–9 cassette, diskaun lima peratus dikenakan pada kadar setiap kelas, dan sepuluh peratus untuk 10–19. Dari 20 cassette, kadar pukal cassette yang diterbitkan mengambil alih: RM 145 seunit untuk servis biasa 1.0–1.5 HP dan RM 265 untuk 4.0–6.0 HP pada 20–49 unit, turun lagi pada 50–99. Dari 100 unit kerja disebut harga secara bertulis selepas pemeriksaan tapak, kerana akses, ketinggian siling dan ketersediaan lif mengubah kos lebih daripada bilangan unit. Kadar ini ialah tangga cassette: angka unit dinding tidak pernah terpakai, dan kedua-duanya tidak pernah dipuratakan.",
       bulkCta: "Pilihan servis pukal dan sebut harga",
       faqTitle: "Soalan cassette siling",
       faqs: [
@@ -687,7 +687,7 @@ export const unitSystemCopy: Record<UnitSystemKey, Record<Locale, UnitSystemCopy
       ],
       bulkTitle: "二十台以上卡式机",
       bulkBody:
-        "5–9 台在各自匹数段价格上减 5%，10–19 台减 10%。20 台起，卡式机保养在现场查看后书面报价，因为进出条件、天花高度、电梯安排与非营业时间施工对成本的影响远大于台数。已公布的壁挂机批量价不适用于卡式机，两种系统绝不混算。",
+        "5–9 台在各自匹数段价格上减 5%，10–19 台减 10%。20 台起改用已公布的卡式机批量价：20–49 台时 1.0–1.5 HP 常规保养每台 RM 145、4.0–6.0 HP 为 RM 265，50–99 台再降一档。100 台起在现场查看后书面报价，因为进出条件、天花高度与电梯安排对成本的影响远大于台数。这些是卡式机自己的阶梯：壁挂机数字绝不套用，两者也绝不平均。",
       bulkCta: "查看批量保养与报价方案",
       faqTitle: "卡式机常见问题",
       faqs: [

@@ -6,10 +6,14 @@ import { bulkPageCopy } from "@/lib/content/bulk-servicing";
 import {
   bulkCapacities,
   quoteForUnits,
-  tierRangeLabel,
   type BulkCapacityId,
   type BulkServiceKey,
 } from "@/lib/pricing/bulk";
+import {
+  cassetteBulkCapacities,
+  cassetteQuoteForUnits,
+  type CassetteCapacityId,
+} from "@/lib/pricing/bulk-cassette";
 import type { Locale } from "@/lib/i18n/config";
 import { track } from "@vercel/analytics";
 import { readStoredConsent } from "@/lib/consent";
@@ -39,14 +43,37 @@ function trackEvent(name: string, data: Record<string, string | number>) {
   }
 }
 
-export function BulkPricingCalculator({ locale }: { locale: Locale }) {
+/** Cassette ladder note — the wall note names wall bands, so it cannot be reused. */
+const cassetteNote: Record<Locale, string> = {
+  en: "Cassette bands: 1.0–1.5, 2.0–2.5, 3.0–3.5 and 4.0–6.0 HP. Per unit, one visit; the cassette ladder is never blended with the wall ladder.",
+  ms: "Kelas cassette: 1.0–1.5, 2.0–2.5, 3.0–3.5 dan 4.0–6.0 HP. Seunit, satu lawatan; tangga cassette tidak pernah dicampur dengan tangga unit dinding.",
+  zh: "卡式机匹数段：1.0–1.5、2.0–2.5、3.0–3.5、4.0–6.0 HP。每台、每次上门；卡式机阶梯绝不与壁挂机混算。",
+};
+
+export function BulkPricingCalculator({
+  locale,
+  system = "wall",
+}: {
+  locale: Locale;
+  /** Cassette uses its own ladder and its own four capacity bands. */
+  system?: "wall" | "cassette";
+}) {
   const c = bulkPageCopy[locale];
+  const isCassette = system === "cassette";
+  const capacities: { id: string; label: string }[] = isCassette
+    ? cassetteBulkCapacities
+    : bulkCapacities;
   const [units, setUnits] = React.useState(30);
   const [service, setService] = React.useState<BulkServiceKey>("servicing");
-  const [capacity, setCapacity] = React.useState<BulkCapacityId>("w15");
+  const [capacity, setCapacity] = React.useState<string>(isCassette ? "c15" : "w15");
 
-  const quote = quoteForUnits(units, service, capacity);
-  const tierLabel = tierRangeLabel(quote.tier, unitWord[locale]);
+  const quote = isCassette
+    ? cassetteQuoteForUnits(units, service, capacity as CassetteCapacityId)
+    : quoteForUnits(units, service, capacity as BulkCapacityId);
+  const tierLabel =
+    quote.tier.max === null
+      ? `${quote.tier.min}+ ${unitWord[locale]}`
+      : `${quote.tier.min}–${quote.tier.max} ${unitWord[locale]}`;
   const isQuotation = quote.perUnit === null;
 
   const presets = [20, 50, 100, 200];
@@ -111,8 +138,8 @@ export function BulkPricingCalculator({ locale }: { locale: Locale }) {
             <legend className="text-[11px] font-bold uppercase tracking-[0.14em] text-ink-500">
               {c.calculatorCapacity}
             </legend>
-            <div className="mt-2 grid grid-cols-3 gap-2">
-              {bulkCapacities.map((option) => (
+            <div className={cn("mt-2 grid gap-2", isCassette ? "grid-cols-2" : "grid-cols-3")}>
+              {capacities.map((option) => (
                 <button
                   key={option.id}
                   type="button"
@@ -206,7 +233,9 @@ export function BulkPricingCalculator({ locale }: { locale: Locale }) {
             </div>
           )}
 
-          <p className="mt-5 text-[12px] leading-relaxed text-white/55">{c.calculatorNote}</p>
+          <p className="mt-5 text-[12px] leading-relaxed text-white/55">
+            {isCassette ? cassetteNote[locale] : c.calculatorNote}
+          </p>
 
           <a
             href="#bulk-quote"

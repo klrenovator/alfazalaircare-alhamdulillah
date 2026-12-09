@@ -77,9 +77,17 @@ function trackEvent(name: string, data: Record<string, string | number>) {
   }
 }
 
-export function BulkQuoteForm({ locale }: { locale: Locale }) {
+export function BulkQuoteForm({
+  locale,
+  defaultAcType = "wall",
+}: {
+  locale: Locale;
+  /** Preselects the equipment type when the form sits on a system-specific page. */
+  defaultAcType?: "wall" | "cassette";
+}) {
   const c = bulkFormCopy[locale];
-  const [values, setValues] = React.useState<FormValues>(initialValues);
+  const blank: FormValues = { ...initialValues, acType: defaultAcType };
+  const [values, setValues] = React.useState<FormValues>(blank);
   const [errors, setErrors] = React.useState<Record<string, string>>({});
   const [status, setStatus] = React.useState<"idle" | "submitting" | "success" | "error">("idle");
   const [serverMessage, setServerMessage] = React.useState("");
@@ -131,7 +139,7 @@ export function BulkQuoteForm({ locale }: { locale: Locale }) {
       });
       setSubmitted({ values, reference: payload.reference ?? "" });
       setStatus("success");
-      setValues(initialValues);
+      setValues(blank);
     } catch {
       setServerMessage(c.errorBody);
       setStatus("error");
