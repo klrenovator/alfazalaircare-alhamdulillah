@@ -36,6 +36,8 @@ export interface BulkPageCopy {
     custom: string;
   };
   ladderStandardValue: string;
+  ladderFiveValue: string;
+  ladderTenValue: string;
   ladderNote1: string;
   ladderNote2: string;
 
@@ -143,6 +145,8 @@ const en: BulkPageCopy = {
     custom: "100+ units",
   },
   ladderStandardValue: "Standard rate",
+  ladderFiveValue: "5% off standard",
+  ladderTenValue: "10% off standard",
   ladderNote1:
     "The 5% and 10% discounts apply to the standard rate and are not cumulative with each other or with the bulk rates.",
   ladderNote2:
@@ -325,6 +329,8 @@ const ms: BulkPageCopy = {
     custom: "100+ unit",
   },
   ladderStandardValue: "Kadar standard",
+  ladderFiveValue: "5% kurang",
+  ladderTenValue: "10% kurang",
   ladderNote1:
     "Diskaun 5% dan 10% dikenakan pada kadar standard dan tidak bertambah sesama sendiri atau dengan kadar pukal.",
   ladderNote2:
@@ -506,6 +512,8 @@ const zh: BulkPageCopy = {
     custom: "100 台以上",
   },
   ladderStandardValue: "标准价",
+  ladderFiveValue: "标准价减 5%",
+  ladderTenValue: "标准价减 10%",
   ladderNote1: "5% 与 10% 折扣只适用于标准价，两者之间不叠加，也不与批量价叠加。",
   ladderNote2:
     "100 台以上我们不公布固定数字。进出条件、机型、匹数组合与工期决定价格，因此要看过现场后书面报价。",

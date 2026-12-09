@@ -51,8 +51,8 @@ export function BulkServicingPage({ locale }: { locale: Locale }) {
 
   const ladderRows = [
     { key: "standard", tier: standardTier, value: c.ladderStandardValue },
-    { key: "five", tier: fiveTier, value: `${fiveTier.discountPercent}%` },
-    { key: "ten", tier: tenTier, value: `${tenTier.discountPercent}%` },
+    { key: "five", tier: fiveTier, value: c.ladderFiveValue },
+    { key: "ten", tier: tenTier, value: c.ladderTenValue },
     { key: "bulk20", tier: tiers[3], value: null },
     { key: "bulk50", tier: tiers[4], value: null },
     { key: "custom", tier: customTier, value: quotationLabel },
