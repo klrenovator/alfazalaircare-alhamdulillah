@@ -12,6 +12,8 @@ import {
   unitSystemCopy,
   unitSystems,
 } from "@/lib/content/unit-systems";
+import { unitServiceKeys, unitServiceMeta } from "@/lib/content/unit-services";
+import { unitServiceCopyTable } from "@/lib/content/unit-services-index";
 import { hasApprovedPrice, priceText, publicRows, ringgit, unitTypeLabels, type PriceRow } from "@/lib/pricing";
 import { BULK_STARTS_AT, bulkCapacities, ladderByCapacity } from "@/lib/pricing/bulk";
 import { graph, getBreadcrumbSchema, getFaqSchema, getServiceSchema } from "@/lib/structured-data";
@@ -72,6 +74,10 @@ export function UnitSystemPage({
       whatsapp: "WhatsApp",
       coverage: "Coverage",
       quotation: "Quotation",
+      servicesTitle: "Every service for this system",
+      servicesIntro:
+        "Wall-mounted units and ceiling cassettes are priced and worked on differently, so each service has its own page and its own rate rows.",
+      servicesCta: "Open page",
     },
     ms: {
       breadcrumbServices: "Perkhidmatan",
@@ -84,6 +90,10 @@ export function UnitSystemPage({
       whatsapp: "WhatsApp",
       coverage: "Liputan",
       quotation: "Sebut harga",
+      servicesTitle: "Setiap servis untuk sistem ini",
+      servicesIntro:
+        "Unit dinding dan cassette siling berbeza dari segi harga dan cara kerja, jadi setiap servis ada halaman dan baris kadarnya sendiri.",
+      servicesCta: "Buka halaman",
     },
     zh: {
       breadcrumbServices: "服务",
@@ -96,6 +106,9 @@ export function UnitSystemPage({
       whatsapp: "WhatsApp",
       coverage: "覆盖范围",
       quotation: "单独报价",
+      servicesTitle: "这套系统的全部服务",
+      servicesIntro: "壁挂机与天花卡式机的价格与施工方式不同，所以每项服务都有各自的页面与价格行。",
+      servicesCta: "打开页面",
     },
   }[locale];
 
@@ -222,6 +235,34 @@ export function UnitSystemPage({
       </section>
 
       <section className="bg-white py-12 sm:py-14 lg:py-16">
+        <div className="container-page">
+          <SectionHeading title={copy.servicesTitle} description={copy.servicesIntro} />
+          <div className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+            {unitServiceKeys.map((serviceKey) => {
+              const service = unitServiceMeta[systemKey][serviceKey];
+              const sc = unitServiceCopyTable[systemKey][serviceKey][locale];
+              return (
+                <Link
+                  key={serviceKey}
+                  href={href(locale, service.route)}
+                  className="group flex flex-col justify-between rounded-2xl border border-border bg-muted/20 p-5 transition hover:border-brand-300 hover:bg-white"
+                >
+                  <div>
+                    <h3 className="font-display text-[14px] font-bold leading-snug text-ink-950">{sc.navLabel}</h3>
+                    <p className="mt-2 text-[13px] leading-relaxed text-ink-600">{sc.priceTitle}</p>
+                  </div>
+                  <span className="mt-4 inline-flex items-center gap-1.5 text-[12.5px] font-semibold text-brand-800">
+                    {copy.servicesCta}
+                    <ArrowRight className="size-3.5 transition group-hover:translate-x-0.5" aria-hidden />
+                  </span>
+                </Link>
+              );
+            })}
+          </div>
+        </div>
+      </section>
+
+      <section className="border-t border-border bg-white py-12 sm:py-14 lg:py-16">
         <div className="container-page">
           <SectionHeading title={c.scopeTitle} description={c.scopeIntro} />
           <div className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">

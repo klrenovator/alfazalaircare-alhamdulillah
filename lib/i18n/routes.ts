@@ -42,6 +42,50 @@ export const routes = {
     ms: "servis/aircond-cassette",
     zh: "ceiling-cassette-aircond-servicing",
   },
+
+  // ── Wall-mounted sub-services ─────────────────────────────────────────────
+  wallBasic: {
+    en: "wall-mounted-aircond-servicing/basic-servicing",
+    ms: "servis/aircond-dinding/servis-asas",
+    zh: "wall-mounted-aircond-servicing/basic-servicing",
+  },
+  wallWash: {
+    en: "wall-mounted-aircond-servicing/chemical-wash",
+    ms: "servis/aircond-dinding/cuci-kimia",
+    zh: "wall-mounted-aircond-servicing/chemical-wash",
+  },
+  wallOverhaul: {
+    en: "wall-mounted-aircond-servicing/chemical-overhaul",
+    ms: "servis/aircond-dinding/overhaul-kimia",
+    zh: "wall-mounted-aircond-servicing/chemical-overhaul",
+  },
+  wallInstall: {
+    en: "wall-mounted-aircond-servicing/installation-dismantling",
+    ms: "servis/aircond-dinding/pemasangan",
+    zh: "wall-mounted-aircond-servicing/installation-dismantling",
+  },
+
+  // ── Ceiling cassette sub-services ─────────────────────────────────────────
+  cassetteBasic: {
+    en: "ceiling-cassette-aircond-servicing/basic-servicing",
+    ms: "servis/aircond-cassette/servis-asas",
+    zh: "ceiling-cassette-aircond-servicing/basic-servicing",
+  },
+  cassetteWash: {
+    en: "ceiling-cassette-aircond-servicing/chemical-wash",
+    ms: "servis/aircond-cassette/cuci-kimia",
+    zh: "ceiling-cassette-aircond-servicing/chemical-wash",
+  },
+  cassetteOverhaul: {
+    en: "ceiling-cassette-aircond-servicing/chemical-overhaul",
+    ms: "servis/aircond-cassette/overhaul-kimia",
+    zh: "ceiling-cassette-aircond-servicing/chemical-overhaul",
+  },
+  cassetteInstall: {
+    en: "ceiling-cassette-aircond-servicing/installation-dismantling",
+    ms: "servis/aircond-cassette/pemasangan",
+    zh: "ceiling-cassette-aircond-servicing/installation-dismantling",
+  },
   /** Bulk servicing for 20+ units — its own landing page, not a service detail. */
   bulkServicing: {
     en: "aircond-bulk-servicing",

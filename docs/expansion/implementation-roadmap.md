@@ -152,6 +152,25 @@ expansion.
   FAQ present, ≥4 internal links) all pass. Next: the eight unit-type service pages
   (Phase 2b), which will hang under these two hubs.
 
+- **2026-11-30 — Phase 2b shipped.** The eight unit-type service pages are live:
+  `basic-servicing`, `chemical-wash`, `chemical-overhaul` and
+  `installation-dismantling` under each hub, in EN, MS and ZH (24 new URLs).
+  Copy lives in `lib/content/unit-services-wall.ts` and
+  `lib/content/unit-services-cassette.ts` — written separately, because a cassette
+  job is a ceiling job (drop panel, blower inside the casing, drain pan, condensate
+  pump, float switch, tiles and hanger rods) and a wall job is not. Prices are read
+  from `lib/pricing` and filtered by `unitType`, so a cassette page can never print
+  a wall figure and no wall page can print a 4.0 HP band. The two hubs now list
+  their four children; `/services` carries a system selector, and the generic
+  servicing, chemical-wash, chemical-overhaul and installation pages carry a
+  two-link selector for their own service only. `app/llms.txt` gained the hubs and
+  the eight pages; the sitemap gained 8 × 3 URLs at priority 0.8. Build: 734 pages.
+  QA: audit-full 0 issues (239 canonical pages, 800-word floor held on all eight),
+  a11y 0, crawl 0 broken / 0 orphans, schema 0 FAQPage collisions, seo 0 duplicate
+  titles or descriptions, search 38/38, contrast 19/19, price audits pass. The QA
+  crawler cap was raised from 500 to 2000 pages: at 717 sitemap paths it was
+  skipping whole branches and reporting their pages as orphans.
+
 ## 5. What happens the moment this is approved
 
 Phase 2 ships first: the two equipment-type hubs, their eight service pages, the navigation

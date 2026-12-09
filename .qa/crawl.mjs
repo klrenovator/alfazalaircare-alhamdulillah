@@ -33,7 +33,7 @@ for (const s of seeds) seen.add(s);
 let crawled = 0;
 const pages = [];
 
-while (queue.length && crawled < 500) {
+while (queue.length && crawled < 2000) {
   const path = queue.shift();
   let res;
   try {

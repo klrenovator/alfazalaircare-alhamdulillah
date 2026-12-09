@@ -16,6 +16,7 @@ import { BrandsIndexPage } from "@/components/pages/brands-index";
 import { BrandDetailPage } from "@/components/pages/brand-detail";
 import { ServiceDetailPage } from "@/components/pages/service-detail";
 import { UnitSystemPage } from "@/components/pages/unit-system-page";
+import { UnitServicePage } from "@/components/pages/unit-service-page";
 import { ServicesIndexPage } from "@/components/pages/services-index";
 import { categories, getCategory, postBySlug, posts } from "@/lib/content/blog";
 import { getArea, publishedAreas, problemByRoute, services, serviceByRoute } from "@/lib/content";
@@ -32,6 +33,8 @@ import {
 } from "@/lib/i18n/description";
 import { routes, type RouteKey } from "@/lib/i18n/routes";
 import { unitSystemByRoute, unitSystemCopy, unitSystems, type UnitSystemKey } from "@/lib/content/unit-systems";
+import { type UnitServiceKey, unitServiceByRoute, unitServiceMeta } from "@/lib/content/unit-services";
+import { unitServiceCopyTable } from "@/lib/content/unit-services-index";
 
 /**
  * Single catch-all route for every inner page in every language.
@@ -56,6 +59,7 @@ type PageKind =
   | { kind: "services" }
   | { kind: "service"; route: RouteKey }
   | { kind: "unitSystem"; system: UnitSystemKey }
+  | { kind: "unitService"; system: UnitSystemKey; service: UnitServiceKey }
   | { kind: "problems" }
   | { kind: "problem"; route: RouteKey }
   | { kind: "brands" }
@@ -108,10 +112,13 @@ function resolve(locale: Locale, slug: string[]): PageKind | null {
         const system = unitSystemByRoute(key);
         return system ? { kind: "unitSystem", system } : null;
       }
-      default:
+      default: {
+        const unitService = unitServiceByRoute(key);
+        if (unitService) return { kind: "unitService", ...unitService };
         if (serviceByRoute[key]) return { kind: "service", route: key };
         if (problemByRoute[key]) return { kind: "problem", route: key };
         return null;
+      }
     }
   }
 
@@ -196,7 +203,7 @@ export function generateStaticParams() {
 const staticMeta: Record<
   Exclude<
     PageKind["kind"],
-    "service" | "problem" | "post" | "legal" | "area" | "category" | "brand" | "unitSystem"
+    "service" | "problem" | "post" | "legal" | "area" | "category" | "brand" | "unitSystem" | "unitService"
   >,
   { key: RouteKey; copy: Record<Locale, { title: string; description: string }> }
 > = {
@@ -438,6 +445,15 @@ export async function generateMetadata({
         description: serpDescription({ primary: copy.description }),
       });
     }
+    case "unitService": {
+      const copy = unitServiceCopyTable[page.system][page.service][locale];
+      return localizedMetadata({
+        locale,
+        key: unitServiceMeta[page.system][page.service].route,
+        title: serpTitle(copy.title),
+        description: serpDescription({ primary: copy.description }),
+      });
+    }
     case "problem": {
       const problem = problemByRoute[page.route];
       if (!problem) return {};
@@ -609,6 +625,10 @@ export default async function InnerPage({
       return <ServicesIndexPage locale={locale} />;
     case "unitSystem":
       return <UnitSystemPage locale={locale} systemKey={page.system} />;
+    case "unitService":
+      return (
+        <UnitServicePage locale={locale} systemKey={page.system} serviceKey={page.service} />
+      );
     case "service": {
       const service = serviceByRoute[page.route];
       if (!service) notFound();

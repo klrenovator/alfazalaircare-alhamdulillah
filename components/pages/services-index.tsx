@@ -3,6 +3,7 @@ import { ArrowRight, Check } from "lucide-react";
 import { PageHeader } from "@/components/page-header";
 import { Illustration, serviceImageAlt, serviceImages } from "@/components/media/illustration";
 import { HomeCta } from "@/components/sections/home-cta";
+import { UnitServiceSelector } from "@/components/sections/unit-service-selector";
 import { services } from "@/lib/content";
 import { dictionaries } from "@/lib/i18n/dictionary";
 import type { Locale } from "@/lib/i18n/config";
@@ -120,6 +121,8 @@ export function ServicesIndexPage({ locale }: { locale: Locale }) {
           ))}
         </div>
       </section>
+
+      <UnitServiceSelector locale={locale} />
 
       <HomeCta locale={locale} />
     </>
