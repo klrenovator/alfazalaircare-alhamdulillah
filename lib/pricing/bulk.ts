@@ -22,8 +22,9 @@ import data from "./bulk.json";
  * Bulk rates do not stack with the percentage discounts: once a job reaches 20
  * units the bulk rate replaces the discount entirely.
  *
- * Wall-mounted units above 3.5 HP have no approved standard rate yet, so they
- * are quoted after inspection — they are deliberately absent from `capacities`.
+ * Wall-mounted splits are not manufactured above 3.5 HP, so nothing above that
+ * band is published anywhere on the site — those rows are absent from
+ * `capacities` and blocked in `isNonExistentBand()` (lib/pricing/index.ts).
  */
 
 export type BulkServiceKey = "servicing" | "chemicalWash";

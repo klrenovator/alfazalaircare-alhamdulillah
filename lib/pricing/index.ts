@@ -60,8 +60,30 @@ export const priceListMeta = file.meta;
 export const priceCategories = file.categories;
 export const allRows: PriceRow[] = file.rows;
 
+/**
+ * Wall-mounted split units are not manufactured above 3.5 HP. The sheet still
+ * carries wall rows at 4.0 HP and above (servicing, wash, relocation,
+ * installation), and some of them are even marked approved, so they are blocked
+ * here once, for every public surface: the price list, the service pages, the
+ * calculators, relocation, `/llms.txt` and the row counts (owner instruction,
+ * 1 December 2026). They are never rendered, listed or inferred — and never
+ * described as "quoted after inspection" either.
+ */
+export const MAX_PUBLISHED_WALL_HP = 3.5;
+
+/** True for a wall-mounted capacity the site must not publish at all. */
+export function isNonExistentBand(unitType: UnitType | null, hp: string | null): boolean {
+  if (unitType !== "wall" || !hp) return false;
+  const range = parseHp(hp);
+  if (range) return range[0] > MAX_PUBLISHED_WALL_HP;
+  const single = Number(hp);
+  return Number.isFinite(single) && single > MAX_PUBLISHED_WALL_HP;
+}
+
 /** Approved rows only. Everything public is built from this array. */
-export const publicRows: PriceRow[] = allRows.filter((row) => row.approved);
+export const publicRows: PriceRow[] = allRows.filter(
+  (row) => row.approved && !isNonExistentBand(row.unitType, row.hp),
+);
 
 /** Rows the owner has withheld. Kept for the audit report, never rendered. */
 export const withheldRows: PriceRow[] = allRows.filter((row) => !row.approved);
@@ -332,14 +354,6 @@ export function overhaulBreakdown(unitType: UnitType, hp: string): PackageBreakd
  */
 export const RELOCATION_TRANSPORT_RM = 50;
 
-/**
- * Wall-mounted units are not manufactured at 4.0–5.0 HP, so the sheet's row for
- * that capacity is not published anywhere (owner instruction, 30 Nov 2026).
- */
-const NON_EXISTENT_BANDS: { unitType: UnitType; hp: string }[] = [
-  { unitType: "wall", hp: "4.0–5.0" },
-];
-
 function parseHp(hp: string): [number, number] | null {
   const match = hp.replace(/\s/g, "").match(/^(\d+(?:\.\d+)?)[\u2013-](\d+(?:\.\d+)?)$/);
   if (!match) return null;
@@ -374,7 +388,7 @@ export function relocationQuotes(): RelocationQuote[] {
     );
 
     for (const hp of bands) {
-      if (NON_EXISTENT_BANDS.some((band) => band.unitType === unitType && band.hp === hp)) continue;
+      if (isNonExistentBand(unitType, hp)) continue;
       const range = parseHp(hp);
       if (!range) continue;
 

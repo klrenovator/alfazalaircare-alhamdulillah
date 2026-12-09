@@ -106,9 +106,8 @@ function quantitySection(): string[] {
   lines.push(
     "",
     "From 100 units upward every capacity band is quoted in writing — no published figure.",
-    "Rates are per unit, per visit, for standard wall-mounted units. Wall-mounted units above",
-    "3.5 HP, and all cassette, floor-standing and ducted units, are priced from their own rows",
-    "above and are never averaged into a bulk rate.",
+    "Rates are per unit, per visit, for standard wall-mounted units. Cassette, floor-standing and",
+    "ducted units are priced from their own rows above and are never averaged into a bulk rate.",
     `Bulk pricing starts at ${bulkMeta.bulkStartsAt} units. From 100 units the job is quoted in writing after a site check.`,
     "",
   );
