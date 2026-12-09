@@ -1,0 +1,148 @@
+# Implementation roadmap — two-system aircond architecture
+
+Companion to `2026-11-30-website-audit.md` and `page-opportunity-matrix.csv`.
+Nothing in this document is built yet. It is the plan to approve before mass page creation,
+as the brief requires.
+
+## 0. The idea in one line
+
+Add the **equipment-type axis** (wall-mounted / ceiling cassette) on top of the existing
+job-type and customer-type axes, then push depth under it: unit-type services, HP bands, bulk
+per unit type, industry pages, a small set of local pages, and blog clusters that feed them.
+Nothing existing is deleted, renamed or repriced.
+
+## 1. URL architecture
+
+English stays at the root, Malay localises the slug, Chinese reuses the English slug — the
+convention already used across the site (`/servis/cuci-kimia`, `/zh/services/chemical-wash`).
+
+```
+/services                                   (existing hub — gains an equipment-type section)
+├── /wall-mounted-aircond-servicing                        NEW  hub  (ms /servis/aircond-dinding)
+│   ├── /basic-servicing                                   NEW
+│   ├── /chemical-wash                                     NEW
+│   ├── /chemical-overhaul                                 NEW
+│   ├── /installation-dismantling                          NEW
+│   ├── /1-0-1-5-hp                                        NEW
+│   ├── /2-0-2-5-hp                                        NEW
+│   └── /3-0-3-5-hp                                        NEW
+├── /ceiling-cassette-aircond-servicing                    NEW  hub  (ms /servis/aircond-cassette)
+│   ├── /basic-servicing  /chemical-wash                   NEW
+│   ├── /chemical-overhaul  /installation-dismantling      NEW
+│   └── /1-0-1-5-hp  /2-0-2-5-hp  /3-0-3-5-hp  /4-0-6-0-hp NEW
+├── /services/servicing  /chemical-wash  /commercial       EXISTING — improved, not replaced
+└── /aircond-bulk-servicing                                EXISTING — stays the bulk parent
+    ├── /wall-mounted-bulk-aircond-servicing                NEW
+    ├── /ceiling-cassette-bulk-servicing                    NEW
+    ├── /bulk-aircond-chemical-wash                         NEW
+    ├── /bulk-aircond-routine-servicing                     NEW
+    ├── /commercial-bulk-aircond-servicing                  NEW
+    ├── /corporate-aircond-maintenance                      NEW
+    └── /aircond-maintenance-contract                       NEW (child of /services/maintenance)
+
+Industry pages (12, new):  /office-  /commercial-building-  /condominium-  /hotel-
+/restaurant-  /shopping-mall-  /retail-shop-  /factory-  /warehouse-  /school-  /clinic-
+/property-management-  /facility-management-   (+ aircond-servicing / -maintenance)
+
+Local pilots (6, new): /wall-mounted-aircond-servicing-mont-kiara,
+/ceiling-cassette-aircond-servicing-bangsar, /bulk-aircond-servicing-petaling-jaya,
+/wall-mounted-aircond-servicing-subang-jaya, /ceiling-cassette-aircond-servicing-puchong,
+/commercial-aircond-maintenance-shah-alam
+
+Blog (12, new): /blog/<slug> — wall cluster 5, cassette cluster 4, corporate cluster 3
+```
+
+54 new pages × 3 locales = **162 new URLs**; sitemap grows from ~688 to ~850 paths.
+HP pages stop at 3.5 HP for wall-mounted: 4.0 and 5.0 HP wall units do not exist and stay out
+of the site, the sheet and the dataset (see audit §6.1).
+
+## 2. Phases, in build order
+
+Each phase ships as its own branch → PR → merge → Vercel production → live verification, and
+each is finished and validated before the next begins.
+
+### Phase 2 — Equipment-type foundation (10 pages, 30 URLs)
+
+| Deliverable | Detail |
+|---|---|
+| `/wall-mounted-aircond-servicing` | Wall-specific anatomy and scope, service table, HP price tables, what is excluded, access notes |
+| `/ceiling-cassette-aircond-servicing` | Cassette-specific anatomy (panel, blower, drain pan, condensate pump, ceiling void), four HP tables, access notes |
+| 8 unit-type service pages | basic, chemical wash, overhaul, installation-dismantling for each system |
+| Navigation | Add "Wall-mounted" and "Ceiling cassette" to the header Services menu (mega-menu on desktop, accordion on mobile) |
+| Existing pages | `/services`, `/services/servicing`, `/services/chemical-wash` gain a unit-type selector block; copy untouched otherwise |
+
+Why first: every later page (HP, bulk, industry, local) needs a parent with real content, and
+the two hubs are the pages this brief is actually about.
+
+### Phase 3 — Bulk per system (7 pages, 21 URLs)
+
+- Wall-mounted bulk page: HP-aware ladder (1–4 / 5–9 / 10–19 / 20–49 / 50–99 + 100+/200+/500+),
+  wall calculator, mixed-HP example.
+- Ceiling cassette bulk page: the four-band tables from the brief —
+  20–49: 145/175, 180/210, 210/245, 265/290 · 50–99: 140/170, 175/205, 200/235, 255/280 —
+  entered into `lib/pricing/bulk.ts` **and** the sheet's `Bulk & Discounts` tab in the same change,
+  with the cassette calculator.
+- Bulk chemical wash, bulk routine, commercial bulk, corporate maintenance, maintenance contract.
+- `/aircond-bulk-servicing` keeps its URL and becomes the parent, with children linked.
+
+### Phase 4 — HP pages (7 pages, 21 URLs)
+
+Wall 1.0–1.5 / 2.0–2.5 / 3.0–3.5 HP; cassette 1.0–1.5 / 2.0–2.5 / 3.0–3.5 / 4.0–6.0 HP.
+Each page: the band's own price rows, what the band is used for, how long the work takes, how
+often to service in Malaysian conditions, band-specific FAQs, links to the band's calculators.
+No HP × service pages — those intents are anchors inside the HP page (matrix S4-09).
+
+### Phase 5 — Commercial and industry (12 pages, 36 URLs)
+
+Office, commercial building, condominium, hotel, restaurant, shopping mall, retail, factory,
+warehouse, school, clinic, property management, facility management, corporate maintenance.
+Each: the segment's equipment mix, access and timing constraints, what is included, how a
+programme is quoted, links to bulk and contract pages. No invented clients, SLAs or case studies.
+
+### Phase 6 — Local pilots (6 pages, 18 URLs)
+
+Six location × service pages chosen from areas that already rank or receive enquiries, each with
+genuine local detail (property mix, access, parking, lift booking, timing). If the six pilot
+pages show impressions in Search Console, the pattern is extended; if not, it stops there.
+
+### Phase 7 — Blog clusters (12 articles, 36 URLs)
+
+Five wall-mounted, four cassette, three corporate articles, each linking to its service pages
+and receiving links back. Existing 48 articles are audited for overlap first; anything that
+duplicates a planned article is updated instead of adding a competitor page.
+
+### Phase 8–10 — Multilingual, QA, ongoing
+
+Translations are written within each phase (not batched at the end) because the MS and ZH
+versions are what makes these pages rank locally. Then: full QA sweep, then Search Console-led
+expansion.
+
+## 3. Definition of done, every phase
+
+- `tsc --noEmit`, `eslint`, `npm run build` clean; page count increases by the expected number.
+- `audit-prices` and `audit-bulk-pricing` PASS; no new `RM` figure exists outside the master list.
+- Every new page has a unique title, description, H1, breadcrumb, canonical,
+  reciprocal hreflang across EN/MS/ZH, and schema that matches visible content.
+- `.qa/crawl` 0 broken links, 0 orphans; `.qa/seo` 0 duplicate titles/descriptions;
+  `.qa/schema` 0 collisions; `.qa/a11y` 0 issues; `.qa/search` passes.
+- Pricing thresholds re-tested at 4, 5, 9, 10, 19, 20, 49, 50, 99, 100, 199, 200, 499, 500 for
+  both systems, plus mixed-HP and mixed-service orders.
+- Live verification on production after deploy (status 200, correct canonical, correct prices).
+
+## 4. Decisions I need before building
+
+1. **Wall-mounted 4.0 / 5.0 HP pages** — brief lists them, but those units do not exist and the
+   owner deleted them from the sheet on 30 Nov. Plan: skip. Confirm.
+2. **Cassette bulk prices** — publish the four-band tables exactly as given in the brief
+   (this is the first time they appear in the sheet)? Confirm, or supply revised figures.
+3. **Wall bulk presentation** — keep the HP-aware ladder (105/140 for 1.0–1.5 HP, 123/184 for
+   2.0–2.5, 149/219 for 3.0–3.5) rather than one flat 105/140 for every wall unit. Confirm.
+4. **Local pages** — six pilots only, extended on data. Confirm, or name the areas you want first.
+5. **Analytics** — GA4 and Search Console IDs are still placeholders; the brief's tracking
+   section cannot be completed until they are supplied.
+
+## 5. What happens the moment this is approved
+
+Phase 2 ships first: the two equipment-type hubs, their eight service pages, the navigation
+entry, and the selector blocks on the three existing pages — 30 new URLs across three
+languages, with the full QA sweep and live verification before Phase 3 starts.
