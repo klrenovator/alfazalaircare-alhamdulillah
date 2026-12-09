@@ -72,10 +72,10 @@ function clarifyingQuestion(response: SearchResponse, locale: Locale, history: A
             ? "Bila ia bermula, dan adakah ia berlaku sepanjang masa atau hanya pada waktu malam atau petang panas?"
             : "什么时候开始的？是一直发生，还是只在夜间或午后炎热时出现？"
         : locale === "en"
-          ? "To narrow it down: which brand and horsepower is the unit, and is it a wall-mounted, cassette or window type?"
+          ? "To narrow it down: which brand and horsepower is the unit, and is it a wall-mounted or cassette type?"
           : locale === "ms"
-            ? "Untuk mengecilkan skop: jenama dan kuasa kuda unit itu, dan jenisnya dinding, cassette atau tingkap?"
-            : "为了缩小范围：这台空调是什么品牌、几匹？壁挂、天花嵌入式还是窗式？";
+            ? "Untuk mengecilkan skop: jenama dan kuasa kuda unit itu, dan jenisnya dinding atau cassette?"
+            : "为了缩小范围：这台空调是什么品牌、几匹？壁挂还是天花嵌入式？";
     case "sizing":
       return locale === "en"
         ? "How large is the room in square metres, is it a bedroom or living room, and does the afternoon sun hit the window?"

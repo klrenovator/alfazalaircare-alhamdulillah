@@ -14,7 +14,7 @@
 | Field | Status | Current placeholder |
 | --- | --- | --- |
 | Phone / WhatsApp | **PENDING** | `+60 12-345 6789` (`60123456789`) |
-| Email | **PENDING** | none published |
+| Email | **DECIDED** | `hello@alfazalaircare.com` — published, mailbox still to be confirmed by the owner |
 | Business address | **PENDING** | none published |
 
 **Owner's words:** *"Phone no, address, email mein bad mein confirm krun ga."*
@@ -34,25 +34,32 @@ the `HVACBusiness` schema and the footer.
 
 ---
 
-## 2. Pricing — **DECIDED: keep the acservice.my reference figures**
+## 2. Pricing — **DECIDED: the master Google Sheet is the only source**
 
-**Owner's words:** *"Prices filhal a [service.com] wali website ki rakhen bad mein dekhen gy
-agr change krni hui to."*
+**Owner's words:** *"Jo sheet pr hy wo final hy"* and
+*"Jo sheet mein cross lga hy wo add ni krna website pr."*
 
-- The published figures stay as they are: routine service RM 99, chemical wash RM 160,
-  chemical overhaul RM 220, installation RM 250 (labour, 1.0–1.5 HP wall unit),
-  R32 gas top-up RM 130, diagnostic RM 88.
-- Source of truth: `lib/content/pricing.ts`. Figures were transcribed from
-  **acservice.my/aircond-service-price** (verified 30 Nov 2026) — see
-  `docs/phase-1-discovery-research.md` §4 for the full tables.
-- The "preview pricing — pending owner approval" notice stays on the page until the
-  owner signs off. Removing the notice is a **one-line change**, not a content rewrite.
-- **Never invent a price that is not in the source table.** If a service has no verified
-  figure (e.g. maintenance contracts), show "quoted per site" instead of a number.
-
-**When the owner supplies real prices:** edit only `lib/content/pricing.ts` and the
-matching strings in `components/pages/pricing-page.tsx`; the price table, the home page
-highlights, and the service-detail price chips all read from the same source.
+- The **Google Sheet** (`1mO1dPbcvOs1KWfCTKcZ1qqBgBVK4hr_wJhDv8eYjUdo`, tab `Price List`)
+  is the single source of truth. Rows carrying a red cross are withheld and never render
+  anywhere public; the cross symbol itself never appears on the site.
+- On the site those rows live in `lib/pricing/price-list.json` and are read through
+  `lib/pricing/index.ts` (`publicRows`, `withheldRows`, `relocationQuotes`,
+  `installationInclusions`). The price page, service pages, home page, area and brand
+  pages, FAQs, guides, calculators, JSON-LD and `/llms.txt` all read that one table.
+- Approved starting figures today, per unit in RM: normal servicing 120 / 140 / 170 for
+  wall-mounted 1.0–1.5 / 2.0–2.5 / 3.0–3.5 HP and 160 / 200 / 230 / 290 for cassette;
+  chemical wash 160 / 210 / 250 and 190 / 230 / 270 / 320; chemical overhaul 640 / 780 /
+  890 and 780 / 880 / 1,070 / 1,250; new installation 360 / 420 / 460 and 390 / 450 / 520 /
+  580 / 650; dismantling 120 / 150 / 180 and cassette 200 / 280 / 350; gas R22 RM 2.50 and
+  R32 / R410A RM 3.00 per PSI; annual contracts from RM 399 to RM 3,999.
+- **No preview notice any more.** The owner has approved the figures, so neither the home
+  page nor the price page carries a "pending owner approval" line. Both state the
+  inclusions and the conditions that move the final figure instead.
+- Relocation is always dismantling + RM 50 transport + installation, and chemical overhaul
+  is always dismantling + chemical service + reinstallation — computed from the rows,
+  never typed by hand.
+- **Never invent a price that is not in the sheet.** A machine type or capacity with no
+  approved row shows "quoted after inspection" / "please contact our team for a quotation".
 
 ---
 

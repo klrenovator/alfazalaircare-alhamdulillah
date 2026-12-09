@@ -77,7 +77,7 @@ const post: BlogPost = {
       {
         heading: "What to expect on the invoice",
         paragraphs: [
-          "Our standard installation is RM 250 for a wall unit, which includes seven feet of pipe, wiring and drain, the vacuum, and the commissioning test. Beyond seven feet, or with a bracket, an extra electrical point or a second-storey outdoor position, those are separate line items.",
+          "Our standard installation is RM 360 for a wall-mounted 1.0–1.5 HP unit, which includes the standard bracket, the power switch, seven feet of copper, seven feet of wiring, ten feet of drain and ten feet of insulation, the vacuum, and the commissioning test. Anything beyond that — a larger capacity, an extra electrical point or a second-storey outdoor position — is a separate line item quoted before the visit.",
           "Ask for those extras to be quoted before the visit, not discovered at 4 pm when the room is already drilled.",
         ],
       },
@@ -158,7 +158,7 @@ const post: BlogPost = {
       {
         heading: "Apa yang dijangka pada invois",
         paragraphs: [
-          "Pemasangan standard kami RM 250 untuk unit dinding, termasuk tujuh kaki paip, pendawaian dan saliran, vakum, serta ujian pentauliahan. Melebihi tujuh kaki, atau dengan braket, titik elektrik tambahan atau kedudukan unit luar di tingkat dua, itu item berasingan.",
+          "Pemasangan standard kami RM 360 untuk unit dinding 1.0–1.5 HP, termasuk braket standard, suis kuasa, tujuh kaki tembaga, tujuh kaki pendawaian, sepuluh kaki saliran dan sepuluh kaki penebat, vakum, serta ujian pentauliahan. Apa-apa melebihi itu — kapasiti lebih besar, titik elektrik tambahan atau kedudukan unit luar di tingkat dua — ialah item berasingan yang disebut harga sebelum lawatan.",
           "Minta item tambahan itu disebut harga sebelum lawatan, bukan ditemui pada pukul 4 petang ketika bilik sudah digerudi.",
         ],
       },
@@ -239,7 +239,7 @@ const post: BlogPost = {
       {
         heading: "单子上该有什么",
         paragraphs: [
-          "我们的标准安装是 RM 250，壁挂机，含七英尺铜管、电线、排水、抽真空和调试。超过七英尺，或者要支架、加电源点、室外机装到二楼，都是另外列的项目。",
+          "标准安装为 RM 360，壁挂 1.0–1.5 匹，含标准支架、电源开关、七英尺铜管、七英尺电线、十英尺排水与十英尺保温、抽真空与调试。超出这些的 —— 更大匹数、加电源点、室外机装到二楼 —— 属于另外列项，会在上门前先报价。",
           "请在上门前把这些加项问清楚价，不要等到下午四点、墙已经打了才发现。",
         ],
       },

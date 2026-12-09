@@ -49,7 +49,7 @@ export const faqs: Localized<Faq[]> = {
     {
       question: "Which brands do you work on?",
       answer:
-        "All common wall-mounted, cassette and window units sold in Malaysia. For very old or discontinued models, parts availability may decide whether a repair makes sense — we will tell you honestly before you commit.",
+        "All common wall-mounted and cassette units sold in Malaysia. For very old or discontinued models, parts availability may decide whether a repair makes sense — we will tell you honestly before you commit.",
     },
     {
       question: "Do you cover commercial premises?",
@@ -111,7 +111,7 @@ export const faqs: Localized<Faq[]> = {
     {
       question: "Jenama apa yang anda kerjakan?",
       answer:
-        "Semua unit dinding, cassette dan tingkap biasa yang dijual di Malaysia. Untuk model sangat lama atau dihentikan, ketersediaan alat ganti mungkin menentukan sama ada pembaikan wajar — kami akan beritahu dengan jujur sebelum anda komited.",
+        "Semua unit dinding dan cassette biasa yang dijual di Malaysia. Untuk model sangat lama atau dihentikan, ketersediaan alat ganti mungkin menentukan sama ada pembaikan wajar — kami akan beritahu dengan jujur sebelum anda komited.",
     },
     {
       question: "Adakah anda meliputi premis komersial?",
@@ -173,7 +173,7 @@ export const faqs: Localized<Faq[]> = {
     {
       question: "你们处理哪些品牌？",
       answer:
-        "马来西亚常见的壁挂、天花与窗式机都能处理。对于极旧或已停产的机型，零件供应可能是能否维修的关键 —— 我们会在您决定前如实告知。",
+        "马来西亚常见的壁挂与天花机都能处理。对于极旧或已停产的机型，零件供应可能是能否维修的关键 —— 我们会在您决定前如实告知。",
     },
     {
       question: "服务商业场所吗？",

@@ -316,7 +316,7 @@ export const repair: ServiceContent = {
       {
         question: "Do you repair all brands?",
         answer:
-          "We work on all common split, cassette and window units sold in Malaysia. For very old or discontinued models, parts availability may be the deciding factor — we will say so up front.",
+          "We work on all common split and cassette units sold in Malaysia. For very old or discontinued models, parts availability may be the deciding factor — we will say so up front.",
       },
       {
         question: "What if you cannot find the fault?",
@@ -343,7 +343,7 @@ export const repair: ServiceContent = {
       {
         question: "Adakah anda membaiki semua jenama?",
         answer:
-          "Kami bekerja pada semua unit split, cassette dan tingkap biasa yang dijual di Malaysia. Untuk model sangat lama atau dihentikan, ketersediaan alat ganti mungkin faktor penentu — kami akan beritahu di awal.",
+          "Kami bekerja pada semua unit split dan cassette biasa yang dijual di Malaysia. Untuk model sangat lama atau dihentikan, ketersediaan alat ganti mungkin faktor penentu — kami akan beritahu di awal.",
       },
       {
         question: "Bagaimana jika kerosakan tidak ditemui?",
@@ -370,7 +370,7 @@ export const repair: ServiceContent = {
       {
         question: "所有品牌都修吗？",
         answer:
-          "马来西亚常见的分体、天花与窗式机我们都会处理。对于极旧或已停产机型，零件供应可能是关键 —— 我们会事先说明。",
+          "马来西亚常见的分体与天花机我们都会处理。对于极旧或已停产机型，零件供应可能是关键 —— 我们会事先说明。",
       },
       {
         question: "如果找不到故障呢？",

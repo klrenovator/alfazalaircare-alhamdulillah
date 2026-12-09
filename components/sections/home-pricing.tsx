@@ -13,7 +13,7 @@ const heading = {
     description:
       "These are the starting prices for the most common jobs in the Klang Valley. Every line states what is included, and the final figure is confirmed on site before any work starts.",
     cta: "See the full price list",
-    note: "Preview pricing — final publication pending owner approval. Conditions that change the price are listed on the price page.",
+    note: "Every figure is per unit, in Ringgit Malaysia, and confirmed in writing before work starts. Conditions that change the price are listed on the price page.",
     warranty: "Written workmanship warranty on every job",
   },
   ms: {
@@ -22,7 +22,7 @@ const heading = {
     description:
       "Ini harga permulaan untuk kerja paling biasa di Lembah Klang. Setiap baris menyatakan apa yang termasuk, dan jumlah akhir disahkan di lokasi sebelum kerja bermula.",
     cta: "Lihat senarai harga penuh",
-    note: "Harga pratonton — penerbitan akhir menunggu kelulusan pemilik. Syarat yang mengubah harga disenaraikan di halaman harga.",
+    note: "Setiap angka adalah seunit, dalam Ringgit Malaysia, dan disahkan secara bertulis sebelum kerja bermula. Syarat yang mengubah harga disenaraikan di halaman harga.",
     warranty: "Waranti kerja bertulis pada setiap kerja",
   },
   zh: {
@@ -31,7 +31,7 @@ const heading = {
     description:
       "以下是巴生谷最常见工程项目的起价。每一项都注明包含内容，最终金额会在动工前于现场确认。",
     cta: "查看完整价目表",
-    note: "预览价格 —— 正式发布待业主核准。影响价格的条件列在价格页。",
+    note: "所有价格以马币按台计算，动工前以书面确认。影响价格的条件列在价格页。",
     warranty: "每项工程均附书面施工保修",
   },
 };

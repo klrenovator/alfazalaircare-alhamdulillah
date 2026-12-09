@@ -255,7 +255,7 @@ export function QuoteForm({ locale, defaultService, className }: QuoteFormProps)
           </Select>
         </Field>
 
-        <Field label={t.form.units} htmlFor="quote-property" error={errors.propertyType}>
+        <Field label={t.form.propertyType} htmlFor="quote-property" error={errors.propertyType}>
           <Select
             id="quote-property"
             name="propertyType"

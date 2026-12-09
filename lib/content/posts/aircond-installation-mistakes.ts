@@ -231,7 +231,7 @@ const post: BlogPost = {
         heading: "Lima peraturan yang wajar diingat",
         paragraphs: [
           "Vakum, jangan bilas. Cas mengikut panjang paip sebenar. Salirkan secara graviti, sentiasa ke bawah. Beri unit luar udara. Uji dengan alat, bukan dengan tangan di depan lubang angin.",
-          "Tiada satu pun daripada ini menambah banyak pada harga pemasangan yang baik. Semuanya menambah tahun pada mesin — dan perbezaan antara pemasangan RM 250 dan RM 199 biasanya salah satu daripada lima ini.",
+          "Tiada satu pun daripada ini menambah banyak pada harga pemasangan yang baik. Semuanya menambah tahun pada mesin — dan perbezaan antara pemasangan RM 360 dan RM 199 biasanya salah satu daripada lima ini.",
         ],
       },
       {
@@ -349,7 +349,7 @@ const post: BlogPost = {
         heading: "值得记住的五条",
         paragraphs: [
           "抽真空，别吹管。按实际管长充填。排水靠重力，永远向下。给室外机留风。用仪表验收，不是用手放在出风口前面。",
-          "这五条，好安装里一条也加不了多少钱。它们加的是机器的年份 —— 而 RM 250 和 RM 199 的差别，通常就是这五条里的某一条。",
+          "这五条，好安装里一条也加不了多少钱。它们加的是机器的年份 —— 而 RM 360 和 RM 199 的差别，通常就是这五条里的某一条。",
         ],
       },
       {
