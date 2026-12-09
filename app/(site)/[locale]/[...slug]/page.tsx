@@ -17,6 +17,7 @@ import { BrandDetailPage } from "@/components/pages/brand-detail";
 import { ServiceDetailPage } from "@/components/pages/service-detail";
 import { UnitSystemPage } from "@/components/pages/unit-system-page";
 import { UnitServicePage } from "@/components/pages/unit-service-page";
+import { BulkServicePage } from "@/components/pages/bulk-service-page";
 import { BulkSystemPage } from "@/components/pages/bulk-system-page";
 import { ServicesIndexPage } from "@/components/pages/services-index";
 import { categories, getCategory, postBySlug, posts } from "@/lib/content/blog";
@@ -36,6 +37,7 @@ import { routes, type RouteKey } from "@/lib/i18n/routes";
 import { unitSystemByRoute, unitSystemCopy, unitSystems, type UnitSystemKey } from "@/lib/content/unit-systems";
 import { type UnitServiceKey, unitServiceByRoute, unitServiceMeta } from "@/lib/content/unit-services";
 import { unitServiceCopyTable } from "@/lib/content/unit-services-index";
+import { bulkServiceCopy, bulkServicePages } from "@/lib/content/bulk-services";
 import { bulkSystemCopy, bulkSystemMeta } from "@/lib/content/bulk-systems";
 
 /**
@@ -59,6 +61,7 @@ type PageKind =
   | { kind: "pricing" }
   | { kind: "bulk" }
   | { kind: "bulkSystem"; system: "wall" | "cassette" }
+  | { kind: "bulkService"; page: "chemicalWash" | "routine" }
   | { kind: "services" }
   | { kind: "service"; route: RouteKey }
   | { kind: "unitSystem"; system: UnitSystemKey }
@@ -114,6 +117,10 @@ function resolve(locale: Locale, slug: string[]): PageKind | null {
         return { kind: "bulkSystem", system: "wall" };
       case "bulkCassette":
         return { kind: "bulkSystem", system: "cassette" };
+      case "bulkChemicalWash":
+        return { kind: "bulkService", page: "chemicalWash" };
+      case "bulkRoutineServicing":
+        return { kind: "bulkService", page: "routine" };
       case "wallMountServicing":
       case "cassetteServicing": {
         const system = unitSystemByRoute(key);
@@ -210,7 +217,17 @@ export function generateStaticParams() {
 const staticMeta: Record<
   Exclude<
     PageKind["kind"],
-    "service" | "problem" | "post" | "legal" | "area" | "category" | "brand" | "unitSystem" | "unitService" | "bulkSystem"
+    | "service"
+    | "problem"
+    | "post"
+    | "legal"
+    | "area"
+    | "category"
+    | "brand"
+    | "unitSystem"
+    | "unitService"
+    | "bulkSystem"
+    | "bulkService"
   >,
   { key: RouteKey; copy: Record<Locale, { title: string; description: string }> }
 > = {
@@ -461,6 +478,15 @@ export async function generateMetadata({
         description: serpDescription({ primary: copy.description }),
       });
     }
+    case "bulkService": {
+      const copy = bulkServiceCopy[page.page][locale];
+      return localizedMetadata({
+        locale,
+        key: bulkServicePages[page.page].route,
+        title: serpTitle(copy.title),
+        description: serpDescription({ primary: copy.description }),
+      });
+    }
     case "unitService": {
       const copy = unitServiceCopyTable[page.system][page.service][locale];
       return localizedMetadata({
@@ -647,6 +673,8 @@ export default async function InnerPage({
       );
     case "bulkSystem":
       return <BulkSystemPage locale={locale} systemKey={page.system} />;
+    case "bulkService":
+      return <BulkServicePage locale={locale} pageKey={page.page} />;
     case "service": {
       const service = serviceByRoute[page.route];
       if (!service) notFound();

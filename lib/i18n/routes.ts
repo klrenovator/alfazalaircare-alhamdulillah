@@ -105,6 +105,18 @@ export const routes = {
     zh: "ceiling-cassette-aircond-bulk-servicing",
   },
 
+  /** One service at volume, both equipment systems, wash or routine only. */
+  bulkChemicalWash: {
+    en: "bulk-aircond-chemical-wash",
+    ms: "servis-pukal-aircond-cuci-kimia",
+    zh: "bulk-aircond-chemical-wash",
+  },
+  bulkRoutineServicing: {
+    en: "bulk-aircond-routine-servicing",
+    ms: "servis-pukal-aircond-servis-rutin",
+    zh: "bulk-aircond-routine-servicing",
+  },
+
   // ── Brands ────────────────────────────────────────────────────────────────
   brands: { en: "brands", ms: "jenama", zh: "brands" },
 

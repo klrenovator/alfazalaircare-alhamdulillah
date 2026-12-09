@@ -304,6 +304,8 @@ export function GET() {
     `- [Bulk air-cond servicing, 20+ units](${siteUrl}/aircond-bulk-servicing): published 20–49 and 50–99 unit rates, written quotations from 100 units.`,
     `- [Wall-mounted bulk rates](${siteUrl}/wall-mounted-aircond-bulk-servicing): the HP-aware ladder, band by band.`,
     `- [Ceiling cassette bulk rates](${siteUrl}/ceiling-cassette-aircond-bulk-servicing): all four cassette bands, 1.0–1.5 to 4.0–6.0 HP.`,
+    `- [Bulk chemical wash](${siteUrl}/bulk-aircond-chemical-wash): the wash column only, wall and cassette, staged over nights.`,
+    `- [Bulk routine servicing](${siteUrl}/bulk-aircond-routine-servicing): the normal-service column only, with visit rhythm guidance.`,
     ...unitServicePagesSection(),
     `- [Calculators](${siteUrl}/aircon-calculators)`,
     `- [Contact](${siteUrl}/contact)`,

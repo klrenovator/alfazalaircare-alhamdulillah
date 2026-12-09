@@ -53,10 +53,16 @@ const cassetteNote: Record<Locale, string> = {
 export function BulkPricingCalculator({
   locale,
   system = "wall",
+  fixedService,
+  title,
 }: {
   locale: Locale;
   /** Cassette uses its own ladder and its own four capacity bands. */
   system?: "wall" | "cassette";
+  /** Locks the calculator to one service on the service-specific bulk pages. */
+  fixedService?: BulkServiceKey;
+  /** Heading override — a wash-only page should not say "servicing estimate". */
+  title?: string;
 }) {
   const c = bulkPageCopy[locale];
   const isCassette = system === "cassette";
@@ -64,8 +70,12 @@ export function BulkPricingCalculator({
     ? cassetteBulkCapacities
     : bulkCapacities;
   const [units, setUnits] = React.useState(30);
-  const [service, setService] = React.useState<BulkServiceKey>("servicing");
-  const [capacity, setCapacity] = React.useState<string>(isCassette ? "c15" : "w15");
+  const [service, setService] = React.useState<BulkServiceKey>(
+    fixedService ?? "servicing",
+  );
+  const [capacity, setCapacity] = React.useState<string>(
+    isCassette ? "c15" : "w15",
+  );
 
   const quote = isCassette
     ? cassetteQuoteForUnits(units, service, capacity as CassetteCapacityId)
@@ -88,7 +98,7 @@ export function BulkPricingCalculator({
               <Calculator aria-hidden className="size-4.5" />
             </span>
             <h3 className="font-display text-lg font-extrabold tracking-tight text-ink-950">
-              {c.calculatorTitle}
+              {title ?? c.calculatorTitle}
             </h3>
           </div>
 
@@ -108,7 +118,11 @@ export function BulkPricingCalculator({
             value={Number.isFinite(units) ? units : ""}
             onChange={(event) => {
               const next = Number(event.target.value);
-              setUnits(Number.isFinite(next) ? Math.min(5000, Math.max(1, Math.round(next))) : 1);
+              setUnits(
+                Number.isFinite(next)
+                  ? Math.min(5000, Math.max(1, Math.round(next)))
+                  : 1,
+              );
             }}
             className="mt-2 h-12 w-full rounded-xl border border-ink-200 bg-white px-3.5 font-display text-lg font-bold text-ink-950 outline-none transition focus-visible:border-brand-500 focus-visible:ring-2 focus-visible:ring-ring"
           />
@@ -138,7 +152,12 @@ export function BulkPricingCalculator({
             <legend className="text-[11px] font-bold uppercase tracking-[0.14em] text-ink-500">
               {c.calculatorCapacity}
             </legend>
-            <div className={cn("mt-2 grid gap-2", isCassette ? "grid-cols-2" : "grid-cols-3")}>
+            <div
+              className={cn(
+                "mt-2 grid gap-2",
+                isCassette ? "grid-cols-2" : "grid-cols-3",
+              )}
+            >
               {capacities.map((option) => (
                 <button
                   key={option.id}
@@ -146,7 +165,9 @@ export function BulkPricingCalculator({
                   aria-pressed={capacity === option.id}
                   onClick={() => {
                     setCapacity(option.id);
-                    trackEvent("bulk_calculator_capacity", { capacity: option.id });
+                    trackEvent("bulk_calculator_capacity", {
+                      capacity: option.id,
+                    });
                   }}
                   className={cn(
                     "rounded-xl border px-2 py-2.5 text-[12px] font-semibold transition",
@@ -161,37 +182,47 @@ export function BulkPricingCalculator({
             </div>
           </fieldset>
 
-          <fieldset className="mt-5">
-            <legend className="text-[11px] font-bold uppercase tracking-[0.14em] text-ink-500">
-              {c.calculatorService}
-            </legend>
-            <div className="mt-2 grid grid-cols-2 gap-2">
-              {(
-                [
-                  { key: "servicing" as BulkServiceKey, label: c.calculatorNormal },
-                  { key: "chemicalWash" as BulkServiceKey, label: c.calculatorWash },
-                ] as const
-              ).map((option) => (
-                <button
-                  key={option.key}
-                  type="button"
-                  aria-pressed={service === option.key}
-                  onClick={() => {
-                    setService(option.key);
-                    trackEvent("bulk_calculator_service", { service: option.key });
-                  }}
-                  className={cn(
-                    "rounded-xl border px-3 py-2.5 text-[13px] font-semibold transition",
-                    service === option.key
-                      ? "border-brand-600 bg-brand-50 text-brand-800"
-                      : "border-border bg-white text-ink-600 hover:border-brand-300",
-                  )}
-                >
-                  {option.label}
-                </button>
-              ))}
-            </div>
-          </fieldset>
+          {fixedService ? null : (
+            <fieldset className="mt-5">
+              <legend className="text-[11px] font-bold uppercase tracking-[0.14em] text-ink-500">
+                {c.calculatorService}
+              </legend>
+              <div className="mt-2 grid grid-cols-2 gap-2">
+                {(
+                  [
+                    {
+                      key: "servicing" as BulkServiceKey,
+                      label: c.calculatorNormal,
+                    },
+                    {
+                      key: "chemicalWash" as BulkServiceKey,
+                      label: c.calculatorWash,
+                    },
+                  ] as const
+                ).map((option) => (
+                  <button
+                    key={option.key}
+                    type="button"
+                    aria-pressed={service === option.key}
+                    onClick={() => {
+                      setService(option.key);
+                      trackEvent("bulk_calculator_service", {
+                        service: option.key,
+                      });
+                    }}
+                    className={cn(
+                      "rounded-xl border px-3 py-2.5 text-[13px] font-semibold transition",
+                      service === option.key
+                        ? "border-brand-600 bg-brand-50 text-brand-800"
+                        : "border-border bg-white text-ink-600 hover:border-brand-300",
+                    )}
+                  >
+                    {option.label}
+                  </button>
+                ))}
+              </div>
+            </fieldset>
+          )}
         </div>
 
         {/* Result */}
