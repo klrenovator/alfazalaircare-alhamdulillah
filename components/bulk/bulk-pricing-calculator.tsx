@@ -3,7 +3,13 @@
 import * as React from "react";
 import { ArrowRight, Calculator } from "lucide-react";
 import { bulkPageCopy } from "@/lib/content/bulk-servicing";
-import { quoteForUnits, tierRangeLabel, type BulkServiceKey } from "@/lib/pricing/bulk";
+import {
+  bulkCapacities,
+  quoteForUnits,
+  tierRangeLabel,
+  type BulkCapacityId,
+  type BulkServiceKey,
+} from "@/lib/pricing/bulk";
 import type { Locale } from "@/lib/i18n/config";
 import { track } from "@vercel/analytics";
 import { readStoredConsent } from "@/lib/consent";
@@ -37,8 +43,9 @@ export function BulkPricingCalculator({ locale }: { locale: Locale }) {
   const c = bulkPageCopy[locale];
   const [units, setUnits] = React.useState(30);
   const [service, setService] = React.useState<BulkServiceKey>("servicing");
+  const [capacity, setCapacity] = React.useState<BulkCapacityId>("w15");
 
-  const quote = quoteForUnits(units, service);
+  const quote = quoteForUnits(units, service, capacity);
   const tierLabel = tierRangeLabel(quote.tier, unitWord[locale]);
   const isQuotation = quote.perUnit === null;
 
@@ -102,6 +109,33 @@ export function BulkPricingCalculator({ locale }: { locale: Locale }) {
 
           <fieldset className="mt-6">
             <legend className="text-[11px] font-bold uppercase tracking-[0.14em] text-ink-500">
+              {c.calculatorCapacity}
+            </legend>
+            <div className="mt-2 grid grid-cols-3 gap-2">
+              {bulkCapacities.map((option) => (
+                <button
+                  key={option.id}
+                  type="button"
+                  aria-pressed={capacity === option.id}
+                  onClick={() => {
+                    setCapacity(option.id);
+                    trackEvent("bulk_calculator_capacity", { capacity: option.id });
+                  }}
+                  className={cn(
+                    "rounded-xl border px-2 py-2.5 text-[12px] font-semibold transition",
+                    capacity === option.id
+                      ? "border-brand-600 bg-brand-50 text-brand-800"
+                      : "border-border bg-white text-ink-600 hover:border-brand-300",
+                  )}
+                >
+                  {option.label}
+                </button>
+              ))}
+            </div>
+          </fieldset>
+
+          <fieldset className="mt-5">
+            <legend className="text-[11px] font-bold uppercase tracking-[0.14em] text-ink-500">
               {c.calculatorService}
             </legend>
             <div className="mt-2 grid grid-cols-2 gap-2">
@@ -138,7 +172,9 @@ export function BulkPricingCalculator({ locale }: { locale: Locale }) {
           <p className="text-[11px] font-bold uppercase tracking-[0.14em] text-white/50">
             {c.calculatorTier}
           </p>
-          <p className="mt-1 font-display text-sm font-semibold text-brand-200">{tierLabel}</p>
+          <p className="mt-1 font-display text-sm font-semibold text-brand-200">
+            {tierLabel} · {quote.capacity.label}
+          </p>
 
           {isQuotation ? (
             <div className="mt-5">
@@ -178,6 +214,7 @@ export function BulkPricingCalculator({ locale }: { locale: Locale }) {
               trackEvent("bulk_calculator_to_form", {
                 units: quote.units,
                 service,
+                capacity,
                 tier: quote.tier.id,
               })
             }

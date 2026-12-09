@@ -13,7 +13,7 @@ import {
   unitTypeLabels,
   withheldRows,
 } from "@/lib/pricing";
-import { bulkMeta, quantityTiers } from "@/lib/pricing/bulk";
+import { bulkCapacities, bulkMeta, quantityTiers } from "@/lib/pricing/bulk";
 
 /**
  * /llms.txt — the machine-readable price card for AI assistants and crawlers.
@@ -74,25 +74,41 @@ function quantitySection(): string[] {
     "Below 20 units a percentage discount applies to the standard rate. From 20 units a fixed",
     "bulk rate replaces the discount entirely. The discount and the bulk rate are never combined.",
     "",
-    "| Units | Normal service | Chemical wash | Basis |",
-    "| --- | --- | --- | --- |",
+    "The ladder runs on every approved wall-mounted capacity band, each taking the same",
+    "percentage off its own standard rate (1.0–1.5 HP RM 120 / RM 160, 2.0–2.5 HP RM 140 /",
+    "RM 210, 3.0–3.5 HP RM 170 / RM 250). Derived rates are rounded to the nearest ringgit.",
+    "",
   ];
 
-  for (const tier of quantityTiers()) {
-    const range = tier.max === null ? `${tier.min}+` : `${tier.min}–${tier.max}`;
-    const normal = tier.rates ? ringgit(tier.rates.servicing) : QUOTATION;
-    const wash = tier.rates ? ringgit(tier.rates.chemicalWash) : QUOTATION;
-    const basis =
-      tier.pricing === "percent"
-        ? `${tier.discountPercent}% off the standard rate`
-        : basisLabel[tier.pricing];
-    lines.push(`| ${range} | ${normal} | ${wash} | ${basis} |`);
+  for (const capacity of bulkCapacities) {
+    lines.push(
+      `### Wall-mounted ${capacity.label}`,
+      "",
+      `Standard rate: ${ringgit(capacity.servicing)} normal service, ${ringgit(capacity.chemicalWash)} chemical wash.`,
+      "",
+      "| Units | Normal service | Chemical wash | Basis |",
+      "| --- | --- | --- | --- |",
+    );
+    for (const tier of quantityTiers(capacity.id)) {
+      if (tier.pricing !== "standard" && tier.pricing !== "percent" && tier.pricing !== "fixed") continue;
+      const range = tier.max === null ? `${tier.min}+` : `${tier.min}–${tier.max}`;
+      const normal = tier.rates ? ringgit(tier.rates.servicing) : QUOTATION;
+      const wash = tier.rates ? ringgit(tier.rates.chemicalWash) : QUOTATION;
+      const basis =
+        tier.pricing === "percent"
+          ? `${tier.discountPercent}% off the standard rate`
+          : basisLabel[tier.pricing];
+      lines.push(`| ${range} | ${normal} | ${wash} | ${basis} |`);
+    }
+    lines.push("");
   }
 
   lines.push(
     "",
-    "Rates are per unit, per visit, for standard wall-mounted units. Cassette, floor-standing and",
-    "high-HP units are priced from their own rows above and are never averaged into a bulk rate.",
+    "From 100 units upward every capacity band is quoted in writing — no published figure.",
+    "Rates are per unit, per visit, for standard wall-mounted units. Wall-mounted units above",
+    "3.5 HP, and all cassette, floor-standing and ducted units, are priced from their own rows",
+    "above and are never averaged into a bulk rate.",
     `Bulk pricing starts at ${bulkMeta.bulkStartsAt} units. From 100 units the job is quoted in writing after a site check.`,
     "",
   );
