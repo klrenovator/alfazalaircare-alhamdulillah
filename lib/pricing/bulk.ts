@@ -9,17 +9,26 @@ import data from "./bulk.json";
  *   1–4    standard rate, no discount
  *   5–9    5% off the standard rate
  *   10–19  10% off the standard rate
- *   20–49  fixed bulk rate
- *   50–99  fixed bulk rate
+ *   20–49  fixed bulk rate (12.5% off the standard rate)
+ *   50–99  fixed bulk rate (16.6667% off the standard rate)
  *   100+   quotation only — never a published fixed price
  *
+ * The ladder runs on every approved wall-mounted capacity band, each one taking
+ * the same percentage off *its own* standard rate: 1.0–1.5 HP (RM 120 / RM 160),
+ * 2.0–2.5 HP (RM 140 / RM 210) and 3.0–3.5 HP (RM 170 / RM 250). The
+ * 1.0–1.5 HP figures are the numbers the owner approved first and are pinned in
+ * `bulk.json`; the other capacity bands are derived, never typed by hand.
+ *
  * Bulk rates do not stack with the percentage discounts: once a job reaches 20
- * units the bulk rate replaces the discount entirely. The percentage tiers are
- * derived from the base rate (never typed by hand), and the fixed bulk rates are
- * the numbers the owner approved.
+ * units the bulk rate replaces the discount entirely.
+ *
+ * Wall-mounted units above 3.5 HP have no approved standard rate yet, so they
+ * are quoted after inspection — they are deliberately absent from `capacities`.
  */
 
 export type BulkServiceKey = "servicing" | "chemicalWash";
+
+export type BulkCapacityId = "w15" | "w25" | "w35";
 
 export type QuantityTierId =
   | "standard"
@@ -45,34 +54,97 @@ export interface QuantityTier {
   rates: Record<BulkServiceKey, number> | null;
 }
 
-export const bulkMeta = data.meta;
+export interface BulkCapacity {
+  id: BulkCapacityId;
+  /** Language-neutral, e.g. "2.0–2.5 HP". */
+  label: string;
+  servicing: number;
+  chemicalWash: number;
+}
 
-/** Standard published rates these tiers are calculated from. */
-export const bulkBaseRates: Record<BulkServiceKey, number> = {
-  servicing: data.base.servicing,
-  chemicalWash: data.base.chemicalWash,
+type BulkJson = {
+  meta: {
+    title: string;
+    source: string;
+    approved: string;
+    currency: string;
+    bulkStartsAt: number;
+    basis: string;
+    rounding?: string;
+    capacityExtension?: string;
+  };
+  capacities: { id: string; label: string; servicing: number; chemicalWash: number }[];
+  base: { servicing: number; chemicalWash: number; reference: string };
+  percentTiers: { min: number; max: number; discountPercent: number }[];
+  bulkTiers: {
+    id: string;
+    min: number;
+    max: number | null;
+    pricing: string;
+    discountPercent?: number;
+    fixed?: Record<string, { servicing: number; chemicalWash: number }>;
+  }[];
 };
 
-export const BULK_STARTS_AT: number = data.meta.bulkStartsAt;
+const json = data as unknown as BulkJson;
+
+export const bulkMeta = json.meta;
+
+/** Every approved wall-mounted capacity band the ladder runs on. */
+export const bulkCapacities: BulkCapacity[] = json.capacities.map((capacity) => ({
+  id: capacity.id as BulkCapacityId,
+  label: capacity.label,
+  servicing: capacity.servicing,
+  chemicalWash: capacity.chemicalWash,
+}));
+
+export const DEFAULT_CAPACITY: BulkCapacityId = "w15";
+
+export function isCapacityId(value: unknown): value is BulkCapacityId {
+  return bulkCapacities.some((capacity) => capacity.id === value);
+}
+
+export function capacityLabel(id: BulkCapacityId): string {
+  return bulkCapacities.find((capacity) => capacity.id === id)?.label ?? "";
+}
+
+function capacityRates(id: BulkCapacityId): Record<BulkServiceKey, number> {
+  const capacity = bulkCapacities.find((entry) => entry.id === id) ?? bulkCapacities[0];
+  return { servicing: capacity.servicing, chemicalWash: capacity.chemicalWash };
+}
+
+/** Standard published rates the ladder starts from — the 1.0–1.5 HP band. */
+export const bulkBaseRates: Record<BulkServiceKey, number> = {
+  servicing: json.base.servicing,
+  chemicalWash: json.base.chemicalWash,
+};
+
+export const BULK_STARTS_AT: number = json.meta.bulkStartsAt;
 
 const roundRinggit = (value: number) => Math.round(value);
 
-function percentRate(base: number, discountPercent: number) {
+/** Same percentage off the band's own standard rate, rounded to the ringgit. */
+function discountedRate(base: number, discountPercent: number) {
   return roundRinggit(base * (1 - discountPercent / 100));
 }
 
-/** Every tier in order, standard first. */
-export function quantityTiers(): QuantityTier[] {
+/**
+ * Every tier in order, standard first, for one capacity band.
+ * Call with no argument for the 1.0–1.5 HP band.
+ */
+export function quantityTiers(capacityId: BulkCapacityId = DEFAULT_CAPACITY): QuantityTier[] {
+  const base = capacityRates(capacityId);
+
   const standard: QuantityTier = {
     id: "standard",
     min: 1,
-    max: data.percentTiers[0] ? data.percentTiers[0].min - 1 : null,
+    max: json.percentTiers[0] ? json.percentTiers[0].min - 1 : null,
     pricing: "standard",
     discountPercent: 0,
-    rates: { ...bulkBaseRates },
+    rates: { ...base },
   };
 
-  const percent = data.percentTiers.map((tier): QuantityTier => {
+  const percent = json.percentTiers.map((tier): QuantityTier => {
     const id: QuantityTierId = tier.discountPercent === 5 ? "discount-5" : "discount-10";
     return {
       id,
@@ -81,14 +153,15 @@ export function quantityTiers(): QuantityTier[] {
       pricing: "percent",
       discountPercent: tier.discountPercent,
       rates: {
-        servicing: percentRate(bulkBaseRates.servicing, tier.discountPercent),
-        chemicalWash: percentRate(bulkBaseRates.chemicalWash, tier.discountPercent),
+        servicing: discountedRate(base.servicing, tier.discountPercent),
+        chemicalWash: discountedRate(base.chemicalWash, tier.discountPercent),
       },
     };
   });
 
-  const bulk = data.bulkTiers.map((tier): QuantityTier => {
+  const bulk = json.bulkTiers.map((tier): QuantityTier => {
     const fixed = tier.pricing === "fixed";
+    const pinned = tier.fixed?.[capacityId];
     return {
       id: tier.id as QuantityTierId,
       min: tier.min,
@@ -96,10 +169,12 @@ export function quantityTiers(): QuantityTier[] {
       pricing: tier.pricing as TierPricing,
       discountPercent: 0,
       rates: fixed
-        ? {
-            servicing: Number(tier.servicing),
-            chemicalWash: Number(tier.chemicalWash),
-          }
+        ? pinned
+          ? { servicing: pinned.servicing, chemicalWash: pinned.chemicalWash }
+          : {
+              servicing: discountedRate(base.servicing, tier.discountPercent ?? 0),
+              chemicalWash: discountedRate(base.chemicalWash, tier.discountPercent ?? 0),
+            }
         : null,
     };
   });
@@ -108,9 +183,9 @@ export function quantityTiers(): QuantityTier[] {
 }
 
 /** The tier a unit count falls into. Counts are whole units, minimum 1. */
-export function tierForQuantity(units: number): QuantityTier {
+export function tierForQuantity(units: number, capacityId: BulkCapacityId = DEFAULT_CAPACITY): QuantityTier {
   const count = Number.isFinite(units) ? Math.max(1, Math.floor(units)) : 1;
-  const tiers = quantityTiers();
+  const tiers = quantityTiers(capacityId);
   return (
     tiers.find((tier) => count >= tier.min && (tier.max === null || count <= tier.max)) ??
     tiers[tiers.length - 1]
@@ -119,6 +194,7 @@ export function tierForQuantity(units: number): QuantityTier {
 
 export interface QuantityQuote {
   tier: QuantityTier;
+  capacity: BulkCapacity;
   units: number;
   /** `null` when the tier is quotation-only. */
   perUnit: number | null;
@@ -128,13 +204,18 @@ export interface QuantityQuote {
   publishedBulkRate: boolean;
 }
 
-/** Per-unit and total for one service at a given unit count. */
-export function quoteForUnits(units: number, service: BulkServiceKey): QuantityQuote {
+/** Per-unit and total for one service, one capacity band, at a unit count. */
+export function quoteForUnits(
+  units: number,
+  service: BulkServiceKey,
+  capacityId: BulkCapacityId = DEFAULT_CAPACITY,
+): QuantityQuote {
   const count = Math.max(1, Math.floor(Number.isFinite(units) ? units : 1));
-  const tier = tierForQuantity(count);
+  const tier = tierForQuantity(count, capacityId);
   const perUnit = tier.rates ? tier.rates[service] : null;
   return {
     tier,
+    capacity: bulkCapacities.find((entry) => entry.id === capacityId) ?? bulkCapacities[0],
     units: count,
     perUnit,
     total: perUnit === null ? null : perUnit * count,
@@ -150,6 +231,32 @@ export function tierRangeLabel(tier: QuantityTier, unitWord = "units"): string {
 }
 
 /** The five bulk cards on the landing page: two fixed, three quotation-only. */
-export function publishedBulkTiers(): QuantityTier[] {
-  return quantityTiers().filter((tier) => tier.min >= BULK_STARTS_AT);
+export function publishedBulkTiers(capacityId: BulkCapacityId = DEFAULT_CAPACITY): QuantityTier[] {
+  return quantityTiers(capacityId).filter((tier) => tier.min >= BULK_STARTS_AT);
+}
+
+/** One ladder row with the rate for every capacity band — used by the page tables. */
+export interface LadderRow {
+  id: QuantityTierId;
+  min: number;
+  max: number | null;
+  pricing: TierPricing;
+  discountPercent: number;
+  /** Per capacity band, or `null` when the row is quotation-only. */
+  byCapacity: { capacity: BulkCapacity; rates: Record<BulkServiceKey, number> | null }[];
+}
+
+/** The whole ladder, band by band, in one structure. */
+export function ladderByCapacity(): LadderRow[] {
+  return quantityTiers(DEFAULT_CAPACITY).map((tier) => ({
+    id: tier.id,
+    min: tier.min,
+    max: tier.max,
+    pricing: tier.pricing,
+    discountPercent: tier.discountPercent,
+    byCapacity: bulkCapacities.map((capacity) => ({
+      capacity,
+      rates: quantityTiers(capacity.id).find((entry) => entry.id === tier.id)?.rates ?? null,
+    })),
+  }));
 }

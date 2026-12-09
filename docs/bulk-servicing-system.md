@@ -29,27 +29,40 @@ Both are statically generated through the existing catch-all route,
 turns it into tiers, quotes and labels. Nothing on the site types a bulk rate by
 hand.
 
-| Units | Normal service | Chemical wash | Basis |
-| --- | --- | --- | --- |
-| 1–4 | RM 120 | RM 160 | Standard rate |
-| 5–9 | RM 114 | RM 152 | 5% off standard (derived, not typed) |
-| 10–19 | RM 108 | RM 144 | 10% off standard (derived, not typed) |
-| 20–49 | RM 105 | RM 140 | Fixed bulk rate |
-| 50–99 | RM 100 | RM 135 | Fixed bulk rate |
-| 100–199 | Quotation | Quotation | Custom quotation |
-| 200–499 | Quotation | Quotation | Corporate quotation |
-| 500+ | Quotation | Quotation | Enterprise quotation |
+The same ladder runs on every **approved wall-mounted capacity band**. Each band
+takes the same percentage off *its own* standard rate; the 1.0–1.5 HP figures are
+pinned in `bulk.json` (they are the numbers approved first), every other band is
+derived and rounded to the nearest ringgit.
+
+| Units | 1.0–1.5 HP | 2.0–2.5 HP | 3.0–3.5 HP | Basis |
+| --- | --- | --- | --- | --- |
+| 1–4 | 120 / 160 | 140 / 210 | 170 / 250 | Standard rate |
+| 5–9 | 114 / 152 | 133 / 200 | 162 / 238 | 5% off that band's standard |
+| 10–19 | 108 / 144 | 126 / 189 | 153 / 225 | 10% off that band's standard |
+| 20–49 | 105 / 140 | 123 / 184 | 149 / 219 | 12.5% off that band's standard |
+| 50–99 | 100 / 135 | 117 / 175 | 142 / 208 | 16.6667% off that band's standard |
+| 100–199 | Quotation | Quotation | Quotation | Custom quotation |
+| 200–499 | Quotation | Quotation | Quotation | Corporate quotation |
+| 500+ | Quotation | Quotation | Quotation | Enterprise quotation |
+
+Rates are normal service / chemical wash, per unit, one visit. Wall-mounted
+4.0–5.0 HP and 5.5–6.0 HP rows exist in the master list but are `approved: false`,
+so they are **not** in the ladder: those units are quoted after inspection. The
+audit script fails if an unapproved HP ever appears as a capacity band.
 
 Rules enforced in code:
 
-- percentage discounts are **derived** from the master base rates (120/160), so a
-  master-rate change cannot leave stale 114/152 figures on the page;
+- percentage and bulk rates are **derived** from each band's standard rate (the
+  1.0–1.5 HP band is pinned), so a master-rate change cannot leave stale figures
+  on the page;
 - from 20 units the fixed bulk rate **replaces** the discount — the two are never
   added together, and no code path exists to stack them;
 - 100+ units have **no published figure anywhere** — not in the page, not in the
   calculator, not in schema, not in `/llms.txt`;
-- base rates are checked against the master price list by
-  `scripts/audit-bulk-pricing.mjs` (fails the audit if they drift).
+- base rates for every band are checked against the master price list by
+  `scripts/audit-bulk-pricing.mjs`, which also fails if a band's derived figures
+  drift from the recorded expected values, or if an unapproved HP row appears as
+  a capacity band.
 
 ### Landing page contents
 
@@ -169,17 +182,22 @@ must contain, phasing, frequency, contract red flags, comparing two quotes.
 2. **Lead notification.** `RESEND_API_KEY` + `QUOTE_NOTIFY_EMAIL` (and optionally
    `QUOTE_FROM_EMAIL`) must be set in Vercel for bulk requests to arrive by
    e-mail; until then they are only in the function logs.
-3. **Cassette / ceiling / floor bulk bands.** The page states the published bulk
-   rate is for standard wall-mounted units and that other types are priced from
+3. **Wall-mounted capacity bands.** Done (owner decision, 30 Nov 2026): the
+   ladder now applies to 1.0–1.5, 2.0–2.5 and 3.0–3.5 HP wall-mounted units at
+   the same percentage off each band's own standard rate. The 4.0–5.0 and
+   5.5–6.0 HP wall rows are still `approved: false` in the master list, so they
+   remain quotation-only until you approve those two standard rates.
+4. **Cassette / ceiling / floor bulk bands.** The page states the published bulk
+   rate is for approved wall-mounted bands and that other types are priced from
    their own rows. If you want volume bands for cassette units, that is a new
    pricing decision — give the figures and it can be added to `bulk.json`.
-4. **100+ pricing policy.** Confirmed as quotation-only; if you later want a
+5. **100+ pricing policy.** Confirmed as quotation-only; if you later want a
    published “from” figure for 100+, that is your call, not something this
    implementation will invent.
-5. **Site inspection / travel terms.** The page says travel is part of the
+6. **Site inspection / travel terms.** The page says travel is part of the
    quotation rather than a surprise. If you charge travel separately outside a
    radius, the exact wording should be confirmed.
-6. **Google Sheet.** Done: a `Bulk & Discounts` tab now sits in the master
+7. **Google Sheet.** Done: a `Bulk & Discounts` tab now sits in the master
    spreadsheet (`Alfazal_Air_Care_Simple_Price_List`) with the ladder and the
    stacking rules, so the quotation desk reads the same numbers as the site. The
    `Price List` and `Notes` tabs were left untouched. If the ladder changes,
@@ -198,7 +216,11 @@ must contain, phasing, frequency, contract red flags, comparing two quotes.
 
 ## 6. How to change the ladder later
 
-1. Edit `lib/pricing/bulk.json` only (rates, bands, the `bulkStartsAt` marker).
+1. Edit `lib/pricing/bulk.json` only (capacity bands, their standard rates, the
+   band percentages, or the `bulkStartsAt` marker). A new capacity band must also
+   have its expected figures added to `scripts/audit-bulk-pricing.mjs`, and its
+   carry-over to the page cards, calculator, schema offers and `/llms.txt` comes
+   automatically.
 2. Run `node scripts/audit-bulk-pricing.mjs` — it fails if bands overlap, if a
    100+ tier publishes a price, or if the base rates drift from the master list.
 3. Run `npm run build`. The page table, the five cards, the calculator, the schema

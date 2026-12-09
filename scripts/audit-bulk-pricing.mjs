@@ -8,11 +8,16 @@
  * `lib/pricing/bulk.json`. This script exists so that data can be checked
  * without a browser:
  *
- *   1. The base rates still match the master rate card (wall-mounted 1.0–1.5 HP).
- *   2. The percentage tiers still produce the approved figures (114/152, 108/144).
- *   3. The bulk tiers are the approved fixed rates (105/140, 100/135).
- *   4. Nothing above 99 units publishes a fixed price.
- *   5. The bands are contiguous — no gap, no overlap, no off-by-one at the
+ *   1. Every capacity band's base rate still matches the master rate card
+ *      (approved wall-mounted rows: 1.0–1.5, 2.0–2.5, 3.0–3.5 HP).
+ *   2. The percentage tiers still produce the approved figures on the 1.0–1.5 HP
+ *      band (114/152, 108/144) and the same percentages on every other band.
+ *   3. The bulk tiers are the approved fixed rates on 1.0–1.5 HP (105/140,
+ *      100/135), and the same 12.5% / 16.6667% off each other band's standard.
+ *   4. No capacity band publishes a rate for an HP row the owner has not
+ *      approved — 4.0–5.0 and 5.5–6.0 HP wall rows are `approved: false`.
+ *   5. Nothing above 99 units publishes a fixed price.
+ *   6. The bands are contiguous — no gap, no overlap, no off-by-one at the
  *      boundaries that generated this whole task (19/20, 49/50, 99/100).
  *
  * Failing here means a price on the live site no longer matches what the owner
@@ -36,49 +41,94 @@ const eq = (actual, expected, label) => {
   else fail(`${label}: expected ${expected}, found ${actual}`);
 };
 
+const round = (value) => Math.round(value);
+
 console.log("\nBulk servicing pricing audit\n");
 
 /* 1 ─ Base rates match the master rate card -------------------------------- */
-console.log("Base rates vs master rate card");
-for (const [category, key] of [
-  ["Normal Servicing", "servicing"],
-  ["Chemical Wash", "chemicalWash"],
-]) {
-  const row = master.rows.find(
-    (item) =>
-      item.category === category &&
-      item.unitType === "wall" &&
-      item.hp === "1.0–1.5" &&
-      item.approved === true,
-  );
-  if (!row) fail(`no approved ${category} wall 1.0–1.5 HP row in the master list`);
-  else eq(bulk.base[key], row.priceFrom, `${category} wall 1.0–1.5 HP`);
+console.log("Capacity bands vs master rate card");
+const hpOf = (capacity) => capacity.label.replace(/\s*HP$/, "");
+
+for (const capacity of bulk.capacities) {
+  for (const [category, key] of [
+    ["Normal Servicing", "servicing"],
+    ["Chemical Wash", "chemicalWash"],
+  ]) {
+    const row = master.rows.find(
+      (item) =>
+        item.category === category &&
+        item.unitType === "wall" &&
+        item.hp === hpOf(capacity) &&
+        item.approved === true,
+    );
+    if (!row) fail(`no approved ${category} wall ${capacity.label} row in the master list`);
+    else eq(capacity[key], row.priceFrom, `${category} wall ${capacity.label}`);
+  }
 }
 
-/* 2 ─ Percentage tiers ---------------------------------------------------- */
-console.log("\nPercentage tiers");
-const pct = Object.fromEntries(bulk.percentTiers.map((tier) => [tier.discountPercent, tier]));
-eq(pct[5]?.min, 5, "5% band starts at");
-eq(pct[5]?.max, 9, "5% band ends at");
-eq(pct[10]?.min, 10, "10% band starts at");
-eq(pct[10]?.max, 19, "10% band ends at");
+/* 1b ─ Unapproved HP rows must stay out of the ladder --------------------- */
+console.log("\nUnapproved wall-mounted HP rows");
+const unapprovedWall = master.rows.filter(
+  (item) =>
+    item.unitType === "wall" &&
+    item.approved !== true &&
+    (item.category === "Normal Servicing" || item.category === "Chemical Wash"),
+);
+const unapprovedHp = [...new Set(unapprovedWall.map((item) => item.hp))];
+for (const hp of unapprovedHp) {
+  if (bulk.capacities.some((capacity) => hpOf(capacity) === hp))
+    fail(`wall ${hp} HP is not approved but appears as a bulk capacity band`);
+  else pass(`wall ${hp} HP stays quotation-only (not in the ladder)`);
+}
 
-const round = (value) => Math.round(value);
-eq(round(bulk.base.servicing * 0.95), 114, "5% normal service per unit");
-eq(round(bulk.base.chemicalWash * 0.95), 152, "5% chemical wash per unit");
-eq(round(bulk.base.servicing * 0.9), 108, "10% normal service per unit");
-eq(round(bulk.base.chemicalWash * 0.9), 144, "10% chemical wash per unit");
+/* 2 ─ Percentage and bulk tiers, per capacity band ------------------------ */
+const pct = bulk.percentTiers.map((tier) => tier.discountPercent);
+const band20 = bulk.bulkTiers.find((tier) => tier.min === 20);
+const band50 = bulk.bulkTiers.find((tier) => tier.min === 50);
 
-/* 3 ─ Bulk tiers ---------------------------------------------------------- */
-console.log("\nBulk tiers");
-const byMin = Object.fromEntries(bulk.bulkTiers.map((tier) => [tier.min, tier]));
-eq(byMin[20]?.servicing, 105, "20–49 normal service");
-eq(byMin[20]?.chemicalWash, 140, "20–49 chemical wash");
-eq(byMin[50]?.servicing, 100, "50–99 normal service");
-eq(byMin[50]?.chemicalWash, 135, "50–99 chemical wash");
+const expected = {
+  w15: { 5: [114, 152], 10: [108, 144], 20: [105, 140], 50: [100, 135] },
+  w25: { 5: [133, 200], 10: [126, 189], 20: [123, 184], 50: [117, 175] },
+  w35: { 5: [162, 238], 10: [153, 225], 20: [149, 219], 50: [142, 208] },
+};
 
+for (const capacity of bulk.capacities) {
+  console.log(`\n${capacity.label} ladder`);
+  const pinned20 = band20.fixed?.[capacity.id];
+  const pinned50 = band50.fixed?.[capacity.id];
+
+  const derive = (discount, pinned, key) =>
+    pinned ? pinned[key] : round(capacity[key] * (1 - discount / 100));
+
+  const computed = {
+    5: pct.includes(5)
+      ? [round(capacity.servicing * 0.95), round(capacity.chemicalWash * 0.95)]
+      : null,
+    10: pct.includes(10)
+      ? [round(capacity.servicing * 0.9), round(capacity.chemicalWash * 0.9)]
+      : null,
+    20: [derive(band20.discountPercent, pinned20, "servicing"), derive(band20.discountPercent, pinned20, "chemicalWash")],
+    50: [derive(band50.discountPercent, pinned50, "servicing"), derive(band50.discountPercent, pinned50, "chemicalWash")],
+  };
+
+  for (const band of [5, 10, 20, 50]) {
+    const want = expected[capacity.id]?.[band];
+    if (!want) {
+      fail(`no expected figures recorded for ${capacity.label} at the ${band}% band`);
+      continue;
+    }
+    eq(computed[band][0], want[0], `${band}% band normal service (${capacity.id})`);
+    eq(computed[band][1], want[1], `${band}% band chemical wash (${capacity.id})`);
+  }
+}
+
+/* 3 ─ Nothing above 99 units publishes a figure --------------------------- */
+console.log("\nQuotation-only bands");
 for (const tier of bulk.bulkTiers.filter((item) => item.min >= 100)) {
-  const published = tier.servicing !== undefined || tier.chemicalWash !== undefined;
+  const published =
+    tier.servicing !== undefined ||
+    tier.chemicalWash !== undefined ||
+    tier.fixed !== undefined;
   if (published) fail(`${tier.id} publishes a fixed price; 100+ units must be quotation-only`);
   else pass(`${tier.id} is quotation-only`);
 }
@@ -131,10 +181,10 @@ const boundaries = [
   [5000, "enterprise-500"],
 ];
 
-for (const [units, expected] of boundaries) {
+for (const [units, want] of boundaries) {
   const actual = tierFor(units);
-  if (actual === expected) pass(`${units} units → ${expected}`);
-  else fail(`${units} units → expected ${expected}, resolved ${actual}`);
+  if (actual === want) pass(`${units} units → ${want}`);
+  else fail(`${units} units → expected ${want}, resolved ${actual}`);
 }
 
 console.log(

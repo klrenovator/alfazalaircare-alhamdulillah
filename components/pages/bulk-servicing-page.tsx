@@ -17,7 +17,12 @@ import { HomeCta } from "@/components/sections/home-cta";
 import { BulkPricingCalculator } from "@/components/bulk/bulk-pricing-calculator";
 import { BulkQuoteForm } from "@/components/bulk/bulk-quote-form";
 import { bulkFaqs, bulkPageCopy } from "@/lib/content/bulk-servicing";
-import { publishedBulkTiers, quantityTiers } from "@/lib/pricing/bulk";
+import {
+  BULK_STARTS_AT,
+  bulkCapacities,
+  ladderByCapacity,
+  type LadderRow,
+} from "@/lib/pricing/bulk";
 import { ringgit } from "@/lib/pricing";
 import { graph, getBreadcrumbSchema, getFaqSchema, getServiceSchema } from "@/lib/structured-data";
 import { href } from "@/lib/i18n/routes";
@@ -39,31 +44,52 @@ export function BulkServicingPage({ locale }: { locale: Locale }) {
   const faqs = bulkFaqs[locale];
   const path = href(locale, "bulkServicing");
 
-  const tiers = quantityTiers();
-  const bulkTiers = publishedBulkTiers();
-  const standardTier = tiers[0];
-  const fiveTier = tiers[1];
-  const tenTier = tiers[2];
-  const customTier = tiers.find((tier) => tier.id === "custom-100")!;
+  const ladder = ladderByCapacity();
+  const bulkTiers = ladder.filter((row) => row.min >= BULK_STARTS_AT);
 
   const quotationLabel =
     locale === "en" ? "Quotation" : locale === "ms" ? "Sebut harga" : "单独报价";
 
-  const ladderRows = [
-    { key: "standard", tier: standardTier, value: c.ladderStandardValue },
-    { key: "five", tier: fiveTier, value: c.ladderFiveValue },
-    { key: "ten", tier: tenTier, value: c.ladderTenValue },
-    { key: "bulk20", tier: tiers[3], value: null },
-    { key: "bulk50", tier: tiers[4], value: null },
-    { key: "custom", tier: customTier, value: quotationLabel },
-  ] as const;
+  const ladderRowLabels: Record<LadderRow["id"], string> = {
+    standard: c.ladderRows.standard,
+    "discount-5": c.ladderRows.five,
+    "discount-10": c.ladderRows.ten,
+    "bulk-20": c.ladderRows.bulk20,
+    "bulk-50": c.ladderRows.bulk50,
+    "custom-100": c.ladderRows.custom,
+    "corporate-200": c.ladderRows.custom,
+    "enterprise-500": c.ladderRows.custom,
+  };
 
-  const offers = [
-    { name: "20–49 units", price: 105 },
-    { name: "20–49 units — chemical wash", price: 140 },
-    { name: "50–99 units", price: 100 },
-    { name: "50–99 units — chemical wash", price: 135 },
-  ];
+  const ladderNoteByTier: Record<LadderRow["id"], string> = {
+    standard: c.ladderStandardValue,
+    "discount-5": c.ladderFiveValue,
+    "discount-10": c.ladderTenValue,
+    "bulk-20": c.cardBulkTag,
+    "bulk-50": c.cardBulkTag,
+    "custom-100": c.cardCustomTag,
+    "corporate-200": c.cardCustomTag,
+    "enterprise-500": c.cardCustomTag,
+  };
+
+  const ladderRows: LadderRow[] = ladder.slice(0, 6);
+
+  const offers = bulkTiers.flatMap((row) =>
+    row.byCapacity.flatMap((entry) =>
+      entry.rates
+        ? [
+            {
+              name: `${row.min}–${row.max} units · ${entry.capacity.label}`,
+              price: entry.rates.servicing,
+            },
+            {
+              name: `${row.min}–${row.max} units · ${entry.capacity.label} — chemical wash`,
+              price: entry.rates.chemicalWash,
+            },
+          ]
+        : [],
+    ),
+  );
 
   const serviceSchema = {
     ...getServiceSchema({
@@ -168,64 +194,110 @@ export function BulkServicingPage({ locale }: { locale: Locale }) {
           />
 
           <div className="mt-7 overflow-x-auto rounded-2xl border border-border bg-white shadow-soft">
-            <table className="w-full border-collapse text-left">
+            <table className="w-full min-w-[720px] border-collapse text-left">
               <caption className="sr-only">{c.ladderTitle}</caption>
               <thead>
                 <tr className="bg-ink-950 text-white">
-                  <th scope="col" className="px-4 py-3 text-[12px] font-semibold sm:px-5">
+                  <th
+                    scope="col"
+                    rowSpan={2}
+                    className="px-4 py-3 text-[12px] font-semibold align-bottom sm:px-5"
+                  >
                     {c.ladderQuantity}
                   </th>
-                  <th scope="col" className="px-4 py-3 text-[12px] font-semibold sm:px-5">
+                  <th
+                    scope="colgroup"
+                    colSpan={bulkCapacities.length}
+                    className="border-l border-white/15 px-4 py-2 text-[12px] font-semibold sm:px-5"
+                  >
                     {c.ladderNormal}
                   </th>
-                  <th scope="col" className="px-4 py-3 text-[12px] font-semibold sm:px-5">
+                  <th
+                    scope="colgroup"
+                    colSpan={bulkCapacities.length}
+                    className="border-l border-white/15 px-4 py-2 text-[12px] font-semibold sm:px-5"
+                  >
                     {c.ladderWash}
                   </th>
-                  <th scope="col" className="px-4 py-3 text-right text-[12px] font-semibold sm:px-5">
-                    {c.ladderPricing}
-                  </th>
+                </tr>
+                <tr className="bg-ink-900 text-white">
+                  {[c.ladderNormal, c.ladderWash].map((group) =>
+                    bulkCapacities.map((capacity, index) => (
+                      <th
+                        key={`${group}-${capacity.id}`}
+                        scope="col"
+                        className={cn(
+                          "whitespace-nowrap px-4 py-2 text-[11.5px] font-semibold text-white/80 sm:px-5",
+                          index === 0 && "border-l border-white/15",
+                        )}
+                      >
+                        {capacity.label}
+                      </th>
+                    )),
+                  )}
                 </tr>
               </thead>
               <tbody>
                 {ladderRows.map((row) => {
-                  const isBulk = row.tier.pricing === "fixed";
+                  const isBulk = row.pricing === "fixed";
+                  const isQuotationOnly = row.pricing === "custom";
                   return (
                     <tr
-                      key={row.key}
-                      id={isBulk ? `tier-${row.tier.id}` : undefined}
+                      key={row.id}
+                      id={isBulk ? `tier-${row.id}` : undefined}
                       className={cn("border-t border-border", isBulk && "bg-brand-50/50")}
                     >
-                      <th
-                        scope="row"
-                        className="whitespace-nowrap px-4 py-3 text-[13px] font-semibold text-ink-900 sm:px-5"
-                      >
-                        {c.ladderRows[row.key]}
+                      <th scope="row" className="px-4 py-3 sm:px-5">
+                        <span className="block whitespace-nowrap text-[13px] font-semibold text-ink-900">
+                          {ladderRowLabels[row.id]}
+                        </span>
+                        <span
+                          className={cn(
+                            "mt-1 inline-flex items-center rounded-full px-2 py-0.5 text-[10.5px] font-bold",
+                            isBulk
+                              ? "bg-brand-600 text-white"
+                              : isQuotationOnly
+                                ? "bg-ink-950 text-white"
+                                : "bg-muted text-ink-600",
+                          )}
+                        >
+                          {isBulk ? c.cardBulkTag : ladderNoteByTier[row.id]}
+                        </span>
                       </th>
-                      <td className="whitespace-nowrap px-4 py-3 text-[13px] text-ink-700 sm:px-5">
-                        {row.tier.rates ? ringgit(row.tier.rates.servicing) : quotationLabel}
-                      </td>
-                      <td className="whitespace-nowrap px-4 py-3 text-[13px] text-ink-700 sm:px-5">
-                        {row.tier.rates ? ringgit(row.tier.rates.chemicalWash) : quotationLabel}
-                      </td>
-                      <td className="whitespace-nowrap px-4 py-3 text-right text-[12.5px] sm:px-5">
-                        {isBulk ? (
-                          <span className="inline-flex items-center rounded-full bg-brand-600 px-2.5 py-1 text-[11px] font-bold text-white">
-                            {c.cardBulkTag}
-                          </span>
-                        ) : row.tier.rates ? (
-                          <span className="text-ink-600">{row.value}</span>
-                        ) : (
-                          <span className="inline-flex items-center rounded-full bg-ink-950 px-2.5 py-1 text-[11px] font-bold text-white">
-                            {c.cardCustomTag}
-                          </span>
-                        )}
-                      </td>
+                      {row.byCapacity.map((entry, index) => (
+                        <td
+                          key={`normal-${entry.capacity.id}`}
+                          className={cn(
+                            "whitespace-nowrap px-4 py-3 text-[13px] text-ink-700 sm:px-5",
+                            entry.rates ? "font-semibold" : "text-ink-400",
+                            index === 0 && "border-l border-border",
+                          )}
+                        >
+                          {entry.rates ? ringgit(entry.rates.servicing) : quotationLabel}
+                        </td>
+                      ))}
+                      {row.byCapacity.map((entry, index) => (
+                        <td
+                          key={`wash-${entry.capacity.id}`}
+                          className={cn(
+                            "whitespace-nowrap px-4 py-3 text-[13px] text-ink-700 sm:px-5",
+                            entry.rates ? "font-semibold" : "text-ink-400",
+                            index === 0 && "border-l border-border",
+                          )}
+                        >
+                          {entry.rates ? ringgit(entry.rates.chemicalWash) : quotationLabel}
+                        </td>
+                      ))}
                     </tr>
                   );
                 })}
               </tbody>
             </table>
           </div>
+
+          <p className="mt-3 max-w-3xl text-[12px] leading-relaxed text-ink-500">
+            {c.ladderCapacityNote}
+          </p>
 
           <div className="mt-4 grid gap-3 sm:grid-cols-2">
             <p className="flex items-start gap-2 text-[12.5px] leading-relaxed text-ink-600">
@@ -254,8 +326,7 @@ export function BulkServicingPage({ locale }: { locale: Locale }) {
           <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
             {bulkTiers.map((tier) => {
               const fixed = tier.pricing === "fixed";
-              const band =
-                tier.max === null ? `${tier.min}+` : `${tier.min}–${tier.max}`;
+              const band = tier.max === null ? `${tier.min}+` : `${tier.min}–${tier.max}`;
               const cta = fixed
                 ? c.cardCtaQuotation
                 : tier.pricing === "custom"
@@ -280,21 +351,34 @@ export function BulkServicingPage({ locale }: { locale: Locale }) {
                   </p>
 
                   {fixed ? (
-                    <div className="mt-4 space-y-3">
-                      <div>
-                        <p className="font-display text-2xl font-extrabold tracking-tight text-ink-950">
-                          {ringgit(tier.rates!.servicing)}
-                        </p>
-                        <p className="text-[11.5px] leading-snug text-ink-500">{c.cardNormalLabel}</p>
-                      </div>
-                      <div>
-                        <p className="font-display text-2xl font-extrabold tracking-tight text-ink-950">
-                          {ringgit(tier.rates!.chemicalWash)}
-                        </p>
-                        <p className="text-[11.5px] leading-snug text-ink-500">{c.cardWashLabel}</p>
-                      </div>
-                      <p className="text-[11px] font-semibold uppercase tracking-[0.12em] text-brand-700">
-                        {c.cardPerUnit}
+                    <div className="mt-4 flex-1 space-y-2.5">
+                      {tier.byCapacity.map((entry) => (
+                        <div
+                          key={entry.capacity.id}
+                          className="border-t border-border pt-2.5 first:border-0 first:pt-0"
+                        >
+                          <p className="text-[11px] font-bold uppercase tracking-[0.1em] text-ink-500">
+                            {entry.capacity.label}
+                          </p>
+                          {entry.rates ? (
+                            <p className="mt-0.5 flex items-baseline gap-1.5 whitespace-nowrap">
+                              <span className="font-display text-[19px] font-extrabold tracking-tight text-ink-950">
+                                {ringgit(entry.rates.servicing)}
+                              </span>
+                              <span className="text-[11px] text-ink-400">/</span>
+                              <span className="text-[13px] font-semibold text-ink-600">
+                                {ringgit(entry.rates.chemicalWash)}
+                              </span>
+                            </p>
+                          ) : (
+                            <p className="mt-0.5 text-[13px] font-semibold text-ink-500">
+                              {quotationLabel}
+                            </p>
+                          )}
+                        </div>
+                      ))}
+                      <p className="text-[10.5px] leading-snug text-ink-500">
+                        {c.cardNormalLabel} / {c.cardWashLabel} · {c.cardPerUnit}
                       </p>
                     </div>
                   ) : (

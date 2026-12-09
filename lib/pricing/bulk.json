@@ -5,8 +5,15 @@
     "approved": "2026-11-30",
     "currency": "RM",
     "bulkStartsAt": 20,
-    "basis": "Standard wall-mounted unit, one visit, price per unit. Normal service and chemical wash are priced separately."
+    "basis": "Standard wall-mounted unit, one visit, price per unit. Normal service and chemical wash are priced separately. Each capacity band takes the same percentage off its own standard rate.",
+    "rounding": "Derived rates are rounded to the nearest ringgit.",
+    "capacityExtension": "2026-11-30 — owner extended the ladder to every approved wall-mounted capacity (2.0–2.5 HP and 3.0–3.5 HP) at the same percentage off each capacity's own standard rate. The 1.0–1.5 HP figures are unchanged."
   },
+  "capacities": [
+    { "id": "w15", "label": "1.0–1.5 HP", "servicing": 120, "chemicalWash": 160 },
+    { "id": "w25", "label": "2.0–2.5 HP", "servicing": 140, "chemicalWash": 210 },
+    { "id": "w35", "label": "3.0–3.5 HP", "servicing": 170, "chemicalWash": 250 }
+  ],
   "base": {
     "servicing": 120,
     "chemicalWash": 160,
@@ -17,8 +24,22 @@
     { "min": 10, "max": 19, "discountPercent": 10 }
   ],
   "bulkTiers": [
-    { "id": "bulk-20", "min": 20, "max": 49, "pricing": "fixed", "servicing": 105, "chemicalWash": 140 },
-    { "id": "bulk-50", "min": 50, "max": 99, "pricing": "fixed", "servicing": 100, "chemicalWash": 135 },
+    {
+      "id": "bulk-20",
+      "min": 20,
+      "max": 49,
+      "pricing": "fixed",
+      "discountPercent": 12.5,
+      "fixed": { "w15": { "servicing": 105, "chemicalWash": 140 } }
+    },
+    {
+      "id": "bulk-50",
+      "min": 50,
+      "max": 99,
+      "pricing": "fixed",
+      "discountPercent": 16.6667,
+      "fixed": { "w15": { "servicing": 100, "chemicalWash": 135 } }
+    },
     { "id": "custom-100", "min": 100, "max": 199, "pricing": "custom" },
     { "id": "corporate-200", "min": 200, "max": 499, "pricing": "corporate" },
     { "id": "enterprise-500", "min": 500, "max": null, "pricing": "enterprise" }

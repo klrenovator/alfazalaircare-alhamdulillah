@@ -61,6 +61,24 @@ const post: BlogPost = {
         },
       },
       {
+        heading: "The same ladder, on every wall-mounted size",
+        paragraphs: [
+          "Horsepower changes the standard rate, but not the ladder. Each approved wall-mounted band takes exactly the same percentage off its own standard rate: 1.0–1.5 HP starts at RM 120 and RM 160, 2.0–2.5 HP at RM 140 and RM 210, and 3.0–3.5 HP at RM 170 and RM 250. Every figure below is per unit, for one visit, normal service first and chemical wash second.",
+          "The reason to be explicit about horsepower is that a 3.0 HP wall-mounted unit is a longer job than a 1.0 HP one — a bigger coil face, more condensate, often a longer reach — so it cannot honestly sit on the same ringgit as a small unit. What carries across is the percentage, which is the part a customer should be able to predict.",
+        ],
+        table: {
+          head: ["Units", "1.0–1.5 HP", "2.0–2.5 HP", "3.0–3.5 HP"],
+          rows: [
+            ["1–4", "RM 120 / 160", "RM 140 / 210", "RM 170 / 250"],
+            ["5–9", "RM 114 / 152", "RM 133 / 200", "RM 162 / 238"],
+            ["10–19", "RM 108 / 144", "RM 126 / 189", "RM 153 / 225"],
+            ["20–49", "RM 105 / 140", "RM 123 / 184", "RM 149 / 219"],
+            ["50–99", "RM 100 / 135", "RM 117 / 175", "RM 142 / 208"],
+            ["100+", "Quotation", "Quotation", "Quotation"],
+          ],
+        },
+      },
+      {
         heading: "Why the discounts stop at 20 units",
         paragraphs: [
           "The 5% and 10% discounts exist to reward a bigger booking without pretending a five-unit job costs the same to run as a forty-unit one. At 20 units, the fixed bulk rate takes over and the percentage is switched off — the two never combine. Stacking a 10% discount on top of a bulk rate would produce a number that no longer covers a crew day, and a rate that cannot be delivered is worse than a rate that is slightly higher.",
@@ -92,7 +110,7 @@ const post: BlogPost = {
         heading: "Why one rate cannot cover every unit type",
         paragraphs: [
           "A cassette takes longer than a wall-mounted unit of the same horsepower: the cover, the filters and often the drain pump are in a different place, and the working position above a ceiling is slower. A window unit is different again, and a ducted system is a different job entirely.",
-          "So the published bulk rates apply to standard wall-mounted units. Cassettes are priced from their own rows — for example RM 160 per unit for a normal service on a 1.0–1.5 HP cassette and RM 190 for a chemical wash — and anything without an approved figure is quoted after inspection. A supplier who quotes one flat rate for a mixed building is either guessing or planning to re-price later.",
+          "So the published bulk rates apply to standard wall-mounted units up to 3.5 HP, on the same ladder for every capacity band. Cassettes are priced from their own rows — for example RM 160 per unit for a normal service on a 1.0–1.5 HP cassette and RM 190 for a chemical wash — and anything without an approved figure is quoted after inspection. A supplier who quotes one flat rate for a mixed building is either guessing or planning to re-price later.",
         ],
       },
       {
@@ -193,6 +211,24 @@ const post: BlogPost = {
         },
       },
       {
+        heading: "Tangga yang sama, pada setiap saiz unit dinding",
+        paragraphs: [
+          "Kuasa kuda mengubah kadar standard, tetapi bukan tangganya. Setiap jalur unit dinding yang diluluskan mengambil peratusan yang sama daripada kadar standardnya sendiri: 1.0–1.5 HP bermula pada RM 120 dan RM 160, 2.0–2.5 HP pada RM 140 dan RM 210, serta 3.0–3.5 HP pada RM 170 dan RM 250. Semua angka di bawah adalah seunit, untuk satu lawatan, servis biasa dahulu dan cuci kimia kedua.",
+          "Sebab kami nyatakan kuasa kuda secara jelas: unit dinding 3.0 HP ialah kerja yang lebih lama daripada 1.0 HP — permukaan gegelung lebih besar, lebih banyak kondensat, selalunya jangkauan lebih jauh — jadi ia tidak wajar diletakkan pada ringgit yang sama dengan unit kecil. Yang kekal sama ialah peratusannya, dan itulah bahagian yang patut boleh dijangka oleh pelanggan.",
+        ],
+        table: {
+          head: ["Unit", "1.0–1.5 HP", "2.0–2.5 HP", "3.0–3.5 HP"],
+          rows: [
+            ["1–4", "RM 120 / 160", "RM 140 / 210", "RM 170 / 250"],
+            ["5–9", "RM 114 / 152", "RM 133 / 200", "RM 162 / 238"],
+            ["10–19", "RM 108 / 144", "RM 126 / 189", "RM 153 / 225"],
+            ["20–49", "RM 105 / 140", "RM 123 / 184", "RM 149 / 219"],
+            ["50–99", "RM 100 / 135", "RM 117 / 175", "RM 142 / 208"],
+            ["100+", "Sebut harga", "Sebut harga", "Sebut harga"],
+          ],
+        },
+      },
+      {
         heading: "Mengapa diskaun berhenti pada 20 unit",
         paragraphs: [
           "Diskaun 5% dan 10% ada untuk menghargai tempahan lebih besar tanpa berpura-pura kerja lima unit sama kosnya dengan kerja empat puluh unit. Pada 20 unit, kadar pukal tetap mengambil alih dan peratus dimatikan — kedua-duanya tidak pernah bergabung. Menambah diskaun 10% di atas kadar pukal akan menghasilkan angka yang tidak lagi menampung kos sehari krew, dan kadar yang tidak dapat ditunaikan lebih buruk daripada kadar yang sedikit lebih tinggi.",
@@ -224,7 +260,7 @@ const post: BlogPost = {
         heading: "Mengapa satu kadar tidak boleh meliputi semua jenis unit",
         paragraphs: [
           "Cassette mengambil masa lebih lama daripada unit dinding dengan kuasa kuda yang sama: penutup, penapis dan selalunya pam saliran berada di tempat berbeza, dan posisi kerja di atas siling lebih lambat. Unit tingkap lain lagi, dan sistem ducted ialah kerja yang berbeza sama sekali.",
-          "Jadi kadar pukal yang diterbitkan terpakai untuk unit dinding standard. Cassette dihargakan daripada barisnya sendiri — contohnya RM 160 seunit untuk servis biasa cassette 1.0–1.5 HP dan RM 190 untuk cuci kimia — dan apa-apa tanpa angka yang diluluskan disebut selepas pemeriksaan. Pembekal yang memberi satu kadar rata untuk bangunan bercampur sama ada meneka atau merancang untuk menukar harga kemudian.",
+          "Jadi kadar pukal yang diterbitkan terpakai untuk unit dinding standard sehingga 3.5 HP, pada tangga yang sama bagi setiap jalur kapasiti. Cassette dihargakan daripada barisnya sendiri — contohnya RM 160 seunit untuk servis biasa cassette 1.0–1.5 HP dan RM 190 untuk cuci kimia — dan apa-apa tanpa angka yang diluluskan disebut selepas pemeriksaan. Pembekal yang memberi satu kadar rata untuk bangunan bercampur sama ada meneka atau merancang untuk menukar harga kemudian.",
         ],
       },
       {
@@ -325,6 +361,24 @@ const post: BlogPost = {
         },
       },
       {
+        heading: "同一条阶梯，适用于每个壁挂机匹数",
+        paragraphs: [
+          "匹数改变的是标准价，不是阶梯。每个已核准的壁挂机区间，都按自身标准价扣完全相同的百分比：1.0–1.5 匹为 RM 120 与 RM 160，2.0–2.5 匹为 RM 140 与 RM 210，3.0–3.5 匹为 RM 170 与 RM 250。下表全部为每台、单次上门，先列常规保养，再列化学清洗。",
+          "之所以把匹数写清楚：3.0 匹壁挂机的工时本来就比 1.0 匹长 —— 盘管面积更大、冷凝水更多、作业距离往往更远 —— 所以它不该和小编号同价。真正一致的是百分比，而百分比正是客户应该能够预估的部分。",
+        ],
+        table: {
+          head: ["台数", "1.0–1.5 匹", "2.0–2.5 匹", "3.0–3.5 匹"],
+          rows: [
+            ["1–4", "RM 120 / 160", "RM 140 / 210", "RM 170 / 250"],
+            ["5–9", "RM 114 / 152", "RM 133 / 200", "RM 162 / 238"],
+            ["10–19", "RM 108 / 144", "RM 126 / 189", "RM 153 / 225"],
+            ["20–49", "RM 105 / 140", "RM 123 / 184", "RM 149 / 219"],
+            ["50–99", "RM 100 / 135", "RM 117 / 175", "RM 142 / 208"],
+            ["100+", "单独报价", "单独报价", "单独报价"],
+          ],
+        },
+      },
+      {
         heading: "为什么折扣停在 20 台",
         paragraphs: [
           "5% 与 10% 的存在，是为了回报更大的预约，同时不假装 5 台的活和 40 台的活成本一样。到 20 台，固定批量价接手，百分比关闭 —— 两者永不叠加。在批量价上再叠 10%，算出来的数字已经养不起一组人一天，而一个做不出来的价格，比一个稍高的价格更糟。",
@@ -356,7 +410,7 @@ const post: BlogPost = {
         heading: "为什么一个价格盖不住所有机型",
         paragraphs: [
           "同匹数的天花机比壁挂机费时：外壳、滤网、常常还有排水泵位置都不同，站在天花板上的姿势更慢。窗口机又不一样，风管机完全是另一回事。",
-          "所以公布的批量价只适用于标准壁挂机。天花机按自己的价目行计价 —— 例如 1.0–1.5 匹天花机常规保养 RM 160／台、化学清洗 RM 190 —— 任何没有核准价目的都先看现场再报。对一栋混合机型的大楼只报一个统一价的供应商，不是在猜，就是准备之后改价。",
+          "所以公布的批量价只适用于 3.5 匹及以下的标准壁挂机，每个匹数区间走同一条阶梯。天花机按自己的价目行计价 —— 例如 1.0–1.5 匹天花机常规保养 RM 160／台、化学清洗 RM 190 —— 任何没有核准价目的都先看现场再报。对一栋混合机型的大楼只报一个统一价的供应商，不是在猜，就是准备之后改价。",
         ],
       },
       {
