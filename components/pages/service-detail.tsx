@@ -13,6 +13,7 @@ import { PageHeader } from "@/components/page-header";
 import { FaqList } from "@/components/faq-list";
 import { Illustration, serviceImageAlt, serviceImages } from "@/components/media/illustration";
 import { HomeCta } from "@/components/sections/home-cta";
+import { UnitServiceSelector } from "@/components/sections/unit-service-selector";
 import { JsonLd } from "@/components/json-ld";
 import { WhatsAppIcon } from "@/components/icons/whatsapp";
 import { Button } from "@/components/ui/button";
@@ -214,6 +215,19 @@ export function ServiceDetailPage({
     .slice(0, 4);
 
   const otherServices = services.filter((item) => item.route !== service.route).slice(0, 5);
+
+  // Servicing and chemical-wash have a wall page and a cassette page each; the
+  // generic page links to both so nobody reads the wrong system's prices.
+  const systemSelectorService =
+    service.route === "servicing"
+      ? "basic"
+      : service.route === "chemicalWash"
+        ? "wash"
+        : service.route === "chemicalOverhaul"
+          ? "overhaul"
+          : service.route === "installation"
+            ? "install"
+            : undefined;
 
   return (
     <>
@@ -569,6 +583,8 @@ export function ServiceDetailPage({
           </aside>
         </div>
       </section>
+
+      {systemSelectorService ? <UnitServiceSelector locale={locale} only={systemSelectorService} /> : null}
 
       <HomeCta locale={locale} />
     </>

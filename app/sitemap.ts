@@ -4,6 +4,8 @@ import { problems, publishedAreas, services } from "@/lib/content";
 import { publishedBrands } from "@/lib/content/brands";
 import { locales, localeMeta, type Locale } from "@/lib/i18n/config";
 import { routes, type RouteKey } from "@/lib/i18n/routes";
+import { unitServiceKeys, unitServiceMeta } from "@/lib/content/unit-services";
+import type { UnitSystemKey } from "@/lib/content/unit-systems";
 import { siteUrl } from "@/lib/site";
 import { liveTools, toolsHubHref } from "@/lib/tools/registry";
 
@@ -16,6 +18,11 @@ import { liveTools, toolsHubHref } from "@/lib/tools/registry";
  */
 export const revalidate = 3600;
 
+/** Every unit-type service page — 4 services × 2 systems. */
+const unitServiceRoutes = (Object.keys(unitServiceMeta) as UnitSystemKey[]).flatMap((system) =>
+  unitServiceKeys.map((service) => unitServiceMeta[system][service].route),
+);
+
 const priorities: Partial<Record<RouteKey, number>> = {
   home: 1,
   pricing: 0.95,
@@ -23,6 +30,14 @@ const priorities: Partial<Record<RouteKey, number>> = {
   bulkServicing: 0.9,
   wallMountServicing: 0.9,
   cassetteServicing: 0.9,
+  wallBasic: 0.8,
+  wallWash: 0.8,
+  wallOverhaul: 0.8,
+  wallInstall: 0.8,
+  cassetteBasic: 0.8,
+  cassetteWash: 0.8,
+  cassetteOverhaul: 0.8,
+  cassetteInstall: 0.8,
   problems: 0.85,
   contact: 0.9,
   serviceAreas: 0.8,
@@ -80,6 +95,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   for (const service of services) push(service.route, "monthly");
   push("wallMountServicing", "monthly");
   push("cassetteServicing", "monthly");
+  for (const key of unitServiceRoutes) push(key, "monthly");
   push("pricing", "monthly");
   push("bulkServicing", "monthly");
   push("problems", "monthly");

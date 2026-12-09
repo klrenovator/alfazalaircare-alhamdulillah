@@ -13,6 +13,10 @@ import {
   unitTypeLabels,
 } from "@/lib/pricing";
 import { bulkCapacities, bulkMeta, quantityTiers } from "@/lib/pricing/bulk";
+import { routes } from "@/lib/i18n/routes";
+import { unitServiceKeys, unitServiceMeta } from "@/lib/content/unit-services";
+import { unitServiceCopyTable } from "@/lib/content/unit-services-index";
+import type { UnitSystemKey } from "@/lib/content/unit-systems";
 
 /**
  * /llms.txt — the machine-readable price card for AI assistants and crawlers.
@@ -111,6 +115,27 @@ function quantitySection(): string[] {
     "",
   );
 
+  return lines;
+}
+
+/**
+ * System hubs and their four unit-type service pages. Built from the route table
+ * so an added page cannot be forgotten here.
+ */
+function unitServicePagesSection(): string[] {
+  const systems: { key: UnitSystemKey; hub: "wallMountServicing" | "cassetteServicing" }[] = [
+    { key: "wall", hub: "wallMountServicing" },
+    { key: "cassette", hub: "cassetteServicing" },
+  ];
+  const lines: string[] = [];
+  for (const { key, hub } of systems) {
+    lines.push(`- [${unitServiceCopyTable[key].basic.en.eyebrow.split(" · ")[0]} hub](${siteUrl}/${routes[hub].en})`);
+    for (const service of unitServiceKeys) {
+      const meta = unitServiceMeta[key][service];
+      const label = unitServiceCopyTable[key][service].en.navLabel;
+      lines.push(`  - [${label}](${siteUrl}/${routes[meta.route].en})`);
+    }
+  }
   return lines;
 }
 
@@ -247,6 +272,7 @@ export function GET() {
     `- [Repairs](${siteUrl}/services/repair)`,
     `- [Maintenance contracts](${siteUrl}/services/maintenance)`,
     `- [Bulk air-cond servicing, 20+ units](${siteUrl}/aircond-bulk-servicing): published 20–49 and 50–99 unit rates, written quotations from 100 units.`,
+    ...unitServicePagesSection(),
     `- [Calculators](${siteUrl}/aircon-calculators)`,
     `- [Contact](${siteUrl}/contact)`,
     "",
