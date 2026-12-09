@@ -51,7 +51,7 @@ const post: BlogPost = {
       {
         heading: "The four things that move the price",
         paragraphs: [
-          "Unit type is the first. A ceiling cassette or a floor-standing unit takes longer to open, has more panels and often needs a ladder and two people, so it costs more than a wall unit. A window unit sits in the middle — awkward to lift out, but simple inside.",
+          "Unit type is the first. A ceiling cassette or a floor-standing unit takes longer to open, has more panels and often needs a ladder and two people, so it costs more than a wall unit.",
           "Access is the second. An indoor unit above a staircase, behind a wardrobe, or in a room where the outdoor unit is on a ledge four floors up adds time and risk. That is a real cost, and an honest quote should say so before the visit rather than after.",
           "Condition is the third. A unit that has never been chemically washed since installation will take twice as long on the first visit, and the coil may need two passes. Neglect is not free — it is simply paid later, in one bigger bill.",
           "The fourth is what you add on: gas top-up, a new drain hose, replacing a cracked bracket, or an electrical point that has to be made safe. Each is a separate line item, priced separately, so you can say no.",
@@ -82,7 +82,7 @@ const post: BlogPost = {
         heading: "The RM 120 headline is one row of a longer list",
         paragraphs: [
           "Every price list on the internet opens with a single number, and that number is almost always a 1.0HP wall-mounted unit. It is the most common unit in Malaysia, so it is the honest headline — but it is one row of a table, not the whole table. A 2.5HP wall unit has a bigger coil, a bigger drain pan and a blower that takes longer to strip, and the price follows the work.",
-          "Here is the same three-level price list broken down by what is actually hanging on your wall. Cassettes cost more because the panels come off, the condensate pump has to be checked, and the work usually needs a ladder and two hands. Window units are the odd one: cheaper to wash than a split, because everything is in one box, but awkward to lift out without cracking the frame.",
+          "Here is the same three-level price list broken down by what is actually hanging on your wall. Cassettes cost more because the panels come off, the condensate pump has to be checked, and the work usually needs a ladder and two hands.",
         ],
         table: {
           head: ["Unit", "Basic service", "Chemical wash", "Overhaul"],
@@ -104,7 +104,7 @@ const post: BlogPost = {
           "Most price arguments start with a message that says only \"how much to service one aircond?\". The answer that comes back is a range, the customer hears the bottom of the range, and the technician arrives to find a cassette behind a wardrobe. Five details remove almost all of that.",
         ],
         bullets: [
-          "The unit type: wall-mounted, ceiling cassette, floor standing, window, or ducted.",
+          "The unit type: wall-mounted, ceiling cassette, floor standing or ducted.",
           "The horsepower, printed on the sticker on the side of the indoor unit or in the model number.",
           "How many units, and whether they are in the same building.",
           "The area or postcode, so travel and parking are known before the quote, not after.",
@@ -131,7 +131,7 @@ const post: BlogPost = {
       {
         heading: "Empat perkara yang mengubah harga",
         paragraphs: [
-          "Pertama, jenis unit. Unit cassette siling atau unit berdiri mengambil masa lebih lama untuk dibuka, mempunyai lebih banyak panel dan selalunya perlu tangga serta dua orang. Unit tingkap di tengah-tengah — berat untuk diturunkan, tetapi mudah di dalamnya.",
+          "Pertama, jenis unit. Unit cassette siling atau unit berdiri mengambil masa lebih lama untuk dibuka, mempunyai lebih banyak panel dan selalunya perlu tangga serta dua orang.",
           "Kedua, akses. Unit dalaman di atas tangga, di belakang almari, atau bilik yang unit luarannya terletak di birai tingkat empat menambah masa dan risiko. Itu kos sebenar, dan sebut harga yang jujur sepatutnya menyatakannya sebelum lawatan, bukan selepas.",
           "Ketiga, keadaan unit. Unit yang tidak pernah dicuci kimia sejak dipasang akan mengambil masa dua kali ganda pada lawatan pertama, dan gegelung mungkin perlu dua kali cucian. Abai tidak percuma — ia hanya dibayar kemudian, dalam satu bil yang lebih besar.",
           "Keempat, kerja tambahan: tambah gas, hos saliran baharu, penggantian braket yang retak, atau titik elektrik yang perlu dijadikan selamat. Setiap satu item berasingan dengan harga berasingan, supaya anda boleh menolaknya.",
@@ -162,7 +162,7 @@ const post: BlogPost = {
         heading: "Harga RM 120 hanyalah satu baris daripada senarai yang lebih panjang",
         paragraphs: [
           "Setiap senarai harga di internet dibuka dengan satu angka, dan angka itu hampir selalu unit dinding 1.0HP. Itulah unit paling biasa di Malaysia, jadi ia tajuk yang jujur — tetapi ia satu baris daripada jadual, bukan seluruh jadual. Unit dinding 2.5HP mempunyai gegelung lebih besar, dulang lebih besar dan blower yang mengambil masa lebih lama untuk dibuka, dan harganya mengikut kerja.",
-          "Inilah senarai tiga tahap yang sama, dipecahkan mengikut apa yang sebenarnya tergantung di dinding anda. Cassette lebih mahal kerana panelnya perlu ditanggalkan, pam kondensat perlu diperiksa, dan kerja biasanya memerlukan tangga serta dua tangan. Unit tingkap berbeza: lebih murah dicuci daripada unit split kerana semuanya dalam satu kotak, tetapi berat untuk diturunkan tanpa meretakkan rangkanya.",
+          "Inilah senarai tiga tahap yang sama, dipecahkan mengikut apa yang sebenarnya tergantung di dinding anda. Cassette lebih mahal kerana panelnya perlu ditanggalkan, pam kondensat perlu diperiksa, dan kerja biasanya memerlukan tangga serta dua tangan.",
         ],
         table: {
           head: ["Unit", "Servis asas", "Cucian kimia", "Overhaul"],
@@ -211,7 +211,7 @@ const post: BlogPost = {
       {
         heading: "会影响价格的四个因素",
         paragraphs: [
-          "第一是机型。天花卡式或座地机拆装更久、面板更多，常要梯子加两个人，所以比壁挂机贵。窗口机在中间 —— 抬出来费力，但里面简单。",
+          "第一是机型。天花卡式或座地机拆装更久、面板更多，常要梯子加两个人，所以比壁挂机贵。",
           "第二是现场环境。室内机在楼梯上方、被衣柜挡住，或室外机挂在四楼外墙的窄檐上，都会加时间和风险。这是实实在在的成本，诚实的报价应该在上门前说清楚，而不是到了才讲。",
           "第三是机器状况。装机以来从没做过化学清洗的机器，第一次要花两倍时间，盘管可能得洗两遍。欠下的保养账不会消失，只会合并成一张更大的单。",
           "第四是加项：加冷媒、换排水管、换裂开的支架，或把不安全的老电线处理好。每一项单独列价，您有权逐项说不。",
@@ -242,7 +242,7 @@ const post: BlogPost = {
         heading: "RM 120 只是整张价目表里的一行",
         paragraphs: [
           "网上的价目表都从一个数字开始，而这个数字几乎总是 1.0 匹壁挂机。它确实是马来西亚最常见的机型，所以作为标题是诚实的 —— 但它只是表格里的一行，不是整张表。2.5 匹壁挂机的盘管更大、接水盘更大、风轮拆装更久，价格自然跟着工作量走。",
-          "这里是同一份三级价目表，按您墙上实际挂着的机型拆开。天花机更贵，因为面板要拆、冷凝水泵要检查，作业通常还要梯子和两个人。窗机是例外：整台在一个箱子里，洗起来比分体机便宜，但要抬下来又不能让机框裂开。",
+          "这里是同一份三级价目表，按您墙上实际挂着的机型拆开。天花机更贵，因为面板要拆、冷凝水泵要检查，作业通常还要梯子和两个人。",
         ],
         table: {
           head: ["机型", "基本保养", "化学清洗", "大修"],
@@ -264,7 +264,7 @@ const post: BlogPost = {
           "大部分价格争议，都从一句「洗一台冷气多少钱？」开始。回过去的是区间，客人只听见区间的最低那头，师傅上门却看到衣柜后面的天花机。五个细节几乎可以消掉全部误会。",
         ],
         bullets: [
-          "机型：壁挂、天花机、座地机、窗机，还是风管机。",
+          "机型：壁挂、天花机、座地机，还是风管机。",
           "匹数：印在室内机侧面的标签上，也写在型号里。",
           "几台，以及是否在同一栋楼里。",
           "地区或邮区编号，让交通与停车在报价前就确定，而不是之后。",

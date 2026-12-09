@@ -37,7 +37,7 @@ const copy = {
     ],
     coverageTitle: "What we cover",
     coverage:
-      "Kuala Lumpur and Selangor, for residential and commercial premises. Wall-mounted, cassette, window and light commercial systems. Installation, servicing, chemical wash, overhaul, repair, gas work and maintenance contracts.",
+      "Kuala Lumpur and Selangor, for residential and commercial premises. Wall-mounted, cassette and light commercial systems. Installation, servicing, chemical wash, overhaul, repair, gas work and maintenance contracts.",
     findUsTitle: "Details",
     hoursLabel: "Hours",
     hours: "Monday to Saturday, 9am – 7pm",
@@ -76,7 +76,7 @@ const copy = {
     ],
     coverageTitle: "Apa yang kami liputi",
     coverage:
-      "Kuala Lumpur dan Selangor, untuk premis kediaman dan komersial. Sistem dinding, cassette, tingkap dan komersial ringan. Pemasangan, servis, cuci kimia, overhaul, pembaikan, kerja gas dan kontrak penyelenggaraan.",
+      "Kuala Lumpur dan Selangor, untuk premis kediaman dan komersial. Sistem dinding, cassette dan komersial ringan. Pemasangan, servis, cuci kimia, overhaul, pembaikan, kerja gas dan kontrak penyelenggaraan.",
     findUsTitle: "Butiran",
     hoursLabel: "Waktu",
     hours: "Isnin hingga Sabtu, 9 pagi – 7 malam",
@@ -115,7 +115,7 @@ const copy = {
     ],
     coverageTitle: "我们覆盖什么",
     coverage:
-      "吉隆坡与雪兰莪的住宅及商业场所。壁挂机、天花机、窗式机与轻商用系统。安装、保养、化学清洗、大修、维修、冷媒工程与保养合约。",
+      "吉隆坡与雪兰莪的住宅及商业场所。壁挂机、天花机与轻商用系统。安装、保养、化学清洗、大修、维修、冷媒工程与保养合约。",
     findUsTitle: "细节",
     hoursLabel: "营业时间",
     hours: "周一至周六 上午9点 – 晚上7点",

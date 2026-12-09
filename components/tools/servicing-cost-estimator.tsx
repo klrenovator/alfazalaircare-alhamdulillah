@@ -28,7 +28,6 @@ const copy = {
     wall: "Wall-mounted",
     cassette: "Ceiling cassette",
     floor: "Floor standing",
-    window: "Window unit",
     hp: "Capacity bracket",
     units: "Number of units",
     resultTitle: "Estimated service cost",
@@ -61,7 +60,6 @@ const copy = {
     wall: "Dinding",
     cassette: "Cassette siling",
     floor: "Berdiri lantai",
-    window: "Unit tingkap",
     hp: "Kategori kapasiti",
     units: "Bilangan unit",
     resultTitle: "Anggaran kos servis",
@@ -93,7 +91,6 @@ const copy = {
     wall: "壁挂式",
     cassette: "天花嵌入式",
     floor: "座地式",
-    window: "窗式",
     hp: "容量档",
     units: "台数",
     resultTitle: "估算服务费用",
@@ -148,7 +145,6 @@ export function ServicingCostEstimator({ locale }: { locale: Locale }) {
     wall: c.wall,
     cassette: c.cassette,
     floor: c.floor,
-    window: c.window,
   }[effectiveUnit] ?? effectiveUnit;
 
   const message = [
@@ -189,7 +185,6 @@ export function ServicingCostEstimator({ locale }: { locale: Locale }) {
                   wall: c.wall,
                   cassette: c.cassette,
                   floor: c.floor,
-                  window: c.window,
                 } as Record<string, string>)[key] ?? key,
             }))}
           />

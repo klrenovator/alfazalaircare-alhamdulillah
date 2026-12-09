@@ -250,21 +250,21 @@ export const residential: ServiceContent = {
   },
   includes: {
     en: [
-      "Servicing, chemical wash and overhaul for split, cassette and window units",
+      "Servicing, chemical wash and overhaul for wall-mounted and cassette units",
       "Repairs with written diagnosis",
       "Installation for new and replacement units",
       "Per-unit records for landlords and property agents",
       "Scheduling that works around tenants and handovers",
     ],
     ms: [
-      "Servis, cuci kimia dan overhaul untuk unit split, cassette dan tingkap",
+      "Servis, cuci kimia dan overhaul untuk unit dinding dan cassette",
       "Pembaikan dengan diagnosis bertulis",
       "Pemasangan untuk unit baharu dan penggantian",
       "Rekod setiap unit untuk tuan rumah dan ejen hartanah",
       "Penjadualan yang menyesuaikan dengan penyewa dan serah kunci",
     ],
     zh: [
-      "分体、天花与窗式机的保养、化学清洗与大修",
+      "壁挂与天花机的保养、化学清洗与大修",
       "附书面诊断的维修",
       "新机与替换机的安装",
       "为房东与房产经纪提供逐台记录",
@@ -303,11 +303,6 @@ export const residential: ServiceContent = {
           "Yes. We coordinate directly with the tenant for access and send you the report afterwards. You do not need to be present if the tenant can let us in.",
       },
       {
-        question: "Do you service window units?",
-        answer:
-          "Yes, including full disassembly for deep cleaning. Window units are heavier and often need two people and a support, which is reflected in the quote.",
-      },
-      {
         question: "How many units can you do in one visit?",
         answer:
           "Typically two to four wall-mounted units in a half-day, depending on access and condition. Larger homes are usually split across two visits so nothing is rushed.",
@@ -326,11 +321,6 @@ export const residential: ServiceContent = {
           "Boleh. Kami berurusan terus dengan penyewa untuk akses dan menghantar laporan kepada anda selepas itu. Anda tidak perlu hadir jika penyewa boleh membuka pintu.",
       },
       {
-        question: "Adakah anda menservis unit tingkap?",
-        answer:
-          "Ya, termasuk pembongkaran penuh untuk cucian mendalam. Unit tingkap lebih berat dan selalunya memerlukan dua orang serta sokongan, yang dicerminkan dalam sebut harga.",
-      },
-      {
         question: "Berapa banyak unit boleh dibuat dalam satu lawatan?",
         answer:
           "Biasanya dua hingga empat unit dinding dalam separuh hari, bergantung pada akses dan keadaan. Rumah besar biasanya dibahagikan kepada dua lawatan supaya tiada kerja tergesa-gesa.",
@@ -347,11 +337,6 @@ export const residential: ServiceContent = {
         question: "可以配合租客的时间吗？",
         answer:
           "可以。我们直接与租客协调进场时间，事后把报告发给您。只要租客能开门，您不必亲自在场。",
-      },
-      {
-        question: "窗式机也服务吗？",
-        answer:
-          "服务，包含深度清洗所需的整机拆解。窗式机较重，通常需要两人与支撑架，报价会反映这一点。",
       },
       {
         question: "一次上门能做几台？",

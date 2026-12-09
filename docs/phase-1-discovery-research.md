@@ -53,6 +53,11 @@
 - Blog / guide section: "Panduan aircond yang pelanggan di Kuala Lumpur selalu baca sebelum tempah".
 
 ### Commercial presentation [VERIFIED]
+
+> These are the **competitor's** advertised prices recorded on 30 November 2026, kept as
+> research. None of them is an ALFAZAL AIR CARE price; everything we publish comes from
+> the master Google Sheet — see `docs/phase-3-owner-decisions.md` §2.
+
 | Service | Advertised |
 | --- | --- |
 | Installation | from **RM 199** (1.0–1.5 HP wall-mounted); 2.0 HP RM 249; 3.0 HP RM 279; cassette RM 290; window RM 199 |

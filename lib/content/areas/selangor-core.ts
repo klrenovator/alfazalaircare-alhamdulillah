@@ -1139,8 +1139,8 @@ export const selayang: AreaContent = {
   faqs: {
     en: [
       {
-        question: "Selayang has many older shophouses. Can you still service the window units?",
-        answer: "Yes. Window units along the older Selayang shop rows are still common and we still wash and overhaul them. The chassis is usually rusted at the base, so the drain angle and the frame seal get checked first — a unit that leaks rusty water onto the five-foot way is a complaint waiting to happen.",
+        question: "Selayang has many older shophouses. Do you service window units?",
+        answer: "No — we do not service window units. We work on wall-mounted and cassette units, and those are what we price. Where an old shop row is still running window units, the honest answer is usually that a split replacement works out better than another repair, and we can quote that installation in writing.",
       },
       {
         question: "Do you go into the lanes at Kampung Selayang Baru?",
@@ -1149,8 +1149,8 @@ export const selayang: AreaContent = {
     ],
     ms: [
       {
-        question: "Selayang banyak lot kedai lama. Bolehkah unit tingkap masih diservis?",
-        answer: "Boleh. Unit tingkap di deretan kedai lama Selayang masih biasa dan kami masih mencucinya serta membuat overhaul. Kebiasaannya casis berkarat di bahagian bawah, jadi sudut saliran dan kedapan bingkai diperiksa dahulu — unit yang menitiskan air berkarat ke kaki lima akan jadi aduan.",
+        question: "Selayang banyak lot kedai lama. Adakah anda menservis unit tingkap?",
+        answer: "Tidak — kami tidak menservis unit tingkap. Kami bekerja pada unit dinding dan cassette, dan itulah yang kami sebut harga. Jika deretan kedai lama masih menggunakan unit tingkap, jawapan jujurnya biasanya penggantian kepada unit split lebih wajar daripada satu lagi pembaikan, dan kami boleh sebut harga pemasangan itu secara bertulis.",
       },
       {
         question: "Adakah anda masuk ke lorong di Kampung Selayang Baru?",

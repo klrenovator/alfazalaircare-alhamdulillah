@@ -10,9 +10,9 @@ const post: BlogPost = {
     zh: "装冷气前、中、后要对的 15 项清单",
   },
   excerpt: {
-    en: "Most installation faults are visible on the day and only felt in year three. This is the list to tick off, plus the renovation, rainy season and window-unit questions owners keep asking.",
-    ms: "Kebanyakan kecacatan pemasangan kelihatan pada hari itu dan hanya dirasai pada tahun ketiga. Inilah senarai untuk ditanda, serta persoalan ubah suai, musim hujan dan unit tingkap yang selalu ditanya.",
-    zh: "大部分安装缺陷当天就看得到，要到第三年才感觉得到。这份清单逐项核对，顺带回答装修、雨季和窗机那些老问题。",
+    en: "Most installation faults are visible on the day and only felt in year three. This is the list to tick off, plus the renovation and rainy-season questions owners keep asking.",
+    ms: "Kebanyakan kecacatan pemasangan kelihatan pada hari itu dan hanya dirasai pada tahun ketiga. Inilah senarai untuk ditanda, serta persoalan ubah suai dan musim hujan yang selalu ditanya.",
+    zh: "大部分安装缺陷当天就看得到，要到第三年才感觉得到。这份清单逐项核对，顺带回答装修与雨季那些老问题。",
   },
   date: "2026-11-30",
   readingMinutes: 5,
@@ -70,11 +70,10 @@ const post: BlogPost = {
         ],
       },
       {
-        heading: "Before or after renovation, rain, and window units",
+        heading: "Before or after renovation, and rain",
         paragraphs: [
           "After renovation, but before the final clean and before furniture. Air-cond rough-in happens before the ceiling closes; the unit itself is best installed when sanding and tiling are done, so dust does not settle into a new coil.",
           "Rainy season is fine for indoor work and risky for outdoor. Do not let a crew braze or open a system in the rain — moisture enters the pipe. If the outdoor unit must go up, choose a dry morning.",
-          "Window units are the simplest install and still get botched: the frame must be level and sealed, the unit supported from outside, and the drain angled outwards. A window unit that tilts the wrong way drips into the room, and one that is not sealed hums and leaks hot air around the frame.",
         ],
       },
       {
@@ -138,11 +137,10 @@ const post: BlogPost = {
         ],
       },
       {
-        heading: "Sebelum atau selepas ubah suai, hujan, dan unit tingkap",
+        heading: "Sebelum atau selepas ubah suai, dan hujan",
         paragraphs: [
           "Selepas ubah suai, tetapi sebelum pembersihan akhir dan sebelum perabot. Kerja kasar aircond berlaku sebelum siling ditutup; unit itu sendiri paling baik dipasang apabila pengamplasan dan jubin selesai, supaya habuk tidak mendap dalam gegelung baharu.",
           "Musim hujan baik untuk kerja dalaman dan berisiko untuk luaran. Jangan biarkan krew memateri atau membuka sistem dalam hujan — kelembapan masuk ke paip. Jika unit luaran mesti dinaikkan, pilih pagi kering.",
-          "Unit tingkap ialah pemasangan paling mudah dan masih sering rosak: bingkai mesti rata dan tertutup rapat, unit disokong dari luar, dan saliran dicondongkan ke luar. Unit tingkap yang condong ke arah salah menitis ke dalam bilik, dan yang tidak tertutup rapat berdengung serta membocorkan udara panas di sekeliling bingkai.",
         ],
       },
       {
@@ -206,11 +204,10 @@ const post: BlogPost = {
         ],
       },
       {
-        heading: "装修前还是后、下雨、窗机",
+        heading: "装修前还是后、下雨",
         paragraphs: [
           "装修后，但在开荒清洁和家具进场之前。冷气粗装在天花封板前完成；机器本身最好等打磨和铺砖结束再装，免得灰尘落进新盘管。",
           "雨季做室内没事，做室外有风险。别让队伍在雨里烧焊或打开系统 —— 水气会进管。室外机要吊装，挑一个干燥的早上。",
-          "窗机是最好装的，也照样装坏：框要水平、要封严，机器从外面要有支撑，排水要往外斜。斜错方向的窗机往屋里滴水，没封严的会嗡嗡响、从框缝漏热风。",
         ],
       },
       {

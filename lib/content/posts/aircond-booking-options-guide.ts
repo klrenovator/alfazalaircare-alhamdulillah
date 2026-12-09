@@ -47,7 +47,7 @@ const post: BlogPost = {
       {
         heading: "What to put in the message",
         paragraphs: [
-          "Number of units, type (wall-mounted, ceiling cassette, window, floor-standing), and the brand and model if you can read the sticker. Horsepower matters for pricing the visit, not just the work.",
+          "Number of units, type (wall-mounted, ceiling cassette or floor-standing), and the brand and model if you can read the sticker. Horsepower matters for pricing the visit, not just the work.",
           "The symptom in plain words: \"not cold but the fan runs\", \"dripping from the right side\", \"blinking green light twice\". Photos of the indoor unit, the outdoor unit, and the model plate save an entire round of questions.",
           "Your address with the property type, the floor, and whether there is lift access and parking. A sixth-floor walk-up with no lift changes the arrival time and sometimes the price.",
         ],
@@ -124,7 +124,7 @@ const post: BlogPost = {
       {
         heading: "Apa yang perlu dimasukkan dalam mesej",
         paragraphs: [
-          "Bilangan unit, jenis (dinding, kaset siling, tingkap, berdiri lantai), dan jenama serta model jika anda boleh membaca pelekatnya. Kuasa kuda penting untuk harga lawatan, bukan hanya kerja.",
+          "Bilangan unit, jenis (dinding, kaset siling, berdiri lantai), dan jenama serta model jika anda boleh membaca pelekatnya. Kuasa kuda penting untuk harga lawatan, bukan hanya kerja.",
           "Gejala dalam kata biasa: \"tidak sejuk tetapi kipas berjalan\", \"menitis dari sebelah kanan\", \"lampu hijau berkelip dua kali\". Gambar unit dalaman, unit luaran, dan plat model menjimatkan satu pusingan soalan.",
           "Alamat anda dengan jenis hartanah, tingkat, dan sama ada ada lif serta tempat letak kereta. Rumah tingkat enam tanpa lif mengubah masa tiba dan kadangkala harga.",
         ],
@@ -201,7 +201,7 @@ const post: BlogPost = {
       {
         heading: "预约消息里要写什么",
         paragraphs: [
-          "几台、什么型式（挂机、天花卡式、窗机、座地机），能读到贴纸就写品牌和型号。匹数影响上门价，不只影响工时。",
+          "几台、什么型式（挂机、天花卡式、座地机），能读到贴纸就写品牌和型号。匹数影响上门价，不只影响工时。",
           "症状用大白话：\"不冷但风在吹\"、\"右边滴水\"、\"绿灯闪两下\"。室内机、室外机、型号铭牌各拍一张，能省掉一整轮问答。",
           "地址加上房屋类型、楼层、有没有电梯和车位。六楼没电梯，到达时间和有时候的价格都不一样。",
         ],
