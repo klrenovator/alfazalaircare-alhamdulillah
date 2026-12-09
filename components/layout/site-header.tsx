@@ -36,8 +36,13 @@ export function SiteHeader({ locale }: { locale: Locale }) {
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
 
-  const nav: { key: RouteKey; label: string }[] = [
+  const nav: { key: RouteKey; label: string; wideOnly?: boolean }[] = [
     { key: "services", label: t.nav.services },
+    // Equipment-type hubs. They join the desktop bar from 1280px so the
+    // seven-link nav keeps its spacing at 1024px; the mobile sheet always
+    // shows them.
+    { key: "wallMountServicing", label: t.nav.wallUnits, wideOnly: true },
+    { key: "cassetteServicing", label: t.nav.cassetteUnits, wideOnly: true },
     { key: "brands", label: t.nav.brands },
     { key: "problems", label: t.nav.problems },
     { key: "pricing", label: t.nav.pricing },
@@ -103,7 +108,7 @@ export function SiteHeader({ locale }: { locale: Locale }) {
           <nav aria-label={t.nav.mainLabel} className="hidden lg:block">
             <ul className="flex items-center gap-1">
               {nav.map((link) => (
-                <li key={link.key}>
+                <li key={link.key} className={cn(link.wideOnly && "hidden xl:block")}>
                   <Link
                     href={href(locale, link.key)}
                     className={cn(

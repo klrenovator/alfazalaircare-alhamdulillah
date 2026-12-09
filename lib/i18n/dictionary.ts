@@ -14,6 +14,8 @@ const en = {
   nav: {
     home: "Home",
     services: "Services",
+    wallUnits: "Wall units",
+    cassetteUnits: "Cassette",
     brands: "Brands",
     problems: "Common problems",
     pricing: "Pricing",
@@ -172,6 +174,8 @@ const ms: Dictionary = {
   nav: {
     home: "Utama",
     services: "Perkhidmatan",
+    wallUnits: "Unit dinding",
+    cassetteUnits: "Cassette",
     brands: "Jenama",
     problems: "Masalah biasa",
     pricing: "Harga",
@@ -318,6 +322,8 @@ const zh: Dictionary = {
   nav: {
     home: "首页",
     services: "服务项目",
+    wallUnits: "壁挂机",
+    cassetteUnits: "卡式机",
     brands: "品牌",
     problems: "常见故障",
     pricing: "价格",

@@ -28,6 +28,20 @@ export const routes = {
   maintenance: { en: "services/maintenance", ms: "servis/penyelenggaraan", zh: "services/maintenance" },
   residential: { en: "services/residential", ms: "servis/kediaman", zh: "services/residential" },
   commercial: { en: "services/commercial", ms: "servis/komersial", zh: "services/commercial" },
+
+  // ── Equipment systems ─────────────────────────────────────────────────────
+  /** Wall-mounted split units — the hub for everything wall-specific. */
+  wallMountServicing: {
+    en: "wall-mounted-aircond-servicing",
+    ms: "servis/aircond-dinding",
+    zh: "wall-mounted-aircond-servicing",
+  },
+  /** Ceiling cassette units — a separate system, never averaged with wall. */
+  cassetteServicing: {
+    en: "ceiling-cassette-aircond-servicing",
+    ms: "servis/aircond-cassette",
+    zh: "ceiling-cassette-aircond-servicing",
+  },
   /** Bulk servicing for 20+ units — its own landing page, not a service detail. */
   bulkServicing: {
     en: "aircond-bulk-servicing",

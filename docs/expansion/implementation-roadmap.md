@@ -141,6 +141,17 @@ expansion.
 5. **Analytics** — GA4 and Search Console IDs are still placeholders; the brief's tracking
    section cannot be completed until they are supplied.
 
+## 4a. Status log
+
+- **2026-11-30 — Phase 2a shipped.** `/wall-mounted-aircond-servicing` and
+  `/ceiling-cassette-aircond-servicing` are live in EN, MS and ZH, built from
+  `lib/content/unit-systems.ts` (separate copy per system, never shared),
+  with prices read from `lib/pricing`. Header nav gained both hubs from 1280px and in
+  the mobile sheet; the seven-link bar at 1024px is unchanged on purpose. Sitemap,
+  hreflang, Service + FAQPage + Breadcrumb schema, and the audit floor (800 words,
+  FAQ present, ≥4 internal links) all pass. Next: the eight unit-type service pages
+  (Phase 2b), which will hang under these two hubs.
+
 ## 5. What happens the moment this is approved
 
 Phase 2 ships first: the two equipment-type hubs, their eight service pages, the navigation
