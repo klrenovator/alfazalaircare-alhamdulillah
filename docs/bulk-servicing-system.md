@@ -179,12 +179,24 @@ must contain, phasing, frequency, contract red flags, comparing two quotes.
 5. **Site inspection / travel terms.** The page says travel is part of the
    quotation rather than a surprise. If you charge travel separately outside a
    radius, the exact wording should be confirmed.
-6. **Google Sheet.** The ladder is not yet mirrored into the master sheet; it can
-   be added as a “Bulk & Discounts” tab on request.
+6. **Google Sheet.** Done: a `Bulk & Discounts` tab now sits in the master
+   spreadsheet (`Alfazal_Air_Care_Simple_Price_List`) with the ladder and the
+   stacking rules, so the quotation desk reads the same numbers as the site. The
+   `Price List` and `Notes` tabs were left untouched. If the ladder changes,
+   update the sheet by hand or ask for it to be resynced.
 
 ---
 
-## 5. How to change the ladder later
+## 5. Where the ladder lives
+
+| Layer | Location |
+| --- | --- |
+| Code (source of truth) | `lib/pricing/bulk.json` |
+| Website | bulk page table, five cards, calculator, schema `offers`, `/llms.txt` |
+| Owner sheet | `Bulk & Discounts` tab in the master spreadsheet |
+| Blog | table inside `bulk-aircond-servicing-malaysia` (the only hand-written copy of the figures) |
+
+## 6. How to change the ladder later
 
 1. Edit `lib/pricing/bulk.json` only (rates, bands, the `bulkStartsAt` marker).
 2. Run `node scripts/audit-bulk-pricing.mjs` — it fails if bands overlap, if a
@@ -196,7 +208,7 @@ must contain, phasing, frequency, contract red flags, comparing two quotes.
 
 ---
 
-## 6. Files touched
+## 7. Files touched
 
 **New**
 
