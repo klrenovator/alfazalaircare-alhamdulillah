@@ -384,6 +384,24 @@ function ItemTable({
   );
 }
 
+const bulkCallout = {
+  en: {
+    title: "Servicing a whole building?",
+    body: "From 20 units, fixed bulk rates apply: RM 105 per unit for a normal service and RM 140 for a chemical wash on the 20–49 band, with a written quotation from 100 units.",
+    cta: "See bulk servicing rates",
+  },
+  ms: {
+    title: "Menservis seluruh bangunan?",
+    body: "Dari 20 unit, kadar pukal tetap terpakai: RM 105 seunit untuk servis biasa dan RM 140 untuk cuci kimia pada jalur 20–49, dengan sebut harga bertulis dari 100 unit.",
+    cta: "Lihat kadar servis pukal",
+  },
+  zh: {
+    title: "要保养整栋楼？",
+    body: "从 20 台起适用固定批量价：20–49 台常规保养 RM 105／台、化学清洗 RM 140／台，100 台以上提供书面报价。",
+    cta: "查看批量保养价格",
+  },
+};
+
 export function PricingPage({ locale }: { locale: Locale }) {
   const t = dictionaries[locale];
   const c = copy[locale];
@@ -439,6 +457,26 @@ export function PricingPage({ locale }: { locale: Locale }) {
       <section className="bg-white py-12 sm:py-14 lg:py-16">
         <div className="container-page space-y-12">
           <p className="max-w-3xl text-[13px] leading-relaxed text-ink-600">{c.perUnitNote}</p>
+
+          <div className="rounded-2xl border border-brand-200 bg-brand-50/60 p-5 sm:p-6">
+            <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+              <div>
+                <p className="font-display text-[15px] font-extrabold text-ink-950">
+                  {bulkCallout[locale].title}
+                </p>
+                <p className="mt-1 max-w-2xl text-[12.5px] leading-relaxed text-ink-600">
+                  {bulkCallout[locale].body}
+                </p>
+              </div>
+              <Link
+                href={href(locale, "bulkServicing")}
+                className="inline-flex shrink-0 items-center gap-1.5 rounded-xl bg-brand-600 px-4 py-2.5 text-[12.5px] font-semibold text-white transition hover:bg-brand-700"
+              >
+                {bulkCallout[locale].cta}
+                <ArrowRight aria-hidden className="size-3.5" />
+              </Link>
+            </div>
+          </div>
 
           {unitCategories.map((category) => (
             <div key={category} id={category.toLowerCase().replace(/\s+/g, "-")}>

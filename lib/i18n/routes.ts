@@ -28,6 +28,12 @@ export const routes = {
   maintenance: { en: "services/maintenance", ms: "servis/penyelenggaraan", zh: "services/maintenance" },
   residential: { en: "services/residential", ms: "servis/kediaman", zh: "services/residential" },
   commercial: { en: "services/commercial", ms: "servis/komersial", zh: "services/commercial" },
+  /** Bulk servicing for 20+ units — its own landing page, not a service detail. */
+  bulkServicing: {
+    en: "aircond-bulk-servicing",
+    ms: "servis-pukal-aircond",
+    zh: "aircond-bulk-servicing",
+  },
 
   // ── Brands ────────────────────────────────────────────────────────────────
   brands: { en: "brands", ms: "jenama", zh: "brands" },

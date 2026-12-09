@@ -13,6 +13,7 @@ import {
   unitTypeLabels,
   withheldRows,
 } from "@/lib/pricing";
+import { bulkMeta, quantityTiers } from "@/lib/pricing/bulk";
 
 /**
  * /llms.txt — the machine-readable price card for AI assistants and crawlers.
@@ -53,6 +54,49 @@ function itemTable(category: string): string[] {
     lines.push(`| ${row.service} | ${basis} | ${priceText(row)} |`);
   }
   lines.push("");
+  return lines;
+}
+
+function quantitySection(): string[] {
+  const basisLabel: Record<string, string> = {
+    standard: "Standard rate",
+    percent: "Percentage off the standard rate",
+    fixed: "Fixed bulk rate",
+    custom: "Quotation only",
+    corporate: "Corporate quotation only",
+    enterprise: "Enterprise quotation only",
+  };
+  const lines = [
+    "## Quantity discounts and bulk servicing",
+    "",
+    bulkMeta.basis,
+    "",
+    "Below 20 units a percentage discount applies to the standard rate. From 20 units a fixed",
+    "bulk rate replaces the discount entirely. The discount and the bulk rate are never combined.",
+    "",
+    "| Units | Normal service | Chemical wash | Basis |",
+    "| --- | --- | --- | --- |",
+  ];
+
+  for (const tier of quantityTiers()) {
+    const range = tier.max === null ? `${tier.min}+` : `${tier.min}–${tier.max}`;
+    const normal = tier.rates ? ringgit(tier.rates.servicing) : QUOTATION;
+    const wash = tier.rates ? ringgit(tier.rates.chemicalWash) : QUOTATION;
+    const basis =
+      tier.pricing === "percent"
+        ? `${tier.discountPercent}% off the standard rate`
+        : basisLabel[tier.pricing];
+    lines.push(`| ${range} | ${normal} | ${wash} | ${basis} |`);
+  }
+
+  lines.push(
+    "",
+    "Rates are per unit, per visit, for standard wall-mounted units. Cassette, floor-standing and",
+    "high-HP units are priced from their own rows above and are never averaged into a bulk rate.",
+    `Bulk pricing starts at ${bulkMeta.bulkStartsAt} units. From 100 units the job is quoted in writing after a site check.`,
+    "",
+  );
+
   return lines;
 }
 
@@ -169,6 +213,7 @@ export function GET() {
     "normal services at the published rate.",
     "",
     ...itemTable("Maintenance Contracts"),
+    ...quantitySection(),
     "## What we do not publish",
     "",
     "- Window units: not serviced, and no window price appears anywhere on the site.",
@@ -186,6 +231,7 @@ export function GET() {
     `- [Gas top-up](${siteUrl}/services/gas-top-up)`,
     `- [Repairs](${siteUrl}/services/repair)`,
     `- [Maintenance contracts](${siteUrl}/services/maintenance)`,
+    `- [Bulk air-cond servicing, 20+ units](${siteUrl}/aircond-bulk-servicing): published 20–49 and 50–99 unit rates, written quotations from 100 units.`,
     `- [Calculators](${siteUrl}/aircon-calculators)`,
     `- [Contact](${siteUrl}/contact)`,
     "",
