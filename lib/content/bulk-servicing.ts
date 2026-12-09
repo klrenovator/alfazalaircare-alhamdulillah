@@ -159,7 +159,7 @@ const en: BulkPageCopy = {
   cardsEyebrow: "Bulk rates",
   cardsTitle: "Five bands, two published rates",
   cardsBody:
-    "Both published rates are per unit, for a standard wall-mounted unit, and cover one visit. Normal service and chemical wash are separate services with separate rates — never mixed into one figure.",
+    "Each published rate is per unit, for a standard wall-mounted unit in that capacity band, and covers one visit. Normal service and chemical wash are separate services with separate rates — never mixed into one figure.",
   cardCtaQuotation: "Request a quotation",
   cardCtaCorporate: "Request corporate quotation",
   cardCtaProject: "Discuss your project",
@@ -346,7 +346,7 @@ const ms: BulkPageCopy = {
   cardsEyebrow: "Kadar pukal",
   cardsTitle: "Lima jalur, dua kadar diterbitkan",
   cardsBody:
-    "Kedua-dua kadar yang diterbitkan adalah seunit, untuk unit dinding standard, dan meliputi satu lawatan. Servis biasa dan cuci kimia ialah perkhidmatan berasingan dengan kadar berasingan — tidak sekali-kali dicampur menjadi satu angka.",
+    "Setiap kadar yang diterbitkan adalah seunit, untuk unit dinding standard dalam jalur kapasiti itu, dan meliputi satu lawatan. Servis biasa dan cuci kimia ialah perkhidmatan berasingan dengan kadar berasingan — tidak sekali-kali dicampur menjadi satu angka.",
   cardCtaQuotation: "Minta sebut harga",
   cardCtaCorporate: "Minta sebut harga korporat",
   cardCtaProject: "Bincang projek anda",
@@ -531,7 +531,7 @@ const zh: BulkPageCopy = {
   cardsEyebrow: "批量单价",
   cardsTitle: "五个区间，两个公布单价",
   cardsBody:
-    "公布的单价均为每台、标准壁挂机、含一次上门。常规保养与化学清洗是两项不同服务、两个不同单价 —— 不会混成一个数字。",
+    "每一档公布的单价均为每台、该匹数区间的标准壁挂机、含一次上门。常规保养与化学清洗是两项不同服务、两个不同单价 —— 不会混成一个数字。",
   cardCtaQuotation: "索取报价",
   cardCtaCorporate: "索取企业报价",
   cardCtaProject: "讨论您的项目",
@@ -693,12 +693,12 @@ const enFaqs: Faq[] = [
   {
     question: "What is the price for 20 units?",
     answer:
-      "At the 20–49 rate, 20 wall-mounted units come to RM 2,100 for a normal service (20 × RM 105) or RM 2,800 for a chemical wash (20 × RM 140). Cassette or higher-capacity units are priced from their own rows.",
+      "At the 20–49 rate, 20 wall-mounted 1.0–1.5 HP units come to RM 2,100 for a normal service (20 × RM 105) or RM 2,800 for a chemical wash (20 × RM 140). The same band on 2.0–2.5 HP is RM 123 and RM 184 per unit, and on 3.0–3.5 HP it is RM 149 and RM 219. Cassette units and wall-mounted units above 3.5 HP are priced from their own rows.",
   },
   {
     question: "What is the price for 50 units?",
     answer:
-      "At the 50–99 rate, 50 wall-mounted units come to RM 5,000 for a normal service (50 × RM 100) or RM 6,750 for a chemical wash (50 × RM 135).",
+      "At the 50–99 rate, 50 wall-mounted 1.0–1.5 HP units come to RM 5,000 for a normal service (50 × RM 100) or RM 6,750 for a chemical wash (50 × RM 135). On 2.0–2.5 HP the same 50 units are RM 117 and RM 175 per unit, and on 3.0–3.5 HP they are RM 142 and RM 208.",
   },
   {
     question: "Do you offer special rates for 100 or more units?",
@@ -821,12 +821,12 @@ const msFaqs: Faq[] = [
   {
     question: "Berapakah harga untuk 20 unit?",
     answer:
-      "Pada kadar 20–49, 20 unit dinding berjumlah RM 2,100 untuk servis biasa (20 × RM 105) atau RM 2,800 untuk cuci kimia (20 × RM 140). Unit cassette atau kapasiti lebih tinggi dihargakan daripada barisnya sendiri.",
+      "Pada kadar 20–49, 20 unit dinding 1.0–1.5 HP berjumlah RM 2,100 untuk servis biasa (20 × RM 105) atau RM 2,800 untuk cuci kimia (20 × RM 140). Jalur yang sama pada 2.0–2.5 HP ialah RM 123 dan RM 184 seunit, dan pada 3.0–3.5 HP ialah RM 149 dan RM 219. Unit cassette dan unit dinding melebihi 3.5 HP dihargakan daripada barisnya sendiri.",
   },
   {
     question: "Berapakah harga untuk 50 unit?",
     answer:
-      "Pada kadar 50–99, 50 unit dinding berjumlah RM 5,000 untuk servis biasa (50 × RM 100) atau RM 6,750 untuk cuci kimia (50 × RM 135).",
+      "Pada kadar 50–99, 50 unit dinding 1.0–1.5 HP berjumlah RM 5,000 untuk servis biasa (50 × RM 100) atau RM 6,750 untuk cuci kimia (50 × RM 135). Pada 2.0–2.5 HP, 50 unit yang sama ialah RM 117 dan RM 175 seunit, dan pada 3.0–3.5 HP ialah RM 142 dan RM 208.",
   },
   {
     question: "Adakah anda memberi kadar istimewa untuk 100 unit ke atas?",
@@ -948,12 +948,12 @@ const zhFaqs: Faq[] = [
   {
     question: "20 台要多少钱？",
     answer:
-      "按 20–49 台的单价，20 台壁挂机常规保养共 RM 2,100（20 × RM 105），化学清洗共 RM 2,800（20 × RM 140）。天花机或更大匹数按各自的价目行计算。",
+      "按 20–49 台的单价，20 台 1.0–1.5 匹壁挂机常规保养共 RM 2,100（20 × RM 105），化学清洗共 RM 2,800（20 × RM 140）。同一区间 2.0–2.5 匹为 RM 123 与 RM 184／台，3.0–3.5 匹为 RM 149 与 RM 219。天花机与 3.5 匹以上的壁挂机按各自的价目行计算。",
   },
   {
     question: "50 台要多少钱？",
     answer:
-      "按 50–99 台的单价，50 台壁挂机常规保养共 RM 5,000（50 × RM 100），化学清洗共 RM 6,750（50 × RM 135）。",
+      "按 50–99 台的单价，50 台 1.0–1.5 匹壁挂机常规保养共 RM 5,000（50 × RM 100），化学清洗共 RM 6,750（50 × RM 135）。2.0–2.5 匹的同样 50 台为 RM 117 与 RM 175／台，3.0–3.5 匹为 RM 142 与 RM 208。",
   },
   {
     question: "100 台以上有特别价吗？",
