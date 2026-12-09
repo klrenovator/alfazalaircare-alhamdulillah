@@ -1,0 +1,97 @@
+Category	Service / Item	Specification	Price From (RM)	Price To (RM)	Price Type	Unit
+Normal Servicing	Normal aircond servicing	Wall Mounted | 1.0-1.5 HP	120		Fixed	per unit
+Normal Servicing	Normal aircond servicing	Wall Mounted | 2.0-2.5 HP	140		Fixed	per unit
+Normal Servicing	Normal aircond servicing	Wall Mounted | 3.0-3.5 HP	170		Fixed	per unit
+Normal Servicing	Normal aircond servicing	Ceiling Cassette | 1.0-1.5 HP	160		Fixed	per unit
+Normal Servicing	Normal aircond servicing	Ceiling Cassette | 2.0-2.5 HP	200		Fixed	per unit
+Normal Servicing	Normal aircond servicing	Ceiling Cassette | 3.0-3.5 HP	230		Fixed	per unit
+Normal Servicing	Normal aircond servicing	Ceiling Cassette | 4.0-6.0 HP	290		Fixed	per unit
+Normal Servicing	Normal servicing	Floor Standing | 3.0-5.0 HP	350		Fixed	per unit
+Chemical Wash	Chemical wash	Wall Mounted | 1.0-1.5 HP	160		Fixed	per unit
+Chemical Wash	Chemical wash	Wall Mounted | 2.0-2.5 HP	210		Fixed	per unit
+Chemical Wash	Chemical wash	Wall Mounted | 3.0-3.5 HP	250		Fixed	per unit
+Chemical Wash	Chemical wash	Ceiling Cassette | 1.0-1.5 HP	190		Fixed	per unit
+Chemical Wash	Chemical wash	Ceiling Cassette | 2.0-2.5 HP	230		Fixed	per unit
+Chemical Wash	Chemical wash	Ceiling Cassette | 3.0-3.5 HP	270		Fixed	per unit
+Chemical Wash	Chemical wash	Ceiling Cassette | 4.0-6.0 HP	320		Fixed	per unit
+Chemical Wash	Chemical wash	Floor Standing | 3.0-5.0 HP	400		Fixed	per unit
+Chemical Overhaul	Chemical overhaul	Wall Mounted | 1.0-1.5 HP	640		Fixed	per unit
+Chemical Overhaul	Chemical overhaul	Wall Mounted | 2.0-2.5 HP	780		Fixed	per unit
+Chemical Overhaul	Chemical overhaul	Wall Mounted | 3.0-3.5 HP	890		Fixed	per unit
+Chemical Overhaul	Chemical overhaul	Ceiling Cassette | 1.0-1.5 HP	780		Fixed	per unit
+Chemical Overhaul	Chemical overhaul	Ceiling Cassette | 2.0-2.5 HP	880		Fixed	per unit
+Chemical Overhaul	Chemical overhaul	Ceiling Cassette | 3.0-3.5 HP	1070		Fixed	per unit
+Chemical Overhaul	Chemical overhaul	Ceiling Cassette | 4.0-6.0 HP	1250		Fixed	per unit
+New Installation	Standard installation	Wall Mounted | 1.0-1.5 HP	360		Fixed	per unit
+New Installation	Standard installation	Wall Mounted | 2.0-2.5 HP	420		Fixed	per unit
+New Installation	Standard installation	Wall Mounted | 3.0-3.5 HP	460		Fixed	per unit
+New Installation	Standard installation	Ceiling Cassette | 1.0-1.5 HP	390		Fixed	per unit
+New Installation	Standard installation	Ceiling Cassette | 2.0-2.5 HP	450		Fixed	per unit
+New Installation	Standard installation	Ceiling Cassette | 3.0-3.5 HP	520		Fixed	per unit
+New Installation	Standard installation	Ceiling Cassette | 4.0-5.0 HP	580		Fixed	per unit
+New Installation	Standard installation	Ceiling Cassette | 5.5-6.0 HP	650		Fixed	per unit
+Dismantling	Dismantling	Wall Mounted | 1.0-1.5 HP	120		Fixed	per unit
+Dismantling	Dismantling	Wall Mounted | 2.0-2.5 HP	150		Fixed	per unit
+Dismantling	Dismantling	Wall Mounted | 3.0-3.5 HP	180		Fixed	per unit
+Dismantling	Dismantling	Ceiling Cassette | 1.0-2.5 HP	200		Fixed	per unit
+Dismantling	Dismantling	Ceiling Cassette | 3.0-4.5 HP	280		Fixed	per unit
+Dismantling	Dismantling	Ceiling Cassette | 5.0-6.0 HP	350		Fixed	per unit
+Relocation	Relocation	Wall Mounted | 1.0-1.5 HP	530		Fixed	per unit
+Relocation	Relocation	Wall Mounted | 2.0-2.5 HP	620		Fixed	per unit
+Relocation	Relocation	Wall Mounted | 3.0-3.5 HP	690		Fixed	per unit
+Relocation	Relocation	Ceiling Cassette | 1.0-2.5 HP	640	700	Range	per unit
+Relocation	Relocation	Ceiling Cassette | 3.0-4.5 HP	850	910	Range	per unit
+Relocation	Relocation	Ceiling Cassette | 5.0-6.0 HP	1050		Fixed	per unit
+Gas & Troubleshooting	R22 gas top-up	R22	2.50		From	per PSI
+Gas & Troubleshooting	R32 gas top-up	R32	3.00		From	per PSI
+Gas & Troubleshooting	R410A gas top-up	R410A	3.00		From	per PSI
+Gas & Troubleshooting	Refrigerant leak detection		120		Fixed	per job
+Gas & Troubleshooting	Minor copper leak repair		180		From	per job
+Gas & Troubleshooting	Major refrigerant leak repair		300		From	per job
+Gas & Troubleshooting	Basic troubleshooting		120		Fixed	per job
+Gas & Troubleshooting	Advanced electrical diagnosis		150		Fixed	per job
+Gas & Troubleshooting	Inverter system diagnosis		180		Fixed	per job
+Gas & Troubleshooting	Water leakage diagnosis		120		Fixed	per job
+Gas & Troubleshooting	No cooling diagnosis		120		Fixed	per job
+Gas & Troubleshooting	PCB fault diagnosis		150		Fixed	per job
+Parts & Repairs	Capacitor replacement		180	230	Range	per job
+Parts & Repairs	Relay replacement		150	200	Range	per job
+Parts & Repairs	Contactor replacement		180	250	Range	per job
+Parts & Repairs	Thermistor / temperature sensor		150	200	Range	per job
+Parts & Repairs	Flap / swing motor		150	250	Range	per job
+Parts & Repairs	Indoor fan motor		550	1050	Range	per job
+Parts & Repairs	Outdoor fan motor		550	1050	Range	per job
+Parts & Repairs	Blower motor		350	500	Range	per job
+Parts & Repairs	Fan blade replacement		150	350	Range	per job
+Parts & Repairs	Drain pump replacement		350	550	Range	per job
+Parts & Repairs	Isolator replacement		150	280	Range	per job
+PCB	PCB minor repair		250	450	Range	per job
+PCB	PCB major repair		450	650	Range	per job
+PCB	Universal PCB replacement		350	550	Range	per job
+PCB	Original OEM PCB replacement		550	1000	Range	per job
+PCB	Inverter PCB replacement		650	1500	Range	per job
+Compressor	Compressor repair		450	800	Range	per job
+Extra Materials	Copper pipe	1.0-1.5 HP	23		Fixed	per ft
+Extra Materials	Copper pipe	2.0-2.5 HP	27		Fixed	per ft
+Extra Materials	Copper pipe	3.0-3.5 HP	32		Fixed	per ft
+Extra Materials	Copper pipe	4.0-5.0 HP	35		Fixed	per ft
+Extra Materials	Copper pipe	5.5-6.0 HP	35		Fixed	per ft
+Extra Materials	Extra insulation	Standard	9		Fixed	per ft
+Extra Materials	Extra electrical wire	Standard	12		Fixed	per ft
+Extra Materials	Extra drain pipe	Standard	7		Fixed	per ft
+Extra Materials	Small PVC casing	Standard	7		Fixed	per ft
+Extra Materials	Metal trunking	Standard	18		Fixed	per ft
+Extra Materials	Copper pipe casing	Standard	15		Fixed	per ft
+Extra Materials	Standard outdoor bracket	Standard	50		Fixed	per set
+Extra Materials	Heavy-duty outdoor bracket	Standard	85		Fixed	per set
+Extra Materials	Wall mounting bracket	Standard	50		Fixed	per set
+Extra Materials	Additional plug point	Standard	150		Fixed	per point
+Extra Materials	Drain pump installation	Standard	400		From	per job
+Extra Materials	Wall hacking / concealment	Standard	30		Fixed	per ft
+Maintenance Contracts	Home Basic	2 units / year	399		Annual Package	per year
+Maintenance Contracts	Home Standard	3 units / year	599		Annual Package	per year
+Maintenance Contracts	Home Premium	5 units / year	999		Annual Package	per year
+Maintenance Contracts	Home Plus	8 units / year	1499		Annual Package	per year
+Maintenance Contracts	Office Basic	5 units / year	1299		Annual Package	per year
+Maintenance Contracts	Office Standard	10 units / year	2199		Annual Package	per year
+Maintenance Contracts	Commercial Premium	20 units / year	3999		Annual Package	per year

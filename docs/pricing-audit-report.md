@@ -11,8 +11,8 @@
 
 | Layer | File | What it does |
 |---|---|---|
-| Transcription | `lib/pricing/price-list.json` | 148 sheet rows verbatim: category, service, specification, price from/to, price type, unit, `approved` flag |
-| Importer | `scripts/import-master-price-list.py` | Rebuilds the JSON from the sheet; the only place prices enter the repo |
+| Transcription | `lib/pricing/price-list.json` | Sheet rows verbatim: category, service, specification, price from/to, price type, unit, `approved` flag. **96 rows since the 30 Nov 2026 cleanup** (was 148); the 52 rows that are not on the website are in `lib/pricing/price-list-retired.json` with a reason each |
+| Importer | `scripts/import-master-price-list.mjs` | Rebuilds the JSON from `scripts/data/price-list-sheet.tsv`, a copy of the tab; the only place prices enter the repo, and it refuses a wall-mounted row above 3.5 HP |
 | Engine | `lib/pricing/index.ts` | Types, `publicRows` filter, `priceText`, `unitGroups`, `findUnitRow`, `calculatorTable`, `overhaulBreakdown`, `relocationBreakdown`, installation inclusions |
 | Pricing page | `components/pages/pricing-page.tsx` | Full per-category tables, inclusions, package explanations, contracts, materials, policies |
 | Service pages | `components/pages/service-detail.tsx` | A price table per service, read from the same engine |
@@ -83,6 +83,12 @@ overhaul and dismantling; **all** reinstallation; eight installation brackets in
 window unit; three full gas refills; compressor diagnosis and electrical testing; five parts
 items; four compressor replacements; five extra materials; **all** additional charges;
 window servicing and washing.
+
+**Updated 30 Nov 2026 (owner instruction).** These rows are no longer merely withheld: they
+are deleted from the sheet's `Price List` tab and from `lib/pricing/price-list.json`, and
+recorded with a reason in `lib/pricing/price-list-retired.json`. The sheet and the site now
+hold the same 96 rows. Section 2's "stay withheld" wording describes the state before that
+cleanup.
 
 Verified absent from the built site: see §6.
 

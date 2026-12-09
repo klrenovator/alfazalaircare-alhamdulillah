@@ -3,23 +3,27 @@ import dataset from "@/lib/pricing/price-list.json";
 /**
  * THE SINGLE SOURCE OF TRUTH FOR EVERY PRICE ON THIS WEBSITE.
  *
- * `price-list.json` is a verbatim transcription of the owner master price list
+ * `price-list.json` holds exactly the rows of the owner master price list
  * (Google Sheet 1mO1dPbcvOs1KWfCTKcZ1qqBgBVK4hr_wJhDv8eYjUdo, tab "Price List",
- * retrieved 2026-11-30) produced by `scripts/import-master-price-list.py`.
+ * 96 rows as at 2026-11-30). The tab and the dataset carry the same rows, so the
+ * site cannot publish a row the sheet does not have, or miss one it does.
  *
  * RULES ENFORCED HERE, NOT IN THE PAGES:
- *  - A row the owner marked with a red cross is stored with `approved: false`
- *    and can never reach a public surface: `publicRows` filters it, and every
- *    page table, calculator, FAQ, schema block and AI file reads from these
- *    helpers rather than writing its own figures.
+ *  - Nothing is imported unless it is approved and describes a product that
+ *    exists. Rows the owner never approved (red cross in column H) and rows for
+ *    products that are not sold are kept out of the dataset entirely, with a
+ *    written reason, in `lib/pricing/price-list-retired.json`. `publicRows`
+ *    filters on the approval flag as a second lock, and every page table,
+ *    calculator, FAQ, schema block and AI file reads from these helpers rather
+ *    than writing its own figures.
  *  - A price keeps its type. Fixed is fixed, From is a starting figure, Range
  *    is a minimum and a maximum, Annual Package is yearly. Nothing is rounded,
  *    averaged or presented as a final price when it is not one.
  *  - When a category has no approved figure the answer is CONTACT_FOR_QUOTATION,
  *    never a guess.
  *
- * Changing a price means changing the sheet, re-running the import script and
- * committing the regenerated JSON. Nothing else.
+ * Changing a price means changing the sheet and the matching row here in the
+ * same commit. Nothing else.
  */
 
 export type PriceType = "Fixed" | "From" | "Range" | "Annual Package" | "need to change" | "need change" | "need to change ";
@@ -61,13 +65,12 @@ export const priceCategories = file.categories;
 export const allRows: PriceRow[] = file.rows;
 
 /**
- * Wall-mounted split units are not manufactured above 3.5 HP. The sheet still
- * carries wall rows at 4.0 HP and above (servicing, wash, relocation,
- * installation), and some of them are even marked approved, so they are blocked
- * here once, for every public surface: the price list, the service pages, the
- * calculators, relocation, `/llms.txt` and the row counts (owner instruction,
- * 1 December 2026). They are never rendered, listed or inferred — and never
- * described as "quoted after inspection" either.
+ * Wall-mounted split units are not manufactured above 3.5 HP. The rows for
+ * 4.0 HP and above were deleted from the sheet and from this dataset on
+ * 30 November 2026 (owner instruction), so nothing should ever reach this guard.
+ * It stays as a second lock for every public surface — the price list, the
+ * service pages, the calculators, relocation, `/llms.txt` and the row counts —
+ * so a re-import or a stray row can never publish a size that does not exist.
  */
 export const MAX_PUBLISHED_WALL_HP = 3.5;
 
@@ -85,7 +88,9 @@ export const publicRows: PriceRow[] = allRows.filter(
   (row) => row.approved && !isNonExistentBand(row.unitType, row.hp),
 );
 
-/** Rows the owner has withheld. Kept for the audit report, never rendered. */
+/** Rows the owner has withheld. Empty by construction since 30 Nov 2026: withheld
+ * rows are no longer imported, they are retired with a reason instead. Kept as a
+ * guard so an unapproved row can still never render if one is ever added back. */
 export const withheldRows: PriceRow[] = allRows.filter((row) => !row.approved);
 
 /**
