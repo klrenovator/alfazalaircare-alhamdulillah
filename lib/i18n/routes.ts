@@ -93,6 +93,18 @@ export const routes = {
     zh: "aircond-bulk-servicing",
   },
 
+  /** Bulk rates for one equipment system — the wall and cassette ladders differ. */
+  bulkWall: {
+    en: "wall-mounted-aircond-bulk-servicing",
+    ms: "servis-pukal-aircond-dinding",
+    zh: "wall-mounted-aircond-bulk-servicing",
+  },
+  bulkCassette: {
+    en: "ceiling-cassette-aircond-bulk-servicing",
+    ms: "servis-pukal-aircond-cassette",
+    zh: "ceiling-cassette-aircond-bulk-servicing",
+  },
+
   // ── Brands ────────────────────────────────────────────────────────────────
   brands: { en: "brands", ms: "jenama", zh: "brands" },
 

@@ -17,6 +17,7 @@ import { HomeCta } from "@/components/sections/home-cta";
 import { BulkPricingCalculator } from "@/components/bulk/bulk-pricing-calculator";
 import { BulkQuoteForm } from "@/components/bulk/bulk-quote-form";
 import { bulkFaqs, bulkPageCopy } from "@/lib/content/bulk-servicing";
+import { bulkSystemCopy } from "@/lib/content/bulk-systems";
 import {
   BULK_STARTS_AT,
   bulkCapacities,
@@ -46,6 +47,24 @@ export function BulkServicingPage({ locale }: { locale: Locale }) {
 
   const ladder = ladderByCapacity();
   const bulkTiers = ladder.filter((row) => row.min >= BULK_STARTS_AT);
+
+  const systemCopy = {
+    en: {
+      title: "Two systems, two ladders",
+      body: "Wall-mounted splits and ceiling cassettes are priced separately at volume. Open the ladder that matches the equipment on your ceiling or your wall.",
+      cta: "Open the rates",
+    },
+    ms: {
+      title: "Dua sistem, dua tangga",
+      body: "Unit dinding dan cassette siling dinilai berasingan secara pukal. Buka tangga yang sepadan dengan peralatan anda.",
+      cta: "Buka kadar",
+    },
+    zh: {
+      title: "两套系统，两套阶梯",
+      body: "壁挂机与天花卡式机批量计价各自独立。请打开与您设备相符的阶梯。",
+      cta: "查看价格",
+    },
+  }[locale];
 
   const quotationLabel =
     locale === "en" ? "Quotation" : locale === "ms" ? "Sebut harga" : "单独报价";
@@ -429,6 +448,39 @@ export function BulkServicingPage({ locale }: { locale: Locale }) {
             {c.cardsFootnote}
           </p>
           <p className="mt-2 text-[11.5px] text-ink-400">{c.cardsBasis}</p>
+        </div>
+      </section>
+
+      {/* ── By equipment system ─────────────────────────────────────────── */}
+      <section className="bg-white py-12 sm:py-14 lg:py-16">
+        <div className="container-page">
+          <SectionHeading
+            title={systemCopy.title}
+            description={systemCopy.body}
+            align="left"
+            className="max-w-3xl"
+          />
+          <div className="mt-7 grid gap-5 sm:grid-cols-2">
+            {(["wall", "cassette"] as const).map((key) => {
+              const sc = bulkSystemCopy[key][locale];
+              return (
+                <Link
+                  key={key}
+                  href={href(locale, key === "wall" ? "bulkWall" : "bulkCassette")}
+                  className="group flex flex-col justify-between rounded-2xl border border-border bg-muted/20 p-5 transition hover:border-brand-300 hover:bg-white"
+                >
+                  <div>
+                    <h3 className="font-display text-[15px] font-bold text-ink-950">{sc.eyebrow}</h3>
+                    <p className="mt-2 text-[13px] leading-relaxed text-ink-600">{sc.lead}</p>
+                  </div>
+                  <span className="mt-4 inline-flex items-center gap-1.5 text-[12.5px] font-semibold text-brand-800">
+                    {systemCopy.cta}
+                    <ArrowRight className="size-3.5 transition group-hover:translate-x-0.5" aria-hidden />
+                  </span>
+                </Link>
+              );
+            })}
+          </div>
         </div>
       </section>
 

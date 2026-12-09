@@ -187,6 +187,112 @@ for (const [units, want] of boundaries) {
   else fail(`${units} units → expected ${want}, resolved ${actual}`);
 }
 
+/* 6 ─ Ceiling cassette ladder (its own approved data) --------------------- */
+console.log("\nCeiling cassette ladder");
+const cassette = JSON.parse(
+  readFileSync(path.join(root, "lib/pricing/bulk-cassette.json"), "utf8"),
+);
+
+for (const capacity of cassette.capacities) {
+  for (const [category, key] of [
+    ["Normal Servicing", "servicing"],
+    ["Chemical Wash", "chemicalWash"],
+  ]) {
+    const row = master.rows.find(
+      (item) =>
+        item.category === category &&
+        item.unitType === "cassette" &&
+        item.hp === hpOf(capacity) &&
+        item.approved === true,
+    );
+    if (!row) fail(`no approved ${category} cassette ${capacity.label} row in the master list`);
+    else eq(capacity[key], row.priceFrom, `${category} cassette ${capacity.label}`);
+  }
+}
+
+// Owner-approved cassette bulk brief (2026-11-30): 20–49 and 50–99, by band.
+const cassetteApproved = {
+  c15: { 20: [145, 175], 50: [140, 170] },
+  c25: { 20: [180, 210], 50: [175, 205] },
+  c35: { 20: [210, 245], 50: [200, 235] },
+  c46: { 20: [265, 290], 50: [255, 280] },
+};
+
+const cassette20 = cassette.bulkTiers.find((tier) => tier.min === 20);
+const cassette50 = cassette.bulkTiers.find((tier) => tier.min === 50);
+
+for (const capacity of cassette.capacities) {
+  const want = cassetteApproved[capacity.id];
+  if (!want) {
+    fail(`no approved cassette bulk figures recorded for ${capacity.label}`);
+    continue;
+  }
+  for (const [tier, table] of [
+    ["20–49", cassette20],
+    ["50–99", cassette50],
+  ]) {
+    const pinned = table?.fixed?.[capacity.id];
+    if (!pinned) {
+      fail(`cassette ${capacity.label} has no published figure at ${tier} units`);
+      continue;
+    }
+    eq(pinned.servicing, want[tier === "20–49" ? 20 : 50][0], `cassette ${capacity.label} normal ${tier}`);
+    eq(pinned.chemicalWash, want[tier === "20–49" ? 20 : 50][1], `cassette ${capacity.label} wash ${tier}`);
+  }
+}
+
+console.log("\nCassette quotation-only bands");
+for (const tier of cassette.bulkTiers.filter((item) => item.min >= 100)) {
+  const published =
+    tier.servicing !== undefined ||
+    tier.chemicalWash !== undefined ||
+    tier.fixed !== undefined;
+  if (published) fail(`cassette ${tier.id} publishes a fixed price; 100+ must be quotation-only`);
+  else pass(`cassette ${tier.id} is quotation-only`);
+}
+
+console.log("\nCassette band coverage");
+const cassetteBands = [
+  { min: 1, max: cassette.percentTiers[0].min - 1 },
+  ...cassette.percentTiers.map((tier) => ({ min: tier.min, max: tier.max })),
+  ...cassette.bulkTiers.map((tier) => ({ min: tier.min, max: tier.max })),
+];
+let cassetteExpectedMin = 1;
+for (const band of cassetteBands) {
+  if (band.min !== cassetteExpectedMin)
+    fail(`cassette band starting at ${band.min} should start at ${cassetteExpectedMin}`);
+  cassetteExpectedMin = band.max === null ? null : band.max + 1;
+  if (cassetteExpectedMin === null) break;
+}
+if (cassetteBands[cassetteBands.length - 1].max !== null)
+  fail("the last cassette band must be open-ended (500+)");
+else pass("cassette bands are contiguous from 1 to open-ended 500+");
+
+console.log("\nCassette boundary quantities");
+const cassetteTierFor = (units) => {
+  const resolved = cassetteBands.find(
+    (band) => units >= band.min && (band.max === null || units <= band.max),
+  );
+  return cassette.bulkTiers.find((tier) => tier.min === resolved?.min)?.id ?? `pct-${resolved?.min}`;
+};
+for (const [units, want] of [
+  [4, "pct-1"],
+  [5, "pct-5"],
+  [9, "pct-5"],
+  [10, "pct-10"],
+  [19, "pct-10"],
+  [20, "bulk-20"],
+  [49, "bulk-20"],
+  [50, "bulk-50"],
+  [99, "bulk-50"],
+  [100, "custom-100"],
+  [500, "enterprise-500"],
+]) {
+  const actual = cassetteTierFor(units);
+  if (actual === want) pass(`${units} cassettes → ${want}`);
+  else fail(`${units} cassettes → expected ${want}, resolved ${actual}`);
+}
+
 console.log(
   failures === 0
     ? `\nAll bulk pricing checks passed.\n`

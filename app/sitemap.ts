@@ -28,6 +28,8 @@ const priorities: Partial<Record<RouteKey, number>> = {
   pricing: 0.95,
   services: 0.9,
   bulkServicing: 0.9,
+  bulkWall: 0.85,
+  bulkCassette: 0.85,
   wallMountServicing: 0.9,
   cassetteServicing: 0.9,
   wallBasic: 0.8,
@@ -98,6 +100,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
   for (const key of unitServiceRoutes) push(key, "monthly");
   push("pricing", "monthly");
   push("bulkServicing", "monthly");
+  push("bulkWall", "monthly");
+  push("bulkCassette", "monthly");
   push("problems", "monthly");
   for (const problem of problems) push(problem.route, "monthly");
   push("serviceAreas", "monthly");

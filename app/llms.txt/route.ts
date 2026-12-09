@@ -13,6 +13,11 @@ import {
   unitTypeLabels,
 } from "@/lib/pricing";
 import { bulkCapacities, bulkMeta, quantityTiers } from "@/lib/pricing/bulk";
+import {
+  cassetteBulkCapacities,
+  cassetteBulkMeta,
+  cassetteLadderByCapacity,
+} from "@/lib/pricing/bulk-cassette";
 import { routes } from "@/lib/i18n/routes";
 import { unitServiceKeys, unitServiceMeta } from "@/lib/content/unit-services";
 import { unitServiceCopyTable } from "@/lib/content/unit-services-index";
@@ -109,9 +114,34 @@ function quantitySection(): string[] {
   lines.push(
     "",
     "From 100 units upward every capacity band is quoted in writing — no published figure.",
-    "Rates are per unit, per visit, for standard wall-mounted units. Cassette, floor-standing and",
-    "ducted units are priced from their own rows above and are never averaged into a bulk rate.",
+    "Rates are per unit, per visit, for standard wall-mounted units. Floor-standing and ducted units",
+    "are priced from their own rows above and are never averaged into a bulk rate.",
     `Bulk pricing starts at ${bulkMeta.bulkStartsAt} units. From 100 units the job is quoted in writing after a site check.`,
+    "",
+    "### Ceiling cassette bulk rates (separate ladder)",
+    "",
+    cassetteBulkMeta.basis,
+    "",
+    "| Capacity | 5–9 (5% off) | 10–19 (10% off) | 20–49 (fixed) | 50–99 (fixed) | 100+ |",
+    "| --- | --- | --- | --- | --- | --- |",
+  );
+  for (const capacity of cassetteBulkCapacities) {
+    const cell = (tierId: string) => {
+      const row = cassetteLadderByCapacity().find((tier) => tier.id === tierId);
+      const entry = row?.byCapacity.find((item) => item.capacity.id === capacity.id);
+      return entry?.rates
+        ? `${ringgit(entry.rates.servicing)} / ${ringgit(entry.rates.chemicalWash)}`
+        : QUOTATION;
+    };
+    lines.push(
+      `| ${capacity.label} | ${cell("discount-5")} | ${cell("discount-10")} | ${cell("bulk-20")} | ${cell("bulk-50")} | ${QUOTATION} |`,
+    );
+  }
+  lines.push(
+    "",
+    "Cassette cells are normal service / chemical wash, per unit, per visit. The cassette rates are",
+    "their own approved figures: the wall-mounted ladder never applies to a cassette, and the two",
+    "systems are never averaged or blended.",
     "",
   );
 
@@ -272,6 +302,8 @@ export function GET() {
     `- [Repairs](${siteUrl}/services/repair)`,
     `- [Maintenance contracts](${siteUrl}/services/maintenance)`,
     `- [Bulk air-cond servicing, 20+ units](${siteUrl}/aircond-bulk-servicing): published 20–49 and 50–99 unit rates, written quotations from 100 units.`,
+    `- [Wall-mounted bulk rates](${siteUrl}/wall-mounted-aircond-bulk-servicing): the HP-aware ladder, band by band.`,
+    `- [Ceiling cassette bulk rates](${siteUrl}/ceiling-cassette-aircond-bulk-servicing): all four cassette bands, 1.0–1.5 to 4.0–6.0 HP.`,
     ...unitServicePagesSection(),
     `- [Calculators](${siteUrl}/aircon-calculators)`,
     `- [Contact](${siteUrl}/contact)`,

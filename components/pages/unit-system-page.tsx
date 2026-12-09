@@ -16,6 +16,11 @@ import { unitServiceKeys, unitServiceMeta } from "@/lib/content/unit-services";
 import { unitServiceCopyTable } from "@/lib/content/unit-services-index";
 import { hasApprovedPrice, priceText, publicRows, ringgit, unitTypeLabels, type PriceRow } from "@/lib/pricing";
 import { BULK_STARTS_AT, bulkCapacities, ladderByCapacity } from "@/lib/pricing/bulk";
+import {
+  CASSETTE_BULK_STARTS_AT,
+  cassetteBulkCapacities,
+  cassetteLadderByCapacity,
+} from "@/lib/pricing/bulk-cassette";
 import { graph, getBreadcrumbSchema, getFaqSchema, getServiceSchema } from "@/lib/structured-data";
 import { href } from "@/lib/i18n/routes";
 import { dictionaries } from "@/lib/i18n/dictionary";
@@ -58,7 +63,13 @@ export function UnitSystemPage({
       .sort((a, b) => bandOrder(a) - bandOrder(b)),
   }));
 
-  const tiers = ladderByCapacity().filter((row) => row.min >= BULK_STARTS_AT);
+  // The ladder follows the system: a cassette hub shows cassette rates, never
+  // the wall figures. Both come from their own module.
+  const isCassette = systemKey === "cassette";
+  const bands = isCassette ? cassetteBulkCapacities : bulkCapacities;
+  const tiers = (isCassette ? cassetteLadderByCapacity() : ladderByCapacity()).filter(
+    (row) => row.min >= (isCassette ? CASSETTE_BULK_STARTS_AT : BULK_STARTS_AT),
+  );
   const tierRange = (tier: (typeof tiers)[number]) =>
     tier.max === null ? `${tier.min}+` : `${tier.min}–${tier.max}`;
 
@@ -346,7 +357,7 @@ export function UnitSystemPage({
                   </tr>
                 </thead>
                 <tbody className="divide-y divide-border">
-                  {bulkCapacities.map((band) => (
+                  {bands.map((band) => (
                     <tr key={band.id}>
                       <th scope="row" className="px-4 py-2.5 text-left font-semibold text-ink-950">
                         {band.label}
@@ -372,7 +383,7 @@ export function UnitSystemPage({
           ) : null}
           <div className="mt-6 flex flex-wrap gap-3">
             <Button asChild>
-              <Link href={href(locale, "bulkServicing")}>
+              <Link href={href(locale, isCassette ? "bulkCassette" : "bulkWall")}>
                 {c.bulkCta}
                 <ArrowRight className="size-4" />
               </Link>

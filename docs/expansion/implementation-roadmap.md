@@ -80,10 +80,24 @@ the two hubs are the pages this brief is actually about.
   wall calculator, mixed-HP example.
 - Ceiling cassette bulk page: the four-band tables from the brief —
   20–49: 145/175, 180/210, 210/245, 265/290 · 50–99: 140/170, 175/205, 200/235, 255/280 —
-  entered into `lib/pricing/bulk.ts` **and** the sheet's `Bulk & Discounts` tab in the same change,
-  with the cassette calculator.
+  entered into `lib/pricing/bulk-cassette.json` (a separate module — the wall ladder is never
+  reused or averaged) **and** the sheet's `Bulk & Discounts` tab in the same change, with the
+  cassette calculator.
 - Bulk chemical wash, bulk routine, commercial bulk, corporate maintenance, maintenance contract.
 - `/aircond-bulk-servicing` keeps its URL and becomes the parent, with children linked.
+
+**Phase 3 progress**
+
+| Item | State |
+| --- | --- |
+| Wall bulk page (3 locales) | Built — `/wall-mounted-aircond-bulk-servicing`, MS `servis-pukal-aircond-dinding`, ZH mirrors EN |
+| Cassette bulk page (3 locales) | Built — `/ceiling-cassette-aircond-bulk-servicing`, MS `servis-pukal-aircond-cassette` |
+| Cassette ladder in code | `lib/pricing/bulk-cassette.json` — bases, 5%/10%, pinned 20–49 and 50–99, quotation at 100+ |
+| Sheet `Bulk & Discounts` | Cassette block + rules 10–15 written 2026-11-30 |
+| Wall ladder widening | Every wall band now carries its own published 20–49 / 50–99 row (105/140, 123/184, 149/219 · 100/135, 117/175, 142/208) |
+| Parent page | `/aircond-bulk-servicing` links both system ladders; hub pages show their own system's table |
+| Remaining | Bulk chemical wash, bulk routine servicing, commercial bulk, corporate maintenance, maintenance contract |
+| Owner decision open | Approved cassette 20–49 / 50–99 rates sit ~8.5% below standard, marginally *above* the 10% band at 10–19 units. Published exactly as approved; owner to confirm. |
 
 ### Phase 4 — HP pages (7 pages, 21 URLs)
 
