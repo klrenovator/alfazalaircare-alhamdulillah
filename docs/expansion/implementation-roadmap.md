@@ -154,11 +154,31 @@ programme is quoted, links to bulk and contract pages. No invented clients, SLAs
 | Remaining | None in Phase 5 — Phase 6 (local pilots) next |
 | S5-13 facility management | Held, not built. Twelve segment pages now cover the premises intents; an FM page would be a subcontractor-capability page (PPM calendars, escalation, insurance, multi-site SLAs) rather than another premises page, and it deserves its own brief. Build it when Search Console shows FM-intent queries, or on instruction. |
 
-### Phase 6 — Local pilots (6 pages, 18 URLs)
+### Phase 6 — Local depth, not local volume (executed 2026-11-30)
 
-Six location × service pages chosen from areas that already rank or receive enquiries, each with
-genuine local detail (property mix, access, parking, lift booking, timing). If the six pilot
-pages show impressions in Search Console, the pattern is extended; if not, it stops there.
+**The plan changed, on evidence.** The original brief was six location × service pages. When
+the phase started, the site was found to carry **91 area pages in three locales (273 URLs)**,
+each already titled "Air-Cond Service in <area>" and already structured with what work looks
+like there, the buildings, local faults, access rules and area FAQs. Six new
+`/aircond-servicing-<area>` pages would have competed with those for the same query and split
+the internal links between two URLs for one intent.
+
+Owner confirmation: coverage is area-wide — Selangor, Kuala Lumpur and Putrajaya, every
+sub-area — so "where the team is nearest" cannot choose the pilot either.
+
+What was done instead, on the owner's list of ten areas (Cheras, Puchong, Shah Alam, Petaling
+Jaya, Klang, Mont Kiara, Putrajaya, Subang Jaya, Bangsar, Setapak):
+
+| Change | Applies to |
+| --- | --- |
+| Two more area-specific paragraphs per locale, written from the local constraint (Cheras traffic and back-lane condensers; Klang salt air; Shah Alam gate passes and student turnover; Mont Kiara fan-coil terminals and lift bookings; Putrajaya FM contracts; Setapak walk-ups) | the ten |
+| One more area question per locale, answered in full and carried in FAQPage schema | the ten |
+| "What a visit costs in this area" — a price block read from `lib/pricing`, so no figure is typed by hand | the ten |
+| "Premises we look after here" — links from the area to the premises pages that match its buildings (hand-written for the ten; inferred from each area's own building list for the rest) | all 91 |
+
+Result: the ten went from 665–773 to **938–1,055 words** (MS 836–952, ZH 1,367–1,578 CJK) with
+no new URL, no new redirect, and no competition between two pages for one query. The remaining
+81 areas keep their structure and gain the premises row.
 
 ### Phase 7 — Blog clusters (12 articles, 36 URLs)
 
@@ -280,6 +300,14 @@ expansion.
   localised pages, not just the 24 segment ones — sent its call and WhatsApp buttons
   to the English `/contact`, because the placeholder-phone fallback in `lib/site.ts`
   was hardcoded. The fallback is now localised. Phase 6 is unchanged and still next.
+
+- **2026-11-30 — Phase 6, rewritten and executed as local depth.** Coverage is area-wide, so
+  the six-page location pilot could not be chosen by proximity; more importantly, 91 area
+  pages already own the "air-cond service in <area>" intent. The ten areas the owner named were
+  deepened in place — two more local paragraphs and one more local question per locale, plus a
+  price block driven by `lib/pricing` — and every one of the 91 now links to the premises pages
+  that match its buildings. No new URLs: still 795. Build 812/812, crawl 0 broken / 0 orphans,
+  audit-full 0, a11y 0, schema 0 collisions, search 38/38, contrast 19/19.
 
 ## 5. What happens the moment this is approved
 

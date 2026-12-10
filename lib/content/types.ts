@@ -126,6 +126,12 @@ export interface AreaContent {
   access: Localized<string[]>;
   /** Slugs of neighbouring areas for internal linking. */
   nearby: string[];
+  /**
+   * Deepened areas also carry the price-by-system block. Off everywhere else,
+   * because ninety-one identical tables would be filler on pages that are
+   * otherwise specific.
+   */
+  showPrices?: boolean;
   /** Optional: postal districts served, shown as a trust detail. */
   postcodes?: string[];
   /**
@@ -171,12 +177,14 @@ export interface BlogPost {
    * least one table or checklist, and both are plain text so they stay
    * translatable and crawlable.
    */
-  body: Localized<{
-    heading: string;
-    paragraphs: string[];
-    bullets?: string[];
-    table?: { head: string[]; rows: string[][] };
-  }[]>;
+  body: Localized<
+    {
+      heading: string;
+      paragraphs: string[];
+      bullets?: string[];
+      table?: { head: string[]; rows: string[][] };
+    }[]
+  >;
   /** Hero photograph and card thumbnail for the post. */
   image?: BlogImage;
   faqs?: Localized<Faq[]>;

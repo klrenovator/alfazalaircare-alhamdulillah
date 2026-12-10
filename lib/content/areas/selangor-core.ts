@@ -14,7 +14,7 @@ export const petalingJaya: AreaContent = {
   kind: "city",
   name: { en: "Petaling Jaya", ms: "Petaling Jaya", zh: "八打灵再也" },
   region: { en: "Selangor", ms: "Selangor", zh: "雪兰莪" },
-  parent: { en: "Petaling", "ms": "Petaling", zh: "八打灵" },
+  parent: { en: "Petaling", ms: "Petaling", zh: "八打灵" },
   headline: {
     en: "Air-Cond Service in Petaling Jaya",
     ms: "Servis Aircond di Petaling Jaya",
@@ -30,16 +30,22 @@ export const petalingJaya: AreaContent = {
       "Petaling Jaya was Malaysia's first planned satellite town, and the age spread is the story: 1960s houses in PJ Old Town and Section 5, 1980s terraces in SS2 and SS3, 1990s bungalows in Damansara Heights, and towers built this decade along the LDP. A single technician's day can cover four eras of construction before lunch.",
       "The older sections have the problems of age — original wiring, single-pane louvre windows that leak heat, and outdoor units mounted on brackets that were installed before stainless hardware was standard. The newer towers have the problems of scale — central chilled water with fan-coil terminals, and a management office that must approve every access.",
       "The commercial stock is its own job. SS2's shop-lots house cafés, clinics and offices in the same row, each with different running hours and different expectations of when a technician may work. We quote them differently because they are different.",
+      "Age shows up in the parts. A unit fitted in PJ Old Town or Section 5 in the 1990s may still be running, and for some models the compressor and control board are no longer made. That is not a reason to condemn it — a coil wash and a capacitor can keep a twenty-year-old unit working another two years — but it is a reason to say plainly when a repair is throwing money at a machine that has none left.",
+      "The commercial strip has its own clock. SS2 and the Section 14 shop-lots trade hardest after six, so the servicing happens before ten in the morning or after closing, and the van is parked where it will not block a lane that is already double-parked. Restaurants on those rows are booked on their closing day, not on a busy Friday.",
     ],
     ms: [
       "Petaling Jaya ialah bandar satelit terancang pertama Malaysia, dan julat usianya ialah ceritanya: rumah 1960-an di PJ Old Town dan Seksyen 5, rumah teres 1980-an di SS2 dan SS3, bungalow 1990-an di Damansara Heights, dan menara yang dibina dekad ini di sepanjang LDP. Sehari seorang juruteknik boleh meliputi empat era pembinaan sebelum tengah hari.",
       "Bahagian lama mempunyai masalah usia — pendawaian asal, tingkap louvre kaca tunggal yang membocorkan haba, dan unit luaran pada braket yang dipasang sebelum perkakasan keluli tahan karat menjadi standard. Menara baharu mempunyai masalah skala — air sejuk berpusat dengan terminal fan-coil, dan pejabat pengurusan yang mesti meluluskan setiap akses.",
       "Stok komersial ialah kerja tersendiri. Kedai SS2 menempatkan kafe, klinik dan pejabat dalam barisan yang sama, masing-masing dengan waktu operasi berbeza dan jangkaan berbeza bila juruteknik boleh bekerja. Kami menyebut harga mereka secara berbeza kerana mereka memang berbeza.",
+      "Usia kelihatan pada alat ganti. Unit yang dipasang di PJ Old Town atau Seksyen 5 pada 1990-an mungkin masih beroperasi, dan bagi sesetengah model kompresor serta papan kawalan tidak lagi dikeluarkan. Itu bukan alasan untuk menghukumnya — cucian gegelung dan kapasitor boleh memastikan unit berusia dua puluh tahun berjalan dua tahun lagi — tetapi ia alasan untuk berkata terus apabila pembaikan hanya membuang wang pada mesin yang tiada masa depan.",
+      "Deretan komersial mempunyai jamnya sendiri. SS2 dan lot kedai Seksyen 14 paling sibuk selepas pukul enam, jadi servis dilakukan sebelum pukul sepuluh pagi atau selepas tutup, dan van diletak di tempat yang tidak menyekat lorong yang sudah pun bertindih parkir. Restoran di deretan itu ditempah pada hari tutup, bukan pada Jumaat yang sibuk.",
     ],
     zh: [
       "八打灵再也是马来西亚第一座规划卫星市，而它的「年龄跨度」就是重点：PJ Old Town 与第 5 区的 1960 年代房屋、SS2 与 SS3 的 1980 年代排屋、Damansara Heights 的 1990 年代洋房，以及这十年沿 LDP 落成的大楼。一位技师一个上午就能跑完四个年代的建筑。",
       "老区的问题来自年龄 —— 原始电线、会漏热的单层玻璃百叶窗，以及不锈钢配件还不是标配年代装上的支架。新大楼的问题来自规模 —— 中央冷冻水配风机盘管终端，还有每个进出都要批准的管理处。",
       "商业物业是另一回事。SS2 店屋同一排里是咖啡馆、诊所与办公室，营业时间不同，对「技师什么时候能施工」的期待也不同。我们报价方式不同，因为它们本来就不一样。",
+      "年纪体现在零件上。PJ Old Town 或第 5 区 1990 年代装的机组可能还在跑，而有些型号的压缩机和控制板早已停产。这不是判它死刑的理由 —— 洗一次盘管、换一个电容，二十年的机器还能再干两年 —— 但这是把话说清楚的理由：什么时候这笔维修只是往一台没救的机器里扔钱。",
+      "商业街有自己的钟。SS2 与第 14 区的店屋在傍晚六点后最忙，所以保养安排在早上十点前或打烊后，车子也得停在不会堵住本就双排停车的车道的位置。那几排的餐厅约在歇业日，不约在忙碌的周五。",
     ],
   },
   buildings: {
@@ -138,40 +144,70 @@ export const petalingJaya: AreaContent = {
       "商业店屋：打烊后施工需房东的钥匙持有人在场。",
     ],
   },
-  nearby: ["subang-jaya", "shah-alam", "bangsar", "puchong", "kuala-lumpur-city"],
+  nearby: [
+    "subang-jaya",
+    "shah-alam",
+    "bangsar",
+    "puchong",
+    "kuala-lumpur-city",
+  ],
   postcodes: ["46000", "47300", "47400", "47800", "47810"],
   faqs: {
     en: [
       {
         question: "Which PJ sections do you cover?",
-        answer: "All of Petaling Jaya — SS1 to SS26, the numbered sections from Seksyen 1 to Seksyen 22, Damansara Utama, Kota Damansara, Ara Damansara and the older streets around Jalan Gasing and Section 5. Older PJ houses often have concealed piping and a unit added later, so we check what was actually installed before quoting.",
+        answer:
+          "All of Petaling Jaya — SS1 to SS26, the numbered sections from Seksyen 1 to Seksyen 22, Damansara Utama, Kota Damansara, Ara Damansara and the older streets around Jalan Gasing and Section 5. Older PJ houses often have concealed piping and a unit added later, so we check what was actually installed before quoting.",
       },
       {
-        question: "An older PJ house has a ceiling cassette fitted years ago. Can it still be serviced?",
-        answer: "Usually yes, provided the ceiling access panel still opens and the drain can be reached. Cassette work needs more time than a wall unit because the drain pan and the four-way louvres both come apart, and on a ceiling that has been patched the panel sometimes has to be trimmed back. We look first, then quote.",
+        question:
+          "An older PJ house has a ceiling cassette fitted years ago. Can it still be serviced?",
+        answer:
+          "Usually yes, provided the ceiling access panel still opens and the drain can be reached. Cassette work needs more time than a wall unit because the drain pan and the four-way louvres both come apart, and on a ceiling that has been patched the panel sometimes has to be trimmed back. We look first, then quote.",
+      },
+      {
+        question: "My unit was installed around 2005 — repair or replace?",
+        answer:
+          "Depends on what failed, not on the age. A capacitor, a fan motor or a blocked drain is worth fixing on any unit that still cools. A compressor plus a leaking coil on a model whose parts are no longer made is usually the point to stop, and we will tell you that even though the replacement is the smaller job for us to sell.",
       },
     ],
     ms: [
       {
         question: "Seksyen mana di PJ yang anda liputi?",
-        answer: "Seluruh Petaling Jaya — SS1 hingga SS26, seksyen bernombor dari Seksyen 1 hingga Seksyen 22, Damansara Utama, Kota Damansara, Ara Damansara dan jalan lama sekitar Jalan Gasing serta Seksyen 5. Rumah lama PJ kerap mempunyai paip tersembunyi dan unit yang ditambah kemudian, jadi kami periksa apa yang sebenarnya dipasang sebelum menyebut harga.",
+        answer:
+          "Seluruh Petaling Jaya — SS1 hingga SS26, seksyen bernombor dari Seksyen 1 hingga Seksyen 22, Damansara Utama, Kota Damansara, Ara Damansara dan jalan lama sekitar Jalan Gasing serta Seksyen 5. Rumah lama PJ kerap mempunyai paip tersembunyi dan unit yang ditambah kemudian, jadi kami periksa apa yang sebenarnya dipasang sebelum menyebut harga.",
       },
       {
-        question: "Rumah lama di PJ ada kaset siling yang dipasang bertahun lalu. Masih boleh diservis?",
-        answer: "Biasanya boleh, asalkan panel akses siling masih boleh dibuka dan saliran boleh dicapai. Kerja kaset memerlukan lebih masa daripada unit dinding kerana dulang takungan dan louvers empat arah perlu dibuka, dan pada siling yang pernah ditampal panel kadang perlu dipotong sedikit. Kami lihat dahulu, kemudian sebut harga.",
+        question:
+          "Rumah lama di PJ ada kaset siling yang dipasang bertahun lalu. Masih boleh diservis?",
+        answer:
+          "Biasanya boleh, asalkan panel akses siling masih boleh dibuka dan saliran boleh dicapai. Kerja kaset memerlukan lebih masa daripada unit dinding kerana dulang takungan dan louvers empat arah perlu dibuka, dan pada siling yang pernah ditampal panel kadang perlu dipotong sedikit. Kami lihat dahulu, kemudian sebut harga.",
+      },
+      {
+        question: "Unit saya dipasang sekitar 2005 — baiki atau ganti?",
+        answer:
+          "Bergantung pada apa yang rosak, bukan pada usianya. Kapasitor, motor kipas atau saliran tersumbat wajar dibaiki pada mana-mana unit yang masih menyejukkan. Kompresor bersama gegelung bocor pada model yang alat gantinya tidak lagi dikeluarkan biasanya titik untuk berhenti, dan kami akan berkata begitu walaupun penggantian lebih mudah untuk kami jual.",
       },
     ],
     zh: [
       {
         question: "八打灵再也哪些区你们有服务？",
-        answer: "整个八打灵再也 —— SS1 到 SS26、第 1 区到第 22 区、Damansara Utama、Kota Damansara、Ara Damansara，以及 Jalan Gasing 与第 5 区一带的老街。PJ 老房子常有暗管，也有后来加装的机组，所以报价前我们会先确认现场到底装了什么。",
+        answer:
+          "整个八打灵再也 —— SS1 到 SS26、第 1 区到第 22 区、Damansara Utama、Kota Damansara、Ara Damansara，以及 Jalan Gasing 与第 5 区一带的老街。PJ 老房子常有暗管，也有后来加装的机组，所以报价前我们会先确认现场到底装了什么。",
       },
       {
         question: "八打灵再也的老房子多年前装了嵌入式机组，现在还能清洗吗？",
-        answer: "通常可以，前提是天花的检修口还能打开、排水接管够得着。嵌入式工程比壁挂机耗时，因为接水盘与四面导风板都要拆，天花补过的位置有时还要修边。我们先看现场再报价。",
+        answer:
+          "通常可以，前提是天花的检修口还能打开、排水接管够得着。嵌入式工程比壁挂机耗时，因为接水盘与四面导风板都要拆，天花补过的位置有时还要修边。我们先看现场再报价。",
+      },
+      {
+        question: "我的机组大概 2005 年装的 —— 修还是换？",
+        answer:
+          "看坏的是什么，不看年纪。电容、风扇马达、排水堵塞，只要还制冷就值得修。若是压缩机加漏盘管，而且该型号零件早已停产，通常就是该停手的地方 —— 这一点我们会直说，尽管「换新」对我们来说是更好卖的那单。",
       },
     ],
   },
+  showPrices: true,
   confirmed: true,
 };
 
@@ -196,16 +232,22 @@ export const shahAlam: AreaContent = {
       "Shah Alam is organised by section number, and the sections are genuinely different places. Seksyen 7 and Seksyen 2 are near the universities and full of student rentals; Seksyen 13 and Seksyen 9 are established family terraces; Bukit Jelutong and Setia Alam are newer, larger houses with multi-split systems; and the western industrial estates have factory offices and worker accommodation with their own maintenance rhythm.",
       "The industrial side is where most services underestimate the work. A factory office block may have thirty cassette units, all installed at the same time, all reaching end of life together. That is a planned replacement, not thirty separate repairs — and it needs someone who will write a schedule rather than sell a call-out.",
       "For households, the local issue is the afternoon storm. Shah Alam gets intense convective rain, and a drainage line that is marginal in the dry season overflows in the wet one. We check the drain slope and the trap, not just whether water is flowing today.",
+      "The industrial estates along Bukit Kemuning and in Seksyen 22 and 26 are a different day's work entirely: a gate pass to arrange, a safety briefing, a factory that cannot stop production for a service van, and office blocks whose thirty cassettes were installed in one go and now fail in the same month. Planned replacement written as a schedule is the honest answer there, and it is usually cheaper than thirty emergency repairs.",
+      "The student housing around Seksyen 7 runs to another calendar. Units are left running through the semester, filters are never touched, and the first sign of trouble is a smell at the start of the next intake. Cleaning between tenancies is the cheapest intervention available to a landlord here, and it is almost never booked.",
     ],
     ms: [
       "Shah Alam disusun mengikut nombor seksyen, dan seksyen-seksyen itu memang tempat berbeza. Seksyen 7 dan Seksyen 2 berhampiran universiti dan penuh dengan sewaan pelajar; Seksyen 13 dan Seksyen 9 ialah rumah teres keluarga yang mapan; Bukit Jelutong dan Setia Alam ialah rumah baharu lebih besar dengan sistem multi-split; dan estet perindustrian barat mempunyai pejabat kilang serta penginapan pekerja dengan rentak penyelenggaraan tersendiri.",
       "Bahagian perindustrian ialah tempat kebanyakan perkhidmatan memandang rendah jumlah kerja. Blok pejabat kilang mungkin mempunyai tiga puluh unit cassette, semuanya dipasang pada masa sama, semuanya mencapai penghujung usia bersama. Itu penggantian terancang, bukan tiga puluh pembaikan berasingan — dan ia memerlukan seseorang yang akan menulis jadual, bukan menjual panggilan.",
       "Bagi isi rumah, isu tempatan ialah ribut petang. Shah Alam menerima hujan perolakan yang lebat, dan talian saliran yang marginal pada musim kering melimpah pada musim hujan. Kami memeriksa cerun saliran dan perangkap, bukan sekadar sama ada air mengalir hari ini.",
+      "Estet perindustrian di sepanjang Bukit Kemuning serta Seksyen 22 dan 26 ialah hari kerja yang berbeza sama sekali: pas masuk yang perlu diurus, taklimat keselamatan, kilang yang tidak boleh menghentikan pengeluaran untuk van servis, dan blok pejabat yang tiga puluh cassette-nya dipasang serentak dan kini rosak pada bulan yang sama. Penggantian terancang yang ditulis sebagai jadual ialah jawapan jujur di sana, dan biasanya lebih murah daripada tiga puluh pembaikan kecemasan.",
+      "Perumahan pelajar di sekitar Seksyen 7 mengikut kalendar lain. Unit dibiarkan beroperasi sepanjang semester, penapis tidak pernah disentuh, dan tanda pertama masalah ialah bau pada permulaan pengambilan berikutnya. Pencucian antara penyewa ialah campur tangan termurah yang ada pada tuan rumah di sini, dan hampir tidak pernah ditempah.",
     ],
     zh: [
       "莎阿南是按区号组织的，而各区确实是不同的地方。第 7 区与第 2 区靠近大学，满是学生租屋；第 13 区与第 9 区是成熟的家庭排屋；Bukit Jelutong 与 Setia Alam 是较新、较大的多联机住宅；西侧工业区则有工厂办公室与员工宿舍，保养节奏自成一格。",
       "工业这一侧，是多数服务业低估工作量之处。一栋工厂办公楼的三十台卡式机，同时安装、同时走到寿命尽头。那是一次性计划更换，不是三十次单独维修 —— 需要的是一个会写排程的人，不是卖单次上门的人。",
       "对住户来说，本地问题是午后雷阵雨。莎阿南的强对流雨很大，旱季勉强能用的排水管，雨季就溢出。我们检查排水坡度与存水弯，不只是看今天水通不通。",
+      "Bukit Kemuning 沿线以及第 22、26 区的工业区，是完全不同的一天：要办进门证、要做安全简报、工厂不能为了一辆服务车停产，而办公楼的三十台卡式机当年一次装完，如今同一个月一起坏。在那里，写成排期的计划性更换才是诚实答案，通常也比三十次急诊式维修便宜。",
+      "第 7 区一带的学生住宅按另一套日历走。整个学期机组都在跑，滤网从没动过，第一个征兆是下一批学生入住时的味道。对房东来说，换租客之间做一次清洗是最便宜的处置办法，却几乎没人预约。",
     ],
   },
   buildings: {
@@ -310,34 +352,59 @@ export const shahAlam: AreaContent = {
     en: [
       {
         question: "Which parts of Shah Alam do you cover?",
-        answer: "All of it — the numbered sections from Seksyen 1 to Seksyen 36, the U-series in the north, Setia Alam and Bukit Jelutong on the western edge, and the industrial estates around Seksyen 22 and the Hicom area. Sections are laid out by postcode, so a house in Seksyen 7 and an office in Seksyen 14 are both a normal booking for us.",
+        answer:
+          "All of it — the numbered sections from Seksyen 1 to Seksyen 36, the U-series in the north, Setia Alam and Bukit Jelutong on the western edge, and the industrial estates around Seksyen 22 and the Hicom area. Sections are laid out by postcode, so a house in Seksyen 7 and an office in Seksyen 14 are both a normal booking for us.",
       },
       {
-        question: "Can you service factory offices and staff facilities in the industrial areas?",
-        answer: "Yes. Factory work is mostly office blocks, guardhouses, canteens and staff changing areas rather than the production floor. Those jobs are quoted after a site visit because the units are often older and the ceiling height changes the access. We work around shift patterns, not the other way round.",
+        question:
+          "Can you service factory offices and staff facilities in the industrial areas?",
+        answer:
+          "Yes. Factory work is mostly office blocks, guardhouses, canteens and staff changing areas rather than the production floor. Those jobs are quoted after a site visit because the units are often older and the ceiling height changes the access. We work around shift patterns, not the other way round.",
+      },
+      {
+        question: "Do you need anything special to get into an industrial lot?",
+        answer:
+          "A gate pass arranged in advance, a named contact who can sign us in, and a short safety briefing on the site's rules — forklift lanes, PPE, where a van may park. Tell us at booking and the visit starts at the gate instead of at the office. The air-cond work itself is the same job it is in a house.",
       },
     ],
     ms: [
       {
         question: "Kawasan mana di Shah Alam yang anda liputi?",
-        answer: "Semuanya — seksyen bernombor dari Seksyen 1 hingga Seksyen 36, siri U di utara, Setia Alam dan Bukit Jelutong di pinggir barat, serta taman perindustrian sekitar Seksyen 22 dan kawasan Hicom. Seksyen disusun mengikut poskod, jadi rumah di Seksyen 7 dan pejabat di Seksyen 14 kedua-duanya tempahan biasa bagi kami.",
+        answer:
+          "Semuanya — seksyen bernombor dari Seksyen 1 hingga Seksyen 36, siri U di utara, Setia Alam dan Bukit Jelutong di pinggir barat, serta taman perindustrian sekitar Seksyen 22 dan kawasan Hicom. Seksyen disusun mengikut poskod, jadi rumah di Seksyen 7 dan pejabat di Seksyen 14 kedua-duanya tempahan biasa bagi kami.",
       },
       {
-        question: "Bolehkah anda menservis pejabat kilang dan kemudahan kakitangan di kawasan perindustrian?",
-        answer: "Boleh. Kerja kilang kebanyakannya blok pejabat, pondok pengawal, kantin dan bilik tukar pekerja, bukan lantai pengeluaran. Kerja ini disebut harga selepas lawatan tapak kerana unitnya selalunya lebih lama dan ketinggian siling mengubah akses. Kami ikut jadual syif, bukan sebaliknya.",
+        question:
+          "Bolehkah anda menservis pejabat kilang dan kemudahan kakitangan di kawasan perindustrian?",
+        answer:
+          "Boleh. Kerja kilang kebanyakannya blok pejabat, pondok pengawal, kantin dan bilik tukar pekerja, bukan lantai pengeluaran. Kerja ini disebut harga selepas lawatan tapak kerana unitnya selalunya lebih lama dan ketinggian siling mengubah akses. Kami ikut jadual syif, bukan sebaliknya.",
+      },
+      {
+        question:
+          "Adakah apa-apa khas diperlukan untuk masuk ke lot perindustrian?",
+        answer:
+          "Pas masuk yang diurus lebih awal, kenalan yang dinamakan untuk menandatangani kemasukan kami, dan taklimat keselamatan ringkas tentang peraturan tapak — lorong forklift, PPE, di mana van boleh meletak. Beritahu kami semasa tempahan dan lawatan bermula di pintu pagar, bukan di pejabat. Kerja aircond itu sendiri sama seperti di rumah.",
       },
     ],
     zh: [
       {
         question: "莎阿南哪些区域你们有服务？",
-        answer: "全部 —— 从 Seksyen 1 到 Seksyen 36 的编号区、北部的 U 区、西侧的 Setia Alam 与 Bukit Jelutong，以及第 22 区和 Hicom 一带的工业区。各区按邮区划分，所以第 7 区的住家与第 14 区的办公室对我们都是常规预约。",
+        answer:
+          "全部 —— 从 Seksyen 1 到 Seksyen 36 的编号区、北部的 U 区、西侧的 Setia Alam 与 Bukit Jelutong，以及第 22 区和 Hicom 一带的工业区。各区按邮区划分，所以第 7 区的住家与第 14 区的办公室对我们都是常规预约。",
       },
       {
         question: "工业区的工厂办公室与员工设施你们做吗？",
-        answer: "做。工厂的活多半是办公楼层、守卫亭、食堂与员工更衣区，不是生产线。这类工程要看过现场才报价，因为机组通常较旧，天花板高度也会改变进场方式。我们是配合班表安排，而不是反过来。",
+        answer:
+          "做。工厂的活多半是办公楼层、守卫亭、食堂与员工更衣区，不是生产线。这类工程要看过现场才报价，因为机组通常较旧，天花板高度也会改变进场方式。我们是配合班表安排，而不是反过来。",
+      },
+      {
+        question: "进工业区需要特别准备什么吗？",
+        answer:
+          "提前办好的进门证、一位能签入的指定联系人，以及现场规定的一份简短安全说明 —— 叉车通道、防护装备、车辆停哪里。预约时讲清楚，上门就从大门开始，而不是从办公室开始。空调的活儿本身和住宅里一样。",
       },
     ],
   },
+  showPrices: true,
   confirmed: true,
 };
 
@@ -362,16 +429,22 @@ export const subangJaya: AreaContent = {
       "Subang Jaya runs from the SS15 commercial grid, through USJ's phased residential sections, out to Putra Heights and the Taipan business area. It is one of the most self-contained towns in the Klang Valley: people who live here largely work, study and shop here, which makes a service business's response time unusually important.",
       "The building stock is mostly 1990s and 2000s terraces and townhouses, with a large apartment population around USJ 1 to USJ 11. The units are usually original or one generation old, which means the faults are predictable: capacitor failures after eight to ten years, fan motor bearings drying out, and drain trays that have never been cleaned because nobody told the owner to.",
       "SS15 is a separate problem set. The commercial grid has cafés stacked above and beside each other, and a grease-loaded coil in a café above a shop causes complaints two doors away. We treat F&B tenancies here on a six-month cycle, not twelve.",
+      "Subang Jaya is 1980s and 1990s terrace and low-rise stock that has been renovated at least once, plus the SS15 shop-lots and the newer towers along the LDP. The renovation history is what turns up in the work: a bedroom split added later, a pipe run extended through a wardrobe, an outdoor unit moved to a ledge that was never designed for it. Nothing about that is unusual, but it does mean a quote written from a photograph is a guess.",
+      "Three of the four houses on a typical street will want their units done in the same month, usually after the first hot week of the year. That is also the month the calendar fills, which is the argument for booking a service in the quieter stretch rather than waiting for a unit to stop cooling.",
     ],
     ms: [
       "Subang Jaya bermula dari grid komersial SS15, melalui seksyen kediaman USJ yang berfasa, hingga Putra Heights dan kawasan perniagaan Taipan. Ia salah satu bandar paling berdikari di Lembah Klang: penduduk di sini sebahagian besarnya bekerja, belajar dan membeli-belah di sini, menjadikan masa tindak balas perniagaan perkhidmatan luar biasa penting.",
       "Stok bangunan kebanyakannya rumah teres dan townhouse 1990-an dan 2000-an, dengan populasi apartmen besar di sekitar USJ 1 hingga USJ 11. Unit biasanya asal atau satu generasi, bermakna kerosakan boleh dijangka: kapasitor gagal selepas lapan hingga sepuluh tahun, bearing motor kipas kering, dan dulang saliran yang tidak pernah dicuci kerana tiada siapa memberitahu pemilik.",
       "SS15 ialah set masalah berasingan. Grid komersial mempunyai kafe bertindan atas dan sisi, dan gegelung berminyak di kafe di atas kedai menyebabkan aduan dua pintu jauhnya. Kami melayan penyewaan F&B di sini pada kitaran enam bulan, bukan dua belas.",
+      "Subang Jaya ialah stok teres dan bangunan rendah 1980-an dan 1990-an yang telah diubah suai sekurang-kurangnya sekali, ditambah lot kedai SS15 dan menara baharu di sepanjang LDP. Sejarah ubah suai itulah yang muncul dalam kerja: unit bilik tidur ditambah kemudian, laluan paip dipanjangkan melalui almari, unit luar dipindahkan ke birai yang tidak direka untuknya. Tiada yang luar biasa, tetapi ia bermakna sebut harga yang ditulis daripada sekeping gambar ialah tekaan.",
+      "Tiga daripada empat rumah di jalan biasa mahu unit mereka diservis pada bulan yang sama, biasanya selepas minggu panas pertama tahun itu. Itu juga bulan kalendar dipenuhi, dan itulah hujah untuk menempah servis pada waktu yang lebih tenang daripada menunggu unit berhenti menyejukkan.",
     ],
     zh: [
       "梳邦再也从 SS15 商业网格，穿过 USJ 分期的住宅区，一路到 Putra Heights 与 Taipan 商业区。它是巴生谷最自给自足的城镇之一：住在这里的人多半也在这里工作、读书、消费，这让服务业者的反应速度格外重要。",
       "建筑库存多为 1990 与 2000 年代排屋与联排住宅，USJ 1 到 USJ 11 一带公寓人口庞大。机组多半是原装或换过一次，所以故障可以预测：八到十年后电容失效、风扇马达轴承干涸，以及从来没人告诉屋主要清的接水盘。",
       "SS15 是另一组问题。商业网格里咖啡馆层层叠叠上下相邻，楼上咖啡馆的油垢盘管，会让隔壁两间的店家都来投诉。这里的餐饮租户我们按六个月周期处理，不是十二个月。",
+      "Subang Jaya 是 1980、90 年代的排屋与低层住宅，至少翻修过一次，再加上 SS15 店屋与 LDP 沿线的新塔楼。翻修史正是活儿里冒出来的东西：后来加的卧室机、穿过衣柜的加长管路、被挪到本来没为它设计的檐台的室外机。这些都不奇怪，但它意味着「凭一张照片报的价」就是猜。",
+      "一条普通街上的四户里，通常有三户想在同一个月份做，多半是那年第一个热周之后。那也正是档期爆满的月份 —— 这就是该在淡一些的时候先约保养、而不是等机器不冷了再排的理由。",
     ],
   },
   buildings: {
@@ -476,34 +549,59 @@ export const subangJaya: AreaContent = {
     en: [
       {
         question: "Is a USJ house priced the same as an SS15 shop-lot unit?",
-        answer: "The service price is the same per unit — RM 120 for a wash and RM 160 for a chemical wash — but the job is not identical. A USJ terrace usually has two or three units on one outdoor condenser, while an SS15 shop-lot unit sits above a café and needs the coil degreased. We quote after confirming how many units and what is above them.",
+        answer:
+          "The service price is the same per unit — RM 120 for a wash and RM 160 for a chemical wash — but the job is not identical. A USJ terrace usually has two or three units on one outdoor condenser, while an SS15 shop-lot unit sits above a café and needs the coil degreased. We quote after confirming how many units and what is above them.",
       },
       {
-        question: "Do you also cover Putra Heights and Taipan from Subang Jaya?",
-        answer: "Yes, both are inside our normal run. Putra Heights linked houses often have a multi-split with four or five indoor units, so those visits are planned as a half day rather than a stop. For Taipan business suites we book around office hours and use the service lift where the management allows it.",
+        question:
+          "Do you also cover Putra Heights and Taipan from Subang Jaya?",
+        answer:
+          "Yes, both are inside our normal run. Putra Heights linked houses often have a multi-split with four or five indoor units, so those visits are planned as a half day rather than a stop. For Taipan business suites we book around office hours and use the service lift where the management allows it.",
+      },
+      {
+        question: "Can you do four units in a house on the same visit?",
+        answer:
+          "Yes, and it is the cheapest way to have it done: one trip, one set-up, one invoice. Four units take most of a morning for servicing and a full day for a wash. We ask how many units and what type when you book, because that decides whether the visit is a half-day or a whole one.",
       },
     ],
     ms: [
       {
         question: "Adakah harga rumah USJ sama dengan unit lot kedai SS15?",
-        answer: "Harga servis sama seunit — RM 120 untuk cuci dan RM 160 untuk cuci kimia — tetapi kerjanya tidak sama. Teres USJ biasanya ada dua atau tiga unit pada satu kondenser luar, manakala unit lot kedai SS15 berada di atas kafe dan gegelungnya perlu dinyahgris. Kami sebut harga selepas mengesahkan bilangan unit dan apa di atasnya.",
+        answer:
+          "Harga servis sama seunit — RM 120 untuk cuci dan RM 160 untuk cuci kimia — tetapi kerjanya tidak sama. Teres USJ biasanya ada dua atau tiga unit pada satu kondenser luar, manakala unit lot kedai SS15 berada di atas kafe dan gegelungnya perlu dinyahgris. Kami sebut harga selepas mengesahkan bilangan unit dan apa di atasnya.",
       },
       {
-        question: "Adakah anda juga meliputi Putra Heights dan Taipan dari Subang Jaya?",
-        answer: "Ya, kedua-duanya dalam laluan biasa kami. Rumah teres Putra Heights kerap mempunyai multi-split dengan empat atau lima unit dalaman, jadi lawatan dirancang sebagai setengah hari. Bagi suit perniagaan Taipan, kami menempah mengikut waktu pejabat dan menggunakan lif servis jika pengurusan membenarkan.",
+        question:
+          "Adakah anda juga meliputi Putra Heights dan Taipan dari Subang Jaya?",
+        answer:
+          "Ya, kedua-duanya dalam laluan biasa kami. Rumah teres Putra Heights kerap mempunyai multi-split dengan empat atau lima unit dalaman, jadi lawatan dirancang sebagai setengah hari. Bagi suit perniagaan Taipan, kami menempah mengikut waktu pejabat dan menggunakan lif servis jika pengurusan membenarkan.",
+      },
+      {
+        question:
+          "Boleh buat empat unit dalam satu rumah pada lawatan yang sama?",
+        answer:
+          "Boleh, dan itulah cara paling murah: satu perjalanan, satu persediaan, satu invois. Empat unit mengambil sebahagian besar pagi untuk servis dan sehari penuh untuk cucian. Kami bertanya berapa unit dan jenisnya semasa tempahan, kerana itu menentukan lawatan itu separuh hari atau sehari.",
       },
     ],
     zh: [
       {
         question: "USJ 的住家和 SS15 店屋机组的收费一样吗？",
-        answer: "每台清洗价格一样 —— 清洗 RM 120、化学清洗 RM 160 —— 但工程并不相同。USJ 排屋通常两三台室内机共用一个室外机；SS15 店屋机组在咖啡店上方，盘管要去油。确认台数与上方是什么业态之后我们才报价。",
+        answer:
+          "每台清洗价格一样 —— 清洗 RM 120、化学清洗 RM 160 —— 但工程并不相同。USJ 排屋通常两三台室内机共用一个室外机；SS15 店屋机组在咖啡店上方，盘管要去油。确认台数与上方是什么业态之后我们才报价。",
       },
       {
         question: "从梳邦再也过去，Putra Heights 和 Taipan 你们也做吗？",
-        answer: "做，两个都在我们常规路线内。Putra Heights 的连栋屋常有四、五台室内机的多联系统，这类会按半天安排。Taipan 商务套房我们依办公时间预约，管理处允许时使用服务电梯。",
+        answer:
+          "做，两个都在我们常规路线内。Putra Heights 的连栋屋常有四、五台室内机的多联系统，这类会按半天安排。Taipan 商务套房我们依办公时间预约，管理处允许时使用服务电梯。",
+      },
+      {
+        question: "一个家里的四台能一次上门做完吗？",
+        answer:
+          "可以，而且这是最便宜的做法：一趟路、一次布置、一张发票。四台保养要花大半个上午，清洗要一整天。预约时问清台数与机型，就是为了判断这次上门是半天还是一天。",
       },
     ],
   },
+  showPrices: true,
   confirmed: true,
 };
 
@@ -528,16 +626,22 @@ export const puchong: AreaContent = {
       "Puchong grew outward from the old trunk road, and the newer the housing, the more standardised the air-cond installation. Bandar Puteri and Bukit Puchong houses typically have two to four units fitted at handover, often by the developer's appointed contractor, with a warranty that many owners never register or never claim.",
       "That warranty matters. A unit under three years old with a failing compressor may be covered by the installer or the manufacturer, and charging for a replacement that should be free helps nobody. We ask for the installation date and check the warranty position before quoting a major part.",
       "The local weather pattern also shows up here. Puchong sits in a basin that traps afternoon heat, and units here work harder than coastal Selangor. That shortens the interval between services — twelve months is optimistic for a west-facing bedroom unit in Bandar Puteri.",
+      "Puchong has also gone vertical in the last decade: the towers around Bandar Puteri and Puchong Jaya hold a few thousand apartments between them, almost all with two or three concealed splits and a management office that controls when a technician may enter a unit and which lift may be used. Bookings there are made against the office's hours, not ours.",
+      "Rental turnover is the other rhythm. A unit that changes tenant every year tends to be serviced in the week between move-out and move-in, which is the same week everyone else in the block is doing it — book that window early rather than on the day the keys are handed back.",
     ],
     ms: [
       "Puchong berkembang ke luar dari jalan utama lama, dan semakin baharu perumahan, semakin standard pemasangan aircond. Rumah Bandar Puteri dan Bukit Puchong biasanya mempunyai dua hingga empat unit dipasang semasa serahan, sering oleh kontraktor lantikan pemaju, dengan waranti yang ramai pemilik tidak pernah daftar atau tuntut.",
       "Waranti itu penting. Unit berusia bawah tiga tahun dengan kompressor rosak mungkin dilindungi oleh pemasang atau pengeluar, dan mengenakan bayaran untuk penggantian yang sepatutnya percuma tidak membantu sesiapa. Kami meminta tarikh pemasangan dan memeriksa kedudukan waranti sebelum menyebut harga alat ganti utama.",
       "Corak cuaca tempatan juga kelihatan di sini. Puchong terletak dalam lembangan yang memerangkap haba petang, dan unit di sini bekerja lebih keras daripada Selangor pesisir. Itu memendekkan selang antara servis — dua belas bulan terlalu optimistik untuk unit bilik tidur menghadap barat di Bandar Puteri.",
+      "Puchong juga menjadi menegak dalam dekad terakhir: menara di sekitar Bandar Puteri dan Puchong Jaya menempatkan beberapa ribu apartmen, hampir semuanya dengan dua atau tiga unit split tersembunyi dan pejabat pengurusan yang mengawal bila juruteknik boleh masuk ke unit dan lif mana boleh digunakan. Tempahan di sana dibuat mengikut waktu pejabat, bukan waktu kami.",
+      "Pusing ganti penyewa ialah rentak yang lain. Unit yang bertukar penyewa setiap tahun cenderung diservis pada minggu antara keluar dan masuk penyewa, iaitu minggu yang sama seluruh blok melakukannya — tempah tetingkap itu lebih awal, bukan pada hari kunci diserahkan.",
     ],
     zh: [
       "蒲种是从旧主干道往外长出来的，房子越新，空调安装就越标准化。Bandar Puteri 与 Bukit Puchong 的房子通常在交楼时装好两到四台，多是发展商指定的承包商做的，而那份保修，很多屋主从没登记、也从没申请过。",
       "那份保修很重要。三年内压缩机坏了，可能还在安装商或厂家的保修范围内；为一件本该免费的更换收费，对谁都没好处。我们在报大件价格前，会先问安装日期、查清保修状态。",
       "本地气候也反映在这里。蒲种坐落在一个会困住午后热气的盆地里，机组比沿海的雪兰莪更操劳。这让保养间隔缩短 —— 对 Bandar Puteri 朝西的卧室机组来说，十二个月太乐观了。",
+      "过去十年，蒲种也在「长高」：Bandar Puteri 与 Puchong Jaya 一带的高楼合计上千户，几乎每户两三台隐藏式分体机，而管理处掌握着技师何时能进单位、能用哪部电梯。这类预约是按管理处的作息排的，不是按我们的作息。",
+      "另一个节奏是租客更替。每年换一次租客的单位，多半在「搬出到搬入」那一周做保养 —— 那也正是整栋楼都在做的那一周。这个窗口要提前约，不要等到交钥匙那天。",
     ],
   },
   buildings: {
@@ -636,40 +740,72 @@ export const puchong: AreaContent = {
       "店屋：请确认后巷能否推工具车。",
     ],
   },
-  nearby: ["subang-jaya", "petaling-jaya", "seri-kembangan", "cheras", "shah-alam"],
+  nearby: [
+    "subang-jaya",
+    "petaling-jaya",
+    "seri-kembangan",
+    "cheras",
+    "shah-alam",
+  ],
   postcodes: ["47100", "47110", "47120", "47130", "58200"],
   faqs: {
     en: [
       {
-        question: "My Puchong condo only allows contractor work in certain hours. Can you work inside that window?",
-        answer: "Most Puchong towers issue a lift-protection permit and limit contractor hours to weekday office hours. Send the management office contact with your booking: we arrive inside the permitted window with the permit, floor protection and a cleaning method that does not drain into the corridor. If the permit needs three days' notice, we book accordingly.",
+        question:
+          "My Puchong condo only allows contractor work in certain hours. Can you work inside that window?",
+        answer:
+          "Most Puchong towers issue a lift-protection permit and limit contractor hours to weekday office hours. Send the management office contact with your booking: we arrive inside the permitted window with the permit, floor protection and a cleaning method that does not drain into the corridor. If the permit needs three days' notice, we book accordingly.",
       },
       {
         question: "What does a four-unit terrace in Puchong cost to service?",
-        answer: "Four wall-mounted units come to RM 480 at RM 120 each when they are done in a single visit, and the second and third units are quicker because the access is already set up. A chemical wash is RM 160 per unit. We quote the whole house before starting, so the number does not move halfway through.",
+        answer:
+          "Four wall-mounted units come to RM 480 at RM 120 each when they are done in a single visit, and the second and third units are quicker because the access is already set up. A chemical wash is RM 160 per unit. We quote the whole house before starting, so the number does not move halfway through.",
+      },
+      {
+        question:
+          "My unit is still under the installer's warranty — how does that work?",
+        answer:
+          "Tell us the installation date and who fitted it. If the fault is a compressor or a control board inside the manufacturer's warranty period, the part is usually covered and we will say so instead of quoting a replacement. What we charge for on a warranty unit is the visit and the diagnosis, and that is stated before we start.",
       },
     ],
     ms: [
       {
-        question: "Kondominium saya di Puchong hanya benarkan kerja kontraktor pada waktu tertentu. Boleh ikut?",
-        answer: "Kebanyakan menara di Puchong mengeluarkan permit perlindungan lif dan mengehadkan waktu kontraktor pada hari bekerja. Hantar nombor pejabat pengurusan bersama tempahan: kami tiba dalam tetingkap yang dibenarkan dengan permit, pelindung lantai dan kaedah cuci yang tidak membuang air ke koridor. Jika permit perlu notis tiga hari, kami tempah lebih awal.",
+        question:
+          "Kondominium saya di Puchong hanya benarkan kerja kontraktor pada waktu tertentu. Boleh ikut?",
+        answer:
+          "Kebanyakan menara di Puchong mengeluarkan permit perlindungan lif dan mengehadkan waktu kontraktor pada hari bekerja. Hantar nombor pejabat pengurusan bersama tempahan: kami tiba dalam tetingkap yang dibenarkan dengan permit, pelindung lantai dan kaedah cuci yang tidak membuang air ke koridor. Jika permit perlu notis tiga hari, kami tempah lebih awal.",
       },
       {
         question: "Berapa kos servis rumah teres empat unit di Puchong?",
-        answer: "Empat unit dinding berjumlah RM 480 pada RM 120 seunit jika dibuat dalam satu lawatan, dan unit kedua serta ketiga lebih cepat kerana akses sudah disediakan. Cuci kimia RM 160 seunit. Kami sebut harga seluruh rumah sebelum mula, jadi angka tidak berubah di tengah jalan.",
+        answer:
+          "Empat unit dinding berjumlah RM 480 pada RM 120 seunit jika dibuat dalam satu lawatan, dan unit kedua serta ketiga lebih cepat kerana akses sudah disediakan. Cuci kimia RM 160 seunit. Kami sebut harga seluruh rumah sebelum mula, jadi angka tidak berubah di tengah jalan.",
+      },
+      {
+        question:
+          "Unit saya masih di bawah waranti pemasang — bagaimana urusannya?",
+        answer:
+          "Beritahu tarikh pemasangan dan siapa yang memasangnya. Jika kerosakan melibatkan kompresor atau papan kawalan dalam tempoh waranti pengeluar, bahagian itu biasanya dilindungi dan kami akan berkata begitu daripada menyebut harga penggantian. Yang kami caj pada unit berwaranti ialah lawatan dan diagnosis, dan itu dinyatakan sebelum kami mula.",
       },
     ],
     zh: [
       {
         question: "我住的蒲种公寓只允许承包商在特定时段施工，你们能配合吗？",
-        answer: "蒲种多数高楼都会发升降机保护许可证，并把承包商施工时间限定在工作日办公时段。预约时把管理处联络方式给我们：我们会在许可时段内带着许可证、地面保护到场，清洗方式也不会让水流到走廊。若许可证需要提前三天申请，我们就提前预约。",
+        answer:
+          "蒲种多数高楼都会发升降机保护许可证，并把承包商施工时间限定在工作日办公时段。预约时把管理处联络方式给我们：我们会在许可时段内带着许可证、地面保护到场，清洗方式也不会让水流到走廊。若许可证需要提前三天申请，我们就提前预约。",
       },
       {
         question: "蒲种四台机组的排屋清洗要多少钱？",
-        answer: "四台壁挂机组一次上门按每台 RM 120 计算，共 RM 480；第二、第三台因为现场已铺好，速度更快。化学清洗每台 RM 160。开工前我们报整间房子的总价，做到一半不会改价。",
+        answer:
+          "四台壁挂机组一次上门按每台 RM 120 计算，共 RM 480；第二、第三台因为现场已铺好，速度更快。化学清洗每台 RM 160。开工前我们报整间房子的总价，做到一半不会改价。",
+      },
+      {
+        question: "我的机组还在安装商保修期内，怎么算？",
+        answer:
+          "告诉我们安装日期和由谁安装。如果故障是保修期内的压缩机或控制板，零件通常有保，我们会直说，而不是报一个更换价。保修机我们收的是上门与检测费，而且开工前就会讲明。",
       },
     ],
   },
+  showPrices: true,
   confirmed: true,
 };
 
@@ -694,16 +830,22 @@ export const klang: AreaContent = {
       "Klang is a working port city, and the sea air changes the maintenance calendar. Salt-laden humidity attacks aluminium fins, copper pipe insulation and steel brackets at a rate that inland areas do not see. An outdoor unit in Port Klang or Pandamaran that is left uncleaned for two years can have fins that crumble when you touch them.",
       "The housing reflects the city's history — old shop-houses in the town centre, substantial 1970s and 1980s terraces in Bukit Tinggi and Berkeley, newer gated communities in Setia Alam, and a large industrial belt along the North Port road. Commercial premises here often run heavy-duty equipment in humid, salty air, which is the hardest combination for a condenser.",
       "We treat Klang as a coastal zone, not a generic Selangor address. That means recommending a shorter condenser cleaning cycle, using corrosion-resistant fixings when we replace a bracket, and being honest when a corroded coil is beyond cleaning rather than selling a wash that will not hold.",
+      "Klang has two halves that rarely meet. The old town and the shophouse rows around Jalan Meru and Jalan Raya Barat are 1960s and 1970s buildings with window units and early splits, narrow back lanes, and a drain route that often runs through two or three shop units before it reaches the street. Port Klang and the estates around it are warehouses, container yards and factory offices, where the air-cond is one line on a maintenance schedule and the schedule is what gets paid for.",
+      "The coast matters more than people expect. Salt-laden air eats condenser fins and outdoor brackets faster here than anywhere inland in the valley; a condenser that would last twelve years in Cheras can look ten years old at five on Pulau Indah. Washing the outdoor coil more often — and replacing a rusted bracket before it fails — is the cheap half of that problem.",
     ],
     ms: [
       "Klang ialah kota pelabuhan yang beroperasi, dan udara laut mengubah kalendar penyelenggaraan. Kelembapan berisi garam menyerang sirip aluminium, penebat paip tembaga dan braket keluli pada kadar yang tidak dialami kawasan pedalaman. Unit luaran di Pelabuhan Klang atau Pandamaran yang dibiarkan tidak dicuci selama dua tahun boleh mempunyai sirip yang hancur apabila disentuh.",
       "Perumahan mencerminkan sejarah bandar — rumah kedai lama di pusat bandar, rumah teres 1970-an dan 1980-an yang besar di Bukit Tinggi dan Berkeley, komuniti berpagar baharu di Setia Alam, dan tali pinggang perindustrian besar di sepanjang jalan Pelabuhan Utara. Premis komersial di sini sering menjalankan peralatan tugas berat dalam udara lembap dan masin, gabungan paling sukar untuk kondenser.",
       "Kami menganggap Klang sebagai zon pesisir, bukan alamat Selangor generik. Itu bermakna mengesyorkan kitaran cucian kondenser lebih pendek, menggunakan pengikat tahan karat apabila mengganti braket, dan jujur apabila gegelung berkarat sudah tidak boleh dicuci daripada menjual cucian yang tidak akan bertahan.",
+      "Klang mempunyai dua bahagian yang jarang bertemu. Bandar lama dan deretan kedai di sekitar Jalan Meru dan Jalan Raya Barat ialah bangunan 1960-an dan 1970-an dengan unit tingkap dan split awal, lorong belakang sempit, dan laluan saliran yang sering melalui dua atau tiga unit kedai sebelum sampai ke jalan. Port Klang dan estet di sekitarnya ialah gudang, laman kontena dan pejabat kilang, di mana aircond ialah satu baris dalam jadual penyelenggaraan dan jadual itulah yang dibayar.",
+      "Pesisir pantai lebih penting daripada yang disangka. Udara masin memakan sirip kondenser dan pendakap luar lebih cepat di sini berbanding mana-mana tempat di pedalaman lembah; kondenser yang tahan dua belas tahun di Cheras boleh kelihatan berusia sepuluh tahun pada usia lima tahun di Pulau Indah. Mencuci gegelung luar lebih kerap — dan mengganti pendakap berkarat sebelum ia gagal — ialah separuh murah daripada masalah itu.",
     ],
     zh: [
       "巴生是仍在运转的港口城市，海风会改写保养日历。带盐的湿气侵蚀铝翅片、铜管保温层与钢支架的速度，是内陆地区不会遇到的。巴生港或 Pandamaran 的室外机两年不清，翅片一摸就可能碎掉。",
       "这里的住宅反映城市的历史 —— 市中心的老店屋、Bukit Tinggi 与 Berkeley 大型的 1970、1980 年代排屋、Setia Alam 的新式围篱社区，以及北港路沿线一大片工业带。这里的商业场所常在潮湿带盐的空气里运转重型设备，那是对冷凝器最不利的组合。",
       "我们把巴生当作沿海地区处理，不是当作一个普通的雪兰莪地址。这意味着建议更短的冷凝器清洗周期、更换支架时用抗腐蚀固定件，以及在盘管锈蚀到洗不回来时老实说，而不是卖一次洗了也没用的清洗。",
+      "巴生有两半，很少碰面。老城以及 Jalan Meru、Jalan Raya Barat 一带的店屋是 1960、70 年代的建筑，装窗机和早期分体机，后巷窄，排水往往要穿过两三家店面才到街上。巴生港及其周边则是仓库、货柜场与工厂办公，空调只是维保表上的一行，而被买单的正是那张表。",
+      "海岸的影响比多数人以为的大。含盐的空气侵蚀冷凝器翅片和室外支架，比谷地内陆任何地方都快；在 Cheras 能用十二年的冷凝器，在 Pulau Indah 到第五年看着像十岁。更勤地洗室外盘管，以及在锈穿的支架掉下来之前换掉它，是解决这个问题便宜的那一半。",
     ],
   },
   buildings: {
@@ -802,40 +944,71 @@ export const klang: AreaContent = {
       "Setia Alam：承包商进出须在保安亭登记。",
     ],
   },
-  nearby: ["shah-alam", "batu-caves", "selayang", "petaling-jaya", "subang-jaya"],
+  nearby: [
+    "shah-alam",
+    "batu-caves",
+    "selayang",
+    "petaling-jaya",
+    "subang-jaya",
+  ],
   postcodes: ["41000", "41100", "41200", "41300", "41400", "42000"],
   faqs: {
     en: [
       {
         question: "Do you cover Port Klang and the shophouses near the port?",
-        answer: "Yes. We cover Port Klang, Pandamaran, Bukit Tinggi, Klang town and the older shop rows along Jalan Meru and Jalan Kapar. Port-area premises sit in salt-laden air, so the outdoor unit's casing and bracket condition matters as much as the coil. We report corrosion rather than waiting for a bracket to fail.",
+        answer:
+          "Yes. We cover Port Klang, Pandamaran, Bukit Tinggi, Klang town and the older shop rows along Jalan Meru and Jalan Kapar. Port-area premises sit in salt-laden air, so the outdoor unit's casing and bracket condition matters as much as the coil. We report corrosion rather than waiting for a bracket to fail.",
       },
       {
-        question: "Older Klang shop houses have the unit in a back lane. Is that a problem?",
-        answer: "Not usually, but the back lane decides the visit. Some lanes are too narrow for a vehicle and the equipment has to be carried in, and a few have no drain point, so the wash water is collected rather than released. Tell us at booking and the crew arrives prepared instead of improvising on site.",
+        question:
+          "Older Klang shop houses have the unit in a back lane. Is that a problem?",
+        answer:
+          "Not usually, but the back lane decides the visit. Some lanes are too narrow for a vehicle and the equipment has to be carried in, and a few have no drain point, so the wash water is collected rather than released. Tell us at booking and the crew arrives prepared instead of improvising on site.",
+      },
+      {
+        question: "Do units near the port really corrode faster?",
+        answer:
+          "Yes, and it shows first on the fins and the bracket, not on the compressor. We check both on every visit near the coast and will flag a bracket that has lost metal rather than refit a unit onto it. Washing the outdoor coil more often than the inland rhythm — say every four months rather than six — is the practical response.",
       },
     ],
     ms: [
       {
-        question: "Adakah anda meliputi Pelabuhan Klang dan lot kedai berhampiran pelabuhan?",
-        answer: "Ya. Kami meliputi Pelabuhan Klang, Pandamaran, Bukit Tinggi, bandar Klang dan deretan kedai lama di Jalan Meru serta Jalan Kapar. Premis sekitar pelabuhan berada dalam udara bergaram, jadi keadaan selongsong dan pendakap unit luar sama pentingnya dengan gegelung. Kami laporkan kakisan, bukan menunggu pendakap gagal.",
+        question:
+          "Adakah anda meliputi Pelabuhan Klang dan lot kedai berhampiran pelabuhan?",
+        answer:
+          "Ya. Kami meliputi Pelabuhan Klang, Pandamaran, Bukit Tinggi, bandar Klang dan deretan kedai lama di Jalan Meru serta Jalan Kapar. Premis sekitar pelabuhan berada dalam udara bergaram, jadi keadaan selongsong dan pendakap unit luar sama pentingnya dengan gegelung. Kami laporkan kakisan, bukan menunggu pendakap gagal.",
       },
       {
-        question: "Lot kedai lama di Klang meletakkan unit di lorong belakang. Adakah itu masalah?",
-        answer: "Biasanya tidak, tetapi lorong belakang menentukan perjalanan lawatan. Sesetengah lorong terlalu sempit untuk kenderaan dan peralatan perlu diusung masuk, dan beberapa tiada titik saliran, jadi air cucian dikumpul dan bukan dilepaskan. Beritahu semasa menempah supaya krew datang bersedia.",
+        question:
+          "Lot kedai lama di Klang meletakkan unit di lorong belakang. Adakah itu masalah?",
+        answer:
+          "Biasanya tidak, tetapi lorong belakang menentukan perjalanan lawatan. Sesetengah lorong terlalu sempit untuk kenderaan dan peralatan perlu diusung masuk, dan beberapa tiada titik saliran, jadi air cucian dikumpul dan bukan dilepaskan. Beritahu semasa menempah supaya krew datang bersedia.",
+      },
+      {
+        question: "Betulkah unit berhampiran pelabuhan lebih cepat berkarat?",
+        answer:
+          "Ya, dan ia mula kelihatan pada sirip dan pendakap, bukan pada kompresor. Kami memeriksa kedua-duanya pada setiap lawatan berhampiran pesisir dan akan menandakan pendakap yang telah kehilangan logam daripada memasang semula unit di atasnya. Mencuci gegelung luar lebih kerap daripada rentak pedalaman — katakan setiap empat bulan dan bukan enam — ialah tindak balas praktikalnya.",
       },
     ],
     zh: [
       {
         question: "巴生港与港口一带的店屋你们有服务吗？",
-        answer: "有。我们覆盖巴生港、Pandamaran、Bukit Tinggi、巴生市区，以及 Jalan Meru 与 Jalan Kapar 沿线的老店屋。港口周边空气含盐，室外机外壳与支架的状况和盘管一样重要。我们会主动报告锈蚀，而不是等支架出事。",
+        answer:
+          "有。我们覆盖巴生港、Pandamaran、Bukit Tinggi、巴生市区，以及 Jalan Meru 与 Jalan Kapar 沿线的老店屋。港口周边空气含盐，室外机外壳与支架的状况和盘管一样重要。我们会主动报告锈蚀，而不是等支架出事。",
       },
       {
         question: "巴生老店屋的机组装在后巷，会有问题吗？",
-        answer: "通常不会，但后巷决定这趟怎么走。有些巷子窄到车进不去，器材要抬进去；有些没有排水点，清洗水要收集而不能直排。预约时讲清楚，师傅到场时是准备好的，而不是现场将就。",
+        answer:
+          "通常不会，但后巷决定这趟怎么走。有些巷子窄到车进不去，器材要抬进去；有些没有排水点，清洗水要收集而不能直排。预约时讲清楚，师傅到场时是准备好的，而不是现场将就。",
+      },
+      {
+        question: "港口附近的机组真的更容易锈吗？",
+        answer:
+          "是，而且先出现在翅片和支架上，不是压缩机。靠海的每一次上门我们都看这两处，支架掉肉了会指出来，而不是把机器装回上去。实际做法是室外盘管洗得比内陆更勤 —— 比如四个月一次而不是六个月。",
       },
     ],
   },
+  showPrices: true,
   confirmed: true,
 };
 
@@ -973,32 +1146,41 @@ export const batuCaves: AreaContent = {
   faqs: {
     en: [
       {
-        question: "Does Batu Caves dust make a difference to how often a unit needs cleaning?",
-        answer: "It does. The limestone and quarry dust around Batu Caves and the industrial lots towards Gombak settles on outdoor coils and clogs the fins faster than in a residential suburb elsewhere. Outdoor units here often need rinsing every six to nine months, while the indoor filter still needs washing monthly by whoever lives there.",
+        question:
+          "Does Batu Caves dust make a difference to how often a unit needs cleaning?",
+        answer:
+          "It does. The limestone and quarry dust around Batu Caves and the industrial lots towards Gombak settles on outdoor coils and clogs the fins faster than in a residential suburb elsewhere. Outdoor units here often need rinsing every six to nine months, while the indoor filter still needs washing monthly by whoever lives there.",
       },
       {
-        question: "Can you reach the outdoor unit on a walk-up flat with no lift?",
-        answer: "Yes, but say so when booking. Walk-ups need the unit carried up and a ladder for any bracket work, and on some blocks the outdoor unit sits on a ledge that is only reachable from inside. Those jobs take longer, so they are booked as a separate slot rather than added on to the end of another visit.",
+        question:
+          "Can you reach the outdoor unit on a walk-up flat with no lift?",
+        answer:
+          "Yes, but say so when booking. Walk-ups need the unit carried up and a ladder for any bracket work, and on some blocks the outdoor unit sits on a ledge that is only reachable from inside. Those jobs take longer, so they are booked as a separate slot rather than added on to the end of another visit.",
       },
     ],
     ms: [
       {
-        question: "Adakah habuk di Batu Caves mengubah kekerapan unit perlu dicuci?",
-        answer: "Ya. Habuk batu kapur dan kuari di sekitar Batu Caves serta lot perindustrian ke arah Gombak melekat pada gegelung luar dan menyumbat sirip lebih cepat berbanding kawasan kediaman lain. Unit luar di sini kerap perlu dibilas setiap enam hingga sembilan bulan, manakala penapis dalaman masih perlu dicuci setiap bulan oleh penghuni.",
+        question:
+          "Adakah habuk di Batu Caves mengubah kekerapan unit perlu dicuci?",
+        answer:
+          "Ya. Habuk batu kapur dan kuari di sekitar Batu Caves serta lot perindustrian ke arah Gombak melekat pada gegelung luar dan menyumbat sirip lebih cepat berbanding kawasan kediaman lain. Unit luar di sini kerap perlu dibilas setiap enam hingga sembilan bulan, manakala penapis dalaman masih perlu dicuci setiap bulan oleh penghuni.",
       },
       {
         question: "Bolehkah anda sampai ke unit luar di flat tanpa lif?",
-        answer: "Boleh, tetapi beritahu semasa menempah. Rumah bertingkat tanpa lif memerlukan unit diusung naik dan tangga untuk kerja pendakap, dan pada sesetengah blok unit luar terletak di birai yang hanya boleh dicapai dari dalam. Kerja begini mengambil masa lebih lama, jadi ia ditempah sebagai slot berasingan.",
+        answer:
+          "Boleh, tetapi beritahu semasa menempah. Rumah bertingkat tanpa lif memerlukan unit diusung naik dan tangga untuk kerja pendakap, dan pada sesetengah blok unit luar terletak di birai yang hanya boleh dicapai dari dalam. Kerja begini mengambil masa lebih lama, jadi ia ditempah sebagai slot berasingan.",
       },
     ],
     zh: [
       {
         question: "黑风洞的灰尘会让机组更常需要清洗吗？",
-        answer: "会。黑风洞一带的石灰岩与采石场粉尘，以及往鹅唛方向的工业区，会附着在室外机盘管上，比一般住宅区更快堵塞翅片。这里的室外机常需要每六到九个月冲洗一次，而室内滤网仍要由住户口每月清洗。",
+        answer:
+          "会。黑风洞一带的石灰岩与采石场粉尘，以及往鹅唛方向的工业区，会附着在室外机盘管上，比一般住宅区更快堵塞翅片。这里的室外机常需要每六到九个月冲洗一次，而室内滤网仍要由住户口每月清洗。",
       },
       {
         question: "没有升降机的组屋，你们到得了室外机吗？",
-        answer: "到得了，但预约时要说明。无升降机的楼要把机组抬上楼，支架工程还要梯子，有些楼的室外机放在只能从室内过去的平台。这类工程耗时更长，会单独排一个时段，而不是接在别的单尾。",
+        answer:
+          "到得了，但预约时要说明。无升降机的楼要把机组抬上楼，支架工程还要梯子，有些楼的室外机放在只能从室内过去的平台。这类工程耗时更长，会单独排一个时段，而不是接在别的单尾。",
       },
     ],
   },
@@ -1139,32 +1321,40 @@ export const selayang: AreaContent = {
   faqs: {
     en: [
       {
-        question: "Selayang has many older shophouses. Do you service window units?",
-        answer: "No — we do not service window units. We work on wall-mounted and cassette units, and those are what we price. Where an old shop row is still running window units, the honest answer is usually that a split replacement works out better than another repair, and we can quote that installation in writing.",
+        question:
+          "Selayang has many older shophouses. Do you service window units?",
+        answer:
+          "No — we do not service window units. We work on wall-mounted and cassette units, and those are what we price. Where an old shop row is still running window units, the honest answer is usually that a split replacement works out better than another repair, and we can quote that installation in writing.",
       },
       {
         question: "Do you go into the lanes at Kampung Selayang Baru?",
-        answer: "We do, and the narrow lanes are the main constraint rather than the unit. Tell us whether a van can reach the house or whether the last stretch is on foot, and whether the outdoor unit sits at the back lane shared with neighbours. That decides what we carry in and how long the visit takes.",
+        answer:
+          "We do, and the narrow lanes are the main constraint rather than the unit. Tell us whether a van can reach the house or whether the last stretch is on foot, and whether the outdoor unit sits at the back lane shared with neighbours. That decides what we carry in and how long the visit takes.",
       },
     ],
     ms: [
       {
-        question: "Selayang banyak lot kedai lama. Adakah anda menservis unit tingkap?",
-        answer: "Tidak — kami tidak menservis unit tingkap. Kami bekerja pada unit dinding dan cassette, dan itulah yang kami sebut harga. Jika deretan kedai lama masih menggunakan unit tingkap, jawapan jujurnya biasanya penggantian kepada unit split lebih wajar daripada satu lagi pembaikan, dan kami boleh sebut harga pemasangan itu secara bertulis.",
+        question:
+          "Selayang banyak lot kedai lama. Adakah anda menservis unit tingkap?",
+        answer:
+          "Tidak — kami tidak menservis unit tingkap. Kami bekerja pada unit dinding dan cassette, dan itulah yang kami sebut harga. Jika deretan kedai lama masih menggunakan unit tingkap, jawapan jujurnya biasanya penggantian kepada unit split lebih wajar daripada satu lagi pembaikan, dan kami boleh sebut harga pemasangan itu secara bertulis.",
       },
       {
         question: "Adakah anda masuk ke lorong di Kampung Selayang Baru?",
-        answer: "Ya, dan lorong sempit itu kekangan utamanya, bukan unitnya. Beritahu sama ada van boleh sampai ke rumah atau bahagian akhir perlu berjalan kaki, dan sama ada unit luar terletak di lorong belakang yang dikongsi jiran. Itu menentukan peralatan yang dibawa dan tempoh lawatan.",
+        answer:
+          "Ya, dan lorong sempit itu kekangan utamanya, bukan unitnya. Beritahu sama ada van boleh sampai ke rumah atau bahagian akhir perlu berjalan kaki, dan sama ada unit luar terletak di lorong belakang yang dikongsi jiran. Itu menentukan peralatan yang dibawa dan tempoh lawatan.",
       },
     ],
     zh: [
       {
         question: "士拉央很多老店屋，窗型机你们还能清洗吗？",
-        answer: "可以。士拉央老店屋一排排的窗型机还很常见，我们照做清洗与大修。机壳底部通常已经生锈，所以会先检查排水斜度与框边密封——机子把锈水漏到五脚基上，就是等着来的投诉。",
+        answer:
+          "可以。士拉央老店屋一排排的窗型机还很常见，我们照做清洗与大修。机壳底部通常已经生锈，所以会先检查排水斜度与框边密封——机子把锈水漏到五脚基上，就是等着来的投诉。",
       },
       {
         question: "Kampung Selayang Baru 的巷子你们会进去吗？",
-        answer: "会，窄巷才是主要限制，不是机组。告诉我们货车能不能到门口、最后一段要不要走路，以及室外机是否在后巷与邻居共用。这决定我们要带什么进场、上门要多久。",
+        answer:
+          "会，窄巷才是主要限制，不是机组。告诉我们货车能不能到门口、最后一段要不要走路，以及室外机是否在后巷与邻居共用。这决定我们要带什么进场、上门要多久。",
       },
     ],
   },

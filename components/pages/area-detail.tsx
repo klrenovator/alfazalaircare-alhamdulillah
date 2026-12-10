@@ -1,10 +1,24 @@
 import Link from "next/link";
-import { ArrowRight, CheckCircle2, Clock, Info, MapPin, Wrench } from "lucide-react";
+import {
+  ArrowRight,
+  CheckCircle2,
+  Clock,
+  Info,
+  MapPin,
+  Wrench,
+} from "lucide-react";
 import { PageHeader } from "@/components/page-header";
 import { JsonLd } from "@/components/json-ld";
 import { FaqList } from "@/components/faq-list";
 import { HomeCta } from "@/components/sections/home-cta";
 import { getNearbyAreas } from "@/lib/content/areas";
+import {
+  premisesRowLabel,
+  segmentShortLabel,
+  segmentsForArea,
+} from "@/lib/content/area-segments";
+import { AreaPriceBlock } from "@/components/area-price-block";
+import { segments } from "@/lib/content/segments";
 import { services } from "@/lib/content";
 import { serviceRouteKeys } from "@/lib/i18n/routes";
 import { dictionaries } from "@/lib/i18n/dictionary";
@@ -266,6 +280,24 @@ export function AreaDetailPage({
                 })}
               </ul>
 
+              <p className="mt-5 text-[11.5px] font-semibold uppercase tracking-wide text-ink-500">
+                {premisesRowLabel[locale]}
+              </p>
+              <ul className="mt-2 flex flex-wrap gap-2">
+                {segmentsForArea(area).map((key) => (
+                  <li key={key}>
+                    <Link
+                      href={href(locale, segments[key].route)}
+                      className="inline-flex rounded-lg border border-brand-100 bg-brand-50/50 px-3 py-1.5 text-[12.5px] font-medium text-brand-800 transition hover:border-brand-300 hover:text-brand-900"
+                    >
+                      {segmentShortLabel[key][locale]}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+
+              {area.showPrices ? <AreaPriceBlock locale={locale} /> : null}
+
               {area.faqs?.[locale]?.length ? (
                 <>
                   <h2 className="mt-10 font-display text-xl font-bold text-ink-950">
@@ -358,7 +390,10 @@ export function AreaDetailPage({
 /** Used by generateMetadata — kept next to the component so the copy stays in sync. */
 export const areaMetaCopy: Record<
   Locale,
-  { title: (name: string, region: string) => string; description: (area: AreaContent) => string }
+  {
+    title: (name: string, region: string) => string;
+    description: (area: AreaContent) => string;
+  }
 > = {
   en: {
     title: (name, region) => `Air-Cond Service in ${name}, ${region}`,
