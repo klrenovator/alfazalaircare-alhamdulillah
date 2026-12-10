@@ -61,6 +61,7 @@ const ui = {
     whatsapp: "WhatsApp",
     quotationCta: "Request a quotation",
     back: "All bulk servicing",
+    calculatorHeading: "Estimate this job",
   },
   ms: {
     breadcrumbBulk: "Servis pukal",
@@ -73,6 +74,7 @@ const ui = {
     whatsapp: "WhatsApp",
     quotationCta: "Minta sebut harga",
     back: "Semua servis pukal",
+    calculatorHeading: "Anggarkan kerja ini",
   },
   zh: {
     breadcrumbBulk: "批量服务",
@@ -85,6 +87,7 @@ const ui = {
     whatsapp: "WhatsApp",
     quotationCta: "索取报价",
     back: "全部批量服务",
+    calculatorHeading: "估算这次工作",
   },
 } as const;
 
@@ -349,9 +352,13 @@ export function BulkServicePage({
 
       <section className="bg-white py-12 sm:py-14 lg:py-16">
         <div className="container-page">
-          <SectionHeading title={c.calculatorTitle} />
+          <SectionHeading title={u.calculatorHeading} />
           <div className="mt-7">
-            <BulkServiceCalculator locale={locale} service={service} title={c.calculatorTitle} />
+            <BulkServiceCalculator
+              locale={locale}
+              service={service}
+              title={c.calculatorTitle}
+            />
           </div>
         </div>
       </section>
