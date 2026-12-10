@@ -15,6 +15,7 @@ import {
   propertyTypeLabels,
 } from "@/lib/i18n/form-options";
 import { dictionaries } from "@/lib/i18n/dictionary";
+import { track } from "@/lib/analytics";
 import type { Locale } from "@/lib/i18n/config";
 import { publishedPhone, whatsappLink } from "@/lib/site";
 import { cn } from "@/lib/utils";
@@ -92,6 +93,7 @@ export function QuoteForm({
 
   async function onSubmit(event: React.FormEvent<HTMLFormElement>) {
     event.preventDefault();
+    track("quote_submitted", { form: "quote", step: "attempt", service: values.service });
     setStatus("submitting");
     setErrors({});
     setServerMessage("");
@@ -107,6 +109,7 @@ export function QuoteForm({
       if (!response.ok || !data.ok) {
         setErrors(data.fieldErrors ?? {});
         setServerMessage(data.message || t.form.errorBody);
+        track("quote_failed", { form: "quote", kind: "validation" });
         setStatus("error");
         return;
       }
@@ -114,11 +117,15 @@ export function QuoteForm({
       setSubmitted(
         data.reference ? { values: { ...values }, reference: data.reference } : null,
       );
+      // Counted after the server accepted it. Only non-identifying fields:
+      // the form's own values never reach the analytics layer.
+      track("quote_submitted", { form: "quote", step: "accepted", service: values.service });
       setServerMessage(data.message);
       setStatus("success");
       setValues(initialValues);
     } catch {
       setServerMessage(t.form.errorBody);
+      track("quote_failed", { form: "quote", kind: "network" });
       setStatus("error");
     }
   }

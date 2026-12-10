@@ -19,7 +19,7 @@ import {
 import { bulkFormCopy } from "@/lib/content/bulk-servicing";
 import type { Locale } from "@/lib/i18n/config";
 import { publishedPhone, whatsappLink } from "@/lib/site";
-import { track } from "@vercel/analytics";
+import { track, type EventName } from "@/lib/analytics";
 import { readStoredConsent } from "@/lib/consent";
 
 /**
@@ -68,7 +68,7 @@ const initialValues: FormValues = {
   website: "",
 };
 
-function trackEvent(name: string, data: Record<string, string | number>) {
+function trackEvent(name: EventName, data: Record<string, string | number>) {
   try {
     if (readStoredConsent() === "denied") return;
     track(name, data);
