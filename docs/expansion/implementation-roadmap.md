@@ -119,8 +119,12 @@ No HP × service pages — those intents are anchors inside the HP page (matrix 
 | Wall 2.0–2.5 HP (3 locales) | Built — `/2-0-2-5-hp` · living-room load, wash-vs-service guidance, two-person overhauls |
 | Wall 3.0–3.5 HP (3 locales) | Built — `/3-0-3-5-hp` · top of the wall range; states plainly that no 4.0 HP wall split exists |
 | Row selection | `lib/pricing/hp-bands.ts` — a band prints every approved row whose capacity overlaps it, keeping the row's own specification; nothing re-labelled |
-| Hub linking | Wall hub lists the three capacity pages; pages link up to the hub and sideways to their siblings |
-| Remaining | Cassette 1.0–1.5 / 2.0–2.5 / 3.0–3.5 / 4.0–6.0 HP (the 4.0–6.0 band interleaves install 4.0–5.0 / 5.5–6.0 and dismantle 3.0–4.5 / 5.0–6.0 rows, so it needs its own table treatment) |
+| Cassette 1.0–1.5 HP (3 locales) | Built — `/ceiling-cassette-aircond-servicing/1-0-1-5-hp`, MS `servis/aircond-cassette/1-0-1-5-hp` · four rows plus dismantle/relocation at their approved 1.0–2.5 HP range |
+| Cassette 2.0–2.5 HP (3 locales) | Built — `/2-0-2-5-hp` · meeting rooms and retail floors; same 1.0–2.5 HP dismantle/relocation rows |
+| Cassette 3.0–3.5 HP (3 locales) | Built — `/3-0-3-5-hp` · open floors and halls; dismantle/relocation move to the 3.0–4.5 HP rows |
+| Cassette 4.0–6.0 HP (3 locales) | Built — `/4-0-6-0-hp` · the two-price band: install 4.0–5.0 (RM 580) and 5.5–6.0 (RM 650), dismantle/relocation at 3.0–4.5 and 5.0–6.0, with a `priceNote` saying so in all three languages |
+| Hub linking | Each hub lists its own capacity pages only; pages link up to the hub and sideways to their siblings, plus the bulk, wash, overhaul and full-price pages |
+| Remaining | None in Phase 4 — Phase 5 (commercial and industry) next |
 
 ### Phase 5 — Commercial and industry (12 pages, 36 URLs)
 
@@ -200,6 +204,23 @@ expansion.
   titles or descriptions, search 38/38, contrast 19/19, price audits pass. The QA
   crawler cap was raised from 500 to 2000 pages: at 717 sitemap paths it was
   skipping whole branches and reporting their pages as orphans.
+
+- **2026-11-30 — Phase 4 shipped.** Seven HP pages live in EN, MS and ZH (21 URLs,
+  build 776): wall 1.0–1.5 / 2.0–2.5 / 3.0–3.5 and cassette 1.0–1.5 / 2.0–2.5 /
+  3.0–3.5 / 4.0–6.0. Every row is printed exactly as the sheet carries it —
+  `lib/pricing/hp-bands.ts` selects rows by capacity overlap and keeps each row's
+  own specification, so the 4.0–6.0 cassette page prints install 4.0–5.0
+  (RM 580) and 5.5–6.0 (RM 650), dismantle 3.0–4.5 (RM 280) and 5.0–6.0
+  (RM 350), relocation 3.0–4.5 (RM 850–910) and 5.0–6.0 (RM 1,050) on their own
+  range labels rather than averaged into a single band figure. Row labels are the
+  localised category name (the English sheet name and the badge were dropped after
+  the MS 3.0–3.5 page printed both); the hub bulk headers print `100+ / 200+ /
+  500+` from the tier ladder, which closes the ZH cassette header note. Wall and
+  cassette share the renderer (`components/pages/hp-page.tsx`) but never share
+  copy or a ladder. QA: crawl 759 sitemap paths, 0 broken, 0 orphans; audit-full
+  0 issues; schema 0 FAQPage collisions; a11y 0; seo 0 duplicate titles or
+  descriptions; search 38/38; contrast 19/19; price and bulk-pricing audits pass.
+  The wall 4.0 / 5.0 pages stay unbuilt: no such wall split exists in the sheet.
 
 ## 5. What happens the moment this is approved
 

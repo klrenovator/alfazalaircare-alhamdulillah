@@ -104,6 +104,27 @@ export const routes = {
     zh: "wall-mounted-aircond-servicing/3-0-3-5-hp",
   },
 
+  cassetteHp15: {
+    en: "ceiling-cassette-aircond-servicing/1-0-1-5-hp",
+    ms: "servis/aircond-cassette/1-0-1-5-hp",
+    zh: "ceiling-cassette-aircond-servicing/1-0-1-5-hp",
+  },
+  cassetteHp25: {
+    en: "ceiling-cassette-aircond-servicing/2-0-2-5-hp",
+    ms: "servis/aircond-cassette/2-0-2-5-hp",
+    zh: "ceiling-cassette-aircond-servicing/2-0-2-5-hp",
+  },
+  cassetteHp35: {
+    en: "ceiling-cassette-aircond-servicing/3-0-3-5-hp",
+    ms: "servis/aircond-cassette/3-0-3-5-hp",
+    zh: "ceiling-cassette-aircond-servicing/3-0-3-5-hp",
+  },
+  cassetteHp46: {
+    en: "ceiling-cassette-aircond-servicing/4-0-6-0-hp",
+    ms: "servis/aircond-cassette/4-0-6-0-hp",
+    zh: "ceiling-cassette-aircond-servicing/4-0-6-0-hp",
+  },
+
   /** Bulk servicing for 20+ units — its own landing page, not a service detail. */
   bulkServicing: {
     en: "aircond-bulk-servicing",

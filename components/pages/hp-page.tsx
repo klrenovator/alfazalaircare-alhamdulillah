@@ -25,7 +25,7 @@ import { coverageGroups } from "@/lib/site";
 
 const ui = {
   en: {
-    parent: "Wall-mounted servicing",
+    parent: { wall: "Wall-mounted servicing", cassette: "Ceiling cassette servicing" },
     units: "units",
     from: "From",
     quotationTier: "100+ units",
@@ -38,7 +38,7 @@ const ui = {
     wash: "Chemical wash",
   },
   ms: {
-    parent: "Servis unit dinding",
+    parent: { wall: "Servis unit dinding", cassette: "Servis cassette siling" },
     units: "unit",
     from: "Dari",
     quotationTier: "100+ unit",
@@ -51,7 +51,7 @@ const ui = {
     wash: "Cuci kimia",
   },
   zh: {
-    parent: "壁挂机保养",
+    parent: { wall: "壁挂机保养", cassette: "天花卡式机保养" },
     units: "台",
     from: "起",
     quotationTier: "100 台以上",
@@ -77,7 +77,7 @@ export function HpPage({ locale, pageKey }: { locale: Locale; pageKey: HpPageKey
 
   const system = unitSystems[meta.system];
   const parentPath = href(locale, system.route);
-  const parentLabel = u.parent;
+  const parentLabel = u.parent[meta.system];
   const rows = rowsForBand(meta.system, band.label);
   const tiers = bandBulkTiers(band);
 
@@ -227,6 +227,12 @@ export function HpPage({ locale, pageKey }: { locale: Locale; pageKey: HpPageKey
             <Info aria-hidden className="mt-0.5 size-3.5 shrink-0" />
             {band.label} · {unitTypeLabels[meta.system][locale]}
           </p>
+          {c.priceNote ? (
+            <p className="mt-2 flex items-start gap-2 text-[12.5px] leading-relaxed text-ink-500">
+              <Info aria-hidden className="mt-0.5 size-3.5 shrink-0" />
+              {c.priceNote}
+            </p>
+          ) : null}
         </div>
       </section>
 
