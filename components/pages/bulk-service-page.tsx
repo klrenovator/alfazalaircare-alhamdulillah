@@ -12,6 +12,8 @@ import { PageHeader } from "@/components/page-header";
 import { SectionHeading } from "@/components/section-heading";
 import { FaqList } from "@/components/faq-list";
 import { HomeCta } from "@/components/sections/home-cta";
+import { GuideBand } from "@/components/sections/guide-links";
+import { guideSet } from "@/lib/content/guides";
 import { JsonLd } from "@/components/json-ld";
 import { Button } from "@/components/ui/button";
 import { WhatsAppIcon } from "@/components/icons/whatsapp";
@@ -104,6 +106,10 @@ export function BulkServicePage({
   const c = bulkServiceCopy[pageKey][locale];
   const t = dictionaries[locale];
   const u = ui[locale];
+
+  const bulkGuides = guideSet("bulk", 2);
+  const guidesHeading = locale === "en" ? "How quantity pricing is built" : locale === "ms" ? "Bagaimana harga kuantiti dibina" : "数量价是怎么定出来的";
+  const guidesIntro = locale === "en" ? "The economics behind a bulk rate, and the scope-of-work clauses that decide whether a tender is comparable." : locale === "ms" ? "Ekonomi di sebalik kadar pukal, dan klausa skop kerja yang menentukan sama ada tender itu boleh dibandingkan." : "批量价背后的成本逻辑，以及决定标书能否横向比较的工作范围条款。";
   const { route, service } = bulkServicePages[pageKey];
   const path = href(locale, route);
   const parentPath = href(locale, "bulkServicing");
@@ -527,6 +533,8 @@ export function BulkServicePage({
           </div>
         </div>
       </section>
+
+      <GuideBand locale={locale} posts={bulkGuides} heading={guidesHeading} description={guidesIntro} />
 
       <HomeCta locale={locale} />
     </>

@@ -3,6 +3,8 @@ import { AlertTriangle, ArrowRight } from "lucide-react";
 import { PageHeader } from "@/components/page-header";
 import { Illustration, problemImageAlt, problemImages } from "@/components/media/illustration";
 import { HomeCta } from "@/components/sections/home-cta";
+import { GuideBand } from "@/components/sections/guide-links";
+import { guideSet } from "@/lib/content/guides";
 import { problems } from "@/lib/content";
 import { dictionaries } from "@/lib/i18n/dictionary";
 import type { Locale } from "@/lib/i18n/config";
@@ -38,6 +40,10 @@ const copy = {
 export function ProblemsIndexPage({ locale }: { locale: Locale }) {
   const t = dictionaries[locale];
   const c = copy[locale];
+
+  const indexGuides = guideSet("featured", 3);
+  const guidesHeading = locale === "en" ? "Start with the checklist" : locale === "ms" ? "Mulakan dengan senarai semak" : "先从清单开始";
+  const guidesIntro = locale === "en" ? "Three guides that cover most of what arrives on this page: a monthly check, what things cost, and the seven causes of a unit that runs but never cools." : locale === "ms" ? "Tiga panduan yang meliputi sebahagian besar masalah di halaman ini: semakan bulanan, kos, dan tujuh punca unit yang hidup tetapi tidak sejuk." : "三篇覆盖本页多数问题的指南：每月自查、费用，以及「会转但不冷」的七个原因。";
 
   return (
     <>
@@ -100,6 +106,8 @@ export function ProblemsIndexPage({ locale }: { locale: Locale }) {
           </ul>
         </div>
       </section>
+
+      <GuideBand locale={locale} posts={indexGuides} heading={guidesHeading} description={guidesIntro} />
 
       <HomeCta locale={locale} />
     </>

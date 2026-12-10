@@ -4,6 +4,8 @@ import { PageHeader } from "@/components/page-header";
 import { JsonLd } from "@/components/json-ld";
 import { FaqList } from "@/components/faq-list";
 import { HomeCta } from "@/components/sections/home-cta";
+import { GuideBand } from "@/components/sections/guide-links";
+import { guidesForBrand } from "@/lib/content/guides";
 import { pricingHighlights } from "@/lib/content/pricing";
 import { publishedAreas } from "@/lib/content";
 import { dictionaries } from "@/lib/i18n/dictionary";
@@ -101,6 +103,10 @@ export function BrandDetailPage({
 }) {
   const t = dictionaries[locale];
   const c = copy[locale];
+
+  const brandGuides = guidesForBrand(brand.slug, 2);
+  const guidesHeading = locale === "en" ? "Read before you choose" : locale === "ms" ? "Baca sebelum anda memilih" : "选择之前先看";
+  const guidesIntro = locale === "en" ? "What actually differs between brands after five years, and what the warranty covers when it does not." : locale === "ms" ? "Apa sebenarnya berbeza antara jenama selepas lima tahun, dan apa yang dilindungi waranti apabila ia gagal." : "五年之后各品牌到底差在哪里，出问题时保修到底覆盖什么。";
   const base = href(locale, "brands");
   const brandHref = `${base}/${brand.slug}`;
   const highlights = pricingHighlights.slice(0, 4);
@@ -297,6 +303,8 @@ export function BrandDetailPage({
           </div>
         </div>
       </section>
+
+      <GuideBand locale={locale} posts={brandGuides} heading={guidesHeading} description={guidesIntro} />
 
       <HomeCta locale={locale} />
     </>

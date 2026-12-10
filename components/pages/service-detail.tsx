@@ -14,6 +14,8 @@ import { FaqList } from "@/components/faq-list";
 import { Illustration, serviceImageAlt, serviceImages } from "@/components/media/illustration";
 import { HomeCta } from "@/components/sections/home-cta";
 import { segmentCopy, segmentKeys, segments } from "@/lib/content/segments";
+import { guidesForService } from "@/lib/content/guides";
+import { GuideLinks } from "@/components/sections/guide-links";
 import { UnitServiceSelector } from "@/components/sections/unit-service-selector";
 import { JsonLd } from "@/components/json-ld";
 import { WhatsAppIcon } from "@/components/icons/whatsapp";
@@ -223,6 +225,22 @@ export function ServiceDetailPage({
   const relatedProblems = problems
     .filter((problem) => problem.primaryService === service.route)
     .slice(0, 4);
+
+  // The guides that name this service, closest match first. Derived from each
+  // post's own `related.services`, so a new post appears here with no edit.
+  const serviceGuides = guidesForService(service.route);
+  const guidesHeading =
+    locale === "en"
+      ? "Guides for this service"
+      : locale === "ms"
+        ? "Panduan untuk perkhidmatan ini"
+        : "关于这项服务的指南";
+  const guidesIntro =
+    locale === "en"
+      ? "What the visit covers, what each fault means, and where the price comes from — written before you book, not after."
+      : locale === "ms"
+        ? "Apa yang diliputi lawatan, apa maksud setiap kerosakan, dan dari mana harga itu datang — ditulis sebelum anda menempah, bukan selepas."
+        : "上门包含什么、每种故障意味着什么、价格从何而来 —— 写在下单之前，而不是之后。";
 
   const otherServices = services.filter((item) => item.route !== service.route).slice(0, 5);
 
@@ -505,6 +523,13 @@ export function ServiceDetailPage({
                 </ul>
               </div>
             ) : null}
+
+            <GuideLinks
+              locale={locale}
+              posts={serviceGuides}
+              heading={guidesHeading}
+              description={guidesIntro}
+            />
 
             {/* FAQ */}
             <div className="mt-9">

@@ -3,6 +3,8 @@ import { ArrowRight, BadgeCheck, MousePointerClick, ShieldCheck } from "lucide-r
 import { PageHeader } from "@/components/page-header";
 import { JsonLd } from "@/components/json-ld";
 import { HomeCta } from "@/components/sections/home-cta";
+import { GuideBand } from "@/components/sections/guide-links";
+import { guideSet } from "@/lib/content/guides";
 import { ToolsDirectory } from "@/components/tools/tools-directory";
 import { FaqList } from "@/components/faq-list";
 import { dictionaries } from "@/lib/i18n/dictionary";
@@ -141,6 +143,10 @@ export function ToolsHubPage({ locale }: { locale: Locale }) {
   const ui = toolUi[locale];
   const c = copy[locale];
 
+  const toolGuides = guideSet("tools", 2);
+  const guidesHeading = locale === "en" ? "The reasoning behind the numbers" : locale === "ms" ? "Sebab di sebalik angka" : "数字背后的道理";
+  const guidesIntro = locale === "en" ? "The two guides these calculators follow, for when you want the working rather than the answer." : locale === "ms" ? "Dua panduan yang menjadi asas kalkulator ini, untuk bila anda mahu jalan kerjanya, bukan hanya jawapan." : "这些计算器依据的两篇指南 —— 想看清推算过程而不只是结果时读它们。";
+
   return (
     <>
       <JsonLd
@@ -248,6 +254,8 @@ export function ToolsHubPage({ locale }: { locale: Locale }) {
           </div>
         </div>
       </section>
+
+      <GuideBand locale={locale} posts={toolGuides} heading={guidesHeading} description={guidesIntro} />
 
       <HomeCta locale={locale} />
     </>

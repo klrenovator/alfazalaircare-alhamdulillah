@@ -3,6 +3,8 @@ import { ArrowRight, Check, Info, ShieldCheck } from "lucide-react";
 import { PageHeader } from "@/components/page-header";
 import { JsonLd } from "@/components/json-ld";
 import { HomeCta } from "@/components/sections/home-cta";
+import { GuideLinks } from "@/components/sections/guide-links";
+import { guideSet } from "@/lib/content/guides";
 import { services } from "@/lib/content";
 import { priceFactors } from "@/lib/content/pricing";
 import { dictionaries } from "@/lib/i18n/dictionary";
@@ -405,6 +407,23 @@ const bulkCallout = {
 export function PricingPage({ locale }: { locale: Locale }) {
   const t = dictionaries[locale];
   const c = copy[locale];
+
+  // The price questions, in long form. These four posts are where the "why is
+  // it this much" answers actually live, so the table does not have to carry
+  // the whole argument.
+  const priceGuides = guideSet("pricing");
+  const guidesHeading =
+    locale === "en"
+      ? "How these prices are worked out"
+      : locale === "ms"
+        ? "Cara harga ini dikira"
+        : "这些价格是怎么算出来的";
+  const guidesIntro =
+    locale === "en"
+      ? "Where each figure comes from, what pushes it up or down, and when a cheaper quote is actually a repeat visit."
+      : locale === "ms"
+        ? "Dari mana setiap angka datang, apa yang menaikkan atau menurunkannya, dan bila sebut harga yang lebih murah sebenarnya bermakna lawatan berulang."
+        : "每个数字从哪来、什么会让它升或降，以及什么时候更便宜的报价其实是第二次上门。";
   const materialRows = rowsInCategory("Extra Materials");
   const contractRows = rowsInCategory("Maintenance Contracts");
 
@@ -729,6 +748,18 @@ export function PricingPage({ locale }: { locale: Locale }) {
               ))}
             </ul>
           </div>
+        </div>
+      </section>
+
+      <section className="border-t border-border bg-white py-12 sm:py-14">
+        <div className="container-page">
+          <GuideLinks
+            locale={locale}
+            posts={priceGuides}
+            heading={guidesHeading}
+            description={guidesIntro}
+            className=""
+          />
         </div>
       </section>
 

@@ -13,6 +13,8 @@ import { PageHeader } from "@/components/page-header";
 import { FaqList } from "@/components/faq-list";
 import { Illustration, problemImages, problemImageAlt } from "@/components/media/illustration";
 import { HomeCta } from "@/components/sections/home-cta";
+import { GuideLinks } from "@/components/sections/guide-links";
+import { guidesForProblem } from "@/lib/content/guides";
 import { JsonLd } from "@/components/json-ld";
 import { WhatsAppIcon } from "@/components/icons/whatsapp";
 import { Button } from "@/components/ui/button";
@@ -79,6 +81,22 @@ export function ProblemDetailPage({
 }) {
   const t = dictionaries[locale];
   const u = ui[locale];
+
+  // Guides that name this problem in their `related.problems` — the writing
+  // that explains the fault at length, linked from the page that names it.
+  const problemGuides = guidesForProblem(problem.route);
+  const guidesHeading =
+    locale === "en"
+      ? "Read this before you book a repair"
+      : locale === "ms"
+        ? "Baca ini sebelum menempah pembaikan"
+        : "在预约维修之前，先看这几篇";
+  const guidesIntro =
+    locale === "en"
+      ? "The same fault explained at length: what causes it, what a technician tests, and what a fair fix costs."
+      : locale === "ms"
+        ? "Kerosakan yang sama dijelaskan dengan panjang: puncanya, apa yang diuji juruteknik, dan kos pembaikan yang wajar."
+        : "同一个故障的详细说明：成因、技师会测什么，以及合理的维修价格。";
   const path = href(locale, problem.route);
   const service = serviceByRoute[problem.primaryService];
   const others = problems.filter((item) => item.slug !== problem.slug).slice(0, 6);
@@ -266,6 +284,13 @@ export function ProblemDetailPage({
                 </Link>
               </div>
             ) : null}
+
+            <GuideLinks
+              locale={locale}
+              posts={problemGuides}
+              heading={guidesHeading}
+              description={guidesIntro}
+            />
 
             {/* FAQ */}
             <div className="mt-9">
