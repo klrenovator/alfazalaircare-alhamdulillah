@@ -292,7 +292,7 @@ export function HpPage({ locale, pageKey }: { locale: Locale; pageKey: HpPageKey
             </div>
             <p className="mt-4">
               <Link
-                href={href(locale, "bulkWall")}
+                href={href(locale, meta.system === "cassette" ? "bulkCassette" : "bulkWall")}
                 className="inline-flex items-center gap-2 text-[13.5px] font-semibold text-brand-800 transition hover:text-brand-900"
               >
                 {c.bulkTitle}
