@@ -8,6 +8,7 @@ import { JsonLd } from "@/components/json-ld";
 import { Button } from "@/components/ui/button";
 import { WhatsAppIcon } from "@/components/icons/whatsapp";
 import { BulkQuoteForm } from "@/components/bulk/bulk-quote-form";
+import { QuoteForm } from "@/components/quote-form";
 import { programmeCopy, programmes, type ProgrammeKey } from "@/lib/content/programmes";
 import { maintenancePackages } from "@/lib/pricing/maintenance";
 import { ringgit } from "@/lib/pricing";
@@ -376,7 +377,11 @@ export function ProgrammePage({ locale, pageKey }: { locale: Locale; pageKey: Pr
             <SectionHeading title={c.quoteTitle} description={c.quoteBody} align="left" />
           </div>
           <div className="rounded-3xl border border-border bg-white p-5 shadow-soft sm:p-6">
-            <BulkQuoteForm locale={locale} />
+            {pageKey === "contract" ? (
+              <QuoteForm locale={locale} defaultService="maintenance-plan" />
+            ) : (
+              <BulkQuoteForm locale={locale} />
+            )}
           </div>
         </div>
       </section>
