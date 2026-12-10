@@ -10,6 +10,7 @@ import type { Locale } from "@/lib/i18n/config";
 import { toolUi } from "@/lib/tools/i18n";
 import { cn } from "@/lib/utils";
 import { whatsappLink } from "@/lib/site";
+import { href } from "@/lib/i18n/routes";
 
 /** The white card that holds a calculator's inputs and results. */
 export function ToolCard({
@@ -212,12 +213,13 @@ export function ToolActions({
   locale,
   onReset,
   message,
-  quoteHref = "/contact",
+  quoteHref,
 }: {
   locale: Locale;
   onReset: () => void;
   /** Pre-filled WhatsApp body with the visitor's own inputs and results. */
   message: string;
+  /** Defaults to the contact page in the reader's own language. */
   quoteHref?: string;
 }) {
   const t = toolUi[locale];
@@ -226,8 +228,8 @@ export function ToolActions({
     <div className="mt-5 flex flex-col gap-2.5 sm:flex-row sm:flex-wrap">
       <Button asChild variant="whatsapp" size="lg" className="w-full sm:w-auto">
         <a
-          href={whatsappLink(message)}
-          {...(whatsappLink(message).startsWith("http")
+          href={whatsappLink(message, locale)}
+          {...(whatsappLink(message, locale).startsWith("http")
             ? { target: "_blank", rel: "noopener noreferrer" }
             : {})}
         >
@@ -236,7 +238,7 @@ export function ToolActions({
         </a>
       </Button>
       <Button asChild variant="outline" size="lg" className="w-full sm:w-auto">
-        <Link href={quoteHref}>
+        <Link href={quoteHref ?? href(locale, "contact")}>
           <ArrowRight aria-hidden />
           {t.requestQuote}
         </Link>

@@ -261,7 +261,7 @@ export function HomeHero({ locale }: { locale: Locale }) {
 
           <div className="mt-3 flex flex-col gap-2 sm:flex-row">
             <a
-              href={whatsappLink(t.whatsapp.hero)}
+              href={whatsappLink(t.whatsapp.hero, locale)}
               {...(publishedPhone ? { target: "_blank", rel: "noopener noreferrer" } : {})}
               className="inline-flex flex-1 items-center justify-center gap-2 rounded-xl bg-[#1faa53] px-4 py-3 text-[13.5px] font-semibold text-white transition hover:bg-[#178f46]"
             >
@@ -273,7 +273,7 @@ export function HomeHero({ locale }: { locale: Locale }) {
               {publishedPhone ? t.header.whatsappUs : t.actions.getQuote}
             </a>
             <a
-              href={telLink}
+              href={telLink(locale)}
               className="inline-flex flex-1 items-center justify-center gap-2 rounded-xl border border-white/20 bg-white/5 px-4 py-3 text-[13.5px] font-semibold text-white transition hover:bg-white/10"
             >
               <Phone aria-hidden className="size-4" />

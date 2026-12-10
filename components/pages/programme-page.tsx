@@ -352,7 +352,7 @@ export function ProgrammePage({ locale, pageKey }: { locale: Locale; pageKey: Pr
             </p>
             <div className="mt-5 flex flex-wrap gap-3">
               <Button asChild>
-                <Link href={whatsappLink()}>
+                <Link href={whatsappLink(undefined, locale)}>
                   <WhatsAppIcon className="size-4" />
                   {u.whatsapp}
                 </Link>

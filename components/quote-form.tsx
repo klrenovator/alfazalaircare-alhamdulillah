@@ -145,7 +145,7 @@ export function QuoteForm({
         {submitted && publishedPhone ? (
           <Button asChild variant="whatsapp" size="lg" className="w-full sm:w-auto">
             <a
-              href={whatsappLink(referenceMessage(submitted.values, submitted.reference, locale))}
+              href={whatsappLink(referenceMessage(submitted.values, submitted.reference, locale), locale)}
               target="_blank"
               rel="noopener noreferrer"
             >
@@ -354,7 +354,7 @@ export function QuoteForm({
         {publishedPhone ? (
           <Button asChild size="lg" variant="outline" className="w-full sm:w-auto">
             <a
-              href={whatsappLink(t.whatsapp.general)}
+              href={whatsappLink(t.whatsapp.general, locale)}
               target="_blank"
               rel="noopener noreferrer"
             >

@@ -307,7 +307,7 @@ export function SearchResults({ locale, response }: { locale: Locale; response: 
               {ui.ctaQuote}
             </Link>
             <a
-              href={whatsappLink()}
+              href={whatsappLink(undefined, locale)}
               {...(publishedPhone ? { target: "_blank", rel: "noopener noreferrer" } : {})}
               className="inline-flex items-center justify-center gap-2 rounded-xl bg-[#1faa53] px-4 py-2.5 text-[13px] font-semibold text-white transition hover:bg-[#178f46]"
             >

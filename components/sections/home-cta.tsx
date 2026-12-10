@@ -55,7 +55,7 @@ export function HomeCta({ locale }: { locale: Locale }) {
 
         <div className="flex w-full flex-col gap-2.5 sm:w-auto sm:flex-row">
           <a
-            href={whatsappLink(t.whatsapp.general)}
+            href={whatsappLink(t.whatsapp.general, locale)}
             {...(publishedPhone ? { target: "_blank", rel: "noopener noreferrer" } : {})}
             className="inline-flex h-12 items-center justify-center gap-2 rounded-xl bg-white px-6 text-[15px] font-semibold text-ink-950 shadow-soft transition hover:bg-brand-50"
           >
@@ -67,7 +67,7 @@ export function HomeCta({ locale }: { locale: Locale }) {
             {publishedPhone ? c.primary : t.actions.getQuote}
           </a>
           <a
-            href={telLink}
+            href={telLink(locale)}
             className="inline-flex h-12 items-center justify-center gap-2 rounded-xl border border-white/30 bg-white/10 px-6 text-[15px] font-semibold text-white backdrop-blur transition hover:bg-white/20"
           >
             <Phone aria-hidden className="size-4" />

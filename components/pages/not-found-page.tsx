@@ -150,7 +150,7 @@ export function NotFoundPage() {
             </a>
           </Button>
           <Button asChild variant="outline-light" size="lg">
-            <Link href={publishedPhone ? telLink : "/contact"}>
+            <Link href={publishedPhone ? telLink() : "/contact"}>
               <Phone aria-hidden />
               {publishedPhone || "Contact · Hubungi · 联络"}
             </Link>

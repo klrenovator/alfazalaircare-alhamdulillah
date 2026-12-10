@@ -74,7 +74,7 @@ export function SiteHeader({ locale }: { locale: Locale }) {
           <div className="flex items-center gap-5">
             {publishedPhone && (
               <a
-                href={whatsappLink(t.whatsapp.floating)}
+                href={whatsappLink(t.whatsapp.floating, locale)}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-1.5 text-white/80 transition hover:text-white"
@@ -84,7 +84,7 @@ export function SiteHeader({ locale }: { locale: Locale }) {
               </a>
             )}
             <a
-              href={telLink}
+              href={telLink(locale)}
               className="inline-flex items-center gap-1.5 font-semibold text-white transition hover:text-brand-300"
             >
               <Phone aria-hidden className="size-3.5" />
@@ -149,7 +149,7 @@ export function SiteHeader({ locale }: { locale: Locale }) {
             </Link>
             <LanguageSwitcher locale={locale} />
             <Button asChild variant="outline" size="default" className="px-4">
-              <a href={telLink}>
+              <a href={telLink(locale)}>
                 <Phone aria-hidden />
                 {publishedPhone ? (
                   <>
@@ -278,7 +278,7 @@ export function SiteHeader({ locale }: { locale: Locale }) {
           <div className="space-y-2.5 border-t border-border p-5">
             <Button asChild variant="whatsapp" size="lg" className="w-full">
               <a
-                href={whatsappLink(t.whatsapp.hero)}
+                href={whatsappLink(t.whatsapp.hero, locale)}
                 target="_blank"
                 rel="noopener noreferrer"
               >
@@ -287,7 +287,7 @@ export function SiteHeader({ locale }: { locale: Locale }) {
               </a>
             </Button>
             <Button asChild variant="outline" size="lg" className="w-full">
-              <a href={telLink}>
+              <a href={telLink(locale)}>
                 <Phone aria-hidden />
                 {publishedPhone || t.nav.contact}
               </a>

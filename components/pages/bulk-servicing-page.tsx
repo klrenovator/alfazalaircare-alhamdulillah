@@ -155,6 +155,7 @@ export function BulkServicingPage({ locale }: { locale: Locale }) {
       : locale === "ms"
         ? "Hai ALFAZAL AIR CARE, saya ingin sebut harga servis aircond pukal. Bilangan unit:"
         : "您好 ALFAZAL AIR CARE，我想索取批量空调保养报价。台数：",
+    locale,
   );
 
   return (

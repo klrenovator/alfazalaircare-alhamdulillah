@@ -275,7 +275,7 @@ export function ServiceDetailPage({
         <div className="flex flex-col gap-2.5 sm:flex-row">
           <Button asChild variant="light" size="lg">
             <a
-              href={whatsappLink(`${t.whatsapp.service} ${service.name[locale]}.`)}
+              href={whatsappLink(`${t.whatsapp.service} ${service.name[locale]}.`, locale)}
               target="_blank"
               rel="noopener noreferrer"
             >
@@ -284,7 +284,7 @@ export function ServiceDetailPage({
             </a>
           </Button>
           <Button asChild variant="outline-light" size="lg">
-            <a href={telLink}>
+            <a href={telLink(locale)}>
               <Phone aria-hidden />
               {publishedPhone || t.nav.contact}
             </a>
@@ -520,7 +520,7 @@ export function ServiceDetailPage({
               <div className="mt-3 space-y-2">
                 <Button asChild variant="whatsapp" size="lg" className="w-full">
                   <a
-                    href={whatsappLink(`${t.whatsapp.service} ${service.name[locale]}. ${t.header.hours}`)}
+                    href={whatsappLink(`${t.whatsapp.service} ${service.name[locale]}. ${t.header.hours}`, locale)}
                     target="_blank"
                     rel="noopener noreferrer"
                   >
@@ -529,7 +529,7 @@ export function ServiceDetailPage({
                   </a>
                 </Button>
                 <Button asChild variant="outline" size="lg" className="w-full">
-                  <a href={telLink}>
+                  <a href={telLink(locale)}>
                     <Phone aria-hidden />
                     {publishedPhone || t.nav.contact}
                   </a>

@@ -15,7 +15,7 @@ export function MobileCallBar({ locale }: { locale: Locale }) {
     <div className="fixed inset-x-0 bottom-0 z-40 border-t border-ink-200/70 bg-white/95 pb-[env(safe-area-inset-bottom)] backdrop-blur-lg sm:hidden">
       <div className={publishedPhone ? "grid grid-cols-2 gap-2 p-2.5" : "p-2.5"}>
         <a
-          href={telLink}
+          href={telLink(locale)}
           className="inline-flex h-11 items-center justify-center gap-2 rounded-xl border border-border bg-white text-sm font-semibold text-ink-900 active:bg-muted"
         >
           <Phone aria-hidden className="size-4" />
@@ -23,7 +23,7 @@ export function MobileCallBar({ locale }: { locale: Locale }) {
         </a>
 {publishedPhone && (
         <a
-          href={whatsappLink(t.whatsapp.hero)}
+          href={whatsappLink(t.whatsapp.hero, locale)}
           target="_blank"
           rel="noopener noreferrer"
           className="inline-flex h-11 items-center justify-center gap-2 rounded-xl bg-[#1faa53] text-sm font-semibold text-white active:bg-[#178f46]"
