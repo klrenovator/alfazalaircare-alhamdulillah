@@ -271,6 +271,16 @@ expansion.
   collisions; a11y 0; seo 0 duplicate titles or descriptions; search 38/38;
   contrast 19/19; price and bulk-pricing audits pass.
 
+- **2026-11-30 — Segment audit, and the defect it found.** All 36 segment URLs were
+  checked against `lib/pricing` rather than against their own prose: every ringgit
+  figure matches an approved row (or a published bulk or contract rate), sits next to
+  the system it belongs to, and appears in the right order. Full table and method in
+  [`segments-audit-2026-11-30.md`](./segments-audit-2026-11-30.md); the check is now
+  `.qa/segment-audit.mjs`. The audit found that every Malay and Chinese page — 530
+  localised pages, not just the 24 segment ones — sent its call and WhatsApp buttons
+  to the English `/contact`, because the placeholder-phone fallback in `lib/site.ts`
+  was hardcoded. The fallback is now localised. Phase 6 is unchanged and still next.
+
 ## 5. What happens the moment this is approved
 
 Phase 2 ships first: the two equipment-type hubs, their eight service pages, the navigation

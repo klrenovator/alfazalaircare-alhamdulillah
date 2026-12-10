@@ -104,7 +104,7 @@ export function ContactPage({
             {publishedPhone && (
               <>
             <a
-              href={whatsappLink(t.whatsapp.general)}
+              href={whatsappLink(t.whatsapp.general, locale)}
               target="_blank"
               rel="noopener noreferrer"
               className="group flex items-start gap-3 rounded-2xl border border-[#1faa53]/25 bg-[#1faa53]/[0.06] p-4 transition hover:border-[#1faa53]/45 hover:bg-[#1faa53]/[0.1]"
@@ -126,7 +126,7 @@ export function ContactPage({
             </a>
 
             <a
-              href={telLink}
+              href={telLink(locale)}
               className="group flex items-start gap-3 rounded-2xl border border-border bg-white p-4 transition hover:border-brand-200 hover:shadow-soft"
             >
               <span className="inline-flex size-10 shrink-0 items-center justify-center rounded-xl bg-brand-50 text-brand-700 ring-1 ring-brand-100">
@@ -215,7 +215,7 @@ export function ContactPage({
             </p>
             <Button asChild variant="ghost" size="sm" className="mt-2 px-0">
               <a
-                href={whatsappLink(t.whatsapp.general)}
+                href={whatsappLink(t.whatsapp.general, locale)}
                 target="_blank"
                 rel="noopener noreferrer"
               >

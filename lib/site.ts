@@ -8,6 +8,9 @@
  * ──────────────────────────────────────────────────────────────────────────
  */
 
+import type { Locale } from "@/lib/i18n/config";
+import { href } from "@/lib/i18n/routes";
+
 export const siteConfig = {
   name: "ALFAZAL AIR CARE",
   shortName: "ALFAZAL",
@@ -102,15 +105,32 @@ export const phoneIsPlaceholder =
 /** Display number, or an empty string while it is still unconfirmed. */
 export const publishedPhone = phoneIsPlaceholder ? "" : siteConfig.phoneDisplay;
 
+/**
+ * Where the contact page lives for a locale.
+ *
+ * The fallbacks below have to be localised: while the phone number is still a
+ * placeholder every "call" and "WhatsApp" button points at the enquiry form,
+ * and a Malay or Chinese reader should land on the contact page in their own
+ * language, not on the English one.
+ */
+export function contactHref(locale: Locale = "en"): string {
+  return href(locale, "contact");
+}
+
 /** Where a "call" button should go: the dialler, or the enquiry form. */
-export const callHref = phoneIsPlaceholder ? "/contact" : `tel:${siteConfig.phone}`;
+export function callHref(locale: Locale = "en"): string {
+  return phoneIsPlaceholder ? contactHref(locale) : `tel:${siteConfig.phone}`;
+}
 
 export const DEFAULT_WHATSAPP_MESSAGE =
   "Hi ALFAZAL AIR CARE, I'd like a free quotation for air-cond service. My area is:";
 
 /** Build a wa.me deep link, or fall back to the enquiry form while unconfirmed. */
-export function whatsappLink(message: string = DEFAULT_WHATSAPP_MESSAGE): string {
-  if (phoneIsPlaceholder) return "/contact";
+export function whatsappLink(
+  message: string = DEFAULT_WHATSAPP_MESSAGE,
+  locale: Locale = "en",
+): string {
+  if (phoneIsPlaceholder) return contactHref(locale);
   return `https://wa.me/${siteConfig.whatsapp}?text=${encodeURIComponent(message)}`;
 }
 

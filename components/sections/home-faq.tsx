@@ -86,7 +86,7 @@ export function HomeFaq({ locale }: { locale: Locale }) {
             <div className="mt-4 flex flex-col gap-2">
               <Button asChild variant="whatsapp" size="sm" className="h-10">
                 <a
-                  href={whatsappLink(t.whatsapp.general)}
+                  href={whatsappLink(t.whatsapp.general, locale)}
                   target="_blank"
                   rel="noopener noreferrer"
                 >
@@ -95,7 +95,7 @@ export function HomeFaq({ locale }: { locale: Locale }) {
                 </a>
               </Button>
               <Button asChild variant="outline" size="sm" className="h-10 bg-white">
-                <a href={telLink}>
+                <a href={telLink(locale)}>
                   <Phone aria-hidden />
                   {publishedPhone || t.nav.contact}
                 </a>

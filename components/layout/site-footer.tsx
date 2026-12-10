@@ -55,7 +55,7 @@ export function SiteFooter({ locale }: { locale: Locale }) {
           <div className="flex flex-col gap-2.5 sm:flex-row">
             <Button asChild variant="whatsapp" size="lg">
               <a
-                href={whatsappLink(t.whatsapp.general)}
+                href={whatsappLink(t.whatsapp.general, locale)}
                 target="_blank"
                 rel="noopener noreferrer"
               >
@@ -69,7 +69,7 @@ export function SiteFooter({ locale }: { locale: Locale }) {
               variant="outline"
               className="border-white/20 bg-white/5 text-white hover:bg-white/10 hover:text-white"
             >
-              <a href={telLink}>
+              <a href={telLink(locale)}>
                 <Phone aria-hidden />
                 {publishedPhone || t.nav.contact}
               </a>
@@ -89,7 +89,7 @@ export function SiteFooter({ locale }: { locale: Locale }) {
                 <>
                   <li>
                     <a
-                      href={telLink}
+                      href={telLink(locale)}
                       className="group inline-flex items-center gap-3 font-semibold text-white transition hover:text-brand-300"
                     >
                       <span className="inline-flex size-8 items-center justify-center rounded-lg bg-white/8 ring-1 ring-white/10 transition group-hover:bg-white/15">
@@ -100,7 +100,7 @@ export function SiteFooter({ locale }: { locale: Locale }) {
                   </li>
                   <li>
                     <a
-                      href={whatsappLink(t.whatsapp.floating)}
+                      href={whatsappLink(t.whatsapp.floating, locale)}
                       target="_blank"
                       rel="noopener noreferrer"
                       className="group inline-flex items-center gap-3 text-white/75 transition hover:text-white"

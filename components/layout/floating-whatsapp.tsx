@@ -70,7 +70,7 @@ export function FloatingWhatsApp({ locale }: { locale: Locale }) {
       ) : null}
 
       <a
-        href={whatsappLink(t.whatsapp.floating)}
+        href={whatsappLink(t.whatsapp.floating, locale)}
         target="_blank"
         rel="noopener noreferrer"
         onClick={dismiss}

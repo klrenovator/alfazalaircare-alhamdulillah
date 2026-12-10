@@ -354,7 +354,7 @@ export function UnitSystemPage({
             </div>
             <div className="mt-6 flex flex-wrap gap-3">
               <Button asChild>
-                <Link href={whatsappLink()}>
+                <Link href={whatsappLink(undefined, locale)}>
                   <WhatsAppIcon className="size-4" />
                   {copy.whatsapp}
                 </Link>

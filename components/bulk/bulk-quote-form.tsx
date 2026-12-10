@@ -169,7 +169,7 @@ export function BulkQuoteForm({
         {submitted && publishedPhone ? (
           <Button asChild variant="whatsapp" size="lg" className="w-full sm:w-auto">
             <a
-              href={whatsappLink(whatsappMessage(submitted.values, submitted.reference, locale))}
+              href={whatsappLink(whatsappMessage(submitted.values, submitted.reference, locale), locale)}
               target="_blank"
               rel="noopener noreferrer"
             >
@@ -504,7 +504,7 @@ export function BulkQuoteForm({
         </Button>
         <Button asChild variant="outline" size="lg" className="w-full sm:w-auto">
           <a
-            href={whatsappLink(whatsappMessage(values, "", locale))}
+            href={whatsappLink(whatsappMessage(values, "", locale), locale)}
             {...(publishedPhone ? { target: "_blank", rel: "noopener noreferrer" } : {})}
             className="inline-flex items-center gap-2"
           >
