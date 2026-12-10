@@ -133,6 +133,21 @@ warehouse, school, clinic, property management, facility management, corporate m
 Each: the segment's equipment mix, access and timing constraints, what is included, how a
 programme is quoted, links to bulk and contract pages. No invented clients, SLAs or case studies.
 
+**Phase 5 progress**
+
+| Item | State |
+| --- | --- |
+| Offices (3 locales) | Built — `/office-aircond-servicing`, MS `servis-aircond-pejabat` · staggered bays, cassette-heavy stock, per-unit records for the landlord |
+| Commercial buildings (3 locales) | Built — `/commercial-building-aircond-servicing` · riser and lift access, common areas kept on a separate schedule from tenanted floors, asset register |
+| Condominiums (3 locales) | Built — `/condominium-aircond-maintenance` · unit access, guardhouse and lift rules, per-unit or block invoicing, water containment in a home |
+| Hotels (3 locales) | Built — `/hotel-aircond-maintenance` · rooms inside the checkout window, public areas overnight, a record per room, ducted and VRV stated as quote-only |
+| Restaurants (3 locales) | Built — `/restaurant-aircond-servicing` · grease load, before-opening works, drain and odour first, kitchen exhaust explicitly not serviced |
+| Shopping malls (3 locales) | Built — `/shopping-mall-aircond-maintenance` · tenant lots against common areas, after-hours permits and inductions, central plant quoted separately |
+| Shared renderer | `components/pages/segment-page.tsx`; copy in `lib/content/segments.ts`, written per locale. Segment pages print no price table of their own — they link into the pages that own the figures, so nothing can drift ahead of the master list |
+| Hub linking | `/services/commercial` gained a six-card "by premises type" block, which is what gives the new pages their inbound links |
+| Remaining (slice 2) | Retail shop, factory, warehouse, school, clinic, property management |
+| Open question | S5-13 facility management overlaps S5-12 property management closely. Plan: decide on the evidence from slice 2 — build it as a distinct page only if the two read differently enough to justify the split, otherwise consolidate. |
+
 ### Phase 6 — Local pilots (6 pages, 18 URLs)
 
 Six location × service pages chosen from areas that already rank or receive enquiries, each with
@@ -221,6 +236,20 @@ expansion.
   0 issues; schema 0 FAQPage collisions; a11y 0; seo 0 duplicate titles or
   descriptions; search 38/38; contrast 19/19; price and bulk-pricing audits pass.
   The wall 4.0 / 5.0 pages stay unbuilt: no such wall split exists in the sheet.
+
+- **2026-11-30 — Phase 5, slice 1 shipped.** Six segment pages live in EN, MS and ZH
+  (18 URLs, build 794): offices, commercial buildings, condominiums, hotels,
+  restaurants and shopping malls. Each is written from what that premises type
+  actually runs and what constrains the visit — access, hours, records — and each
+  states plainly what it does not cover (kitchen exhaust on the restaurant page,
+  chilled water and VRV on the hotel and mall pages). No segment page carries its
+  own rate table: they link into the HP, bulk and contract pages that own the
+  figures, so a segment page cannot drift ahead of the master price list. The
+  `/services/commercial` hub gained a "by premises type" block, which is also what
+  keeps the new pages out of the orphan report. QA: crawl 777 sitemap paths, 0
+  broken, 0 orphans; audit-full 0 issues; schema 726 FAQPage @ids, 0 collisions;
+  a11y 0; seo 0 duplicate titles or descriptions; search 38/38; contrast 19/19;
+  price and bulk-pricing audits pass.
 
 ## 5. What happens the moment this is approved
 

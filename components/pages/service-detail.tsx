@@ -13,6 +13,7 @@ import { PageHeader } from "@/components/page-header";
 import { FaqList } from "@/components/faq-list";
 import { Illustration, serviceImageAlt, serviceImages } from "@/components/media/illustration";
 import { HomeCta } from "@/components/sections/home-cta";
+import { segmentCopy, segmentKeys, segments } from "@/lib/content/segments";
 import { UnitServiceSelector } from "@/components/sections/unit-service-selector";
 import { JsonLd } from "@/components/json-ld";
 import { WhatsAppIcon } from "@/components/icons/whatsapp";
@@ -133,6 +134,9 @@ const ui = {
     bestFor: "Best for",
     interval: "Recommended interval",
     related: "Related problems",
+    premisesTitle: "Air-cond servicing by premises type",
+    premisesIntro:
+      "The same approved prices, written around how each kind of building actually uses its air-conditioning.",
     relatedTitle: "Common problems this fixes",
     faq: "Questions about this service",
     book: "Book this service",
@@ -156,6 +160,9 @@ const ui = {
     interval: "Selang masa disyorkan",
     relatedTitle: "Masalah biasa yang diselesaikan",
     related: "Masalah berkaitan",
+    premisesTitle: "Servis aircond mengikut jenis premis",
+    premisesIntro:
+      "Harga yang sama, ditulis mengikut cara setiap jenis bangunan menggunakan penghawa dinginnya.",
     faq: "Soalan tentang perkhidmatan ini",
     book: "Tempah perkhidmatan ini",
     call: "Hubungi kami",
@@ -177,6 +184,9 @@ const ui = {
     bestFor: "适合",
     interval: "建议周期",
     related: "相关故障",
+    premisesTitle: "按场所类型查看空调保养",
+    premisesIntro:
+      "同一份已核准价格，按每种建筑实际使用空调的方式来写。",
     relatedTitle: "这项服务能解决哪些故障",
     faq: "关于本服务的问题",
     book: "预约此服务",
@@ -585,6 +595,33 @@ export function ServiceDetailPage({
       </section>
 
       {systemSelectorService ? <UnitServiceSelector locale={locale} only={systemSelectorService} /> : null}
+
+      {service.route === "commercial" ? (
+        <section className="border-t border-border bg-muted/30 py-12 sm:py-14 lg:py-16">
+          <div className="container-page">
+            <h2 className="font-display text-xl font-bold text-ink-950">{u.premisesTitle}</h2>
+            <p className="mt-2 max-w-2xl text-[13.5px] leading-relaxed text-ink-600">
+              {u.premisesIntro}
+            </p>
+            <ul className="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+              {segmentKeys.map((key) => (
+                <li key={key}>
+                  <Link
+                    href={href(locale, segments[key].route)}
+                    className="group flex h-full items-center justify-between gap-3 rounded-xl border border-border bg-white px-4 py-3 text-[13.5px] font-semibold text-ink-800 transition hover:border-brand-300 hover:text-brand-800"
+                  >
+                    {segmentCopy[key][locale].eyebrow}
+                    <ArrowRight
+                      aria-hidden
+                      className="size-3.5 shrink-0 text-ink-400 transition group-hover:translate-x-0.5"
+                    />
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
+      ) : null}
 
       <HomeCta locale={locale} />
     </>
