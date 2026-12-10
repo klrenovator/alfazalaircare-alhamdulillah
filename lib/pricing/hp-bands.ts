@@ -1,5 +1,9 @@
 import { hasApprovedPrice, publicRows, type PriceRow } from "@/lib/pricing";
-import { quantityTiers, type BulkCapacityId, type QuantityTier } from "@/lib/pricing/bulk";
+import { quantityTiers, type BulkCapacityId } from "@/lib/pricing/bulk";
+import {
+  cassetteQuantityTiers,
+  type CassetteCapacityId,
+} from "@/lib/pricing/bulk-cassette";
 
 /**
  * Capacity (HP) pages: one band, every service, priced from that band's own
@@ -22,6 +26,8 @@ export interface HpBand {
   label: string;
   /** Wall only: the equivalent capacity in the approved bulk ladder. */
   bulkCapacity?: BulkCapacityId;
+  /** Cassette only: the equivalent capacity in the cassette bulk ladder. */
+  cassetteCapacity?: CassetteCapacityId;
 }
 
 export const hpBands: Record<HpSystem, HpBand[]> = {
@@ -31,10 +37,10 @@ export const hpBands: Record<HpSystem, HpBand[]> = {
     { id: "3-0-3-5-hp", system: "wall", label: "3.0–3.5 HP", bulkCapacity: "w35" },
   ],
   cassette: [
-    { id: "1-0-1-5-hp", system: "cassette", label: "1.0–1.5 HP" },
-    { id: "2-0-2-5-hp", system: "cassette", label: "2.0–2.5 HP" },
-    { id: "3-0-3-5-hp", system: "cassette", label: "3.0–3.5 HP" },
-    { id: "4-0-6-0-hp", system: "cassette", label: "4.0–6.0 HP" },
+    { id: "1-0-1-5-hp", system: "cassette", label: "1.0–1.5 HP", cassetteCapacity: "c15" },
+    { id: "2-0-2-5-hp", system: "cassette", label: "2.0–2.5 HP", cassetteCapacity: "c25" },
+    { id: "3-0-3-5-hp", system: "cassette", label: "3.0–3.5 HP", cassetteCapacity: "c35" },
+    { id: "4-0-6-0-hp", system: "cassette", label: "4.0–6.0 HP", cassetteCapacity: "c46" },
   ],
 };
 
@@ -83,8 +89,21 @@ export function bandById(system: HpSystem, id: string): HpBand | undefined {
   return hpBands[system].find((band) => band.id === id);
 }
 
-/** The band's row in the approved bulk ladder, or null when it has none. */
-export function bandBulkTiers(band: HpBand): QuantityTier[] | null {
-  if (!band.bulkCapacity) return null;
-  return quantityTiers(band.bulkCapacity);
+/** One ladder tier, whichever system's ladder it came from. */
+export interface BandBulkTier {
+  id: string;
+  min: number;
+  max: number | null;
+  /** Per-unit rates, or null on the quotation-only tiers. */
+  rates: { servicing: number; chemicalWash: number } | null;
+}
+
+/**
+ * The band's own ladder. Wall bands read the wall ladder, cassette bands the
+ * cassette ladder — the two are never averaged or substituted for each other.
+ */
+export function bandBulkTiers(band: HpBand): BandBulkTier[] | null {
+  if (band.bulkCapacity) return quantityTiers(band.bulkCapacity);
+  if (band.cassetteCapacity) return cassetteQuantityTiers(band.cassetteCapacity);
+  return null;
 }

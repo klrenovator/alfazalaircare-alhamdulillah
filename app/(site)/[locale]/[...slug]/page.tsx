@@ -139,6 +139,14 @@ function resolve(locale: Locale, slug: string[]): PageKind | null {
         return { kind: "hpBand", page: "wall25" };
       case "wallHp35":
         return { kind: "hpBand", page: "wall35" };
+      case "cassetteHp15":
+        return { kind: "hpBand", page: "cassette15" };
+      case "cassetteHp25":
+        return { kind: "hpBand", page: "cassette25" };
+      case "cassetteHp35":
+        return { kind: "hpBand", page: "cassette35" };
+      case "cassetteHp46":
+        return { kind: "hpBand", page: "cassette46" };
       case "wallMountServicing":
       case "cassetteServicing": {
         const system = unitSystemByRoute(key);

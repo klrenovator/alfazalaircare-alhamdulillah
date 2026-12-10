@@ -71,11 +71,16 @@ export function UnitSystemPage({
   const tiers = (isCassette ? cassetteLadderByCapacity() : ladderByCapacity()).filter(
     (row) => row.min >= (isCassette ? CASSETTE_BULK_STARTS_AT : BULK_STARTS_AT),
   );
-  // Capacity (HP) pages exist for the wall system; each band links to its own
+  // Capacity (HP) pages exist for both systems; each band links to its own
   // page. Nothing is generated from a band that has no route.
   const hpRoutes: Record<"wall" | "cassette", Partial<Record<string, RouteKey>>> = {
     wall: { "1-0-1-5-hp": "wallHp15", "2-0-2-5-hp": "wallHp25", "3-0-3-5-hp": "wallHp35" },
-    cassette: {},
+    cassette: {
+      "1-0-1-5-hp": "cassetteHp15",
+      "2-0-2-5-hp": "cassetteHp25",
+      "3-0-3-5-hp": "cassetteHp35",
+      "4-0-6-0-hp": "cassetteHp46",
+    },
   };
   const capacityLinks = hpBands[isCassette ? "cassette" : "wall"]
     .map((band) => ({ label: band.label, route: hpRoutes[isCassette ? "cassette" : "wall"][band.id] }))
