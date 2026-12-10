@@ -245,7 +245,9 @@ Per-language WhatsApp copy is mandatory — no English message from a Malay page
 - Self-hosted fonts, `font-display: swap`.
 - Images: AVIF/WebP via `next/image`, explicit dimensions, descriptive alt text in the page language.
 - Target CWV: LCP < 2.0 s, CLS < 0.05, INP < 150 ms on 4G mobile.
-- No third-party scripts except Vercel Analytics + Speed Insights (consent-gated where required).
+- No third-party scripts except Vercel Analytics + Speed Insights (consent-gated where
+  required). GA4 exists only behind `NEXT_PUBLIC_GA_ID` and an explicit Accept, so today it
+  is not loaded at all — see `docs/expansion/phase-9-measurement.md`.
 - 301 map for any URL that changes during the restructure.
 
 ---
