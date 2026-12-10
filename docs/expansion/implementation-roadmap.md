@@ -206,6 +206,18 @@ Translations are written within each phase (not batched at the end) because the 
 versions are what makes these pages rank locally. Then: full QA sweep, then Search Console-led
 expansion.
 
+**Phase 9 (measurement) — the layer is built; two switches are the owner's.**
+
+`lib/analytics.ts` plus one delegated click listener now record calls, WhatsApp
+taps, guide clicks, pricing clicks and both halves of the quote funnel, with a
+sanitiser that strips e-mails, phone numbers and free text before anything
+leaves the browser. GA4 is wired but dormant: it loads only when
+`NEXT_PUBLIC_GA_ID` is set, and only after consent, so the site currently runs
+with no third-party analytics script at all. `.qa/analytics.mjs` keeps it that
+way. What remains is not buildable: a GA4 measurement ID and Search Console
+verification, both owned by the account holder. See
+`docs/expansion/phase-9-measurement.md`.
+
 **Phase 8 (multilingual QA) — complete as of 2026-11-30.**
 
 Two things were done, and both are now gates rather than promises:

@@ -15,7 +15,7 @@ import {
   type CassetteCapacityId,
 } from "@/lib/pricing/bulk-cassette";
 import type { Locale } from "@/lib/i18n/config";
-import { track } from "@vercel/analytics";
+import { track, type EventName } from "@/lib/analytics";
 import { readStoredConsent } from "@/lib/consent";
 import { cn } from "@/lib/utils";
 
@@ -34,7 +34,7 @@ function rm(amount: number): string {
   return `RM ${amount.toLocaleString("en-MY")}`;
 }
 
-function trackEvent(name: string, data: Record<string, string | number>) {
+function trackEvent(name: EventName, data: Record<string, string | number>) {
   try {
     if (readStoredConsent() === "denied") return;
     track(name, data);
