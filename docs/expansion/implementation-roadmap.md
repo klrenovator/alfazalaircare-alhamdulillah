@@ -212,9 +212,13 @@ expansion.
 taps, guide clicks, pricing clicks and both halves of the quote funnel, with a
 sanitiser that strips e-mails, phone numbers and free text before anything
 leaves the browser. GA4 is wired but dormant: it loads only when
-`NEXT_PUBLIC_GA_ID` is set, and only after consent, so the site currently runs
-with no third-party analytics script at all. `.qa/analytics.mjs` keeps it that
-way. What remains is not buildable: a GA4 measurement ID and Search Console
+`NEXT_PUBLIC_GA_ID` is set *and* the visitor has pressed Accept, so the site
+currently runs with no third-party analytics script at all. The privacy notice
+now describes this layer — event names, consent, and the GA4 cookies — and
+renders its "Google Analytics is on/off" sentence from the same variable, so the
+page the visitor reads and the code that runs cannot drift apart.
+`.qa/analytics.mjs` guards the code and `.qa/privacy.mjs` guards the notice.
+What remains is not buildable: a GA4 measurement ID and Search Console
 verification, both owned by the account holder. See
 `docs/expansion/phase-9-measurement.md`.
 

@@ -4,37 +4,83 @@ import * as React from "react";
 import Script from "next/script";
 import { Analytics } from "@vercel/analytics/next";
 import { SpeedInsights } from "@vercel/speed-insights/next";
-import { readStoredConsent } from "@/lib/consent";
+import {
+  ANALYTICS_CONSENT_EVENT,
+  readStoredConsent,
+  type AnalyticsConsent,
+} from "@/lib/consent";
 import { trackClick } from "@/lib/analytics";
 
 /**
  * Analytics, in three layers:
  *
- *   1. Vercel Web Analytics + Speed Insights — cookieless, always on unless the
- *      visitor has switched analytics off;
- *   2. GA4 — only when NEXT_PUBLIC_GA_ID is set, and only after consent. The
- *      property is optional on purpose: the site measures conversions without
- *      it, and the owner can paste an ID into Vercel later without a code
- *      change;
+ *   1. Vercel Web Analytics + Speed Insights — cookieless, on unless the
+ *      visitor has switched analytics off (the strip is a notice with a real
+ *      opt-out, not a wall);
+ *   2. GA4 — only when NEXT_PUBLIC_GA_ID is set *and* the visitor has pressed
+ *      Accept. It sets Google's own cookies, so it waits for an explicit yes
+ *      while the cookieless layer does not have to. The property is optional on
+ *      purpose: the site measures conversions without it, and the owner can
+ *      paste an ID into Vercel later without a code change;
  *   3. a single delegated click listener that records calls, WhatsApp taps and
  *      guide clicks (see lib/analytics.ts).
  *
- * Everything is suppressed when the visitor has chosen "off" — the same switch
- * the consent strip and the footer's "Cookie settings" use.
+ * Both layers are suppressed when the visitor has chosen "off" — the same
+ * switch the consent strip and the footer's "Cookie settings" use.
  */
 function allowed(): boolean {
   return readStoredConsent() !== "denied";
 }
 
+/** The stored choice, kept live so GA4 can load on Accept without a reload. */
+function useStoredConsent(): AnalyticsConsent | null {
+  const [consent, setConsent] = React.useState<AnalyticsConsent | null>(null);
+
+  React.useEffect(() => {
+    const sync = () => setConsent(readStoredConsent());
+    sync();
+    window.addEventListener(ANALYTICS_CONSENT_EVENT, sync);
+    window.addEventListener("storage", sync);
+    return () => {
+      window.removeEventListener(ANALYTICS_CONSENT_EVENT, sync);
+      window.removeEventListener("storage", sync);
+    };
+  }, []);
+
+  return consent;
+}
+
 const GA_ID = process.env.NEXT_PUBLIC_GA_ID;
 
+/** Best effort: someone who declines afterwards should not keep Google's cookies. */
+function dropGaCookies(): void {
+  if (typeof document === "undefined") return;
+  const host = window.location.hostname;
+  const domains = ["", host, `.${host}`, `.${host.replace(/^www\./, "")}`];
+
+  for (const entry of document.cookie.split(";")) {
+    const name = entry.split("=")[0]?.trim();
+    if (!name || !/^_ga(_|$)/.test(name)) continue;
+    for (const domain of domains) {
+      document.cookie = `${name}=; path=/; max-age=0${domain ? `; domain=${domain}` : ""}`;
+    }
+  }
+}
+
 export function WebAnalytics() {
+  const consent = useStoredConsent();
+  const ga = Boolean(GA_ID) && consent === "granted";
+
   React.useEffect(() => {
     if (!allowed()) return;
     const handler = (event: MouseEvent) => trackClick(event);
     document.addEventListener("click", handler, { capture: true });
     return () => document.removeEventListener("click", handler, { capture: true });
   }, []);
+
+  React.useEffect(() => {
+    if (consent === "denied") dropGaCookies();
+  }, [consent]);
 
   return (
     <>
@@ -45,7 +91,7 @@ export function WebAnalytics() {
       <SpeedInsights
         beforeSend={(event) => (allowed() ? event : null)}
       />
-      {GA_ID ? (
+      {ga ? (
         <>
           <Script
             src={`https://www.googletagmanager.com/gtag/js?id=${GA_ID}`}

@@ -18,6 +18,7 @@
     "qa:guides": "node .qa/guides.mjs",
     "qa:locales": "node .qa/locales.mjs",
     "qa:analytics": "node .qa/analytics.mjs",
+    "qa:privacy": "node .qa/privacy.mjs",
     "audit:prices": "node scripts/audit-prices.mjs",
     "import:prices": "node scripts/import-master-price-list.mjs"
   },

@@ -10,8 +10,9 @@
  *      so nothing can bypass the sanitiser;
  *   2. no payload built for `track()` carries an identifying field, and the
  *      sanitiser is present with its e-mail and phone patterns;
- *   3. GA4 is only loaded when `NEXT_PUBLIC_GA_ID` is set, and only after the
- *      visitor has consented;
+ *   3. GA4 is only loaded when `NEXT_PUBLIC_GA_ID` is set *and* the visitor has
+ *      pressed Accept — the privacy notice says exactly that, so the code has
+ *      to mean it;
  *   4. the quote forms record both the accepted and the failed path, because a
  *      funnel with no bottom is not a funnel.
  *
@@ -84,16 +85,31 @@ if (!/readStoredConsent\(\)\s*===\s*"denied"/.test(analytics)) {
   problems.push("lib/analytics.ts no longer checks consent before sending");
 }
 
-// 5. GA4 must be conditional and consent-gated.
+// 5. GA4 must be conditional on the env var *and* on an explicit Accept.
 const shell = read("components/analytics.tsx");
 if (!/process\.env\.NEXT_PUBLIC_GA_ID/.test(shell)) {
   problems.push("components/analytics.tsx does not read NEXT_PUBLIC_GA_ID");
 }
-if (!/\{GA_ID \? \(/.test(shell)) {
-  problems.push("GA4 script is not behind a GA_ID condition");
+if (!/const ga = Boolean\(GA_ID\) && consent === "granted"/.test(shell)) {
+  problems.push("GA4 is not gated on an explicit Accept — the privacy notice says it is");
+}
+if (!/\{ga \? \(/.test(shell)) {
+  problems.push("GA4 script block is not behind the `ga` flag");
 }
 if (!/beforeSend=\{\(event\) => \(allowed\(\) \? event : null\)\}/.test(shell)) {
   problems.push("Vercel Analytics beforeSend no longer consults consent");
+}
+
+// 5b. A choice made on the strip has to reach the mounted component, or Accept
+//     only takes effect after a reload — and "decline" would leave cookies.
+if (!/ANALYTICS_CONSENT_EVENT/.test(shell)) {
+  problems.push("components/analytics.tsx does not listen for consent changes");
+}
+if (!/dispatchEvent\(new Event\(ANALYTICS_CONSENT_EVENT\)\)/.test(read("lib/consent.ts"))) {
+  problems.push("lib/consent.ts does not announce the saved choice");
+}
+if (!/dropGaCookies/.test(shell)) {
+  problems.push("components/analytics.tsx leaves Google cookies behind after a decline");
 }
 
 // 6. Both halves of the quote funnel.

@@ -4,6 +4,56 @@ import type { Locale } from "@/lib/i18n/config";
 import { href } from "@/lib/i18n/routes";
 import { siteConfig } from "@/lib/site";
 
+/**
+ * GA4 is dormant unless the owner sets NEXT_PUBLIC_GA_ID, and the loader waits
+ * for an explicit Accept either way. The notice therefore follows the build:
+ * it can describe a site that is live, but never one that is not. The next
+ * `npm run build` after the env var changes rewrites these sentences with it.
+ */
+const GA_ENABLED = Boolean(process.env.NEXT_PUBLIC_GA_ID);
+
+const GA_POLICY: Record<Locale, { privacy: string; cookie: string }> = GA_ENABLED
+  ? {
+      en: {
+        privacy:
+          "Google Analytics is switched on for this site, and it loads only after you press Accept on the consent strip. It sets Google's own _ga cookies, is configured with IP anonymisation, and uses no advertising or cross-site tracking features.",
+        cookie:
+          "Analytics cookies, once you accept: Google Analytics sets its _ga and _ga_<property> cookies, which stay for up to two years. Switching analytics off deletes them.",
+      },
+      ms: {
+        privacy:
+          "Google Analytics diaktifkan untuk laman ini, dan ia hanya dimuatkan selepas anda menekan Terima pada jalur persetujuan. Ia menetapkan kuki _ga milik Google sendiri, ditetapkan dengan penyamaran IP, dan tidak menggunakan ciri pengiklanan atau penjejakan merentas laman.",
+        cookie:
+          "Kuki analitik, selepas anda menerima: Google Analytics menetapkan kuki _ga dan _ga_<sifat> miliknya, yang kekal sehingga dua tahun. Mematikan analitik akan memadamkannya.",
+      },
+      zh: {
+        privacy:
+          "本站已启用 Google Analytics，且只有在您于同意提示条按下「接受」后才会加载。它设置 Google 自己的 _ga Cookie，已配置 IP 匿名化，且不使用广告或跨站追踪功能。",
+        cookie:
+          "您接受后才会出现的分析 Cookie：Google Analytics 会设置 _ga 与 _ga_<资源编号> Cookie，最长保留两年。关闭分析时会被删除。",
+      },
+    }
+  : {
+      en: {
+        privacy:
+          "We do not run Google Analytics today. The site is built so it can be switched on later without a code change, and if that happens this notice already covers it: GA4 loads only after you press Accept, sets Google's own _ga cookies, and uses IP anonymisation with no advertising or cross-site tracking features.",
+        cookie:
+          "Analytics cookies are only used if Google Analytics is switched on — and then only after you press Accept. It would set its _ga and _ga_<property> cookies for up to two years; switching analytics off deletes them.",
+      },
+      ms: {
+        privacy:
+          "Kami tidak menjalankan Google Analytics pada masa ini. Laman dibina supaya ia boleh diaktifkan kemudian tanpa mengubah kod, dan jika itu berlaku notis ini sudah merangkuminya: GA4 dimuatkan hanya selepas anda menekan Terima, menetapkan kuki _ga milik Google sendiri, dan menggunakan penyamaran IP tanpa ciri pengiklanan atau penjejakan merentas laman.",
+        cookie:
+          "Kuki analitik hanya digunakan jika Google Analytics diaktifkan — dan hanya selepas anda menekan Terima. Ia akan menetapkan kuki _ga dan _ga_<sifat> sehingga dua tahun; mematikan analitik akan memadamkannya.",
+      },
+      zh: {
+        privacy:
+          "我们目前没有启用 Google Analytics。网站架构允许日后无需更改代码即可启用；一旦启用，本声明已经涵盖：GA4 只在您按下「接受」后加载，设置 Google 自己的 _ga Cookie，并使用 IP 匿名化，不启用广告或跨站追踪功能。",
+        cookie:
+          "只有在启用 Google Analytics 且您按下「接受」后，才会使用分析 Cookie。它会设置 _ga 与 _ga_<资源编号> Cookie，最长保留两年；关闭分析即会删除。",
+      },
+    };
+
 type LegalKey = "privacy" | "terms" | "cookies";
 
 interface LegalSection {
@@ -31,7 +81,9 @@ const docs: Record<LegalKey, Record<Locale, LegalDoc>> = {
           heading: "What we collect",
           paragraphs: [
             "When you send a quotation request or message us on WhatsApp, we receive the details you choose to give us: your name, phone number, area, email address if you provide one, and a description of your air-cond issue.",
-            "We also collect anonymous page-view counts through privacy-friendly analytics (Vercel Analytics), which does not use cookies and cannot identify you as an individual.",
+            "We also count page views, load times and a few button taps — calls, WhatsApp messages, opening the quote form, submitting it or having it rejected, and use of the bulk calculator — through Vercel Analytics and Speed Insights. Those counts are anonymous: they record the page, the language and which button was pressed, never what you typed. The analytics code drops anything that looks like an e-mail address or a phone number before it leaves your browser, so your name, number, address and message never reach it.",
+            "Analytics is your choice. Pressing Decline on the consent strip, or turning it off later with the Cookie settings link in the footer, stops all of it: no page view, no event. The site carries on exactly as before.",
+            GA_POLICY.en.privacy,
           ],
         },
         {
@@ -83,7 +135,9 @@ const docs: Record<LegalKey, Record<Locale, LegalDoc>> = {
           heading: "Apa yang kami kumpul",
           paragraphs: [
             "Apabila anda menghantar permintaan sebut harga atau menghubungi kami di WhatsApp, kami menerima butiran yang anda pilih untuk berikan: nama, nombor telefon, kawasan, alamat e-mel jika diberikan, dan penerangan masalah aircond anda.",
-            "Kami juga mengumpul kiraan lawatan halaman tanpa nama melalui analitik mesra privasi (Vercel Analytics), yang tidak menggunakan kuki dan tidak dapat mengenal pasti anda secara individu.",
+            "Kami juga mengira lawatan halaman, masa muat dan beberapa ketikan butang — panggilan, mesej WhatsApp, pembukaan borang sebut harga, penghantarannya atau penolakannya, dan penggunaan kalkulator pukal — melalui Vercel Analytics dan Speed Insights. Kiraan itu tanpa nama: ia merekodkan halaman, bahasa dan butang yang ditekan, bukan apa yang anda taip. Kod analitik membuang apa-apa yang kelihatan seperti alamat e-mel atau nombor telefon sebelum ia meninggalkan pelayar anda, jadi nama, nombor, alamat dan mesej anda tidak pernah sampai ke sana.",
+            "Analitik ialah pilihan anda. Menekan Tolak pada jalur persetujuan, atau mematikannya kemudian melalui pautan Tetapan Kuki di pengaki, menghentikan semuanya: tiada lawatan halaman, tiada peristiwa. Laman berjalan seperti biasa.",
+            GA_POLICY.ms.privacy,
           ],
         },
         {
@@ -135,7 +189,9 @@ const docs: Record<LegalKey, Record<Locale, LegalDoc>> = {
           heading: "我们收集什么",
           paragraphs: [
             "当您提交报价请求或通过 WhatsApp 联系我们时，我们会收到您主动提供的资料：姓名、电话号码、地区、电邮地址（若提供），以及您对空调问题的描述。",
-            "我们也会通过注重隐私的分析工具（Vercel Analytics）收集匿名的页面浏览次数 —— 它不使用 Cookie，也无法识别您的个人身份。",
+            "我们也会统计页面浏览、加载时间与几个按钮点击 —— 电话、WhatsApp 讯息、打开报价表单、提交或被退回，以及使用批量计算器 —— 通过 Vercel Analytics 与 Speed Insights。这些统计是匿名的：只记录页面、语言与按了哪个按钮，绝不记录您填写的任何内容。分析代码在离开您的浏览器之前，会把看起来像电邮地址或电话号码的内容移除，因此您的姓名、号码、地址与留言都不会进入分析。",
+            "是否使用分析由您决定。在同意提示条按下「拒绝」，或日后通过页脚的「Cookie 设置」关闭，一切即停止：不记录页面浏览，也不发送事件。网站照常运作。",
+            GA_POLICY.zh.privacy,
           ],
         },
         {
@@ -348,7 +404,8 @@ const docs: Record<LegalKey, Record<Locale, LegalDoc>> = {
           heading: "What we use",
           bullets: [
             "Strictly necessary: a single local storage key remembers your analytics choice so you are not asked again.",
-            "Analytics: Vercel Analytics and Speed Insights collect anonymous, aggregated page-view and performance data. They do not set advertising cookies and cannot identify you.",
+            "Analytics without cookies: Vercel Analytics and Speed Insights count page views, load times and button taps in aggregate. They set no cookies and cannot identify you.",
+            GA_POLICY.en.cookie,
             "No advertising, retargeting, social or third-party marketing cookies are used on this site.",
           ],
         },
@@ -377,7 +434,8 @@ const docs: Record<LegalKey, Record<Locale, LegalDoc>> = {
           heading: "Apa yang kami guna",
           bullets: [
             "Perlu secara ketat: satu kunci storan setempat mengingati pilihan analitik anda supaya anda tidak ditanya lagi.",
-            "Analitik: Vercel Analytics dan Speed Insights mengumpul data lawatan halaman dan prestasi tanpa nama serta agregat. Ia tidak menetapkan kuki pengiklanan dan tidak dapat mengenal pasti anda.",
+            "Analitik tanpa kuki: Vercel Analytics dan Speed Insights mengira lawatan halaman, masa muat dan ketikan butang secara agregat. Ia tidak menetapkan kuki dan tidak dapat mengenal pasti anda.",
+            GA_POLICY.ms.cookie,
             "Tiada kuki pengiklanan, penyasaran semula, sosial atau pemasaran pihak ketiga digunakan di laman ini.",
           ],
         },
@@ -405,7 +463,8 @@ const docs: Record<LegalKey, Record<Locale, LegalDoc>> = {
           heading: "我们使用什么",
           bullets: [
             "必要项：一个本地存储键记住您的分析选择，以免再次询问。",
-            "分析：Vercel Analytics 与 Speed Insights 收集匿名、汇总的页面浏览与性能数据。它们不设置广告 Cookie，也无法识别您的身份。",
+            "无 Cookie 分析：Vercel Analytics 与 Speed Insights 汇总统计页面浏览、加载时间与按钮点击。它们不设置 Cookie，也无法识别您的身份。",
+            GA_POLICY.zh.cookie,
             "本站不使用任何广告、再营销、社交或第三方营销 Cookie。",
           ],
         },
