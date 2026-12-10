@@ -16,6 +16,16 @@ const post: BlogPost = {
   },
   date: "2026-11-30",
   readingMinutes: 7,
+  image: {
+    src: "/blog/aircond-scope-of-work-tender.jpg",
+    width: 1200,
+    height: 630,
+    alt: {
+      en: "A printed floor plan and an equipment register on a meeting table with a hand pointing at a column",
+      ms: "Pelan lantai bercetak dan daftar peralatan di atas meja mesyuarat dengan tangan menunjuk pada lajur",
+      zh: "会议桌上的平面图和设备台账，一只手正指着其中一栏",
+    },
+  },
   body: {
     en: [
       {

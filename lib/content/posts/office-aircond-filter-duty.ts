@@ -16,6 +16,16 @@ const post: BlogPost = {
   },
   date: "2026-11-30",
   readingMinutes: 6,
+  image: {
+    src: "/blog/office-aircond-filter-duty.jpg",
+    width: 1200,
+    height: 630,
+    alt: {
+      en: "Hands sliding a dusty filter out of a ceiling cassette above an office desk",
+      ms: "Tangan menarik keluar penapis berhabuk daripada cassette siling di atas meja pejabat",
+      zh: "双手把一块积灰的滤网从办公桌上方的卡式机里抽出来",
+    },
+  },
   body: {
     en: [
       {

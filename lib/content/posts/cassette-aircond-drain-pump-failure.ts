@@ -16,6 +16,16 @@ const post: BlogPost = {
   },
   date: "2026-11-30",
   readingMinutes: 6,
+  image: {
+    src: "/blog/cassette-aircond-drain-pump-failure.jpg",
+    width: 1200,
+    height: 630,
+    alt: {
+      en: "A brown water stain on a ceiling tile beneath a cassette, with a bucket on the floor under it",
+      ms: "Kesan air coklat pada jubin siling di bawah cassette, dengan baldi di lantai bawahnya",
+      zh: "卡式机下方天花板上的一片褐色水渍，地板上放着一个接水的桶",
+    },
+  },
   body: {
     en: [
       {

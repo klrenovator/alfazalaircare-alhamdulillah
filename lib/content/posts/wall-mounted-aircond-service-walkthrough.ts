@@ -16,6 +16,16 @@ const post: BlogPost = {
   },
   date: "2026-11-30",
   readingMinutes: 6,
+  image: {
+    src: "/blog/wall-mounted-aircond-service-walkthrough.jpg",
+    width: 1200,
+    height: 630,
+    alt: {
+      en: "A technician's gloved hands brushing the coil of an open wall-mounted unit, with a drip bag and a cloth below",
+      ms: "Tangan juruteknik bersarung memberus gegelung unit dinding yang terbuka, dengan beg titisan dan kain di bawahnya",
+      zh: "技师戴着手套刷洗打开的壁挂机盘管，下方挂着接水袋和一块布",
+    },
+  },
   body: {
     en: [
       {
