@@ -40,6 +40,7 @@ export interface HpPageCopy {
   faqs: { question: string; answer: string }[];
   relatedTitle: string;
   related: { label: string; key: RouteKey }[];
+  quoteBody: string;
   bookCta: string;
   quoteCta: string;
   warranty: string;
@@ -150,6 +151,8 @@ export const hpPageCopy: Record<HpPageKey, Record<Locale, HpPageCopy>> = {
         { label: "Bulk wall rates, 20+ units", key: "bulkWall" },
         { label: "Full price list", key: "pricing" },
       ],
+      quoteBody:
+        "Tell us how many units, which rooms and how big they are. You get the band confirmed, the price in writing and a visit window.",
       bookCta: "Book a 1.0–1.5 HP service",
       quoteCta: "Request a quotation",
       warranty: "Price confirmed in writing before work; one-month workmanship warranty.",
@@ -246,6 +249,8 @@ export const hpPageCopy: Record<HpPageKey, Record<Locale, HpPageCopy>> = {
         { label: "Kadar pukal dinding, 20+ unit", key: "bulkWall" },
         { label: "Senarai harga penuh", key: "pricing" },
       ],
+      quoteBody:
+        "Beritahu bilangan unit, bilik dan saiznya. Anda akan menerima pengesahan kelas, harga bertulis dan tetingkap lawatan.",
       bookCta: "Tempah servis 1.0–1.5 HP",
       quoteCta: "Minta sebut harga",
       warranty: "Harga disahkan secara bertulis sebelum kerja; jaminan kerja sebulan.",
@@ -341,6 +346,8 @@ export const hpPageCopy: Record<HpPageKey, Record<Locale, HpPageCopy>> = {
         { label: "壁挂批量价，20 台以上", key: "bulkWall" },
         { label: "完整价目表", key: "pricing" },
       ],
+      quoteBody:
+        "告诉我们台数、房间与面积，我们会确认匹数档、书面价格与上门时段。",
       bookCta: "预约 1.0–1.5 匹保养",
       quoteCta: "索取报价",
       warranty: "开工前书面确认价格；施工保修一个月。",
@@ -440,6 +447,8 @@ export const hpPageCopy: Record<HpPageKey, Record<Locale, HpPageCopy>> = {
         { label: "Wall chemical overhaul", key: "wallOverhaul" },
         { label: "Full price list", key: "pricing" },
       ],
+      quoteBody:
+        "Tell us how many units, which rooms and how big they are. You get the band confirmed, the price in writing and a visit window.",
       bookCta: "Book a 2.0–2.5 HP service",
       quoteCta: "Request a quotation",
       warranty: "Price confirmed in writing before work; one-month workmanship warranty.",
@@ -536,6 +545,8 @@ export const hpPageCopy: Record<HpPageKey, Record<Locale, HpPageCopy>> = {
         { label: "Overhaul kimia unit dinding", key: "wallOverhaul" },
         { label: "Senarai harga penuh", key: "pricing" },
       ],
+      quoteBody:
+        "Beritahu bilangan unit, bilik dan saiznya. Anda akan menerima pengesahan kelas, harga bertulis dan tetingkap lawatan.",
       bookCta: "Tempah servis 2.0–2.5 HP",
       quoteCta: "Minta sebut harga",
       warranty: "Harga disahkan secara bertulis sebelum kerja; jaminan kerja sebulan.",
@@ -631,6 +642,8 @@ export const hpPageCopy: Record<HpPageKey, Record<Locale, HpPageCopy>> = {
         { label: "壁挂化学大修", key: "wallOverhaul" },
         { label: "完整价目表", key: "pricing" },
       ],
+      quoteBody:
+        "告诉我们台数、房间与面积，我们会确认匹数档、书面价格与上门时段。",
       bookCta: "预约 2.0–2.5 匹保养",
       quoteCta: "索取报价",
       warranty: "开工前书面确认价格；施工保修一个月。",
@@ -730,6 +743,8 @@ export const hpPageCopy: Record<HpPageKey, Record<Locale, HpPageCopy>> = {
         { label: "Bulk wall rates, 20+ units", key: "bulkWall" },
         { label: "Full price list", key: "pricing" },
       ],
+      quoteBody:
+        "Tell us how many units, which rooms and how big they are. You get the band confirmed, the price in writing and a visit window.",
       bookCta: "Book a 3.0–3.5 HP service",
       quoteCta: "Request a quotation",
       warranty: "Price confirmed in writing before work; one-month workmanship warranty.",
@@ -826,6 +841,8 @@ export const hpPageCopy: Record<HpPageKey, Record<Locale, HpPageCopy>> = {
         { label: "Kadar pukal dinding, 20+ unit", key: "bulkWall" },
         { label: "Senarai harga penuh", key: "pricing" },
       ],
+      quoteBody:
+        "Beritahu bilangan unit, bilik dan saiznya. Anda akan menerima pengesahan kelas, harga bertulis dan tetingkap lawatan.",
       bookCta: "Tempah servis 3.0–3.5 HP",
       quoteCta: "Minta sebut harga",
       warranty: "Harga disahkan secara bertulis sebelum kerja; jaminan kerja sebulan.",
@@ -921,6 +938,8 @@ export const hpPageCopy: Record<HpPageKey, Record<Locale, HpPageCopy>> = {
         { label: "壁挂批量价，20 台以上", key: "bulkWall" },
         { label: "完整价目表", key: "pricing" },
       ],
+      quoteBody:
+        "告诉我们台数、房间与面积，我们会确认匹数档、书面价格与上门时段。",
       bookCta: "预约 3.0–3.5 匹保养",
       quoteCta: "索取报价",
       warranty: "开工前书面确认价格；施工保修一个月。",
