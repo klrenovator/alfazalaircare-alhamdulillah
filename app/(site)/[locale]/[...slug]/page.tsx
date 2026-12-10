@@ -19,6 +19,7 @@ import { UnitSystemPage } from "@/components/pages/unit-system-page";
 import { UnitServicePage } from "@/components/pages/unit-service-page";
 import { BulkServicePage } from "@/components/pages/bulk-service-page";
 import { ProgrammePage } from "@/components/pages/programme-page";
+import { HpPage } from "@/components/pages/hp-page";
 import { BulkSystemPage } from "@/components/pages/bulk-system-page";
 import { ServicesIndexPage } from "@/components/pages/services-index";
 import { categories, getCategory, postBySlug, posts } from "@/lib/content/blog";
@@ -40,6 +41,7 @@ import { type UnitServiceKey, unitServiceByRoute, unitServiceMeta } from "@/lib/
 import { unitServiceCopyTable } from "@/lib/content/unit-services-index";
 import { bulkServiceCopy, bulkServicePages } from "@/lib/content/bulk-services";
 import { programmeCopy, programmes, type ProgrammeKey } from "@/lib/content/programmes";
+import { hpPageCopy, hpPageMeta, type HpPageKey } from "@/lib/content/hp-pages";
 import { bulkSystemCopy, bulkSystemMeta } from "@/lib/content/bulk-systems";
 
 /**
@@ -65,6 +67,7 @@ type PageKind =
   | { kind: "bulkSystem"; system: "wall" | "cassette" }
   | { kind: "bulkService"; page: "chemicalWash" | "routine" }
   | { kind: "programme"; page: ProgrammeKey }
+  | { kind: "hpBand"; page: HpPageKey }
   | { kind: "services" }
   | { kind: "service"; route: RouteKey }
   | { kind: "unitSystem"; system: UnitSystemKey }
@@ -130,6 +133,12 @@ function resolve(locale: Locale, slug: string[]): PageKind | null {
         return { kind: "programme", page: "corporate" };
       case "maintenanceContract":
         return { kind: "programme", page: "contract" };
+      case "wallHp15":
+        return { kind: "hpBand", page: "wall15" };
+      case "wallHp25":
+        return { kind: "hpBand", page: "wall25" };
+      case "wallHp35":
+        return { kind: "hpBand", page: "wall35" };
       case "wallMountServicing":
       case "cassetteServicing": {
         const system = unitSystemByRoute(key);
@@ -238,6 +247,7 @@ const staticMeta: Record<
     | "bulkSystem"
     | "bulkService"
     | "programme"
+    | "hpBand"
   >,
   { key: RouteKey; copy: Record<Locale, { title: string; description: string }> }
 > = {
@@ -497,6 +507,15 @@ export async function generateMetadata({
         description: serpDescription({ primary: copy.description }),
       });
     }
+    case "hpBand": {
+      const copy = hpPageCopy[page.page][locale];
+      return localizedMetadata({
+        locale,
+        key: hpPageMeta[page.page].route,
+        title: serpTitle(copy.title),
+        description: serpDescription({ primary: copy.description }),
+      });
+    }
     case "programme": {
       const copy = programmeCopy[page.page][locale];
       return localizedMetadata({
@@ -696,6 +715,8 @@ export default async function InnerPage({
       return <BulkServicePage locale={locale} pageKey={page.page} />;
     case "programme":
       return <ProgrammePage locale={locale} pageKey={page.page} />;
+    case "hpBand":
+      return <HpPage locale={locale} pageKey={page.page} />;
     case "service": {
       const service = serviceByRoute[page.route];
       if (!service) notFound();
