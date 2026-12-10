@@ -18,12 +18,12 @@ function assertLocale(value: string): Locale {
 
 const meta = {
   en: {
-    title: "Aircon Calculators & Estimators (Free Online Tools)",
+    title: "Aircon Calculators & Estimators",
     description:
       "Free aircon calculators for Malaysia: BTU and HP sizing, running cost, inverter payback, installation and servicing estimates, repair-or-replace and fault finding.",
   },
   ms: {
-    title: "Kalkulator & Penganggar Aircond (Alat Dalam Talian Percuma)",
+    title: "Kalkulator & Penganggar Aircond",
     description:
       "Kalkulator aircond percuma untuk Malaysia: saiz BTU dan HP, kos elektrik, pulang modal inverter, anggaran pemasangan dan servis, serta pembantu kerosakan.",
   },
