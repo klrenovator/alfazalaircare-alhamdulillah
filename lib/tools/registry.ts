@@ -152,14 +152,14 @@ export const tools: ToolDef[] = [
       zh: "避免买到太小不够冷、或太大反而除湿不良的机器。",
     },
     metaTitle: {
-      en: "Aircon BTU Calculator Malaysia (Room Size to BTU)",
-      ms: "Kalkulator BTU Aircond Malaysia (Saiz Bilik ke BTU)",
+      en: "Aircon BTU Calculator Malaysia",
+      ms: "Kalkulator BTU Aircond Malaysia",
       zh: "马来西亚空调 BTU 计算器（按房间面积）",
     },
     metaDescription: {
       en: "Free BTU calculator for Malaysian rooms: enter length, width, sun exposure and occupants to get the cooling load, recommended BTU/hr and horsepower.",
       ms: "Kalkulator BTU percuma untuk bilik di Malaysia: masukkan panjang, lebar, pendedahan matahari dan penghuni untuk beban penyejukan, BTU/jam dan kuasa kuda.",
-      zh: "免费 BTU 计算器：输入长宽、净高、日照与人数，得出制冷负荷、建议 BTU/小时、匹数与安装提示。",
+      zh: "免费 BTU 计算器：输入房间长宽、净高、日照方向与人数，得出制冷负荷、建议 BTU/小时与对应匹数，并附安装提示。",
     },
     related: ["aircon-hp-calculator", "aircon-electricity-cost-calculator", "aircon-installation-cost-estimator"],
     services: ["installation", "servicing"],
@@ -185,14 +185,14 @@ export const tools: ToolDef[] = [
       zh: "把房间条件换成店里标价牌上的 1.0、1.5、2.0、2.5 匹。",
     },
     metaTitle: {
-      en: "Aircon HP Calculator Malaysia — What HP Do I Need?",
-      ms: "Kalkulator HP Aircond Malaysia — Berapa HP Diperlukan?",
+      en: "Aircon HP Calculator Malaysia",
+      ms: "Kalkulator HP Aircond Malaysia",
       zh: "马来西亚空调匹数计算器 — 需要多少匹？",
     },
     metaDescription: {
       en: "Calculate the aircon horsepower a room needs in Malaysia. Enter the room size and conditions to get the recommended HP and the matching BTU capacity.",
       ms: "Kira kuasa kuda aircond yang diperlukan untuk bilik di Malaysia. Masukkan saiz bilik dan keadaan untuk HP disyorkan serta kapasiti BTU.",
-      zh: "免费匹数计算器：输入房间面积、净高与使用条件，得出马来西亚常用的空调匹数与对应 BTU 容量。",
+      zh: "免费匹数计算器：输入房间面积、净高与使用条件，得出马来西亚常用的空调匹数、对应 BTU 容量与安装建议。",
     },
     related: ["aircon-btu-calculator", "aircon-electricity-cost-calculator", "aircon-installation-cost-estimator"],
     services: ["installation", "residential"],
@@ -218,8 +218,8 @@ export const tools: ToolDef[] = [
       zh: "在电费单来之前，先看清一小时到底花多少钱。",
     },
     metaTitle: {
-      en: "Aircon Electricity Cost Calculator Malaysia (RM per Month)",
-      ms: "Kalkulator Kos Elektrik Aircond Malaysia (RM Sebulan)",
+      en: "Aircon Electricity Cost Calculator",
+      ms: "Kalkulator Kos Elektrik Aircond",
       zh: "马来西亚空调电费计算器（每月 RM）",
     },
     metaDescription: {
@@ -258,7 +258,7 @@ export const tools: ToolDef[] = [
     metaDescription: {
       en: "Compare inverter and non-inverter aircon running costs in Malaysia with an editable saving assumption, and see how many months the price difference takes to pay back.",
       ms: "Bandingkan kos operasi aircond inverter dan bukan inverter di Malaysia dengan andaian penjimatan yang boleh diubah, dan lihat berapa bulan perbezaan harga pulang modal.",
-      zh: "比较变频与定频空调的运行成本：输入功率、时长与电价，自行调整省电假设，算出差价几个月回本。",
+      zh: "比较变频与定频空调的运行成本：输入功率、每天时长与电价，自行调整省电假设，算出差价几个月能回本。",
     },
     related: ["aircon-electricity-cost-calculator", "aircon-hp-calculator", "aircon-repair-vs-replacement"],
     services: ["installation", "residential"],
@@ -291,7 +291,7 @@ export const tools: ToolDef[] = [
     metaDescription: {
       en: "Estimate aircon installation labour in Kuala Lumpur and Selangor from the published price list, by unit type and horsepower, plus work quoted on site.",
       ms: "Anggarkan buruh pemasangan aircond di KL dan Selangor daripada senarai harga rasmi, mengikut jenis unit dan kuasa kuda, serta kerja yang disebut di tapak.",
-      zh: "按公开价目表估算吉隆坡与雪兰莪的空调安装工费，并列出打墙、加长铜管等必须在现场报价的工程。",
+      zh: "按已公开价目表估算吉隆坡与雪兰莪的空调安装工费，并列出打墙、加长铜管等必须在现场勘查后才报价的工程。",
     },
     related: ["aircon-servicing-cost-estimator", "aircon-btu-calculator", "aircon-repair-vs-replacement"],
     services: ["installation", "residential", "commercial"],
@@ -324,7 +324,7 @@ export const tools: ToolDef[] = [
     metaDescription: {
       en: "Work out aircon service, chemical wash and chemical overhaul costs in Malaysia by unit type, horsepower and quantity, using the published per-unit price table.",
       ms: "Kira kos servis, cuci kimia dan overhaul aircond di Malaysia mengikut jenis unit, kuasa kuda dan kuantiti, menggunakan jadual harga seunit yang diterbitkan.",
-      zh: "按机型、匹数与数量估算马来西亚空调保养、化学清洗与大修费用，价格取自已公开的单台价目表。",
+      zh: "按机型、匹数与数量估算马来西亚的空调保养、化学清洗与化学大修费用，价格全部取自公开的每台价目表。",
     },
     related: ["aircon-installation-cost-estimator", "aircon-repair-vs-replacement", "aircon-electricity-cost-calculator"],
     services: ["servicing", "chemicalWash", "chemicalOverhaul"],
@@ -357,7 +357,7 @@ export const tools: ToolDef[] = [
     metaDescription: {
       en: "Decide whether to repair or replace an aircon unit in Malaysia: compare repair cost per remaining year with a new unit's installed price and running-cost saving.",
       ms: "Tentukan sama ada membaiki atau mengganti unit aircond di Malaysia: bandingkan kos baiki setahun hayat baki dengan harga unit baharu dan penjimatan kos operasi.",
-      zh: "判断马来西亚空调该修还是该换：把维修费按剩余年限摊分，与新机安装价和节省的电费对比。",
+      zh: "判断马来西亚的空调该修还是该换：把维修费按剩余年限摊分，再与新机安装价、每月节省的电费一起对比。",
     },
     related: ["aircon-servicing-cost-estimator", "aircon-troubleshooting-assistant", "inverter-savings-calculator"],
     services: ["repair", "installation"],
@@ -388,7 +388,7 @@ export const tools: ToolDef[] = [
       zh: "马来西亚空调故障自查助手",
     },
     metaDescription: {
-      en: "Interactive aircon troubleshooting for Malaysian homes: not cooling, leaking, noisy, smelly or not starting — possible causes, safe checks and when to call a technician.",
+      en: "Interactive aircon troubleshooting for Malaysian homes: not cooling, leaking, noisy or not starting — likely causes, safe checks and when to call a technician.",
       ms: "Penyelesaian masalah aircond interaktif: tidak sejuk, bocor, bising, berbau atau tidak hidup — punca, semakan selamat dan bila perlu panggil juruteknik.",
       zh: "面向马来西亚家庭的空调自查：不冷、漏水、噪音、异味或无法开机 —— 可能原因、安全自检与何时该叫技师。",
     },
