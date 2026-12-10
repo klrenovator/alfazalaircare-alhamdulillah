@@ -23,6 +23,8 @@ interface QuoteFormProps {
   locale: Locale;
   /** Pre-selects a service value, e.g. when arriving from a service page. */
   defaultService?: string;
+  /** Pre-selects the property type, so a clinic page does not open on "residential". */
+  defaultPropertyType?: QuoteInput["propertyType"];
   className?: string;
   compact?: boolean;
 }
@@ -39,11 +41,17 @@ const initialValues: QuoteInput = {
   website: "",
 };
 
-export function QuoteForm({ locale, defaultService, className }: QuoteFormProps) {
+export function QuoteForm({
+  locale,
+  defaultService,
+  defaultPropertyType,
+  className,
+}: QuoteFormProps) {
   const t = dictionaries[locale];
 
   const [values, setValues] = React.useState<QuoteInput>({
     ...initialValues,
+    propertyType: defaultPropertyType ?? initialValues.propertyType,
     service:
       (serviceOptions.find((option) => option.value === defaultService)?.value ??
         initialValues.service) as QuoteInput["service"],

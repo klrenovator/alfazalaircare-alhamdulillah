@@ -51,12 +51,32 @@ const serviceTypes = {
   propertyManagement: "Property management aircond services",
 } as const;
 
+/**
+ * Pages whose own copy says the site is unlikely to reach the bulk ladder's
+ * minimum of twenty units. They ask for a single quote instead of a bulk one.
+ */
+const SINGLE_UNIT_PAGES: ReadonlySet<SegmentKey> = new Set<SegmentKey>([
+  "condominium",
+  "retailShop",
+  "warehouse",
+  "clinic",
+]);
+
+function isSingleUnitPage(pageKey: SegmentKey): boolean {
+  return SINGLE_UNIT_PAGES.has(pageKey);
+}
+
 export function SegmentPage({ locale, pageKey }: { locale: Locale; pageKey: SegmentKey }) {
   const c = segmentCopy[pageKey][locale];
   const t = dictionaries[locale];
   const u = ui[locale];
   const path = href(locale, segments[pageKey].route);
   const parentPath = href(locale, "commercial");
+
+  // The bulk form starts at "20–49 units" and asks for a company name. That fits
+  // a building or a volume account, and misfits a page whose own copy says a
+  // small shop, a warehouse office or a clinic rarely gets near twenty units.
+  const singleUnit = isSingleUnitPage(pageKey);
 
   return (
     <>
@@ -250,10 +270,16 @@ export function SegmentPage({ locale, pageKey }: { locale: Locale; pageKey: Segm
             </p>
           </div>
           <div className="rounded-3xl border border-border bg-white p-5 shadow-soft sm:p-6">
-            {/* Condominium enquiries are as often one unit as twenty, so that
-                page asks for a single quote; the other segments are volume jobs. */}
-            {pageKey === "condominium" ? (
-              <QuoteForm locale={locale} defaultService="maintenance-plan" />
+            {singleUnit ? (
+              <QuoteForm
+                locale={locale}
+                defaultService={
+                  pageKey === "condominium" ? "maintenance-plan" : "normal-service"
+                }
+                defaultPropertyType={
+                  pageKey === "condominium" ? "residential" : "commercial"
+                }
+              />
             ) : (
               <BulkQuoteForm locale={locale} />
             )}
