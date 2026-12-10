@@ -16,6 +16,7 @@ import aircondHpRoomSizeGuide from "./aircond-hp-room-size-guide";
 import aircondInstallationChecklist from "./aircond-installation-checklist";
 import aircondInstallationMistakes from "./aircond-installation-mistakes";
 import aircondInstallationTimeline from "./aircond-installation-timeline";
+import aircondMaintenanceBudgetPerBuilding from "./aircond-maintenance-budget-per-building";
 import aircondMouldPrevention from "./aircond-mould-prevention";
 import aircondNoiseCauses from "./aircond-noise-causes";
 import aircondNotColdCauses from "./aircond-not-cold-causes";
@@ -35,6 +36,7 @@ import aircondUsedHomeChecklist from "./aircond-used-home-checklist";
 import aircondWarrantyGuide from "./aircond-warranty-guide";
 import authorisedServiceCentreVsIndependent from "./authorised-service-centre-vs-independent";
 import bestAircondBrandsMalaysia2026 from "./best-aircond-brands-malaysia-2026";
+import bulkAircondServicingBuildingPlan from "./bulk-aircond-servicing-building-plan";
 import bulkAircondServicingMalaysia from "./bulk-aircond-servicing-malaysia";
 import cassetteAircondDrainPumpFailure from "./cassette-aircond-drain-pump-failure";
 import cassetteAircondRattlingAfterService from "./cassette-aircond-rattling-after-service";
@@ -78,6 +80,7 @@ export const posts: BlogPost[] = [
   aircondInstallationChecklist, // aircond-installation-checklist
   aircondInstallationMistakes, // aircond-installation-mistakes
   aircondInstallationTimeline, // aircond-installation-timeline
+  aircondMaintenanceBudgetPerBuilding, // aircond-maintenance-budget-per-building
   aircondMouldPrevention, // aircond-mould-prevention
   aircondNoiseCauses, // aircond-noise-causes
   aircondNotColdCauses, // aircond-not-cold-causes
@@ -97,6 +100,7 @@ export const posts: BlogPost[] = [
   aircondWarrantyGuide, // aircond-warranty-guide
   authorisedServiceCentreVsIndependent, // authorised-service-centre-vs-independent
   bestAircondBrandsMalaysia2026, // best-aircond-brands-malaysia-2026
+  bulkAircondServicingBuildingPlan, // bulk-aircond-servicing-building-plan
   bulkAircondServicingMalaysia, // bulk-aircond-servicing-malaysia
   cassetteAircondDrainPumpFailure, // cassette-aircond-drain-pump-failure
   cassetteAircondRattlingAfterService, // cassette-aircond-rattling-after-service

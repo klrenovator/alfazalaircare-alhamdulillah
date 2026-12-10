@@ -206,6 +206,19 @@ Translations are written within each phase (not batched at the end) because the 
 versions are what makes these pages rank locally. Then: full QA sweep, then Search Console-led
 expansion.
 
+**Bulk and commercial depth — two guides added, 2026-11-30.**
+
+`bulk-aircond-servicing-building-plan` answers how a sixty-unit job is actually
+run (access, a three-day schedule, the tenant notice, the per-unit record) and
+`aircond-maintenance-budget-per-building` turns the published ladders into one
+number per unit per year, with the repairs and access lines that committees
+forget. Both are wired into the commercial-building, property-management,
+facility-management and hotel pages, and both carry the published rates so the
+arithmetic can be checked. Report: `docs/expansion/bulk-commercial-depth-2026-11-30.md`.
+The next build in this cluster — a mixed-fleet mode for the bulk calculator —
+needs an owner decision on how wall and cassette rates combine above 100 units,
+where both ladders are quotation-only.
+
 **Phase 9 (measurement) — the layer is built; two switches are the owner's.**
 
 `lib/analytics.ts` plus one delegated click listener now record calls, WhatsApp

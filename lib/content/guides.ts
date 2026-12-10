@@ -226,12 +226,16 @@ const segmentGuideSlugs: Record<string, string[]> = {
     "commercial-vs-residential-aircond-service",
   ],
   commercialBuilding: [
+    "bulk-aircond-servicing-building-plan",
+    "aircond-maintenance-budget-per-building",
     "commercial-hvac-maintenance",
-    "aircond-scope-of-work-tender",
-    "aircond-amc-vs-one-time-service",
   ],
   condominium: ["condo-aircond-installation-rules", "aircond-rental-airbnb-servicing"],
-  hotel: ["commercial-hvac-maintenance", "cassette-aircond-drain-pump-failure"],
+  hotel: [
+    "bulk-aircond-servicing-building-plan",
+    "commercial-hvac-maintenance",
+    "cassette-aircond-drain-pump-failure",
+  ],
   restaurant: ["commercial-hvac-maintenance", "aircond-smelly-causes"],
   shoppingMall: ["commercial-hvac-maintenance", "ceiling-cassette-servicing"],
   retailShop: ["shoplot-office-aircond-installation", "commercial-vs-residential-aircond-service"],
@@ -239,8 +243,16 @@ const segmentGuideSlugs: Record<string, string[]> = {
   warehouse: ["commercial-hvac-maintenance", "aircond-scope-of-work-tender"],
   school: ["commercial-hvac-maintenance", "office-aircond-filter-duty"],
   clinic: ["commercial-hvac-maintenance", "aircond-mould-prevention"],
-  propertyManagement: ["landlord-or-tenant-aircond-repairs", "aircond-handover-defects-dlp"],
-  facilityManagement: ["aircond-scope-of-work-tender", "landlord-or-tenant-aircond-repairs"],
+  propertyManagement: [
+    "aircond-maintenance-budget-per-building",
+    "bulk-aircond-servicing-building-plan",
+    "landlord-or-tenant-aircond-repairs",
+  ],
+  facilityManagement: [
+    "bulk-aircond-servicing-building-plan",
+    "aircond-scope-of-work-tender",
+    "aircond-maintenance-budget-per-building",
+  ],
 };
 
 /**
