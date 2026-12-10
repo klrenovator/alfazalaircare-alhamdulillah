@@ -81,8 +81,13 @@ export function UnitSystemPage({
     .map((band) => ({ label: band.label, route: hpRoutes[isCassette ? "cassette" : "wall"][band.id] }))
     .filter((link): link is { label: string; route: RouteKey } => Boolean(link.route));
 
+  // Fixed-rate tiers print their range; the quotation-only tiers print "100+",
+  // "200+" and "500+" exactly as the bulk pages do, because their upper bound
+  // is not a published band.
   const tierRange = (tier: (typeof tiers)[number]) =>
-    tier.max === null ? `${tier.min}+` : `${tier.min}–${tier.max}`;
+    tier.max === null || tier.pricing === "custom" || tier.pricing === "corporate" || tier.pricing === "enterprise"
+      ? `${tier.min}+`
+      : `${tier.min}–${tier.max}`;
 
   const copy = {
     en: {
