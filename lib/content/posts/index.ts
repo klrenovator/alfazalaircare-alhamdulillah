@@ -50,8 +50,10 @@ import reduceAircondElectricityBill from "./reduce-aircond-electricity-bill";
 import shoplotOfficeAircondInstallation from "./shoplot-office-aircond-installation";
 import signsAircondNeedsOverhaul from "./signs-aircond-needs-overhaul";
 import wallMountedAircondFreezingUp from "./wall-mounted-aircond-freezing-up";
+import wallMountedAircondMonthlyCheck from "./wall-mounted-aircond-monthly-check";
 import wallMountedAircondServiceWalkthrough from "./wall-mounted-aircond-service-walkthrough";
 import wallMountedAircondWaterDripping from "./wall-mounted-aircond-water-dripping";
+import whatKillsAWallMountedAircond from "./what-kills-a-wall-mounted-aircond";
 
 export const posts: BlogPost[] = [
   aircond3MinuteRule, // aircond-3-minute-rule
@@ -103,6 +105,8 @@ export const posts: BlogPost[] = [
   shoplotOfficeAircondInstallation, // shoplot-office-aircond-installation
   signsAircondNeedsOverhaul, // signs-aircond-needs-overhaul
   wallMountedAircondFreezingUp, // wall-mounted-aircond-freezing-up
+  wallMountedAircondMonthlyCheck, // wall-mounted-aircond-monthly-check
   wallMountedAircondServiceWalkthrough, // wall-mounted-aircond-service-walkthrough
   wallMountedAircondWaterDripping, // wall-mounted-aircond-water-dripping
+  whatKillsAWallMountedAircond, // what-kills-a-wall-mounted-aircond
 ];
