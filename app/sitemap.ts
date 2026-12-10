@@ -32,6 +32,9 @@ const priorities: Partial<Record<RouteKey, number>> = {
   bulkCassette: 0.85,
   bulkChemicalWash: 0.8,
   bulkRoutineServicing: 0.8,
+  commercialBulk: 0.8,
+  corporateMaintenance: 0.8,
+  maintenanceContract: 0.8,
   wallMountServicing: 0.9,
   cassetteServicing: 0.9,
   wallBasic: 0.8,
@@ -106,6 +109,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
   push("bulkCassette", "monthly");
   push("bulkChemicalWash", "monthly");
   push("bulkRoutineServicing", "monthly");
+  push("commercialBulk", "monthly");
+  push("corporateMaintenance", "monthly");
+  push("maintenanceContract", "monthly");
   push("problems", "monthly");
   for (const problem of problems) push(problem.route, "monthly");
   push("serviceAreas", "monthly");

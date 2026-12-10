@@ -98,7 +98,10 @@ the two hubs are the pages this brief is actually about.
 | Parent page | `/aircond-bulk-servicing` links both system ladders; hub pages show their own system's table |
 | Bulk chemical wash (3 locales) | Built — `/bulk-aircond-chemical-wash`, MS `servis-pukal-aircond-cuci-kimia` · wash column only, wall + cassette |
 | Bulk routine servicing (3 locales) | Built — `/bulk-aircond-routine-servicing`, MS `servis-pukal-aircond-servis-rutin` · normal-service column only |
-| Remaining | Commercial bulk, corporate maintenance, maintenance contract |
+| Commercial bulk (3 locales) | Built — `/commercial-bulk-aircond-servicing`, MS `servis-pukal-komersial-aircond` · programme copy, not a second bulk ladder |
+| Corporate maintenance (3 locales) | Built — `/corporate-aircond-maintenance`, MS `penyelenggaraan-aircond-korporat` · multi-site accounts, one monthly invoice |
+| Maintenance contract (3 locales) | Built — `/aircond-maintenance-contract`, MS `kontrak-penyelenggaraan-aircond` · the seven approved annual packages read from `lib/pricing/maintenance.ts`, with per-unit-per-year arithmetic labelled as arithmetic |
+| Remaining | None in Phase 3 — Phase 4 (HP pages) next |
 | Owner decision open | Approved cassette 20–49 / 50–99 rates sit ~8.5% below standard, marginally *above* the 10% band at 10–19 units. Published exactly as approved; owner to confirm. |
 
 ### Phase 4 — HP pages (7 pages, 21 URLs)

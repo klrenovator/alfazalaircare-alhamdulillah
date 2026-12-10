@@ -1,5 +1,6 @@
 import type { Faq } from "@/lib/content/types";
 import type { Locale } from "@/lib/i18n/config";
+import type { RouteKey } from "@/lib/i18n/routes";
 
 /**
  * Copy for the bulk servicing landing page.
@@ -111,7 +112,7 @@ export interface BulkPageCopy {
   faqBody: string;
 
   relatedTitle: string;
-  relatedLinks: { label: string; href: "pricing" | "servicing" | "chemicalWash" | "commercial" | "serviceAreas" | "contact" | "maintenance" | "blog" }[];
+  relatedLinks: { label: string; key: RouteKey }[];
 }
 
 const en: BulkPageCopy = {
@@ -296,13 +297,16 @@ const en: BulkPageCopy = {
 
   relatedTitle: "Related pages",
   relatedLinks: [
-    { label: "Full price list", href: "pricing" },
-    { label: "Normal aircond servicing", href: "servicing" },
-    { label: "Chemical wash", href: "chemicalWash" },
-    { label: "Commercial aircond services", href: "commercial" },
-    { label: "Maintenance contracts", href: "maintenance" },
-    { label: "Service areas", href: "serviceAreas" },
-    { label: "Contact us", href: "contact" },
+    { label: "Full price list", key: "pricing" },
+    { label: "Normal aircond servicing", key: "servicing" },
+    { label: "Chemical wash", key: "chemicalWash" },
+    { label: "Commercial aircond services", key: "commercial" },
+    { label: "Maintenance contracts", key: "maintenance" },
+    { label: "Service areas", key: "serviceAreas" },
+    { label: "Contact us", key: "contact" },
+    { label: "Commercial bulk programme", key: "commercialBulk" },
+    { label: "Corporate maintenance", key: "corporateMaintenance" },
+    { label: "Maintenance contract packages", key: "maintenanceContract" },
   ],
 };
 
@@ -483,13 +487,16 @@ const ms: BulkPageCopy = {
 
   relatedTitle: "Halaman berkaitan",
   relatedLinks: [
-    { label: "Senarai harga penuh", href: "pricing" },
-    { label: "Servis aircond biasa", href: "servicing" },
-    { label: "Cuci kimia", href: "chemicalWash" },
-    { label: "Perkhidmatan aircond komersial", href: "commercial" },
-    { label: "Kontrak penyelenggaraan", href: "maintenance" },
-    { label: "Kawasan servis", href: "serviceAreas" },
-    { label: "Hubungi kami", href: "contact" },
+    { label: "Senarai harga penuh", key: "pricing" },
+    { label: "Servis aircond biasa", key: "servicing" },
+    { label: "Cuci kimia", key: "chemicalWash" },
+    { label: "Perkhidmatan aircond komersial", key: "commercial" },
+    { label: "Kontrak penyelenggaraan", key: "maintenance" },
+    { label: "Kawasan servis", key: "serviceAreas" },
+    { label: "Hubungi kami", key: "contact" },
+    { label: "Program servis pukal komersial", key: "commercialBulk" },
+    { label: "Penyelenggaraan korporat", key: "corporateMaintenance" },
+    { label: "Pakej kontrak penyelenggaraan", key: "maintenanceContract" },
   ],
 };
 
@@ -660,13 +667,16 @@ const zh: BulkPageCopy = {
 
   relatedTitle: "相关页面",
   relatedLinks: [
-    { label: "完整价目表", href: "pricing" },
-    { label: "常规空调保养", href: "servicing" },
-    { label: "化学清洗", href: "chemicalWash" },
-    { label: "商业空调服务", href: "commercial" },
-    { label: "保养合约", href: "maintenance" },
-    { label: "服务地区", href: "serviceAreas" },
-    { label: "联系我们", href: "contact" },
+    { label: "完整价目表", key: "pricing" },
+    { label: "常规空调保养", key: "servicing" },
+    { label: "化学清洗", key: "chemicalWash" },
+    { label: "商业空调服务", key: "commercial" },
+    { label: "保养合约", key: "maintenance" },
+    { label: "服务地区", key: "serviceAreas" },
+    { label: "联系我们", key: "contact" },
+    { label: "商业批量服务方案", key: "commercialBulk" },
+    { label: "企业保养", key: "corporateMaintenance" },
+    { label: "保养合约套餐", key: "maintenanceContract" },
   ],
 };
 
