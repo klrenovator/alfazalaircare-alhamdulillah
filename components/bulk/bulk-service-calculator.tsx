@@ -1,7 +1,7 @@
 "use client";
 
 import * as React from "react";
-import { BulkPricingCalculator } from "@/components/bulk/bulk-pricing-calculator";
+import { BulkPricingCalculator, cassetteNote } from "@/components/bulk/bulk-pricing-calculator";
 import type { BulkServiceKey } from "@/lib/pricing/bulk";
 import type { Locale } from "@/lib/i18n/config";
 
@@ -12,21 +12,20 @@ import type { Locale } from "@/lib/i18n/config";
  * needs a system switch. Switching remounts the calculator so the capacity
  * selection resets to a band that exists in the newly selected ladder.
  */
-const labels: Record<
-  Locale,
-  { legend: string; wall: string; cassette: string }
-> = {
-  en: {
-    legend: "Equipment",
-    wall: "Wall-mounted",
-    cassette: "Ceiling cassette",
-  },
-  ms: {
-    legend: "Peralatan",
-    wall: "Unit dinding",
-    cassette: "Cassette siling",
-  },
+const labels: Record<Locale, { legend: string; wall: string; cassette: string }> = {
+  en: { legend: "Equipment", wall: "Wall-mounted", cassette: "Ceiling cassette" },
+  ms: { legend: "Peralatan", wall: "Unit dinding", cassette: "Cassette siling" },
   zh: { legend: "机型", wall: "壁挂机", cassette: "天花卡式机" },
+};
+
+/**
+ * The wall note on the system pages talks about cassettes being quoted
+ * separately, which is wrong once this calculator can switch systems.
+ */
+const wallNotes: Record<Locale, string> = {
+  en: "Wall-mounted bands: 1.0–1.5, 2.0–2.5 and 3.0–3.5 HP — wall-mounted units above 3.5 HP do not exist. Switch to Ceiling cassette for the four cassette bands.",
+  ms: "Kelas unit dinding: 1.0–1.5, 2.0–2.5 dan 3.0–3.5 HP — unit dinding melebihi 3.5 HP tidak wujud. Tukar ke Cassette siling untuk empat kelas cassette.",
+  zh: "壁挂机匹数段：1.0–1.5、2.0–2.5、3.0–3.5 HP——壁挂机没有 3.5 HP 以上机型。切到「天花卡式机」可看四个卡式机匹数段。",
 };
 
 export function BulkServiceCalculator({
@@ -66,11 +65,12 @@ export function BulkServiceCalculator({
         </div>
       </fieldset>
       <BulkPricingCalculator
-        title={title}
         key={system}
         locale={locale}
         system={system}
         fixedService={service}
+        title={title}
+        note={system === "cassette" ? cassetteNote[locale] : wallNotes[locale]}
       />
     </div>
   );

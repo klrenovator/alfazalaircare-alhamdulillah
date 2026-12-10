@@ -44,7 +44,7 @@ function trackEvent(name: string, data: Record<string, string | number>) {
 }
 
 /** Cassette ladder note — the wall note names wall bands, so it cannot be reused. */
-const cassetteNote: Record<Locale, string> = {
+export const cassetteNote: Record<Locale, string> = {
   en: "Cassette bands: 1.0–1.5, 2.0–2.5, 3.0–3.5 and 4.0–6.0 HP. Per unit, one visit; the cassette ladder is never blended with the wall ladder.",
   ms: "Kelas cassette: 1.0–1.5, 2.0–2.5, 3.0–3.5 dan 4.0–6.0 HP. Seunit, satu lawatan; tangga cassette tidak pernah dicampur dengan tangga unit dinding.",
   zh: "卡式机匹数段：1.0–1.5、2.0–2.5、3.0–3.5、4.0–6.0 HP。每台、每次上门；卡式机阶梯绝不与壁挂机混算。",
@@ -55,6 +55,7 @@ export function BulkPricingCalculator({
   system = "wall",
   fixedService,
   title,
+  note,
 }: {
   locale: Locale;
   /** Cassette uses its own ladder and its own four capacity bands. */
@@ -63,6 +64,8 @@ export function BulkPricingCalculator({
   fixedService?: BulkServiceKey;
   /** Heading override — a wash-only page should not say "servicing estimate". */
   title?: string;
+  /** Note override — the wall note is wrong once the calculator can switch systems. */
+  note?: string;
 }) {
   const c = bulkPageCopy[locale];
   const isCassette = system === "cassette";
@@ -265,7 +268,7 @@ export function BulkPricingCalculator({
           )}
 
           <p className="mt-5 text-[12px] leading-relaxed text-white/55">
-            {isCassette ? cassetteNote[locale] : c.calculatorNote}
+            {note ?? (isCassette ? cassetteNote[locale] : c.calculatorNote)}
           </p>
 
           <a
