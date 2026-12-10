@@ -6,14 +6,14 @@ duplicates a planned article gets updated instead of adding a competitor page.
 
 ## What the 48 posts already own
 
-| Cluster | Posts |
-| --- | --- |
-| Faults | not cold, noisy, smelly, mould, tripping breaker, gas leak, 3-minute rule, new unit not cold, ten-problem order, emergency repair, used-home check |
-| Buying a service | price list 2026, gas price, repair-or-replace, AMC vs one-time, RM 99 vouchers, near-me guide, booking options, booking platforms, authorised vs independent, warranty |
-| Installation | checklist, ten mistakes, timeline, outdoor placement, piping, electrical requirements, condo rules, shoplot/office install |
-| Comfort and running cost | HP per room, electricity per hour, twelve bill changes, energy label, baby room, remote guide |
-| Commercial | bulk quantity pricing, cassette servicing, commercial HVAC programme, commercial vs residential, office servicing checklist |
-| Deep cleaning | DIY vs chemical wash, high-pressure flush, post-haze, signs an overhaul is due |
+| Cluster                  | Posts                                                                                                                                                                  |
+| ------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Faults                   | not cold, noisy, smelly, mould, tripping breaker, gas leak, 3-minute rule, new unit not cold, ten-problem order, emergency repair, used-home check                     |
+| Buying a service         | price list 2026, gas price, repair-or-replace, AMC vs one-time, RM 99 vouchers, near-me guide, booking options, booking platforms, authorised vs independent, warranty |
+| Installation             | checklist, ten mistakes, timeline, outdoor placement, piping, electrical requirements, condo rules, shoplot/office install                                             |
+| Comfort and running cost | HP per room, electricity per hour, twelve bill changes, energy label, baby room, remote guide                                                                          |
+| Commercial               | bulk quantity pricing, cassette servicing, commercial HVAC programme, commercial vs residential, office servicing checklist                                            |
+| Deep cleaning            | DIY vs chemical wash, high-pressure flush, post-haze, signs an overhaul is due                                                                                         |
 
 That is dense. A Phase 7 that writes "how to service a wall unit" or "cassette vs
 wall unit" would land on top of something already published and take links away
@@ -29,30 +29,30 @@ by the inverter calculator).
 
 ### Wall-mounted (5)
 
-| # | Working title | Closest existing post | The delta |
-| --- | --- | --- | --- |
-| 1 | What happens during a wall-mounted service, step by step | *DIY cleaning vs chemical wash* (what, not how) | A walkthrough of the visit itself: what is checked before anything is opened, what a dry service does, what a wash adds, what the report should contain. Nothing published describes the hour. |
-| 2 | Water dripping from a wall-mounted unit: the four causes, cheapest first | *High-pressure flush* (a leaking unit, not a dripping one) | Drip diagnosis: blocked drain, frozen coil, low charge, unit not level — with the test that separates them. |
-| 3 | Why a wall-mounted unit freezes up | *Not cold: seven causes* (freezing is one line) | Freezing as its own fault: airflow, charge, filter, blower, sensor — and why the cheap fix is usually the right one. |
-| 4 | The ten-minute monthly check nobody does | *Mould prevention* (a cause, not a routine) | A tenant- and owner-level routine: filter, drain pan, outdoor coil, error code, sound. No tools, no gas. |
-| 5 | What actually kills a wall-mounted unit early | *Ten installation mistakes* (installation, not wear) | Short cycling, undersized pipe, voltage drop, bracket corrosion, filter neglect — with the age each subtracts. |
+| #   | Working title                                                            | Closest existing post                                      | The delta                                                                                                                                                                                      |
+| --- | ------------------------------------------------------------------------ | ---------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 1   | What happens during a wall-mounted service, step by step                 | _DIY cleaning vs chemical wash_ (what, not how)            | A walkthrough of the visit itself: what is checked before anything is opened, what a dry service does, what a wash adds, what the report should contain. Nothing published describes the hour. |
+| 2   | Water dripping from a wall-mounted unit: the four causes, cheapest first | _High-pressure flush_ (a leaking unit, not a dripping one) | Drip diagnosis: blocked drain, frozen coil, low charge, unit not level — with the test that separates them.                                                                                    |
+| 3   | Why a wall-mounted unit freezes up                                       | _Not cold: seven causes_ (freezing is one line)            | Freezing as its own fault: airflow, charge, filter, blower, sensor — and why the cheap fix is usually the right one.                                                                           |
+| 4   | The ten-minute monthly check nobody does                                 | _Mould prevention_ (a cause, not a routine)                | A tenant- and owner-level routine: filter, drain pan, outdoor coil, error code, sound. No tools, no gas.                                                                                       |
+| 5   | What actually kills a wall-mounted unit early                            | _Ten installation mistakes_ (installation, not wear)       | Short cycling, undersized pipe, voltage drop, bracket corrosion, filter neglect — with the age each subtracts.                                                                                 |
 
 ### Ceiling cassette (4)
 
-| # | Working title | Closest existing post | The delta |
-| --- | --- | --- | --- |
-| 6 | 4-way, 1-way or 2-way: what a cassette's shape does to a room | *Ceiling cassette servicing* (cost and pump) | Selection: throw distance, ceiling height, corner placement, why a 4-way cassette in a corridor is a mistake. |
-| 7 | When a cassette's drain pump fails | *Ceiling cassette servicing* (pump mentioned in passing) | Failure as its own event: symptoms, the float switch, what a ceiling stain costs against a pump, what to check before the next wash. |
-| 8 | Rattling and clicking after a cassette service | *Noisy: seven sounds* (wall units) | Cassette-specific: panel screws, louvre motors, fan imbalance, duct vibration — and what the crew owes you if it starts after a service. |
-| 9 | Who cleans the filters in an office, and how often | *Office servicing checklist* (the contract, not the daily habit) | The 5-minute staff routine that halves the load on the coil, with a printable frequency table by room type. |
+| #   | Working title                                                 | Closest existing post                                            | The delta                                                                                                                                |
+| --- | ------------------------------------------------------------- | ---------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------- |
+| 6   | 4-way, 1-way or 2-way: what a cassette's shape does to a room | _Ceiling cassette servicing_ (cost and pump)                     | Selection: throw distance, ceiling height, corner placement, why a 4-way cassette in a corridor is a mistake.                            |
+| 7   | When a cassette's drain pump fails                            | _Ceiling cassette servicing_ (pump mentioned in passing)         | Failure as its own event: symptoms, the float switch, what a ceiling stain costs against a pump, what to check before the next wash.     |
+| 8   | Rattling and clicking after a cassette service                | _Noisy: seven sounds_ (wall units)                               | Cassette-specific: panel screws, louvre motors, fan imbalance, duct vibration — and what the crew owes you if it starts after a service. |
+| 9   | Who cleans the filters in an office, and how often            | _Office servicing checklist_ (the contract, not the daily habit) | The 5-minute staff routine that halves the load on the coil, with a printable frequency table by room type.                              |
 
 ### Corporate (3)
 
-| # | Working title | Closest existing post | The delta |
-| --- | --- | --- | --- |
-| 10 | Writing an air-cond scope of work for a tender | *Commercial HVAC programme* (how a programme works) | The document itself: unit register, frequencies, response times, reporting, exclusions — the things that decide whether a contract is comparable. |
-| 11 | Landlord or tenant: who pays for air-cond work in a leased unit | *Rental/Airbnb servicing* (short stay) | The lease question for offices and shops: what a typical tenancy says, what fair wear means, how to split a repair without a dispute. |
-| 12 | Handover defects: the air-cond items to log before the DLP ends | *New unit not cold* (first month) | The developer handover angle: what to test, what to photograph, how to write a defect that gets fixed before the defect liability period closes. |
+| #   | Working title                                                   | Closest existing post                               | The delta                                                                                                                                         |
+| --- | --------------------------------------------------------------- | --------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 10  | Writing an air-cond scope of work for a tender                  | _Commercial HVAC programme_ (how a programme works) | The document itself: unit register, frequencies, response times, reporting, exclusions — the things that decide whether a contract is comparable. |
+| 11  | Landlord or tenant: who pays for air-cond work in a leased unit | _Rental/Airbnb servicing_ (short stay)              | The lease question for offices and shops: what a typical tenancy says, what fair wear means, how to split a repair without a dispute.             |
+| 12  | Handover defects: the air-cond items to log before the DLP ends | _New unit not cold_ (first month)                   | The developer handover angle: what to test, what to photograph, how to write a defect that gets fixed before the defect liability period closes.  |
 
 ## How each article is written
 
@@ -67,9 +67,9 @@ by the inverter calculator).
 
 ## Progress
 
-| Slice | Articles | Status |
-| --- | --- | --- |
-| 1 | #1 | Written |
-| 2 | #2–#5 | Not started |
-| 3 | #6–#9 | Not started |
-| 4 | #10–#12, then the twelve hero images | Not started |
+| Slice | Articles                             | Status                      |
+| ----- | ------------------------------------ | --------------------------- |
+| 1     | #1                                   | Built and live              |
+| 2     | #2–#5                                | #2 and #3 built; #4–#5 next |
+| 3     | #6–#9                                | Not started                 |
+| 4     | #10–#12, then the twelve hero images | Not started                 |
