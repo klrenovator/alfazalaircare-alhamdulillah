@@ -36,43 +36,38 @@ function hash(input: string): number {
   return (h >>> 0) % 100000;
 }
 
-/** Posts that name this key, most relevant first (position, then newest). */
+/** Posts that name this key, with how early they name it. */
 function candidates(
   key: RouteKey,
   field: "services" | "problems",
-): BlogPost[] {
+): { post: BlogPost; weight: number }[] {
   return posts
     .filter((post) => post.related[field].includes(key))
     .map((post) => ({ post, weight: post.related[field].indexOf(key) }))
     .sort((a, b) =>
       a.weight === b.weight ? byPriority(a.post, b.post) : a.weight - b.weight,
-    )
-    .map((entry) => entry.post);
+    );
 }
 
 /*
  * Allocation.
  *
- * Sixty posts, twenty-one selling pages. Simply taking the top N per page
- * leaves the tail of the library unlinked — which is exactly what happened
- * before this pass, when the only inbound links came from /blog. So the slots
- * are dealt rather than won:
+ * Twenty-one selling pages, sixty guides. The order is deliberate:
  *
- *   1. every page takes its single most relevant guide first;
- *   2. remaining slots go to whichever candidate is currently least linked,
- *      so the pages between them cover the whole library;
- *   3. a final pass gives any post still under two placements a second home,
- *      even if that page has to carry one extra link.
+ *   1. every page opens with the post that names it first and most recently;
+ *   2. the rest of a page's slots go to its next-closest candidates, and only
+ *      between equally close candidates does the least-linked one win — a page
+ *      never shows a distant post while a closer one is still unplaced;
+ *   3. a guarantee pass then finds a home for any guide that no page picked,
+ *      and a second home for the twelve Phase 7 articles.
  *
- * The result is computed once at module load, is deterministic, and is the
- * same in every build — no randomness, no per-request work.
+ * An earlier version sorted by least-linked first, which filled the water-leak
+ * page with a cassette-shape guide and an installation-cost article. Relevance
+ * leads here; coverage follows it.
  */
 const SLOTS = { service: 6, problem: 4 } as const;
-/** How far a page may go over its slots to keep a post reachable. */
+/** How far a page may go over its slots to keep a guide reachable. */
 const OVERFLOW = 3;
-const MIN_PER_POST = 1;
-/** The twelve Phase 7 articles get a second home: they are the newest work. */
-const PRIORITY_PER_POST = 2;
 
 /** Phase 7's twelve — see docs/expansion/phase-7-blog-plan.md. */
 const PHASE_7 = [
@@ -90,6 +85,41 @@ const PHASE_7 = [
   "aircond-handover-defects-dlp",
 ];
 
+/**
+ * Pinned leads. The allocation is relevance-first, but most posts share the
+ * same publication date, so ties between equally relevant guides fell to the
+ * slug alphabet and the obvious article could miss its own page (the
+ * wall-mounted dripping guide was not on /problems/water-leaking). These are
+ * the one or two articles that must appear on their page, by editorial
+ * judgement, before the dealing starts.
+ */
+const PINNED: Record<string, string[]> = {
+  "service:installation": ["aircond-installation-checklist", "aircond-hp-room-size-guide"],
+  "service:servicing": [
+    "wall-mounted-aircond-service-walkthrough",
+    "aircond-maintenance-checklist",
+  ],
+  "service:chemicalWash": ["diy-cleaning-vs-chemical-wash", "aircond-mould-prevention"],
+  "service:chemicalOverhaul": ["signs-aircond-needs-overhaul"],
+  "service:repair": ["aircond-troubleshooting-guide", "aircond-repair-or-replace"],
+  "service:gasTopUp": ["aircond-gas-leak-check", "aircond-gas-price-malaysia-2026"],
+  "service:maintenance": ["aircond-amc-vs-one-time-service", "wall-mounted-aircond-monthly-check"],
+  "service:residential": ["aircond-rental-airbnb-servicing"],
+  "service:commercial": ["commercial-vs-residential-aircond-service", "commercial-hvac-maintenance"],
+  "problem:notCooling": ["aircond-not-cold-causes", "new-aircond-not-cold-first-month"],
+  "problem:waterLeaking": ["wall-mounted-aircond-water-dripping", "aircond-water-leaking-causes"],
+  "problem:notTurningOn": ["aircond-blinking-light-error-codes"],
+  "problem:noisy": ["aircond-noise-causes", "cassette-aircond-rattling-after-service"],
+  "problem:badSmell": ["aircond-smelly-causes", "aircond-mould-prevention"],
+  "problem:freezing": ["wall-mounted-aircond-freezing-up", "aircond-gas-leak-check"],
+  "problem:weakAirflow": ["diy-cleaning-vs-chemical-wash", "post-haze-aircond-cleaning"],
+  "problem:compressor": ["aircond-repair-or-replace"],
+  "problem:pcb": ["aircond-blinking-light-error-codes"],
+  "problem:remote": ["aircond-remote-guide"],
+  "problem:switchingOff": ["aircond-3-minute-rule"],
+  "problem:tripping": ["aircond-tripping-breaker"],
+};
+
 const allocations = new Map<string, BlogPost[]>();
 const placements = new Map<string, number>();
 
@@ -98,61 +128,64 @@ function bump(post: BlogPost) {
 }
 
 function allocate() {
-  const slots: { id: string; list: BlogPost[]; cap: number }[] = [
+  const slots = [
     ...serviceRouteKeys.map((key) => ({
       id: `service:${key}`,
-      list: candidates(key, "services"),
+      entries: candidates(key, "services"),
       cap: SLOTS.service,
     })),
     ...problemRouteKeys.map((key) => ({
       id: `problem:${key}`,
-      list: candidates(key, "problems"),
+      entries: candidates(key, "problems"),
       cap: SLOTS.problem,
     })),
-  ].filter((slot) => slot.list.length > 0);
+  ].filter((slot) => slot.entries.length > 0);
 
   for (const slot of slots) allocations.set(slot.id, []);
 
-  // 1. the closest match, on every page.
+  // Pinned leads first, so the obvious article is always on its own page.
   for (const slot of slots) {
-    const lead = slot.list[0];
-    allocations.get(slot.id)!.push(lead);
-    bump(lead);
+    for (const slug of PINNED[slot.id] ?? []) {
+      const entry = slot.entries.find((candidate) => candidate.post.slug === slug);
+      if (!entry) continue;
+      allocations.get(slot.id)!.push(entry.post);
+      bump(entry.post);
+    }
   }
 
-  // 2. fill the rest, least-linked first.
   let progress = true;
   while (progress) {
     progress = false;
     for (const slot of slots) {
       const chosen = allocations.get(slot.id)!;
       if (chosen.length >= slot.cap) continue;
-      const next = slot.list
-        .filter((post) => !chosen.includes(post))
+      const next = slot.entries
+        .filter((entry) => !chosen.includes(entry.post))
         .sort(
           (a, b) =>
-            (placements.get(a.slug) ?? 0) - (placements.get(b.slug) ?? 0) ||
-            hash(`${a.slug}|${slot.id}`) - hash(`${b.slug}|${slot.id}`),
+            a.weight - b.weight ||
+            (placements.get(a.post.slug) ?? 0) - (placements.get(b.post.slug) ?? 0) ||
+            hash(`${a.post.slug}|${slot.id}`) - hash(`${b.post.slug}|${slot.id}`),
         )[0];
       if (!next) continue;
-      chosen.push(next);
-      bump(next);
+      chosen.push(next.post);
+      bump(next.post);
       progress = true;
     }
   }
 
-  // 3. guarantee: every guide is reachable from at least one selling page, and
-  //    the Phase 7 articles from two, even if a page ends up a link longer.
+  // Guarantee: every guide reachable from a selling page, the Phase 7 twelve
+  // from two, even if a page runs a few links longer.
   const boost = new Set<string>(PHASE_7);
   for (const post of posts) {
-    const target = boost.has(post.slug) ? PRIORITY_PER_POST : MIN_PER_POST;
+    const target = boost.has(post.slug) ? 2 : 1;
     while ((placements.get(post.slug) ?? 0) < target) {
       const home = slots
         .filter(
           (slot) =>
-            slot.list.includes(post) &&
+            allocations.get(slot.id)!.length < slot.cap + OVERFLOW &&
             !allocations.get(slot.id)!.includes(post) &&
-            allocations.get(slot.id)!.length < slot.cap + OVERFLOW,
+            slot.entries.some((entry) => entry.post === post),
         )
         .sort((a, b) => allocations.get(a.id)!.length - allocations.get(b.id)!.length)[0];
       if (!home) break;

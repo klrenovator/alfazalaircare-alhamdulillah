@@ -39,10 +39,14 @@ page links to it on the next build.
 Taking the top N per page left the tail of the library unlinked, so slots are
 dealt instead:
 
-1. every page takes its single closest match first (position in `related`, then
-   newest);
-2. the remaining slots go to whichever candidate is currently least linked —
-   the pages cover the whole library between them;
+0. a short pinned list gives each page its obvious article first — the
+   dripping guide on `/problems/water-leaking`, the walkthrough on
+   `/services/servicing` — because most posts share a publication date and the
+   tie fell to the alphabet, which meant the best match could miss its own page;
+1. every page then continues with its closest remaining matches (position in
+   `related`, then newest);
+2. only between equally close candidates does the least-linked one win — a page
+   never shows a distant post while a closer one is still unplaced;
 3. the guarantee pass then makes sure no guide is reachable from fewer than one
    selling page, and that the twelve Phase 7 articles sit on at least two. A
    page may run one to three links over its slots to make that happen; in
@@ -61,7 +65,7 @@ remote fault pages, which only one post each mentions.
 
 ```
 Posts in sitemap: 78
-Inbound non-blog links: total 148, median 2, min 1, max 9
+Inbound non-blog links: total 153, median 2, min 1, max 9
 Phase 7: walkthrough:2 · dripping:3 · up:2 · check:9 · aircond:2 · way:2 ·
          failure:3 · service:2 · duty:3 · tender:4 · repairs:3 · dlp:2
 PASS: every guide block renders, every post is linked from a selling page.

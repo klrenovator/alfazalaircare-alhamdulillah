@@ -33,7 +33,7 @@ non-thin body, and no duplicate title or description anywhere on the site.
 The standing gates on the same build: crawl 0 broken links / 0 orphans, seo 0
 issues, schema 0 FAQPage `@id` collisions, a11y 0 issues, search 38/38, contrast
 19/19, audit-full 0, segment audit 0 problems, price and bulk-price audits PASS,
-guides 148 inbound non-blog links (median 2), locales 834 URLs × 3 PASS.
+guides 153 inbound non-blog links (median 2), locales 834 URLs × 3 PASS.
 
 ## Answers to the two questions asked by the owner
 
