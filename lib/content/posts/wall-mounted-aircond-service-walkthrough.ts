@@ -5,8 +5,8 @@ const post: BlogPost = {
   categoryKey: "maintenance",
   category: { en: "Maintenance", ms: "Penyelenggaraan", zh: "保养" },
   title: {
-    en: "What actually happens during a wall-mounted air-cond service",
-    ms: "Apa yang sebenarnya berlaku semasa servis aircond unit dinding",
+    en: "Inside a wall-mounted air-cond service",
+    ms: "Di dalam servis aircond unit dinding",
     zh: "壁挂式空调保养，那一个小时里到底做了什么",
   },
   excerpt: {

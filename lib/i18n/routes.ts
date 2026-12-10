@@ -90,6 +90,11 @@ export const routes = {
     ms: "perkhidmatan-aircond-pengurusan-hartanah",
     zh: "property-management-aircond-services",
   },
+  facilityManagementServices: {
+    en: "facility-management-aircond-services",
+    ms: "perkhidmatan-aircond-pengurusan-fasiliti",
+    zh: "facility-management-aircond-services",
+  },
 
   // ── Equipment systems ─────────────────────────────────────────────────────
   /** Wall-mounted split units — the hub for everything wall-specific. */

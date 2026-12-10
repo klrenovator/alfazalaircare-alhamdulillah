@@ -174,6 +174,8 @@ function resolve(locale: Locale, slug: string[]): PageKind | null {
         return { kind: "segment", page: "clinic" };
       case "propertyManagementServices":
         return { kind: "segment", page: "propertyManagement" };
+      case "facilityManagementServices":
+        return { kind: "segment", page: "facilityManagement" };
       case "wallMountServicing":
       case "cassetteServicing": {
         const system = unitSystemByRoute(key);
