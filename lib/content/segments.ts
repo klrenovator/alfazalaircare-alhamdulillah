@@ -17,7 +17,13 @@ export type SegmentKey =
   | "condominium"
   | "hotel"
   | "restaurant"
-  | "shoppingMall";
+  | "shoppingMall"
+  | "retailShop"
+  | "factory"
+  | "warehouse"
+  | "school"
+  | "clinic"
+  | "propertyManagement";
 
 export interface SegmentCopy {
   title: string;
@@ -60,6 +66,12 @@ export const segments: Record<SegmentKey, { route: RouteKey }> = {
   hotel: { route: "hotelMaintenance" },
   restaurant: { route: "restaurantServicing" },
   shoppingMall: { route: "shoppingMallMaintenance" },
+  retailShop: { route: "retailShopServicing" },
+  factory: { route: "factoryMaintenance" },
+  warehouse: { route: "warehouseMaintenance" },
+  school: { route: "schoolServicing" },
+  clinic: { route: "clinicMaintenance" },
+  propertyManagement: { route: "propertyManagementServices" },
 };
 
 export const segmentKeys: SegmentKey[] = [
@@ -69,6 +81,12 @@ export const segmentKeys: SegmentKey[] = [
   "hotel",
   "restaurant",
   "shoppingMall",
+  "retailShop",
+  "factory",
+  "warehouse",
+  "school",
+  "clinic",
+  "propertyManagement",
 ];
 
 export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
@@ -2400,6 +2418,2319 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
       quoteBody:
         "告诉我们有多少铺位、哪些机器归商场、哪些归租户，以及夜间通行证需要什么。你会拿到每台价格，和一份能扛住商场日历的排期。",
       bookCta: "预约商场保养计划",
+      quoteCta: "索取报价",
+      warranty: "开工前书面确认价格；施工保修一个月。",
+    },
+  },
+
+  retailShop: {
+    en: {
+      title: "Retail Shop Aircond Servicing",
+      description:
+        "Shop and boutique air-cond servicing for one to five units: before-opening visits, cassette shopfronts, fashion and hair stock, and prices by capacity.",
+      eyebrow: "Segment · shops and boutiques",
+      h1: "Retail shop air-cond servicing, one to five units",
+      lead: "A shop is the smallest commercial job there is and one of the least forgiving: the door opens all day, the room is small, and a warm shop loses a sale without anyone saying a word.",
+      intro: [
+        "Most shops run one cassette over the floor and one or two wall units in the back, or nothing at all. That is two to five units — well below the twenty where bulk rates start, so a shop pays the single-unit rate and should: it is a small job, and the published rate is what a small job costs.",
+        "What makes shops different is the schedule. Work happens before opening or on a Monday when trade is slow; the unit has to go back clean because customers will look up at the panel while they queue.",
+      ],
+      stockTitle: "What a shop usually runs",
+      stockIntro: "Three layouts cover most shops in a shophouse, a mall lot or a standalone unit.",
+      stock: [
+        {
+          title: "One cassette over the shopfront",
+          body: "A 2.0–2.5 HP or 3.0–3.5 HP cassette over the floor, blowing four ways so the stock near the walls still gets air. Servicing is RM 200 or RM 230; a chemical wash RM 230 or RM 270. One unit, done in 60–90 minutes.",
+        },
+        {
+          title: "Wall splits in the back",
+          body: "The stockroom, the small office, a fitting area. Usually 1.0–1.5 HP, RM 120 to service and RM 160 to wash. These are the units that fail quietly and then drip onto stock, which is a different and more expensive problem.",
+        },
+        {
+          title: "No ceiling void, so no cassette",
+          body: "Older shophouses often have a solid first floor and nowhere to hide the drain. A wall split on an external wall is the honest answer there, and the servicing rate reflects the simpler job.",
+        },
+      ],
+      workTitle: "How the work fits trading hours",
+      workIntro: "Three habits keep a shop's service from costing a day of takings.",
+      work: [
+        {
+          title: "Before the shutter goes up",
+          body: "Ten in the morning is a shop's quietest hour and a single cassette takes 60–90 minutes. A wash needs two to three hours, so it is booked on a Monday or a public holiday rather than mid-Saturday.",
+        },
+        {
+          title: "The floor is covered, not just swept",
+          body: "A shop is full of things that cannot get wet. Sheets go down over stock and floor, the wash water is collected, and the panel is refitted before the crew packs up — not left for the owner to finish.",
+        },
+        {
+          title: "The panel is part of the display",
+          body: "Customers look up. A clean panel and a clean grille is what a shop gets for the money; a unit that is serviced but still has finger marks on the panel is a job half done.",
+        },
+      ],
+      scopeTitle: "What a shop visit covers",
+      scopeIntro: "The standard checklist, sized for a small room and finished inside one trading morning.",
+      scope: [
+        "Filters washed and refitted; grille and panel wiped inside and out.",
+        "Indoor coil cleaned — dry on a service, flushed on a wash.",
+        "Drain pan cleared and the drain line proved, because a shophouse drain often runs through the unit below.",
+        "Outdoor condenser cleaned at the back lane or the ledge, with the isolator off.",
+        "Gas pressure and running current checked and recorded.",
+        "Stock and floor protected, water removed, machine run on test before the crew leaves.",
+      ],
+      excludedTitle: "Outside a standard visit",
+      excluded: [
+        "Ducted and VRV systems in newer mall lots — survey and quotation.",
+        "Electrical work, wiring and DB upgrades — reported, not carried out by us.",
+        "Ceiling repairs after a drain leak, which usually belong to the landlord's contractor.",
+      ],
+      priceTitle: "Where a shop's figures come from",
+      priceBody:
+        "Per unit, by system and capacity — the same list a house uses. A shop with four units does not reach the bulk ladder, and should not be sold as if it does; the bulk rates start at twenty units, which is a building, not a shop.",
+      priceLinks: [
+        {
+          label: "Ceiling cassette capacity prices",
+          body: "Shopfront cassettes: RM 200–230 to service and RM 230–270 to wash, by capacity.",
+          key: "cassetteServicing",
+        },
+        {
+          label: "Wall-mounted capacity prices",
+          body: "Back-room splits: RM 120 to service and RM 160 to wash at 1.0–1.5 HP, RM 140 and RM 210 at 2.0–2.5 HP.",
+          key: "wallMountServicing",
+        },
+        {
+          label: "Full price list",
+          body: "Every approved row, including overhaul and installation, if a unit is past a wash.",
+          key: "pricing",
+        },
+        {
+          label: "Bulk rates, if a chain grows",
+          body: "From twenty units across outlets, the published 20–49 and 50–99 rates apply per unit.",
+          key: "bulkServicing",
+        },
+      ],
+      rhythmTitle: "How often a shop needs it",
+      rhythm: [
+        "A street-front shop with the door open: a service every four months and a wash once a year. A mall lot with the door closed and the AC running all day: every six months is usually enough.",
+        "Two moments matter more than the date on the card: before the festive season, when the shop cannot close, and after a renovation, when dust has gone straight through the coil.",
+      ],
+      faqTitle: "Shop air-cond questions",
+      faqs: [
+        {
+          question: "How much for one cassette in a shop?",
+          answer:
+            "RM 200 to service a 2.0–2.5 HP cassette and RM 230 for 3.0–3.5 HP; a chemical wash is RM 230 and RM 270. Wall units in the back are RM 120–140 to service.",
+        },
+        {
+          question: "Can you come before we open?",
+          answer:
+            "Yes, and it is the usual arrangement. A single unit is 60–90 minutes, so a service fits between eight and ten; a wash needs a Monday or a quiet day.",
+        },
+        {
+          question: "Do we qualify for bulk rates?",
+          answer:
+            "Not with four units. The published bulk ladder starts at twenty units, which is a building. A small shop pays the single-unit rate, and a chain that runs several outlets can reach the ladder across them.",
+        },
+        {
+          question: "Will the unit drip onto stock afterwards?",
+          answer:
+            "The drain is cleared and proved with water on every visit, precisely because shop stock is what a blocked line ruins. If a line is already partially blocked, we say so rather than washing over it.",
+        },
+      ],
+      relatedTitle: "Related pages",
+      related: [
+        { label: "Commercial servicing overview", key: "commercial" },
+        { label: "Ceiling cassette servicing", key: "cassetteServicing" },
+        { label: "Wall-mounted servicing", key: "wallMountServicing" },
+        { label: "Shopping mall maintenance", key: "shoppingMallMaintenance" },
+        { label: "Full price list", key: "pricing" },
+      ],
+      quoteTitle: "Send the unit count and your opening time",
+      quoteBody:
+        "Tell us how many units, what type and when the shop is empty. You get a fixed price per unit and an hour that does not cost you a customer.",
+      bookCta: "Book a shop servicing visit",
+      quoteCta: "Request a quotation",
+      warranty: "Price confirmed in writing before work; one-month workmanship warranty.",
+    },
+    ms: {
+      title: "Servis Aircond Kedai Runcit",
+      description:
+        "Servis aircond kedai dan butik untuk satu hingga lima unit: lawatan sebelum buka, cassette di hadapan kedai, stok fesyen dan salun, serta harga mengikut kapasiti.",
+      eyebrow: "Segmen · kedai dan butik",
+      h1: "Servis aircond kedai, satu hingga lima unit",
+      lead: "Kedai ialah kerja komersial terkecil yang ada dan antara yang paling tidak memaafkan: pintu terbuka sepanjang hari, ruangnya kecil, dan kedai yang panas kehilangan jualan tanpa sesiapa berkata apa-apa.",
+      intro: [
+        "Kebanyakan kedai menggunakan satu cassette di ruang jualan dan satu atau dua unit dinding di belakang, atau tiada langsung. Itu dua hingga lima unit — jauh di bawah dua puluh unit di mana kadar pukal bermula, jadi kedai membayar kadar unit tunggal dan memang sepatutnya: kerja kecil, dan kadar yang diterbitkan itulah kos kerja kecil.",
+        "Yang membezakan kedai ialah jadualnya. Kerja dilakukan sebelum buka atau pada hari Isnin yang perlahan; unit mesti dipasang kembali bersih kerana pelanggan akan mendongak melihat panel ketika beratur.",
+      ],
+      stockTitle: "Apa yang biasanya ada di kedai",
+      stockIntro: "Tiga susun atur meliputi kebanyakan kedai di rumah kedai, lot pusat beli-belah atau unit berdiri sendiri.",
+      stock: [
+        {
+          title: "Satu cassette di hadapan kedai",
+          body: "Cassette 2.0–2.5 HP atau 3.0–3.5 HP di atas ruang jualan, meniup empat arah supaya stok berhampiran dinding tetap mendapat udara. Servis RM 200 atau RM 230; cuci kimia RM 230 atau RM 270. Satu unit, siap dalam 60–90 minit.",
+        },
+        {
+          title: "Unit dinding di belakang",
+          body: "Stor, pejabat kecil, ruang mencuba. Biasanya 1.0–1.5 HP, RM 120 untuk servis dan RM 160 untuk cucian. Inilah unit yang rosak secara senyap dan kemudian menitik ke atas stok — masalah lain, dan lebih mahal.",
+        },
+        {
+          title: "Tiada ruang siling, jadi tiada cassette",
+          body: "Rumah kedai lama sering mempunyai lantai satu yang padu dan tiada tempat menyembunyikan saliran. Unit dinding di dinding luar ialah jawapan jujur di situ, dan kadar servisnya mencerminkan kerja yang lebih mudah.",
+        },
+      ],
+      workTitle: "Bagaimana kerja dimuatkan dalam waktu perniagaan",
+      workIntro: "Tiga tabiat menghalang servis sesebuah kedai daripada menelan sehari jualan.",
+      work: [
+        {
+          title: "Sebelum pintu besi dinaikkan",
+          body: "Pukul sepuluh pagi ialah waktu paling sunyi bagi kedai dan satu cassette hanya mengambil 60–90 minit. Cucian memerlukan dua hingga tiga jam, jadi ia ditempah pada hari Isnin atau cuti umum, bukan tengah hari Sabtu.",
+        },
+        {
+          title: "Lantai dilapik, bukan sekadar disapu",
+          body: "Kedai penuh dengan barang yang tidak boleh basah. Cadar dilapik di atas stok dan lantai, air cucian ditakung, dan panel dipasang kembali sebelum kru berkemas — bukan ditinggalkan untuk pemilik menyiapkannya.",
+        },
+        {
+          title: "Panel itu sebahagian daripada paparan",
+          body: "Pelanggan mendongak. Panel dan gril yang bersih itulah yang kedai dapat dengan wangnya; unit yang diservis tetapi panelnya masih berkesan jari ialah kerja yang separuh siap.",
+        },
+      ],
+      scopeTitle: "Apa yang diliputi lawatan kedai",
+      scopeIntro: "Senarai semak biasa, bersaiz untuk ruang kecil dan selesai dalam satu pagi perniagaan.",
+      scope: [
+        "Penapis dibasuh dan dipasang semula; gril dan panel dilap di dalam dan luar.",
+        "Gegelung dalam dibersihkan — kering pada servis, dibilas pada cucian.",
+        "Dulang takungan dibersihkan dan saluran air dibuktikan, kerana saliran rumah kedai sering melalui unit di bawahnya.",
+        "Kondenser luar dibersihkan di lorong belakang atau birai, dengan isolator dimatikan.",
+        "Tekanan gas dan arus berjalan diperiksa dan dicatat.",
+        "Stok dan lantai dilindungi, air dibuang, mesin diuji sebelum kru beredar.",
+      ],
+      excludedTitle: "Di luar lawatan standard",
+      excluded: [
+        "Sistem ducted dan VRV di lot pusat beli-belah baharu — tinjauan dan sebut harga.",
+        "Kerja elektrik, pendawaian dan naik taraf DB — dilaporkan, tidak dilakukan oleh kami.",
+        "Pembaikan siling selepas kebocoran saliran, yang biasanya milik kontraktor tuan tanah.",
+      ],
+      priceTitle: "Dari mana angka kedai datang",
+      priceBody:
+        "Seunit, mengikut sistem dan kapasiti — senarai yang sama seperti rumah. Kedai dengan empat unit tidak mencapai tangga pukal, dan tidak sepatutnya dijual seolah-olah mencapainya; kadar pukal bermula pada dua puluh unit, iaitu sebuah bangunan, bukan sebuah kedai.",
+      priceLinks: [
+        {
+          label: "Harga kapasiti cassette siling",
+          body: "Cassette hadapan kedai: RM 200–230 untuk servis dan RM 230–270 untuk cucian, mengikut kapasiti.",
+          key: "cassetteServicing",
+        },
+        {
+          label: "Harga kapasiti unit dinding",
+          body: "Unit dinding bilik belakang: RM 120 untuk servis dan RM 160 untuk cucian pada 1.0–1.5 HP, RM 140 dan RM 210 pada 2.0–2.5 HP.",
+          key: "wallMountServicing",
+        },
+        {
+          label: "Senarai harga penuh",
+          body: "Setiap baris yang diluluskan, termasuk overhaul dan pemasangan, jika unit sudah melepasi cucian.",
+          key: "pricing",
+        },
+        {
+          label: "Kadar pukal, jika rangkaian berkembang",
+          body: "Dari dua puluh unit merentas cawangan, kadar 20–49 dan 50–99 yang diterbitkan dikenakan seunit.",
+          key: "bulkServicing",
+        },
+      ],
+      rhythmTitle: "Berapa kerap kedai memerlukannya",
+      rhythm: [
+        "Kedai hadapan jalan dengan pintu terbuka: servis setiap empat bulan dan cucian sekali setahun. Lot pusat beli-belah dengan pintu tertutup dan penghawa dingin berjalan sepanjang hari: setiap enam bulan biasanya memadai.",
+        "Dua saat lebih penting daripada tarikh pada kad: sebelum musim perayaan, ketika kedai tidak boleh tutup, dan selepas pengubahsuaian, ketika habuk terus melalui gegelung.",
+      ],
+      faqTitle: "Soalan aircond kedai",
+      faqs: [
+        {
+          question: "Berapa untuk satu cassette di kedai?",
+          answer:
+            "RM 200 untuk servis cassette 2.0–2.5 HP dan RM 230 untuk 3.0–3.5 HP; cuci kimia RM 230 dan RM 270. Unit dinding di belakang RM 120–140 untuk servis.",
+        },
+        {
+          question: "Boleh datang sebelum kami buka?",
+          answer:
+            "Boleh, dan itulah aturan biasa. Satu unit mengambil 60–90 minit, jadi servis muat antara pukul lapan dan sepuluh; cucian memerlukan hari Isnin atau hari yang sunyi.",
+        },
+        {
+          question: "Adakah kami layak untuk kadar pukal?",
+          answer:
+            "Tidak dengan empat unit. Tangga kadar pukal bermula pada dua puluh unit, iaitu sebuah bangunan. Kedai kecil membayar kadar unit tunggal, dan rangkaian yang mempunyai beberapa cawangan boleh mencapai tangga itu merentas cawangan tersebut.",
+        },
+        {
+          question: "Adakah unit akan menitik ke atas stok selepas itu?",
+          answer:
+            "Saliran dibersihkan dan dibuktikan dengan air pada setiap lawatan, justeru kerana stok kedai itulah yang dimusnahkan oleh saluran tersumbat. Jika saluran sudah separa tersumbat, kami beritahu dan bukan mencuci di atasnya.",
+        },
+      ],
+      relatedTitle: "Halaman berkaitan",
+      related: [
+        { label: "Gambaran servis komersial", key: "commercial" },
+        { label: "Servis cassette siling", key: "cassetteServicing" },
+        { label: "Servis unit dinding", key: "wallMountServicing" },
+        { label: "Penyelenggaraan pusat beli-belah", key: "shoppingMallMaintenance" },
+        { label: "Senarai harga penuh", key: "pricing" },
+      ],
+      quoteTitle: "Hantar bilangan unit dan waktu buka",
+      quoteBody:
+        "Beritahu bilangan unit, jenisnya dan bila kedai kosong. Anda akan menerima harga tetap seunit dan satu waktu yang tidak merugikan seorang pelanggan.",
+      bookCta: "Tempah lawatan servis kedai",
+      quoteCta: "Minta sebut harga",
+      warranty: "Harga disahkan secara bertulis sebelum kerja; jaminan kerja sebulan.",
+    },
+    zh: {
+      title: "店铺空调保养服务",
+      description:
+        "一到五台机的小店与精品店空调保养：开门前上门、店面卡式机、服装与美发店库存保护，按匹数计价。",
+      eyebrow: "场景 · 店铺与精品店",
+      h1: "店铺空调保养，一到五台机",
+      lead: "店铺是最小的商用活儿，也是最不宽容的那种：门整天开着、空间很小，而一家闷热的店会悄悄丢掉生意，没人会说一句话。",
+      intro: [
+        "多数店铺在卖场装一台卡式机、后场装一到两台壁挂机，或者干脆没有。也就是两到五台 —— 远不到二十台的批量门槛，所以店铺按单台价付，而且应该如此：活儿小，单台价就是小活的价钱。",
+        "店铺真正不同的是时间。活儿排在开门前，或生意清淡的周一；机器装回去必须是干净的，因为顾客排队时会抬头看那块面板。",
+      ],
+      stockTitle: "店铺通常装的是什么",
+      stockIntro: "店屋、商场铺位或独立店面，基本上就是这三种布局。",
+      stock: [
+        {
+          title: "店面上一台卡式机",
+          body: "卖场上方 2.0–2.5 匹或 3.0–3.5 匹卡式机，四面出风，靠墙的货架也有风。常规保养 RM 200 或 RM 230，化学清洗 RM 230 或 RM 270。一台，60–90 分钟做完。",
+        },
+        {
+          title: "后场的壁挂机",
+          body: "仓库、小办公室、试衣区。多为 1.0–1.5 匹，保养 RM 120、清洗 RM 160。它们坏得安静，然后滴到库存上 —— 那是另一种、也更贵的问题。",
+        },
+        {
+          title: "没有吊顶，就没有卡式机",
+          body: "老店屋常常是实心楼板，排水管无处可藏。装在外墙上的壁挂机才是诚实的答案，而它的保养价也反映了活儿更简单。",
+        },
+      ],
+      workTitle: "活儿怎么塞进营业时间",
+      workIntro: "三个习惯，让一次保养不至于吃掉一天营业额。",
+      work: [
+        {
+          title: "在卷门拉起之前",
+          body: "早上十点是店铺最冷清的时段，一台卡式机 60–90 分钟。化学清洗要两到三小时，所以排在周一或公共假期，而不是周六中午。",
+        },
+        {
+          title: "地面是铺起来，不只是扫一下",
+          body: "店里全是不能碰水的东西。布铺在库存和地面上，清洗用水全部接住，面板在班组收工前装回去 —— 不留给店主自己收尾。",
+        },
+        {
+          title: "面板是陈列的一部分",
+          body: "顾客会抬头看。干净的面板和格栅，才是这家店花这笔钱买到的东西；机器洗了、面板上还留着指印，就是做了一半。",
+        },
+      ],
+      scopeTitle: "店铺一次上门包含什么",
+      scopeIntro: "标准清单，按小空间配时，在一个营业上午内完成。",
+      scope: [
+        "清洗滤网并装回；面板与格栅内外擦净。",
+        "清洗室内蒸发器：常规保养干洗，化学清洗冲净。",
+        "清理接水盘并验证排水 —— 店屋的排水常常要穿过楼下那一家。",
+        "在后巷或窗台清洗室外冷凝器，作业前断开隔离开关。",
+        "检查并记录冷媒压力与运行电流。",
+        "保护好库存与地面、带走废水，收工前开机试运行。",
+      ],
+      excludedTitle: "标准上门之外",
+      excluded: [
+        "较新商场铺位的风管机与 VRV —— 勘查后报价。",
+        "电气作业、布线、配电箱升级 —— 记录报告，不由我们施工。",
+        "排水漏过后的吊顶修补，通常归业主的承包商。",
+      ],
+      priceTitle: "店铺的数字从哪里来",
+      priceBody:
+        "按台、按系统与匹数 —— 和住家用同一份价目表。四台机的店铺够不到批量阶梯，也不该被当成够到了来卖；批量价从二十台起，那是一栋楼，不是一家店。",
+      priceLinks: [
+        {
+          label: "天花卡式机匹数价格",
+          body: "店面卡式机：保养 RM 200–230，清洗 RM 230–270，按匹数计。",
+          key: "cassetteServicing",
+        },
+        {
+          label: "壁挂机匹数价格",
+          body: "后场壁挂机：1.0–1.5 匹保养 RM 120、清洗 RM 160；2.0–2.5 匹 RM 140 与 RM 210。",
+          key: "wallMountServicing",
+        },
+        {
+          label: "完整价目表",
+          body: "每一条已核准价格，含大修与安装 —— 如果机器已经过了「洗一洗」的阶段。",
+          key: "pricing",
+        },
+        {
+          label: "批量价，如果做成连锁",
+          body: "跨门店凑满二十台后，适用已公布的 20–49、50–99 每台单价。",
+          key: "bulkServicing",
+        },
+      ],
+      rhythmTitle: "店铺多久需要一次",
+      rhythm: [
+        "门朝街开着的店铺：每四个月一次保养，一年一次化学清洗。商场铺位门关着、空调整天跑：每六个月通常够了。",
+        "有两个时点比卡片上的日期更重要：节庆之前 —— 那时候店关不了；装修之后 —— 灰直接穿过了蒸发器。",
+      ],
+      faqTitle: "店铺空调常见问题",
+      faqs: [
+        {
+          question: "店里一台卡式机多少钱？",
+          answer:
+            "2.0–2.5 匹保养 RM 200，3.0–3.5 匹 RM 230；化学清洗 RM 230 与 RM 270。后场壁挂机保养 RM 120–140。",
+        },
+        {
+          question: "能赶在开门前来吗？",
+          answer:
+            "可以，而且这是常规做法。一台机器 60–90 分钟，保养排在八点到十点之间刚好；化学清洗要另约周一或清淡的日子。",
+        },
+        {
+          question: "我们算批量价吗？",
+          answer:
+            "四台不算。已公布的批量阶梯从二十台起，那规模是一栋楼。小店按单台价付；有多家门市的连锁可以把各店台数合起来进阶梯。",
+        },
+        {
+          question: "做完之后会滴到库存上吗？",
+          answer:
+            "每次上门都会清理并通水验证排水 —— 正因为被堵的排水管毁掉的是店内库存。如果排水本来就半堵，我们会说，而不是照洗一遍。",
+        },
+      ],
+      relatedTitle: "相关页面",
+      related: [
+        { label: "商业服务总览", key: "commercial" },
+        { label: "天花卡式机保养", key: "cassetteServicing" },
+        { label: "壁挂机保养", key: "wallMountServicing" },
+        { label: "购物中心保养", key: "shoppingMallMaintenance" },
+        { label: "完整价目表", key: "pricing" },
+      ],
+      quoteTitle: "把台数和开门时间发给我们",
+      quoteBody:
+        "告诉我们台数、机型，以及店里什么时候是空的。你会拿到每台固定价，和一个不会让你损失客人的时段。",
+      bookCta: "预约店铺保养",
+      quoteCta: "索取报价",
+      warranty: "开工前书面确认价格；施工保修一个月。",
+    },
+  },
+
+  factory: {
+    en: {
+      title: "Factory Aircond Maintenance",
+      description:
+        "Factory air-cond maintenance where the load is heat and the constraint is a shutdown window: office blocks and control rooms, with ducted plant quoted, not priced.",
+      eyebrow: "Segment · factories and workshops",
+      h1: "Factory air-cond maintenance, planned around production",
+      lead: "In a factory the air-cond is rarely cooling people who are sitting still. It is cooling an office block above the floor, a control room, a QC lab or a rest area — and the machine that matters is the one that stops production when it fails.",
+      intro: [
+        "Factory work splits in two. The offices, the guardhouse, the canteen and the meeting rooms run ordinary wall splits and cassettes at the published rates. The production floor is usually a different animal: ducted units, evaporative cooling, spot coolers or nothing at all, and much of it is surveyed and quoted rather than priced per unit.",
+        "This page is honest about that split, because a factory is where an over-promising contractor does the most damage. It also covers the practical part nobody enjoys: safety induction, permits, and a shutdown window that exists whether the schedule likes it or not.",
+      ],
+      stockTitle: "What a factory usually runs",
+      stockIntro:
+        "Three groups of equipment, and only the first two are priced from the published list.",
+      stock: [
+        {
+          title: "Office and admin blocks",
+          body: "Wall splits at 1.0–2.5 HP and cassettes at 2.0–3.5 HP, the same kit as any office. Servicing RM 120–230; chemical wash RM 160–270. This is the part that can be planned a year ahead.",
+        },
+        {
+          title: "Control rooms, QC labs and server rooms",
+          body: "Small, critical, and often kept cooler than comfort requires. A wall split here is servicing RM 120–140, and its failure is a production event rather than a comfort complaint — which is why these units get serviced on a fixed date, not when someone notices.",
+        },
+        {
+          title: "The production floor itself",
+          body: "Ducted units, evaporative coolers, ceiling-mounted industrial fans, sometimes nothing. These are surveyed and quoted: the scope depends on the plant, the height and the process, and no per-unit rate can honestly describe it.",
+        },
+      ],
+      workTitle: "How factory work is planned",
+      workIntro:
+        "Three constraints decide the shape of a factory job, and none of them is the cleaning.",
+      work: [
+        {
+          title: "Safety induction and permits, before the first visit",
+          body: "Most plants require an induction, PPE, a permit-to-work and a named supervisor. Sending the documents once and holding them on file is what stops a crew standing at the gate at eight in the morning.",
+        },
+        {
+          title: "A shutdown window, used properly",
+          body: "Where a unit serves a control room or a process area, the work happens in a planned stop, not a live one. That means everything on the list for that window is done in that window — the service, the drain, the readings and any small repair worth doing while the plant is down.",
+        },
+        {
+          title: "Heat load is not a servicing problem",
+          body: "A floor that is hot at three in the afternoon is a load and ventilation question. Cleaning the coil will not fix it, and saying so costs less than a second visit that does not either.",
+        },
+      ],
+      scopeTitle: "What a factory visit covers",
+      scopeIntro:
+        "The standard checklist on the units that are priced per unit, plus the readings a plant engineer actually wants.",
+      scope: [
+        "Filters washed and refitted; casing and blower cleaned.",
+        "Indoor coil cleaned, dry on a service and chemically flushed on a wash.",
+        "Drain pans cleared and drain lines proved — factory drains often run long and flat.",
+        "Cassette pumps and float switches tested where fitted.",
+        "Outdoor condensers cleaned where they sit: gantries, roof decks, plant rooms, sometimes with restricted access.",
+        "Readings per unit — gas pressure, running current — recorded against a label, not a description.",
+      ],
+      excludedTitle: "Surveyed and quoted separately",
+      excluded: [
+        "Ducted systems, air handling units and evaporative cooling on the production floor.",
+        "Chillers, process cooling and anything tied to a machine rather than a room.",
+        "Electrical infrastructure, DB work, and structural steel or roof penetrations.",
+      ],
+      priceTitle: "Where a factory's figures come from",
+      priceBody:
+        "Per unit for the office, lab and control-room kit — the same published list as everywhere else, with the bulk ladder from twenty units. The production floor is different: it is measured on site, quoted in writing, and never squeezed into a per-unit rate that would not survive the first week.",
+      priceLinks: [
+        {
+          label: "Wall-mounted capacity prices",
+          body: "Office and control-room splits: RM 120–170 to service, RM 160–250 to wash, by capacity.",
+          key: "wallMountServicing",
+        },
+        {
+          label: "Ceiling cassette capacity prices",
+          body: "Admin and meeting-room cassettes: RM 160–290 to service, RM 190–320 to wash.",
+          key: "cassetteServicing",
+        },
+        {
+          label: "Bulk rates from 20 units",
+          body: "A plant with twenty or more split units across its offices moves onto the published ladder.",
+          key: "bulkServicing",
+        },
+        {
+          label: "Corporate maintenance accounts",
+          body: "For groups running several plants, with one contact, one invoice and a record per site.",
+          key: "corporateMaintenance",
+        },
+      ],
+      rhythmTitle: "How often a factory needs it",
+      rhythm: [
+        "Offices and control rooms: a service every four months, more often in a plant with airborne dust or metal fines, because a loaded filter is a loaded coil within a season. Admin cassettes: every four to six months.",
+        "Line the servicing calendar up with the shutdown calendar that already exists. A factory that services during planned stops pays for cleaning; one that services during breakdowns pays for both cleaning and lost output.",
+      ],
+      faqTitle: "Factory air-cond questions",
+      faqs: [
+        {
+          question: "Do you service ducted units on the production floor?",
+          answer:
+            "We survey and quote them rather than price them per unit. The scope depends on the plant, the ductwork and the height, and an honest figure needs a look at the site.",
+        },
+        {
+          question: "Can your crew work inside a plant with permits?",
+          answer:
+            "Yes — induction, PPE, permit-to-work and a named supervisor are all normal for us. Send the requirements once and they stay on file for the account.",
+        },
+        {
+          question: "Do you work during shutdowns?",
+          answer:
+            "That is often the only sensible window. We plan the unit list for the stop in advance so everything that needs the plant down is done while it is down.",
+        },
+        {
+          question: "The floor is still hot after servicing — why?",
+          answer:
+            "Because heat load is not a cleaning problem. If the plant is under-capacity, poorly ventilated or full of heat-generating equipment, a clean coil cannot fix it, and we will say so rather than book another wash.",
+        },
+      ],
+      relatedTitle: "Related pages",
+      related: [
+        { label: "Commercial servicing overview", key: "commercial" },
+        { label: "Corporate air-cond maintenance", key: "corporateMaintenance" },
+        { label: "Bulk air-cond servicing", key: "bulkServicing" },
+        { label: "Warehouse maintenance", key: "warehouseMaintenance" },
+        { label: "Full price list", key: "pricing" },
+      ],
+      quoteTitle: "Send the plant layout and the shutdown calendar",
+      quoteBody:
+        "Tell us what runs in the offices and what runs on the floor, and when the plant stands still. You get a per-unit figure for the offices and a surveyed figure for the floor.",
+      bookCta: "Book a factory survey",
+      quoteCta: "Request a quotation",
+      warranty: "Price confirmed in writing before work; one-month workmanship warranty.",
+    },
+    ms: {
+      title: "Penyelenggaraan Aircond Kilang",
+      description:
+        "Penyelenggaraan aircond kilang di mana bebannya haba dan kekangannya tetingkap henti operasi: blok pejabat dan bilik kawalan, dengan loji ducted disebut harga.",
+      eyebrow: "Segmen · kilang dan bengkel",
+      h1: "Penyelenggaraan aircond kilang, dirancang mengikut pengeluaran",
+      lead: "Di kilang, aircond jarang menyejukkan orang yang duduk diam. Ia menyejukkan blok pejabat di atas lantai pengeluaran, bilik kawalan, makmal QC atau ruang rehat — dan mesin yang penting ialah yang menghentikan pengeluaran apabila ia rosak.",
+      intro: [
+        "Kerja kilang terbahagi dua. Pejabat, pondok pengawal, kantin dan bilik mesyuarat menggunakan unit dinding dan cassette biasa pada kadar yang diterbitkan. Lantai pengeluaran biasanya lain: unit ducted, penyejukan sejatan, penyejuk setempat atau tiada langsung, dan sebahagian besarnya ditinjau serta disebut harga dan bukan dinilai seunit.",
+        "Halaman ini jujur tentang pembahagian itu, kerana kilang ialah tempat kontraktor yang terlalu berjanji paling banyak merosakkan. Ia juga merangkumi bahagian praktikal yang tiada siapa suka: induksi keselamatan, permit, dan tetingkap henti operasi yang wujud sama ada jadual suka atau tidak.",
+      ],
+      stockTitle: "Apa yang biasanya ada di kilang",
+      stockIntro: "Tiga kumpulan peralatan, dan hanya dua yang pertama dinilai daripada senarai yang diterbitkan.",
+      stock: [
+        {
+          title: "Blok pejabat dan pentadbiran",
+          body: "Unit dinding 1.0–2.5 HP dan cassette 2.0–3.5 HP, kelengkapan yang sama seperti pejabat biasa. Servis RM 120–230; cuci kimia RM 160–270. Inilah bahagian yang boleh dirancang setahun lebih awal.",
+        },
+        {
+          title: "Bilik kawalan, makmal QC dan bilik pelayan",
+          body: "Kecil, kritikal, dan selalunya dikekalkan lebih sejuk daripada keperluan keselesaan. Unit dinding di sini RM 120–140 untuk servis, dan kegagalannya ialah peristiwa pengeluaran, bukan aduan keselesaan — sebab itu unit ini diservis pada tarikh tetap, bukan apabila ada orang perasan.",
+        },
+        {
+          title: "Lantai pengeluaran itu sendiri",
+          body: "Unit ducted, penyejuk sejatan, kipas industri siling, kadang-kadang tiada. Ini ditinjau dan disebut harga: skop bergantung pada loji, ketinggian dan proses, dan tiada kadar seunit boleh menggambarkannya dengan jujur.",
+        },
+      ],
+      workTitle: "Bagaimana kerja kilang dirancang",
+      workIntro: "Tiga kekangan menentukan bentuk kerja kilang, dan tiada satu pun daripadanya ialah pencucian.",
+      work: [
+        {
+          title: "Induksi keselamatan dan permit, sebelum lawatan pertama",
+          body: "Kebanyakan loji memerlukan induksi, PPE, permit kerja dan penyelia yang dinamakan. Menghantar dokumen sekali dan menyimpannya dalam fail itulah yang menghalang kru berdiri di pintu pagar pada pukul lapan pagi.",
+        },
+        {
+          title: "Tetingkap henti operasi, digunakan sepenuhnya",
+          body: "Jika unit melayani bilik kawalan atau kawasan proses, kerja dilakukan dalam henti yang dirancang, bukan yang sedang berjalan. Ini bermakna semua yang ada dalam senarai tetingkap itu disiapkan dalam tetingkap itu — servis, saliran, bacaan dan pembaikan kecil yang berbaloi dibuat semasa loji berhenti.",
+        },
+        {
+          title: "Beban haba bukan masalah servis",
+          body: "Lantai yang panas pada pukul tiga petang ialah persoalan beban dan pengudaraan. Mencuci gegelung tidak akan menyelesaikannya, dan menyatakan begitu lebih murah daripada lawatan kedua yang juga tidak menyelesaikannya.",
+        },
+      ],
+      scopeTitle: "Apa yang diliputi lawatan kilang",
+      scopeIntro:
+        "Senarai semak biasa pada unit yang dinilai seunit, serta bacaan yang benar-benar diperlukan jurutera loji.",
+      scope: [
+        "Penapis dibasuh dan dipasang semula; selongsong dan blower dibersihkan.",
+        "Gegelung dalam dibersihkan, kering pada servis dan dibilas kimia pada cucian.",
+        "Dulang takungan dibersihkan dan saluran dibuktikan — saliran kilang sering panjang dan mendatar.",
+        "Pam cassette dan suis apungan diuji jika dipasang.",
+        "Kondenser luar dibersihkan di tempatnya: gantri, dek bumbung, bilik loji, kadang-kadang dengan akses terhad.",
+        "Bacaan seunit — tekanan gas, arus berjalan — dicatat pada label, bukan pada keterangan.",
+      ],
+      excludedTitle: "Ditinjau dan disebut harga berasingan",
+      excluded: [
+        "Sistem ducted, unit pengendalian udara dan penyejukan sejatan di lantai pengeluaran.",
+        "Chiller, penyejukan proses dan apa-apa yang terikat pada mesin dan bukan pada bilik.",
+        "Infrastruktur elektrik, kerja DB, dan keluli struktur atau penembusan bumbung.",
+      ],
+      priceTitle: "Dari mana angka kilang datang",
+      priceBody:
+        "Seunit untuk kelengkapan pejabat, makmal dan bilik kawalan — senarai yang sama seperti di tempat lain, dengan tangga pukal dari dua puluh unit. Lantai pengeluaran berbeza: ia diukur di tapak, disebut harga secara bertulis, dan tidak pernah dimampatkan ke dalam kadar seunit yang tidak akan bertahan seminggu.",
+      priceLinks: [
+        {
+          label: "Harga kapasiti unit dinding",
+          body: "Unit dinding pejabat dan bilik kawalan: RM 120–170 untuk servis, RM 160–250 untuk cucian, mengikut kapasiti.",
+          key: "wallMountServicing",
+        },
+        {
+          label: "Harga kapasiti cassette siling",
+          body: "Cassette pentadbiran dan bilik mesyuarat: RM 160–290 untuk servis, RM 190–320 untuk cucian.",
+          key: "cassetteServicing",
+        },
+        {
+          label: "Kadar pukal dari 20 unit",
+          body: "Loji dengan dua puluh unit dinding atau lebih di pejabatnya beralih ke tangga yang diterbitkan.",
+          key: "bulkServicing",
+        },
+        {
+          label: "Akaun penyelenggaraan korporat",
+          body: "Untuk kumpulan yang mengendalikan beberapa loji, dengan satu kenalan, satu invois dan rekod setiap tapak.",
+          key: "corporateMaintenance",
+        },
+      ],
+      rhythmTitle: "Berapa kerap kilang memerlukannya",
+      rhythm: [
+        "Pejabat dan bilik kawalan: servis setiap empat bulan, lebih kerap di loji berdebu atau berhabuk logam, kerana penapis yang sarat menjadi gegelung yang sarat dalam satu musim. Cassette pentadbiran: setiap empat hingga enam bulan.",
+        "Selaraskan kalendar servis dengan kalendar henti operasi yang sudah ada. Kilang yang menservis semasa henti terancang membayar untuk pencucian; yang menservis semasa kerosakan membayar pencucian dan output yang hilang.",
+      ],
+      faqTitle: "Soalan aircond kilang",
+      faqs: [
+        {
+          question: "Adakah unit ducted di lantai pengeluaran diservis?",
+          answer:
+            "Kami meninjau dan menyebut harga, bukan menilai seunit. Skop bergantung pada loji, saluran dan ketinggian, dan angka yang jujur memerlukan tinjauan tapak.",
+        },
+        {
+          question: "Boleh kru bekerja di dalam loji dengan permit?",
+          answer:
+            "Boleh — induksi, PPE, permit kerja dan penyelia yang dinamakan semuanya biasa bagi kami. Hantar keperluan sekali dan ia kekal dalam fail akaun.",
+        },
+        {
+          question: "Adakah kerja semasa henti operasi?",
+          answer:
+            "Selalunya itulah satu-satunya tetingkap yang masuk akal. Kami merancang senarai unit untuk henti itu lebih awal supaya semua yang memerlukan loji berhenti disiapkan ketika ia berhenti.",
+        },
+        {
+          question: "Lantai masih panas selepas servis — mengapa?",
+          answer:
+            "Kerana beban haba bukan masalah pencucian. Jika loji kurang kapasiti, pengudaraan lemah atau penuh peralatan penghasil haba, gegelung bersih tidak dapat menyelesaikannya, dan kami akan berkata begitu daripada menempah cucian lain.",
+        },
+      ],
+      relatedTitle: "Halaman berkaitan",
+      related: [
+        { label: "Gambaran servis komersial", key: "commercial" },
+        { label: "Penyelenggaraan aircond korporat", key: "corporateMaintenance" },
+        { label: "Servis aircond pukal", key: "bulkServicing" },
+        { label: "Penyelenggaraan gudang", key: "warehouseMaintenance" },
+        { label: "Senarai harga penuh", key: "pricing" },
+      ],
+      quoteTitle: "Hantar susun atur loji dan kalendar henti",
+      quoteBody:
+        "Beritahu apa yang berjalan di pejabat dan apa yang berjalan di lantai, dan bila loji berhenti. Anda akan menerima angka seunit untuk pejabat dan angka bertinjau untuk lantai.",
+      bookCta: "Tempah tinjauan kilang",
+      quoteCta: "Minta sebut harga",
+      warranty: "Harga disahkan secara bertulis sebelum kerja; jaminan kerja sebulan.",
+    },
+    zh: {
+      title: "工厂空调保养服务",
+      description:
+        "工厂空调保养：负荷来自热量、限制来自停机窗口 —— 办公区与控制室按单价计价，风管机组只勘查报价。",
+      eyebrow: "场景 · 工厂与车间",
+      h1: "工厂空调保养，按生产节奏安排",
+      lead: "在工厂里，空调很少是在吹坐着不动的人。它吹的是生产线楼上的办公区、控制室、QC 实验室或休息区 —— 而真正要紧的是那台一坏就让生产停下来的机器。",
+      intro: [
+        "工厂的活儿分两种。办公区、保安亭、食堂和会议室用普通的壁挂机与卡式机，按已公布单价计价。生产车间是另一回事：风管机组、蒸发式降温、局部冷风机，或者干脆没有 —— 这一部分多数要勘查后报价，不按台计。",
+        "这一页把这个分界讲清楚，因为工厂正是「什么都能接」的承包商最容易出事的地方。它也讲那些没人爱听的实际部分：安全培训、作业许可，以及一个不管排期乐不乐意的停机窗口。",
+      ],
+      stockTitle: "工厂通常装的是什么",
+      stockIntro: "三类设备，只有前两类按已公布价目表计价。",
+      stock: [
+        {
+          title: "办公与行政楼",
+          body: "1.0–2.5 匹壁挂机与 2.0–3.5 匹卡式机，和普通办公室一样的配置。保养 RM 120–230，化学清洗 RM 160–270。这一块可以提前一年排。",
+        },
+        {
+          title: "控制室、QC 实验室与机房",
+          body: "面积小、关键，而且通常比舒适温度更低。这里的壁挂机保养 RM 120–140，它坏了是生产事件，不是舒适度投诉 —— 所以这些机器按固定日期做，不是等人发现。",
+        },
+        {
+          title: "生产车间本身",
+          body: "风管机组、蒸发式冷风机、工业吊扇，有时什么都没有。这些要勘查报价：范围取决于设备、层高与工艺，没有任何单台价能诚实地描述它。",
+        },
+      ],
+      workTitle: "工厂的活儿怎么排",
+      workIntro: "三个限制决定工厂作业的形状，而没有一个跟清洗有关。",
+      work: [
+        {
+          title: "安全培训与作业许可，在第一次上门之前",
+          body: "多数厂区要求入场培训、劳保用品、作业许可和一位具名主管。文件一次交齐存档，班组才不会在早上八点站在大门口。",
+        },
+        {
+          title: "停机窗口要用足",
+          body: "如果这台机器服务的是控制室或工艺区，活儿就得排在计划停机里，不是带病运行的时候。这意味着该窗口清单上的每一项都在窗口内做完 —— 保养、排水、读数，以及趁停机顺手值得做的小修。",
+        },
+        {
+          title: "热负荷不是保养问题",
+          body: "下午三点还热的车间，是负荷与通风的问题。洗蒸发器解决不了，直说也比再来一次同样解决不了的复查便宜。",
+        },
+      ],
+      scopeTitle: "工厂一次上门包含什么",
+      scopeIntro: "在按台计价的那批机器上执行标准清单，外加厂务工程师真正想要的读数。",
+      scope: [
+        "清洗滤网并装回；清理外壳与风轮。",
+        "清洗室内蒸发器：常规保养干洗，化学清洗冲净。",
+        "清理接水盘并验证排水 —— 工厂排水管常常又长又平。",
+        "有装水泵与浮子开关的卡式机，逐台测试。",
+        "在机器原位清洗室外冷凝器：管架、屋面、机房，有时进出受限。",
+        "逐台读数 —— 冷媒压力、运行电流 —— 记在机器编号上，而不是记在某段描述上。",
+      ],
+      excludedTitle: "单独勘查报价",
+      excluded: [
+        "生产车间的风管系统、空调箱与蒸发式降温设备。",
+        "冷水机组、工艺冷却，以及一切跟着机器而不是跟着房间走的设备。",
+        "电气基础设施、配电箱作业，以及钢结构或屋面开孔。",
+      ],
+      priceTitle: "工厂的数字从哪里来",
+      priceBody:
+        "办公、实验室与控制室的机器按台计价 —— 与其他页面同一份已公布价目表，二十台起进批量阶梯。生产车间不一样：现场量、书面报价，绝不硬塞进一个连第一周都撑不过的单台价里。",
+      priceLinks: [
+        {
+          label: "壁挂机匹数价格",
+          body: "办公区与控制室壁挂机：按匹数保养 RM 120–170，清洗 RM 160–250。",
+          key: "wallMountServicing",
+        },
+        {
+          label: "天花卡式机匹数价格",
+          body: "行政与会议室卡式机：保养 RM 160–290，清洗 RM 190–320。",
+          key: "cassetteServicing",
+        },
+        {
+          label: "20 台起的批量价",
+          body: "办公区凑满二十台分体机后，进入已公布的批量阶梯。",
+          key: "bulkServicing",
+        },
+        {
+          label: "企业维护账户",
+          body: "管理多个厂区的集团，一位联系人、一张发票，每个场地一份记录。",
+          key: "corporateMaintenance",
+        },
+      ],
+      rhythmTitle: "工厂多久需要一次",
+      rhythm: [
+        "办公区与控制室：每四个月一次；粉尘或金属屑多的厂区更勤，因为一个季度里，滤网吃满就等于蒸发器吃满。行政卡式机：每四到六个月。",
+        "把保养日历对齐到本来就存在的停机日历上。在计划停机时做保养的工厂，只为清洗付钱；在故障时做保养的，清洗和停产损失都要付。",
+      ],
+      faqTitle: "工厂空调常见问题",
+      faqs: [
+        {
+          question: "生产车间的风管机你们做吗？",
+          answer:
+            "我们勘查后报价，不按台计。范围取决于设备、风管和层高，诚实的数字得看过现场。",
+        },
+        {
+          question: "班组能按厂区规定带证作业吗？",
+          answer:
+            "可以 —— 入场培训、劳保用品、作业许可与具名主管，对我们都是常规。要求一次性发给我们，会留在账户档案里。",
+        },
+        {
+          question: "停机时能安排吗？",
+          answer:
+            "那往往也是唯一合理的窗口。我们会提前排好停机窗口的机器清单，让所有需要停机的项目在一次停机里完成。",
+        },
+        {
+          question: "保养完车间还是热，为什么？",
+          answer:
+            "因为热负荷不是清洗能解决的问题。设备容量不足、通风不良，或满是发热设备，干净的蒸发器也救不回来；我们会直说，而不是再卖一次清洗。",
+        },
+      ],
+      relatedTitle: "相关页面",
+      related: [
+        { label: "商业服务总览", key: "commercial" },
+        { label: "企业空调维护", key: "corporateMaintenance" },
+        { label: "空调批量服务", key: "bulkServicing" },
+        { label: "仓库保养", key: "warehouseMaintenance" },
+        { label: "完整价目表", key: "pricing" },
+      ],
+      quoteTitle: "把厂区布局和停机日历发给我们",
+      quoteBody:
+        "告诉我们办公区装什么、车间跑什么，以及厂区什么时候停。办公区给你每台价格，车间给你勘查后的数字。",
+      bookCta: "预约工厂勘查",
+      quoteCta: "索取报价",
+      warranty: "开工前书面确认价格；施工保修一个月。",
+    },
+  },
+
+  warehouse: {
+    en: {
+      title: "Warehouse Aircond Maintenance",
+      description:
+        "Warehouse air-cond maintenance told honestly: high ceilings, spot cooling reality, office and mezzanine units priced per unit, ducted and VRV quoted.",
+      eyebrow: "Segment · warehouses and logistics",
+      h1: "Warehouse air-cond maintenance, and what cooling a warehouse actually means",
+      lead: "Most warehouses are not air-conditioned, and the ones that are usually cool a small part of the floor: an office pod, a mezzanine, a dispatch desk. This page is about that reality rather than about selling cooling to a 12-metre ceiling.",
+      intro: [
+        "A 10,000 square metre warehouse loses more cooling through the roof and the loading doors than any split unit can replace. What people actually buy is spot cooling: a cassette over the packing bench, wall splits in the office and the mezzanine, and a unit in the security room that must not fail.",
+        "So the honest list is short. Those units are serviced at the published rates. Ducted systems, evaporative cooling and VRV are surveyed and quoted. And if a warehouse operator is being told a split unit will cool the racking, this page is the argument against it.",
+      ],
+      stockTitle: "What a warehouse actually runs",
+      stockIntro: "Three patterns, and the first is the one that matters most to operations.",
+      stock: [
+        {
+          title: "Office pods and dispatch desks",
+          body: "Wall splits at 1.0–2.5 HP and a cassette or two, exactly like an office. Servicing RM 120–230; chemical wash RM 160–270. This is the kit that keeps the people who run the warehouse comfortable.",
+        },
+        {
+          title: "Mezzanines and packing areas",
+          body: "Often a cassette at 2.0–3.5 HP trying to cover an open-sided mezzanine. It works when the space is enclosed and fails when it is not — a point worth settling before anyone buys a bigger unit.",
+        },
+        {
+          title: "Security and server rooms",
+          body: "One unit, small, and the only one whose failure stops everything: gate systems, cameras, the WMS. Serviced on a fixed date, not on a complaint.",
+        },
+      ],
+      workTitle: "How warehouse work is planned",
+      workIntro:
+        "Three practicalities, all of which turn up on the first visit if nobody plans them.",
+      work: [
+        {
+          title: "Access to height, agreed",
+          body: "A cassette at eight metres needs a scissor lift or a proper platform. That is arranged with the site, not improvised with a ladder, and it changes the shape of the day rather than the price of the unit.",
+        },
+        {
+          title: "Loading bay and gate times",
+          body: "Warehouses move freight on a schedule. The van needs a gate slot, and the crew needs a route through the racking that does not cross a forklift lane during peak dispatch.",
+        },
+        {
+          title: "Dust is the real load",
+          body: "Cardboard, shrink wrap and outside air mean filters load faster than in an office. A four-month service on a warehouse office can need filter washing in between — cheap, and it keeps the coil out of trouble.",
+        },
+      ],
+      scopeTitle: "What a warehouse visit covers",
+      scopeIntro:
+        "The standard checklist on the units that are priced per unit, with height access built into the plan.",
+      scope: [
+        "Filters washed and refitted; casing and blower cleaned.",
+        "Indoor coil cleaned — dry on a service, chemically flushed on a wash.",
+        "Drain pans cleared and drain lines proved; long horizontal runs are checked for fall.",
+        "Cassette pumps and float switches tested where fitted.",
+        "Outdoor condensers cleaned where they stand, often on a roof deck or against a wall in full sun.",
+        "Readings recorded per unit, and any unit that cannot cope with its space identified as a sizing problem, not a cleaning one.",
+      ],
+      excludedTitle: "Not offered, and said plainly",
+      excluded: [
+        "Whole-warehouse cooling — a split unit cannot do it, and we will not pretend otherwise.",
+        "Ducted, evaporative and VRV systems on the main floor — surveyed and quoted, or declined.",
+        "Cold rooms, freezer panels and process refrigeration — a specialist trade, not ours.",
+      ],
+      priceTitle: "Where a warehouse's figures come from",
+      priceBody:
+        "Per unit, by system and capacity, from the same published list. A warehouse rarely reaches twenty units, so the single-unit rate applies — unless the operator runs several sites, where the bulk ladder can apply across them.",
+      priceLinks: [
+        {
+          label: "Wall-mounted capacity prices",
+          body: "Office and gatehouse splits: RM 120–170 to service, RM 160–250 to wash, by capacity.",
+          key: "wallMountServicing",
+        },
+        {
+          label: "Ceiling cassette capacity prices",
+          body: "Packing-area and mezzanine cassettes: RM 160–290 to service, RM 190–320 to wash.",
+          key: "cassetteServicing",
+        },
+        {
+          label: "Bulk rates from 20 units",
+          body: "Where an operator runs several sites, the published 20–49 and 50–99 rates apply per unit.",
+          key: "bulkServicing",
+        },
+        {
+          label: "Full price list",
+          body: "Every approved row, including installation, if a mezzanine is being enclosed and needs a unit.",
+          key: "pricing",
+        },
+      ],
+      rhythmTitle: "How often a warehouse needs it",
+      rhythm: [
+        "Office pods and mezzanines in daily use: a service every four months and a wash once a year, with filter washing in between. A security room unit: every four months, because its failure is not a comfort issue.",
+        "Book around peak season rather than in it. December and the festive peaks are when a warehouse cannot have a crew in the aisle, and January is when the dust has settled.",
+      ],
+      faqTitle: "Warehouse air-cond questions",
+      faqs: [
+        {
+          question: "Can you cool the whole warehouse?",
+          answer:
+            "With split units, no — and anyone who says yes is selling you a unit that will run all day and still lose. Spot cooling over work areas is what works, and what we will quote.",
+        },
+        {
+          question: "Do you work at height?",
+          answer:
+            "Yes, with a scissor lift or platform arranged through the site. That is planned on the survey, not improvised on the day, and it is part of how the visit is scheduled.",
+        },
+        {
+          question: "What about the cold room?",
+          answer:
+            "Cold rooms and freezer panels are a specialist refrigeration trade. We do not service them, and we would rather say so than send a crew that has never worked on one.",
+        },
+        {
+          question: "The mezzanine is still warm — can a bigger unit fix it?",
+          answer:
+            "Only if the mezzanine is enclosed. An open side means the cool air leaves as fast as it is made; the fix is screening or a different layout, not a larger unit.",
+        },
+      ],
+      relatedTitle: "Related pages",
+      related: [
+        { label: "Commercial servicing overview", key: "commercial" },
+        { label: "Factory maintenance", key: "factoryMaintenance" },
+        { label: "Wall-mounted servicing", key: "wallMountServicing" },
+        { label: "Ceiling cassette servicing", key: "cassetteServicing" },
+        { label: "Full price list", key: "pricing" },
+      ],
+      quoteTitle: "Send the layout and where people actually work",
+      quoteBody:
+        "Tell us what is enclosed, where the desks and benches are, and how high the units sit. You get a per-unit figure and an honest answer about what a split unit can and cannot do.",
+      bookCta: "Book a warehouse visit",
+      quoteCta: "Request a quotation",
+      warranty: "Price confirmed in writing before work; one-month workmanship warranty.",
+    },
+    ms: {
+      title: "Penyelenggaraan Aircond Gudang",
+      description:
+        "Penyelenggaraan aircond gudang secara jujur: siling tinggi, realiti penyejukan setempat, unit pejabat dan mezanin dinilai seunit, ducted dan VRV disebut harga.",
+      eyebrow: "Segmen · gudang dan logistik",
+      h1: "Penyelenggaraan aircond gudang, dan apa ertinya menyejukkan gudang",
+      lead: "Kebanyakan gudang tidak berhawa dingin, dan yang berhawa dingin biasanya menyejukkan sebahagian kecil lantai: petak pejabat, mezanin, meja penghantaran. Halaman ini tentang realiti itu, bukan tentang menjual penyejukan untuk siling dua belas meter.",
+      intro: [
+        "Gudang 10,000 meter persegi kehilangan lebih banyak penyejukan melalui bumbung dan pintu punggah daripada yang boleh diganti oleh mana-mana unit pisah. Yang orang sebenarnya beli ialah penyejukan setempat: cassette di atas meja pembungkusan, unit dinding di pejabat dan mezanin, dan satu unit di bilik keselamatan yang tidak boleh rosak.",
+        "Jadi senarai jujurnya pendek. Unit itu diservis pada kadar yang diterbitkan. Sistem ducted, penyejukan sejatan dan VRV ditinjau serta disebut harga. Dan jika pengendali gudang diberitahu bahawa satu unit pisah akan menyejukkan rak, halaman ini ialah hujah menentangnya.",
+      ],
+      stockTitle: "Apa yang sebenarnya ada di gudang",
+      stockIntro: "Tiga corak, dan yang pertama paling penting bagi operasi.",
+      stock: [
+        {
+          title: "Petak pejabat dan meja penghantaran",
+          body: "Unit dinding 1.0–2.5 HP dan satu dua cassette, sama seperti pejabat. Servis RM 120–230; cuci kimia RM 160–270. Inilah kelengkapan yang menjaga keselesaan orang yang mengendalikan gudang.",
+        },
+        {
+          title: "Mezanin dan kawasan pembungkusan",
+          body: "Selalunya cassette 2.0–3.5 HP cuba meliputi mezanin terbuka. Ia berkesan apabila ruang tertutup dan gagal apabila tidak — perkara yang wajar diselesaikan sebelum sesiapa membeli unit lebih besar.",
+        },
+        {
+          title: "Bilik keselamatan dan pelayan",
+          body: "Satu unit, kecil, dan satu-satunya yang kegagalannya menghentikan semuanya: sistem pagar, kamera, WMS. Diservis pada tarikh tetap, bukan pada aduan.",
+        },
+      ],
+      workTitle: "Bagaimana kerja gudang dirancang",
+      workIntro: "Tiga perkara praktikal, semuanya muncul pada lawatan pertama jika tiada siapa merancangnya.",
+      work: [
+        {
+          title: "Akses ke ketinggian, dipersetujui",
+          body: "Cassette pada lapan meter memerlukan scissor lift atau platform yang betul. Itu diatur dengan tapak, bukan diimprovisasi dengan tangga, dan ia mengubah bentuk hari itu dan bukan harga unit.",
+        },
+        {
+          title: "Tempat punggah dan waktu pagar",
+          body: "Gudang menggerakkan kargo mengikut jadual. Van memerlukan slot pagar, dan kru memerlukan laluan melalui rak yang tidak melintasi lorong forklift semasa penghantaran puncak.",
+        },
+        {
+          title: "Habuk ialah beban sebenar",
+          body: "Kadbod, plastik bungkus dan udara luar menyebabkan penapis lebih cepat sarat daripada di pejabat. Servis setiap empat bulan di pejabat gudang mungkin memerlukan basuh penapis di antaranya — murah, dan ia menjaga gegelung.",
+        },
+      ],
+      scopeTitle: "Apa yang diliputi lawatan gudang",
+      scopeIntro:
+        "Senarai semak biasa pada unit yang dinilai seunit, dengan akses ketinggian dimasukkan dalam pelan.",
+      scope: [
+        "Penapis dibasuh dan dipasang semula; selongsong dan blower dibersihkan.",
+        "Gegelung dalam dibersihkan — kering pada servis, dibilas kimia pada cucian.",
+        "Dulang takungan dibersihkan dan saluran dibuktikan; laluan mendatar yang panjang diperiksa kejatuhannya.",
+        "Pam cassette dan suis apungan diuji jika dipasang.",
+        "Kondenser luar dibersihkan di tempatnya, selalunya di dek bumbung atau menentang dinding dalam matahari penuh.",
+        "Bacaan dicatat seunit, dan mana-mana unit yang tidak mampu menampung ruangnya dikenal pasti sebagai masalah saiz, bukan masalah pencucian.",
+      ],
+      excludedTitle: "Tidak ditawarkan, dan dinyatakan terus",
+      excluded: [
+        "Penyejukan seluruh gudang — unit pisah tidak mampu, dan kami tidak akan berpura-pura sebaliknya.",
+        "Sistem ducted, sejatan dan VRV di lantai utama — ditinjau dan disebut harga, atau ditolak.",
+        "Bilik sejuk, panel penyejuk beku dan penyejukan proses — bidang pakar, bukan kami.",
+      ],
+      priceTitle: "Dari mana angka gudang datang",
+      priceBody:
+        "Seunit, mengikut sistem dan kapasiti, daripada senarai yang diterbitkan. Gudang jarang mencapai dua puluh unit, jadi kadar unit tunggal terpakai — kecuali pengendali mempunyai beberapa tapak, di mana tangga pukal boleh terpakai merentasnya.",
+      priceLinks: [
+        {
+          label: "Harga kapasiti unit dinding",
+          body: "Unit dinding pejabat dan pondok pagar: RM 120–170 untuk servis, RM 160–250 untuk cucian, mengikut kapasiti.",
+          key: "wallMountServicing",
+        },
+        {
+          label: "Harga kapasiti cassette siling",
+          body: "Cassette kawasan pembungkusan dan mezanin: RM 160–290 untuk servis, RM 190–320 untuk cucian.",
+          key: "cassetteServicing",
+        },
+        {
+          label: "Kadar pukal dari 20 unit",
+          body: "Jika pengendali mempunyai beberapa tapak, kadar 20–49 dan 50–99 yang diterbitkan dikenakan seunit.",
+          key: "bulkServicing",
+        },
+        {
+          label: "Senarai harga penuh",
+          body: "Setiap baris yang diluluskan, termasuk pemasangan, jika mezanin hendak ditutup dan memerlukan unit.",
+          key: "pricing",
+        },
+      ],
+      rhythmTitle: "Berapa kerap gudang memerlukannya",
+      rhythm: [
+        "Petak pejabat dan mezanin yang digunakan setiap hari: servis setiap empat bulan dan cucian sekali setahun, dengan basuh penapis di antaranya. Unit bilik keselamatan: setiap empat bulan, kerana kegagalannya bukan soal keselesaan.",
+        "Tempah di sekeliling musim puncak, bukan di dalamnya. Disember dan puncak perayaan ialah waktu gudang tidak boleh ada kru di lorong, dan Januari ialah waktu habuk sudah reda.",
+      ],
+      faqTitle: "Soalan aircond gudang",
+      faqs: [
+        {
+          question: "Boleh sejukkan seluruh gudang?",
+          answer:
+            "Dengan unit pisah, tidak — dan sesiapa yang berkata boleh sedang menjual unit yang akan berjalan sepanjang hari dan masih kalah. Penyejukan setempat di kawasan kerja itulah yang berkesan, dan itulah yang kami sebut harga.",
+        },
+        {
+          question: "Adakah kerja pada ketinggian?",
+          answer:
+            "Ya, dengan scissor lift atau platform yang diatur melalui tapak. Itu dirancang semasa tinjauan, bukan diimprovisasi pada hari itu, dan ia sebahagian daripada cara lawatan dijadualkan.",
+        },
+        {
+          question: "Bagaimana dengan bilik sejuk?",
+          answer:
+            "Bilik sejuk dan panel penyejuk beku ialah bidang penyejukan pakar. Kami tidak menyervisnya, dan lebih baik berkata begitu daripada menghantar kru yang tidak pernah mengendalikannya.",
+        },
+        {
+          question: "Mezanin masih panas — boleh unit lebih besar menyelesaikannya?",
+          answer:
+            "Hanya jika mezanin itu tertutup. Bahagian terbuka bermakna udara sejuk keluar sepantas ia dihasilkan; penyelesaiannya ialah skrin atau susun atur berbeza, bukan unit lebih besar.",
+        },
+      ],
+      relatedTitle: "Halaman berkaitan",
+      related: [
+        { label: "Gambaran servis komersial", key: "commercial" },
+        { label: "Penyelenggaraan kilang", key: "factoryMaintenance" },
+        { label: "Servis unit dinding", key: "wallMountServicing" },
+        { label: "Servis cassette siling", key: "cassetteServicing" },
+        { label: "Senarai harga penuh", key: "pricing" },
+      ],
+      quoteTitle: "Hantar susun atur dan tempat orang sebenarnya bekerja",
+      quoteBody:
+        "Beritahu apa yang tertutup, di mana meja dan meja kerja berada, dan setinggi mana unit dipasang. Anda akan menerima angka seunit dan jawapan jujur tentang apa yang unit pisah boleh dan tidak boleh lakukan.",
+      bookCta: "Tempah lawatan gudang",
+      quoteCta: "Minta sebut harga",
+      warranty: "Harga disahkan secara bertulis sebelum kerja; jaminan kerja sebulan.",
+    },
+    zh: {
+      title: "仓库空调保养服务",
+      description:
+        "实话实说的仓库空调保养：层高很高、局部降温才是现实，办公与夹层机器按台计价，风管机与 VRV 勘查后报价。",
+      eyebrow: "场景 · 仓库与物流",
+      h1: "仓库空调保养，以及「给仓库降温」到底是什么意思",
+      lead: "多数仓库根本没有空调；有空调的，通常也只管一小块地方：一个办公隔间、一层夹层、一张发货台。这一页讲的是这个现实，而不是把降温卖给十二米高的屋面。",
+      intro: [
+        "一万平方米的仓库，从屋面和卸货门跑掉的冷量，没有任何分体机补得回来。人们真正买的其实是局部降温：打包台上方一台卡式机、办公区和夹层几台壁挂机，还有保安室里那台绝不能坏的机器。",
+        "所以诚实的清单很短。这些机器按已公布单价保养。风管系统、蒸发式降温与 VRV 勘查后报价。如果有人告诉仓库经营者「一台分体机就能吹凉货架」，这一页就是反对它的理由。",
+      ],
+      stockTitle: "仓库里实际装的是什么",
+      stockIntro: "三种情况，第一种对运营最重要。",
+      stock: [
+        {
+          title: "办公隔间与发货台",
+          body: "1.0–2.5 匹壁挂机，加一两台卡式机，和办公室一样。保养 RM 120–230，化学清洗 RM 160–270。这才是让管仓库的人坐得住的那批设备。",
+        },
+        {
+          title: "夹层与打包区",
+          body: "常见是用一台 2.0–3.5 匹卡式机去管一侧敞开的夹层。空间封闭时它有用，敞开时它没用 —— 这件事应该在有人买更大的机器之前先解决。",
+        },
+        {
+          title: "保安室与机房",
+          body: "一台、面积小，却是唯一一台坏了会停掉全部东西的机器：道闸、监控、WMS。按固定日期保养，不等投诉。",
+        },
+      ],
+      workTitle: "仓库作业怎么排",
+      workIntro: "三件实务。没人提前规划的话，三件都会在第一次上门时一起出现。",
+      work: [
+        {
+          title: "高处怎么上去，事先谈好",
+          body: "八米高的卡式机要剪叉车或像话的平台。这是跟场地协调出来的，不是拿把梯子凑合；它改变的是那一天的排法，而不是那台机器的价钱。",
+        },
+        {
+          title: "卸货位与道闸时段",
+          body: "仓库的货按点走。货车要一个道闸时段，班组要一条不横穿叉车通道、也不撞上发货高峰的路线。",
+        },
+        {
+          title: "灰才是真正的负荷",
+          body: "纸箱、缠绕膜和室外空气，让滤网比办公室更快吃满。仓库办公区的四个月保养，中间可能需要自己洗一次滤网 —— 便宜，而且能让蒸发器不出事。",
+        },
+      ],
+      scopeTitle: "仓库一次上门包含什么",
+      scopeIntro: "按台计价的那批机器执行标准清单，高处进出写进方案。",
+      scope: [
+        "清洗滤网并装回；清理外壳与风轮。",
+        "清洗室内蒸发器：常规保养干洗，化学清洗冲净。",
+        "清理接水盘并验证排水；长距离水平管要检查坡度。",
+        "有装水泵与浮子开关的卡式机，逐台测试。",
+        "在机器原位清洗室外冷凝器，常在屋面或整天暴晒的墙边。",
+        "逐台记录读数；如果某台确实带不动它的空间，会明确写成「选型问题」，而不是「没洗干净」。",
+      ],
+      excludedTitle: "不做，就直说",
+      excluded: [
+        "整仓降温 —— 分体机做不到，我们不会顺着说可以。",
+        "主仓区的风管、蒸发式降温与 VRV —— 勘查后报价，或者直接谢绝。",
+        "冷库、冻库板与工艺制冷 —— 专业制冷工种，不是我们。",
+      ],
+      priceTitle: "仓库的数字从哪里来",
+      priceBody:
+        "按台、按系统与匹数，来自同一份已公布价目表。仓库很少凑到二十台，所以按单台价 —— 除非一家经营者管多个场地，那就可以跨场地进批量阶梯。",
+      priceLinks: [
+        {
+          label: "壁挂机匹数价格",
+          body: "办公区与门岗壁挂机：按匹数保养 RM 120–170，清洗 RM 160–250。",
+          key: "wallMountServicing",
+        },
+        {
+          label: "天花卡式机匹数价格",
+          body: "打包区与夹层卡式机：保养 RM 160–290，清洗 RM 190–320。",
+          key: "cassetteServicing",
+        },
+        {
+          label: "20 台起的批量价",
+          body: "一家经营者有多个场地时，已公布的 20–49、50–99 每台单价可以跨场地适用。",
+          key: "bulkServicing",
+        },
+        {
+          label: "完整价目表",
+          body: "每一条已核准价格，含安装 —— 如果夹层要封起来、需要加一台机器。",
+          key: "pricing",
+        },
+      ],
+      rhythmTitle: "仓库多久需要一次",
+      rhythm: [
+        "每天在用的办公隔间与夹层：每四个月一次保养、一年一次清洗，中间自己洗滤网。保安室那台：每四个月一次，因为它坏掉不是舒适度问题。",
+        "围着旺季排，别排在旺季里。十二月和节庆高峰是仓库绝不能有班组在货架间走动的时候，而一月是灰落定的时候。",
+      ],
+      faqTitle: "仓库空调常见问题",
+      faqs: [
+        {
+          question: "能把整个仓库吹凉吗？",
+          answer:
+            "用分体机不行 —— 说可以的人，卖给你的是一台整天转还是压不住的机器。真正有用、我们也会报价的，是工作区上方的局部降温。",
+        },
+        {
+          question: "你们做高处作业吗？",
+          answer:
+            "做，用剪叉车或平台，通过场地协调。这是勘查时规划的，不是当天现场凑的，也是排期的一部分。",
+        },
+        {
+          question: "冷库呢？",
+          answer:
+            "冷库和冻库板属于专业制冷工种。我们不做，也不如直说，而不是派一组从没碰过的人过去。",
+        },
+        {
+          question: "夹层还是热，换大一点的机器能解决吗？",
+          answer:
+            "只有夹层封闭起来才行。侧面敞着，冷气造多少跑多少；解决办法是加隔断或改布局，不是换更大的机器。",
+        },
+      ],
+      relatedTitle: "相关页面",
+      related: [
+        { label: "商业服务总览", key: "commercial" },
+        { label: "工厂保养", key: "factoryMaintenance" },
+        { label: "壁挂机保养", key: "wallMountServicing" },
+        { label: "天花卡式机保养", key: "cassetteServicing" },
+        { label: "完整价目表", key: "pricing" },
+      ],
+      quoteTitle: "把布局和人真正在工作的地方发给我们",
+      quoteBody:
+        "告诉我们哪些区域是封闭的、办公桌和操作台在哪里、机器装多高。你会拿到每台价格，还有一句关于分体机能做与不能做的实话。",
+      bookCta: "预约仓库上门",
+      quoteCta: "索取报价",
+      warranty: "开工前书面确认价格；施工保修一个月。",
+    },
+  },
+
+  school: {
+    en: {
+      title: "School Aircond Servicing",
+      description:
+        "School and tuition-centre air-cond servicing in the holidays: classroom cassettes, safety around children, budget-ready quotes and a record for administrators.",
+      eyebrow: "Segment · schools and tuition centres",
+      h1: "School air-cond servicing, done in the holidays",
+      lead: "A school has one useful window: the holidays. Everything else about the job — the classroom cassettes, the staffroom splits, the safety rules around children — is planned backwards from that month.",
+      intro: [
+        "Classrooms in Malaysian schools and tuition centres run cassettes, usually 2.0–2.5 HP or 3.0–3.5 HP, four to a block or one per room. They run six hours a day, five days a week, with thirty people in the room and the door opening every forty minutes — and they are almost never serviced while the children are there.",
+        "That makes school work a scheduling exercise with a hard deadline. This page is for the administrators and bursars who arrange it, and for the tuition centres that have the same problem on a smaller scale.",
+      ],
+      stockTitle: "What a school usually runs",
+      stockIntro: "Three groups, and the first is where most of the units and most of the budget sit.",
+      stock: [
+        {
+          title: "Classroom cassettes",
+          body: "2.0–2.5 HP or 3.0–3.5 HP, one per room or shared between two. Servicing RM 200 or RM 230; chemical wash RM 230 or RM 270. With thirty children in the room, a coil that is holding dust is felt by everyone in it.",
+        },
+        {
+          title: "Staffroom, office and library splits",
+          body: "Wall units at 1.0–2.5 HP, used by adults through the day. Servicing RM 120–140; a wash RM 160–210. These are the easiest units to book, because nobody has to empty a class.",
+        },
+        {
+          title: "Labs, computer rooms and the hall",
+          body: "Computer rooms need steady cooling and keep it running after hours. Halls often have the largest cassette in the school and are used least — which is exactly why they get forgotten until speech day.",
+        },
+      ],
+      workTitle: "How school work is planned",
+      workIntro: "Three things a school needs settled before the holidays start, not during them.",
+      work: [
+        {
+          title: "A unit list and a room-by-room plan",
+          body: "The plan says which rooms on which days, so the clerk of works knows where the crew is and the cleaners know which rooms not to lock. Without it, a two-week window is spent finding keys.",
+        },
+        {
+          title: "Child safety, treated as a rule not a courtesy",
+          body: "No work in an occupied classroom. Where a holiday programme is running, the block being serviced is separated from the one in use, tools are never left in a corridor, and the crew is briefed on who is on site.",
+        },
+        {
+          title: "One quote the bursar can file",
+          body: "A per-unit figure by room type, in writing, before the work starts. A school that gets one number for sixty units gets it approved; a school that gets forty texts does not.",
+        },
+      ],
+      scopeTitle: "What a school visit covers",
+      scopeIntro: "The standard checklist per unit, plus the parts a school actually notices when term restarts.",
+      scope: [
+        "Filters washed and refitted — the single biggest improvement to classroom air for the money.",
+        "Indoor coil cleaned, dry on a service and chemically flushed on a wash.",
+        "Drain pan cleared and drain line proved, so a ceiling tile above a desk does not stain in week two.",
+        "Cassette pumps and float switches tested.",
+        "Outdoor condensers cleaned — often stacked in a service yard behind the block.",
+        "A per-room list of what was done and what needs budget next, written for the file rather than for us.",
+      ],
+      excludedTitle: "Outside a standard visit",
+      excluded: [
+        "Electrical work, wiring and DB upgrades — reported and quoted separately, and usually a separate budget line.",
+        "Ceiling and roof repairs after a drain leak, which belong to the school's own contractor.",
+        "Ducted systems and hall air handling — surveyed and quoted.",
+      ],
+      priceTitle: "Where a school's figures come from",
+      priceBody:
+        "Per unit, by system and capacity, from the published list. A school of sixty units reaches the bulk ladder, so the 20–49 and 50–99 rates apply per unit — which is usually what makes a holiday programme affordable in one budget line.",
+      priceLinks: [
+        {
+          label: "Ceiling cassette capacity prices",
+          body: "Classroom cassettes: RM 200–230 to service and RM 230–270 to wash, depending on whether they are 2.0–2.5 or 3.0–3.5 HP.",
+          key: "cassetteServicing",
+        },
+        {
+          label: "Wall-mounted capacity prices",
+          body: "Staffroom and office splits: RM 120–140 to service and RM 160–210 to wash.",
+          key: "wallMountServicing",
+        },
+        {
+          label: "Bulk rates from 20 units",
+          body: "The published 20–49 and 50–99 rates per unit, which is what a holiday programme usually runs on.",
+          key: "bulkServicing",
+        },
+        {
+          label: "Annual maintenance packages",
+          body: "Fixed annual packages from RM 399, useful when a school wants a known figure in next year's budget.",
+          key: "maintenanceContract",
+        },
+      ],
+      rhythmTitle: "How often a school needs it",
+      rhythm: [
+        "Classroom cassettes: a service every four months and a wash once a year, done in the two long holidays. Staffroom and office splits: twice a year is usually enough.",
+        "The practical rhythm is one long holiday for a wash programme and one short holiday for the units that were flagged. Anything that needs both is planned a year ahead, because a school cannot move its term dates.",
+      ],
+      faqTitle: "School air-cond questions",
+      faqs: [
+        {
+          question: "Can you work during term time?",
+          answer:
+            "Only in unoccupied rooms — the staffroom after hours, a lab on a day it is free. Classroom work is done in the holidays, because a crew and thirty children do not belong in the same room.",
+        },
+        {
+          question: "How do we get a budget figure approved?",
+          answer:
+            "You get a written per-unit quote by room type before work starts, and a report afterwards. A single figure for the whole programme is what a bursar can put in front of a board.",
+        },
+        {
+          question: "Do you need supervision on site?",
+          answer:
+            "A named contact who can open rooms and sign the sheet at the end of the day is enough. If a holiday programme is running, someone from the school should be on site — for the children, and for our crew.",
+        },
+        {
+          question: "Can you service the hall before speech day?",
+          answer:
+            "Yes, and it is worth booking early: the hall unit is usually the largest and the least used, which means it is the one most likely to have a problem nobody has noticed.",
+        },
+      ],
+      relatedTitle: "Related pages",
+      related: [
+        { label: "Commercial servicing overview", key: "commercial" },
+        { label: "Ceiling cassette servicing", key: "cassetteServicing" },
+        { label: "Bulk air-cond servicing", key: "bulkServicing" },
+        { label: "Maintenance contracts", key: "maintenanceContract" },
+        { label: "Full price list", key: "pricing" },
+      ],
+      quoteTitle: "Send the room list before the holidays",
+      quoteBody:
+        "Tell us how many rooms, what type of unit is in each, and which weeks the school is empty. You get a written per-unit quote and a room-by-room plan the office can follow.",
+      bookCta: "Book a holiday servicing programme",
+      quoteCta: "Request a quotation",
+      warranty: "Price confirmed in writing before work; one-month workmanship warranty.",
+    },
+    ms: {
+      title: "Servis Aircond Sekolah",
+      description:
+        "Servis aircond sekolah dan pusat tuisyen pada musim cuti: cassette bilik darjah, keselamatan kanak-kanak, sebut harga untuk bajet dan rekod untuk pentadbir.",
+      eyebrow: "Segmen · sekolah dan pusat tuisyen",
+      h1: "Servis aircond sekolah, dibuat pada musim cuti",
+      lead: "Sekolah hanya mempunyai satu tetingkap berguna: musim cuti. Semua yang lain tentang kerja itu — cassette bilik darjah, unit dinding bilik guru, peraturan keselamatan kanak-kanak — dirancang bermula daripada bulan itu.",
+      intro: [
+        "Bilik darjah di sekolah dan pusat tuisyen Malaysia menggunakan cassette, biasanya 2.0–2.5 HP atau 3.0–3.5 HP, satu bagi setiap bilik. Ia berjalan enam jam sehari, lima hari seminggu, dengan tiga puluh orang dalam bilik dan pintu dibuka setiap empat puluh minit — dan hampir tidak pernah diservis ketika murid ada.",
+        "Itu menjadikan kerja sekolah satu latihan penjadualan dengan tarikh akhir yang keras. Halaman ini untuk pentadbir dan bendahari yang mengaturnya, serta pusat tuisyen yang menghadapi masalah sama pada skala lebih kecil.",
+      ],
+      stockTitle: "Apa yang biasanya ada di sekolah",
+      stockIntro: "Tiga kumpulan, dan yang pertama menempatkan sebahagian besar unit dan sebahagian besar bajet.",
+      stock: [
+        {
+          title: "Cassette bilik darjah",
+          body: "2.0–2.5 HP atau 3.0–3.5 HP, satu setiap bilik. Servis RM 200 atau RM 230; cuci kimia RM 230 atau RM 270. Dengan tiga puluh murid dalam bilik, gegelung yang menyimpan habuk dirasai semua orang di dalamnya.",
+        },
+        {
+          title: "Unit dinding bilik guru, pejabat dan perpustakaan",
+          body: "1.0–2.5 HP, digunakan orang dewasa sepanjang hari. Servis RM 120–140; cucian RM 160–210. Inilah unit paling mudah ditempah, kerana tiada kelas perlu dikosongkan.",
+        },
+        {
+          title: "Makmal, bilik komputer dan dewan",
+          body: "Bilik komputer memerlukan penyejukan yang stabil dan berjalan selepas waktu sekolah. Dewan selalunya mempunyai cassette terbesar dan paling jarang digunakan — justeru itu ia dilupakan sehingga hari penyampaian hadiah.",
+        },
+      ],
+      workTitle: "Bagaimana kerja sekolah dirancang",
+      workIntro: "Tiga perkara yang perlu diselesaikan sekolah sebelum cuti bermula, bukan semasa cuti.",
+      work: [
+        {
+          title: "Senarai unit dan pelan bilik demi bilik",
+          body: "Pelan menyatakan bilik mana pada hari mana, supaya kerani kerja tahu di mana kru berada dan pencuci tahu bilik mana jangan dikunci. Tanpanya, tetingkap dua minggu dihabiskan untuk mencari kunci.",
+        },
+        {
+          title: "Keselamatan kanak-kanak, sebagai peraturan bukan budi",
+          body: "Tiada kerja dalam bilik darjah yang sedang digunakan. Jika program cuti berjalan, blok yang diservis diasingkan daripada blok yang digunakan, alat tidak pernah ditinggalkan di koridor, dan kru dimaklumkan siapa yang ada di tapak.",
+        },
+        {
+          title: "Satu sebut harga yang boleh difailkan bendahari",
+          body: "Angka seunit mengikut jenis bilik, secara bertulis, sebelum kerja bermula. Sekolah yang menerima satu angka untuk enam puluh unit akan meluluskannya; yang menerima empat puluh mesej tidak.",
+        },
+      ],
+      scopeTitle: "Apa yang diliputi lawatan sekolah",
+      scopeIntro: "Senarai semak biasa seunit, serta bahagian yang sekolah benar-benar perhatikan apabila penggal bermula.",
+      scope: [
+        "Penapis dibasuh dan dipasang semula — penambahbaikan terbesar kepada udara bilik darjah untuk wang yang dibelanjakan.",
+        "Gegelung dalam dibersihkan, kering pada servis dan dibilas kimia pada cucian.",
+        "Dulang takungan dibersihkan dan saluran dibuktikan, supaya jubin siling di atas meja tidak berbekas pada minggu kedua.",
+        "Pam cassette dan suis apungan diuji.",
+        "Kondenser luar dibersihkan — selalunya bertindan di ruang servis di belakang blok.",
+        "Senarai bilik demi bilik tentang apa yang dilakukan dan apa yang perlu bajet seterusnya, ditulis untuk fail, bukan untuk kami.",
+      ],
+      excludedTitle: "Di luar lawatan standard",
+      excluded: [
+        "Kerja elektrik, pendawaian dan naik taraf DB — dilaporkan dan disebut harga berasingan, biasanya baris bajet tersendiri.",
+        "Pembaikan siling dan bumbung selepas kebocoran saliran, milik kontraktor sekolah sendiri.",
+        "Sistem ducted dan pengendalian udara dewan — ditinjau dan disebut harga.",
+      ],
+      priceTitle: "Dari mana angka sekolah datang",
+      priceBody:
+        "Seunit, mengikut sistem dan kapasiti, daripada senarai yang diterbitkan. Sekolah dengan enam puluh unit mencapai tangga pukal, jadi kadar 20–49 dan 50–99 dikenakan seunit — dan itulah yang biasanya menjadikan program cuti mampu dibiayai dalam satu baris bajet.",
+      priceLinks: [
+        {
+          label: "Harga kapasiti cassette siling",
+          body: "Cassette bilik darjah: RM 200–230 untuk servis dan RM 230–270 untuk cucian, bergantung sama ada 2.0–2.5 atau 3.0–3.5 HP.",
+          key: "cassetteServicing",
+        },
+        {
+          label: "Harga kapasiti unit dinding",
+          body: "Unit dinding bilik guru dan pejabat: RM 120–140 untuk servis dan RM 160–210 untuk cucian.",
+          key: "wallMountServicing",
+        },
+        {
+          label: "Kadar pukal dari 20 unit",
+          body: "Kadar seunit 20–49 dan 50–99 yang diterbitkan, dan itulah asas program cuti biasanya.",
+          key: "bulkServicing",
+        },
+        {
+          label: "Pakej penyelenggaraan tahunan",
+          body: "Pakej tahunan tetap dari RM 399, berguna apabila sekolah mahukan angka yang diketahui untuk bajet tahun depan.",
+          key: "maintenanceContract",
+        },
+      ],
+      rhythmTitle: "Berapa kerap sekolah memerlukannya",
+      rhythm: [
+        "Cassette bilik darjah: servis setiap empat bulan dan cucian sekali setahun, dilakukan pada dua cuti panjang. Unit dinding bilik guru dan pejabat: dua kali setahun biasanya memadai.",
+        "Rentak praktikalnya ialah satu cuti panjang untuk program cucian dan satu cuti pendek untuk unit yang ditandakan. Apa-apa yang memerlukan kedua-duanya dirancang setahun lebih awal, kerana sekolah tidak boleh mengubah tarikh penggal.",
+      ],
+      faqTitle: "Soalan aircond sekolah",
+      faqs: [
+        {
+          question: "Boleh kerja semasa waktu persekolahan?",
+          answer:
+            "Hanya di bilik yang tidak digunakan — bilik guru selepas waktu, makmal pada hari ia kosong. Kerja bilik darjah dibuat pada musim cuti, kerana kru dan tiga puluh kanak-kanak tidak wajar berada dalam bilik yang sama.",
+        },
+        {
+          question: "Bagaimana mendapatkan angka bajet untuk kelulusan?",
+          answer:
+            "Anda menerima sebut harga seunit secara bertulis mengikut jenis bilik sebelum kerja bermula, dan laporan selepasnya. Satu angka untuk seluruh program itulah yang boleh dibawa bendahari ke mesyuarat lembaga.",
+        },
+        {
+          question: "Perlukah penyeliaan di tapak?",
+          answer:
+            "Kenalan yang dinamakan, yang boleh membuka bilik dan menandatangani helaian pada akhir hari, sudah memadai. Jika program cuti berjalan, wakil sekolah wajar ada di tapak — untuk kanak-kanak, dan untuk kru kami.",
+        },
+        {
+          question: "Boleh servis dewan sebelum hari penyampaian?",
+          answer:
+            "Boleh, dan wajar ditempah awal: unit dewan biasanya yang terbesar dan paling jarang digunakan, bermakna ia paling mungkin mempunyai masalah yang tiada siapa perasan.",
+        },
+      ],
+      relatedTitle: "Halaman berkaitan",
+      related: [
+        { label: "Gambaran servis komersial", key: "commercial" },
+        { label: "Servis cassette siling", key: "cassetteServicing" },
+        { label: "Servis aircond pukal", key: "bulkServicing" },
+        { label: "Kontrak penyelenggaraan", key: "maintenanceContract" },
+        { label: "Senarai harga penuh", key: "pricing" },
+      ],
+      quoteTitle: "Hantar senarai bilik sebelum cuti",
+      quoteBody:
+        "Beritahu bilangan bilik, jenis unit di setiap bilik, dan minggu mana sekolah kosong. Anda akan menerima sebut harga seunit bertulis dan pelan bilik demi bilik yang boleh diikuti pejabat.",
+      bookCta: "Tempah program servis musim cuti",
+      quoteCta: "Minta sebut harga",
+      warranty: "Harga disahkan secara bertulis sebelum kerja; jaminan kerja sebulan.",
+    },
+    zh: {
+      title: "学校空调保养服务",
+      description:
+        "学校与补习中心的假期空调保养：教室卡式机、儿童安全、可进预算的书面报价，以及给行政人员的记录。",
+      eyebrow: "场景 · 学校与补习中心",
+      h1: "学校空调保养，在假期里做完",
+      lead: "学校只有一个有用的窗口：假期。其余的一切 —— 教室卡式机、教师室壁挂机、孩子在场时的安全规矩 —— 都要从这个月往前倒推。",
+      intro: [
+        "马来西亚的学校和补习中心，教室多用卡式机，通常 2.0–2.5 匹或 3.0–3.5 匹，一间一台。每天六小时、每周五天，一间房里三十个人，门每四十分钟开一次 —— 而且几乎从不在孩子还在的时候保养。",
+        "所以学校的活儿，是一场有硬截止日期的排期练习。这一页写给安排这件事的行政与财务人员，也写给规模更小、问题一样的补习中心。",
+      ],
+      stockTitle: "学校通常装的是什么",
+      stockIntro: "三类。第一类占了大部分机器，也占了大部分预算。",
+      stock: [
+        {
+          title: "教室卡式机",
+          body: "2.0–2.5 匹或 3.0–3.5 匹，一间一台或两间共用。保养 RM 200 或 RM 230，化学清洗 RM 230 或 RM 270。一屋子三十个孩子，蒸发器上积的灰，每个人都感受得到。",
+        },
+        {
+          title: "教师室、办公室与图书馆壁挂机",
+          body: "1.0–2.5 匹，白天由成年人使用。保养 RM 120–140，清洗 RM 160–210。这些最容易约，因为不用清空任何一间教室。",
+        },
+        {
+          title: "实验室、电脑室与礼堂",
+          body: "电脑室需要稳定低温，放学后还得继续跑。礼堂往往装着全校最大的一台、用得最少 —— 于是被忘到颁奖典礼那天。",
+        },
+      ],
+      workTitle: "学校的活儿怎么排",
+      workIntro: "有三件事要在假期开始之前谈定，而不是假期当中。",
+      work: [
+        {
+          title: "机器清单和逐房计划",
+          body: "计划写明哪天做哪几间，校工知道班组在哪、清洁工知道哪间别锁门。没有它，两周的窗口全花在找钥匙上。",
+        },
+        {
+          title: "儿童安全是规矩，不是人情",
+          body: "有人的教室绝不施工。假期活动照常进行的，施工的那栋与使用的那栋分开，工具从不留在走廊，班组清楚现场有谁。",
+        },
+        {
+          title: "财务能归档的一张报价",
+          body: "按房间类型给出每台价格，书面、开工前。六十台拿到一个数字的学校能批下来；收到四十条微信的不能。",
+        },
+      ],
+      scopeTitle: "学校一次上门包含什么",
+      scopeIntro: "逐台的标准清单，加上开学时学校真正会注意到的那几项。",
+      scope: [
+        "清洗滤网并装回 —— 同样的钱，这是对教室空气改善最大的一项。",
+        "清洗室内蒸发器：常规保养干洗，化学清洗冲净。",
+        "清理接水盘并验证排水，免得开学第二周课桌上方的天花板就出水渍。",
+        "测试卡式机水泵与浮子开关。",
+        "清洗室外冷凝器 —— 常堆在教学楼后面的设备区。",
+        "逐房列出做了什么、下一年该编什么预算，写给档案，不是写给我们自己看。",
+      ],
+      excludedTitle: "标准上门之外",
+      excluded: [
+        "电气作业、布线、配电箱升级 —— 单独记录与报价，通常也是单独一笔预算。",
+        "排水漏过之后的吊顶与屋面修补，归学校自己的承包商。",
+        "风管系统与礼堂空调箱 —— 勘查后报价。",
+      ],
+      priceTitle: "学校的数字从哪里来",
+      priceBody:
+        "按台、按系统与匹数，来自已公布价目表。六十台规模的学校会进批量阶梯，按已公布的 20–49、50–99 每台单价计 —— 这通常正是让整个假期计划能装进一笔预算的原因。",
+      priceLinks: [
+        {
+          label: "天花卡式机匹数价格",
+          body: "教室卡式机：保养 RM 200–230，清洗 RM 230–270，取决于 2.0–2.5 匹还是 3.0–3.5 匹。",
+          key: "cassetteServicing",
+        },
+        {
+          label: "壁挂机匹数价格",
+          body: "教师室与办公室壁挂机：保养 RM 120–140，清洗 RM 160–210。",
+          key: "wallMountServicing",
+        },
+        {
+          label: "20 台起的批量价",
+          body: "已公布的 20–49、50–99 每台单价 —— 假期计划通常就是按这一档在跑。",
+          key: "bulkServicing",
+        },
+        {
+          label: "年度保养套餐",
+          body: "每年 RM 399 起的固定套餐，适合想把明年预算写成一个已知数字的学校。",
+          key: "maintenanceContract",
+        },
+      ],
+      rhythmTitle: "学校多久需要一次",
+      rhythm: [
+        "教室卡式机：每四个月一次保养，一年一次清洗，安排在两个长假里。教师室与办公室壁挂机：一年两次通常够。",
+        "实际节奏是：一个长假做清洗计划，一个短假处理被标注的那些机器。两样都要做的，提前一年排 —— 学校的学期日期改不了。",
+      ],
+      faqTitle: "学校空调常见问题",
+      faqs: [
+        {
+          question: "学期中能施工吗？",
+          answer:
+            "只能在没人的房间 —— 下班后的教师室、空着的实验室。教室的活儿放在假期，因为一个班组和三十个孩子不该待在同一间房里。",
+        },
+        {
+          question: "怎么拿到能批的预算数字？",
+          answer:
+            "开工前按房间类型给出书面的每台报价，完工后再给一份报告。财务能拿进董事会会议室的，是整套计划的「一个数字」。",
+        },
+        {
+          question: "现场需要有人陪着吗？",
+          answer:
+            "一位能开门、能在当天结束时签收工单的指定联系人就够了。如果假期活动照常进行，学校应当有人在现场 —— 为了孩子，也为了我们的班组。",
+        },
+        {
+          question: "颁奖典礼前礼堂来得及吗？",
+          answer:
+            "来得及，而且值得早约：礼堂那台通常最大、最少用，也就是说最可能带着一个没人发现的问题。",
+        },
+      ],
+      relatedTitle: "相关页面",
+      related: [
+        { label: "商业服务总览", key: "commercial" },
+        { label: "天花卡式机保养", key: "cassetteServicing" },
+        { label: "空调批量服务", key: "bulkServicing" },
+        { label: "保养合约", key: "maintenanceContract" },
+        { label: "完整价目表", key: "pricing" },
+      ],
+      quoteTitle: "假期之前把房间清单发给我们",
+      quoteBody:
+        "告诉我们多少间房、每间是什么机型，以及哪几周学校是空的。你会拿到书面的每台报价，和一份办公室能照着执行的逐房计划。",
+      bookCta: "预约假期保养计划",
+      quoteCta: "索取报价",
+      warranty: "开工前书面确认价格；施工保修一个月。",
+    },
+  },
+
+  clinic: {
+    en: {
+      title: "Clinic Aircond Maintenance",
+      description:
+        "Clinic, dental and lab air-cond maintenance: filtered cassettes, drain hygiene, low-noise visits after hours, and an honest line on what cleaning does not certify.",
+      eyebrow: "Segment · clinics, dental and labs",
+      h1: "Clinic air-cond maintenance, where the air is part of the service",
+      lead: "A clinic is the one premises type where the air-conditioning is judged clinically: a waiting room that smells, a treatment room that is too loud, a filter that has been cycling the same dust for a year.",
+      intro: [
+        "Clinics run ceiling cassettes in the waiting area and consult rooms, wall splits in dispensaries, dental surgeries and labs, and sometimes a cassette in a corridor that does little but move air. The servicing rates are the published ones — the difference is what gets prioritised and when someone can come.",
+        "This page is also careful about a boundary: cleaning a coil and proving a drain is maintenance. It is not air-quality certification, and a clinic that needs that needs a different specialist and should be told so.",
+      ],
+      stockTitle: "What a clinic usually runs",
+      stockIntro: "Three patterns, and the first is the one patients notice before they notice anything else.",
+      stock: [
+        {
+          title: "Cassettes in waiting areas and consult rooms",
+          body: "2.0–2.5 HP or 3.0–3.5 HP, filters behind a panel that is easy to open. Servicing RM 200–230; chemical wash RM 230–270. Filter washing between visits matters more here than the annual wash.",
+        },
+        {
+          title: "Wall splits in treatment and dental rooms",
+          body: "1.0–2.5 HP, and quietness matters: a dry bearing is a noise a patient hears while a dentist is working. Servicing RM 120–140; wash RM 160–210.",
+        },
+        {
+          title: "Labs, dispensaries and server corners",
+          body: "Small units keeping reagents, records and the practice system cool. Rarely glamorous, always critical, and usually the last to be serviced.",
+        },
+      ],
+      workTitle: "How clinic work is planned",
+      workIntro: "Three things a clinic needs from a servicing visit, and none of them is speed.",
+      work: [
+        {
+          title: "After hours or a half-day, never mid-list",
+          body: "A treatment room cannot be taken out of the list at eleven in the morning. Clinics typically book the day's end or the half-day the practice closes, so no patient is turned away.",
+        },
+        {
+          title: "Quiet and clean, in that order",
+          body: "Panels come off and go back without leaving dust on a treatment surface, and the unit is run on test before the crew leaves. A unit that is clean but rattles is not finished work in a clinic.",
+        },
+        {
+          title: "Drain hygiene, treated as the priority",
+          body: "The drain pan is where standing water sits in a cool, dark space. It is cleared and proved on every visit, and a drain that keeps returning a smell is reported as a defect rather than washed again.",
+        },
+      ],
+      scopeTitle: "What a clinic visit covers",
+      scopeIntro:
+        "The standard checklist, with the parts that matter clinically put first.",
+      scope: [
+        "Filters washed and refitted; panel and grille cleaned inside and out.",
+        "Indoor coil cleaned — dry on a service, chemically flushed on a wash, with the water contained.",
+        "Drain pan cleared, disinfected where a smell has been reported, and the drain line proved.",
+        "Cassette pumps and float switches tested.",
+        "Airflow and temperature checked at the diffuser before the crew leaves.",
+        "A written record per unit, which a practice can keep with its other maintenance file.",
+      ],
+      excludedTitle: "Not a cleaning company, and not an air-quality certifier",
+      excluded: [
+        "Air-quality testing, mould remediation and certification — a different specialist, and we will say so rather than imply a wash covers it.",
+        "Ducted systems, HEPA filtration and theatre-grade air handling — surveyed and quoted separately.",
+        "Electrical work and ceiling repairs, reported rather than carried out.",
+      ],
+      priceTitle: "Where a clinic's figures come from",
+      priceBody:
+        "Per unit, by system and capacity, from the same published list. Most clinics run six to fifteen units, which does not reach the bulk ladder — the rate is the rate, and the value is in the record and the drain work, not in a discount.",
+      priceLinks: [
+        {
+          label: "Ceiling cassette capacity prices",
+          body: "Waiting area and consult-room cassettes: RM 200–230 to service and RM 230–270 to wash.",
+          key: "cassetteServicing",
+        },
+        {
+          label: "Wall-mounted capacity prices",
+          body: "Treatment, dental and lab splits: RM 120–140 to service and RM 160–210 to wash.",
+          key: "wallMountServicing",
+        },
+        {
+          label: "Cassette chemical wash",
+          body: "What a wash actually includes on a cassette — panel off, coil treated, blower cleaned, drain flushed.",
+          key: "cassetteWash",
+        },
+        {
+          label: "Annual maintenance packages",
+          body: "Fixed annual packages from RM 399, which is how most clinics keep the servicing quietly handled.",
+          key: "maintenanceContract",
+        },
+      ],
+      rhythmTitle: "How often a clinic needs it",
+      rhythm: [
+        "Waiting areas and consult rooms: a service every four months, with filters washed monthly by the practice's own staff, and a chemical wash once a year. Treatment rooms: every four months, and a wash when the room starts to hold a smell.",
+        "Book the visits around the clinic's own quiet periods rather than the calendar year. A practice that services in its slow month finishes the day without losing a single appointment.",
+      ],
+      faqTitle: "Clinic air-cond questions",
+      faqs: [
+        {
+          question: "Can you come after the last appointment?",
+          answer:
+            "Yes — evening is the standard slot for clinics. A room takes 60–90 minutes for a service and two to three hours for a wash, so a wash is usually booked on a half-day.",
+        },
+        {
+          question: "Will cleaning fix the smell in the waiting room?",
+          answer:
+            "Usually, if it comes from the coil or the drain pan — both are treated on a wash and the pan is disinfected where a smell is reported. Smell that returns quickly is a drain defect, and we say so.",
+        },
+        {
+          question: "Do you provide air-quality certification?",
+          answer:
+            "No. We clean coils, filters and drains; we do not test or certify air quality, and a clinic that needs certification needs a specialist who does.",
+        },
+        {
+          question: "Is the noise you leave behind checked?",
+          answer:
+            "The unit is run on test before the crew leaves, and a bearing or a rattling panel is reported. In a dental room, a noise a patient can hear while work is under way is a defect, not a detail.",
+        },
+      ],
+      relatedTitle: "Related pages",
+      related: [
+        { label: "Commercial servicing overview", key: "commercial" },
+        { label: "Cassette chemical wash", key: "cassetteWash" },
+        { label: "Ceiling cassette servicing", key: "cassetteServicing" },
+        { label: "Maintenance contracts", key: "maintenanceContract" },
+        { label: "Full price list", key: "pricing" },
+      ],
+      quoteTitle: "Send the room list and your closing time",
+      quoteBody:
+        "Tell us how many rooms and units, when the practice is quiet, and whether a drain problem has already been reported. You get a per-unit figure and a visit that does not cost an appointment.",
+      bookCta: "Book a clinic servicing visit",
+      quoteCta: "Request a quotation",
+      warranty: "Price confirmed in writing before work; one-month workmanship warranty.",
+    },
+    ms: {
+      title: "Penyelenggaraan Aircond Klinik",
+      description:
+        "Penyelenggaraan aircond klinik, pergigian dan makmal: cassette berpenapis, kebersihan saliran, lawatan senyap selepas waktu, dan pendirian jujur tentang pensijilan.",
+      eyebrow: "Segmen · klinik, pergigian dan makmal",
+      h1: "Penyelenggaraan aircond klinik, di mana udara ialah sebahagian daripada perkhidmatan",
+      lead: "Klinik ialah satu-satunya jenis premis di mana penghawa dingin dinilai secara klinikal: ruang menunggu yang berbau, bilik rawatan yang terlalu bising, penapis yang telah memusingkan habuk yang sama selama setahun.",
+      intro: [
+        "Klinik menggunakan cassette siling di ruang menunggu dan bilik konsultasi, unit dinding di dispensari, bilik pergigian dan makmal, dan kadang-kadang satu cassette di koridor yang hanya menggerakkan udara. Kadar servisnya ialah kadar yang diterbitkan — yang berbeza ialah apa yang diberi keutamaan dan bila seseorang boleh datang.",
+        "Halaman ini juga berhati-hati tentang satu sempadan: mencuci gegelung dan membuktikan saliran ialah penyelenggaraan. Ia bukan pensijilan kualiti udara, dan klinik yang memerlukannya memerlukan pakar lain dan wajar diberitahu begitu.",
+      ],
+      stockTitle: "Apa yang biasanya ada di klinik",
+      stockIntro: "Tiga corak, dan yang pertama ialah yang pesakit perasan sebelum apa-apa lagi.",
+      stock: [
+        {
+          title: "Cassette di ruang menunggu dan bilik konsultasi",
+          body: "2.0–2.5 HP atau 3.0–3.5 HP, penapis di sebalik panel yang mudah dibuka. Servis RM 200–230; cuci kimia RM 230–270. Basuh penapis antara lawatan lebih penting di sini daripada cucian tahunan.",
+        },
+        {
+          title: "Unit dinding di bilik rawatan dan pergigian",
+          body: "1.0–2.5 HP, dan senyap itu penting: bearing kering ialah bunyi yang didengar pesakit semasa doktor gigi bekerja. Servis RM 120–140; cucian RM 160–210.",
+        },
+        {
+          title: "Makmal, dispensari dan sudut pelayan",
+          body: "Unit kecil yang menyejukkan reagen, rekod dan sistem amalan. Jarang menyerlah, sentiasa kritikal, dan biasanya yang terakhir diservis.",
+        },
+      ],
+      workTitle: "Bagaimana kerja klinik dirancang",
+      workIntro: "Tiga perkara yang klinik perlukan daripada lawatan servis, dan tiada satu pun daripadanya ialah kepantasan.",
+      work: [
+        {
+          title: "Selepas waktu atau separuh hari, bukan di tengah senarai",
+          body: "Bilik rawatan tidak boleh dikeluarkan daripada senarai pada pukul sebelas pagi. Klinik biasanya menempah akhir hari atau separuh hari klinik tutup, supaya tiada pesakit ditolak.",
+        },
+        {
+          title: "Senyap dan bersih, mengikut urutan itu",
+          body: "Panel ditanggalkan dan dipasang kembali tanpa meninggalkan habuk pada permukaan rawatan, dan unit diuji sebelum kru beredar. Unit yang bersih tetapi bergetar bukan kerja siap di klinik.",
+        },
+        {
+          title: "Kebersihan saliran sebagai keutamaan",
+          body: "Dulang takungan itulah tempat air bertakung dalam ruang sejuk dan gelap. Ia dibersihkan dan dibuktikan pada setiap lawatan, dan saliran yang berulang kali mengeluarkan bau dilaporkan sebagai kerosakan, bukan dicuci semula.",
+        },
+      ],
+      scopeTitle: "Apa yang diliputi lawatan klinik",
+      scopeIntro: "Senarai semak biasa, dengan bahagian yang penting secara klinikal didahulukan.",
+      scope: [
+        "Penapis dibasuh dan dipasang semula; panel dan gril dibersihkan di dalam dan luar.",
+        "Gegelung dalam dibersihkan — kering pada servis, dibilas kimia pada cucian, dengan air ditakung.",
+        "Dulang takungan dibersihkan, dinyahjangkit jika bau telah dilaporkan, dan saluran dibuktikan.",
+        "Pam cassette dan suis apungan diuji.",
+        "Aliran udara dan suhu diperiksa pada difuser sebelum kru beredar.",
+        "Rekod bertulis seunit, yang boleh disimpan klinik bersama fail penyelenggaraan lain.",
+      ],
+      excludedTitle: "Bukan syarikat pencucian, bukan pemberi sijil kualiti udara",
+      excluded: [
+        "Ujian kualiti udara, pemulihan kulat dan pensijilan — pakar lain, dan kami akan berkata begitu daripada membayangkan cucian meliputinya.",
+        "Sistem ducted, penapisan HEPA dan pengendalian udara gred bilik bedah — ditinjau dan disebut harga berasingan.",
+        "Kerja elektrik dan pembaikan siling, dilaporkan dan bukan dilaksanakan.",
+      ],
+      priceTitle: "Dari mana angka klinik datang",
+      priceBody:
+        "Seunit, mengikut sistem dan kapasiti, daripada senarai yang diterbitkan. Kebanyakan klinik mempunyai enam hingga lima belas unit, yang tidak mencapai tangga pukal — kadarnya ialah kadarnya, dan nilainya terletak pada rekod dan kerja saliran, bukan pada diskaun.",
+      priceLinks: [
+        {
+          label: "Harga kapasiti cassette siling",
+          body: "Cassette ruang menunggu dan bilik konsultasi: RM 200–230 untuk servis dan RM 230–270 untuk cucian.",
+          key: "cassetteServicing",
+        },
+        {
+          label: "Harga kapasiti unit dinding",
+          body: "Unit dinding bilik rawatan, pergigian dan makmal: RM 120–140 untuk servis dan RM 160–210 untuk cucian.",
+          key: "wallMountServicing",
+        },
+        {
+          label: "Cuci kimia cassette",
+          body: "Apa yang sebenarnya termasuk dalam cucian cassette — panel dibuka, gegelung dirawat, blower dibersihkan, saliran dibilas.",
+          key: "cassetteWash",
+        },
+        {
+          label: "Pakej penyelenggaraan tahunan",
+          body: "Pakej tahunan tetap dari RM 399, dan itulah cara kebanyakan klinik menguruskan servis tanpa heboh.",
+          key: "maintenanceContract",
+        },
+      ],
+      rhythmTitle: "Berapa kerap klinik memerlukannya",
+      rhythm: [
+        "Ruang menunggu dan bilik konsultasi: servis setiap empat bulan, dengan penapis dibasuh setiap bulan oleh kakitangan klinik sendiri, dan cuci kimia sekali setahun. Bilik rawatan: setiap empat bulan, dan cucian apabila bilik mula menyimpan bau.",
+        "Tempah lawatan mengikut waktu sunyi klinik dan bukan tahun kalendar. Klinik yang menservis pada bulan perlahan menamatkan hari tanpa kehilangan satu temu janji.",
+      ],
+      faqTitle: "Soalan aircond klinik",
+      faqs: [
+        {
+          question: "Boleh datang selepas temu janji terakhir?",
+          answer:
+            "Boleh — petang ialah slot biasa bagi klinik. Satu bilik mengambil 60–90 minit untuk servis dan dua hingga tiga jam untuk cucian, jadi cucian biasanya ditempah pada separuh hari.",
+        },
+        {
+          question: "Adakah pencucian menghilangkan bau di ruang menunggu?",
+          answer:
+            "Biasanya ya, jika ia datang daripada gegelung atau dulang takungan — kedua-duanya dirawat semasa cucian dan dulang dinyahjangkit jika bau dilaporkan. Bau yang cepat kembali ialah kerosakan saliran, dan kami berkata begitu.",
+        },
+        {
+          question: "Adakah anda menyediakan pensijilan kualiti udara?",
+          answer:
+            "Tidak. Kami mencuci gegelung, penapis dan saliran; kami tidak menguji atau mensijilkan kualiti udara, dan klinik yang memerlukan pensijilan memerlukan pakar yang melakukannya.",
+        },
+        {
+          question: "Adakah bunyi selepas kerja diperiksa?",
+          answer:
+            "Unit diuji sebelum kru beredar, dan bearing atau panel bergetar dilaporkan. Di bilik pergigian, bunyi yang didengar pesakit semasa kerja sedang berjalan ialah kerosakan, bukan perkara kecil.",
+        },
+      ],
+      relatedTitle: "Halaman berkaitan",
+      related: [
+        { label: "Gambaran servis komersial", key: "commercial" },
+        { label: "Cuci kimia cassette", key: "cassetteWash" },
+        { label: "Servis cassette siling", key: "cassetteServicing" },
+        { label: "Kontrak penyelenggaraan", key: "maintenanceContract" },
+        { label: "Senarai harga penuh", key: "pricing" },
+      ],
+      quoteTitle: "Hantar senarai bilik dan waktu tutup",
+      quoteBody:
+        "Beritahu bilangan bilik dan unit, bila klinik sunyi, dan sama ada masalah saliran sudah dilaporkan. Anda akan menerima angka seunit dan lawatan yang tidak merugikan satu temu janji.",
+      bookCta: "Tempah lawatan servis klinik",
+      quoteCta: "Minta sebut harga",
+      warranty: "Harga disahkan secara bertulis sebelum kerja; jaminan kerja sebulan.",
+    },
+    zh: {
+      title: "诊所空调保养服务",
+      description:
+        "诊所、牙科与实验室空调保养：带滤网卡式机、排水卫生、下班后安静作业，以及不夸大「清洗」到底能证明什么。",
+      eyebrow: "场景 · 诊所、牙科与实验室",
+      h1: "诊所空调保养，空气本身就是服务的一部分",
+      lead: "诊所是唯一一种会把空调当成临床条件来评判的场所：有味道的候诊区、太吵的治疗室、一整年都在循环同一批灰的滤网。",
+      intro: [
+        "诊所在候诊区和诊室装天花卡式机，在药房、牙科治疗室和实验室装壁挂机，有时走廊里还有一台只负责「让空气动起来」的卡式机。保养价就是已公布的那些 —— 不同的是先做什么，以及什么时候能进来。",
+        "这一页也守住一条界线：洗蒸发器、验证排水，是保养。它不是空气质量认证；需要认证的诊所，需要的是另一类专家，我们会直说。",
+      ],
+      stockTitle: "诊所通常装的是什么",
+      stockIntro: "三种情况。第一种，是病人还没注意到别的之前就先注意到的。",
+      stock: [
+        {
+          title: "候诊区与诊室的卡式机",
+          body: "2.0–2.5 匹或 3.0–3.5 匹，滤网就在容易打开的面板后面。保养 RM 200–230，化学清洗 RM 230–270。在这里，两次上门之间自己洗滤网，比一年一次的清洗更要紧。",
+        },
+        {
+          title: "治疗室与牙科诊室的壁挂机",
+          body: "1.0–2.5 匹，安静很重要：轴承一干，就是牙医在操作时病人听得见的声音。保养 RM 120–140，清洗 RM 160–210。",
+        },
+        {
+          title: "实验室、药房与机房角落",
+          body: "给试剂、病历和诊所系统降温的小机器。不体面，但关键，通常也最晚被想起。",
+        },
+      ],
+      workTitle: "诊所的活儿怎么排",
+      workIntro: "诊所需要一次保养做到三件事，没有一件是「快」。",
+      work: [
+        {
+          title: "下班后或半天休诊，绝不排在诊疗中间",
+          body: "治疗室不能在上午十一点从排班表里抽走。诊所通常约在当天结束或半天休诊，这样不会有一个病人被推掉。",
+        },
+        {
+          title: "安静和干净，顺序就是这样",
+          body: "面板拆下、装回，不把灰留在治疗台面上；班组离开前机器要试运行。在诊所里，一台洗干净了却会响的机器，不算完工。",
+        },
+        {
+          title: "排水卫生当成第一优先",
+          body: "接水盘就是那个阴凉黑暗、积水待着的地方。每次上门都清理并验证；反复返味的排水，会作为故障上报，而不是再洗一遍。",
+        },
+      ],
+      scopeTitle: "诊所一次上门包含什么",
+      scopeIntro: "标准清单，把临床上要紧的那几项放在前面。",
+      scope: [
+        "清洗滤网并装回；面板与格栅内外擦净。",
+        "清洗室内蒸发器：常规保养干洗，化学清洗冲净，废水接住。",
+        "清理接水盘，有异味投诉时做消毒，并通水验证排水。",
+        "测试卡式机水泵与浮子开关。",
+        "班组离开前，在出风口检查风量与温度。",
+        "逐台书面记录，诊所可以和其它维保档案放在一起。",
+      ],
+      excludedTitle: "不是清洁公司，也不是空气质量认证机构",
+      excluded: [
+        "空气质量检测、霉菌治理与认证 —— 属于另一类专家；我们会直说，而不是暗示洗一次就涵盖了。",
+        "风管系统、HEPA 过滤与手术室级空调箱 —— 单独勘查报价。",
+        "电气作业与吊顶修补 —— 只记录，不施工。",
+      ],
+      priceTitle: "诊所的数字从哪里来",
+      priceBody:
+        "按台、按系统与匹数，来自同一份已公布价目表。多数诊所只有六到十五台，够不到批量阶梯 —— 单价就是单价，价值在记录和排水那部分活儿上，而不在折扣里。",
+      priceLinks: [
+        {
+          label: "天花卡式机匹数价格",
+          body: "候诊区与诊室卡式机：保养 RM 200–230，清洗 RM 230–270。",
+          key: "cassetteServicing",
+        },
+        {
+          label: "壁挂机匹数价格",
+          body: "治疗室、牙科与实验室壁挂机：保养 RM 120–140，清洗 RM 160–210。",
+          key: "wallMountServicing",
+        },
+        {
+          label: "卡式机化学清洗",
+          body: "卡式机清洗到底包含什么 —— 拆面板、处理蒸发器、清风轮、冲排水。",
+          key: "cassetteWash",
+        },
+        {
+          label: "年度保养套餐",
+          body: "每年 RM 399 起的固定套餐 —— 多数诊所就是这样把保养安静地处理掉。",
+          key: "maintenanceContract",
+        },
+      ],
+      rhythmTitle: "诊所多久需要一次",
+      rhythm: [
+        "候诊区与诊室：每四个月一次保养，滤网由诊所自己每月洗，一年一次化学清洗。治疗室：每四个月一次；房间开始留味时安排清洗。",
+        "按诊所自己的淡季来排，而不是按日历年。在淡月做保养的诊所，做完一天，一个预约都不会少。",
+      ],
+      faqTitle: "诊所空调常见问题",
+      faqs: [
+        {
+          question: "最后一个预约结束后能来吗？",
+          answer:
+            "可以 —— 傍晚是诊所的常规时段。一间房保养 60–90 分钟，清洗要两到三小时，所以清洗一般约在半天休诊。",
+        },
+        {
+          question: "清洗能解决候诊区的味道吗？",
+          answer:
+            "如果味道来自蒸发器或接水盘，通常可以 —— 清洗时两者都处理，有投诉的接水盘会消毒。很快又回来的味道属于排水故障，我们会如实说。",
+        },
+        {
+          question: "你们出空气质量认证吗？",
+          answer:
+            "不出。我们洗蒸发器、滤网和排水；我们不做空气质量检测或认证，需要认证的诊所应该找做这件事的专家。",
+        },
+        {
+          question: "留下的噪音你们会检查吗？",
+          answer:
+            "班组离开前机器会试运行，轴承声或面板异响会上报。在牙科诊室里，病人在操作期间听得见的噪音是故障，不是细节。",
+        },
+      ],
+      relatedTitle: "相关页面",
+      related: [
+        { label: "商业服务总览", key: "commercial" },
+        { label: "卡式机化学清洗", key: "cassetteWash" },
+        { label: "天花卡式机保养", key: "cassetteServicing" },
+        { label: "保养合约", key: "maintenanceContract" },
+        { label: "完整价目表", key: "pricing" },
+      ],
+      quoteTitle: "把房间清单和打烊时间发给我们",
+      quoteBody:
+        "告诉我们多少间房、多少台机、诊所什么时候安静，以及排水问题是否已经上报。你会拿到每台价格，和一次不会牺牲预约的上门。",
+      bookCta: "预约诊所保养",
+      quoteCta: "索取报价",
+      warranty: "开工前书面确认价格；施工保修一个月。",
+    },
+  },
+
+  propertyManagement: {
+    en: {
+      title: "Property Management Aircond Services",
+      description:
+        "Air-cond servicing for managing agents and JMBs: several blocks, per-unit billing, tenant coordination, one contact and a report pack for the AGM.",
+      eyebrow: "Segment · managing agents and JMBs",
+      h1: "Air-cond services for property managers, across the whole portfolio",
+      lead: "A managing agent is not buying cleaning. It is buying forty small jobs that must arrive as one schedule, one invoice and one report — and it is carrying the complaints from every one of them.",
+      intro: [
+        "The condominium page is written for a block. This one is written for the people holding several: a JMB with three towers, a managing agent with twelve buildings, a developer's handover team still inside the defect period. The work is identical; the administration is not.",
+        "What a portfolio needs is boring and essential: one person to call, one invoice instead of forty, a record that can be produced at an AGM, and a schedule that does not fall apart because one tenant changed their mind. That is what this page is about.",
+      ],
+      stockTitle: "What a portfolio actually contains",
+      stockIntro: "Three layers, and the middle one is where most of the friction lives.",
+      stock: [
+        {
+          title: "Common areas across every block",
+          body: "Corridor cassettes, lift lobbies, the management office, gyms and function rooms. These are the portfolio's own units: priced per unit from the published list, serviced on one schedule, invoiced once.",
+        },
+        {
+          title: "Units inside individual lots",
+          body: "Wall splits and small cassettes that belong to owners or tenants. They can be arranged by the agent and billed per unit, or left to the owner — the difference is administrative, not technical, and both work.",
+        },
+        {
+          title: "One-off work that lands on the agent's desk",
+          body: "A unit that failed during a heatwave, a leak into the unit below, a relocation before a tenancy starts. This is the work that has no schedule, and it is the reason a single contact matters more than a discount.",
+        },
+      ],
+      workTitle: "How portfolio work is administered",
+      workIntro: "Three habits separate a portfolio that runs from one that is always catching up.",
+      work: [
+        {
+          title: "A portfolio register, block by block",
+          body: "Every unit labelled by block, floor and position, with its system and capacity recorded once. After that the schedule, the invoice and the incident report all refer to the same thing — which is also what makes a change of managing agent survivable.",
+        },
+        {
+          title: "One invoice, split however the accounts need it",
+          body: "The agent gets a single invoice for the month, with the lines already separated by block and by owner-recharge. Chasing forty separate invoices from forty visits is the cost nobody budgets for.",
+        },
+        {
+          title: "A report pack that answers the AGM question",
+          body: "What was serviced, what was found, what needs budget. An agent who can put one page in front of a committee is not asked why the air-cond line went up.",
+        },
+      ],
+      scopeTitle: "What a portfolio visit covers",
+      scopeIntro:
+        "The standard checklist per unit, plus the administrative layer that makes it usable across several buildings.",
+      scope: [
+        "Filters washed and refitted; panels and casings cleaned.",
+        "Indoor coils cleaned — dry on a service, chemically flushed on a wash.",
+        "Drain pans cleared and drain lines proved, per unit.",
+        "Cassette pumps and float switches tested.",
+        "Outdoor condensers cleaned where they sit, block by block.",
+        "Readings and findings recorded per unit, and issued to the agent as a file rather than a phone call.",
+      ],
+      excludedTitle: "Outside the service",
+      excluded: [
+        "Ducted, VRV and chilled-water plant in newer towers — surveyed and quoted.",
+        "Lifts, fire systems, electrical infrastructure and building fabric — not our trades.",
+        "Collecting payment from individual owners — the agent bills, we invoice the agent.",
+      ],
+      priceTitle: "Where a portfolio's figures come from",
+      priceBody:
+        "Per unit, by system and capacity, from the same published list — with the bulk ladder from twenty units. A portfolio almost always reaches it: two blocks of common-area cassettes is enough, and the published 20–49 and 50–99 rates apply per unit without negotiation.",
+      priceLinks: [
+        {
+          label: "Ceiling cassette capacity prices",
+          body: "Common-area cassettes: RM 160–290 to service and RM 190–320 to wash, by capacity.",
+          key: "cassetteServicing",
+        },
+        {
+          label: "Wall-mounted capacity prices",
+          body: "Lot units and management offices: RM 120–170 to service and RM 160–250 to wash.",
+          key: "wallMountServicing",
+        },
+        {
+          label: "Bulk rates from 20 units",
+          body: "The published 20–49 and 50–99 rates, applied across a portfolio rather than per building.",
+          key: "bulkServicing",
+        },
+        {
+          label: "Annual maintenance packages",
+          body: "Seven fixed packages from RM 399 to RM 3,999 a year, useful when a committee wants one figure to approve.",
+          key: "maintenanceContract",
+        },
+      ],
+      rhythmTitle: "How often a portfolio needs it",
+      rhythm: [
+        "Common areas: a service every four months and a wash every six, because they run all day and are seen by everyone. Lot units: annually as a default, more often where a tenancy asks for it.",
+        "The useful rhythm is by block rather than by building: two blocks a month clears a twelve-building portfolio in a year without a single month where everything lands at once.",
+      ],
+      faqTitle: "Property management questions",
+      faqs: [
+        {
+          question: "Can you work across several buildings on one account?",
+          answer:
+            "Yes. One contact, one monthly invoice with the lines split by block, and a register per building. That is the point of dealing with a portfolio rather than booking each building separately.",
+        },
+        {
+          question: "How are individual owners billed?",
+          answer:
+            "Two ways: the agent collects and we invoice the agent once, or the owner books and pays directly. The per-unit price is the same either way; only the paperwork changes.",
+        },
+        {
+          question: "What happens when a unit fails between visits?",
+          answer:
+            "It is reported and quoted as a separate job, against the unit's label so everyone is talking about the same machine. A register makes that quick; without one it is a conversation about \"the one near the lift\".",
+        },
+        {
+          question: "Do you provide documentation for the AGM?",
+          answer:
+            "A per-unit report by block: work done, readings, findings and recommendations. It is written to be filed and produced, not read once and lost.",
+        },
+      ],
+      relatedTitle: "Related pages",
+      related: [
+        { label: "Commercial servicing overview", key: "commercial" },
+        { label: "Condominium maintenance", key: "condominiumMaintenance" },
+        { label: "Corporate air-cond maintenance", key: "corporateMaintenance" },
+        { label: "Maintenance contracts", key: "maintenanceContract" },
+        { label: "Full price list", key: "pricing" },
+      ],
+      quoteTitle: "Send the portfolio list and the billing split",
+      quoteBody:
+        "Tell us how many blocks, how many units in each, and how the accounts need to be split. You get a per-unit figure, one schedule and one invoice.",
+      bookCta: "Book a portfolio survey",
+      quoteCta: "Request a quotation",
+      warranty: "Price confirmed in writing before work; one-month workmanship warranty.",
+    },
+    ms: {
+      title: "Perkhidmatan Aircond untuk Pengurusan Hartanah",
+      description:
+        "Servis aircond untuk ejen pengurusan dan JMB: beberapa blok, bil seunit, penyelarasan penyewa, satu kenalan dan pek laporan untuk AGM.",
+      eyebrow: "Segmen · ejen pengurusan dan JMB",
+      h1: "Perkhidmatan aircond untuk pengurus hartanah, seluruh portfolio",
+      lead: "Ejen pengurusan bukan membeli pencucian. Ia membeli empat puluh kerja kecil yang mesti tiba sebagai satu jadual, satu invois dan satu laporan — dan ia menanggung aduan daripada setiap satu daripadanya.",
+      intro: [
+        "Halaman kondominium ditulis untuk satu blok. Halaman ini ditulis untuk mereka yang memegang beberapa: JMB dengan tiga menara, ejen pengurusan dengan dua belas bangunan, pasukan serahan pemaju yang masih dalam tempoh kecacatan. Kerjanya sama; pentadbirannya tidak.",
+        "Apa yang portfolio perlukan itu membosankan dan penting: seorang untuk dihubungi, satu invois daripada empat puluh, rekod yang boleh dikemukakan di AGM, dan jadual yang tidak runtuh kerana seorang penyewa berubah fikiran. Itulah fokus halaman ini.",
+      ],
+      stockTitle: "Apa yang sebenarnya ada dalam sesuatu portfolio",
+      stockIntro: "Tiga lapisan, dan lapisan tengah itulah tempat kebanyakan geseran berlaku.",
+      stock: [
+        {
+          title: "Kawasan bersama di setiap blok",
+          body: "Cassette koridor, lobi lif, pejabat pengurusan, gim dan bilik fungsi. Ini unit portfolio sendiri: dinilai seunit daripada senarai yang diterbitkan, diservis dalam satu jadual, diinvois sekali.",
+        },
+        {
+          title: "Unit di dalam lot individu",
+          body: "Unit dinding dan cassette kecil milik pemilik atau penyewa. Boleh diatur oleh ejen dan dibilkan seunit, atau ditinggalkan kepada pemilik — bezanya pentadbiran, bukan teknikal, dan kedua-duanya berkesan.",
+        },
+        {
+          title: "Kerja sekali-sekala yang jatuh ke meja ejen",
+          body: "Unit yang rosak ketika cuaca panas, kebocoran ke unit bawah, pemindahan sebelum penyewaan bermula. Inilah kerja yang tiada jadual, dan sebabnya satu kenalan lebih penting daripada diskaun.",
+        },
+      ],
+      workTitle: "Bagaimana kerja portfolio ditadbir",
+      workIntro: "Tiga tabiat membezakan portfolio yang berjalan lancar daripada yang sentiasa mengejar.",
+      work: [
+        {
+          title: "Daftar portfolio, blok demi blok",
+          body: "Setiap unit dilabel mengikut blok, tingkat dan kedudukan, dengan sistem dan kapasiti direkodkan sekali. Selepas itu jadual, invois dan laporan insiden merujuk perkara yang sama — dan itulah yang menjadikan pertukaran ejen pengurusan mampu dilalui.",
+        },
+        {
+          title: "Satu invois, dipecahkan mengikut keperluan akaun",
+          body: "Ejen menerima satu invois bulanan, dengan barisnya sudah diasingkan mengikut blok dan caj semula pemilik. Mengejar empat puluh invois berasingan daripada empat puluh lawatan ialah kos yang tiada siapa bajetkan.",
+        },
+        {
+          title: "Pek laporan yang menjawab soalan AGM",
+          body: "Apa yang diservis, apa yang ditemui, apa yang perlu bajet. Ejen yang boleh meletakkan satu halaman di hadapan jawatankuasa tidak akan ditanya kenapa kos aircond naik.",
+        },
+      ],
+      scopeTitle: "Apa yang diliputi lawatan portfolio",
+      scopeIntro: "Senarai semak biasa seunit, serta lapisan pentadbiran yang menjadikannya boleh digunakan merentas beberapa bangunan.",
+      scope: [
+        "Penapis dibasuh dan dipasang semula; panel dan selongsong dibersihkan.",
+        "Gegelung dalam dibersihkan — kering pada servis, dibilas kimia pada cucian.",
+        "Dulang takungan dibersihkan dan saluran dibuktikan, seunit.",
+        "Pam cassette dan suis apungan diuji.",
+        "Kondenser luar dibersihkan di tempatnya, blok demi blok.",
+        "Bacaan dan penemuan dicatat seunit, dan diserahkan kepada ejen sebagai fail dan bukan panggilan telefon.",
+      ],
+      excludedTitle: "Di luar perkhidmatan",
+      excluded: [
+        "Loji ducted, VRV dan air sejuk di menara baharu — ditinjau dan disebut harga.",
+        "Lif, sistem kebakaran, infrastruktur elektrik dan fabrik bangunan — bukan bidang kami.",
+        "Mengutip bayaran daripada pemilik individu — ejen membil, kami membil ejen.",
+      ],
+      priceTitle: "Dari mana angka portfolio datang",
+      priceBody:
+        "Seunit, mengikut sistem dan kapasiti, daripada senarai yang diterbitkan — dengan tangga pukal dari dua puluh unit. Portfolio hampir selalu mencapainya: dua blok cassette kawasan bersama sudah memadai, dan kadar 20–49 serta 50–99 dikenakan seunit tanpa rundingan.",
+      priceLinks: [
+        {
+          label: "Harga kapasiti cassette siling",
+          body: "Cassette kawasan bersama: RM 160–290 untuk servis dan RM 190–320 untuk cucian, mengikut kapasiti.",
+          key: "cassetteServicing",
+        },
+        {
+          label: "Harga kapasiti unit dinding",
+          body: "Unit lot dan pejabat pengurusan: RM 120–170 untuk servis dan RM 160–250 untuk cucian.",
+          key: "wallMountServicing",
+        },
+        {
+          label: "Kadar pukal dari 20 unit",
+          body: "Kadar 20–49 dan 50–99 yang diterbitkan, dikenakan merentas portfolio dan bukan per bangunan.",
+          key: "bulkServicing",
+        },
+        {
+          label: "Pakej penyelenggaraan tahunan",
+          body: "Tujuh pakej tetap dari RM 399 hingga RM 3,999 setahun, berguna apabila jawatankuasa mahukan satu angka untuk diluluskan.",
+          key: "maintenanceContract",
+        },
+      ],
+      rhythmTitle: "Berapa kerap portfolio memerlukannya",
+      rhythm: [
+        "Kawasan bersama: servis setiap empat bulan dan cucian setiap enam, kerana ia berjalan sepanjang hari dan dilihat semua orang. Unit lot: setahun sekali sebagai lalai, lebih kerap jika penyewaan meminta.",
+        "Rentak yang berguna ialah mengikut blok dan bukan mengikut bangunan: dua blok sebulan menyelesaikan portfolio dua belas bangunan dalam setahun tanpa sebarang bulan di mana semuanya tiba serentak.",
+      ],
+      faqTitle: "Soalan pengurusan hartanah",
+      faqs: [
+        {
+          question: "Boleh kerja merentas beberapa bangunan dalam satu akaun?",
+          answer:
+            "Boleh. Satu kenalan, satu invois bulanan dengan baris dipecahkan mengikut blok, dan satu daftar bagi setiap bangunan. Itulah gunanya berurusan dengan portfolio dan bukan menempah setiap bangunan secara berasingan.",
+        },
+        {
+          question: "Bagaimana pemilik individu dibilkan?",
+          answer:
+            "Dua cara: ejen mengutip dan kami membil ejen sekali, atau pemilik menempah dan membayar terus. Harga seunit sama dalam kedua-dua cara; hanya kertas kerjanya berubah.",
+        },
+        {
+          question: "Apa berlaku jika unit rosak antara lawatan?",
+          answer:
+            "Ia dilaporkan dan disebut harga sebagai kerja berasingan, pada label unit itu supaya semua orang bercakap tentang mesin yang sama. Daftar menjadikannya cepat; tanpanya ia menjadi perbualan tentang \"yang dekat lif\".",
+        },
+        {
+          question: "Adakah dokumentasi untuk AGM disediakan?",
+          answer:
+            "Laporan seunit mengikut blok: kerja dilakukan, bacaan, penemuan dan cadangan. Ia ditulis untuk difailkan dan dikemukakan, bukan dibaca sekali lalu hilang.",
+        },
+      ],
+      relatedTitle: "Halaman berkaitan",
+      related: [
+        { label: "Gambaran servis komersial", key: "commercial" },
+        { label: "Penyelenggaraan kondominium", key: "condominiumMaintenance" },
+        { label: "Penyelenggaraan aircond korporat", key: "corporateMaintenance" },
+        { label: "Kontrak penyelenggaraan", key: "maintenanceContract" },
+        { label: "Senarai harga penuh", key: "pricing" },
+      ],
+      quoteTitle: "Hantar senarai portfolio dan pembahagian bil",
+      quoteBody:
+        "Beritahu bilangan blok, bilangan unit setiap satu, dan cara akaun perlu dipecahkan. Anda akan menerima angka seunit, satu jadual dan satu invois.",
+      bookCta: "Tempah tinjauan portfolio",
+      quoteCta: "Minta sebut harga",
+      warranty: "Harga disahkan secara bertulis sebelum kerja; jaminan kerja sebulan.",
+    },
+    zh: {
+      title: "物业管理空调服务",
+      description:
+        "面向管理公司与 JMB 的空调保养：多栋物业、按台开票、租户协调、一位联系人，以及可提交业主大会的报告。",
+      eyebrow: "场景 · 管理公司与 JMB",
+      h1: "物业管理空调服务，覆盖整个物业组合",
+      lead: "管理公司买的不是清洗。它买的是四十件小事，必须以一张排期表、一张发票、一份报告的样子交上来 —— 而每一件的投诉，都落在它身上。",
+      intro: [
+        "公寓那一页是为一栋楼写的。这一页写给手里握着好几栋的人：管三座塔楼的 JMB、管十二栋楼的管理公司、还在保修期里的开发商交付团队。活儿一模一样；行政不一样。",
+        "物业组合需要的东西很无聊、也很要命：一个能打的人、一张发票而不是四十张、一份能在业主大会拿得出来的记录，还有一份不会因为某个租户改主意就崩掉的排期。这一页讲的就是这些。",
+      ],
+      stockTitle: "物业组合里实际有什么",
+      stockIntro: "三层。中间那一层，是摩擦最多的地方。",
+      stock: [
+        {
+          title: "每栋楼的公共区",
+          body: "走廊卡式机、电梯厅、管理处、健身房与多功能室。这些是组合自己的机器：按已公布单价逐台计价，一张排期、一次开票。",
+        },
+        {
+          title: "各户门内的机器",
+          body: "属于业主或租户的壁挂机与小卡式机。可以由管理公司代约、按台开票，也可以留给业主自己 —— 差别在行政，不在技术，两种都行。",
+        },
+        {
+          title: "落在管理公司桌上的临时活儿",
+          body: "热浪里坏掉的机器、漏到楼下那户、租约开始前的移机。这类活儿没有排期，也正是「一个联系人」比「一个折扣」更值钱的原因。",
+        },
+      ],
+      workTitle: "组合的活儿怎么管",
+      workIntro: "三个习惯，区分「跑得顺的组合」和「永远在补课的组合」。",
+      work: [
+        {
+          title: "一栋一栋的资产台账",
+          body: "每台机器按楼栋、楼层、位置编号，系统与匹数一次登记。之后排期、发票与事故报告都指向同一件事 —— 这也是换管理公司时能交得出去的东西。",
+        },
+        {
+          title: "一张发票，按账目需要拆开",
+          body: "管理公司每月收一张发票，行项已经按楼栋拆好、可以照抄给业主。四十次上门追四十张发票，这份成本没人编过预算。",
+        },
+        {
+          title: "能回答业主大会的问题的报告",
+          body: "做了什么、发现了什么、该编什么预算。能拿出一页纸的管理公司，不会被问「空调这项怎么涨了」。",
+        },
+      ],
+      scopeTitle: "组合一次上门包含什么",
+      scopeIntro: "逐台的标准清单，加上让它能在多栋楼之间用得起来的行政那一层。",
+      scope: [
+        "清洗滤网并装回；清理面板与外壳。",
+        "清洗室内蒸发器：常规保养干洗，化学清洗冲净。",
+        "逐台清理接水盘、验证排水。",
+        "测试卡式机水泵与浮子开关。",
+        "逐栋在机器原位清洗室外冷凝器。",
+        "逐台记录读数与发现，以文件形式交给管理公司，而不是一通电话。",
+      ],
+      excludedTitle: "服务之外",
+      excluded: [
+        "新塔楼的风管、VRV 与冷冻水机房 —— 勘查后报价。",
+        "电梯、消防、电气基础设施与建筑本体 —— 不是我们的工种。",
+        "向个别业主收款 —— 管理公司开票，我们向管理公司开票。",
+      ],
+      priceTitle: "组合的数字从哪里来",
+      priceBody:
+        "按台、按系统与匹数，来自同一份已公布价目表 —— 二十台起进批量阶梯。组合几乎总能到：两栋楼的公共区卡式机就够了，而 20–49、50–99 是按台公布的，不用谈。",
+      priceLinks: [
+        {
+          label: "天花卡式机匹数价格",
+          body: "公共区卡式机：按匹数保养 RM 160–290，清洗 RM 190–320。",
+          key: "cassetteServicing",
+        },
+        {
+          label: "壁挂机匹数价格",
+          body: "各户与管理处机器：保养 RM 120–170，清洗 RM 160–250。",
+          key: "wallMountServicing",
+        },
+        {
+          label: "20 台起的批量价",
+          body: "已公布的 20–49、50–99 每台单价 —— 按整个组合计算，不是按单栋算。",
+          key: "bulkServicing",
+        },
+        {
+          label: "年度保养套餐",
+          body: "七个固定套餐，每年 RM 399 至 RM 3,999，适合管委会想「批一个数字」的时候。",
+          key: "maintenanceContract",
+        },
+      ],
+      rhythmTitle: "组合多久需要一次",
+      rhythm: [
+        "公共区：每四个月一次保养、每六个月一次清洗，因为它们整天运行、人人看得见。各户机器：默认一年一次，租约要求的更勤。",
+        "有用的节奏是按楼栋而不是按整栋物业：一个月两栋，十二栋的组合一年走完，没有哪个月是所有事情一起压上来。",
+      ],
+      faqTitle: "物业管理常见问题",
+      faqs: [
+        {
+          question: "一个账户能覆盖多栋楼吗？",
+          answer:
+            "可以。一位联系人、一张按月发票（行项按楼栋拆开）、每栋一份台账。这正是「按组合合作」和「一栋一栋约」的区别。",
+        },
+        {
+          question: "个别业主怎么收费？",
+          answer:
+            "两种：管理公司统一收取、我们只向管理公司开一张票；或业主自己约、自己付。两种方式每台价格相同，变的只是纸面。",
+        },
+        {
+          question: "两次上门之间机器坏了怎么办？",
+          answer:
+            "作为单独工程记录并报价，写在机器编号上，大家谈的是同一台。有台账就很快；没有，就变成「电梯旁边那台」的对话。",
+        },
+        {
+          question: "会提供业主大会要的文件吗？",
+          answer:
+            "按楼栋的逐台报告：做了什么、读数、发现与建议。写它是为了归档和拿出来用，不是看一遍就丢。",
+        },
+      ],
+      relatedTitle: "相关页面",
+      related: [
+        { label: "商业服务总览", key: "commercial" },
+        { label: "公寓保养", key: "condominiumMaintenance" },
+        { label: "企业空调维护", key: "corporateMaintenance" },
+        { label: "保养合约", key: "maintenanceContract" },
+        { label: "完整价目表", key: "pricing" },
+      ],
+      quoteTitle: "把物业清单和开票拆法发给我们",
+      quoteBody:
+        "告诉我们多少栋、每栋多少台、账目需要怎么拆。你会拿到每台价格、一张排期和一张发票。",
+      bookCta: "预约组合勘查",
       quoteCta: "索取报价",
       warranty: "开工前书面确认价格；施工保修一个月。",
     },

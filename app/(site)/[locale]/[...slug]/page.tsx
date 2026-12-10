@@ -162,6 +162,18 @@ function resolve(locale: Locale, slug: string[]): PageKind | null {
         return { kind: "segment", page: "restaurant" };
       case "shoppingMallMaintenance":
         return { kind: "segment", page: "shoppingMall" };
+      case "retailShopServicing":
+        return { kind: "segment", page: "retailShop" };
+      case "factoryMaintenance":
+        return { kind: "segment", page: "factory" };
+      case "warehouseMaintenance":
+        return { kind: "segment", page: "warehouse" };
+      case "schoolServicing":
+        return { kind: "segment", page: "school" };
+      case "clinicMaintenance":
+        return { kind: "segment", page: "clinic" };
+      case "propertyManagementServices":
+        return { kind: "segment", page: "propertyManagement" };
       case "wallMountServicing":
       case "cassetteServicing": {
         const system = unitSystemByRoute(key);

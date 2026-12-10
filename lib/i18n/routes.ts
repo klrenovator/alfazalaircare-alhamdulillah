@@ -60,6 +60,36 @@ export const routes = {
     ms: "penyelenggaraan-aircond-pusat-beli-belah",
     zh: "shopping-mall-aircond-maintenance",
   },
+  retailShopServicing: {
+    en: "retail-shop-aircond-servicing",
+    ms: "servis-aircond-kedai-runcit",
+    zh: "retail-shop-aircond-servicing",
+  },
+  factoryMaintenance: {
+    en: "factory-aircond-maintenance",
+    ms: "penyelenggaraan-aircond-kilang",
+    zh: "factory-aircond-maintenance",
+  },
+  warehouseMaintenance: {
+    en: "warehouse-aircond-maintenance",
+    ms: "penyelenggaraan-aircond-gudang",
+    zh: "warehouse-aircond-maintenance",
+  },
+  schoolServicing: {
+    en: "school-aircond-servicing",
+    ms: "servis-aircond-sekolah",
+    zh: "school-aircond-servicing",
+  },
+  clinicMaintenance: {
+    en: "clinic-aircond-maintenance",
+    ms: "penyelenggaraan-aircond-klinik",
+    zh: "clinic-aircond-maintenance",
+  },
+  propertyManagementServices: {
+    en: "property-management-aircond-services",
+    ms: "perkhidmatan-aircond-pengurusan-hartanah",
+    zh: "property-management-aircond-services",
+  },
 
   // ── Equipment systems ─────────────────────────────────────────────────────
   /** Wall-mounted split units — the hub for everything wall-specific. */

@@ -43,6 +43,12 @@ const serviceTypes = {
   hotel: "Hotel aircond maintenance",
   restaurant: "Restaurant aircond servicing",
   shoppingMall: "Shopping mall aircond maintenance",
+  retailShop: "Retail shop aircond servicing",
+  factory: "Factory aircond maintenance",
+  warehouse: "Warehouse aircond maintenance",
+  school: "School aircond servicing",
+  clinic: "Clinic aircond maintenance",
+  propertyManagement: "Property management aircond services",
 } as const;
 
 export function SegmentPage({ locale, pageKey }: { locale: Locale; pageKey: SegmentKey }) {
