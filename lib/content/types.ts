@@ -192,5 +192,15 @@ export interface BlogPost {
    * The cross-links the architecture doc requires of every post: at least one
    * service, one problem, plus `/pricing` which the template adds itself.
    */
-  related: { services: RouteKey[]; problems: RouteKey[] };
+  related: {
+    services: RouteKey[];
+    problems: RouteKey[];
+    /**
+     * Sibling guides in the same cluster. Phase 7 shipped four clusters — wall
+     * faults, cassette faults, office/commercial, corporate paperwork — and the
+     * generic "more guides" strip at the bottom of a post mixes categories.
+     * This is the explicit cluster edge, rendered before the generic list.
+     */
+    posts?: string[];
+  };
 }

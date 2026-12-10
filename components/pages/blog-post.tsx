@@ -36,6 +36,14 @@ export function BlogPostPage({ locale, post }: { locale: Locale; post: BlogPost 
   );
   const others = [...sameCategory, ...elsewhere].slice(0, 3);
 
+  // Explicit cluster siblings (Phase 7's four clusters). The generic strip
+  // above picks by category; this is the editorial edge between articles that
+  // were written as a set.
+  const clusterPosts = (post.related.posts ?? [])
+    .map((slug) => posts.find((item) => item.slug === slug))
+    .filter((item): item is BlogPost => Boolean(item) && item!.slug !== post.slug)
+    .slice(0, 3);
+
   const readingLabel =
     locale === "en" ? "min read" : locale === "ms" ? "min baca" : "分钟阅读";
   const backLabel =
@@ -48,6 +56,12 @@ export function BlogPostPage({ locale, post }: { locale: Locale; post: BlogPost 
       : locale === "ms"
         ? "Panduan lain dalam topik ini"
         : "同一主题的更多指南";
+  const clusterLabel =
+    locale === "en"
+      ? "In the same cluster"
+      : locale === "ms"
+        ? "Dalam kelompok yang sama"
+        : "同一组文章";
   const relatedLabel =
     locale === "en"
       ? "Related services and fixes"
@@ -197,6 +211,32 @@ export function BlogPostPage({ locale, post }: { locale: Locale; post: BlogPost 
 
             {/* The architecture doc requires every post to reach at least one
                 service, one problem and /pricing. This is that block. */}
+            {clusterPosts.length > 0 ? (
+              <div className="mt-10 rounded-2xl border border-brand-600/20 bg-brand-50/40 p-5 sm:p-6">
+                <h2 className="text-[11px] font-bold uppercase tracking-[0.14em] text-brand-700">
+                  {clusterLabel}
+                </h2>
+                <ul className="mt-3 grid gap-2 sm:grid-cols-3">
+                  {clusterPosts.map((item) => (
+                    <li key={item.slug}>
+                      <Link
+                        href={`${href(locale, "blog")}/${item.slug}`}
+                        className="group flex h-full flex-col justify-between gap-2 rounded-xl border border-border bg-white px-3.5 py-3 transition hover:border-brand-200 hover:shadow-soft"
+                      >
+                        <span className="text-[13px] font-semibold leading-snug text-ink-800 transition group-hover:text-brand-700">
+                          {item.title[locale]}
+                        </span>
+                        <span className="inline-flex items-center gap-1 text-[11.5px] font-semibold text-ink-500">
+                          <Clock aria-hidden className="size-3" />
+                          {item.readingMinutes} {readingLabel}
+                        </span>
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ) : null}
+
             <div className="mt-12 rounded-2xl border border-border bg-muted/40 p-5 sm:p-6">
               <h2 className="text-[11px] font-bold uppercase tracking-[0.14em] text-ink-500">
                 {relatedLabel}

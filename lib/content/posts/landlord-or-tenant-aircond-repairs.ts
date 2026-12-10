@@ -264,6 +264,7 @@ const post: BlogPost = {
   related: {
     services: ["commercial", "maintenance"],
     problems: ["notCooling", "waterLeaking", "compressor"],
+    posts: ["aircond-handover-defects-dlp", "aircond-rental-airbnb-servicing", "aircond-scope-of-work-tender"],
   },
 };
 
