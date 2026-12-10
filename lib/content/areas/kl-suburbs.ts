@@ -28,16 +28,22 @@ export const montKiara: AreaContent = {
       "Mont Kiara is almost entirely high-rise: condominiums built between the mid-1990s and today, most with two to four units per apartment and all four running through the same wet months. The buildings are well maintained, which means the management office has firm rules about who can enter a unit, when a lift can be booked, and where a technician may park.",
       "A large share of residents here rent, and the tenant usually does not own the decision to repair. We write the diagnosis and the quote in a form that can be forwarded straight to the landlord or the property agent — what failed, what it costs, what happens if it is left. That single document removes most of the back-and-forth that delays a repair for a week.",
       "The climate in these apartments is gentler than a shop-lot but the usage is heavy: units often run 24 hours in a home office, and the enclosed design means the same coil-loading pattern as the city centre, just on a slower clock. Servicing every six months is genuinely enough here — the mistake we see most is waiting for a smell.",
+      "Two kinds of air-conditioning sit in these towers. Older blocks run concealed splits in each apartment, which is ordinary servicing work; newer ones run a central chiller with fan-coil terminals inside the unit, where the resident controls a thermostat but not the plant. Our work on the second kind is limited to the terminal — coil, filter, drain, condensate pump — and anything beyond that belongs to the building's own maintenance contractor, which we will say rather than bill for.",
+      "Access is the whole game. Most towers accept service visits between nine and five on weekdays, want the technician registered at the guardhouse, and require a lift booking for a chemical wash because of the water. Tell us the building at booking and the visit is arranged around its rules instead of arriving and arguing with them.",
     ],
     ms: [
       "Mont Kiara hampir sepenuhnya bertingkat tinggi: kondominium yang dibina antara pertengahan 1990-an hingga kini, kebanyakannya dengan dua hingga empat unit setiap apartmen dan kesemuanya beroperasi melalui musim basah yang sama. Bangunan dijaga dengan baik, bermakna pejabat pengurusan mempunyai peraturan tegas tentang siapa boleh masuk ke unit, bila lif boleh ditempah, dan di mana juruteknik boleh meletak kenderaan.",
       "Sebahagian besar penduduk di sini menyewa, dan penyewa biasanya tidak memiliki keputusan untuk membaiki. Kami menulis diagnosis dan sebut harga dalam bentuk yang boleh terus dihantar kepada tuan rumah atau ejen hartanah — apa yang rosak, berapa kosnya, apa yang berlaku jika dibiarkan. Dokumen itu sahaja menghapuskan kebanyakan ulang-alik yang melambatkan pembaikan selama seminggu.",
       "Iklim di apartmen ini lebih lembut daripada kedai, tetapi penggunaannya berat: unit sering beroperasi 24 jam di rumah berpejabat, dan reka bentuk tertutup bermakna corak pengumpulan gegelung sama seperti pusat bandar, cuma lebih perlahan. Servis setiap enam bulan benar-benar mencukupi di sini — kesilapan yang paling kerap kami lihat ialah menunggu sehingga bau.",
+      "Dua jenis penghawa dingin terdapat di menara ini. Blok lama menggunakan unit split tersembunyi di setiap apartmen, iaitu kerja servis biasa; blok baharu menggunakan chiller pusat dengan terminal fan-coil di dalam unit, di mana penduduk mengawal termostat tetapi bukan loji. Kerja kami pada jenis kedua terhad kepada terminal — gegelung, penapis, saliran, pam kondensat — dan apa-apa melebihi itu milik kontraktor penyelenggaraan bangunan, dan kami akan berkata begitu daripada membilkan.",
+      "Akses ialah segalanya. Kebanyakan menara menerima lawatan servis antara pukul sembilan dan lima pada hari bekerja, mahu juruteknik didaftarkan di pondok pengawal, dan memerlukan tempahan lif untuk cucian kimia kerana airnya. Beritahu bangunan semasa tempahan dan lawatan diatur mengikut peraturannya, bukan tiba dahulu dan berdebat kemudian.",
     ],
     zh: [
       "Mont Kiara 几乎全是高层建筑：从 1990 年代中到今日落成的公寓，每户通常有两到四台机组，而且全部经历同样的雨季。大楼管理良好，这也意味着管理处对谁能进入单位、电梯何时可预约、技师能停在哪里都有明确规定。",
       "这里的住户很大比例是租客，而租客通常没有决定维修的权力。我们把诊断与报价写成可以直接转发给房东或房产中介的格式 —— 哪里坏了、要多少钱、放着不管会怎样。单是这一份文件，就省掉让维修拖延一个礼拜的大部分来回沟通。",
       "这些公寓的气候比店屋温和，但使用强度很高：在家办公的机组常常 24 小时运转，密闭的设计让盘管积垢的模式和市中心一样，只是节奏慢一些。在这里每六个月保养一次确实足够 —— 我们最常见的错误，是等到有味道才处理。",
+      "这些塔楼里有两套空调系统。较早的楼盘每户是隐藏式分体机，属于常规保养；较新的楼盘是中央冷冻水配风机盘管，住户能调温控器，却管不到机房。对后者，我们只做末端 —— 盘管、滤网、排水、冷凝水泵 —— 其余归大楼自己的维保承包商；这一点我们会直接说，而不是照单收费。",
+      "进出是全部的关键。多数大楼只在工作日九点到五点接受保养，要求技师在保安亭登记，而且因为要用水的化学清洗需要预约电梯。预约时报上楼名，上门就按它的规矩安排好，而不是到了现场再争。",
     ],
   },
   buildings: {
@@ -144,36 +150,64 @@ export const montKiara: AreaContent = {
   },
   nearby: ["bangsar", "kuala-lumpur-city", "setapak", "wangsa-maju", "kepong"],
   postcodes: ["50480", "51200"],
+  showPrices: true,
   confirmed: true,
   faqs: {
     en: [
       {
-        question: "Can you leave a written report a landlord overseas can actually act on?",
-        answer: "Yes. Every unit in the visit gets a line: what was found, what was done, what is likely to fail next, with before and after photographs. It goes out in English with the invoice, and we will add Malay or Chinese if the tenant or the owner prefers it.",
+        question:
+          "Can you leave a written report a landlord overseas can actually act on?",
+        answer:
+          "Yes. Every unit in the visit gets a line: what was found, what was done, what is likely to fail next, with before and after photographs. It goes out in English with the invoice, and we will add Malay or Chinese if the tenant or the owner prefers it.",
       },
       {
-        question: "What does the condominium management normally require for access?",
-        answer: "Most towers here ask for the technician list and vehicle number a day ahead, a deposit or a letter of authorisation from the owner, and lift padding. We work inside normal hours unless the house rules say otherwise, and we leave the corridor and the ledge as we found them.",
+        question:
+          "What does the condominium management normally require for access?",
+        answer:
+          "Most towers here ask for the technician list and vehicle number a day ahead, a deposit or a letter of authorisation from the owner, and lift padding. We work inside normal hours unless the house rules say otherwise, and we leave the corridor and the ledge as we found them.",
+      },
+      {
+        question:
+          "The flat is tenanted and the landlord is overseas. Can the whole thing be handled remotely?",
+        answer:
+          "That is the usual arrangement here. We diagnose, photograph, and send a written quote that the tenant can forward to the owner or the agent; once it is approved the work is booked with the tenant and the invoice goes to whoever the owner nominates. Nobody has to fly in for a wash.",
       },
     ],
     ms: [
       {
-        question: "Bolehkah anda tinggalkan laporan bertulis yang benar-benar boleh diguna oleh tuan rumah di luar negara?",
-        answer: "Boleh. Setiap unit dalam lawatan mendapat satu baris: apa yang ditemui, apa yang dibuat, apa yang mungkin rosak seterusnya, bersama gambar sebelum dan selepas. Ia dihantar dalam bahasa Inggeris bersama invois, dan kami boleh tambah bahasa Melayu atau Cina jika penyewa atau pemilik lebih suka.",
+        question:
+          "Bolehkah anda tinggalkan laporan bertulis yang benar-benar boleh diguna oleh tuan rumah di luar negara?",
+        answer:
+          "Boleh. Setiap unit dalam lawatan mendapat satu baris: apa yang ditemui, apa yang dibuat, apa yang mungkin rosak seterusnya, bersama gambar sebelum dan selepas. Ia dihantar dalam bahasa Inggeris bersama invois, dan kami boleh tambah bahasa Melayu atau Cina jika penyewa atau pemilik lebih suka.",
       },
       {
-        question: "Apakah yang biasanya diminta oleh pengurusan kondominium untuk akses?",
-        answer: "Kebanyakan menara di sini meminta senarai juruteknik dan nombor kenderaan sehari lebih awal, deposit atau surat kebenaran pemilik, serta lapisan pelindung lif. Kami bekerja dalam waktu biasa melainkan peraturan rumah menyatakan sebaliknya, dan kami tinggalkan koridor serta birai seperti asalnya.",
+        question:
+          "Apakah yang biasanya diminta oleh pengurusan kondominium untuk akses?",
+        answer:
+          "Kebanyakan menara di sini meminta senarai juruteknik dan nombor kenderaan sehari lebih awal, deposit atau surat kebenaran pemilik, serta lapisan pelindung lif. Kami bekerja dalam waktu biasa melainkan peraturan rumah menyatakan sebaliknya, dan kami tinggalkan koridor serta birai seperti asalnya.",
+      },
+      {
+        question:
+          "Unit disewa dan tuan rumah berada di luar negara. Boleh semuanya diurus dari jauh?",
+        answer:
+          "Itulah susunan biasa di sini. Kami mendiagnosis, mengambil gambar, dan menghantar sebut harga bertulis yang boleh diteruskan penyewa kepada pemilik atau ejen; setelah diluluskan, kerja ditempah dengan penyewa dan invois dihantar kepada sesiapa yang dinamakan pemilik. Tiada sesiapa perlu terbang balik untuk satu cucian.",
       },
     ],
     zh: [
       {
         question: "能留下让海外房东真正能处理的书面报告吗？",
-        answer: "可以。每次上门的每台机器都有一行记录：发现什么、做了什么、接下来可能坏什么，附前后照片。报告随账单以英文发出，若租客或业主偏好，也可加马来文或中文。",
+        answer:
+          "可以。每次上门的每台机器都有一行记录：发现什么、做了什么、接下来可能坏什么，附前后照片。报告随账单以英文发出，若租客或业主偏好，也可加马来文或中文。",
       },
       {
         question: "公寓管理处通常要求什么才能进场？",
-        answer: "这里的多数大楼要求提前一天提交技师名单与车牌、押金或业主授权书，以及电梯保护垫。除大厦规定另有要求，我们都在正常时段施工，离开时走廊与机位保持原样。",
+        answer:
+          "这里的多数大楼要求提前一天提交技师名单与车牌、押金或业主授权书，以及电梯保护垫。除大厦规定另有要求，我们都在正常时段施工，离开时走廊与机位保持原样。",
+      },
+      {
+        question: "单位出租、房东在国外，整套流程能远程处理吗？",
+        answer:
+          "这里最常见的就是这样。我们检测、拍照，给一份租客可以直接转给房东或中介的书面报价；批准之后与租客约时间，发票开给房东指定的人。没有人需要为了一次清洗飞回来。",
       },
     ],
   },
@@ -200,16 +234,22 @@ export const bangsar: AreaContent = {
       "Bangsar is two different jobs in one postcode. The original streets — Lucky Garden, Bangsar Baru, Bukit Bandaraya — are landed houses from the 1960s to 1980s, many still running the same split unit they were fitted with, on wiring that has been extended more than once. Bangsar South and the newer towers are the opposite: recent installations, central systems, and management offices that control every visit.",
       "In the old houses the recurring theme is age compounding. A unit that is fifteen years old does not fail once; it fails in sequence — capacitor, then fan motor, then a coil that no longer transfers heat. Our honest advice there is often to stop spending and replace, and we say so before quoting a repair.",
       "In the newer towers, the issues are installation quality and access. Developer-installed units are rarely pressure-tested after commissioning, so a small flare leak can run for two years before anyone notices the cooling has faded. That is a much cheaper fix when it is found early.",
+      "Bangsar's commercial streets run on the evening. Restaurants and cafés along Jalan Telawi and Lorong Kurau trade from six until late, so servicing is booked before eleven in the morning or on a closing day, and the van parks where the lane will not be blocked at seven. Kitchens put grease into the air, and a coil in a restaurant here loads faster than the same unit in an office a street away.",
+      "Behind the shop rows, the housing is a mix of 1970s bungalows and semi-detached houses, many with four or five units and a pipe run along an external wall that has been patched more than once. On the older houses the outdoor units are often under a tree or in a service yard with poor airflow — which is a placement problem, and can be cheaper to fix than to keep servicing.",
     ],
     ms: [
       "Bangsar ialah dua kerja berbeza dalam satu poskod. Jalan-jalan asal — Lucky Garden, Bangsar Baru, Bukit Bandaraya — ialah rumah bertanah dari 1960-an hingga 1980-an, banyak masih menggunakan unit split yang sama sejak dipasang, pada pendawaian yang telah dilanjutkan lebih daripada sekali. Bangsar South dan menara baharu adalah sebaliknya: pemasangan terkini, sistem pusat, dan pejabat pengurusan yang mengawal setiap lawatan.",
       "Di rumah lama, tema berulang ialah usia yang bertambah. Unit berusia lima belas tahun tidak rosak sekali; ia rosak berturutan — kapasitor, kemudian motor kipas, kemudian gegelung yang tidak lagi memindahkan haba. Nasihat jujur kami di situ selalunya berhenti berbelanja dan ganti, dan kami katakan begitu sebelum menyebut harga pembaikan.",
       "Di menara baharu, isunya ialah kualiti pemasangan dan akses. Unit yang dipasang pemaju jarang diuji tekanan selepas pentauliahan, jadi kebocoran flare kecil boleh berjalan dua tahun sebelum sesiapa perasan penyejukan telah pudar. Itu pembaikan yang jauh lebih murah jika ditemui awal.",
+      "Jalan komersial Bangsar bergerak pada waktu petang. Restoran dan kafe sepanjang Jalan Telawi dan Lorong Kurau berniaga dari pukul enam hingga lewat, jadi servis ditempah sebelum pukul sebelas pagi atau pada hari tutup, dan van diletak di tempat lorong tidak akan tersekat pada pukul tujuh. Dapur melepaskan minyak ke udara, dan gegelung di restoran di sini lebih cepat kotor berbanding unit yang sama di pejabat jalan sebelah.",
+      "Di belakang deretan kedai, perumahannya campuran bungalow dan rumah sesebuah 1970-an, banyak dengan empat atau lima unit dan laluan paip di dinding luar yang telah ditampal lebih daripada sekali. Pada rumah lama, unit luar sering berada di bawah pokok atau di ruang servis yang aliran udaranya lemah — itu masalah penempatan, dan kadang-kadang lebih murah dibaiki daripada terus diservis.",
     ],
     zh: [
       "Bangsar 是同一个邮编里的两种工作。原本的街道 —— Lucky Garden、Bangsar Baru、Bukit Bandaraya —— 是 1960 到 1980 年代的有地住宅，许多还在用当初装的那台分体机，电线也已经加接过不止一次。Bangsar South 与较新的大楼刚好相反：近年安装、中央系统，而且每次上门都要经过管理处。",
       "老房子的反复主题是老化叠加。用了十五年的机组不会只坏一次，而是一个接一个坏 —— 电容、风扇马达，然后是一台已经不再交换热量的盘管。这时候我们诚实的建议往往是别再修了，直接换；而且我们在报维修价之前就会这么说。",
       "在较新的大楼里，问题在于安装质量与进出条件。发展商装的机组在验收后很少再做压力测试，于是一个小小的喇叭口泄漏可以拖两年，直到有人发现冷度早就变弱了。早发现，修起来便宜太多。",
+      "Bangsar 的商业街靠晚上做生意。Jalan Telawi 与 Lorong Kurau 一带的餐厅咖啡馆从傍晚六点开到深夜，所以保养约在上午十一点前或歇业日，车子也要停在七点时不会堵住巷道的位置。厨房把油带进空气里，这里的餐厅盘管，比隔壁街办公楼里的同款机器脏得快。",
+      "店屋后面是 1970 年代的洋房与半独立式，很多装四五台，外墙的管路补过不止一次。老房子常在树下或通风差的后院放室外机 —— 那是位置问题，有时改位置比一直洗更划算。",
     ],
   },
   buildings: {
@@ -308,38 +348,72 @@ export const bangsar: AreaContent = {
       "店屋单位：在钻墙或穿越共用墙铺设新管路前，先取得房东同意。",
     ],
   },
-  nearby: ["kuala-lumpur-city", "mont-kiara", "bukit-bintang", "cheras", "petaling-jaya"],
+  nearby: [
+    "kuala-lumpur-city",
+    "mont-kiara",
+    "bukit-bintang",
+    "cheras",
+    "petaling-jaya",
+  ],
   postcodes: ["59000", "59100", "59200"],
+  showPrices: true,
   confirmed: true,
   faqs: {
     en: [
       {
-        question: "My Lucky Garden unit is twenty years old. Repair it or replace it?",
-        answer: "Repair still wins most of the time, but only if the compressor is sound and the coil has not been eaten through. We price both on the spot and let the numbers decide; once the repair passes roughly half the cost of a new unit, replacement is the honest recommendation and we say so.",
+        question:
+          "My Lucky Garden unit is twenty years old. Repair it or replace it?",
+        answer:
+          "Repair still wins most of the time, but only if the compressor is sound and the coil has not been eaten through. We price both on the spot and let the numbers decide; once the repair passes roughly half the cost of a new unit, replacement is the honest recommendation and we say so.",
       },
       {
-        question: "Do the Bangsar South towers need a different service from the houses?",
-        answer: "The unit does, not the address. Cassettes in those towers get a wash with a condensate pump check, because a blocked pump is what stains a ceiling; the terraces get wall-unit washes and drain clears. Both are quoted per unit by type and capacity.",
+        question:
+          "Do the Bangsar South towers need a different service from the houses?",
+        answer:
+          "The unit does, not the address. Cassettes in those towers get a wash with a condensate pump check, because a blocked pump is what stains a ceiling; the terraces get wall-unit washes and drain clears. Both are quoted per unit by type and capacity.",
+      },
+      {
+        question:
+          "Our restaurant unit smells of cooking even after a wash. What is left to do?",
+        answer:
+          "Usually the duct and the blower wheel, not the coil. Grease that has coated the fan blades gets thrown back into the air every time the unit runs, and a coil wash alone will not remove it. Tell us it is a kitchen unit at booking so the blower and casing get the attention, and so the drain is treated for grease rather than dust.",
       },
     ],
     ms: [
       {
-        question: "Unit saya di Lucky Garden sudah dua puluh tahun. Baiki atau ganti?",
-        answer: "Membaiki masih menang dalam kebanyakan kes, tetapi hanya jika kompressor sihat dan gegelung belum termakan. Kami hargakan kedua-duanya di lokasi dan biar angka menentukan; apabila kos pembaikan melebihi kira-kira separuh harga unit baharu, penggantian ialah cadangan yang jujur dan kami katakan begitu.",
+        question:
+          "Unit saya di Lucky Garden sudah dua puluh tahun. Baiki atau ganti?",
+        answer:
+          "Membaiki masih menang dalam kebanyakan kes, tetapi hanya jika kompressor sihat dan gegelung belum termakan. Kami hargakan kedua-duanya di lokasi dan biar angka menentukan; apabila kos pembaikan melebihi kira-kira separuh harga unit baharu, penggantian ialah cadangan yang jujur dan kami katakan begitu.",
       },
       {
-        question: "Adakah menara Bangsar South memerlukan servis berbeza daripada rumah?",
-        answer: "Unitnya berbeza, bukan alamatnya. Cassette di menara itu dicuci bersama pemeriksaan pam kondensat, kerana pam tersumbat yang mengotorkan siling; rumah teres mendapat cucian unit dinding dan pembersihan saliran. Kedua-duanya disebut harga seunit mengikut jenis dan kapasiti.",
+        question:
+          "Adakah menara Bangsar South memerlukan servis berbeza daripada rumah?",
+        answer:
+          "Unitnya berbeza, bukan alamatnya. Cassette di menara itu dicuci bersama pemeriksaan pam kondensat, kerana pam tersumbat yang mengotorkan siling; rumah teres mendapat cucian unit dinding dan pembersihan saliran. Kedua-duanya disebut harga seunit mengikut jenis dan kapasiti.",
+      },
+      {
+        question:
+          "Unit restoran kami masih berbau masakan walaupun selepas dicuci. Apa lagi yang boleh dibuat?",
+        answer:
+          "Biasanya salur dan roda blower, bukan gegelung. Minyak yang menyaluti bilah kipas dilempar kembali ke udara setiap kali unit beroperasi, dan cucian gegelung sahaja tidak akan menghilangkannya. Beritahu kami ia unit dapur semasa tempahan supaya blower dan selongsong diberi perhatian, dan supaya saliran dirawat untuk minyak dan bukan habuk.",
       },
     ],
     zh: [
       {
         question: "我在 Lucky Garden 的机器用了二十年，该修还是该换？",
-        answer: "多数情况仍是修更划算，但前提是压缩机健康、盘管没有被腐蚀穿透。我们现场两种方案都报价，让数字决定；一旦维修费接近新机的一半，换新才是诚实的建议，我们会直说。",
+        answer:
+          "多数情况仍是修更划算，但前提是压缩机健康、盘管没有被腐蚀穿透。我们现场两种方案都报价，让数字决定；一旦维修费接近新机的一半，换新才是诚实的建议，我们会直说。",
       },
       {
         question: "Bangsar South 的大楼和排屋，保养方式不同吗？",
-        answer: "不同的是机型，不是地址。那些大楼的天花机要连同冷凝水泵一起检查，因为泵一堵就会在天花留下水渍；排屋则是壁挂机清洗加排水疏通。两者都按机型与匹数单台报价。",
+        answer:
+          "不同的是机型，不是地址。那些大楼的天花机要连同冷凝水泵一起检查，因为泵一堵就会在天花留下水渍；排屋则是壁挂机清洗加排水疏通。两者都按机型与匹数单台报价。",
+      },
+      {
+        question: "餐厅的机器洗完还是有油烟味，还能做什么？",
+        answer:
+          "通常是风管和风轮，不是盘管。糊在风叶上的油，机器一开就被甩回空气里，只洗盘管去不掉。预约时说明是厨房机，风轮和外壳才会被认真处理，排水也按油污而不是灰尘来对待。",
       },
     ],
   },
@@ -366,16 +440,22 @@ export const cheras: AreaContent = {
       "Cheras is huge, and the housing is mostly the same shape: three-bedroom terraces and low-rise flats, built from the 1980s onward, usually with two to four air-cond units and one of them installed by someone who was moving out. Second-hand units are common here and they carry their history with them — an old gas charge, a pipe run sized for a different house, a bracket that was reused.",
       "The other pattern is volume. A family house in Cheras often runs three units at once on weekend afternoons and one bedroom unit every night, and the servicing is usually done only when something stops working. Booking all four units in a single visit costs the household less than four separate call-outs and is the single most effective change most Cheras homes could make.",
       "Access is straightforward compared with the city centre — this is landed housing with driveways — which means we can spend the time on the work rather than on the logistics. The exception is the dense walk-up flats around Taman Len Seng and Bandar Tun Razak, where the outdoor unit is often on a ledge only reachable with a ladder and a harness.",
+      "Timing is the practical constraint. The Cheras corridor is slow from seven in the morning and again from five, so a visit that starts at nine is a visit that finished loading the van at half past seven. We plan the day around that rather than around the clock, which is why a Cheras booking is usually given a two-hour arrival window rather than a precise time.",
+      "A lot of the housing here is double-storey terrace with the outdoor unit at the back lane, bracketed to the wall above head height. That lane is shared, sometimes blocked, and occasionally only wide enough for a single condenser at a time — worth knowing before a wash is scheduled for four units on the same afternoon.",
     ],
     ms: [
       "Cheras sangat luas, dan perumahannya kebanyakannya berbentuk sama: teres tiga bilik dan flat rendah, dibina dari 1980-an, biasanya dengan dua hingga empat unit aircond dan salah satunya dipasang oleh orang yang sedang berpindah. Unit terpakai biasa di sini dan ia membawa sejarahnya — cas gas lama, laluan paip bersaiz untuk rumah lain, braket yang digunakan semula.",
       "Corak kedua ialah isipadu. Rumah keluarga di Cheras sering menghidupkan tiga unit serentak pada petang hujung minggu dan satu unit bilik tidur setiap malam, dan servis biasanya hanya dibuat apabila sesuatu berhenti berfungsi. Menempah keempat-empat unit dalam satu lawatan lebih murah bagi isi rumah daripada empat panggilan berasingan dan merupakan perubahan paling berkesan yang boleh dibuat kebanyakan rumah di Cheras.",
       "Akses lebih mudah berbanding pusat bandar — ini perumahan bertanah dengan laluan kereta — bermakna kami boleh menghabiskan masa pada kerja, bukan logistik. Pengecualian ialah flat berjalan kaki padat di sekitar Taman Len Seng dan Bandar Tun Razak, di mana unit luaran sering berada di birai yang hanya boleh dicapai dengan tangga dan tali keselamatan.",
+      "Masa ialah kekangan sebenar. Koridor Cheras perlahan bermula pukul tujuh pagi dan sekali lagi dari pukul lima, jadi lawatan yang bermula pukul sembilan ialah lawatan yang selesai memuatkan van pada pukul tujuh setengah. Kami merancang hari berdasarkan itu, jadi tempahan Cheras biasanya diberi tetingkap ketibaan dua jam dan bukan waktu yang tepat.",
+      "Banyak rumah di sini ialah teres dua tingkat dengan unit luar di lorong belakang, diplaster pada dinding melebihi ketinggian kepala. Lorong itu dikongsi, kadang-kadang terhalang, dan kadang-kadang hanya cukup lebar untuk satu kondenser pada satu masa — wajar diketahui sebelum cucian dijadualkan untuk empat unit pada petang yang sama.",
     ],
     zh: [
       "Cheras 幅员很大，住宅形态却大致相同：三房排屋与低层组屋，1980 年代以后建成，通常装两到四台空调，其中一台往往是搬家的人留下的。二手机组在这里很常见，也带着它们的历史 —— 旧冷媒、为另一间房子配的管径、重复使用的支架。",
       "另一种模式是数量。Cheras 的家庭住宅常在周末下午同时开三台，卧室那台每晚都开，而保养通常只等到某台不冷了才做。一次上门把四台全做完，比四次单独叫修便宜，也是多数 Cheras 住户最有效的一个改变。",
       "和市中心相比，进出条件单纯得多 —— 这是有车道的有地住宅 —— 所以时间可以花在工作上，而不是物流上。例外是 Taman Len Seng 与 Bandar Tun Razak 一带密集的无电梯组屋，室外机常在只有梯子与安全带才够得到的窗台上。",
+      "真正的限制是时间。Cheras 主干道从早上七点开始慢，下午五点再慢一次，所以九点开始的活儿，收工装车往往是七点半。我们按这个规律排班，所以 Cheras 的预约通常给两小时的到达窗口，而不是一个精确时间。",
+      "这里的住宅很多是双层排屋，室外机用支架挂在后巷墙上、高于头顶。后巷是共用的，有时被堵住，有时只容一台冷凝器同时作业 —— 在同一个下午排四台清洗之前，这一点值得先弄清楚。",
     ],
   },
   buildings: {
@@ -479,36 +559,64 @@ export const cheras: AreaContent = {
   },
   nearby: ["ampang", "setapak", "kuala-lumpur-city", "puchong", "bangsar"],
   postcodes: ["56000", "56100", "43200", "43000"],
+  showPrices: true,
   confirmed: true,
   faqs: {
     en: [
       {
-        question: "We have five units and only Saturdays free. Can you hold a Saturday morning?",
-        answer: "Saturday is a normal working day for us, 9am to 7pm. Five wall units is most of a morning, so book a week ahead and we hold the slot rather than squeezing you between two other jobs.",
+        question:
+          "We have five units and only Saturdays free. Can you hold a Saturday morning?",
+        answer:
+          "Saturday is a normal working day for us, 9am to 7pm. Five wall units is most of a morning, so book a week ahead and we hold the slot rather than squeezing you between two other jobs.",
       },
       {
-        question: "The previous owner's installer ran the pipes badly. Can that be fixed during a wash?",
-        answer: "Sometimes. A drain that slopes the wrong way or an uninsulated run that sweats can be corrected in the same visit. Re-running copper, moving an outdoor unit or opening a wall is a separate quoted job, priced before we cut anything.",
+        question:
+          "The previous owner's installer ran the pipes badly. Can that be fixed during a wash?",
+        answer:
+          "Sometimes. A drain that slopes the wrong way or an uninsulated run that sweats can be corrected in the same visit. Re-running copper, moving an outdoor unit or opening a wall is a separate quoted job, priced before we cut anything.",
+      },
+      {
+        question:
+          "Can you service a shop or restaurant on Jalan Cheras before it opens?",
+        answer:
+          "Yes, and that is usually the only way it gets done. Shops and eateries along the trunk road are booked between seven and ten in the morning; a single cassette is 60–90 minutes, and a wash is put on the day the business closes or opens late. The unit goes back on test before we leave, so the first customer of the day does not walk into a warm room.",
       },
     ],
     ms: [
       {
-        question: "Kami ada lima unit dan hanya lapang pada Sabtu. Bolehkah anda pegang pagi Sabtu?",
-        answer: "Sabtu ialah hari bekerja biasa bagi kami, 9 pagi hingga 7 malam. Lima unit dinding mengambil sebahagian besar pagi, jadi tempah seminggu lebih awal dan kami pegang slot itu dan bukan menyelitkan anda antara dua kerja lain.",
+        question:
+          "Kami ada lima unit dan hanya lapang pada Sabtu. Bolehkah anda pegang pagi Sabtu?",
+        answer:
+          "Sabtu ialah hari bekerja biasa bagi kami, 9 pagi hingga 7 malam. Lima unit dinding mengambil sebahagian besar pagi, jadi tempah seminggu lebih awal dan kami pegang slot itu dan bukan menyelitkan anda antara dua kerja lain.",
       },
       {
-        question: "Pemasang pemilik lama buat laluan paip dengan teruk. Boleh dibetulkan semasa cucian?",
-        answer: "Kadang-kadang. Saliran yang mencerun ke arah salah atau laluan tanpa penebat yang berpeluh boleh dibetulkan dalam lawatan sama. Menukar tembaga, memindahkan unit luar atau membuka dinding ialah kerja berasingan yang disebut harga sebelum kami memotong apa-apa.",
+        question:
+          "Pemasang pemilik lama buat laluan paip dengan teruk. Boleh dibetulkan semasa cucian?",
+        answer:
+          "Kadang-kadang. Saliran yang mencerun ke arah salah atau laluan tanpa penebat yang berpeluh boleh dibetulkan dalam lawatan sama. Menukar tembaga, memindahkan unit luar atau membuka dinding ialah kerja berasingan yang disebut harga sebelum kami memotong apa-apa.",
+      },
+      {
+        question:
+          "Boleh servis kedai atau restoran di Jalan Cheras sebelum ia dibuka?",
+        answer:
+          "Boleh, dan biasanya itulah satu-satunya cara ia dapat dilakukan. Kedai dan gerai makan sepanjang jalan utama ditempah antara pukul tujuh dan sepuluh pagi; satu cassette mengambil 60–90 minit, dan cucian diletakkan pada hari perniagaan tutup atau buka lewat. Unit diuji semula sebelum kami beredar, supaya pelanggan pertama hari itu tidak masuk ke ruang yang panas.",
       },
     ],
     zh: [
       {
         question: "我家五台机器，只有周六有空，能预留周六上午吗？",
-        answer: "周六对我们是正常工作日，上午 9 点到晚上 7 点。五台壁挂机差不多要一整个上午，提前一周预约我们就把时段留给你，而不是硬塞在两单工程之间。",
+        answer:
+          "周六对我们是正常工作日，上午 9 点到晚上 7 点。五台壁挂机差不多要一整个上午，提前一周预约我们就把时段留给你，而不是硬塞在两单工程之间。",
       },
       {
         question: "上一手师傅的管线做得不好，清洗时能顺手修正吗？",
-        answer: "有时可以。排水坡度做反、保温没做的管段结露，这些可以在同一次上门改正。重拉铜管、移机、打墙属于另外报价的工程，会先报价再动工。",
+        answer:
+          "有时可以。排水坡度做反、保温没做的管段结露，这些可以在同一次上门改正。重拉铜管、移机、打墙属于另外报价的工程，会先报价再动工。",
+      },
+      {
+        question: "Jalan Cheras 沿线的店铺或餐厅能在开门前做吗？",
+        answer:
+          "可以，而且通常也只有这个办法。主干道旁的店铺与餐饮店约在早上七点到十点之间；一台卡式机 60–90 分钟，清洗则安排在歇业日或晚开门那天。离开前机器会重新试运行，让当天第一位客人不会走进一个闷热的房间。",
       },
     ],
   },
@@ -535,16 +643,22 @@ export const setapak: AreaContent = {
       "Setapak's housing stock was built for students and young families, and it shows. Small flats and single rooms with one 1.0 HP unit each, shared walls, and a tenancy cycle that turns over every twelve months — which means the air-cond is often the thing that decides whether a unit can be re-let on time.",
       "The typical fault here is not exotic. Student flats run units constantly, rarely clean filters, and hang laundry close enough to the outdoor unit that the condenser pulls lint into the fins. By the time cooling drops, the coil is blocked from the outside in, which is a different fix from an internal chemical wash.",
       "For landlords, the useful thing is speed and documentation. We can assess several units in one building on the same visit, itemise which need a service, which need a wash and which should be replaced, and issue one written report. That is what a landlord needs before advertising a unit, not a single repair bill three weeks later.",
+      "Setapak is dense and mostly vertical: walk-up flats from the 1980s, medium-cost apartments in Wangsa Maju and Section 2, and newer blocks near the LRT where the units are small and the units per floor are many. In the walk-ups the constraint is physical — a block with no lift means a chemical wash on the fourth floor is carried up, and the price reflects the trip, not the machine.",
+      "The rental market around the colleges and the LRT sets the rhythm. A unit is occupied for a year or two, serviced once, and then handed to the next tenant with whatever the previous one left behind. Cleaning between tenancies, and asking for a written report to send the landlord, is what keeps a Setapak unit from becoming a complaint in the second month.",
     ],
     ms: [
       "Stok perumahan Setapak dibina untuk pelajar dan keluarga muda, dan itu jelas kelihatan. Flat kecil dan bilik tunggal dengan satu unit 1.0 HP setiap satu, dinding kongsi, dan kitaran penyewaan yang berputar setiap dua belas bulan — bermakna aircond sering menjadi perkara yang menentukan sama ada unit boleh disewakan semula tepat pada masanya.",
       "Kerosakan biasa di sini bukan luar biasa. Flat pelajar menghidupkan unit tanpa henti, jarang mencuci penapis, dan menggantung kain begitu dekat dengan unit luaran sehingga kondenser menarik serat ke dalam sirip. Apabila penyejukan menurun, gegelung tersumbat dari luar ke dalam, iaitu pembaikan berbeza daripada cuci kimia dalaman.",
       "Bagi tuan rumah, yang berguna ialah kepantasan dan dokumentasi. Kami boleh menilai beberapa unit dalam satu bangunan pada lawatan sama, menyenaraikan mana perlu servis, mana perlu cuci dan mana patut diganti, serta mengeluarkan satu laporan bertulis. Itulah yang diperlukan tuan rumah sebelum mengiklankan unit, bukan satu bil pembaikan tiga minggu kemudian.",
+      "Setapak padat dan kebanyakannya menegak: flat walk-up dari 1980-an, apartmen kos sederhana di Wangsa Maju dan Seksyen 2, dan blok baharu berhampiran LRT di mana unitnya kecil tetapi bilangannya banyak setiap tingkat. Di walk-up, kekangannya fizikal — blok tanpa lif bermakna cucian kimia di tingkat empat perlu dijulang naik, dan harganya mencerminkan perjalanan itu, bukan mesinnya.",
+      "Pasaran sewa di sekitar kolej dan LRT menetapkan rentak. Unit didiami setahun atau dua, diservis sekali, kemudian diserahkan kepada penyewa berikutnya dengan apa sahaja yang ditinggalkan penyewa terdahulu. Mencuci antara penyewa, dan meminta laporan bertulis untuk dihantar kepada tuan rumah, itulah yang menghalang unit Setapak menjadi aduan pada bulan kedua.",
     ],
     zh: [
       "Setapak 的住宅是为学生与年轻家庭建的，这一点看得出来。小单位与单人房各配一台 1.0 匹机组、共用墙，租约每十二个月周转一次 —— 也就是说，空调往往决定一个单位能不能准时再租出去。",
       "这里的典型故障并不稀奇。学生单位几乎不停机、很少洗滤网，晾的衣服又离室外机近到冷凝器把棉絮吸进翅片。等到冷度下降，盘管已经从外往里堵住，这和内部化学清洗是完全不同的处理。",
       "对房东来说，有用的是速度与文件。我们可以在同一次上门评估同一栋楼的多个单位，逐台列出哪些只需保养、哪些要清洗、哪些该换新，并出一份书面报告。房东在打广告招租前需要的是这个，而不是三周后一张维修单。",
+      "Setapak 密集而且以竖向为主：1980 年代的走楼梯组屋、Wangsa Maju 与第 2 区的中价公寓，以及 LRT 附近的新楼盘 —— 单位小，但每层户数多。在无电梯组屋，限制是体力的：四楼的化学清洗要抬上去，价格反映的是这一段路，不是那台机器。",
+      "学院与 LRT 周边的租赁市场决定节奏。一户住一两年，做一次保养，然后连同上一任租客留下的东西交给下一任。换租客之间做清洗，并且要一份可以转给房东的书面报告 —— 这就是让 Setapak 的单位不会在第二个月变成投诉的原因。",
     ],
   },
   buildings: {
@@ -648,23 +762,46 @@ export const setapak: AreaContent = {
   faqs: {
     en: [
       {
-        question: "Can you clean a block of student rooms in Setapak in one visit?",
-        answer: "Yes, and Setapak is where it makes the most difference. Rooms around the campus are let individually, each with a 1.0 HP unit, and nobody washes a filter between tenants. Eight rooms in one building is a half-day at RM 120 each, and booking between intakes means the rooms are empty while they dry.",
+        question:
+          "Can you clean a block of student rooms in Setapak in one visit?",
+        answer:
+          "Yes, and Setapak is where it makes the most difference. Rooms around the campus are let individually, each with a 1.0 HP unit, and nobody washes a filter between tenants. Eight rooms in one building is a half-day at RM 120 each, and booking between intakes means the rooms are empty while they dry.",
+      },
+      {
+        question:
+          "My flat is on the fourth floor with no lift. Does that cost more?",
+        answer:
+          "The machine does not cost more; the carrying does. A chemical wash needs water, a pump and a coil tray taken up four flights, and that is quoted as access before we start rather than added afterwards. A normal service carries less and is usually booked at the standard rate — ask, and you will get both numbers in writing.",
       },
     ],
     ms: [
       {
-        question: "Bolehkah anda mencuci sekumpulan bilik pelajar di Setapak dalam satu lawatan?",
-        answer: "Boleh, dan di Setapak kesannya paling besar. Bilik di sekitar kampus disewakan secara individu, masing-masing dengan unit 1.0 HP, dan tiada siapa mencuci penapis antara penyewa. Lapan bilik dalam satu bangunan ialah setengah hari pada RM 120 seunit, dan menempah antara pengambilan bermakna bilik kosong semasa dikeringkan.",
+        question:
+          "Bolehkah anda mencuci sekumpulan bilik pelajar di Setapak dalam satu lawatan?",
+        answer:
+          "Boleh, dan di Setapak kesannya paling besar. Bilik di sekitar kampus disewakan secara individu, masing-masing dengan unit 1.0 HP, dan tiada siapa mencuci penapis antara penyewa. Lapan bilik dalam satu bangunan ialah setengah hari pada RM 120 seunit, dan menempah antara pengambilan bermakna bilik kosong semasa dikeringkan.",
+      },
+      {
+        question:
+          "Flat saya di tingkat empat tanpa lif. Adakah itu lebih mahal?",
+        answer:
+          "Mesinnya tidak lebih mahal; mengangkatnya yang lebih. Cucian kimia memerlukan air, pam dan dulang gegelung diangkat empat tingkat, dan itu disebut harga sebagai akses sebelum kami mula dan bukan ditambah kemudian. Servis biasa membawa lebih sedikit dan biasanya dibilkan pada kadar standard — tanya, dan anda akan menerima kedua-dua angka secara bertulis.",
       },
     ],
     zh: [
       {
         question: "文良港的学生房间可以一趟做一整批吗？",
-        answer: "可以，而且在文良港差别最大。校园周边的房间按间出租，每间一台 1.0 HP，换租客之间没人洗滤网。一栋八间是半天工程，每台 RM 120；在一批租客之间做，房间是空的，正好晾干。",
+        answer:
+          "可以，而且在文良港差别最大。校园周边的房间按间出租，每间一台 1.0 HP，换租客之间没人洗滤网。一栋八间是半天工程，每台 RM 120；在一批租客之间做，房间是空的，正好晾干。",
+      },
+      {
+        question: "我的组屋在四楼、没有电梯，会加钱吗？",
+        answer:
+          "机器不加钱，搬上去才加。化学清洗要带水、水泵和接水盘爬四层楼，这一项在开工前就按「进出条件」报给你，而不是事后补。常规保养带的东西少，通常按标准价做 —— 问一句，两个数字都会写在纸上给你。",
       },
     ],
   },
+  showPrices: true,
   confirmed: true,
 };
 
@@ -802,20 +939,25 @@ export const wangsaMaju: AreaContent = {
   faqs: {
     en: [
       {
-        question: "Do you cover the flats and rental blocks around Wangsa Maju LRT?",
-        answer: "Yes. We work in the walk-up flats, the older rental blocks and the newer condominiums off Jalan Wangsa Maju, including the student rentals near the campus. Most of these jobs are one visit for several units, so tell us how many rooms and whether they are in the same block when you book.",
+        question:
+          "Do you cover the flats and rental blocks around Wangsa Maju LRT?",
+        answer:
+          "Yes. We work in the walk-up flats, the older rental blocks and the newer condominiums off Jalan Wangsa Maju, including the student rentals near the campus. Most of these jobs are one visit for several units, so tell us how many rooms and whether they are in the same block when you book.",
       },
     ],
     ms: [
       {
-        question: "Adakah anda meliputi flat dan blok sewa di sekitar LRT Wangsa Maju?",
-        answer: "Ya. Kami bekerja di flat tanpa lif, blok sewa lama dan kondominium baharu di luar Jalan Wangsa Maju, termasuk rumah sewa pelajar berhampiran kampus. Kebanyakan kerja ini satu lawatan untuk beberapa unit, jadi beritahu jumlah bilik dan sama ada ia dalam blok sama semasa menempah.",
+        question:
+          "Adakah anda meliputi flat dan blok sewa di sekitar LRT Wangsa Maju?",
+        answer:
+          "Ya. Kami bekerja di flat tanpa lif, blok sewa lama dan kondominium baharu di luar Jalan Wangsa Maju, termasuk rumah sewa pelajar berhampiran kampus. Kebanyakan kerja ini satu lawatan untuk beberapa unit, jadi beritahu jumlah bilik dan sama ada ia dalam blok sama semasa menempah.",
       },
     ],
     zh: [
       {
         question: "Wangsa Maju 轻轨站周边的组屋与出租楼你们有做吗？",
-        answer: "有。我们在 Jalan Wangsa Maju 一带的无升降机组屋、老出租楼和较新公寓都有服务，也包括校园附近的学生租屋。这类活多半是一趟做几台，预约时告诉我们房间数、是否同一栋。",
+        answer:
+          "有。我们在 Jalan Wangsa Maju 一带的无升降机组屋、老出租楼和较新公寓都有服务，也包括校园附近的学生租屋。这类活多半是一趟做几台，预约时告诉我们房间数、是否同一栋。",
       },
     ],
   },
@@ -951,38 +1093,51 @@ export const kepong: AreaContent = {
       "预约时可指定华语上门服务。",
     ],
   },
-  nearby: ["selayang", "setapak", "wangsa-maju", "batu-caves", "kuala-lumpur-city"],
+  nearby: [
+    "selayang",
+    "setapak",
+    "wangsa-maju",
+    "batu-caves",
+    "kuala-lumpur-city",
+  ],
   postcodes: ["52100", "52000", "52200"],
   confirmed: true,
   faqs: {
     en: [
       {
         question: "Can the whole visit be handled in Mandarin?",
-        answer: "Yes — Mandarin or Cantonese, alongside Malay and English. The quote, the invoice and the WhatsApp updates come in the language you choose, and the technician on site speaks it too. A quote you cannot read is not a quote.",
+        answer:
+          "Yes — Mandarin or Cantonese, alongside Malay and English. The quote, the invoice and the WhatsApp updates come in the language you choose, and the technician on site speaks it too. A quote you cannot read is not a quote.",
       },
       {
-        question: "Our shop-lot unit sits above a restaurant kitchen. Is a wash enough?",
-        answer: "Usually not. Kitchen grease is a different contaminant from household dust: it coats the blower wheel and the coil face and traps dust inside it, so it needs a degreasing overhaul. We look at the blower before promising which job you need.",
+        question:
+          "Our shop-lot unit sits above a restaurant kitchen. Is a wash enough?",
+        answer:
+          "Usually not. Kitchen grease is a different contaminant from household dust: it coats the blower wheel and the coil face and traps dust inside it, so it needs a degreasing overhaul. We look at the blower before promising which job you need.",
       },
     ],
     ms: [
       {
         question: "Bolehkah seluruh lawatan dijalankan dalam bahasa Mandarin?",
-        answer: "Boleh — Mandarin atau Kantonis, bersama bahasa Melayu dan Inggeris. Sebut harga, invois dan kemas kini WhatsApp datang dalam bahasa pilihan anda, dan juruteknik di lokasi juga bertutur dalam bahasa itu. Sebut harga yang anda tidak faham bukan sebut harga.",
+        answer:
+          "Boleh — Mandarin atau Kantonis, bersama bahasa Melayu dan Inggeris. Sebut harga, invois dan kemas kini WhatsApp datang dalam bahasa pilihan anda, dan juruteknik di lokasi juga bertutur dalam bahasa itu. Sebut harga yang anda tidak faham bukan sebut harga.",
       },
       {
         question: "Unit kedai kami di atas dapur restoran. Cucian biasa cukup?",
-        answer: "Biasanya tidak. Minyak dapur berbeza daripada habuk rumah: ia menyaluti roda blower dan muka gegelung serta memerangkap habuk di dalamnya, jadi ia memerlukan overhaul penyahgris. Kami periksa blower dahulu sebelum berjanji kerja yang mana.",
+        answer:
+          "Biasanya tidak. Minyak dapur berbeza daripada habuk rumah: ia menyaluti roda blower dan muka gegelung serta memerangkap habuk di dalamnya, jadi ia memerlukan overhaul penyahgris. Kami periksa blower dahulu sebelum berjanji kerja yang mana.",
       },
     ],
     zh: [
       {
         question: "整趟上门都能用中文沟通吗？",
-        answer: "可以 —— 华语或粤语，另外也有马来文和英文。报价、发票和 WhatsApp 更新都用你选的语言，现场技师也说同一种语言。看不懂的报价不算报价。",
+        answer:
+          "可以 —— 华语或粤语，另外也有马来文和英文。报价、发票和 WhatsApp 更新都用你选的语言，现场技师也说同一种语言。看不懂的报价不算报价。",
       },
       {
         question: "店屋的机器在餐厅厨房上方，普通清洗够吗？",
-        answer: "通常不够。厨房油污和家用灰尘不是一回事：油会包住风轮和盘管表面，再把灰尘粘在里面，需要去油大修。我们会先看风轮，再答应你做哪一种。",
+        answer:
+          "通常不够。厨房油污和家用灰尘不是一回事：油会包住风轮和盘管表面，再把灰尘粘在里面，需要去油大修。我们会先看风轮，再答应你做哪一种。",
       },
     ],
   },
@@ -1117,25 +1272,36 @@ export const ampang: AreaContent = {
       "组屋：Pandan Indah 多数楼栋没有电梯 —— 请确认楼层。",
     ],
   },
-  nearby: ["kuala-lumpur-city", "cheras", "bukit-bintang", "setapak", "puchong"],
+  nearby: [
+    "kuala-lumpur-city",
+    "cheras",
+    "bukit-bintang",
+    "setapak",
+    "puchong",
+  ],
   postcodes: ["50450", "68000", "55100"],
   faqs: {
     en: [
       {
-        question: "Do you service the older terraces and embassy-area homes in Ampang?",
-        answer: "Yes. Ampang has a lot of 1970s terraces and detached houses on sloping ground, plus apartments along the main road. Older homes here often have a single-phase supply and a unit added later, so we check the board before quoting anything larger than a 1.5 HP.",
+        question:
+          "Do you service the older terraces and embassy-area homes in Ampang?",
+        answer:
+          "Yes. Ampang has a lot of 1970s terraces and detached houses on sloping ground, plus apartments along the main road. Older homes here often have a single-phase supply and a unit added later, so we check the board before quoting anything larger than a 1.5 HP.",
       },
     ],
     ms: [
       {
-        question: "Adakah anda menservis teres lama dan rumah kawasan kedutaan di Ampang?",
-        answer: "Ya. Ampang mempunyai banyak teres 1970-an dan rumah sesebuah di tanah bercerun, serta apartmen di sepanjang jalan utama. Rumah lama di sini sering mempunyai bekalan fasa tunggal dan unit yang ditambah kemudian, jadi kami periksa papan sebelum menyebut harga apa-apa melebihi 1.5 HP.",
+        question:
+          "Adakah anda menservis teres lama dan rumah kawasan kedutaan di Ampang?",
+        answer:
+          "Ya. Ampang mempunyai banyak teres 1970-an dan rumah sesebuah di tanah bercerun, serta apartmen di sepanjang jalan utama. Rumah lama di sini sering mempunyai bekalan fasa tunggal dan unit yang ditambah kemudian, jadi kami periksa papan sebelum menyebut harga apa-apa melebihi 1.5 HP.",
       },
     ],
     zh: [
       {
         question: "安邦的老排屋与使馆区住宅你们有服务吗？",
-        answer: "有。安邦有很多 1970 年代排屋和坡地上的独立屋，主路旁还有公寓。这里的老房子常是单相供电，机组是后来加的，所以报任何大于 1.5 HP 的机之前，我们都会先看电箱。",
+        answer:
+          "有。安邦有很多 1970 年代排屋和坡地上的独立屋，主路旁还有公寓。这里的老房子常是单相供电，机组是后来加的，所以报任何大于 1.5 HP 的机之前，我们都会先看电箱。",
       },
     ],
   },
@@ -1147,7 +1313,11 @@ export const kampungBaru: AreaContent = {
   kind: "kampung",
   name: { en: "Kampung Baru", ms: "Kampung Baru", zh: "甘榜峇鲁" },
   region: { en: "Kuala Lumpur", ms: "Kuala Lumpur", zh: "吉隆坡" },
-  parent: { en: "Kuala Lumpur City Centre", ms: "Pusat Bandar Kuala Lumpur", zh: "吉隆坡市中心" },
+  parent: {
+    en: "Kuala Lumpur City Centre",
+    ms: "Pusat Bandar Kuala Lumpur",
+    zh: "吉隆坡市中心",
+  },
   headline: {
     en: "Air-Cond Service in Kampung Baru",
     ms: "Servis Aircond di Kampung Baru",
@@ -1271,37 +1441,52 @@ export const kampungBaru: AreaContent = {
       "遗产房产：预约前先讨论外部改动。",
     ],
   },
-  nearby: ["kuala-lumpur-city", "bukit-bintang", "setapak", "wangsa-maju", "mont-kiara"],
+  nearby: [
+    "kuala-lumpur-city",
+    "bukit-bintang",
+    "setapak",
+    "wangsa-maju",
+    "mont-kiara",
+  ],
   postcodes: ["50300", "50400"],
   faqs: {
     en: [
       {
-        question: "Can you service a kampung house in Kampung Baru with timber walls?",
-        answer: "Yes, with care. Timber walls and the older roofs here will not take a new wall bracket drilled blind, so where a bracket already exists we reuse it and check the fixing, and where it does not we agree the position with the owner first. The wash is done with a contained method because many of these houses have no external drain.",
+        question:
+          "Can you service a kampung house in Kampung Baru with timber walls?",
+        answer:
+          "Yes, with care. Timber walls and the older roofs here will not take a new wall bracket drilled blind, so where a bracket already exists we reuse it and check the fixing, and where it does not we agree the position with the owner first. The wash is done with a contained method because many of these houses have no external drain.",
       },
       {
-        question: "The new condominiums at the edge of Kampung Baru — is that the same booking?",
-        answer: "No. The high-rise blocks along the Jalan Ampang and Jalan Sultan Ismail edge work through a management office, with lift protection, a permit and usually a restricted hour window. Kampung houses are booked directly with the owner. Tell us which one you are in and the paperwork is right the first time.",
+        question:
+          "The new condominiums at the edge of Kampung Baru — is that the same booking?",
+        answer:
+          "No. The high-rise blocks along the Jalan Ampang and Jalan Sultan Ismail edge work through a management office, with lift protection, a permit and usually a restricted hour window. Kampung houses are booked directly with the owner. Tell us which one you are in and the paperwork is right the first time.",
       },
     ],
     ms: [
       {
-        question: "Bolehkah anda menservis rumah kampung di Kampung Baru yang berdinding kayu?",
-        answer: "Boleh, dengan berhati-hati. Dinding kayu dan bumbung lama di sini tidak sesuai digerudi secara membuta untuk pendakap baharu, jadi jika pendakap sudah ada kami gunakannya semula dan periksa pengikatnya, dan jika tiada kami persetujui kedudukan dengan tuan rumah dahulu. Cucian dibuat secara terkawal kerana banyak rumah di sini tiada saliran luar.",
+        question:
+          "Bolehkah anda menservis rumah kampung di Kampung Baru yang berdinding kayu?",
+        answer:
+          "Boleh, dengan berhati-hati. Dinding kayu dan bumbung lama di sini tidak sesuai digerudi secara membuta untuk pendakap baharu, jadi jika pendakap sudah ada kami gunakannya semula dan periksa pengikatnya, dan jika tiada kami persetujui kedudukan dengan tuan rumah dahulu. Cucian dibuat secara terkawal kerana banyak rumah di sini tiada saliran luar.",
       },
       {
         question: "Kondominium baharu di pinggir Kampung Baru — tempahan sama?",
-        answer: "Tidak. Blok tinggi di pinggir Jalan Ampang dan Jalan Sultan Ismail berurusan melalui pejabat pengurusan, dengan perlindungan lif, permit dan biasanya waktu terhad. Rumah kampung ditempah terus dengan tuan rumah. Beritahu anda di mana, supaya dokumen betul kali pertama.",
+        answer:
+          "Tidak. Blok tinggi di pinggir Jalan Ampang dan Jalan Sultan Ismail berurusan melalui pejabat pengurusan, dengan perlindungan lif, permit dan biasanya waktu terhad. Rumah kampung ditempah terus dengan tuan rumah. Beritahu anda di mana, supaya dokumen betul kali pertama.",
       },
     ],
     zh: [
       {
         question: "甘榜峇鲁的木墙老屋你们能清洗吗？",
-        answer: "能，但要小心。这里的木墙与旧屋顶不能盲目钻孔装新支架，已有支架的我们沿用并检查固定件，没有的先跟屋主谈定位置。清洗采用控制水量的做法，因为很多房子没有室外排水。",
+        answer:
+          "能，但要小心。这里的木墙与旧屋顶不能盲目钻孔装新支架，已有支架的我们沿用并检查固定件，没有的先跟屋主谈定位置。清洗采用控制水量的做法，因为很多房子没有室外排水。",
       },
       {
         question: "甘榜峇鲁边缘的新公寓，预约方式一样吗？",
-        answer: "不一样。Jalan Ampang 与 Jalan Sultan Ismail 旁的高楼要经管理处安排，需要升降机保护、许可证，通常还有时段限制。甘榜房子则直接与屋主预约。告诉我们属于哪一种，文件一次就办对。",
+        answer:
+          "不一样。Jalan Ampang 与 Jalan Sultan Ismail 旁的高楼要经管理处安排，需要升降机保护、许可证，通常还有时段限制。甘榜房子则直接与屋主预约。告诉我们属于哪一种，文件一次就办对。",
       },
     ],
   },
