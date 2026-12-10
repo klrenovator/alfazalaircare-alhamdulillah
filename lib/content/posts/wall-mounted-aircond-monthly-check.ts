@@ -270,7 +270,7 @@ const post: BlogPost = {
     ],
   },
   related: {
-    services: ["wallMountServicing", "chemicalWash"],
+    services: ["servicing", "chemicalWash"],
     problems: ["badSmell", "weakAirflow", "waterLeaking"],
   },
 };

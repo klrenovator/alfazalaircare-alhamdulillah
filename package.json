@@ -13,6 +13,8 @@
     "brand": "node scripts/build-brand-assets.mjs",
     "posts": "node scripts/build-post-index.mjs",
     "qa:contrast": "node .qa/contrast.mjs",
+    "qa:posts": "node .qa/post-links.mjs",
+    "qa:phases": "node .qa/phases.mjs",
     "audit:prices": "node scripts/audit-prices.mjs",
     "import:prices": "node scripts/import-master-price-list.mjs"
   },
