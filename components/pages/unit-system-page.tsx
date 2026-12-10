@@ -22,7 +22,8 @@ import {
   cassetteLadderByCapacity,
 } from "@/lib/pricing/bulk-cassette";
 import { graph, getBreadcrumbSchema, getFaqSchema, getServiceSchema } from "@/lib/structured-data";
-import { href } from "@/lib/i18n/routes";
+import { href, type RouteKey } from "@/lib/i18n/routes";
+import { hpBands } from "@/lib/pricing/hp-bands";
 import { dictionaries } from "@/lib/i18n/dictionary";
 import type { Locale } from "@/lib/i18n/config";
 import { coverageGroups, whatsappLink } from "@/lib/site";
@@ -70,6 +71,16 @@ export function UnitSystemPage({
   const tiers = (isCassette ? cassetteLadderByCapacity() : ladderByCapacity()).filter(
     (row) => row.min >= (isCassette ? CASSETTE_BULK_STARTS_AT : BULK_STARTS_AT),
   );
+  // Capacity (HP) pages exist for the wall system; each band links to its own
+  // page. Nothing is generated from a band that has no route.
+  const hpRoutes: Record<"wall" | "cassette", Partial<Record<string, RouteKey>>> = {
+    wall: { "1-0-1-5-hp": "wallHp15", "2-0-2-5-hp": "wallHp25", "3-0-3-5-hp": "wallHp35" },
+    cassette: {},
+  };
+  const capacityLinks = hpBands[isCassette ? "cassette" : "wall"]
+    .map((band) => ({ label: band.label, route: hpRoutes[isCassette ? "cassette" : "wall"][band.id] }))
+    .filter((link): link is { label: string; route: RouteKey } => Boolean(link.route));
+
   const tierRange = (tier: (typeof tiers)[number]) =>
     tier.max === null ? `${tier.min}+` : `${tier.min}–${tier.max}`;
 
@@ -89,6 +100,9 @@ export function UnitSystemPage({
       servicesIntro:
         "Wall-mounted units and ceiling cassettes are priced and worked on differently, so each service has its own page and its own rate rows.",
       servicesCta: "Open page",
+      capacityTitle: "Prices by capacity",
+      capacityIntro:
+        "Each capacity has its own page: what the band suits, every approved row in full, and how often it needs a visit.",
     },
     ms: {
       breadcrumbServices: "Perkhidmatan",
@@ -105,6 +119,9 @@ export function UnitSystemPage({
       servicesIntro:
         "Unit dinding dan cassette siling berbeza dari segi harga dan cara kerja, jadi setiap servis ada halaman dan baris kadarnya sendiri.",
       servicesCta: "Buka halaman",
+      capacityTitle: "Harga mengikut kapasiti",
+      capacityIntro:
+        "Setiap kapasiti mempunyai halaman sendiri: untuk apa kelas itu sesuai, semua baris yang diluluskan, dan berapa kerap ia perlu diservis.",
     },
     zh: {
       breadcrumbServices: "服务",
@@ -120,6 +137,9 @@ export function UnitSystemPage({
       servicesTitle: "这套系统的全部服务",
       servicesIntro: "壁挂机与天花卡式机的价格与施工方式不同，所以每项服务都有各自的页面与价格行。",
       servicesCta: "打开页面",
+      capacityTitle: "按匹数查看价格",
+      capacityIntro:
+        "每个匹数都有自己的页面：这一档适合什么空间、全部已核准价格行，以及多久需要一次保养。",
     },
   }[locale];
 
@@ -339,6 +359,27 @@ export function UnitSystemPage({
           </div>
         </div>
       </section>
+
+      {capacityLinks.length > 0 ? (
+        <section className="border-y border-border bg-muted/30 py-12 sm:py-14 lg:py-16">
+          <div className="container-page">
+            <SectionHeading title={copy.capacityTitle} description={copy.capacityIntro} />
+            <ul className="mt-8 grid gap-3 sm:grid-cols-3">
+              {capacityLinks.map((link) => (
+                <li key={link.route}>
+                  <Link
+                    href={href(locale, link.route)}
+                    className="flex items-center justify-between gap-3 rounded-2xl border border-border bg-white px-5 py-4 font-display text-[15px] font-bold text-ink-900 transition hover:border-brand-300 hover:text-brand-800"
+                  >
+                    {link.label}
+                    <ArrowRight aria-hidden className="size-4 text-ink-400" />
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
+      ) : null}
 
       <section className="bg-white py-12 sm:py-14 lg:py-16">
         <div className="container-page">

@@ -86,6 +86,24 @@ export const routes = {
     ms: "servis/aircond-cassette/pemasangan",
     zh: "ceiling-cassette-aircond-servicing/installation-dismantling",
   },
+  // ── Capacity (HP) pages ───────────────────────────────────────────────────
+  /** One band, every service, priced from that band's own approved rows. */
+  wallHp15: {
+    en: "wall-mounted-aircond-servicing/1-0-1-5-hp",
+    ms: "servis/aircond-dinding/1-0-1-5-hp",
+    zh: "wall-mounted-aircond-servicing/1-0-1-5-hp",
+  },
+  wallHp25: {
+    en: "wall-mounted-aircond-servicing/2-0-2-5-hp",
+    ms: "servis/aircond-dinding/2-0-2-5-hp",
+    zh: "wall-mounted-aircond-servicing/2-0-2-5-hp",
+  },
+  wallHp35: {
+    en: "wall-mounted-aircond-servicing/3-0-3-5-hp",
+    ms: "servis/aircond-dinding/3-0-3-5-hp",
+    zh: "wall-mounted-aircond-servicing/3-0-3-5-hp",
+  },
+
   /** Bulk servicing for 20+ units — its own landing page, not a service detail. */
   bulkServicing: {
     en: "aircond-bulk-servicing",

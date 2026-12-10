@@ -111,6 +111,17 @@ Each page: the band's own price rows, what the band is used for, how long the wo
 often to service in Malaysian conditions, band-specific FAQs, links to the band's calculators.
 No HP × service pages — those intents are anchors inside the HP page (matrix S4-09).
 
+**Phase 4 progress**
+
+| Item | State |
+| --- | --- |
+| Wall 1.0–1.5 HP (3 locales) | Built — `/wall-mounted-aircond-servicing/1-0-1-5-hp`, MS `servis/aircond-dinding/1-0-1-5-hp` · all six approved rows, bulk ladder, durations, bedroom rhythm |
+| Wall 2.0–2.5 HP (3 locales) | Built — `/2-0-2-5-hp` · living-room load, wash-vs-service guidance, two-person overhauls |
+| Wall 3.0–3.5 HP (3 locales) | Built — `/3-0-3-5-hp` · top of the wall range; states plainly that no 4.0 HP wall split exists |
+| Row selection | `lib/pricing/hp-bands.ts` — a band prints every approved row whose capacity overlaps it, keeping the row's own specification; nothing re-labelled |
+| Hub linking | Wall hub lists the three capacity pages; pages link up to the hub and sideways to their siblings |
+| Remaining | Cassette 1.0–1.5 / 2.0–2.5 / 3.0–3.5 / 4.0–6.0 HP (the 4.0–6.0 band interleaves install 4.0–5.0 / 5.5–6.0 and dismantle 3.0–4.5 / 5.0–6.0 rows, so it needs its own table treatment) |
+
 ### Phase 5 — Commercial and industry (12 pages, 36 URLs)
 
 Office, commercial building, condominium, hotel, restaurant, shopping mall, retail, factory,
