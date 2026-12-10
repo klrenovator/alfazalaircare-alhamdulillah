@@ -630,6 +630,11 @@ export async function generateMetadata({
           fallback: serviceDescriptionFallback[locale],
         }),
         pathOverride: `${routes.blogCategory[locale]}/${category.key}`,
+        // Without the slug override the hreflang map falls back to the bare
+        // prefix, telling Google the English version of /blog/topic/energy is
+        // /blog/topic. The category key is shared across locales, so passing it
+        // builds /blog/topic/<key>, /ms/blog/kategori/<key>, /zh/blog/topic/<key>.
+        slugOverride: category.key,
       });
     }
     case "brand": {

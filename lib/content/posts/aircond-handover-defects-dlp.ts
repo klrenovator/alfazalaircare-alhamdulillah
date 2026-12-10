@@ -267,6 +267,7 @@ const post: BlogPost = {
   related: {
     services: ["installation", "servicing"],
     problems: ["notCooling", "waterLeaking", "freezing"],
+    posts: ["landlord-or-tenant-aircond-repairs", "aircond-installation-checklist", "aircond-scope-of-work-tender"],
   },
 };
 

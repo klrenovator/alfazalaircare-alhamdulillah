@@ -252,6 +252,7 @@ const post: BlogPost = {
   related: {
     services: ["servicing", "repair"],
     problems: ["noisy", "waterLeaking", "weakAirflow"],
+    posts: ["cassette-aircond-drain-pump-failure", "ceiling-cassette-servicing", "ceiling-cassette-1-way-2-way-4-way"],
   },
 };
 

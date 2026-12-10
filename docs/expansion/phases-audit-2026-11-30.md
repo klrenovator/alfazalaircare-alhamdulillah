@@ -20,6 +20,7 @@ non-thin body, and no duplicate title or description anywhere on the site.
 | 5 — commercial and industry             | 13 pages × 3 = 39 (S5-13 included, 30 Nov)                                                         | **39**                                    | 1,401 words | Complete |
 | 6 — local depth                         | 91 areas × 3 = 273, no new URLs                                                                    | **273** + 3 hub                           | 894 words   | Complete |
 | 7 — blog clusters                       | 12 articles × 3 = 36                                                                               | **36** (12 articles × 3) + existing posts | 1,400 words | Complete |
+| 8 — multilingual QA | 3 locales on every URL, reciprocal hreflang, no English UI copy | **834** (278 × 3) | — | Complete |
 
 **Zero** pages failed any of these checks, across all 834 URLs:
 
@@ -31,7 +32,8 @@ non-thin body, and no duplicate title or description anywhere on the site.
 
 The standing gates on the same build: crawl 0 broken links / 0 orphans, seo 0
 issues, schema 0 FAQPage `@id` collisions, a11y 0 issues, search 38/38, contrast
-19/19, audit-full 0, segment audit 0 problems, price and bulk-price audits PASS.
+19/19, audit-full 0, segment audit 0 problems, price and bulk-price audits PASS,
+guides 203 inbound non-blog links (median 2, min 2), locales 834 URLs × 3 PASS.
 
 ## Answers to the two questions asked by the owner
 

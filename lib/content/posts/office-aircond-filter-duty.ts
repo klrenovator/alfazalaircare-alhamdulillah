@@ -267,6 +267,7 @@ const post: BlogPost = {
   related: {
     services: ["commercial", "servicing"],
     problems: ["notCooling", "weakAirflow", "badSmell"],
+    posts: ["office-aircond-service-kl", "commercial-vs-residential-aircond-service", "wall-mounted-aircond-monthly-check"],
   },
 };
 

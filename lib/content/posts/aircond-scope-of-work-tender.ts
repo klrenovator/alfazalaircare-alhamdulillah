@@ -270,6 +270,7 @@ const post: BlogPost = {
   related: {
     services: ["commercial", "maintenance"],
     problems: ["notCooling", "waterLeaking", "weakAirflow"],
+    posts: ["landlord-or-tenant-aircond-repairs", "aircond-amc-vs-one-time-service", "commercial-hvac-maintenance"],
   },
 };
 

@@ -197,13 +197,32 @@ duplicates a planned article is updated instead of adding a competitor page.
 | Articles 4–5 — monthly check, what kills a unit                                   | Built in EN, MS and ZH — `/blog/wall-mounted-aircond-monthly-check` and `/blog/what-kills-a-wall-mounted-aircond` · five checks in ten minutes with a supply-air temperature record, and the nine causes of early death with a worth-fixing column                      |
 | Articles 6–7 — cassette layout, drain pump                                        | Built in EN, MS and ZH — `/blog/ceiling-cassette-1-way-2-way-4-way` and `/blog/cassette-aircond-drain-pump-failure` · throw direction against room shape, and the four outcomes behind a wet ceiling tile                                                               |
 | Articles 8–12 — rattling, office filters, tender scope, landlord/tenant, handover | Built in EN, MS and ZH — the last five. Phase 7 copy is complete: **12 articles, 36 URLs**                                                                                                                                                                              |
-| Remaining                                                                         | Hero images for the twelve articles (optional polish — every article currently renders as a text card, which is the site's existing pattern for image-less posts)                                                                                                       |
+| Hero images                                                                       | Built — twelve 1200×630 photographs, one per article, with translated alt text. Slice 5 of the Phase 7 plan is complete.                                                                                                                                                |
+| Cluster links                                                                     | Built — `related.posts` gives each Phase 7 article its two or three siblings in the same cluster (wall faults, cassette faults, office, corporate paperwork), rendered as "In the same cluster" above the generic related box. 36 cluster edges, gated by `qa:posts`.   |
 
 ### Phase 8–10 — Multilingual, QA, ongoing
 
 Translations are written within each phase (not batched at the end) because the MS and ZH
 versions are what makes these pages rank locally. Then: full QA sweep, then Search Console-led
 expansion.
+
+**Phase 8 (multilingual QA) — complete as of 2026-11-30.**
+
+Two things were done, and both are now gates rather than promises:
+
+- **Internal links, reversed.** `lib/content/guides.ts` derives the reverse of every post's
+  `related` array and deals the links across 9 service, 12 problem, 13 segment, 91 area, 2 bulk
+  and 8 equipment pages plus pricing, FAQ, areas index, services index, problems index, tools,
+  brands and the home page. `.qa/guides.mjs` (`npm run qa:guides`) enforces the result: 203
+  inbound non-blog links, median 2, minimum 2 per post. Report:
+  `docs/expansion/internal-links-2026-11-30.md`.
+- **Locale audit.** `.qa/locales.mjs` crawls all 834 sitemap URLs and proves each has three
+  variants that return 200, agree on their canonical, point their hreflang at the same three
+  URLs plus x-default, carry the right `<html lang>`, and show no English UI copy on the MS or
+  ZH version. It immediately found a real defect: every `/blog/topic/<category>` page declared
+  the bare `/blog/topic` as its English alternate, so the twelve topic hubs were telling Google
+  their translations lived on a different page. Fixed by passing the shared category key as
+  `slugOverride`.
 
 ## 3. Definition of done, every phase
 

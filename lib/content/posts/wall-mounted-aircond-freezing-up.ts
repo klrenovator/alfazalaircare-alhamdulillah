@@ -261,6 +261,7 @@ const post: BlogPost = {
   related: {
     services: ["servicing", "repair"],
     problems: ["freezing", "notCooling", "weakAirflow"],
+    posts: ["wall-mounted-aircond-water-dripping", "aircond-gas-leak-check", "wall-mounted-aircond-service-walkthrough"],
   },
 };
 

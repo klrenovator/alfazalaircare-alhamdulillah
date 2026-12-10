@@ -89,6 +89,35 @@ for (const file of files) {
   }
 }
 
-console.log(`\nPosts checked: ${checked} · valid service keys: ${services.size} · valid problem keys: ${problems.size}`);
+// Cluster siblings must exist as posts; a typo renders as nothing, silently.
+const slugs = new Set(
+  files.map((file) => {
+    const body = fs.readFileSync(path.join(postDir, file), "utf8");
+    return (body.match(/slug:\s*"([^"]+)"/) || [])[1];
+  }),
+);
+let clusterLinks = 0;
+for (const file of files) {
+  const body = fs.readFileSync(path.join(postDir, file), "utf8");
+  const block = body.match(/related:\s*\{([\s\S]*?)\},\s*\}\s*;/);
+  if (!block) continue;
+  const m = block[1].match(/posts:\s*\[([^\]]*)\]/);
+  if (!m) continue;
+  for (const slug of [...m[1].matchAll(/"([^"]+)"/g)].map((x) => x[1])) {
+    clusterLinks += 1;
+    if (!slugs.has(slug)) {
+      console.log(`  ${file}: cluster sibling "${slug}" is not a post`);
+      failures += 1;
+    }
+    if (slug === (body.match(/slug:\s*"([^"]+)"/) || [])[1]) {
+      console.log(`  ${file}: cluster sibling points at itself`);
+      failures += 1;
+    }
+  }
+}
+
+console.log(
+  `\nPosts checked: ${checked} · cluster links: ${clusterLinks} · valid service keys: ${services.size} · valid problem keys: ${problems.size}`,
+);
 console.log(failures === 0 ? "PASS: every related link resolves to a page that exists." : `FAIL: ${failures} unresolved related link(s).`);
 process.exit(failures === 0 ? 0 : 1);

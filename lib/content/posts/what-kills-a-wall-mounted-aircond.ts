@@ -393,6 +393,7 @@ const post: BlogPost = {
   related: {
     services: ["servicing", "chemicalOverhaul", "repair"],
     problems: ["notCooling", "tripping", "compressor"],
+    posts: ["wall-mounted-aircond-service-walkthrough", "signs-aircond-needs-overhaul", "wall-mounted-aircond-monthly-check"],
   },
 };
 
