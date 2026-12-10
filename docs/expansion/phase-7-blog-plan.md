@@ -67,9 +67,10 @@ by the inverter calculator).
 
 ## Progress
 
-| Slice | Articles                             | Status         |
-| ----- | ------------------------------------ | -------------- |
-| 1     | #1                                   | Built and live |
-| 2     | #2–#5                                | Built and live |
-| 3     | #6–#9                                | Next           |
-| 4     | #10–#12, then the twelve hero images | Not started    |
+| Slice | Articles               | Status         |
+| ----- | ---------------------- | -------------- |
+| 1     | #1                     | Built and live |
+| 2     | #2–#5                  | Built and live |
+| 3     | #6–#9                  | Built and live |
+| 4     | #10–#12                | Built and live |
+| 5     | the twelve hero images | Optional       |

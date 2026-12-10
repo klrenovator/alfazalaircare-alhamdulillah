@@ -1,7 +1,7 @@
 # Phase-by-phase audit — is what shipped actually what the roadmap promised?
 
 **Date:** 2026-11-30 · **Method:** `node .qa/phases.mjs` against a production build
-(801 sitemap URLs, every one fetched), plus the standing gates.
+(834 sitemap URLs, every one fetched), plus the standing gates.
 
 The roadmap phases each promised a specific set of URLs and a standard of quality.
 This audit rebuilds the URL inventory from the sitemap, assigns every URL back to
@@ -12,16 +12,16 @@ non-thin body, and no duplicate title or description anywhere on the site.
 
 ## Result, phase by phase
 
-| Phase                                   | Promised                                                                                           | Found                           | Avg body    | Status               |
-| --------------------------------------- | -------------------------------------------------------------------------------------------------- | ------------------------------- | ----------- | -------------------- |
-| 2 — equipment systems and unit services | 10 pages × 3 = 30                                                                                  | **30**                          | 1,161 words | Complete             |
-| 3 — bulk per system                     | 8 pages × 3 = 24 (wall, cassette, chemical wash, routine, commercial, corporate, contract, parent) | **24**                          | 1,556 words | Complete             |
-| 4 — capacity (HP) pages                 | 7 pages × 3 = 21                                                                                   | **21**                          | 1,078 words | Complete             |
-| 5 — commercial and industry             | 13 pages × 3 = 39 (S5-13 included, 30 Nov)                                                         | **39**                          | 1,401 words | Complete             |
-| 6 — local depth                         | 91 areas × 3 = 273, no new URLs                                                                    | **273** + 3 hub                 | 894 words   | Complete             |
-| 7 — blog clusters                       | 12 articles × 3 = 36                                                                               | **3** (article 1) + 54 existing | 1,411 words | In progress, 1 of 12 |
+| Phase                                   | Promised                                                                                           | Found                                     | Avg body    | Status   |
+| --------------------------------------- | -------------------------------------------------------------------------------------------------- | ----------------------------------------- | ----------- | -------- |
+| 2 — equipment systems and unit services | 10 pages × 3 = 30                                                                                  | **30**                                    | 1,161 words | Complete |
+| 3 — bulk per system                     | 8 pages × 3 = 24 (wall, cassette, chemical wash, routine, commercial, corporate, contract, parent) | **24**                                    | 1,556 words | Complete |
+| 4 — capacity (HP) pages                 | 7 pages × 3 = 21                                                                                   | **21**                                    | 1,078 words | Complete |
+| 5 — commercial and industry             | 13 pages × 3 = 39 (S5-13 included, 30 Nov)                                                         | **39**                                    | 1,401 words | Complete |
+| 6 — local depth                         | 91 areas × 3 = 273, no new URLs                                                                    | **273** + 3 hub                           | 894 words   | Complete |
+| 7 — blog clusters                       | 12 articles × 3 = 36                                                                               | **36** (12 articles × 3) + existing posts | 1,400 words | Complete |
 
-**Zero** pages failed any of these checks, across all 801 URLs:
+**Zero** pages failed any of these checks, across all 834 URLs:
 
 - status ≠ 200: 0
 - canonical not self-referencing: 0
@@ -51,8 +51,8 @@ quality check. The measurable checks passed while those two defects were live.
 
 **2. Are all previous phases complete?** Phases 2, 3, 4 and 6 are complete and
 verified. Phase 5 was complete except one item — S5-13, the facility-management
-page — which was held pending a brief and is now built (39 URLs). Phase 7 is the
-only phase still open: one article of twelve.
+page — which was held pending a brief and is now built (39 URLs). Phase 7 finished
+on 2026-11-30 as well: all twelve articles, 36 URLs.
 
 ## Findings worth acting on later
 

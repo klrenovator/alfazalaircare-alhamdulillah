@@ -11,6 +11,7 @@ import aircondEnergyLabelMeps from "./aircond-energy-label-meps";
 import aircondForBabyKidsRooms from "./aircond-for-baby-kids-rooms";
 import aircondGasLeakCheck from "./aircond-gas-leak-check";
 import aircondGasPriceMalaysia2026 from "./aircond-gas-price-malaysia-2026";
+import aircondHandoverDefectsDlp from "./aircond-handover-defects-dlp";
 import aircondHpRoomSizeGuide from "./aircond-hp-room-size-guide";
 import aircondInstallationChecklist from "./aircond-installation-checklist";
 import aircondInstallationMistakes from "./aircond-installation-mistakes";
@@ -24,6 +25,7 @@ import aircondPipingConcealedVsExposed from "./aircond-piping-concealed-vs-expos
 import aircondRemoteGuide from "./aircond-remote-guide";
 import aircondRentalAirbnbServicing from "./aircond-rental-airbnb-servicing";
 import aircondRepairOrReplace from "./aircond-repair-or-replace";
+import aircondScopeOfWorkTender from "./aircond-scope-of-work-tender";
 import aircondServiceNearMeGuide from "./aircond-service-near-me-guide";
 import aircondServicePriceMalaysia2026 from "./aircond-service-price-malaysia-2026";
 import aircondSmellyCauses from "./aircond-smelly-causes";
@@ -35,6 +37,7 @@ import authorisedServiceCentreVsIndependent from "./authorised-service-centre-vs
 import bestAircondBrandsMalaysia2026 from "./best-aircond-brands-malaysia-2026";
 import bulkAircondServicingMalaysia from "./bulk-aircond-servicing-malaysia";
 import cassetteAircondDrainPumpFailure from "./cassette-aircond-drain-pump-failure";
+import cassetteAircondRattlingAfterService from "./cassette-aircond-rattling-after-service";
 import ceilingCassette1Way2Way4Way from "./ceiling-cassette-1-way-2-way-4-way";
 import ceilingCassetteServicing from "./ceiling-cassette-servicing";
 import cheapAircondServiceVouchersAndAds from "./cheap-aircond-service-vouchers-and-ads";
@@ -45,7 +48,9 @@ import daikinVsPanasonic from "./daikin-vs-panasonic";
 import diyCleaningVsChemicalWash from "./diy-cleaning-vs-chemical-wash";
 import emergencyAircondRepair from "./emergency-aircond-repair";
 import highPressureChemicalWash from "./high-pressure-chemical-wash";
+import landlordOrTenantAircondRepairs from "./landlord-or-tenant-aircond-repairs";
 import newAircondNotColdFirstMonth from "./new-aircond-not-cold-first-month";
+import officeAircondFilterDuty from "./office-aircond-filter-duty";
 import officeAircondServiceKl from "./office-aircond-service-kl";
 import postHazeAircondCleaning from "./post-haze-aircond-cleaning";
 import reduceAircondElectricityBill from "./reduce-aircond-electricity-bill";
@@ -68,6 +73,7 @@ export const posts: BlogPost[] = [
   aircondForBabyKidsRooms, // aircond-for-baby-kids-rooms
   aircondGasLeakCheck, // aircond-gas-leak-check
   aircondGasPriceMalaysia2026, // aircond-gas-price-malaysia-2026
+  aircondHandoverDefectsDlp, // aircond-handover-defects-dlp
   aircondHpRoomSizeGuide, // aircond-hp-room-size-guide
   aircondInstallationChecklist, // aircond-installation-checklist
   aircondInstallationMistakes, // aircond-installation-mistakes
@@ -81,6 +87,7 @@ export const posts: BlogPost[] = [
   aircondRemoteGuide, // aircond-remote-guide
   aircondRentalAirbnbServicing, // aircond-rental-airbnb-servicing
   aircondRepairOrReplace, // aircond-repair-or-replace
+  aircondScopeOfWorkTender, // aircond-scope-of-work-tender
   aircondServiceNearMeGuide, // aircond-service-near-me-guide
   aircondServicePriceMalaysia2026, // aircond-service-price-malaysia-2026
   aircondSmellyCauses, // aircond-smelly-causes
@@ -92,6 +99,7 @@ export const posts: BlogPost[] = [
   bestAircondBrandsMalaysia2026, // best-aircond-brands-malaysia-2026
   bulkAircondServicingMalaysia, // bulk-aircond-servicing-malaysia
   cassetteAircondDrainPumpFailure, // cassette-aircond-drain-pump-failure
+  cassetteAircondRattlingAfterService, // cassette-aircond-rattling-after-service
   ceilingCassette1Way2Way4Way, // ceiling-cassette-1-way-2-way-4-way
   ceilingCassetteServicing, // ceiling-cassette-servicing
   cheapAircondServiceVouchersAndAds, // cheap-aircond-service-vouchers-and-ads
@@ -102,7 +110,9 @@ export const posts: BlogPost[] = [
   diyCleaningVsChemicalWash, // diy-cleaning-vs-chemical-wash
   emergencyAircondRepair, // emergency-aircond-repair
   highPressureChemicalWash, // high-pressure-chemical-wash
+  landlordOrTenantAircondRepairs, // landlord-or-tenant-aircond-repairs
   newAircondNotColdFirstMonth, // new-aircond-not-cold-first-month
+  officeAircondFilterDuty, // office-aircond-filter-duty
   officeAircondServiceKl, // office-aircond-service-kl
   postHazeAircondCleaning, // post-haze-aircond-cleaning
   reduceAircondElectricityBill, // reduce-aircond-electricity-bill
