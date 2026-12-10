@@ -145,8 +145,14 @@ programme is quoted, links to bulk and contract pages. No invented clients, SLAs
 | Shopping malls (3 locales) | Built — `/shopping-mall-aircond-maintenance` · tenant lots against common areas, after-hours permits and inductions, central plant quoted separately |
 | Shared renderer | `components/pages/segment-page.tsx`; copy in `lib/content/segments.ts`, written per locale. Segment pages print no price table of their own — they link into the pages that own the figures, so nothing can drift ahead of the master list |
 | Hub linking | `/services/commercial` gained a six-card "by premises type" block, which is what gives the new pages their inbound links |
-| Remaining (slice 2) | Retail shop, factory, warehouse, school, clinic, property management |
-| Open question | S5-13 facility management overlaps S5-12 property management closely. Plan: decide on the evidence from slice 2 — build it as a distinct page only if the two read differently enough to justify the split, otherwise consolidate. |
+| Retail shops (3 locales) | Built — `/retail-shop-aircond-servicing` · one to five units, before-opening visits, and a plain statement that four units is not a bulk job |
+| Factories (3 locales) | Built — `/factory-aircond-maintenance` · office and control-room kit priced per unit; production-floor ducted plant surveyed, and heat load named as a load problem rather than a cleaning one |
+| Warehouses (3 locales) | Built — `/warehouse-aircond-maintenance` · spot-cooling reality, height access, and three things the trade does not do: whole-warehouse cooling, ducted/VRV on the floor, cold rooms |
+| Schools (3 locales) | Built — `/school-aircond-servicing` · holiday programmes, child-safety rules, a written per-unit quote and a per-room record for the office |
+| Clinics (3 locales) | Built — `/clinic-aircond-maintenance` · drain hygiene and low-noise after-hours work, with an explicit line that cleaning is not air-quality certification |
+| Property management (3 locales) | Built — `/property-management-aircond-services` · several blocks on one account, per-unit billing split by block, a report pack for the AGM |
+| Remaining | None in Phase 5 — Phase 6 (local pilots) next |
+| S5-13 facility management | Held, not built. Twelve segment pages now cover the premises intents; an FM page would be a subcontractor-capability page (PPM calendars, escalation, insurance, multi-site SLAs) rather than another premises page, and it deserves its own brief. Build it when Search Console shows FM-intent queries, or on instruction. |
 
 ### Phase 6 — Local pilots (6 pages, 18 URLs)
 
@@ -250,6 +256,20 @@ expansion.
   broken, 0 orphans; audit-full 0 issues; schema 726 FAQPage @ids, 0 collisions;
   a11y 0; seo 0 duplicate titles or descriptions; search 38/38; contrast 19/19;
   price and bulk-pricing audits pass.
+
+- **2026-11-30 — Phase 5 shipped (slice 2).** The remaining six segment pages are
+  live in EN, MS and ZH (18 URLs, build 812): retail shops, factories,
+  warehouses, schools, clinics and property management. Phase 5 now stands at
+  twelve pages, 36 URLs. The two new pages that carry the most useful
+  refusals are the warehouse (whole-warehouse cooling, floor ducted/VRV and
+  cold rooms all named as out of scope) and the clinic (cleaning is not
+  air-quality certification — a boundary worth writing down before a clinic
+  assumes otherwise). Factory and warehouse both price the office kit per unit
+  and put production-floor plant into survey-and-quote. S5-13 facility
+  management is held deliberately: see the Phase 5 table. QA: crawl 795
+  sitemap paths, 0 broken, 0 orphans; audit-full 0 issues; schema 0 FAQPage
+  collisions; a11y 0; seo 0 duplicate titles or descriptions; search 38/38;
+  contrast 19/19; price and bulk-pricing audits pass.
 
 ## 5. What happens the moment this is approved
 
