@@ -215,7 +215,9 @@ export function HpPage({ locale, pageKey }: { locale: Locale; pageKey: HpPageKey
                         {categoryLabels[row.category]?.[locale] ?? row.category}
                       </span>
                     </th>
-                    <td className="px-4 py-2.5 text-ink-700">{row.specification}</td>
+                    <td className="px-4 py-2.5 text-ink-700">
+                      {row.specification.split("|").slice(-1)[0].trim()}
+                    </td>
                     <td className="px-4 py-2.5 text-right font-semibold tabular-nums text-ink-950">
                       {priceText(row, locale)}
                     </td>
@@ -346,7 +348,7 @@ export function HpPage({ locale, pageKey }: { locale: Locale; pageKey: HpPageKey
       <section id="hp-quote" className="border-y border-border bg-muted/30 py-12 sm:py-14 lg:py-16">
         <div className="container-page grid gap-10 lg:grid-cols-[0.95fr_1.05fr] lg:items-start">
           <div>
-            <SectionHeading title={u.quoteSectionTitle} description={c.lead} align="left" />
+            <SectionHeading title={u.quoteSectionTitle} description={c.quoteBody} align="left" />
             <div className="mt-5 flex flex-wrap gap-3">
               <Button asChild variant="outline">
                 <Link href={href(locale, "contact")}>
