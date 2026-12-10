@@ -5,14 +5,14 @@ maps and URL structure next, mass production only after approval.
 
 ## Where the site stands today
 
-| Template | Count | Words | Status |
-|----------|-------|-------|--------|
-| Home | 3 | 1,366 | Passes floor |
-| Services | 9 × 3 | 846–1,134 | **Passes floor (raised this phase)** |
-| Problems | 12 × 3 | 586–688 | Slightly under 700 |
-| Areas | 48 × 3 | 535–679 | Thinnest 11% under 600 |
-| Blog | 66 × 3 | 650–1,400 | Passes |
-| Pricing | 3 | — | Now carries OfferCatalog schema |
+| Template | Count  | Words     | Status                               |
+| -------- | ------ | --------- | ------------------------------------ |
+| Home     | 3      | 1,366     | Passes floor                         |
+| Services | 9 × 3  | 846–1,134 | **Passes floor (raised this phase)** |
+| Problems | 12 × 3 | 586–688   | Slightly under 700                   |
+| Areas    | 48 × 3 | 535–679   | Thinnest 11% under 600               |
+| Blog     | 66 × 3 | 650–1,400 | Passes                               |
+| Pricing  | 3      | —         | Now carries OfferCatalog schema      |
 
 **Routes:** 470 · **sitemap URLs:** ~460 · **QA:** 0 broken links, 0 orphans,
 0 duplicate titles/descriptions, 0 a11y issues, 0 schema collisions.
@@ -21,12 +21,12 @@ maps and URL structure next, mass production only after approval.
 
 Brand pages live under one localised prefix, with the service as a child:
 
-| English | Malay | Chinese |
-|---------|-------|---------|
-| `/brands` | `/jenama` | `/brands` |
-| `/brands/daikin` | `/jenama/daikin` | `/brands/daikin` |
+| English                       | Malay                       | Chinese                       |
+| ----------------------------- | --------------------------- | ----------------------------- |
+| `/brands`                     | `/jenama`                   | `/brands`                     |
+| `/brands/daikin`              | `/jenama/daikin`            | `/brands/daikin`              |
 | `/brands/daikin/installation` | `/jenama/daikin/pemasangan` | `/brands/daikin/installation` |
-| `/brands/daikin/servicing` | `/jenama/daikin/servis` | `/brands/daikin/servicing` |
+| `/brands/daikin/servicing`    | `/jenama/daikin/servis`     | `/brands/daikin/servicing`    |
 
 Locations keep the existing pattern (`/service-areas/<slug>`, `/ms/kawasan/<slug>`),
 because 144 live URLs already rank there and moving them would cost more than
@@ -38,12 +38,12 @@ any structure gain.
 
 ### 1. Brand pages (Database A)
 
-| Tier | Brands | Pages each | Total |
-|------|--------|-----------|-------|
-| 1 | Daikin, Panasonic, Mitsubishi Electric, Acson | hub + installation + servicing | 12 |
-| 2 | Midea, LG, Samsung, Sharp, Haier, Hisense, Gree | hub + installation + servicing | 21 |
-| 3 | Toshiba, Hitachi, York, Carrier, AUX, TCL, Fujitsu, Fujiaire, Isonic (after confirmation) | hub + installation + servicing | up to 27 |
-| 4 | Repair pages for Daikin, Panasonic, Acson, Midea only | — | 4 |
+| Tier | Brands                                                                                    | Pages each                     | Total    |
+| ---- | ----------------------------------------------------------------------------------------- | ------------------------------ | -------- |
+| 1    | Daikin, Panasonic, Mitsubishi Electric, Acson                                             | hub + installation + servicing | 12       |
+| 2    | Midea, LG, Samsung, Sharp, Haier, Hisense, Gree                                           | hub + installation + servicing | 21       |
+| 3    | Toshiba, Hitachi, York, Carrier, AUX, TCL, Fujitsu, Fujiaire, Isonic (after confirmation) | hub + installation + servicing | up to 27 |
+| 4    | Repair pages for Daikin, Panasonic, Acson, Midea only                                     | —                              | 4        |
 
 Pages are built only when the brand state is `confirmed`. Tier 4 repair pages
 need evidence of demand (Search Console) before they are written.
@@ -80,7 +80,7 @@ after-hours constraints. Build them **only** where we can name the rules.
 
 Twelve exist. Proposed additions that are genuinely distinct: ice formation,
 PCB failure, fan motor failure, drain blockage, refrigerant leak. Each must
-separate *possible causes* from *confirmed diagnosis* — no page will assert a
+separate _possible causes_ from _confirmed diagnosis_ — no page will assert a
 component has failed without inspection.
 
 ### 6. Pricing and comparison pages
@@ -121,13 +121,13 @@ one brand's units). Both require evidence we do not have yet.
 
 Each page's three versions are researched separately, not translated:
 
-| Intent | English | Bahasa Malaysia | Chinese |
-|--------|---------|-----------------|---------|
-| Brand service | Daikin aircond service | servis aircond Daikin | Daikin 冷气维修 |
-| Brand install | Daikin aircond installation | pemasangan aircond Daikin | Daikin 冷气安装 |
-| Area service | aircond service Bangsar | servis aircond Bangsar | Bangsar 冷气维修 |
-| Area install | aircond installation Bangsar | pemasangan aircond Bangsar | Bangsar 冷气安装 |
-| Near-me | aircond service near me | servis aircond berhampiran | 附近冷气维修 |
+| Intent        | English                      | Bahasa Malaysia            | Chinese          |
+| ------------- | ---------------------------- | -------------------------- | ---------------- |
+| Brand service | Daikin aircond service       | servis aircond Daikin      | Daikin 冷气维修  |
+| Brand install | Daikin aircond installation  | pemasangan aircond Daikin  | Daikin 冷气安装  |
+| Area service  | aircond service Bangsar      | servis aircond Bangsar     | Bangsar 冷气维修 |
+| Area install  | aircond installation Bangsar | pemasangan aircond Bangsar | Bangsar 冷气安装 |
+| Near-me       | aircond service near me      | servis aircond berhampiran | 附近冷气维修     |
 
 Note the Chinese market searches "空调" and "冷气" with different frequency in
 Malaysia; both are recorded per page, and the chosen primary term is noted in
@@ -150,14 +150,14 @@ Hard blockers regardless of score:
 
 ## Proposed phase order
 
-| Phase | Work | Why first |
-|-------|------|-----------|
-| A | Finish existing gaps: problem pages to 700 words, thinnest areas to 600 | Cheapest ranking gain; no new URLs |
-| B | Brand tier 1 (4 brands × 3 pages × 3 languages) | Highest commercial intent |
-| C | Brand tier 2 (7 brands) | Depth without thin pages |
-| D | System and HP pages (6–9 pages) | Distinct intent, real differentiation |
-| E | Location additions (top 12 by demand) | Only where the real-difference test passes |
-| F | Tier 3 brands, repair pages, commercial intents | After Search Console evidence |
+| Phase | Work                                                                    | Why first                                  |
+| ----- | ----------------------------------------------------------------------- | ------------------------------------------ |
+| A     | Finish existing gaps: problem pages to 700 words, thinnest areas to 600 | Cheapest ranking gain; no new URLs         |
+| B     | Brand tier 1 (4 brands × 3 pages × 3 languages)                         | Highest commercial intent                  |
+| C     | Brand tier 2 (7 brands)                                                 | Depth without thin pages                   |
+| D     | System and HP pages (6–9 pages)                                         | Distinct intent, real differentiation      |
+| E     | Location additions (top 12 by demand)                                   | Only where the real-difference test passes |
+| F     | Tier 3 brands, repair pages, commercial intents                         | After Search Console evidence              |
 
 ## Owner inputs: what is settled, what is still open
 

@@ -29,34 +29,34 @@ checked all 36, and it is now a script: `node .qa/segment-audit.mjs`.
 
 ## Results
 
-| Check | Result |
-| --- | --- |
-| Pages returning 200 | 36 / 36 |
-| RM figures not in the published set | **0** |
-| Figures attached to the wrong system | **0** |
-| Reversed ranges | **0** |
-| Duplicate titles / descriptions | 0 / 0 |
-| Thin pages | 0 |
-| Missing H1 | 0 |
-| Broken internal links from segment pages | 0 |
-| Out-of-locale internal links | 24 caught, then **fixed** (see below) |
+| Check                                    | Result                                |
+| ---------------------------------------- | ------------------------------------- |
+| Pages returning 200                      | 36 / 36                               |
+| RM figures not in the published set      | **0**                                 |
+| Figures attached to the wrong system     | **0**                                 |
+| Reversed ranges                          | **0**                                 |
+| Duplicate titles / descriptions          | 0 / 0                                 |
+| Thin pages                               | 0                                     |
+| Missing H1                               | 0                                     |
+| Broken internal links from segment pages | 0                                     |
+| Out-of-locale internal links             | 24 caught, then **fixed** (see below) |
 
 Length and metadata, measured on the rendered page:
 
-| Page | EN words | MS words | ZH CJK | EN desc |
-| --- | --- | --- | --- | --- |
-| Office | 1,406 | 1,225 | 1,977 | 147 |
-| Commercial building | 1,316 | 1,172 | 1,918 | 152 |
-| Condominium | 1,224 | 1,067 | 1,720 | 149 |
-| Hotel | 1,289 | 1,147 | 1,824 | 153 |
-| Restaurant | 1,277 | 1,105 | 1,835 | 155 |
-| Shopping mall | 1,202 | 1,097 | 1,769 | 148 |
-| Retail shop | 1,170 | 1,040 | 1,634 | 151 |
-| Factory | 1,256 | 1,117 | 1,894 | 156 |
-| Warehouse | 1,157 | 1,016 | 1,749 | 149 |
-| School | 1,232 | 1,096 | 1,784 | 144 |
-| Clinic | 1,159 | 1,014 | 1,727 | 155 |
-| Property management | 1,186 | 1,035 | 1,762 | 146 |
+| Page                | EN words | MS words | ZH CJK | EN desc |
+| ------------------- | -------- | -------- | ------ | ------- |
+| Office              | 1,406    | 1,225    | 1,977  | 147     |
+| Commercial building | 1,316    | 1,172    | 1,918  | 152     |
+| Condominium         | 1,224    | 1,067    | 1,720  | 149     |
+| Hotel               | 1,289    | 1,147    | 1,824  | 153     |
+| Restaurant          | 1,277    | 1,105    | 1,835  | 155     |
+| Shopping mall       | 1,202    | 1,097    | 1,769  | 148     |
+| Retail shop         | 1,170    | 1,040    | 1,634  | 151     |
+| Factory             | 1,256    | 1,117    | 1,894  | 156     |
+| Warehouse           | 1,157    | 1,016    | 1,749  | 149     |
+| School              | 1,232    | 1,096    | 1,784  | 144     |
+| Clinic              | 1,159    | 1,014    | 1,727  | 155     |
+| Property management | 1,186    | 1,035    | 1,762  | 146     |
 
 No body paragraph is repeated across segment pages. The only long strings shared by
 several pages are the closing CTA sentence and the form labels, which are site-wide
