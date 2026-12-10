@@ -258,7 +258,7 @@ const post: BlogPost = {
     ],
   },
   related: {
-    services: ["cassetteServicing", "cassetteWash"],
+    services: ["repair", "servicing"],
     problems: ["waterLeaking", "notCooling", "switchingOff"],
   },
 };
