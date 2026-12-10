@@ -16,6 +16,16 @@ const post: BlogPost = {
   },
   date: "2026-11-30",
   readingMinutes: 6,
+  image: {
+    src: "/blog/aircond-handover-defects-dlp.jpg",
+    width: 1200,
+    height: 630,
+    alt: {
+      en: "A defect inspector photographing a newly installed wall-mounted unit with a phone and a laser thermometer",
+      ms: "Pemeriksa kecacatan mengambil gambar unit dinding yang baru dipasang dengan telefon dan termometer laser",
+      zh: "验收人员用手机和激光温度计拍摄刚装好的壁挂机",
+    },
+  },
   body: {
     en: [
       {
