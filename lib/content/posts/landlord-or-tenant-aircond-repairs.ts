@@ -16,6 +16,16 @@ const post: BlogPost = {
   },
   date: "2026-11-30",
   readingMinutes: 6,
+  image: {
+    src: "/blog/landlord-or-tenant-aircond-repairs.jpg",
+    width: 1200,
+    height: 630,
+    alt: {
+      en: "A tenancy agreement, a condition checklist and a set of keys on a table, with a wall-mounted unit behind",
+      ms: "Perjanjian sewaan, senarai semak keadaan dan satu set kunci di atas meja, dengan unit dinding di belakang",
+      zh: "桌上的租约、状况检查表和钥匙，背景是一台壁挂机",
+    },
+  },
   body: {
     en: [
       {

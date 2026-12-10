@@ -67,10 +67,14 @@ by the inverter calculator).
 
 ## Progress
 
+All twelve hero images are live: 1200×630 JPEG, one unique file per post, and
+translated `alt` text in English, Bahasa Melayu and Chinese. Each post carries them
+through `image: { src, width, height, alt }` in `lib/content/posts/`.
+
 | Slice | Articles               | Status         |
 | ----- | ---------------------- | -------------- |
 | 1     | #1                     | Built and live |
 | 2     | #2–#5                  | Built and live |
 | 3     | #6–#9                  | Built and live |
 | 4     | #10–#12                | Built and live |
-| 5     | the twelve hero images | Optional       |
+| 5     | the twelve hero images | Built and live |
