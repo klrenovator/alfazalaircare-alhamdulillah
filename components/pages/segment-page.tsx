@@ -7,6 +7,7 @@ import { HomeCta } from "@/components/sections/home-cta";
 import { JsonLd } from "@/components/json-ld";
 import { Button } from "@/components/ui/button";
 import { BulkQuoteForm } from "@/components/bulk/bulk-quote-form";
+import { QuoteForm } from "@/components/quote-form";
 import { segmentCopy, segments, type SegmentKey } from "@/lib/content/segments";
 import { graph, getBreadcrumbSchema, getFaqSchema, getServiceSchema } from "@/lib/structured-data";
 import { href } from "@/lib/i18n/routes";
@@ -243,7 +244,13 @@ export function SegmentPage({ locale, pageKey }: { locale: Locale; pageKey: Segm
             </p>
           </div>
           <div className="rounded-3xl border border-border bg-white p-5 shadow-soft sm:p-6">
-            <BulkQuoteForm locale={locale} />
+            {/* Condominium enquiries are as often one unit as twenty, so that
+                page asks for a single quote; the other segments are volume jobs. */}
+            {pageKey === "condominium" ? (
+              <QuoteForm locale={locale} defaultService="maintenance-plan" />
+            ) : (
+              <BulkQuoteForm locale={locale} />
+            )}
           </div>
         </div>
       </section>
