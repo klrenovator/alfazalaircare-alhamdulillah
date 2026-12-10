@@ -67,8 +67,28 @@ function candidates(
  * The result is computed once at module load, is deterministic, and is the
  * same in every build — no randomness, no per-request work.
  */
-const SLOTS = { service: 6, problem: 5 } as const;
-const MIN_PER_POST = 2;
+const SLOTS = { service: 6, problem: 4 } as const;
+/** How far a page may go over its slots to keep a post reachable. */
+const OVERFLOW = 3;
+const MIN_PER_POST = 1;
+/** The twelve Phase 7 articles get a second home: they are the newest work. */
+const PRIORITY_PER_POST = 2;
+
+/** Phase 7's twelve — see docs/expansion/phase-7-blog-plan.md. */
+const PHASE_7 = [
+  "wall-mounted-aircond-service-walkthrough",
+  "wall-mounted-aircond-water-dripping",
+  "wall-mounted-aircond-freezing-up",
+  "wall-mounted-aircond-monthly-check",
+  "what-kills-a-wall-mounted-aircond",
+  "ceiling-cassette-1-way-2-way-4-way",
+  "cassette-aircond-drain-pump-failure",
+  "cassette-aircond-rattling-after-service",
+  "office-aircond-filter-duty",
+  "aircond-scope-of-work-tender",
+  "landlord-or-tenant-aircond-repairs",
+  "aircond-handover-defects-dlp",
+];
 
 const allocations = new Map<string, BlogPost[]>();
 const placements = new Map<string, number>();
@@ -121,14 +141,18 @@ function allocate() {
     }
   }
 
-  // 3. guarantee: nothing in the library is reachable from fewer than two
-  //    selling pages, even if one page ends up one link longer.
+  // 3. guarantee: every guide is reachable from at least one selling page, and
+  //    the Phase 7 articles from two, even if a page ends up a link longer.
+  const boost = new Set<string>(PHASE_7);
   for (const post of posts) {
-    while ((placements.get(post.slug) ?? 0) < MIN_PER_POST) {
+    const target = boost.has(post.slug) ? PRIORITY_PER_POST : MIN_PER_POST;
+    while ((placements.get(post.slug) ?? 0) < target) {
       const home = slots
         .filter(
           (slot) =>
-            slot.list.includes(post) && !allocations.get(slot.id)!.includes(post),
+            slot.list.includes(post) &&
+            !allocations.get(slot.id)!.includes(post) &&
+            allocations.get(slot.id)!.length < slot.cap + OVERFLOW,
         )
         .sort((a, b) => allocations.get(a.id)!.length - allocations.get(b.id)!.length)[0];
       if (!home) break;
