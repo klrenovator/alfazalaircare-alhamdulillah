@@ -117,6 +117,23 @@ export const routes = {
     zh: "bulk-aircond-routine-servicing",
   },
 
+  /** Commercial programmes, corporate accounts and the annual packages. */
+  commercialBulk: {
+    en: "commercial-bulk-aircond-servicing",
+    ms: "servis-pukal-komersial-aircond",
+    zh: "commercial-bulk-aircond-servicing",
+  },
+  corporateMaintenance: {
+    en: "corporate-aircond-maintenance",
+    ms: "penyelenggaraan-aircond-korporat",
+    zh: "corporate-aircond-maintenance",
+  },
+  maintenanceContract: {
+    en: "aircond-maintenance-contract",
+    ms: "kontrak-penyelenggaraan-aircond",
+    zh: "aircond-maintenance-contract",
+  },
+
   // ── Brands ────────────────────────────────────────────────────────────────
   brands: { en: "brands", ms: "jenama", zh: "brands" },
 

@@ -850,9 +850,9 @@ export function BulkServicingPage({ locale }: { locale: Locale }) {
           </h2>
           <ul className="mt-3 flex flex-wrap gap-2">
             {c.relatedLinks.map((link) => (
-              <li key={link.href}>
+              <li key={link.key}>
                 <Link
-                  href={href(locale, link.href)}
+                  href={href(locale, link.key)}
                   className="inline-flex items-center gap-1.5 rounded-full border border-border bg-white px-3.5 py-1.5 text-[12.5px] font-medium text-ink-700 transition hover:border-brand-300 hover:text-brand-700"
                 >
                   {link.label}

@@ -18,6 +18,7 @@ import { ServiceDetailPage } from "@/components/pages/service-detail";
 import { UnitSystemPage } from "@/components/pages/unit-system-page";
 import { UnitServicePage } from "@/components/pages/unit-service-page";
 import { BulkServicePage } from "@/components/pages/bulk-service-page";
+import { ProgrammePage } from "@/components/pages/programme-page";
 import { BulkSystemPage } from "@/components/pages/bulk-system-page";
 import { ServicesIndexPage } from "@/components/pages/services-index";
 import { categories, getCategory, postBySlug, posts } from "@/lib/content/blog";
@@ -38,6 +39,7 @@ import { unitSystemByRoute, unitSystemCopy, unitSystems, type UnitSystemKey } fr
 import { type UnitServiceKey, unitServiceByRoute, unitServiceMeta } from "@/lib/content/unit-services";
 import { unitServiceCopyTable } from "@/lib/content/unit-services-index";
 import { bulkServiceCopy, bulkServicePages } from "@/lib/content/bulk-services";
+import { programmeCopy, programmes, type ProgrammeKey } from "@/lib/content/programmes";
 import { bulkSystemCopy, bulkSystemMeta } from "@/lib/content/bulk-systems";
 
 /**
@@ -62,6 +64,7 @@ type PageKind =
   | { kind: "bulk" }
   | { kind: "bulkSystem"; system: "wall" | "cassette" }
   | { kind: "bulkService"; page: "chemicalWash" | "routine" }
+  | { kind: "programme"; page: ProgrammeKey }
   | { kind: "services" }
   | { kind: "service"; route: RouteKey }
   | { kind: "unitSystem"; system: UnitSystemKey }
@@ -121,6 +124,12 @@ function resolve(locale: Locale, slug: string[]): PageKind | null {
         return { kind: "bulkService", page: "chemicalWash" };
       case "bulkRoutineServicing":
         return { kind: "bulkService", page: "routine" };
+      case "commercialBulk":
+        return { kind: "programme", page: "commercialBulk" };
+      case "corporateMaintenance":
+        return { kind: "programme", page: "corporate" };
+      case "maintenanceContract":
+        return { kind: "programme", page: "contract" };
       case "wallMountServicing":
       case "cassetteServicing": {
         const system = unitSystemByRoute(key);
@@ -228,6 +237,7 @@ const staticMeta: Record<
     | "unitService"
     | "bulkSystem"
     | "bulkService"
+    | "programme"
   >,
   { key: RouteKey; copy: Record<Locale, { title: string; description: string }> }
 > = {
@@ -487,6 +497,15 @@ export async function generateMetadata({
         description: serpDescription({ primary: copy.description }),
       });
     }
+    case "programme": {
+      const copy = programmeCopy[page.page][locale];
+      return localizedMetadata({
+        locale,
+        key: programmes[page.page].route,
+        title: serpTitle(copy.title),
+        description: serpDescription({ primary: copy.description }),
+      });
+    }
     case "unitService": {
       const copy = unitServiceCopyTable[page.system][page.service][locale];
       return localizedMetadata({
@@ -675,6 +694,8 @@ export default async function InnerPage({
       return <BulkSystemPage locale={locale} systemKey={page.system} />;
     case "bulkService":
       return <BulkServicePage locale={locale} pageKey={page.page} />;
+    case "programme":
+      return <ProgrammePage locale={locale} pageKey={page.page} />;
     case "service": {
       const service = serviceByRoute[page.route];
       if (!service) notFound();
