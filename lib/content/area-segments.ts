@@ -111,6 +111,11 @@ export const segmentShortLabel: Record<SegmentKey, Localized3> = {
     ms: "Pengurusan hartanah",
     zh: "物业管理",
   },
+  facilityManagement: {
+    en: "Facility managers",
+    ms: "Pengurusan fasiliti",
+    zh: "设施管理",
+  },
 };
 
 type Localized3 = Record<Locale, string>;

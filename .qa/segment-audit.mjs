@@ -1,7 +1,7 @@
 /**
  * Segment-page audit.
  *
- * Twelve segment pages exist in three locales (36 URLs) and they are the only
+ * Thirteen segment pages exist in three locales (39 URLs) and they are the only
  * pages on the site that quote figures inside body copy rather than reading them
  * out of a table. That makes them the one place a hand-typed price can be wrong,
  * so this script checks every RM figure on them against lib/pricing, checks the
@@ -35,6 +35,7 @@ const SEGMENTS = [
   { key: "school", en: "school-aircond-servicing", ms: "servis-aircond-sekolah" },
   { key: "clinic", en: "clinic-aircond-maintenance", ms: "penyelenggaraan-aircond-klinik" },
   { key: "propertyManagement", en: "property-management-aircond-services", ms: "perkhidmatan-aircond-pengurusan-hartanah" },
+  { key: "facilityManagement", en: "facility-management-aircond-services", ms: "perkhidmatan-aircond-pengurusan-fasiliti" },
 ];
 
 // ---------------------------------------------------------------- published set

@@ -63,13 +63,13 @@ each is finished and validated before the next begins.
 
 ### Phase 2 — Equipment-type foundation (10 pages, 30 URLs)
 
-| Deliverable | Detail |
-|---|---|
-| `/wall-mounted-aircond-servicing` | Wall-specific anatomy and scope, service table, HP price tables, what is excluded, access notes |
-| `/ceiling-cassette-aircond-servicing` | Cassette-specific anatomy (panel, blower, drain pan, condensate pump, ceiling void), four HP tables, access notes |
-| 8 unit-type service pages | basic, chemical wash, overhaul, installation-dismantling for each system |
-| Navigation | Add "Wall-mounted" and "Ceiling cassette" to the header Services menu (mega-menu on desktop, accordion on mobile) |
-| Existing pages | `/services`, `/services/servicing`, `/services/chemical-wash` gain a unit-type selector block; copy untouched otherwise |
+| Deliverable                           | Detail                                                                                                                  |
+| ------------------------------------- | ----------------------------------------------------------------------------------------------------------------------- |
+| `/wall-mounted-aircond-servicing`     | Wall-specific anatomy and scope, service table, HP price tables, what is excluded, access notes                         |
+| `/ceiling-cassette-aircond-servicing` | Cassette-specific anatomy (panel, blower, drain pan, condensate pump, ceiling void), four HP tables, access notes       |
+| 8 unit-type service pages             | basic, chemical wash, overhaul, installation-dismantling for each system                                                |
+| Navigation                            | Add "Wall-mounted" and "Ceiling cassette" to the header Services menu (mega-menu on desktop, accordion on mobile)       |
+| Existing pages                        | `/services`, `/services/servicing`, `/services/chemical-wash` gain a unit-type selector block; copy untouched otherwise |
 
 Why first: every later page (HP, bulk, industry, local) needs a parent with real content, and
 the two hubs are the pages this brief is actually about.
@@ -88,21 +88,21 @@ the two hubs are the pages this brief is actually about.
 
 **Phase 3 progress**
 
-| Item | State |
-| --- | --- |
-| Wall bulk page (3 locales) | Built — `/wall-mounted-aircond-bulk-servicing`, MS `servis-pukal-aircond-dinding`, ZH mirrors EN |
-| Cassette bulk page (3 locales) | Built — `/ceiling-cassette-aircond-bulk-servicing`, MS `servis-pukal-aircond-cassette` |
-| Cassette ladder in code | `lib/pricing/bulk-cassette.json` — bases, 5%/10%, pinned 20–49 and 50–99, quotation at 100+ |
-| Sheet `Bulk & Discounts` | Cassette block + rules 10–15 written 2026-11-30 |
-| Wall ladder widening | Every wall band now carries its own published 20–49 / 50–99 row (105/140, 123/184, 149/219 · 100/135, 117/175, 142/208) |
-| Parent page | `/aircond-bulk-servicing` links both system ladders; hub pages show their own system's table |
-| Bulk chemical wash (3 locales) | Built — `/bulk-aircond-chemical-wash`, MS `servis-pukal-aircond-cuci-kimia` · wash column only, wall + cassette |
-| Bulk routine servicing (3 locales) | Built — `/bulk-aircond-routine-servicing`, MS `servis-pukal-aircond-servis-rutin` · normal-service column only |
-| Commercial bulk (3 locales) | Built — `/commercial-bulk-aircond-servicing`, MS `servis-pukal-komersial-aircond` · programme copy, not a second bulk ladder |
-| Corporate maintenance (3 locales) | Built — `/corporate-aircond-maintenance`, MS `penyelenggaraan-aircond-korporat` · multi-site accounts, one monthly invoice |
-| Maintenance contract (3 locales) | Built — `/aircond-maintenance-contract`, MS `kontrak-penyelenggaraan-aircond` · the seven approved annual packages read from `lib/pricing/maintenance.ts`, with per-unit-per-year arithmetic labelled as arithmetic |
-| Remaining | None in Phase 3 — Phase 4 (HP pages) next |
-| Owner decision open | Approved cassette 20–49 / 50–99 rates sit ~8.5% below standard, marginally *above* the 10% band at 10–19 units. Published exactly as approved; owner to confirm. |
+| Item                               | State                                                                                                                                                                                                               |
+| ---------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Wall bulk page (3 locales)         | Built — `/wall-mounted-aircond-bulk-servicing`, MS `servis-pukal-aircond-dinding`, ZH mirrors EN                                                                                                                    |
+| Cassette bulk page (3 locales)     | Built — `/ceiling-cassette-aircond-bulk-servicing`, MS `servis-pukal-aircond-cassette`                                                                                                                              |
+| Cassette ladder in code            | `lib/pricing/bulk-cassette.json` — bases, 5%/10%, pinned 20–49 and 50–99, quotation at 100+                                                                                                                         |
+| Sheet `Bulk & Discounts`           | Cassette block + rules 10–15 written 2026-11-30                                                                                                                                                                     |
+| Wall ladder widening               | Every wall band now carries its own published 20–49 / 50–99 row (105/140, 123/184, 149/219 · 100/135, 117/175, 142/208)                                                                                             |
+| Parent page                        | `/aircond-bulk-servicing` links both system ladders; hub pages show their own system's table                                                                                                                        |
+| Bulk chemical wash (3 locales)     | Built — `/bulk-aircond-chemical-wash`, MS `servis-pukal-aircond-cuci-kimia` · wash column only, wall + cassette                                                                                                     |
+| Bulk routine servicing (3 locales) | Built — `/bulk-aircond-routine-servicing`, MS `servis-pukal-aircond-servis-rutin` · normal-service column only                                                                                                      |
+| Commercial bulk (3 locales)        | Built — `/commercial-bulk-aircond-servicing`, MS `servis-pukal-komersial-aircond` · programme copy, not a second bulk ladder                                                                                        |
+| Corporate maintenance (3 locales)  | Built — `/corporate-aircond-maintenance`, MS `penyelenggaraan-aircond-korporat` · multi-site accounts, one monthly invoice                                                                                          |
+| Maintenance contract (3 locales)   | Built — `/aircond-maintenance-contract`, MS `kontrak-penyelenggaraan-aircond` · the seven approved annual packages read from `lib/pricing/maintenance.ts`, with per-unit-per-year arithmetic labelled as arithmetic |
+| Remaining                          | None in Phase 3 — Phase 4 (HP pages) next                                                                                                                                                                           |
+| Owner decision open                | Approved cassette 20–49 / 50–99 rates sit ~8.5% below standard, marginally _above_ the 10% band at 10–19 units. Published exactly as approved; owner to confirm.                                                    |
 
 ### Phase 4 — HP pages (7 pages, 21 URLs)
 
@@ -113,18 +113,18 @@ No HP × service pages — those intents are anchors inside the HP page (matrix 
 
 **Phase 4 progress**
 
-| Item | State |
-| --- | --- |
-| Wall 1.0–1.5 HP (3 locales) | Built — `/wall-mounted-aircond-servicing/1-0-1-5-hp`, MS `servis/aircond-dinding/1-0-1-5-hp` · all six approved rows, bulk ladder, durations, bedroom rhythm |
-| Wall 2.0–2.5 HP (3 locales) | Built — `/2-0-2-5-hp` · living-room load, wash-vs-service guidance, two-person overhauls |
-| Wall 3.0–3.5 HP (3 locales) | Built — `/3-0-3-5-hp` · top of the wall range; states plainly that no 4.0 HP wall split exists |
-| Row selection | `lib/pricing/hp-bands.ts` — a band prints every approved row whose capacity overlaps it, keeping the row's own specification; nothing re-labelled |
-| Cassette 1.0–1.5 HP (3 locales) | Built — `/ceiling-cassette-aircond-servicing/1-0-1-5-hp`, MS `servis/aircond-cassette/1-0-1-5-hp` · four rows plus dismantle/relocation at their approved 1.0–2.5 HP range |
-| Cassette 2.0–2.5 HP (3 locales) | Built — `/2-0-2-5-hp` · meeting rooms and retail floors; same 1.0–2.5 HP dismantle/relocation rows |
-| Cassette 3.0–3.5 HP (3 locales) | Built — `/3-0-3-5-hp` · open floors and halls; dismantle/relocation move to the 3.0–4.5 HP rows |
+| Item                            | State                                                                                                                                                                                       |
+| ------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Wall 1.0–1.5 HP (3 locales)     | Built — `/wall-mounted-aircond-servicing/1-0-1-5-hp`, MS `servis/aircond-dinding/1-0-1-5-hp` · all six approved rows, bulk ladder, durations, bedroom rhythm                                |
+| Wall 2.0–2.5 HP (3 locales)     | Built — `/2-0-2-5-hp` · living-room load, wash-vs-service guidance, two-person overhauls                                                                                                    |
+| Wall 3.0–3.5 HP (3 locales)     | Built — `/3-0-3-5-hp` · top of the wall range; states plainly that no 4.0 HP wall split exists                                                                                              |
+| Row selection                   | `lib/pricing/hp-bands.ts` — a band prints every approved row whose capacity overlaps it, keeping the row's own specification; nothing re-labelled                                           |
+| Cassette 1.0–1.5 HP (3 locales) | Built — `/ceiling-cassette-aircond-servicing/1-0-1-5-hp`, MS `servis/aircond-cassette/1-0-1-5-hp` · four rows plus dismantle/relocation at their approved 1.0–2.5 HP range                  |
+| Cassette 2.0–2.5 HP (3 locales) | Built — `/2-0-2-5-hp` · meeting rooms and retail floors; same 1.0–2.5 HP dismantle/relocation rows                                                                                          |
+| Cassette 3.0–3.5 HP (3 locales) | Built — `/3-0-3-5-hp` · open floors and halls; dismantle/relocation move to the 3.0–4.5 HP rows                                                                                             |
 | Cassette 4.0–6.0 HP (3 locales) | Built — `/4-0-6-0-hp` · the two-price band: install 4.0–5.0 (RM 580) and 5.5–6.0 (RM 650), dismantle/relocation at 3.0–4.5 and 5.0–6.0, with a `priceNote` saying so in all three languages |
-| Hub linking | Each hub lists its own capacity pages only; pages link up to the hub and sideways to their siblings, plus the bulk, wash, overhaul and full-price pages |
-| Remaining | None in Phase 4 — Phase 5 (commercial and industry) next |
+| Hub linking                     | Each hub lists its own capacity pages only; pages link up to the hub and sideways to their siblings, plus the bulk, wash, overhaul and full-price pages                                     |
+| Remaining                       | None in Phase 4 — Phase 5 (commercial and industry) next                                                                                                                                    |
 
 ### Phase 5 — Commercial and industry (12 pages, 36 URLs)
 
@@ -135,24 +135,25 @@ programme is quoted, links to bulk and contract pages. No invented clients, SLAs
 
 **Phase 5 progress**
 
-| Item | State |
-| --- | --- |
-| Offices (3 locales) | Built — `/office-aircond-servicing`, MS `servis-aircond-pejabat` · staggered bays, cassette-heavy stock, per-unit records for the landlord |
-| Commercial buildings (3 locales) | Built — `/commercial-building-aircond-servicing` · riser and lift access, common areas kept on a separate schedule from tenanted floors, asset register |
-| Condominiums (3 locales) | Built — `/condominium-aircond-maintenance` · unit access, guardhouse and lift rules, per-unit or block invoicing, water containment in a home |
-| Hotels (3 locales) | Built — `/hotel-aircond-maintenance` · rooms inside the checkout window, public areas overnight, a record per room, ducted and VRV stated as quote-only |
-| Restaurants (3 locales) | Built — `/restaurant-aircond-servicing` · grease load, before-opening works, drain and odour first, kitchen exhaust explicitly not serviced |
-| Shopping malls (3 locales) | Built — `/shopping-mall-aircond-maintenance` · tenant lots against common areas, after-hours permits and inductions, central plant quoted separately |
-| Shared renderer | `components/pages/segment-page.tsx`; copy in `lib/content/segments.ts`, written per locale. Segment pages print no price table of their own — they link into the pages that own the figures, so nothing can drift ahead of the master list |
-| Hub linking | `/services/commercial` gained a six-card "by premises type" block, which is what gives the new pages their inbound links |
-| Retail shops (3 locales) | Built — `/retail-shop-aircond-servicing` · one to five units, before-opening visits, and a plain statement that four units is not a bulk job |
-| Factories (3 locales) | Built — `/factory-aircond-maintenance` · office and control-room kit priced per unit; production-floor ducted plant surveyed, and heat load named as a load problem rather than a cleaning one |
-| Warehouses (3 locales) | Built — `/warehouse-aircond-maintenance` · spot-cooling reality, height access, and three things the trade does not do: whole-warehouse cooling, ducted/VRV on the floor, cold rooms |
-| Schools (3 locales) | Built — `/school-aircond-servicing` · holiday programmes, child-safety rules, a written per-unit quote and a per-room record for the office |
-| Clinics (3 locales) | Built — `/clinic-aircond-maintenance` · drain hygiene and low-noise after-hours work, with an explicit line that cleaning is not air-quality certification |
-| Property management (3 locales) | Built — `/property-management-aircond-services` · several blocks on one account, per-unit billing split by block, a report pack for the AGM |
-| Remaining | None in Phase 5 — Phase 6 (local pilots) next |
-| S5-13 facility management | Held, not built. Twelve segment pages now cover the premises intents; an FM page would be a subcontractor-capability page (PPM calendars, escalation, insurance, multi-site SLAs) rather than another premises page, and it deserves its own brief. Build it when Search Console shows FM-intent queries, or on instruction. |
+| Item                                  | State                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
+| ------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Offices (3 locales)                   | Built — `/office-aircond-servicing`, MS `servis-aircond-pejabat` · staggered bays, cassette-heavy stock, per-unit records for the landlord                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
+| Commercial buildings (3 locales)      | Built — `/commercial-building-aircond-servicing` · riser and lift access, common areas kept on a separate schedule from tenanted floors, asset register                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
+| Condominiums (3 locales)              | Built — `/condominium-aircond-maintenance` · unit access, guardhouse and lift rules, per-unit or block invoicing, water containment in a home                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                |
+| Hotels (3 locales)                    | Built — `/hotel-aircond-maintenance` · rooms inside the checkout window, public areas overnight, a record per room, ducted and VRV stated as quote-only                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
+| Restaurants (3 locales)               | Built — `/restaurant-aircond-servicing` · grease load, before-opening works, drain and odour first, kitchen exhaust explicitly not serviced                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  |
+| Shopping malls (3 locales)            | Built — `/shopping-mall-aircond-maintenance` · tenant lots against common areas, after-hours permits and inductions, central plant quoted separately                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
+| Shared renderer                       | `components/pages/segment-page.tsx`; copy in `lib/content/segments.ts`, written per locale. Segment pages print no price table of their own — they link into the pages that own the figures, so nothing can drift ahead of the master list                                                                                                                                                                                                                                                                                                                                                                                                   |
+| Hub linking                           | `/services/commercial` gained a six-card "by premises type" block, which is what gives the new pages their inbound links                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     |
+| Retail shops (3 locales)              | Built — `/retail-shop-aircond-servicing` · one to five units, before-opening visits, and a plain statement that four units is not a bulk job                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 |
+| Factories (3 locales)                 | Built — `/factory-aircond-maintenance` · office and control-room kit priced per unit; production-floor ducted plant surveyed, and heat load named as a load problem rather than a cleaning one                                                                                                                                                                                                                                                                                                                                                                                                                                               |
+| Warehouses (3 locales)                | Built — `/warehouse-aircond-maintenance` · spot-cooling reality, height access, and three things the trade does not do: whole-warehouse cooling, ducted/VRV on the floor, cold rooms                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
+| Schools (3 locales)                   | Built — `/school-aircond-servicing` · holiday programmes, child-safety rules, a written per-unit quote and a per-room record for the office                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  |
+| Clinics (3 locales)                   | Built — `/clinic-aircond-maintenance` · drain hygiene and low-noise after-hours work, with an explicit line that cleaning is not air-quality certification                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
+| Property management (3 locales)       | Built — `/property-management-aircond-services` · several blocks on one account, per-unit billing split by block, a report pack for the AGM                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  |
+| Remaining                             | None in Phase 5 — Phase 6 (local pilots) next                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                |
+| S5-13 facility management (3 locales) | **Built 2026-11-30 on instruction** — `/facility-management-aircond-services`, MS `perkhidmatan-aircond-pengurusan-fasiliti`, ZH mirrors EN. Written as a _subcontracting_ page, not a thirteenth premises page: work orders in the client's reference format, a PPM calendar per site, per-unit records, one invoice split by site, vendor-registration documents supplied before a work order is raised, and a plain statement that a standing 24/7 promise is not sold. No invented SLAs, insurance levels or response times. Property management gained a reciprocal link; the commercial hub card grid picked it up from `segmentKeys`. |
+| Audit of phases 2–7                   | Run 2026-11-30 — `docs/expansion/phases-audit-2026-11-30.md`, script `.qa/phases.mjs`. 801 URLs, all 200, 0 canonical / hreflang / H1 / duplicate-title defects; phases 2, 3, 4, 6 complete, 5 complete with S5-13, 7 at one article of twelve.                                                                                                                                                                                                                                                                                                                                                                                              |
 
 ### Phase 6 — Local depth, not local volume (executed 2026-11-30)
 
@@ -169,12 +170,12 @@ sub-area — so "where the team is nearest" cannot choose the pilot either.
 What was done instead, on the owner's list of ten areas (Cheras, Puchong, Shah Alam, Petaling
 Jaya, Klang, Mont Kiara, Putrajaya, Subang Jaya, Bangsar, Setapak):
 
-| Change | Applies to |
-| --- | --- |
-| Two more area-specific paragraphs per locale, written from the local constraint (Cheras traffic and back-lane condensers; Klang salt air; Shah Alam gate passes and student turnover; Mont Kiara fan-coil terminals and lift bookings; Putrajaya FM contracts; Setapak walk-ups) | the ten |
-| One more area question per locale, answered in full and carried in FAQPage schema | the ten |
-| "What a visit costs in this area" — a price block read from `lib/pricing`, so no figure is typed by hand | the ten |
-| "Premises we look after here" — links from the area to the premises pages that match its buildings (hand-written for the ten; inferred from each area's own building list for the rest) | all 91 |
+| Change                                                                                                                                                                                                                                                                           | Applies to |
+| -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------- |
+| Two more area-specific paragraphs per locale, written from the local constraint (Cheras traffic and back-lane condensers; Klang salt air; Shah Alam gate passes and student turnover; Mont Kiara fan-coil terminals and lift bookings; Putrajaya FM contracts; Setapak walk-ups) | the ten    |
+| One more area question per locale, answered in full and carried in FAQPage schema                                                                                                                                                                                                | the ten    |
+| "What a visit costs in this area" — a price block read from `lib/pricing`, so no figure is typed by hand                                                                                                                                                                         | the ten    |
+| "Premises we look after here" — links from the area to the premises pages that match its buildings (hand-written for the ten; inferred from each area's own building list for the rest)                                                                                          | all 91     |
 
 Result: the ten went from 665–773 to **938–1,055 words** (MS 836–952, ZH 1,367–1,578 CJK) with
 no new URL, no new redirect, and no competition between two pages for one query. The remaining
@@ -185,6 +186,14 @@ no new URL, no new redirect, and no competition between two pages for one query.
 Five wall-mounted, four cassette, three corporate articles, each linking to its service pages
 and receiving links back. Existing 48 articles are audited for overlap first; anything that
 duplicates a planned article is updated instead of adding a competitor page.
+
+**Phase 7 progress**
+
+| Item                                         | State                                                                                                                                                                                                                                                                   |
+| -------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Overlap audit                                | Done 2026-11-30 — 48 existing posts mapped by cluster; **three planned ideas dropped** (cassette-vs-wall, AMC maths for offices, inverter payback) because an existing post or the inverter calculator already owns them. Plan in `docs/expansion/phase-7-blog-plan.md` |
+| Article 1 — wall-mounted service walkthrough | Built in EN, MS and ZH — `/blog/wall-mounted-aircond-service-walkthrough` · the visit itself: baseline readings, dry service vs wash vs overhaul, blower and drain, what a report must contain                                                                          |
+| Remaining                                    | Eleven articles, three per slice, then the twelve hero images                                                                                                                                                                                                           |
 
 ### Phase 8–10 — Multilingual, QA, ongoing
 
@@ -256,7 +265,7 @@ expansion.
   range labels rather than averaged into a single band figure. Row labels are the
   localised category name (the English sheet name and the badge were dropped after
   the MS 3.0–3.5 page printed both); the hub bulk headers print `100+ / 200+ /
-  500+` from the tier ladder, which closes the ZH cassette header note. Wall and
+500+` from the tier ladder, which closes the ZH cassette header note. Wall and
   cassette share the renderer (`components/pages/hp-page.tsx`) but never share
   copy or a ladder. QA: crawl 759 sitemap paths, 0 broken, 0 orphans; audit-full
   0 issues; schema 0 FAQPage collisions; a11y 0; seo 0 duplicate titles or

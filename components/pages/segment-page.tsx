@@ -49,6 +49,7 @@ const serviceTypes = {
   school: "School aircond servicing",
   clinic: "Clinic aircond maintenance",
   propertyManagement: "Property management aircond services",
+  facilityManagement: "Air-cond subcontracting for facility managers",
 } as const;
 
 /**

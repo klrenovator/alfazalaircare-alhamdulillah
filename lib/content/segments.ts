@@ -23,7 +23,8 @@ export type SegmentKey =
   | "warehouse"
   | "school"
   | "clinic"
-  | "propertyManagement";
+  | "propertyManagement"
+  | "facilityManagement";
 
 export interface SegmentCopy {
   title: string;
@@ -72,6 +73,7 @@ export const segments: Record<SegmentKey, { route: RouteKey }> = {
   school: { route: "schoolServicing" },
   clinic: { route: "clinicMaintenance" },
   propertyManagement: { route: "propertyManagementServices" },
+  facilityManagement: { route: "facilityManagementServices" },
 };
 
 export const segmentKeys: SegmentKey[] = [
@@ -87,6 +89,7 @@ export const segmentKeys: SegmentKey[] = [
   "school",
   "clinic",
   "propertyManagement",
+  "facilityManagement",
 ];
 
 export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
@@ -133,7 +136,7 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
         },
         {
           title: "A record that outlasts the facilities person",
-          body: "Each unit is labelled by floor and position, and the report says what was found, not just what was cleaned. When a unit fails, the question \"when was it last serviced and what did it look like?\" has an answer that is not somebody's memory.",
+          body: 'Each unit is labelled by floor and position, and the report says what was found, not just what was cleaned. When a unit fails, the question "when was it last serviced and what did it look like?" has an answer that is not somebody\'s memory.',
         },
       ],
       scopeTitle: "What an office visit covers",
@@ -211,7 +214,10 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
         { label: "Commercial servicing overview", key: "commercial" },
         { label: "Ceiling cassette servicing", key: "cassetteServicing" },
         { label: "Wall-mounted servicing", key: "wallMountServicing" },
-        { label: "Corporate air-cond maintenance", key: "corporateMaintenance" },
+        {
+          label: "Corporate air-cond maintenance",
+          key: "corporateMaintenance",
+        },
         { label: "Full price list", key: "pricing" },
       ],
       quoteTitle: "Send the floor plan and the unit count",
@@ -219,7 +225,8 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
         "Tell us how many units, what type they are and when the floor can spare them. You get the bands confirmed, the price in writing and a schedule that survives contact with a working week.",
       bookCta: "Book an office servicing visit",
       quoteCta: "Request a quotation",
-      warranty: "Price confirmed in writing before work; one-month workmanship warranty.",
+      warranty:
+        "Price confirmed in writing before work; one-month workmanship warranty.",
     },
     ms: {
       title: "Servis Aircond Pejabat di KL dan Selangor",
@@ -263,7 +270,7 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
         },
         {
           title: "Rekod yang kekal melebihi orang fasiliti",
-          body: "Setiap unit dilabel mengikut tingkat dan kedudukan, dan laporan menyatakan apa yang ditemui, bukan sekadar apa yang dicuci. Apabila satu unit rosak, soalan \"bila kali terakhir ia diservis dan bagaimana rupanya?\" ada jawapan yang bukan ingatan seseorang.",
+          body: 'Setiap unit dilabel mengikut tingkat dan kedudukan, dan laporan menyatakan apa yang ditemui, bukan sekadar apa yang dicuci. Apabila satu unit rosak, soalan "bila kali terakhir ia diservis dan bagaimana rupanya?" ada jawapan yang bukan ingatan seseorang.',
         },
       ],
       scopeTitle: "Apa yang diliputi lawatan pejabat",
@@ -341,7 +348,10 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
         { label: "Gambaran servis komersial", key: "commercial" },
         { label: "Servis cassette siling", key: "cassetteServicing" },
         { label: "Servis unit dinding", key: "wallMountServicing" },
-        { label: "Penyelenggaraan aircond korporat", key: "corporateMaintenance" },
+        {
+          label: "Penyelenggaraan aircond korporat",
+          key: "corporateMaintenance",
+        },
         { label: "Senarai harga penuh", key: "pricing" },
       ],
       quoteTitle: "Hantar pelan lantai dan bilangan unit",
@@ -349,7 +359,8 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
         "Beritahu bilangan unit, jenisnya dan bila lantai boleh melepaskannya. Anda akan menerima pengesahan kelas, harga bertulis dan jadual yang bertahan sepanjang minggu bekerja.",
       bookCta: "Tempah lawatan servis pejabat",
       quoteCta: "Minta sebut harga",
-      warranty: "Harga disahkan secara bertulis sebelum kerja; jaminan kerja sebulan.",
+      warranty:
+        "Harga disahkan secara bertulis sebelum kerja; jaminan kerja sebulan.",
     },
     zh: {
       title: "吉隆坡与雪兰莪办公室空调保养",
@@ -363,7 +374,8 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
         "这一页讲的就是排期和记录。价格本身与其他页面完全一样 —— 办公室没有加价，也不会因为「商用」两个字在单价上加钱。",
       ],
       stockTitle: "办公室通常装的是什么",
-      stockIntro: "决定一次上门多少钱、要多久的，是三件事；没有一件是楼层面积。",
+      stockIntro:
+        "决定一次上门多少钱、要多久的，是三件事；没有一件是楼层面积。",
       stock: [
         {
           title: "开放区的卡式机",
@@ -379,7 +391,8 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
         },
       ],
       workTitle: "工作怎么塞进工作日",
-      workIntro: "清洗本身是最容易的部分。真正决定这次上门是「打扰」还是「没感觉」的，是下面三件事。",
+      workIntro:
+        "清洗本身是最容易的部分。真正决定这次上门是「打扰」还是「没感觉」的，是下面三件事。",
       work: [
         {
           title: "分区轮做，而不是停业",
@@ -599,7 +612,10 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
       relatedTitle: "Related pages",
       related: [
         { label: "Commercial servicing overview", key: "commercial" },
-        { label: "Corporate air-cond maintenance", key: "corporateMaintenance" },
+        {
+          label: "Corporate air-cond maintenance",
+          key: "corporateMaintenance",
+        },
         { label: "Ceiling cassette servicing", key: "cassetteServicing" },
         { label: "Bulk air-cond servicing", key: "bulkServicing" },
         { label: "Full price list", key: "pricing" },
@@ -609,7 +625,8 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
         "Send the floor count, the unit count if you have it, and how access works. We survey, label the units and quote floor by floor — or per unit, if that is what the budget needs.",
       bookCta: "Book a building survey",
       quoteCta: "Request a quotation",
-      warranty: "Price confirmed in writing before work; one-month workmanship warranty.",
+      warranty:
+        "Price confirmed in writing before work; one-month workmanship warranty.",
     },
     ms: {
       title: "Servis Aircond Bangunan Komersial",
@@ -729,7 +746,10 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
       relatedTitle: "Halaman berkaitan",
       related: [
         { label: "Gambaran servis komersial", key: "commercial" },
-        { label: "Penyelenggaraan aircond korporat", key: "corporateMaintenance" },
+        {
+          label: "Penyelenggaraan aircond korporat",
+          key: "corporateMaintenance",
+        },
         { label: "Servis cassette siling", key: "cassetteServicing" },
         { label: "Servis aircond pukal", key: "bulkServicing" },
         { label: "Senarai harga penuh", key: "pricing" },
@@ -739,7 +759,8 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
         "Hantar bilangan tingkat, bilangan unit jika ada, dan cara akses berjalan. Kami membuat tinjauan, melabel unit dan menyebut harga tingkat demi tingkat — atau seunit, jika itu yang diperlukan bajet.",
       bookCta: "Tempah tinjauan bangunan",
       quoteCta: "Minta sebut harga",
-      warranty: "Harga disahkan secara bertulis sebelum kerja; jaminan kerja sebulan.",
+      warranty:
+        "Harga disahkan secara bertulis sebelum kerja; jaminan kerja sebulan.",
     },
     zh: {
       title: "商业大楼空调保养服务",
@@ -769,7 +790,8 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
         },
       ],
       workTitle: "多层作业怎么排",
-      workIntro: "一栋楼能长期保养下去和一拖再拖的区别，很少在价格上。在这三件事上。",
+      workIntro:
+        "一栋楼能长期保养下去和一拖再拖的区别，很少在价格上。在这三件事上。",
       work: [
         {
           title: "一次谈妥全部进出",
@@ -999,7 +1021,8 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
         "Tell us how many units, whether keys can be left with the management office, and what the block requires for access. You get a per-unit figure and a schedule the guardhouse can work with.",
       bookCta: "Book a condominium servicing day",
       quoteCta: "Request a quotation",
-      warranty: "Price confirmed in writing before work; one-month workmanship warranty.",
+      warranty:
+        "Price confirmed in writing before work; one-month workmanship warranty.",
     },
     ms: {
       title: "Penyelenggaraan Aircond Kondominium",
@@ -1129,7 +1152,8 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
         "Beritahu bilangan unit, sama ada kunci boleh ditinggalkan di pejabat pengurusan, dan apa yang blok perlukan untuk akses. Anda akan menerima angka seunit dan jadual yang boleh dijalankan oleh pondok pengawal.",
       bookCta: "Tempah hari servis kondominium",
       quoteCta: "Minta sebut harga",
-      warranty: "Harga disahkan secara bertulis sebelum kerja; jaminan kerja sebulan.",
+      warranty:
+        "Harga disahkan secara bertulis sebelum kerja; jaminan kerja sebulan.",
     },
     zh: {
       title: "公寓空调保养服务",
@@ -1160,7 +1184,8 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
         },
       ],
       workTitle: "进出怎么安排",
-      workIntro: "三件实务决定整栋预约能不能顺利跑完，而且都在第一次上门之前谈定，不是当天再议。",
+      workIntro:
+        "三件实务决定整栋预约能不能顺利跑完，而且都在第一次上门之前谈定，不是当天再议。",
       work: [
         {
           title: "保安、电梯、停车，一次谈妥",
@@ -1176,7 +1201,8 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
         },
       ],
       scopeTitle: "每户一次上门包含什么",
-      scopeIntro: "标准保养清单，在住家里执行 —— 也就是铺好布、把水接住、走之前把机器装回去。",
+      scopeIntro:
+        "标准保养清单，在住家里执行 —— 也就是铺好布、把水接住、走之前把机器装回去。",
       scope: [
         "拆洗滤网并装回；擦净外壳与风轮。",
         "清洗室内蒸发器：常规保养干洗，化学清洗冲净。",
@@ -1273,7 +1299,8 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
         "This page is for hotel and homestay operators planning the work across a year. It is deliberately blunt about what we do and do not service, because a hotel is the one segment where a contractor's limits matter more than their enthusiasm.",
       ],
       stockTitle: "What a hotel usually runs",
-      stockIntro: "Three patterns decide how hotel maintenance is planned, and the first is the one that sets the calendar.",
+      stockIntro:
+        "Three patterns decide how hotel maintenance is planned, and the first is the one that sets the calendar.",
       stock: [
         {
           title: "Wall splits in every guest room",
@@ -1388,7 +1415,8 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
         "Tell us how many keys, which floors are quiet this month, and whether public areas need overnight work. You get a room rate, a floor plan of visits and a record per room.",
       bookCta: "Book a hotel servicing programme",
       quoteCta: "Request a quotation",
-      warranty: "Price confirmed in writing before work; one-month workmanship warranty.",
+      warranty:
+        "Price confirmed in writing before work; one-month workmanship warranty.",
     },
     ms: {
       title: "Penyelenggaraan Aircond Hotel",
@@ -1518,7 +1546,8 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
         "Beritahu bilangan kunci, tingkat mana yang sunyi bulan ini, dan sama ada kawasan awam memerlukan kerja malam. Anda akan menerima kadar bilik, pelan lawatan dan rekod setiap bilik.",
       bookCta: "Tempah program servis hotel",
       quoteCta: "Minta sebut harga",
-      warranty: "Harga disahkan secara bertulis sebelum kerja; jaminan kerja sebulan.",
+      warranty:
+        "Harga disahkan secara bertulis sebelum kerja; jaminan kerja sebulan.",
     },
     zh: {
       title: "酒店空调保养服务",
@@ -1548,7 +1577,8 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
         },
       ],
       workTitle: "工作怎么塞进房间窗口",
-      workIntro: "客房部在退房时交出房间，要在入住前拿回来。让这个窗口够用的，是三件事。",
+      workIntro:
+        "客房部在退房时交出房间，要在入住前拿回来。让这个窗口够用的，是三件事。",
       work: [
         {
           title: "用房表，不靠排班猜",
@@ -1749,7 +1779,8 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
             "Yes — that is the standard arrangement. Prep finishes mid-morning, so a two-cassette dining room wash is done between seven and eleven and the room is aired before service.",
         },
         {
-          question: "Why does a restaurant need washing more often than an office?",
+          question:
+            "Why does a restaurant need washing more often than an office?",
           answer:
             "Grease. Cooking oil vapour passes through the coil and sets on it, then traps dust. The coil loses heat transfer and starts holding smell, which a dry service will not remove.",
         },
@@ -1777,7 +1808,8 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
         "Tell us how many units, what type, and when the room is empty. You get the wash dates for the year and a price that does not change because the work happens at dawn.",
       bookCta: "Book a restaurant wash",
       quoteCta: "Request a quotation",
-      warranty: "Price confirmed in writing before work; one-month workmanship warranty.",
+      warranty:
+        "Price confirmed in writing before work; one-month workmanship warranty.",
     },
     ms: {
       title: "Servis Aircond Restoran",
@@ -1825,7 +1857,8 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
         },
       ],
       scopeTitle: "Apa yang diliputi lawatan restoran",
-      scopeIntro: "Senarai semak biasa, dengan gris diuruskan dan bukan sekadar dilap keliling.",
+      scopeIntro:
+        "Senarai semak biasa, dengan gris diuruskan dan bukan sekadar dilap keliling.",
       scope: [
         "Penapis dinyahgris dan dibasuh, kemudian dipasang semula — bukan sekadar dibilas.",
         "Gegelung dalam dirawat kimia dan dibilas pada cucian; panel dan blower dibersihkan semasa terbuka.",
@@ -1878,7 +1911,8 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
             "Boleh — itulah aturan biasa. Persiapan selesai menjelang tengah pagi, jadi cucian ruang makan dua cassette siap antara pukul tujuh dan sebelas, dan ruang berangin sebelum servis bermula.",
         },
         {
-          question: "Mengapa restoran perlu dicuci lebih kerap daripada pejabat?",
+          question:
+            "Mengapa restoran perlu dicuci lebih kerap daripada pejabat?",
           answer:
             "Gris. Wap minyak masak melalui gegelung dan mengeras di atasnya, kemudian memerangkap habuk. Gegelung hilang pemindahan haba dan mula menyimpan bau, yang tidak dapat dibuang oleh servis kering.",
         },
@@ -1906,7 +1940,8 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
         "Beritahu bilangan unit, jenisnya dan bila ruang kosong. Anda akan menerima tarikh cucian untuk setahun dan harga yang tidak berubah hanya kerana kerja dilakukan awal pagi.",
       bookCta: "Tempah cucian restoran",
       quoteCta: "Minta sebut harga",
-      warranty: "Harga disahkan secara bertulis sebelum kerja; jaminan kerja sebulan.",
+      warranty:
+        "Harga disahkan secara bertulis sebelum kerja; jaminan kerja sebulan.",
     },
     zh: {
       title: "餐厅空调保养服务",
@@ -1920,7 +1955,8 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
         "所以餐厅的活儿排在开门前，按全站同一份已核准价格计价，而且洗得更勤。这一页也把唯一一件我们不做的事说清楚：厨房排烟。",
       ],
       stockTitle: "餐厅通常装的是什么",
-      stockIntro: "三种情况。油污这一条，就是同样台数的咖啡店与办公室不能用同一份排期的原因。",
+      stockIntro:
+        "三种情况。油污这一条，就是同样台数的咖啡店与办公室不能用同一份排期的原因。",
       stock: [
         {
           title: "餐厅上方的卡式机",
@@ -1936,7 +1972,8 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
         },
       ],
       workTitle: "活儿怎么塞进一个营业日",
-      workIntro: "餐厅不能在晚上七点失去餐厅区。下面三个习惯，让这次上门不用牺牲任何一桌。",
+      workIntro:
+        "餐厅不能在晚上七点失去餐厅区。下面三个习惯，让这次上门不用牺牲任何一桌。",
       work: [
         {
           title: "每一次都在开门前",
@@ -2155,7 +2192,10 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
       relatedTitle: "Related pages",
       related: [
         { label: "Commercial servicing overview", key: "commercial" },
-        { label: "Corporate air-cond maintenance", key: "corporateMaintenance" },
+        {
+          label: "Corporate air-cond maintenance",
+          key: "corporateMaintenance",
+        },
         { label: "Bulk air-cond servicing", key: "bulkServicing" },
         { label: "Ceiling cassette servicing", key: "cassetteServicing" },
         { label: "Full price list", key: "pricing" },
@@ -2165,7 +2205,8 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
         "Tell us how many lots, which units are the centre's and which are tenants', and what a night pass requires. You get a per-unit figure and a schedule that survives a mall calendar.",
       bookCta: "Book a mall servicing programme",
       quoteCta: "Request a quotation",
-      warranty: "Price confirmed in writing before work; one-month workmanship warranty.",
+      warranty:
+        "Price confirmed in writing before work; one-month workmanship warranty.",
     },
     ms: {
       title: "Penyelenggaraan Aircond Pusat Beli-Belah",
@@ -2179,7 +2220,8 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
         "Halaman ini untuk pengurus pusat, operasi pusat dan kontraktor yang menyelaraskan kedua-duanya. Ia menyatakan dengan jelas sistem yang kami ambil dan yang kami sebut harga secara berasingan, kerana pusat beli-belah biasanya mempunyai semua jenis.",
       ],
       stockTitle: "Apa yang biasanya ada di pusat beli-belah",
-      stockIntro: "Tiga corak, dan pemisahan antara dua yang pertama itulah keseluruhan kerjanya.",
+      stockIntro:
+        "Tiga corak, dan pemisahan antara dua yang pertama itulah keseluruhan kerjanya.",
       stock: [
         {
           title: "Cassette besar di kawasan bersama",
@@ -2195,7 +2237,8 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
         },
       ],
       workTitle: "Bagaimana kerja pusat diselaraskan",
-      workIntro: "Pencucian bukan bahagian sukar di pusat beli-belah. Akses, waktu dan tandatangan.",
+      workIntro:
+        "Pencucian bukan bahagian sukar di pusat beli-belah. Akses, waktu dan tandatangan.",
       work: [
         {
           title: "Selepas waktu operasi, secara lalai",
@@ -2211,7 +2254,8 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
         },
       ],
       scopeTitle: "Apa yang diliputi lawatan pusat beli-belah",
-      scopeIntro: "Senarai semak biasa, dilaksanakan pada malam, dengan unit dipasang semula sebelum pusat dibuka.",
+      scopeIntro:
+        "Senarai semak biasa, dilaksanakan pada malam, dengan unit dipasang semula sebelum pusat dibuka.",
       scope: [
         "Penapis ditanggalkan, dibasuh dan dipasang semula; panel dan selongsong dibersihkan.",
         "Gegelung dalam dibersihkan — kering pada servis, dicuci kimia dan dibilas pada cucian, dengan air ditakung dan dibuang.",
@@ -2264,7 +2308,8 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
             "Untuk apa-apa di atas paras kepala di kawasan awam, tidak. Kerja pusat dijadualkan selepas tutup, iaitu juga waktu tempat punggah dan lif tersedia tanpa mengganggu perniagaan.",
         },
         {
-          question: "Adakah urusan dengan penyewa individu atau hanya pengurusan?",
+          question:
+            "Adakah urusan dengan penyewa individu atau hanya pengurusan?",
           answer:
             "Kedua-duanya. Pengurusan pusat boleh memegang akaun kawasan bersama, dan penyewa boleh menempah lot mereka sendiri dan diinvois berasingan, pada harga seunit yang sama.",
         },
@@ -2282,7 +2327,10 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
       relatedTitle: "Halaman berkaitan",
       related: [
         { label: "Gambaran servis komersial", key: "commercial" },
-        { label: "Penyelenggaraan aircond korporat", key: "corporateMaintenance" },
+        {
+          label: "Penyelenggaraan aircond korporat",
+          key: "corporateMaintenance",
+        },
         { label: "Servis aircond pukal", key: "bulkServicing" },
         { label: "Servis cassette siling", key: "cassetteServicing" },
         { label: "Senarai harga penuh", key: "pricing" },
@@ -2292,7 +2340,8 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
         "Beritahu bilangan lot, unit mana milik pusat dan mana milik penyewa, serta apa yang diperlukan untuk pas malam. Anda akan menerima angka seunit dan jadual yang bertahan menghadapi kalendar pusat.",
       bookCta: "Tempah program servis pusat beli-belah",
       quoteCta: "Minta sebut harga",
-      warranty: "Harga disahkan secara bertulis sebelum kerja; jaminan kerja sebulan.",
+      warranty:
+        "Harga disahkan secara bertulis sebelum kerja; jaminan kerja sebulan.",
     },
     zh: {
       title: "购物中心空调保养服务",
@@ -2436,7 +2485,8 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
         "What makes shops different is the schedule. Work happens before opening or on a Monday when trade is slow; the unit has to go back clean because customers will look up at the panel while they queue.",
       ],
       stockTitle: "What a shop usually runs",
-      stockIntro: "Three layouts cover most shops in a shophouse, a mall lot or a standalone unit.",
+      stockIntro:
+        "Three layouts cover most shops in a shophouse, a mall lot or a standalone unit.",
       stock: [
         {
           title: "One cassette over the shopfront",
@@ -2452,7 +2502,8 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
         },
       ],
       workTitle: "How the work fits trading hours",
-      workIntro: "Three habits keep a shop's service from costing a day of takings.",
+      workIntro:
+        "Three habits keep a shop's service from costing a day of takings.",
       work: [
         {
           title: "Before the shutter goes up",
@@ -2468,7 +2519,8 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
         },
       ],
       scopeTitle: "What a shop visit covers",
-      scopeIntro: "The standard checklist, sized for a small room and finished inside one trading morning.",
+      scopeIntro:
+        "The standard checklist, sized for a small room and finished inside one trading morning.",
       scope: [
         "Filters washed and refitted; grille and panel wiped inside and out.",
         "Indoor coil cleaned — dry on a service, flushed on a wash.",
@@ -2549,7 +2601,8 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
         "Tell us how many units, what type and when the shop is empty. You get a fixed price per unit and an hour that does not cost you a customer.",
       bookCta: "Book a shop servicing visit",
       quoteCta: "Request a quotation",
-      warranty: "Price confirmed in writing before work; one-month workmanship warranty.",
+      warranty:
+        "Price confirmed in writing before work; one-month workmanship warranty.",
     },
     ms: {
       title: "Servis Aircond Kedai Runcit",
@@ -2563,7 +2616,8 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
         "Yang membezakan kedai ialah jadualnya. Kerja dilakukan sebelum buka atau pada hari Isnin yang perlahan; unit mesti dipasang kembali bersih kerana pelanggan akan mendongak melihat panel ketika beratur.",
       ],
       stockTitle: "Apa yang biasanya ada di kedai",
-      stockIntro: "Tiga susun atur meliputi kebanyakan kedai di rumah kedai, lot pusat beli-belah atau unit berdiri sendiri.",
+      stockIntro:
+        "Tiga susun atur meliputi kebanyakan kedai di rumah kedai, lot pusat beli-belah atau unit berdiri sendiri.",
       stock: [
         {
           title: "Satu cassette di hadapan kedai",
@@ -2579,7 +2633,8 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
         },
       ],
       workTitle: "Bagaimana kerja dimuatkan dalam waktu perniagaan",
-      workIntro: "Tiga tabiat menghalang servis sesebuah kedai daripada menelan sehari jualan.",
+      workIntro:
+        "Tiga tabiat menghalang servis sesebuah kedai daripada menelan sehari jualan.",
       work: [
         {
           title: "Sebelum pintu besi dinaikkan",
@@ -2595,7 +2650,8 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
         },
       ],
       scopeTitle: "Apa yang diliputi lawatan kedai",
-      scopeIntro: "Senarai semak biasa, bersaiz untuk ruang kecil dan selesai dalam satu pagi perniagaan.",
+      scopeIntro:
+        "Senarai semak biasa, bersaiz untuk ruang kecil dan selesai dalam satu pagi perniagaan.",
       scope: [
         "Penapis dibasuh dan dipasang semula; gril dan panel dilap di dalam dan luar.",
         "Gegelung dalam dibersihkan — kering pada servis, dibilas pada cucian.",
@@ -2668,7 +2724,10 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
         { label: "Gambaran servis komersial", key: "commercial" },
         { label: "Servis cassette siling", key: "cassetteServicing" },
         { label: "Servis unit dinding", key: "wallMountServicing" },
-        { label: "Penyelenggaraan pusat beli-belah", key: "shoppingMallMaintenance" },
+        {
+          label: "Penyelenggaraan pusat beli-belah",
+          key: "shoppingMallMaintenance",
+        },
         { label: "Senarai harga penuh", key: "pricing" },
       ],
       quoteTitle: "Hantar bilangan unit dan waktu buka",
@@ -2676,7 +2735,8 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
         "Beritahu bilangan unit, jenisnya dan bila kedai kosong. Anda akan menerima harga tetap seunit dan satu waktu yang tidak merugikan seorang pelanggan.",
       bookCta: "Tempah lawatan servis kedai",
       quoteCta: "Minta sebut harga",
-      warranty: "Harga disahkan secara bertulis sebelum kerja; jaminan kerja sebulan.",
+      warranty:
+        "Harga disahkan secara bertulis sebelum kerja; jaminan kerja sebulan.",
     },
     zh: {
       title: "店铺空调保养服务",
@@ -2926,7 +2986,10 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
       relatedTitle: "Related pages",
       related: [
         { label: "Commercial servicing overview", key: "commercial" },
-        { label: "Corporate air-cond maintenance", key: "corporateMaintenance" },
+        {
+          label: "Corporate air-cond maintenance",
+          key: "corporateMaintenance",
+        },
         { label: "Bulk air-cond servicing", key: "bulkServicing" },
         { label: "Warehouse maintenance", key: "warehouseMaintenance" },
         { label: "Full price list", key: "pricing" },
@@ -2936,7 +2999,8 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
         "Tell us what runs in the offices and what runs on the floor, and when the plant stands still. You get a per-unit figure for the offices and a surveyed figure for the floor.",
       bookCta: "Book a factory survey",
       quoteCta: "Request a quotation",
-      warranty: "Price confirmed in writing before work; one-month workmanship warranty.",
+      warranty:
+        "Price confirmed in writing before work; one-month workmanship warranty.",
     },
     ms: {
       title: "Penyelenggaraan Aircond Kilang",
@@ -2950,7 +3014,8 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
         "Halaman ini jujur tentang pembahagian itu, kerana kilang ialah tempat kontraktor yang terlalu berjanji paling banyak merosakkan. Ia juga merangkumi bahagian praktikal yang tiada siapa suka: induksi keselamatan, permit, dan tetingkap henti operasi yang wujud sama ada jadual suka atau tidak.",
       ],
       stockTitle: "Apa yang biasanya ada di kilang",
-      stockIntro: "Tiga kumpulan peralatan, dan hanya dua yang pertama dinilai daripada senarai yang diterbitkan.",
+      stockIntro:
+        "Tiga kumpulan peralatan, dan hanya dua yang pertama dinilai daripada senarai yang diterbitkan.",
       stock: [
         {
           title: "Blok pejabat dan pentadbiran",
@@ -2966,7 +3031,8 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
         },
       ],
       workTitle: "Bagaimana kerja kilang dirancang",
-      workIntro: "Tiga kekangan menentukan bentuk kerja kilang, dan tiada satu pun daripadanya ialah pencucian.",
+      workIntro:
+        "Tiga kekangan menentukan bentuk kerja kilang, dan tiada satu pun daripadanya ialah pencucian.",
       work: [
         {
           title: "Induksi keselamatan dan permit, sebelum lawatan pertama",
@@ -3054,7 +3120,10 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
       relatedTitle: "Halaman berkaitan",
       related: [
         { label: "Gambaran servis komersial", key: "commercial" },
-        { label: "Penyelenggaraan aircond korporat", key: "corporateMaintenance" },
+        {
+          label: "Penyelenggaraan aircond korporat",
+          key: "corporateMaintenance",
+        },
         { label: "Servis aircond pukal", key: "bulkServicing" },
         { label: "Penyelenggaraan gudang", key: "warehouseMaintenance" },
         { label: "Senarai harga penuh", key: "pricing" },
@@ -3064,7 +3133,8 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
         "Beritahu apa yang berjalan di pejabat dan apa yang berjalan di lantai, dan bila loji berhenti. Anda akan menerima angka seunit untuk pejabat dan angka bertinjau untuk lantai.",
       bookCta: "Tempah tinjauan kilang",
       quoteCta: "Minta sebut harga",
-      warranty: "Harga disahkan secara bertulis sebelum kerja; jaminan kerja sebulan.",
+      warranty:
+        "Harga disahkan secara bertulis sebelum kerja; jaminan kerja sebulan.",
     },
     zh: {
       title: "工厂空调保养服务",
@@ -3110,7 +3180,8 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
         },
       ],
       scopeTitle: "工厂一次上门包含什么",
-      scopeIntro: "在按台计价的那批机器上执行标准清单，外加厂务工程师真正想要的读数。",
+      scopeIntro:
+        "在按台计价的那批机器上执行标准清单，外加厂务工程师真正想要的读数。",
       scope: [
         "清洗滤网并装回；清理外壳与风轮。",
         "清洗室内蒸发器：常规保养干洗，化学清洗冲净。",
@@ -3208,7 +3279,8 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
         "So the honest list is short. Those units are serviced at the published rates. Ducted systems, evaporative cooling and VRV are surveyed and quoted. And if a warehouse operator is being told a split unit will cool the racking, this page is the argument against it.",
       ],
       stockTitle: "What a warehouse actually runs",
-      stockIntro: "Three patterns, and the first is the one that matters most to operations.",
+      stockIntro:
+        "Three patterns, and the first is the one that matters most to operations.",
       stock: [
         {
           title: "Office pods and dispatch desks",
@@ -3323,7 +3395,8 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
         "Tell us what is enclosed, where the desks and benches are, and how high the units sit. You get a per-unit figure and an honest answer about what a split unit can and cannot do.",
       bookCta: "Book a warehouse visit",
       quoteCta: "Request a quotation",
-      warranty: "Price confirmed in writing before work; one-month workmanship warranty.",
+      warranty:
+        "Price confirmed in writing before work; one-month workmanship warranty.",
     },
     ms: {
       title: "Penyelenggaraan Aircond Gudang",
@@ -3353,7 +3426,8 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
         },
       ],
       workTitle: "Bagaimana kerja gudang dirancang",
-      workIntro: "Tiga perkara praktikal, semuanya muncul pada lawatan pertama jika tiada siapa merancangnya.",
+      workIntro:
+        "Tiga perkara praktikal, semuanya muncul pada lawatan pertama jika tiada siapa merancangnya.",
       work: [
         {
           title: "Akses ke ketinggian, dipersetujui",
@@ -3433,7 +3507,8 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
             "Bilik sejuk dan panel penyejuk beku ialah bidang penyejukan pakar. Kami tidak menyervisnya, dan lebih baik berkata begitu daripada menghantar kru yang tidak pernah mengendalikannya.",
         },
         {
-          question: "Mezanin masih panas — boleh unit lebih besar menyelesaikannya?",
+          question:
+            "Mezanin masih panas — boleh unit lebih besar menyelesaikannya?",
           answer:
             "Hanya jika mezanin itu tertutup. Bahagian terbuka bermakna udara sejuk keluar sepantas ia dihasilkan; penyelesaiannya ialah skrin atau susun atur berbeza, bukan unit lebih besar.",
         },
@@ -3451,7 +3526,8 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
         "Beritahu apa yang tertutup, di mana meja dan meja kerja berada, dan setinggi mana unit dipasang. Anda akan menerima angka seunit dan jawapan jujur tentang apa yang unit pisah boleh dan tidak boleh lakukan.",
       bookCta: "Tempah lawatan gudang",
       quoteCta: "Minta sebut harga",
-      warranty: "Harga disahkan secara bertulis sebelum kerja; jaminan kerja sebulan.",
+      warranty:
+        "Harga disahkan secara bertulis sebelum kerja; jaminan kerja sebulan.",
     },
     zh: {
       title: "仓库空调保养服务",
@@ -3595,7 +3671,8 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
         "That makes school work a scheduling exercise with a hard deadline. This page is for the administrators and bursars who arrange it, and for the tuition centres that have the same problem on a smaller scale.",
       ],
       stockTitle: "What a school usually runs",
-      stockIntro: "Three groups, and the first is where most of the units and most of the budget sit.",
+      stockIntro:
+        "Three groups, and the first is where most of the units and most of the budget sit.",
       stock: [
         {
           title: "Classroom cassettes",
@@ -3611,7 +3688,8 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
         },
       ],
       workTitle: "How school work is planned",
-      workIntro: "Three things a school needs settled before the holidays start, not during them.",
+      workIntro:
+        "Three things a school needs settled before the holidays start, not during them.",
       work: [
         {
           title: "A unit list and a room-by-room plan",
@@ -3627,7 +3705,8 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
         },
       ],
       scopeTitle: "What a school visit covers",
-      scopeIntro: "The standard checklist per unit, plus the parts a school actually notices when term restarts.",
+      scopeIntro:
+        "The standard checklist per unit, plus the parts a school actually notices when term restarts.",
       scope: [
         "Filters washed and refitted — the single biggest improvement to classroom air for the money.",
         "Indoor coil cleaned, dry on a service and chemically flushed on a wash.",
@@ -3708,7 +3787,8 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
         "Tell us how many rooms, what type of unit is in each, and which weeks the school is empty. You get a written per-unit quote and a room-by-room plan the office can follow.",
       bookCta: "Book a holiday servicing programme",
       quoteCta: "Request a quotation",
-      warranty: "Price confirmed in writing before work; one-month workmanship warranty.",
+      warranty:
+        "Price confirmed in writing before work; one-month workmanship warranty.",
     },
     ms: {
       title: "Servis Aircond Sekolah",
@@ -3722,7 +3802,8 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
         "Itu menjadikan kerja sekolah satu latihan penjadualan dengan tarikh akhir yang keras. Halaman ini untuk pentadbir dan bendahari yang mengaturnya, serta pusat tuisyen yang menghadapi masalah sama pada skala lebih kecil.",
       ],
       stockTitle: "Apa yang biasanya ada di sekolah",
-      stockIntro: "Tiga kumpulan, dan yang pertama menempatkan sebahagian besar unit dan sebahagian besar bajet.",
+      stockIntro:
+        "Tiga kumpulan, dan yang pertama menempatkan sebahagian besar unit dan sebahagian besar bajet.",
       stock: [
         {
           title: "Cassette bilik darjah",
@@ -3738,7 +3819,8 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
         },
       ],
       workTitle: "Bagaimana kerja sekolah dirancang",
-      workIntro: "Tiga perkara yang perlu diselesaikan sekolah sebelum cuti bermula, bukan semasa cuti.",
+      workIntro:
+        "Tiga perkara yang perlu diselesaikan sekolah sebelum cuti bermula, bukan semasa cuti.",
       work: [
         {
           title: "Senarai unit dan pelan bilik demi bilik",
@@ -3754,7 +3836,8 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
         },
       ],
       scopeTitle: "Apa yang diliputi lawatan sekolah",
-      scopeIntro: "Senarai semak biasa seunit, serta bahagian yang sekolah benar-benar perhatikan apabila penggal bermula.",
+      scopeIntro:
+        "Senarai semak biasa seunit, serta bahagian yang sekolah benar-benar perhatikan apabila penggal bermula.",
       scope: [
         "Penapis dibasuh dan dipasang semula — penambahbaikan terbesar kepada udara bilik darjah untuk wang yang dibelanjakan.",
         "Gegelung dalam dibersihkan, kering pada servis dan dibilas kimia pada cucian.",
@@ -3835,7 +3918,8 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
         "Beritahu bilangan bilik, jenis unit di setiap bilik, dan minggu mana sekolah kosong. Anda akan menerima sebut harga seunit bertulis dan pelan bilik demi bilik yang boleh diikuti pejabat.",
       bookCta: "Tempah program servis musim cuti",
       quoteCta: "Minta sebut harga",
-      warranty: "Harga disahkan secara bertulis sebelum kerja; jaminan kerja sebulan.",
+      warranty:
+        "Harga disahkan secara bertulis sebelum kerja; jaminan kerja sebulan.",
     },
     zh: {
       title: "学校空调保养服务",
@@ -3979,7 +4063,8 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
         "This page is also careful about a boundary: cleaning a coil and proving a drain is maintenance. It is not air-quality certification, and a clinic that needs that needs a different specialist and should be told so.",
       ],
       stockTitle: "What a clinic usually runs",
-      stockIntro: "Three patterns, and the first is the one patients notice before they notice anything else.",
+      stockIntro:
+        "Three patterns, and the first is the one patients notice before they notice anything else.",
       stock: [
         {
           title: "Cassettes in waiting areas and consult rooms",
@@ -3995,7 +4080,8 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
         },
       ],
       workTitle: "How clinic work is planned",
-      workIntro: "Three things a clinic needs from a servicing visit, and none of them is speed.",
+      workIntro:
+        "Three things a clinic needs from a servicing visit, and none of them is speed.",
       work: [
         {
           title: "After hours or a half-day, never mid-list",
@@ -4093,7 +4179,8 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
         "Tell us how many rooms and units, when the practice is quiet, and whether a drain problem has already been reported. You get a per-unit figure and a visit that does not cost an appointment.",
       bookCta: "Book a clinic servicing visit",
       quoteCta: "Request a quotation",
-      warranty: "Price confirmed in writing before work; one-month workmanship warranty.",
+      warranty:
+        "Price confirmed in writing before work; one-month workmanship warranty.",
     },
     ms: {
       title: "Penyelenggaraan Aircond Klinik",
@@ -4107,7 +4194,8 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
         "Halaman ini juga berhati-hati tentang satu sempadan: mencuci gegelung dan membuktikan saliran ialah penyelenggaraan. Ia bukan pensijilan kualiti udara, dan klinik yang memerlukannya memerlukan pakar lain dan wajar diberitahu begitu.",
       ],
       stockTitle: "Apa yang biasanya ada di klinik",
-      stockIntro: "Tiga corak, dan yang pertama ialah yang pesakit perasan sebelum apa-apa lagi.",
+      stockIntro:
+        "Tiga corak, dan yang pertama ialah yang pesakit perasan sebelum apa-apa lagi.",
       stock: [
         {
           title: "Cassette di ruang menunggu dan bilik konsultasi",
@@ -4123,7 +4211,8 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
         },
       ],
       workTitle: "Bagaimana kerja klinik dirancang",
-      workIntro: "Tiga perkara yang klinik perlukan daripada lawatan servis, dan tiada satu pun daripadanya ialah kepantasan.",
+      workIntro:
+        "Tiga perkara yang klinik perlukan daripada lawatan servis, dan tiada satu pun daripadanya ialah kepantasan.",
       work: [
         {
           title: "Selepas waktu atau separuh hari, bukan di tengah senarai",
@@ -4139,7 +4228,8 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
         },
       ],
       scopeTitle: "Apa yang diliputi lawatan klinik",
-      scopeIntro: "Senarai semak biasa, dengan bahagian yang penting secara klinikal didahulukan.",
+      scopeIntro:
+        "Senarai semak biasa, dengan bahagian yang penting secara klinikal didahulukan.",
       scope: [
         "Penapis dibasuh dan dipasang semula; panel dan gril dibersihkan di dalam dan luar.",
         "Gegelung dalam dibersihkan — kering pada servis, dibilas kimia pada cucian, dengan air ditakung.",
@@ -4148,7 +4238,8 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
         "Aliran udara dan suhu diperiksa pada difuser sebelum kru beredar.",
         "Rekod bertulis seunit, yang boleh disimpan klinik bersama fail penyelenggaraan lain.",
       ],
-      excludedTitle: "Bukan syarikat pencucian, bukan pemberi sijil kualiti udara",
+      excludedTitle:
+        "Bukan syarikat pencucian, bukan pemberi sijil kualiti udara",
       excluded: [
         "Ujian kualiti udara, pemulihan kulat dan pensijilan — pakar lain, dan kami akan berkata begitu daripada membayangkan cucian meliputinya.",
         "Sistem ducted, penapisan HEPA dan pengendalian udara gred bilik bedah — ditinjau dan disebut harga berasingan.",
@@ -4220,7 +4311,8 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
         "Beritahu bilangan bilik dan unit, bila klinik sunyi, dan sama ada masalah saliran sudah dilaporkan. Anda akan menerima angka seunit dan lawatan yang tidak merugikan satu temu janji.",
       bookCta: "Tempah lawatan servis klinik",
       quoteCta: "Minta sebut harga",
-      warranty: "Harga disahkan secara bertulis sebelum kerja; jaminan kerja sebulan.",
+      warranty:
+        "Harga disahkan secara bertulis sebelum kerja; jaminan kerja sebulan.",
     },
     zh: {
       title: "诊所空调保养服务",
@@ -4364,7 +4456,8 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
         "What a portfolio needs is boring and essential: one person to call, one invoice instead of forty, a record that can be produced at an AGM, and a schedule that does not fall apart because one tenant changed their mind. That is what this page is about.",
       ],
       stockTitle: "What a portfolio actually contains",
-      stockIntro: "Three layers, and the middle one is where most of the friction lives.",
+      stockIntro:
+        "Three layers, and the middle one is where most of the friction lives.",
       stock: [
         {
           title: "Common areas across every block",
@@ -4380,7 +4473,8 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
         },
       ],
       workTitle: "How portfolio work is administered",
-      workIntro: "Three habits separate a portfolio that runs from one that is always catching up.",
+      workIntro:
+        "Three habits separate a portfolio that runs from one that is always catching up.",
       work: [
         {
           title: "A portfolio register, block by block",
@@ -4457,7 +4551,7 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
         {
           question: "What happens when a unit fails between visits?",
           answer:
-            "It is reported and quoted as a separate job, against the unit's label so everyone is talking about the same machine. A register makes that quick; without one it is a conversation about \"the one near the lift\".",
+            'It is reported and quoted as a separate job, against the unit\'s label so everyone is talking about the same machine. A register makes that quick; without one it is a conversation about "the one near the lift".',
         },
         {
           question: "Do you provide documentation for the AGM?",
@@ -4469,8 +4563,15 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
       related: [
         { label: "Commercial servicing overview", key: "commercial" },
         { label: "Condominium maintenance", key: "condominiumMaintenance" },
-        { label: "Corporate air-cond maintenance", key: "corporateMaintenance" },
+        {
+          label: "Corporate air-cond maintenance",
+          key: "corporateMaintenance",
+        },
         { label: "Maintenance contracts", key: "maintenanceContract" },
+        {
+          label: "Air-cond subcontracting for facility managers",
+          key: "facilityManagementServices",
+        },
         { label: "Full price list", key: "pricing" },
       ],
       quoteTitle: "Send the portfolio list and the billing split",
@@ -4478,7 +4579,8 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
         "Tell us how many blocks, how many units in each, and how the accounts need to be split. You get a per-unit figure, one schedule and one invoice.",
       bookCta: "Book a portfolio survey",
       quoteCta: "Request a quotation",
-      warranty: "Price confirmed in writing before work; one-month workmanship warranty.",
+      warranty:
+        "Price confirmed in writing before work; one-month workmanship warranty.",
     },
     ms: {
       title: "Perkhidmatan Aircond untuk Pengurusan Hartanah",
@@ -4492,7 +4594,8 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
         "Apa yang portfolio perlukan itu membosankan dan penting: seorang untuk dihubungi, satu invois daripada empat puluh, rekod yang boleh dikemukakan di AGM, dan jadual yang tidak runtuh kerana seorang penyewa berubah fikiran. Itulah fokus halaman ini.",
       ],
       stockTitle: "Apa yang sebenarnya ada dalam sesuatu portfolio",
-      stockIntro: "Tiga lapisan, dan lapisan tengah itulah tempat kebanyakan geseran berlaku.",
+      stockIntro:
+        "Tiga lapisan, dan lapisan tengah itulah tempat kebanyakan geseran berlaku.",
       stock: [
         {
           title: "Kawasan bersama di setiap blok",
@@ -4508,7 +4611,8 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
         },
       ],
       workTitle: "Bagaimana kerja portfolio ditadbir",
-      workIntro: "Tiga tabiat membezakan portfolio yang berjalan lancar daripada yang sentiasa mengejar.",
+      workIntro:
+        "Tiga tabiat membezakan portfolio yang berjalan lancar daripada yang sentiasa mengejar.",
       work: [
         {
           title: "Daftar portfolio, blok demi blok",
@@ -4524,7 +4628,8 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
         },
       ],
       scopeTitle: "Apa yang diliputi lawatan portfolio",
-      scopeIntro: "Senarai semak biasa seunit, serta lapisan pentadbiran yang menjadikannya boleh digunakan merentas beberapa bangunan.",
+      scopeIntro:
+        "Senarai semak biasa seunit, serta lapisan pentadbiran yang menjadikannya boleh digunakan merentas beberapa bangunan.",
       scope: [
         "Penapis dibasuh dan dipasang semula; panel dan selongsong dibersihkan.",
         "Gegelung dalam dibersihkan — kering pada servis, dibilas kimia pada cucian.",
@@ -4584,7 +4689,7 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
         {
           question: "Apa berlaku jika unit rosak antara lawatan?",
           answer:
-            "Ia dilaporkan dan disebut harga sebagai kerja berasingan, pada label unit itu supaya semua orang bercakap tentang mesin yang sama. Daftar menjadikannya cepat; tanpanya ia menjadi perbualan tentang \"yang dekat lif\".",
+            'Ia dilaporkan dan disebut harga sebagai kerja berasingan, pada label unit itu supaya semua orang bercakap tentang mesin yang sama. Daftar menjadikannya cepat; tanpanya ia menjadi perbualan tentang "yang dekat lif".',
         },
         {
           question: "Adakah dokumentasi untuk AGM disediakan?",
@@ -4596,8 +4701,15 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
       related: [
         { label: "Gambaran servis komersial", key: "commercial" },
         { label: "Penyelenggaraan kondominium", key: "condominiumMaintenance" },
-        { label: "Penyelenggaraan aircond korporat", key: "corporateMaintenance" },
+        {
+          label: "Penyelenggaraan aircond korporat",
+          key: "corporateMaintenance",
+        },
         { label: "Kontrak penyelenggaraan", key: "maintenanceContract" },
+        {
+          label: "Subkontrak aircond untuk pengurusan fasiliti",
+          key: "facilityManagementServices",
+        },
         { label: "Senarai harga penuh", key: "pricing" },
       ],
       quoteTitle: "Hantar senarai portfolio dan pembahagian bil",
@@ -4605,7 +4717,8 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
         "Beritahu bilangan blok, bilangan unit setiap satu, dan cara akaun perlu dipecahkan. Anda akan menerima angka seunit, satu jadual dan satu invois.",
       bookCta: "Tempah tinjauan portfolio",
       quoteCta: "Minta sebut harga",
-      warranty: "Harga disahkan secara bertulis sebelum kerja; jaminan kerja sebulan.",
+      warranty:
+        "Harga disahkan secara bertulis sebelum kerja; jaminan kerja sebulan.",
     },
     zh: {
       title: "物业管理空调服务",
@@ -4651,7 +4764,8 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
         },
       ],
       scopeTitle: "组合一次上门包含什么",
-      scopeIntro: "逐台的标准清单，加上让它能在多栋楼之间用得起来的行政那一层。",
+      scopeIntro:
+        "逐台的标准清单，加上让它能在多栋楼之间用得起来的行政那一层。",
       scope: [
         "清洗滤网并装回；清理面板与外壳。",
         "清洗室内蒸发器：常规保养干洗，化学清洗冲净。",
@@ -4725,6 +4839,7 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
         { label: "公寓保养", key: "condominiumMaintenance" },
         { label: "企业空调维护", key: "corporateMaintenance" },
         { label: "保养合约", key: "maintenanceContract" },
+        { label: "设施管理空调分包", key: "facilityManagementServices" },
         { label: "完整价目表", key: "pricing" },
       ],
       quoteTitle: "把物业清单和开票拆法发给我们",
@@ -4732,6 +4847,430 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
         "告诉我们多少栋、每栋多少台、账目需要怎么拆。你会拿到每台价格、一张排期和一张发票。",
       bookCta: "预约组合勘查",
       quoteCta: "索取报价",
+      warranty: "开工前书面确认价格；施工保修一个月。",
+    },
+  },
+  facilityManagement: {
+    en: {
+      title: "Air-Cond Service for Facility Managers",
+      description:
+        "Air-cond subcontracting for facility management companies: work orders in your format, a PPM calendar per site, per-unit reports and one invoice.",
+      eyebrow: "Segment · facility management companies and FM teams",
+      h1: "The air-cond trade behind a facility management contract",
+      lead: "An FM company signs for everything in a building. The air-cond is one line in that contract — and usually the line that produces the most complaints per ringgit. This page is for the people who carry that line and would rather not employ a refrigeration team to service it.",
+      intro: [
+        "The property management page is written for the party holding the relationship with the owners. This one is written for the party holding the relationship with the client: an integrated FM company, a corporate facilities department, an M&E contractor whose scope includes air-cond while its own technicians are electricians, or an owner who has outsourced the whole building and now needs a trade behind the contract.",
+        "What that party needs from a subcontractor is not a discount. It is a partner that can be booked like a resource — arrives when scheduled, works to a scope agreed in writing, leaves a record per unit, and never leaves the FM unprepared in front of its own client.",
+      ],
+      stockTitle: "What an FM contract actually contains",
+      stockIntro: "Three kinds of work, and only the first one is planned.",
+      stock: [
+        {
+          title: "PPM across the estate",
+          body: "Quarterly, half-yearly or annual visits per the contract, by site and by system, each one closed with a report. This is the part that can be scheduled a year ahead and priced without a survey.",
+        },
+        {
+          title: "Reactive work orders",
+          body: "A cassette fails at four in the afternoon, a tenant reports a smell, a leak shows in a ceiling tile. No calendar, only response — and the response is what the client remembers when the contract is renewed.",
+        },
+        {
+          title: "Project work",
+          body: "Installation, dismantling, relocation, a plant replacement. Usually tied to a fit-out or a budget cycle, and usually quoted rather than listed, because the conditions on site decide the price.",
+        },
+      ],
+      workTitle: "How a subcontract runs here",
+      workIntro:
+        "The difference between a trade that is easy to work with and one that is not is almost entirely administrative.",
+      work: [
+        {
+          title: "Work orders in your format",
+          body: "Your reference, site, unit label, scope and access window come to us as they are. Our confirmation returns the same reference, so it can be matched in your CMMS without anyone retyping an address.",
+        },
+        {
+          title: "A calendar per site, issued before the year starts",
+          body: "So the schedule you show your client and the schedule we work to are the same document. Changes are made once, and both sides see the same version.",
+        },
+        {
+          title: "Records that survive an audit",
+          body: "Per unit: what was measured before and after, what was cleaned, what was found, and photographs where a defect has to be proved rather than described. Issued as a file per site, not as a phone call.",
+        },
+      ],
+      scopeTitle: "What we take on",
+      scopeIntro:
+        "The trade, the paperwork and the site conduct that a client will not complain about.",
+      scope: [
+        "Every wall-mounted split and ceiling cassette on site: service, chemical wash, overhaul, gas work and parts replacement.",
+        "Scheduled PPM per site, with per-unit reports issued against the agreed calendar.",
+        "Reactive attendance at the published rates, quoted per work order where the fault is not yet known.",
+        "Installation, dismantling and relocation inside a site, coordinated with the fit-out or tenancy programme.",
+        "A unit register per site, built once and maintained, so a work order can name a machine instead of a room.",
+        "Site conduct: worker identification, permit-to-work and induction compliance, floor protection, and waste carried out.",
+      ],
+      excludedTitle: "What stays outside the subcontract",
+      excluded: [
+        "Ducted, VRV and chilled-water central plant — surveyed and quoted as projects, not carried as a PPM line.",
+        "BMS and controls, electrical infrastructure, lifts and fire systems — other trades, and we say so instead of absorbing them.",
+        "A standing twenty-four-hour promise. We work Monday to Saturday, 9am to 7pm; night and Sunday work is arranged in advance and priced for that visit. If your contract sells 24/7 cover, we will say plainly that we cannot be the whole answer.",
+      ],
+      priceTitle: "Where the figures come from",
+      priceBody:
+        "Subcontract work is priced from the same published list the public sees — per unit, by system and capacity — with the bulk ladder from twenty units. There is no separate subcontractor tariff and no hidden margin. What changes is the paperwork: a quotation per work order, or a monthly invoice against an approved schedule, with the lines split by site.",
+      priceLinks: [
+        {
+          label: "Wall-mounted capacity prices",
+          body: "Typical office and tenanted units: RM 120–170 to service and RM 160–250 to wash, by capacity.",
+          key: "wallMountServicing",
+        },
+        {
+          label: "Ceiling cassette capacity prices",
+          body: "Common areas and open floors: RM 160–290 to service and RM 190–320 to wash, by capacity.",
+          key: "cassetteServicing",
+        },
+        {
+          label: "Bulk rates from 20 units",
+          body: "The published 20–49 and 50–99 rates apply per unit across an estate, not per building.",
+          key: "bulkServicing",
+        },
+        {
+          label: "Annual maintenance packages",
+          body: "Seven fixed packages from RM 399 to RM 3,999 a year, useful where a client wants a single approved figure.",
+          key: "maintenanceContract",
+        },
+      ],
+      rhythmTitle: "Frequencies that survive a contract",
+      rhythm: [
+        "Offices and retail: every four months for common areas and every six for tenanted space. Clinics and restaurants take the shorter interval, because their load is grease and footfall rather than running hours.",
+        "A contract that buys fewer visits than the equipment needs is not efficiency. A cassette running twelve hours a day and washed twice a year is a compressor claim being written in advance — and the claim lands on the FM, not on the trade that skipped the wash.",
+      ],
+      faqTitle: "Facility management questions",
+      faqs: [
+        {
+          question:
+            "Can you work behind our contract, under our scope and our paperwork?",
+          answer:
+            "Yes — that is the point of this page. Your client sees your name, your work order and your report; we supply the trade, the per-unit records and the site conduct. We do not approach your client for work, and we do not put our branding on your sites.",
+        },
+        {
+          question: "Can you take work orders in our CMMS format?",
+          answer:
+            "Yes. Send the reference, site, unit label and access window; the closing report comes back under the same reference. No second system and no parallel spreadsheet — that is exactly the administrative load an FM does not need.",
+        },
+        {
+          question:
+            "What documentation can you give us for vendor registration?",
+          answer:
+            "Tell us at the enquiry stage what the pack requires. We send what we hold before any work order is raised, so nothing is promised in a registration form that cannot be produced later at a site.",
+        },
+        {
+          question: "How does a new site start?",
+          answer:
+            "With a register: we walk the site, count and label every unit, record system, capacity and condition, and agree the calendar from that. For a mid-size office it is half a day, and it is the visit that makes every later work order unambiguous.",
+        },
+        {
+          question: "Do you cover sites outside the Klang Valley?",
+          answer:
+            "We work across Selangor, Kuala Lumpur and Putrajaya, sub-areas included, with the whole team available for any site in that area. For a site further out, ask before you bid it — we would rather decline than fail a contract you have already signed.",
+        },
+      ],
+      relatedTitle: "Related pages",
+      related: [
+        { label: "Commercial servicing overview", key: "commercial" },
+        {
+          label: "Corporate air-cond maintenance",
+          key: "corporateMaintenance",
+        },
+        {
+          label: "Property management services",
+          key: "propertyManagementServices",
+        },
+        { label: "Bulk servicing and rates", key: "bulkServicing" },
+        { label: "Maintenance contracts", key: "maintenanceContract" },
+        { label: "Full price list", key: "pricing" },
+      ],
+      quoteTitle: "Send the site list and your work-order format",
+      quoteBody:
+        "How many sites, how many units at each, the frequencies your contract promises, and the format your work orders arrive in. You get a per-unit figure per site and a calendar you can put in front of your client.",
+      bookCta: "Book a site survey",
+      quoteCta: "Request a subcontract quotation",
+      warranty:
+        "Price confirmed in writing before work; one-month workmanship warranty.",
+    },
+    ms: {
+      title: "Subkontrak Aircond untuk Fasiliti",
+      description:
+        "Subkontrak aircond untuk syarikat pengurusan fasiliti: pesanan kerja mengikut format anda, kalendar PPM setiap tapak, laporan seunit dan satu invois.",
+      eyebrow: "Segmen · syarikat pengurusan fasiliti dan pasukan FM",
+      h1: "Tukang aircond di belakang kontrak pengurusan fasiliti anda",
+      lead: "Syarikat FM menandatangani untuk seluruh bangunan. Aircond ialah satu baris dalam kontrak itu — dan biasanya baris yang menghasilkan aduan terbanyak bagi setiap ringgit. Halaman ini untuk mereka yang memikul baris itu dan lebih suka tidak mengupah pasukan penyejukan sendiri.",
+      intro: [
+        "Halaman pengurusan hartanah ditulis untuk pihak yang memegang hubungan dengan pemilik. Halaman ini ditulis untuk pihak yang memegang hubungan dengan klien: syarikat FM bersepadu, jabatan fasiliti korporat, kontraktor M&E yang skopnya merangkumi aircond sedangkan jurutekniknya ialah juruelektrik, atau pemilik yang telah menyerahkan seluruh bangunan dan kini memerlukan tukang di belakang kontrak.",
+        "Apa yang pihak itu perlukan daripada subkontraktor bukan diskaun. Ia perlukan rakan yang boleh ditempah seperti sumber: tiba mengikut jadual, bekerja mengikut skop yang dipersetujui secara bertulis, meninggalkan rekod seunit, dan tidak pernah membuat pihak FM terkedu di hadapan kliennya sendiri.",
+      ],
+      stockTitle: "Apa yang sebenarnya ada dalam kontrak FM",
+      stockIntro: "Tiga jenis kerja, dan hanya yang pertama dirancang.",
+      stock: [
+        {
+          title: "PPM seluruh estet",
+          body: "Lawatan suku tahunan, separuh tahunan atau tahunan mengikut kontrak, mengikut tapak dan sistem, setiap satu ditutup dengan laporan. Inilah bahagian yang boleh dijadualkan setahun lebih awal dan dinilai tanpa tinjauan.",
+        },
+        {
+          title: "Pesanan kerja reaktif",
+          body: "Cassette rosak pukul empat petang, penyewa melaporkan bau, kebocoran kelihatan pada jubin siling. Tiada kalendar, hanya respons — dan respons itulah yang diingati klien apabila kontrak diperbaharui.",
+        },
+        {
+          title: "Kerja projek",
+          body: "Pemasangan, penanggalan, pemindahan, penggantian loji. Biasanya terikat pada kerja ubah suai atau kitaran bajet, dan biasanya disebut harga dan bukan disenaraikan, kerana keadaan di tapak menentukan harganya.",
+        },
+      ],
+      workTitle: "Bagaimana subkontrak dijalankan di sini",
+      workIntro:
+        "Beza antara tukang yang senang diurus dan yang tidak hampir seluruhnya pentadbiran.",
+      work: [
+        {
+          title: "Pesanan kerja mengikut format anda",
+          body: "Rujukan, tapak, label unit, skop dan tetingkap akses anda sampai kepada kami seperti adanya. Pengesahan kami memulangkan rujukan yang sama, jadi ia boleh dipadankan dalam CMMS anda tanpa sesiapa menaip semula alamat.",
+        },
+        {
+          title: "Kalendar setiap tapak, dikeluarkan sebelum tahun bermula",
+          body: "Supaya jadual yang anda tunjukkan kepada klien dan jadual yang kami kerjakan ialah dokumen yang sama. Perubahan dibuat sekali, dan kedua-dua pihak melihat versi yang sama.",
+        },
+        {
+          title: "Rekod yang tahan audit",
+          body: "Seunit: apa yang diukur sebelum dan selepas, apa yang dibersihkan, apa yang ditemui, dan gambar di mana kecacatan perlu dibuktikan dan bukan sekadar diceritakan. Dikeluarkan sebagai fail setiap tapak, bukan panggilan telefon.",
+        },
+      ],
+      scopeTitle: "Apa yang kami ambil",
+      scopeIntro:
+        "Kerja, dokumen dan tingkah laku di tapak yang tidak akan diadukan klien.",
+      scope: [
+        "Setiap unit dinding dan cassette siling di tapak: servis, cuci kimia, overhaul, kerja gas dan penggantian alat.",
+        "PPM berjadual setiap tapak, dengan laporan seunit dikeluarkan mengikut kalendar yang dipersetujui.",
+        "Kehadiran reaktif pada kadar yang diterbitkan, disebut harga setiap pesanan kerja jika kerosakan belum diketahui.",
+        "Pemasangan, penanggalan dan pemindahan dalam tapak, diselaraskan dengan program ubah suai atau penyewaan.",
+        "Daftar unit setiap tapak, dibina sekali dan diselenggara, supaya pesanan kerja boleh menamakan mesin dan bukan bilik.",
+        "Tingkah laku di tapak: pengenalan pekerja, pematuhan permit kerja dan induksi, perlindungan lantai, dan sampah dibawa keluar.",
+      ],
+      excludedTitle: "Apa yang kekal di luar subkontrak",
+      excluded: [
+        "Loji pusat ducted, VRV dan air sejuk — ditinjau dan disebut harga sebagai projek, bukan dibawa sebagai baris PPM.",
+        "BMS dan kawalan, infrastruktur elektrik, lif dan sistem kebakaran — bidang lain, dan kami nyatakan begitu daripada menyerapnya.",
+        "Janji dua puluh empat jam yang tetap. Kami bekerja Isnin hingga Sabtu, 9 pagi hingga 7 malam; kerja malam dan Ahad diatur lebih awal dan dinilai untuk lawatan itu. Jika kontrak anda menjual perlindungan 24/7, kami akan katakan dengan jelas bahawa kami tidak boleh menjadi jawapan sepenuhnya.",
+      ],
+      priceTitle: "Dari mana angka datang",
+      priceBody:
+        "Kerja subkontrak dinilai daripada senarai yang sama diterbitkan kepada orang awam — seunit, mengikut sistem dan kapasiti — dengan tangga pukal dari dua puluh unit. Tiada tarif subkontraktor berasingan dan tiada margin tersembunyi. Yang berubah ialah dokumen: sebut harga setiap pesanan kerja, atau invois bulanan terhadap jadual yang diluluskan, dengan baris diasingkan mengikut tapak.",
+      priceLinks: [
+        {
+          label: "Harga kapasiti unit dinding",
+          body: "Unit pejabat dan penyewa biasa: RM 120–170 untuk servis dan RM 160–250 untuk cucian, mengikut kapasiti.",
+          key: "wallMountServicing",
+        },
+        {
+          label: "Harga kapasiti cassette siling",
+          body: "Kawasan bersama dan lantai terbuka: RM 160–290 untuk servis dan RM 190–320 untuk cucian, mengikut kapasiti.",
+          key: "cassetteServicing",
+        },
+        {
+          label: "Kadar pukal dari 20 unit",
+          body: "Kadar 20–49 dan 50–99 yang diterbitkan dikenakan seunit merentas estet, bukan per bangunan.",
+          key: "bulkServicing",
+        },
+        {
+          label: "Pakej penyelenggaraan tahunan",
+          body: "Tujuh pakej tetap dari RM 399 hingga RM 3,999 setahun, berguna apabila klien mahu satu angka untuk diluluskan.",
+          key: "maintenanceContract",
+        },
+      ],
+      rhythmTitle: "Kekerapan yang bertahan dalam kontrak",
+      rhythm: [
+        "Pejabat dan runcit: setiap empat bulan untuk kawasan bersama dan setiap enam bulan untuk ruang penyewa. Klinik dan restoran mengambil selang lebih pendek, kerana beban mereka ialah minyak dan lalu lintas orang, bukan jam operasi.",
+        "Kontrak yang membeli lawatan lebih sedikit daripada keperluan peralatan bukan kecekapan. Cassette yang beroperasi dua belas jam sehari dan dicuci dua kali setahun ialah tuntutan kompressor yang ditulis lebih awal — dan tuntutan itu jatuh pada pihak FM, bukan pada tukang yang melangkau cucian.",
+      ],
+      faqTitle: "Soalan pengurusan fasiliti",
+      faqs: [
+        {
+          question:
+            "Bolehkah anda bekerja di belakang kontrak kami, mengikut skop dan dokumen kami?",
+          answer:
+            "Boleh — itulah tujuan halaman ini. Klien anda melihat nama anda, pesanan kerja anda dan laporan anda; kami membekalkan kerja, rekod seunit dan tingkah laku di tapak. Kami tidak mendekati klien anda untuk kerja, dan kami tidak meletakkan jenama kami di tapak anda.",
+        },
+        {
+          question:
+            "Bolehkah anda menerima pesanan kerja dalam format CMMS kami?",
+          answer:
+            "Boleh. Hantar rujukan, tapak, label unit dan tetingkap akses; laporan penutup kembali dengan rujukan yang sama. Tiada sistem kedua dan tiada hamparan selari — itulah beban pentadbiran yang tidak diperlukan oleh pihak FM.",
+        },
+        {
+          question:
+            "Dokumen apa yang boleh diberikan untuk pendaftaran vendor?",
+          answer:
+            "Beritahu kami semasa pertanyaan apa yang diperlukan oleh pek itu. Kami menghantar apa yang kami miliki sebelum sebarang pesanan kerja dikeluarkan, supaya tiada janji dalam borang pendaftaran yang tidak dapat dikemukakan kemudian di tapak.",
+        },
+        {
+          question: "Bagaimana tapak baharu dimulakan?",
+          answer:
+            "Dengan daftar: kami meninjau tapak, mengira dan melabel setiap unit, merekod sistem, kapasiti dan keadaan, dan bersetuju kalendar daripada itu. Untuk pejabat sederhana besar ia mengambil masa separuh hari, dan itulah lawatan yang menjadikan setiap pesanan kerja kemudian tidak kabur.",
+        },
+        {
+          question: "Adakah anda meliputi tapak di luar Lembah Klang?",
+          answer:
+            "Kami bekerja di seluruh Selangor, Kuala Lumpur dan Putrajaya, termasuk sub-kawasan, dengan seluruh pasukan tersedia untuk mana-mana tapak di kawasan itu. Untuk tapak lebih jauh, tanya sebelum anda membuat tawaran — kami lebih suka menolak daripada menggagalkan kontrak yang telah anda tandatangani.",
+        },
+      ],
+      relatedTitle: "Halaman berkaitan",
+      related: [
+        { label: "Gambaran servis komersial", key: "commercial" },
+        {
+          label: "Penyelenggaraan aircond korporat",
+          key: "corporateMaintenance",
+        },
+        {
+          label: "Perkhidmatan pengurusan hartanah",
+          key: "propertyManagementServices",
+        },
+        { label: "Servis pukal dan kadar", key: "bulkServicing" },
+        { label: "Kontrak penyelenggaraan", key: "maintenanceContract" },
+        { label: "Senarai harga penuh", key: "pricing" },
+      ],
+      quoteTitle: "Hantar senarai tapak dan format pesanan kerja anda",
+      quoteBody:
+        "Berapa banyak tapak, berapa unit setiap satu, kekerapan yang dijanjikan kontrak anda, dan format pesanan kerja anda. Anda mendapat angka seunit bagi setiap tapak dan kalendar yang boleh ditunjukkan kepada klien.",
+      bookCta: "Tempah tinjauan tapak",
+      quoteCta: "Minta sebut harga subkontrak",
+      warranty:
+        "Harga disahkan secara bertulis sebelum kerja; jaminan kerja satu bulan.",
+    },
+    zh: {
+      title: "设施管理公司的空调分包团队",
+      description:
+        "面向设施管理公司与内部 Facilities 部门的空调分包：按你的工单编号接单、每个站点一份年度保养日历、逐台读数与报告、按站点拆分的一张发票，价格沿用公开价目表。",
+      eyebrow: "细分 · 设施管理公司与 FM 团队",
+      h1: "站在设施管理合同背后的空调班底",
+      lead: "设施管理公司签下的是整栋楼。空调只是合同里的一行，却往往是每一块钱里投诉最多的一行。这一页写给背着这一行、又不打算自己养一支制冷队伍的人。",
+      intro: [
+        "物业公司那一页写给与业主打交道的甲方；这一页写给与客户打交道的乙方：综合设施管理公司、企业行政与设施部门、承接范围里有空调但技师是电工的机电承包商，以及把整栋楼外包出去、如今需要在合同背后找一支班底的业主。",
+        "这样的公司要找的分包商，不是折扣。它要的是一支可以被当作资源来排期的人：按时到、按书面确认的范围干活、逐台留下记录，并且从不让它在自己客户面前显得没准备好。",
+      ],
+      stockTitle: "一份 FM 合同里到底有什么",
+      stockIntro: "三类工作，只有第一类是可以排期的。",
+      stock: [
+        {
+          title: "全物业的计划性保养 PPM",
+          body: "按合同做季度、半年或年度上门，按站点、按系统分，每一次都以报告收尾。这一段可以提前一年排好，也可以不看现场就报价。",
+        },
+        {
+          title: "被动工单",
+          body: "下午四点卡式机跳停、租户说有味道、天花板出现水渍。没有日历，只有响应 —— 而续约时客户记住的正是这个响应。",
+        },
+        {
+          title: "工程类工作",
+          body: "安装、拆机、移位、换机。通常绑在装修或预算周期上，也通常是勘查后报价而不是列表定价，因为现场条件决定价格。",
+        },
+      ],
+      workTitle: "这里的分包是怎么跑的",
+      workIntro: "一个班组好不好合作，差别几乎全在行政那一层。",
+      work: [
+        {
+          title: "按你的格式接工单",
+          body: "你的编号、站点、机位标签、范围和进场时间窗原样到我们手上；确认时回同一个编号，可以直接在你的 CMMS 里对上，不需要任何人重打地址。",
+        },
+        {
+          title: "每个站点一份日历，年前发出",
+          body: "这样你给客户看的排期和我们照着干的排期是同一份文件。改动只做一次，两边看到的是同一个版本。",
+        },
+        {
+          title: "经得起查的记录",
+          body: "逐台记录：前后读数、洗了什么、发现了什么，需要拿证据说话的缺陷附照片。按站点出一份文件，而不是一通电话。",
+        },
+      ],
+      scopeTitle: "我们接下来做的事",
+      scopeIntro: "技术、文件，以及不会被客户投诉的现场举止。",
+      scope: [
+        "现场所有壁挂机与天花卡式机：保养、化学清洗、大修、加气与换件。",
+        "按站点的计划性保养，逐台报告，对着已确认的日历出。",
+        "按公开价目表接被动工单；故障未明时按单报价。",
+        "站点内的安装、拆机与移位，配合装修或租户进场时间表。",
+        "每个站点一份机型登记册，建一次、长期维护，让工单可以直接点名机器而不是房间。",
+        "现场举止：工人证件、许可证与安全入场合规、地面保护、垃圾带走。",
+      ],
+      excludedTitle: "分包范围之外",
+      excluded: [
+        "管道机、VRV 与冷冻水中央机组 —— 按工程勘查报价，不作为保养行项承接。",
+        "楼宇自控、电气基础设施、电梯与消防 —— 属于别的工种，我们直说，而不是硬接下来。",
+        "固定的二十四小时承诺。我们周一到周六、上午九点到晚上七点作业；夜间与周日需要提前安排并按那一次上门计价。如果你的合同卖的是 24/7，我们会坦白说我们不能成为全部答案。",
+      ],
+      priceTitle: "数字从哪里来",
+      priceBody:
+        "分包沿用对公众公开的同一份价目表 —— 按系统与能力逐台计价，二十台起进入公开的批量阶梯。没有另一套分包价，也没有藏起来的差价。变的是文书：一张工单一份报价，或者对着已确认的排期月结，发票按站点分行。",
+      priceLinks: [
+        {
+          label: "壁挂机按能力价格",
+          body: "写字楼与租户机常见档：保养 RM 120–170、清洗 RM 160–250，按能力。",
+          key: "wallMountServicing",
+        },
+        {
+          label: "天花卡式机按能力价格",
+          body: "公共区域与开放楼层：保养 RM 160–290、清洗 RM 190–320，按能力。",
+          key: "cassetteServicing",
+        },
+        {
+          label: "二十台起的批量价",
+          body: "公开的 20–49 与 50–99 档，按整片物业逐台适用，而不是按单栋。",
+          key: "bulkServicing",
+        },
+        {
+          label: "年度保养合约",
+          body: "七档固定年费，RM 399 到 RM 3,999，适合客户需要一个数字去批预算。",
+          key: "maintenanceContract",
+        },
+      ],
+      rhythmTitle: "能撑住合同的频率",
+      rhythm: [
+        "写字楼与零售：公共区域每四个月一次，租户空间每六个月一次。诊所与餐厅取更短的间隔，因为它们的负荷是油污和人流，不是运行小时。",
+        "买得比设备需要的次数更少的合同，不叫效率。每天跑十二小时、一年只洗两次的卡式机，是一张提前写好的压缩机索赔单 —— 而这张单落在 FM 身上，不落在省掉那次清洗的班组身上。",
+      ],
+      faqTitle: "设施管理常见问题",
+      faqs: [
+        {
+          question: "可以挂在我们合同后面，按我们的范围和文件来做吗？",
+          answer:
+            "可以，这一页就是为这个写的。你的客户看到的是你的名字、你的工单和你的报告；我们提供技术、逐台记录和现场举止。我们不会去接触你的客户抢活，也不会在你的站点上挂自己的品牌。",
+        },
+        {
+          question: "能按我们 CMMS 的格式接工单吗？",
+          answer:
+            "可以。给编号、站点、机位标签和进场时间窗，收尾报告用同一个编号回。不另开一套系统，也不另做一张平行表格 —— 那正是 FM 不需要的行政负担。",
+        },
+        {
+          question: "供应商注册需要什么文件？",
+          answer:
+            "在询价阶段告诉我们那份清单要什么。开工单之前我们先把自己手上的给你，这样注册表里不会写下将来在现场拿不出来的承诺。",
+        },
+        {
+          question: "新站点怎么开始？",
+          answer:
+            "先做登记册：上门走一遍，清点并给每台机器贴标签，记录系统、能力和状况，再据此排日历。中型写字楼大约半天，而正是这一趟让之后每一张工单都不含糊。",
+        },
+        {
+          question: "巴生谷以外的站点接不接？",
+          answer:
+            "雪兰莪、吉隆坡与布城全境，包括各分区，整支队伍对这片区域的任何站点都可用。更远的地方请在投标前来问 —— 我们宁愿推掉，也不愿意让你签下一份我们做不到的合同。",
+        },
+      ],
+      relatedTitle: "相关页面",
+      related: [
+        { label: "商业服务总览", key: "commercial" },
+        { label: "企业空调维保", key: "corporateMaintenance" },
+        { label: "物业管理服务", key: "propertyManagementServices" },
+        { label: "批量保养与费率", key: "bulkServicing" },
+        { label: "保养合约", key: "maintenanceContract" },
+        { label: "完整价目表", key: "pricing" },
+      ],
+      quoteTitle: "把站点清单和你的工单格式发给我们",
+      quoteBody:
+        "多少个站点、每处多少台、合同承诺的频率，以及工单到你手上是什么格式。你拿到按站点分列的每台价格，和一份可以直接放在客户面前的日历。",
+      bookCta: "预约现场勘查",
+      quoteCta: "索取分包报价",
       warranty: "开工前书面确认价格；施工保修一个月。",
     },
   },
