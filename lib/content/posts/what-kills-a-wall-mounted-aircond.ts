@@ -16,6 +16,16 @@ const post: BlogPost = {
   },
   date: "2026-11-30",
   readingMinutes: 7,
+  image: {
+    src: "/blog/what-kills-a-wall-mounted-aircond.jpg",
+    width: 1200,
+    height: 630,
+    alt: {
+      en: "An outdoor condenser on a rusted wall bracket, with rust streaks running down the plaster",
+      ms: "Kondenser luar pada pendakap dinding berkarat, dengan kesan karat menuruni dinding plaster",
+      zh: "室外冷凝器装在一个生锈的墙面上，锈痕顺着墙面往下流",
+    },
+  },
   body: {
     en: [
       {

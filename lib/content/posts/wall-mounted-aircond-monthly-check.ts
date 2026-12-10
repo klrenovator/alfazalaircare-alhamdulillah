@@ -16,6 +16,16 @@ const post: BlogPost = {
   },
   date: "2026-11-30",
   readingMinutes: 5,
+  image: {
+    src: "/blog/wall-mounted-aircond-monthly-check.jpg",
+    width: 1200,
+    height: 630,
+    alt: {
+      en: "Hands rinsing a grey air-cond filter under a running tap beside a second filter",
+      ms: "Tangan membilas penapis aircond kelabu di bawah paip yang mengalir di sebelah penapis kedua",
+      zh: "双手在水龙头下冲洗一块灰色滤网，旁边放着另一块",
+    },
+  },
   body: {
     en: [
       {

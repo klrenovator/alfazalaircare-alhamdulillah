@@ -16,6 +16,16 @@ const post: BlogPost = {
   },
   date: "2026-11-30",
   readingMinutes: 6,
+  image: {
+    src: "/blog/wall-mounted-aircond-freezing-up.jpg",
+    width: 1200,
+    height: 630,
+    alt: {
+      en: "An open wall-mounted unit with white frost across the indoor coil",
+      ms: "Unit dinding terbuka dengan fros putih menutupi gegelung dalam",
+      zh: "打开的壁挂机，室内盘管上覆着一层白霜",
+    },
+  },
   body: {
     en: [
       {

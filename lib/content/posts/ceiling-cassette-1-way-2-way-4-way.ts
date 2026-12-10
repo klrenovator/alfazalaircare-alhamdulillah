@@ -16,6 +16,16 @@ const post: BlogPost = {
   },
   date: "2026-11-30",
   readingMinutes: 6,
+  image: {
+    src: "/blog/ceiling-cassette-1-way-2-way-4-way.jpg",
+    width: 1200,
+    height: 630,
+    alt: {
+      en: "A four-way ceiling cassette set into an office ceiling grid, seen from below with desks out of focus",
+      ms: "Cassette siling empat hala di dalam grid siling pejabat, dilihat dari bawah dengan meja kabur di latar",
+      zh: "嵌入吊顶网格的四面出风卡式机，从下往上看，办公桌在背景里虚化",
+    },
+  },
   body: {
     en: [
       {

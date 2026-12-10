@@ -16,6 +16,16 @@ const post: BlogPost = {
   },
   date: "2026-11-30",
   readingMinutes: 5,
+  image: {
+    src: "/blog/cassette-aircond-rattling-after-service.jpg",
+    width: 1200,
+    height: 630,
+    alt: {
+      en: "A technician tightening a panel screw on an open ceiling cassette with a short screwdriver",
+      ms: "Juruteknik mengetatkan skru panel pada cassette siling terbuka dengan pemutar skru pendek",
+      zh: "技师用短螺丝刀拧紧打开的卡式机面板螺丝",
+    },
+  },
   body: {
     en: [
       {

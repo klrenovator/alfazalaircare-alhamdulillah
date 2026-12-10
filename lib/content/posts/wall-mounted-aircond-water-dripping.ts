@@ -16,6 +16,16 @@ const post: BlogPost = {
   },
   date: "2026-11-30",
   readingMinutes: 6,
+  image: {
+    src: "/blog/wall-mounted-aircond-water-dripping.jpg",
+    width: 1200,
+    height: 630,
+    alt: {
+      en: "Water beading at the lower corner of a wall-mounted unit with a folded towel on the tiled floor beneath it",
+      ms: "Air bertakung pada penjuru bawah unit dinding dengan tuala terlipat di lantai berjubin di bawahnya",
+      zh: "壁挂机下角挂着水滴，地砖上铺着一条折叠的毛巾",
+    },
+  },
   body: {
     en: [
       {
