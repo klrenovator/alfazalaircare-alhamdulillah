@@ -17,6 +17,11 @@ import { HomeCta } from "@/components/sections/home-cta";
 import { BulkPricingCalculator } from "@/components/bulk/bulk-pricing-calculator";
 import { BulkQuoteForm } from "@/components/bulk/bulk-quote-form";
 import { bulkFaqs, bulkPageCopy } from "@/lib/content/bulk-servicing";
+import {
+  bulkServiceCopy,
+  bulkServicePageKeys,
+  bulkServicePages,
+} from "@/lib/content/bulk-services";
 import { bulkSystemCopy } from "@/lib/content/bulk-systems";
 import {
   BULK_STARTS_AT,
@@ -25,7 +30,12 @@ import {
   type LadderRow,
 } from "@/lib/pricing/bulk";
 import { ringgit } from "@/lib/pricing";
-import { graph, getBreadcrumbSchema, getFaqSchema, getServiceSchema } from "@/lib/structured-data";
+import {
+  graph,
+  getBreadcrumbSchema,
+  getFaqSchema,
+  getServiceSchema,
+} from "@/lib/structured-data";
 import { href } from "@/lib/i18n/routes";
 import { dictionaries } from "@/lib/i18n/dictionary";
 import type { Locale } from "@/lib/i18n/config";
@@ -51,23 +61,27 @@ export function BulkServicingPage({ locale }: { locale: Locale }) {
   const systemCopy = {
     en: {
       title: "Two systems, two ladders",
-      body: "Wall-mounted splits and ceiling cassettes are priced separately at volume. Open the ladder that matches the equipment on your ceiling or your wall.",
-      cta: "Open the rates",
+      body: "Two equipment systems, and two services that also have their own pages at volume. Every figure on the four pages below comes from the same approved list.",
+      cta: "Open the page",
     },
     ms: {
       title: "Dua sistem, dua tangga",
-      body: "Unit dinding dan cassette siling dinilai berasingan secara pukal. Buka tangga yang sepadan dengan peralatan anda.",
-      cta: "Buka kadar",
+      body: "Dua sistem peralatan, dan dua perkhidmatan yang juga ada halaman sendiri secara pukal. Setiap angka pada empat halaman di bawah datang dari senarai yang sama.",
+      cta: "Buka halaman",
     },
     zh: {
       title: "两套系统，两套阶梯",
-      body: "壁挂机与天花卡式机批量计价各自独立。请打开与您设备相符的阶梯。",
-      cta: "查看价格",
+      body: "两套机型，加上两项在批量下单独成页的服务。以下四个页面上的每个数字都来自同一份已核准清单。",
+      cta: "打开页面",
     },
   }[locale];
 
   const quotationLabel =
-    locale === "en" ? "Quotation" : locale === "ms" ? "Sebut harga" : "单独报价";
+    locale === "en"
+      ? "Quotation"
+      : locale === "ms"
+        ? "Sebut harga"
+        : "单独报价";
 
   const ladderRowLabels: Record<LadderRow["id"], string> = {
     standard: c.ladderRows.standard,
@@ -127,7 +141,8 @@ export function BulkServicingPage({ locale }: { locale: Locale }) {
         "@type": "UnitPriceSpecification",
         price: offer.price,
         priceCurrency: "MYR",
-        unitText: locale === "en" ? "per unit" : locale === "ms" ? "seunit" : "每台",
+        unitText:
+          locale === "en" ? "per unit" : locale === "ms" ? "seunit" : "每台",
       },
       availability: "https://schema.org/InStock",
       url: `${path}#bulk-rates`,
@@ -179,7 +194,9 @@ export function BulkServicingPage({ locale }: { locale: Locale }) {
           </Link>
           <a
             href={whatsappHref}
-            {...(publishedPhone ? { target: "_blank", rel: "noopener noreferrer" } : {})}
+            {...(publishedPhone
+              ? { target: "_blank", rel: "noopener noreferrer" }
+              : {})}
             className="inline-flex h-12 items-center justify-center gap-2 rounded-xl border border-white/25 px-6 text-[15px] font-semibold text-white transition hover:border-white/50 hover:bg-white/5"
           >
             <Phone aria-hidden className="size-4" />
@@ -198,7 +215,9 @@ export function BulkServicingPage({ locale }: { locale: Locale }) {
           ))}
         </ul>
 
-        <p className="mt-4 max-w-2xl text-[12.5px] leading-relaxed text-white/55">{c.heroNote}</p>
+        <p className="mt-4 max-w-2xl text-[12.5px] leading-relaxed text-white/55">
+          {c.heroNote}
+        </p>
       </PageHeader>
 
       {/* ── The ladder ─────────────────────────────────────────────────── */}
@@ -264,7 +283,10 @@ export function BulkServicingPage({ locale }: { locale: Locale }) {
                     <tr
                       key={row.id}
                       id={isBulk ? `tier-${row.id}` : undefined}
-                      className={cn("border-t border-border", isBulk && "bg-brand-50/50")}
+                      className={cn(
+                        "border-t border-border",
+                        isBulk && "bg-brand-50/50",
+                      )}
                     >
                       <th scope="row" className="px-4 py-3 sm:px-5">
                         <span className="block whitespace-nowrap text-[13px] font-semibold text-ink-900">
@@ -292,7 +314,9 @@ export function BulkServicingPage({ locale }: { locale: Locale }) {
                             index === 0 && "border-l border-border",
                           )}
                         >
-                          {entry.rates ? ringgit(entry.rates.servicing) : quotationLabel}
+                          {entry.rates
+                            ? ringgit(entry.rates.servicing)
+                            : quotationLabel}
                         </td>
                       ))}
                       {row.byCapacity.map((entry, index) => (
@@ -304,7 +328,9 @@ export function BulkServicingPage({ locale }: { locale: Locale }) {
                             index === 0 && "border-l border-border",
                           )}
                         >
-                          {entry.rates ? ringgit(entry.rates.chemicalWash) : quotationLabel}
+                          {entry.rates
+                            ? ringgit(entry.rates.chemicalWash)
+                            : quotationLabel}
                         </td>
                       ))}
                     </tr>
@@ -320,11 +346,17 @@ export function BulkServicingPage({ locale }: { locale: Locale }) {
 
           <div className="mt-4 grid gap-3 sm:grid-cols-2">
             <p className="flex items-start gap-2 text-[12.5px] leading-relaxed text-ink-600">
-              <ShieldCheck aria-hidden className="mt-0.5 size-4 shrink-0 text-brand-700" />
+              <ShieldCheck
+                aria-hidden
+                className="mt-0.5 size-4 shrink-0 text-brand-700"
+              />
               {c.ladderNote1}
             </p>
             <p className="flex items-start gap-2 text-[12.5px] leading-relaxed text-ink-600">
-              <ClipboardCheck aria-hidden className="mt-0.5 size-4 shrink-0 text-brand-700" />
+              <ClipboardCheck
+                aria-hidden
+                className="mt-0.5 size-4 shrink-0 text-brand-700"
+              />
               {c.ladderNote2}
             </p>
           </div>
@@ -332,7 +364,10 @@ export function BulkServicingPage({ locale }: { locale: Locale }) {
       </section>
 
       {/* ── Five cards ─────────────────────────────────────────────────── */}
-      <section id="bulk-rates" className="border-y border-border bg-muted/30 py-12 sm:py-14 lg:py-16">
+      <section
+        id="bulk-rates"
+        className="border-y border-border bg-muted/30 py-12 sm:py-14 lg:py-16"
+      >
         <div className="container-page">
           <SectionHeading
             eyebrow={c.cardsEyebrow}
@@ -345,7 +380,8 @@ export function BulkServicingPage({ locale }: { locale: Locale }) {
           <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
             {bulkTiers.map((tier) => {
               const fixed = tier.pricing === "fixed";
-              const band = tier.max === null ? `${tier.min}+` : `${tier.min}–${tier.max}`;
+              const band =
+                tier.max === null ? `${tier.min}+` : `${tier.min}–${tier.max}`;
               const cta = fixed
                 ? c.cardCtaQuotation
                 : tier.pricing === "custom"
@@ -359,14 +395,20 @@ export function BulkServicingPage({ locale }: { locale: Locale }) {
                   key={tier.id}
                   className={cn(
                     "flex flex-col rounded-2xl border bg-white p-5 shadow-soft",
-                    fixed ? "border-brand-300 ring-1 ring-brand-200" : "border-border",
+                    fixed
+                      ? "border-brand-300 ring-1 ring-brand-200"
+                      : "border-border",
                   )}
                 >
                   <p className="text-[11px] font-bold uppercase tracking-[0.14em] text-ink-500">
                     {band}
                   </p>
                   <p className="mt-0.5 text-[12px] text-ink-500">
-                    {locale === "en" ? "units" : locale === "ms" ? "unit" : "台"}
+                    {locale === "en"
+                      ? "units"
+                      : locale === "ms"
+                        ? "unit"
+                        : "台"}
                   </p>
 
                   {fixed ? (
@@ -384,7 +426,9 @@ export function BulkServicingPage({ locale }: { locale: Locale }) {
                               <span className="font-display text-[19px] font-extrabold tracking-tight text-ink-950">
                                 {ringgit(entry.rates.servicing)}
                               </span>
-                              <span className="text-[11px] text-ink-400">/</span>
+                              <span className="text-[11px] text-ink-400">
+                                /
+                              </span>
                               <span className="text-[13px] font-semibold text-ink-600">
                                 {ringgit(entry.rates.chemicalWash)}
                               </span>
@@ -397,7 +441,8 @@ export function BulkServicingPage({ locale }: { locale: Locale }) {
                         </div>
                       ))}
                       <p className="text-[10.5px] leading-snug text-ink-500">
-                        {c.cardNormalLabel} / {c.cardWashLabel} · {c.cardPerUnit}
+                        {c.cardNormalLabel} / {c.cardWashLabel} ·{" "}
+                        {c.cardPerUnit}
                       </p>
                     </div>
                   ) : (
@@ -461,21 +506,41 @@ export function BulkServicingPage({ locale }: { locale: Locale }) {
             className="max-w-3xl"
           />
           <div className="mt-7 grid gap-5 sm:grid-cols-2">
-            {(["wall", "cassette"] as const).map((key) => {
-              const sc = bulkSystemCopy[key][locale];
+            {[
+              ...(["wall", "cassette"] as const).map((key) => ({
+                href: href(
+                  locale,
+                  key === "wall" ? "bulkWall" : "bulkCassette",
+                ),
+                eyebrow: bulkSystemCopy[key][locale].eyebrow,
+                lead: bulkSystemCopy[key][locale].lead,
+              })),
+              ...bulkServicePageKeys.map((key) => ({
+                href: href(locale, bulkServicePages[key].route),
+                eyebrow: bulkServiceCopy[key][locale].eyebrow,
+                lead: bulkServiceCopy[key][locale].lead,
+              })),
+            ].map((card) => {
               return (
                 <Link
-                  key={key}
-                  href={href(locale, key === "wall" ? "bulkWall" : "bulkCassette")}
+                  key={card.href}
+                  href={card.href}
                   className="group flex flex-col justify-between rounded-2xl border border-border bg-muted/20 p-5 transition hover:border-brand-300 hover:bg-white"
                 >
                   <div>
-                    <h3 className="font-display text-[15px] font-bold text-ink-950">{sc.eyebrow}</h3>
-                    <p className="mt-2 text-[13px] leading-relaxed text-ink-600">{sc.lead}</p>
+                    <h3 className="font-display text-[15px] font-bold text-ink-950">
+                      {card.eyebrow}
+                    </h3>
+                    <p className="mt-2 line-clamp-3 text-[13px] leading-relaxed text-ink-600">
+                      {card.lead}
+                    </p>
                   </div>
                   <span className="mt-4 inline-flex items-center gap-1.5 text-[12.5px] font-semibold text-brand-800">
                     {systemCopy.cta}
-                    <ArrowRight className="size-3.5 transition group-hover:translate-x-0.5" aria-hidden />
+                    <ArrowRight
+                      className="size-3.5 transition group-hover:translate-x-0.5"
+                      aria-hidden
+                    />
                   </span>
                 </Link>
               );
@@ -485,7 +550,10 @@ export function BulkServicingPage({ locale }: { locale: Locale }) {
       </section>
 
       {/* ── Calculator ─────────────────────────────────────────────────── */}
-      <section id="bulk-calculator" className="bg-white py-12 sm:py-14 lg:py-16">
+      <section
+        id="bulk-calculator"
+        className="bg-white py-12 sm:py-14 lg:py-16"
+      >
         <div className="container-page">
           <SectionHeading
             eyebrow={c.calculatorEyebrow}
@@ -518,8 +586,14 @@ export function BulkServicingPage({ locale }: { locale: Locale }) {
               </h3>
               <ul className="mt-3 space-y-2">
                 {c.scopeIncludedItems.map((item) => (
-                  <li key={item} className="flex items-start gap-2 text-[13px] text-ink-700">
-                    <Check aria-hidden className="mt-0.5 size-4 shrink-0 text-brand-700" />
+                  <li
+                    key={item}
+                    className="flex items-start gap-2 text-[13px] text-ink-700"
+                  >
+                    <Check
+                      aria-hidden
+                      className="mt-0.5 size-4 shrink-0 text-brand-700"
+                    />
                     <span>{item}</span>
                   </li>
                 ))}
@@ -532,8 +606,14 @@ export function BulkServicingPage({ locale }: { locale: Locale }) {
               </h3>
               <ul className="mt-3 space-y-2">
                 {c.scopeExcludedItems.map((item) => (
-                  <li key={item} className="flex items-start gap-2 text-[13px] text-ink-600">
-                    <X aria-hidden className="mt-0.5 size-4 shrink-0 text-ink-400" />
+                  <li
+                    key={item}
+                    className="flex items-start gap-2 text-[13px] text-ink-600"
+                  >
+                    <X
+                      aria-hidden
+                      className="mt-0.5 size-4 shrink-0 text-ink-400"
+                    />
                     <span>{item}</span>
                   </li>
                 ))}
@@ -586,7 +666,9 @@ export function BulkServicingPage({ locale }: { locale: Locale }) {
                 <h3 className="mt-2.5 font-display text-[13.5px] font-bold leading-snug text-ink-950">
                   {segment.title}
                 </h3>
-                <p className="mt-1 text-[12.5px] leading-relaxed text-ink-500">{segment.body}</p>
+                <p className="mt-1 text-[12.5px] leading-relaxed text-ink-500">
+                  {segment.body}
+                </p>
               </li>
             ))}
           </ul>
@@ -610,14 +692,19 @@ export function BulkServicingPage({ locale }: { locale: Locale }) {
           />
           <ol className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
             {c.processSteps.map((step, index) => (
-              <li key={step.title} className="rounded-2xl border border-white/10 bg-white/[0.04] p-4">
+              <li
+                key={step.title}
+                className="rounded-2xl border border-white/10 bg-white/[0.04] p-4"
+              >
                 <span className="font-display text-[11px] font-bold tracking-[0.2em] text-brand-300">
                   0{index + 1}
                 </span>
                 <h3 className="mt-1.5 font-display text-[14px] font-bold leading-snug text-white">
                   {step.title}
                 </h3>
-                <p className="mt-1.5 text-[12.5px] leading-relaxed text-white/60">{step.body}</p>
+                <p className="mt-1.5 text-[12.5px] leading-relaxed text-white/60">
+                  {step.body}
+                </p>
               </li>
             ))}
           </ol>
@@ -637,10 +724,15 @@ export function BulkServicingPage({ locale }: { locale: Locale }) {
 
           <div className="mt-8 grid gap-4 lg:grid-cols-2">
             {coverageGroups.map((group) => (
-              <div key={group.name} className="rounded-2xl border border-border bg-muted/20 p-5">
+              <div
+                key={group.name}
+                className="rounded-2xl border border-border bg-muted/20 p-5"
+              >
                 <h3 className="flex items-center gap-2 font-display text-[14px] font-extrabold text-ink-950">
                   <MapPin aria-hidden className="size-4 text-brand-700" />
-                  {group.name === "Kuala Lumpur" ? c.coverageKl : c.coverageSelangor}
+                  {group.name === "Kuala Lumpur"
+                    ? c.coverageKl
+                    : c.coverageSelangor}
                 </h3>
                 <ul className="mt-3 flex flex-wrap gap-1.5">
                   {group.areas.map((area) => (
@@ -657,7 +749,9 @@ export function BulkServicingPage({ locale }: { locale: Locale }) {
           </div>
 
           <div className="mt-4 flex flex-wrap items-center gap-x-4 gap-y-2">
-            <p className="text-[12px] leading-relaxed text-ink-500">{c.coverageNote}</p>
+            <p className="text-[12px] leading-relaxed text-ink-500">
+              {c.coverageNote}
+            </p>
             <Link
               href={href(locale, "serviceAreas")}
               className="inline-flex items-center gap-1.5 text-[12.5px] font-semibold text-brand-700 underline-offset-4 hover:underline"
@@ -674,7 +768,10 @@ export function BulkServicingPage({ locale }: { locale: Locale }) {
       </section>
 
       {/* ── Quotation form ─────────────────────────────────────────────── */}
-      <section id="bulk-quote" className="border-y border-border bg-muted/30 py-12 sm:py-14 lg:py-16">
+      <section
+        id="bulk-quote"
+        className="border-y border-border bg-muted/30 py-12 sm:py-14 lg:py-16"
+      >
         <div className="container-page grid gap-8 lg:grid-cols-[0.85fr_1.15fr]">
           <div>
             <p className="text-[11px] font-bold uppercase tracking-[0.16em] text-brand-700">
@@ -683,11 +780,19 @@ export function BulkServicingPage({ locale }: { locale: Locale }) {
             <h2 className="mt-2 font-display text-2xl font-extrabold leading-tight tracking-tight text-ink-950 sm:text-3xl">
               {c.formTitle}
             </h2>
-            <p className="mt-3 max-w-md text-[13.5px] leading-relaxed text-ink-600">{c.formBody}</p>
+            <p className="mt-3 max-w-md text-[13.5px] leading-relaxed text-ink-600">
+              {c.formBody}
+            </p>
             <ul className="mt-5 space-y-2">
               {c.formReassurance.map((item) => (
-                <li key={item} className="flex items-start gap-2 text-[13px] text-ink-700">
-                  <Check aria-hidden className="mt-0.5 size-4 shrink-0 text-brand-700" />
+                <li
+                  key={item}
+                  className="flex items-start gap-2 text-[13px] text-ink-700"
+                >
+                  <Check
+                    aria-hidden
+                    className="mt-0.5 size-4 shrink-0 text-brand-700"
+                  />
                   <span>{item}</span>
                 </li>
               ))}
@@ -702,7 +807,9 @@ export function BulkServicingPage({ locale }: { locale: Locale }) {
               </p>
               <a
                 href={whatsappHref}
-                {...(publishedPhone ? { target: "_blank", rel: "noopener noreferrer" } : {})}
+                {...(publishedPhone
+                  ? { target: "_blank", rel: "noopener noreferrer" }
+                  : {})}
                 className="mt-2 inline-flex items-center gap-1.5 text-[13px] font-semibold text-brand-700 underline-offset-4 hover:underline"
               >
                 <Phone aria-hidden className="size-3.5" />

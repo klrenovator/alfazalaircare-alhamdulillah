@@ -96,7 +96,9 @@ the two hubs are the pages this brief is actually about.
 | Sheet `Bulk & Discounts` | Cassette block + rules 10–15 written 2026-11-30 |
 | Wall ladder widening | Every wall band now carries its own published 20–49 / 50–99 row (105/140, 123/184, 149/219 · 100/135, 117/175, 142/208) |
 | Parent page | `/aircond-bulk-servicing` links both system ladders; hub pages show their own system's table |
-| Remaining | Bulk chemical wash, bulk routine servicing, commercial bulk, corporate maintenance, maintenance contract |
+| Bulk chemical wash (3 locales) | Built — `/bulk-aircond-chemical-wash`, MS `servis-pukal-aircond-cuci-kimia` · wash column only, wall + cassette |
+| Bulk routine servicing (3 locales) | Built — `/bulk-aircond-routine-servicing`, MS `servis-pukal-aircond-servis-rutin` · normal-service column only |
+| Remaining | Commercial bulk, corporate maintenance, maintenance contract |
 | Owner decision open | Approved cassette 20–49 / 50–99 rates sit ~8.5% below standard, marginally *above* the 10% band at 10–19 units. Published exactly as approved; owner to confirm. |
 
 ### Phase 4 — HP pages (7 pages, 21 URLs)

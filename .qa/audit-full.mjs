@@ -73,6 +73,8 @@ const FAMILY_OF_KEY = {
   cassetteInstall: "service",
   bulkWall: "service",
   bulkCassette: "service",
+  bulkChemicalWash: "service",
+  bulkRoutineServicing: "service",
   notCooling: "problem",
   waterLeaking: "problem",
   notTurningOn: "problem",
