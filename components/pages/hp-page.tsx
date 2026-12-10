@@ -210,10 +210,7 @@ export function HpPage({ locale, pageKey }: { locale: Locale; pageKey: HpPageKey
                 {rows.map((row) => (
                   <tr key={`${row.category}-${row.specification}`}>
                     <th scope="row" className="px-4 py-2.5 text-left font-semibold text-ink-950">
-                      {row.service}
-                      <span className="ml-2 rounded-full bg-muted px-2 py-0.5 text-[10.5px] font-semibold uppercase tracking-wide text-ink-500">
-                        {categoryLabels[row.category]?.[locale] ?? row.category}
-                      </span>
+                      {categoryLabels[row.category]?.[locale] ?? row.service}
                     </th>
                     <td className="px-4 py-2.5 text-ink-700">
                       {row.specification.split("|").slice(-1)[0].trim()}
