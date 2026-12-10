@@ -15,6 +15,7 @@
     "qa:contrast": "node .qa/contrast.mjs",
     "qa:posts": "node .qa/post-links.mjs",
     "qa:phases": "node .qa/phases.mjs",
+    "qa:guides": "node .qa/guides.mjs",
     "audit:prices": "node scripts/audit-prices.mjs",
     "import:prices": "node scripts/import-master-price-list.mjs"
   },

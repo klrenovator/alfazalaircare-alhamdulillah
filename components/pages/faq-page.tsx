@@ -10,6 +10,8 @@ import { dictionaries } from "@/lib/i18n/dictionary";
 import type { Locale } from "@/lib/i18n/config";
 import { href } from "@/lib/i18n/routes";
 import { publishedPhone, telLink, whatsappLink } from "@/lib/site";
+import { GuideBand } from "@/components/sections/guide-links";
+import { guideSet } from "@/lib/content/guides";
 import { graph, getFaqSchema, getBreadcrumbSchema } from "@/lib/structured-data";
 
 const copy = {
@@ -53,6 +55,10 @@ const copy = {
 export function FaqPage({ locale }: { locale: Locale }) {
   const t = dictionaries[locale];
   const c = copy[locale];
+
+  const faqGuides = guideSet("faq", 3);
+  const guidesHeading = locale === "en" ? "Guides worth reading first" : locale === "ms" ? "Panduan yang patut dibaca dahulu" : "建议先读这几篇";
+  const guidesIntro = locale === "en" ? "The long answers to the questions this page raises — straight from the technicians." : locale === "ms" ? "Jawapan panjang kepada soalan yang timbul di halaman ini — terus daripada juruteknik." : "这一页引出的问题的完整解答 —— 来自技师本人。";
   const items = faqs[locale];
   const groupSizes = [3, 4, items.length - 7];
 
@@ -146,6 +152,8 @@ export function FaqPage({ locale }: { locale: Locale }) {
           </aside>
         </div>
       </section>
+
+      <GuideBand locale={locale} posts={faqGuides} heading={guidesHeading} description={guidesIntro} />
 
       <HomeCta locale={locale} />
     </>

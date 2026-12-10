@@ -4,6 +4,8 @@ import { PageHeader } from "@/components/page-header";
 import { SectionHeading } from "@/components/section-heading";
 import { FaqList } from "@/components/faq-list";
 import { HomeCta } from "@/components/sections/home-cta";
+import { GuideBand } from "@/components/sections/guide-links";
+import { guidesForUnit } from "@/lib/content/guides";
 import { JsonLd } from "@/components/json-ld";
 import { WhatsAppIcon } from "@/components/icons/whatsapp";
 import { Button } from "@/components/ui/button";
@@ -49,6 +51,10 @@ export function UnitServicePage({
   const path = href(locale, meta.route);
   const hubPath = href(locale, system.route);
   const hubCopy = unitSystemCopy[systemKey][locale].eyebrow;
+
+  const unitGuides = guidesForUnit(systemKey, serviceKey, 2);
+  const guidesHeading = locale === "en" ? "Guides for this system" : locale === "ms" ? "Panduan untuk sistem ini" : "适合这个机型的指南";
+  const guidesIntro = locale === "en" ? "How this equipment is actually serviced, and the faults that turn up on it most often." : locale === "ms" ? "Bagaimana peralatan ini benar-benar diservis, dan kerosakan yang paling kerap berlaku padanya." : "这类设备实际怎么保养，以及最常出现的故障。";
 
   const bandOrder = (row: PriceRow) => {
     const numbers = (row.hp ?? "").match(/\d+(?:\.\d+)?/g);
@@ -329,6 +335,8 @@ export function UnitServicePage({
           </div>
         </div>
       </section>
+
+      <GuideBand locale={locale} posts={unitGuides} heading={guidesHeading} description={guidesIntro} />
 
       <HomeCta locale={locale} />
     </>

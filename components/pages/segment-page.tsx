@@ -4,6 +4,8 @@ import { PageHeader } from "@/components/page-header";
 import { SectionHeading } from "@/components/section-heading";
 import { FaqList } from "@/components/faq-list";
 import { HomeCta } from "@/components/sections/home-cta";
+import { GuideLinks } from "@/components/sections/guide-links";
+import { guidesForSegment } from "@/lib/content/guides";
 import { JsonLd } from "@/components/json-ld";
 import { Button } from "@/components/ui/button";
 import { BulkQuoteForm } from "@/components/bulk/bulk-quote-form";
@@ -78,6 +80,20 @@ export function SegmentPage({ locale, pageKey }: { locale: Locale; pageKey: Segm
   // a building or a volume account, and misfits a page whose own copy says a
   // small shop, a warehouse office or a clinic rarely gets near twenty units.
   const singleUnit = isSingleUnitPage(pageKey);
+
+  const segmentGuides = guidesForSegment(pageKey, 3);
+  const guidesHeading =
+    locale === "en"
+      ? "Guides for this kind of building"
+      : locale === "ms"
+        ? "Panduan untuk jenis bangunan ini"
+        : "适合这类场所的指南";
+  const guidesIntro =
+    locale === "en"
+      ? "How this sector's servicing actually runs — filters, contracts, and what a scope of work has to contain."
+      : locale === "ms"
+        ? "Bagaimana penyelenggaraan sektor ini sebenarnya berjalan — penapis, kontrak, dan apa yang mesti ada dalam skop kerja."
+        : "这一类场所的保养实际怎么做 —— 滤网、合同，以及工作范围必须写清什么。";
 
   return (
     <>
@@ -310,6 +326,16 @@ export function SegmentPage({ locale, pageKey }: { locale: Locale; pageKey: Segm
               ))}
             </ul>
           </div>
+        </div>
+
+        <div className="container-page">
+          <GuideLinks
+            locale={locale}
+            posts={segmentGuides}
+            heading={guidesHeading}
+            description={guidesIntro}
+            className="mt-10"
+          />
         </div>
       </section>
 

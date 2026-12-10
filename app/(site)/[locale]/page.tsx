@@ -5,6 +5,7 @@ import { HomeServices } from "@/components/sections/home-services";
 import { HomeProblems } from "@/components/sections/home-problems";
 import { HomeTools } from "@/components/sections/home-tools";
 import { HomePricing } from "@/components/sections/home-pricing";
+import { HomeGuides } from "@/components/sections/home-guides";
 import { HomeProcess } from "@/components/sections/home-process";
 import { HomePromise } from "@/components/sections/home-promise";
 import { HomeCoverage } from "@/components/sections/home-coverage";
@@ -89,6 +90,7 @@ export default async function HomePage({
       <HomeServices locale={locale} />
       <HomeProblems locale={locale} />
       <HomeTools locale={locale} />
+      <HomeGuides locale={locale} />
       <HomePricing locale={locale} />
       <HomeProcess locale={locale} />
       <HomePromise locale={locale} />

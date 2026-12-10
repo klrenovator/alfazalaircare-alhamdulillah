@@ -3,6 +3,8 @@ import { ArrowRight, Check } from "lucide-react";
 import { PageHeader } from "@/components/page-header";
 import { Illustration, serviceImageAlt, serviceImages } from "@/components/media/illustration";
 import { HomeCta } from "@/components/sections/home-cta";
+import { GuideBand } from "@/components/sections/guide-links";
+import { guideSet } from "@/lib/content/guides";
 import { UnitServiceSelector } from "@/components/sections/unit-service-selector";
 import { services } from "@/lib/content";
 import { dictionaries } from "@/lib/i18n/dictionary";
@@ -39,6 +41,10 @@ const copy = {
 export function ServicesIndexPage({ locale }: { locale: Locale }) {
   const t = dictionaries[locale];
   const c = copy[locale];
+
+  const indexGuides = guideSet("featured", 3);
+  const guidesHeading = locale === "en" ? "Read before you book" : locale === "ms" ? "Baca sebelum menempah" : "预约之前先读";
+  const guidesIntro = locale === "en" ? "What a service actually covers, what the prices mean, and why a unit that runs but does not cool is usually one of seven things." : locale === "ms" ? "Apa yang sebenarnya diliputi servis, apa maksud harga itu, dan kenapa unit yang hidup tetapi tidak sejuk biasanya salah satu daripada tujuh perkara." : "一次保养实际做什么、价格代表什么，以及「会转但不冷」通常是七种原因之一。";
 
   return (
     <>
@@ -123,6 +129,8 @@ export function ServicesIndexPage({ locale }: { locale: Locale }) {
       </section>
 
       <UnitServiceSelector locale={locale} />
+
+      <GuideBand locale={locale} posts={indexGuides} heading={guidesHeading} description={guidesIntro} />
 
       <HomeCta locale={locale} />
     </>

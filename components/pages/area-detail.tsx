@@ -11,6 +11,8 @@ import { PageHeader } from "@/components/page-header";
 import { JsonLd } from "@/components/json-ld";
 import { FaqList } from "@/components/faq-list";
 import { HomeCta } from "@/components/sections/home-cta";
+import { GuideBand } from "@/components/sections/guide-links";
+import { guidesForArea } from "@/lib/content/guides";
 import { getNearbyAreas } from "@/lib/content/areas";
 import {
   premisesRowLabel,
@@ -131,6 +133,10 @@ export function AreaDetailPage({
 }) {
   const t = dictionaries[locale];
   const c = copy[locale];
+
+  const areaGuides = guidesForArea(segmentsForArea(area), 2);
+  const guidesHeading = locale === "en" ? "Before you book in this area" : locale === "ms" ? "Sebelum menempah di kawasan ini" : "在这个地区预约之前";
+  const guidesIntro = locale === "en" ? "The guides that match the buildings in this area — what a fair price looks like, and how the work actually runs." : locale === "ms" ? "Panduan yang sepadan dengan bangunan di kawasan ini — bagaimana harga yang wajar kelihatan, dan cara kerja itu sebenarnya berjalan." : "与这个地区的建筑类型对应的指南 —— 合理价位是什么，工作实际上怎么做。";
   const nearby = getNearbyAreas(area.nearby);
   const base = href(locale, "serviceAreas");
   const areaHref = base === "/" ? `/${area.slug}` : `${base}/${area.slug}`;
@@ -381,6 +387,8 @@ export function AreaDetailPage({
           </div>
         </div>
       </section>
+
+      <GuideBand locale={locale} posts={areaGuides} heading={guidesHeading} description={guidesIntro} />
 
       <HomeCta locale={locale} />
     </>

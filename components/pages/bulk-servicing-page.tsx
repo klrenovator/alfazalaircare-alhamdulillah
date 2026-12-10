@@ -14,6 +14,8 @@ import { SectionHeading } from "@/components/section-heading";
 import { FaqList } from "@/components/faq-list";
 import { JsonLd } from "@/components/json-ld";
 import { HomeCta } from "@/components/sections/home-cta";
+import { GuideBand } from "@/components/sections/guide-links";
+import { guideSet } from "@/lib/content/guides";
 import { BulkPricingCalculator } from "@/components/bulk/bulk-pricing-calculator";
 import { BulkQuoteForm } from "@/components/bulk/bulk-quote-form";
 import { bulkFaqs, bulkPageCopy } from "@/lib/content/bulk-servicing";
@@ -51,6 +53,10 @@ import { cn } from "@/lib/utils";
  */
 export function BulkServicingPage({ locale }: { locale: Locale }) {
   const t = dictionaries[locale];
+
+  const bulkGuides = guideSet("bulk", 2);
+  const guidesHeading = locale === "en" ? "How quantity pricing is built" : locale === "ms" ? "Bagaimana harga kuantiti dibina" : "数量价是怎么定出来的";
+  const guidesIntro = locale === "en" ? "The economics behind a bulk rate, and the scope-of-work clauses that decide whether two tenders are comparable." : locale === "ms" ? "Ekonomi di sebalik kadar pukal, dan klausa skop kerja yang menentukan sama ada dua tender boleh dibandingkan." : "批量价背后的成本逻辑，以及决定两份标书能否横向比较的工作范围条款。";
   const c = bulkPageCopy[locale];
   const faqs = bulkFaqs[locale];
   const path = href(locale, "bulkServicing");
@@ -864,6 +870,8 @@ export function BulkServicingPage({ locale }: { locale: Locale }) {
           </ul>
         </div>
       </section>
+
+      <GuideBand locale={locale} posts={bulkGuides} heading={guidesHeading} description={guidesIntro} />
 
       <HomeCta locale={locale} />
     </>

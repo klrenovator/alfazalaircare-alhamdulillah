@@ -8,6 +8,8 @@ import type { AreaContent } from "@/lib/content/types";
 import { dictionaries } from "@/lib/i18n/dictionary";
 import type { Locale } from "@/lib/i18n/config";
 import { href } from "@/lib/i18n/routes";
+import { GuideBand } from "@/components/sections/guide-links";
+import { guideSet } from "@/lib/content/guides";
 
 const copy = {
   en: {
@@ -93,6 +95,10 @@ const kindLabel: Record<Locale, Record<AreaContent["kind"], string>> = {
 export function ServiceAreasPage({ locale }: { locale: Locale }) {
   const t = dictionaries[locale];
   const c = copy[locale];
+
+  const areaGuides = guideSet("areas", 2);
+  const guidesHeading = locale === "en" ? "Before you book anywhere" : locale === "ms" ? "Sebelum menempah di mana-mana" : "在任何地方预约之前";
+  const guidesIntro = locale === "en" ? "How to tell a workshop that turns up from one that only answers the phone, and what the prices on this site are built from." : locale === "ms" ? "Cara mengenal bengkel yang benar-benar datang daripada yang hanya menjawab telefon, dan dari apa harga di laman ini dibina." : "怎么分辨真的会上门的维修队，以及本站价格是怎么构成的。";
 
   return (
     <>
@@ -195,6 +201,8 @@ export function ServiceAreasPage({ locale }: { locale: Locale }) {
           </div>
         </div>
       </section>
+
+      <GuideBand locale={locale} posts={areaGuides} heading={guidesHeading} description={guidesIntro} />
 
       <HomeCta locale={locale} />
     </>
