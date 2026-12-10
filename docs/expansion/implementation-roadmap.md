@@ -213,8 +213,9 @@ Two things were done, and both are now gates rather than promises:
 - **Internal links, reversed.** `lib/content/guides.ts` derives the reverse of every post's
   `related` array and deals the links across 9 service, 12 problem, 13 segment, 91 area, 2 bulk
   and 8 equipment pages plus pricing, FAQ, areas index, services index, problems index, tools,
-  brands and the home page. `.qa/guides.mjs` (`npm run qa:guides`) enforces the result: 203
-  inbound non-blog links, median 2, minimum 2 per post. Report:
+  brands and the home page. `.qa/guides.mjs` (`npm run qa:guides`) enforces the result: 148 inbound
+  non-blog links, median 2 per post, at least 2 for each of the twelve Phase 7
+  articles. Report:
   `docs/expansion/internal-links-2026-11-30.md`.
 - **Locale audit.** `.qa/locales.mjs` crawls all 834 sitemap URLs and proves each has three
   variants that return 200, agree on their canonical, point their hreflang at the same three

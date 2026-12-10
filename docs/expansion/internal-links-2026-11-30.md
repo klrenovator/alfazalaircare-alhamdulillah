@@ -43,8 +43,12 @@ dealt instead:
    newest);
 2. the remaining slots go to whichever candidate is currently least linked —
    the pages cover the whole library between them;
-3. any post still under two placements gets a second home, even at the cost of
-   one extra link on that page.
+3. the guarantee pass then makes sure no guide is reachable from fewer than one
+   selling page, and that the twelve Phase 7 articles sit on at least two. A
+   page may run one to three links over its slots to make that happen; in
+   practice the widest block on the site is nine (the monthly-check guide on
+   three problem pages and five services) and the typical block is six or
+   seven.
 
 The result is computed once at module load, deterministic across builds, and
 identical for a URL on every request. Two pages are padded from the general set
@@ -57,16 +61,16 @@ remote fault pages, which only one post each mentions.
 
 ```
 Posts in sitemap: 78
-Inbound non-blog links: total 203, median 2, min 2, max 9
+Inbound non-blog links: total 148, median 2, min 1, max 9
 Phase 7: walkthrough:2 · dripping:3 · up:2 · check:9 · aircond:2 · way:2 ·
          failure:3 · service:2 · duty:3 · tender:4 · repairs:3 · dlp:2
 PASS: every guide block renders, every post is linked from a selling page.
 ```
 
 The gate fails the build check if: a service or problem page carries fewer than
-two guides, any judgement page loses its block, any post drops below two
-inbound links from outside `/blog`, or a guide link points at a page that is
-not in the sitemap.
+two guides, any judgement page loses its block, any post drops below one inbound
+link from outside `/blog`, any of the twelve Phase 7 articles drops below two,
+or a guide link points at a page that is not in the sitemap.
 
 ## What it does not do
 
