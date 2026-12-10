@@ -42,6 +42,8 @@ import { unitServiceCopyTable } from "@/lib/content/unit-services-index";
 import { bulkServiceCopy, bulkServicePages } from "@/lib/content/bulk-services";
 import { programmeCopy, programmes, type ProgrammeKey } from "@/lib/content/programmes";
 import { hpPageCopy, hpPageMeta, type HpPageKey } from "@/lib/content/hp-pages";
+import { segmentCopy, segments, type SegmentKey } from "@/lib/content/segments";
+import { SegmentPage } from "@/components/pages/segment-page";
 import { bulkSystemCopy, bulkSystemMeta } from "@/lib/content/bulk-systems";
 
 /**
@@ -68,6 +70,7 @@ type PageKind =
   | { kind: "bulkService"; page: "chemicalWash" | "routine" }
   | { kind: "programme"; page: ProgrammeKey }
   | { kind: "hpBand"; page: HpPageKey }
+  | { kind: "segment"; page: SegmentKey }
   | { kind: "services" }
   | { kind: "service"; route: RouteKey }
   | { kind: "unitSystem"; system: UnitSystemKey }
@@ -147,6 +150,18 @@ function resolve(locale: Locale, slug: string[]): PageKind | null {
         return { kind: "hpBand", page: "cassette35" };
       case "cassetteHp46":
         return { kind: "hpBand", page: "cassette46" };
+      case "officeServicing":
+        return { kind: "segment", page: "office" };
+      case "commercialBuildingServicing":
+        return { kind: "segment", page: "commercialBuilding" };
+      case "condominiumMaintenance":
+        return { kind: "segment", page: "condominium" };
+      case "hotelMaintenance":
+        return { kind: "segment", page: "hotel" };
+      case "restaurantServicing":
+        return { kind: "segment", page: "restaurant" };
+      case "shoppingMallMaintenance":
+        return { kind: "segment", page: "shoppingMall" };
       case "wallMountServicing":
       case "cassetteServicing": {
         const system = unitSystemByRoute(key);
@@ -256,6 +271,7 @@ const staticMeta: Record<
     | "bulkService"
     | "programme"
     | "hpBand"
+    | "segment"
   >,
   { key: RouteKey; copy: Record<Locale, { title: string; description: string }> }
 > = {
@@ -515,6 +531,15 @@ export async function generateMetadata({
         description: serpDescription({ primary: copy.description }),
       });
     }
+    case "segment": {
+      const copy = segmentCopy[page.page][locale];
+      return localizedMetadata({
+        locale,
+        key: segments[page.page].route,
+        title: serpTitle(copy.title),
+        description: serpDescription({ primary: copy.description }),
+      });
+    }
     case "hpBand": {
       const copy = hpPageCopy[page.page][locale];
       return localizedMetadata({
@@ -725,6 +750,8 @@ export default async function InnerPage({
       return <ProgrammePage locale={locale} pageKey={page.page} />;
     case "hpBand":
       return <HpPage locale={locale} pageKey={page.page} />;
+    case "segment":
+      return <SegmentPage locale={locale} pageKey={page.page} />;
     case "service": {
       const service = serviceByRoute[page.route];
       if (!service) notFound();

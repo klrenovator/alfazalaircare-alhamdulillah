@@ -29,6 +29,38 @@ export const routes = {
   residential: { en: "services/residential", ms: "servis/kediaman", zh: "services/residential" },
   commercial: { en: "services/commercial", ms: "servis/komersial", zh: "services/commercial" },
 
+  // ── Segment pages (Phase 5) ───────────────────────────────────────────────
+  officeServicing: {
+    en: "office-aircond-servicing",
+    ms: "servis-aircond-pejabat",
+    zh: "office-aircond-servicing",
+  },
+  commercialBuildingServicing: {
+    en: "commercial-building-aircond-servicing",
+    ms: "servis-aircond-bangunan-komersial",
+    zh: "commercial-building-aircond-servicing",
+  },
+  condominiumMaintenance: {
+    en: "condominium-aircond-maintenance",
+    ms: "penyelenggaraan-aircond-kondominium",
+    zh: "condominium-aircond-maintenance",
+  },
+  hotelMaintenance: {
+    en: "hotel-aircond-maintenance",
+    ms: "penyelenggaraan-aircond-hotel",
+    zh: "hotel-aircond-maintenance",
+  },
+  restaurantServicing: {
+    en: "restaurant-aircond-servicing",
+    ms: "servis-aircond-restoran",
+    zh: "restaurant-aircond-servicing",
+  },
+  shoppingMallMaintenance: {
+    en: "shopping-mall-aircond-maintenance",
+    ms: "penyelenggaraan-aircond-pusat-beli-belah",
+    zh: "shopping-mall-aircond-maintenance",
+  },
+
   // ── Equipment systems ─────────────────────────────────────────────────────
   /** Wall-mounted split units — the hub for everything wall-specific. */
   wallMountServicing: {
