@@ -388,7 +388,7 @@ export const gasTopUp: ServiceContent = {
   shortName: { en: "Gas top-up", ms: "Tambah gas", zh: "充注冷媒" },
   headline: {
     en: "Find the leak before we sell you gas",
-    ms: "Cari kebocoran dahulu sebelum kami jual gas",
+    ms: "Cari Kebocoran Dulu Sebelum Jual Gas",
     zh: "先检漏，再充注冷媒",
   },
   summary: {

@@ -6,13 +6,13 @@ import { problems, services } from "@/lib/content";
 import { liveTools } from "@/lib/tools/registry";
 
 /**
- * Locale routing.
+ * Locale routing (Next 16 `proxy` — the file used to be `middleware.ts`).
  *
  * The whole site is statically generated under `/[locale]/…`. English is the
  * default and must live at the root (`/`, `/services`, `/pricing`) so that we
  * keep the existing URL equity and every English URL stays clean.
  *
- * This middleware does two things:
+ * This proxy does two things:
  *  1. `/about`  → internal rewrite → `/en/about`   (URL stays `/about`)
  *  2. `/en/about` → 308 redirect → `/about`        (one canonical form only)
  *
@@ -95,7 +95,7 @@ function withLanguage<T extends NextResponse>(response: T, locale: Locale): T {
   return response;
 }
 
-export function middleware(request: NextRequest) {
+export function proxy(request: NextRequest) {
   const { pathname, search } = request.nextUrl;
 
   if (STATIC_FILE.test(pathname)) return NextResponse.next();

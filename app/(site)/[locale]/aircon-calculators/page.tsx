@@ -20,7 +20,7 @@ const meta = {
   en: {
     title: "Aircon Calculators & Estimators",
     description:
-      "Free aircon calculators for Malaysia: BTU and HP sizing, running cost, inverter payback, installation and servicing estimates, repair-or-replace and fault finding.",
+      "Free aircon calculators for Malaysia: BTU and HP sizing, running cost, inverter payback, installation and servicing estimates, and fault finding.",
   },
   ms: {
     title: "Kalkulator & Penganggar Aircond",

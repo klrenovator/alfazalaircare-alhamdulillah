@@ -154,7 +154,7 @@ export const fujitsuGeneral: BrandContent = {
   origin: { en: "Japan", ms: "Jepun", zh: "日本" },
   headline: {
     en: "Fujitsu General Air-Cond Service & Installation",
-    ms: "Servis & Pemasangan Aircond Fujitsu General",
+    ms: "Servis & Pasang Aircond Fujitsu",
     zh: "富士通将军空调保养与安装",
   },
   summary: {
@@ -579,7 +579,7 @@ export const dunhamBush: BrandContent = {
   tier: 3,
   origin: { en: "Malaysia", ms: "Malaysia", zh: "马来西亚" },
   headline: {
-    en: "Dunham-Bush Air-Cond Service & Installation",
+    en: "Dunham-Bush Service & Installation",
     ms: "Servis & Pemasangan Aircond Dunham-Bush",
     zh: "Dunham-Bush 空调保养与安装",
   },

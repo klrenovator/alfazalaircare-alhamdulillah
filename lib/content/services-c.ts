@@ -201,7 +201,7 @@ export const residential: ServiceContent = {
   name: { en: "Residential Air-cond Service", ms: "Servis Aircond Kediaman", zh: "住家空调服务" },
   shortName: { en: "Residential", ms: "Kediaman", zh: "住家" },
   headline: {
-    en: "Air-cond care for homes, condos and rentals",
+    en: "Air-cond care for homes and rentals",
     ms: "Penjagaan aircond untuk rumah, kondominium dan sewaan",
     zh: "住家、公寓与出租单位的空调服务",
   },

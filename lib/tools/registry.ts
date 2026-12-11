@@ -251,13 +251,13 @@ export const tools: ToolDef[] = [
       zh: "把展厅里的说法，换成以您用电量计算的回本周期。",
     },
     metaTitle: {
-      en: "Inverter Aircon Savings Calculator Malaysia",
-      ms: "Kalkulator Penjimatan Aircond Inverter Malaysia",
+      en: "Inverter Aircon Savings Calculator",
+      ms: "Kalkulator Penjimatan Inverter Aircond",
       zh: "马来西亚变频空调省电计算器",
     },
     metaDescription: {
-      en: "Compare inverter and non-inverter aircon running costs in Malaysia with an editable saving assumption, and see how many months the price difference takes to pay back.",
-      ms: "Bandingkan kos operasi aircond inverter dan bukan inverter di Malaysia dengan andaian penjimatan yang boleh diubah, dan lihat berapa bulan perbezaan harga pulang modal.",
+      en: "Compare inverter and non-inverter aircon running costs in Malaysia, and see how many months the price difference takes to pay back.",
+      ms: "Bandingkan kos operasi aircond inverter dan bukan inverter di Malaysia, dan lihat berapa bulan perbezaan harga pulang modal.",
       zh: "比较变频与定频空调的运行成本：输入功率、每天时长与电价，自行调整省电假设，算出差价几个月能回本。",
     },
     related: ["aircon-electricity-cost-calculator", "aircon-hp-calculator", "aircon-repair-vs-replacement"],
@@ -284,8 +284,8 @@ export const tools: ToolDef[] = [
       zh: "在技师上门前，先看清真实工费与另外计费的项目。",
     },
     metaTitle: {
-      en: "Aircon Installation Cost Estimator Malaysia",
-      ms: "Penganggar Kos Pemasangan Aircond Malaysia",
+      en: "Aircon Installation Cost Estimator",
+      ms: "Penganggar Kos Pasang Aircond",
       zh: "马来西亚空调安装费用估算",
     },
     metaDescription: {
@@ -350,12 +350,12 @@ export const tools: ToolDef[] = [
       zh: "给出继续修、还是别再投钱的书面依据。",
     },
     metaTitle: {
-      en: "Aircon Repair or Replace Calculator Malaysia",
-      ms: "Kalkulator Baiki atau Ganti Aircond Malaysia",
+      en: "Aircon Repair or Replace Calculator",
+      ms: "Kalkulator Baiki atau Ganti Aircond",
       zh: "马来西亚空调维修还是更换计算器",
     },
     metaDescription: {
-      en: "Decide whether to repair or replace an aircon unit in Malaysia: compare repair cost per remaining year with a new unit's installed price and running-cost saving.",
+      en: "Decide whether to repair or replace an aircon unit: compare repair cost per remaining year with a new unit's installed price and running-cost saving.",
       ms: "Tentukan sama ada membaiki atau mengganti unit aircond di Malaysia: bandingkan kos baiki setahun hayat baki dengan harga unit baharu dan penjimatan kos operasi.",
       zh: "判断马来西亚的空调该修还是该换：把维修费按剩余年限摊分，再与新机安装价、每月节省的电费一起对比。",
     },
@@ -383,8 +383,8 @@ export const tools: ToolDef[] = [
       zh: "在开工具箱之前，先分清洗网堵塞还是冷媒泄漏。",
     },
     metaTitle: {
-      en: "Aircon Troubleshooting Assistant Malaysia",
-      ms: "Pembantu Penyelesaian Masalah Aircond Malaysia",
+      en: "Aircon Troubleshooting Assistant",
+      ms: "Pembantu Masalah Aircond",
       zh: "马来西亚空调故障自查助手",
     },
     metaDescription: {

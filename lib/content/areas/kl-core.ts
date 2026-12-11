@@ -21,7 +21,7 @@ export const kualaLumpurCity: AreaContent = {
   region: { en: "Kuala Lumpur", ms: "Kuala Lumpur", zh: "吉隆坡" },
   headline: {
     en: "Air-Cond Service in Kuala Lumpur City Centre",
-    ms: "Servis Aircond di Pusat Bandar Kuala Lumpur",
+    ms: "Servis Aircond Pusat Bandar KL",
     zh: "吉隆坡市中心空调服务",
   },
   summary: {
