@@ -334,7 +334,7 @@ export function ProgrammePage({ locale, pageKey }: { locale: Locale; pageKey: Pr
             <ol className="mt-6 space-y-3">
               {c.steps.map((step, index) => (
                 <li key={step.title} className="rounded-xl border border-border bg-muted/20 p-4">
-                  <p className="text-[11px] font-bold uppercase tracking-[0.14em] text-brand-700">
+                  <p aria-hidden="true" className="text-[11px] font-bold uppercase tracking-[0.14em] text-brand-700">
                     {String(index + 1).padStart(2, "0")}
                   </p>
                   <h3 className="mt-1 font-display text-[13.5px] font-bold text-ink-950">

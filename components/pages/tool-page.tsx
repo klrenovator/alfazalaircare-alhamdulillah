@@ -137,7 +137,7 @@ export function ToolPage({ locale, tool }: { locale: Locale; tool: ToolDef }) {
                   <ol className="mt-3 space-y-2">
                     {content.steps[locale].map((step, index) => (
                       <li key={step.slice(0, 40)} className="flex gap-3 text-[14px] leading-relaxed text-ink-600">
-                        <span className="mt-0.5 inline-flex size-5 shrink-0 items-center justify-center rounded-full bg-brand-50 text-[11.5px] font-bold text-brand-700 ring-1 ring-brand-100">
+                        <span aria-hidden="true" className="mt-0.5 inline-flex size-5 shrink-0 items-center justify-center rounded-full bg-brand-50 text-[11.5px] font-bold text-brand-700 ring-1 ring-brand-100">
                           {index + 1}
                         </span>
                         {step}

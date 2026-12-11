@@ -374,7 +374,7 @@ export function ServiceDetailPage({
                     key={step}
                     className="flex items-start gap-3 rounded-xl border border-border bg-white p-4"
                   >
-                    <span className="inline-flex size-6 shrink-0 items-center justify-center rounded-md bg-brand-600 text-[11.5px] font-bold text-white">
+                    <span aria-hidden="true" className="inline-flex size-6 shrink-0 items-center justify-center rounded-md bg-brand-600 text-[11.5px] font-bold text-white">
                       {index + 1}
                     </span>
                     <span className="text-[13px] leading-relaxed text-ink-700">{step}</span>

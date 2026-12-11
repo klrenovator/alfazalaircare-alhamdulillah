@@ -425,7 +425,7 @@ export function BulkServicePage({
                   key={step.title}
                   className="rounded-xl border border-border bg-muted/20 p-4"
                 >
-                  <p className="text-[11px] font-bold uppercase tracking-[0.14em] text-brand-700">
+                  <p aria-hidden="true" className="text-[11px] font-bold uppercase tracking-[0.14em] text-brand-700">
                     {String(index + 1).padStart(2, "0")}
                   </p>
                   <h3 className="mt-1 font-display text-[13.5px] font-bold text-ink-950">
@@ -467,7 +467,7 @@ export function BulkServicePage({
                 key={step.title}
                 className="rounded-2xl border border-border bg-white p-5"
               >
-                <span className="font-display text-lg font-extrabold text-brand-700">
+                <span aria-hidden="true" className="font-display text-lg font-extrabold text-brand-700">
                   {String(index + 1).padStart(2, "0")}
                 </span>
                 <h3 className="mt-1 font-display text-[13.5px] font-bold text-ink-950">
