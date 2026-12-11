@@ -12,6 +12,30 @@ import type { RouteKey } from "@/lib/i18n/routes";
  * has not supplied.
  */
 
+/**
+ * One-line pointer to the mixed-fleet calculator, reused by the equipment-system
+ * pages (wall, cassette) and the service-specific bulk pages (wash, routine).
+ * Kept here rather than duplicated in two copy files so the three translations
+ * cannot drift apart.
+ */
+export const mixedFleetLinkCopy: Record<Locale, { line: string; cta: string }> = {
+  en: {
+    line:
+      "A job can mix wall units and cassettes: the band comes from the combined count, and each type is still priced from its own ladder.",
+    cta: "Open the mixed-fleet calculator",
+  },
+  ms: {
+    line:
+      "Satu kerja boleh mencampurkan unit dinding dan cassette: lapisan ditentukan oleh jumlah kiraan, dan setiap jenis tetap dinilai dari tangganya sendiri.",
+    cta: "Buka kalkulator armada bercampur",
+  },
+  zh: {
+    line:
+      "同一个工程可以同时有壁挂机和天花机：档位按合计台数，每种机型仍按自己的阶梯计价。",
+    cta: "打开混合机型计算器",
+  },
+};
+
 export interface BulkPageCopy {
   eyebrow: string;
   title: string;

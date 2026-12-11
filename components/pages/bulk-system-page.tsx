@@ -18,6 +18,7 @@ import { JsonLd } from "@/components/json-ld";
 import { WhatsAppIcon } from "@/components/icons/whatsapp";
 import { Button } from "@/components/ui/button";
 import { BulkPricingCalculator } from "@/components/bulk/bulk-pricing-calculator";
+import { MixedFleetLink } from "@/components/bulk/mixed-fleet-link";
 import { BulkQuoteForm } from "@/components/bulk/bulk-quote-form";
 import { type BulkSystemKey, bulkSystemCopy, bulkSystemMeta } from "@/lib/content/bulk-systems";
 import { ringgit } from "@/lib/pricing";
@@ -430,6 +431,7 @@ export function BulkSystemPage({
           <div className="mt-6">
             <BulkPricingCalculator locale={locale} system={systemKey} />
           </div>
+          <MixedFleetLink locale={locale} className="mt-5" />
         </div>
       </section>
 

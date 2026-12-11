@@ -18,6 +18,7 @@ import { JsonLd } from "@/components/json-ld";
 import { Button } from "@/components/ui/button";
 import { WhatsAppIcon } from "@/components/icons/whatsapp";
 import { BulkServiceCalculator } from "@/components/bulk/bulk-service-calculator";
+import { MixedFleetLink } from "@/components/bulk/mixed-fleet-link";
 import { BulkQuoteForm } from "@/components/bulk/bulk-quote-form";
 import {
   bulkServiceCopy,
@@ -366,6 +367,7 @@ export function BulkServicePage({
               title={c.calculatorTitle}
             />
           </div>
+          <MixedFleetLink locale={locale} className="mt-5" />
         </div>
       </section>
 
