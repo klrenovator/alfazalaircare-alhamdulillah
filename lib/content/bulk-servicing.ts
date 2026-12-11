@@ -74,6 +74,31 @@ export interface BulkPageCopy {
   calculatorNote: string;
   calculatorCta: string;
 
+  /**
+   * Mixed fleet (wall + cassette in one job). The band is set by the combined
+   * count, each type keeps its own ladder, and from 100 units the answer is a
+   * written quotation rather than a number.
+   */
+  mixed: {
+    eyebrow: string;
+    title: string;
+    body: string;
+    wall: string;
+    cassette: string;
+    units: string;
+    band: string;
+    perUnit: string;
+    line: string;
+    lineTotal: string;
+    total: string;
+    quotationTitle: string;
+    quotationBody: string;
+    note: string;
+    cta: string;
+    exampleTitle: string;
+    exampleBody: string;
+  };
+
   scopeEyebrow: string;
   scopeTitle: string;
   scopeBody: string;
@@ -193,6 +218,30 @@ const en: BulkPageCopy = {
   calculatorNote:
     "Approved wall-mounted bands only: 1.0–1.5 HP, 2.0–2.5 HP and 3.0–3.5 HP. Cassettes, floor-standing and ducted units are quoted from their own rates after we know the exact mix.",
   calculatorCta: "Request this quotation",
+
+  mixed: {
+    eyebrow: "Mixed fleet",
+    title: "One building, more than one kind of unit",
+    body:
+      "Wall units and cassettes are priced on separate ladders and never averaged. Enter both: the counts are added together to find the band, while each type keeps its own rate.",
+    wall: "Wall-mounted",
+    cassette: "Ceiling cassette",
+    units: "Units",
+    band: "Capacity band",
+    perUnit: "Per unit",
+    line: "Line",
+    lineTotal: "Line total",
+    total: "Indicative total",
+    quotationTitle: "Written quotation at this size",
+    quotationBody:
+      "From 100 units neither ladder publishes a figure. Send the counts and the access details, and the quotation comes back line by line, type by type.",
+    note:
+      "The band is set by the combined count, because one mobilisation serves the whole job. Each type is still priced from its own ladder \u2014 a cassette is never quoted at a wall rate.",
+    cta: "Request this quotation",
+    exampleTitle: "Two worked examples",
+    exampleBody:
+      "The first is under 100 units, so every line has a published rate. The second crosses that line, and the answer stops being a number.",
+  },
 
   scopeEyebrow: "Scope",
   scopeTitle: "What a bulk visit covers — and what it does not",
@@ -384,6 +433,30 @@ const ms: BulkPageCopy = {
     "Jalur unit dinding yang diluluskan sahaja: 1.0–1.5 HP, 2.0–2.5 HP dan 3.0–3.5 HP. Cassette, berdiri lantai dan ducted disebut daripada kadar masing-masing selepas kami tahu campuran sebenar.",
   calculatorCta: "Minta sebut harga ini",
 
+  mixed: {
+    eyebrow: "Armada bercampur",
+    title: "Satu bangunan, lebih daripada satu jenis unit",
+    body:
+      "Unit dinding dan cassette dinilai pada tangga berasingan dan tidak pernah dipuratakan. Masukkan kedua-duanya: kiraan dijumlahkan untuk menentukan lapisan, sementara setiap jenis kekal dengan kadarnya sendiri.",
+    wall: "Dinding",
+    cassette: "Cassette siling",
+    units: "Unit",
+    band: "Jalur kapasiti",
+    perUnit: "Seunit",
+    line: "Baris",
+    lineTotal: "Jumlah baris",
+    total: "Jumlah indikatif",
+    quotationTitle: "Sebut harga bertulis pada saiz ini",
+    quotationBody:
+      "Dari 100 unit, kedua-dua tangga tidak menerbitkan angka. Hantar kiraan dan butiran akses, dan sebut harga akan kembali baris demi baris, mengikut jenis.",
+    note:
+      "Lapisan ditentukan oleh jumlah kiraan kerana satu pengerahan menyelesaikan seluruh kerja. Setiap jenis tetap dinilai dari tangganya sendiri \u2014 cassette tidak pernah disebut pada kadar dinding.",
+    cta: "Minta sebut harga ini",
+    exampleTitle: "Dua contoh kiraan",
+    exampleBody:
+      "Yang pertama di bawah 100 unit, jadi setiap baris mempunyai kadar yang diterbitkan. Yang kedua melepasi garis itu, dan jawapannya bukan lagi satu angka.",
+  },
+
   scopeEyebrow: "Skop",
   scopeTitle: "Apa yang diliputi lawatan pukal — dan apa yang tidak",
   scopeBody:
@@ -570,6 +643,30 @@ const zh: BulkPageCopy = {
   calculatorNote:
     "仅适用于已核准的壁挂机区间：1.0–1.5 匹、2.0–2.5 匹、3.0–3.5 匹。天花机、座地机与风管机，在知道实际组合后按各自价目报价。",
   calculatorCta: "索取这份报价",
+
+  mixed: {
+    eyebrow: "混合机型",
+    title: "一栋楼，不止一种机型",
+    body:
+      "壁挂机与天花机各用一条阶梯，从不混合平均。两种都填：台数相加决定档位，每种机型仍按自己的单价计价。",
+    wall: "壁挂机",
+    cassette: "天花机",
+    units: "台",
+    band: "匹数段",
+    perUnit: "每台",
+    line: "项目",
+    lineTotal: "小计",
+    total: "参考总额",
+    quotationTitle: "此规模需书面报价",
+    quotationBody:
+      "达 100 台时，两条阶梯都不再公布单价。把台数与进出条件发来，报价会按机型逐行给出。",
+    note:
+      "档位由合计台数决定，因为一次出动就完成整个工程；但每种机型仍按自己的阶梯计价 \u2014 天花机绝不按壁挂机的价格报。",
+    cta: "索取此报价",
+    exampleTitle: "两个算例",
+    exampleBody:
+      "第一个低于 100 台，每一行都有公开单价；第二个越过这条线，答案就不再是一个数字。",
+  },
 
   scopeEyebrow: "服务范围",
   scopeTitle: "批量上门包含什么 —— 不包含什么",
