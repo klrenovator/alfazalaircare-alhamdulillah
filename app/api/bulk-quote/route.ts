@@ -1,6 +1,7 @@
 import { NextResponse } from "next/server";
-import { bulkQuoteSchema, type BulkQuoteApiResponse } from "@/lib/bulk-quote-schema";
-import { siteConfig } from "@/lib/site";
+import { bulkQuoteSchema } from "@/lib/bulk-quote-schema";
+import type { BulkQuoteApiResponse } from "@/lib/bulk-quote-options";
+import { publishedPhone, siteConfig } from "@/lib/site";
 
 /**
  * Bulk quotation endpoint.
@@ -164,7 +165,9 @@ export async function POST(request: Request) {
     emailed,
     message: emailed
       ? `Thanks ${data.name.split(" ")[0]}! Your bulk request (${reference}) is with our team — we reply during working hours (Mon–Sat 9am–7pm) with a written quotation.`
-      : `Thanks ${data.name.split(" ")[0]}! Your request is logged as ${reference}. For the fastest reply, tap "Continue on WhatsApp" — your details are pre-filled.`,
+      : publishedPhone
+        ? `Thanks ${data.name.split(" ")[0]}! Your request is logged as ${reference}. For the fastest reply, tap "Continue on WhatsApp" — your details are pre-filled.`
+        : `Thanks ${data.name.split(" ")[0]}! Your request is logged as ${reference}. We reply during working hours (Mon–Sat 9am–7pm) with a written quotation.`,
   });
 }
 

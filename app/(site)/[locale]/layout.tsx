@@ -49,6 +49,20 @@ export async function generateMetadata({
     },
     other: {
       "og:locale": localeMeta[locale].ogLocale,
+      // Bing/Yandex verification, if the owner has one. Absent → no tag.
+      ...(process.env.NEXT_PUBLIC_BING_SITE_VERIFICATION
+        ? { "msvalidate.01": process.env.NEXT_PUBLIC_BING_SITE_VERIFICATION }
+        : {}),
+    },
+    /**
+     * Search Console verification.
+     *
+     * Set NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION in Vercel to the `content` value
+     * of the HTML-tag method and redeploy — no code change, no file to edit.
+     * While it is unset, no meta tag is rendered at all.
+     */
+    verification: {
+      google: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION || undefined,
     },
   };
 }

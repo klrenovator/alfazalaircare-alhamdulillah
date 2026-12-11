@@ -15,7 +15,7 @@ import {
   bulkServiceTypes,
   bulkUnitBands,
   type BulkQuoteApiResponse,
-} from "@/lib/bulk-quote-schema";
+} from "@/lib/bulk-quote-options";
 import { bulkFormCopy } from "@/lib/content/bulk-servicing";
 import type { Locale } from "@/lib/i18n/config";
 import { publishedPhone, whatsappLink } from "@/lib/site";

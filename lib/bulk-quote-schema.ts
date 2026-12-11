@@ -1,29 +1,19 @@
 import { z } from "zod";
+import {
+  bulkAcTypes,
+  bulkFrequencies,
+  bulkPropertyTypes,
+  bulkServiceTypes,
+  bulkUnitBands,
+} from "@/lib/bulk-quote-options";
 
 /**
- * Validation for the bulk quotation form.
+ * Validation for the bulk quotation form — server only.
  *
- * The unit bands are the published bands — a request can only arrive inside one
- * of them, which keeps the quotation desk from receiving "about 150 or so" and
- * having to re-ask. Everything else mirrors the single-unit quote schema.
+ * The value lists and the response shape live in `lib/bulk-quote-options.ts`;
+ * client components import from there. Importing values from *this* module is
+ * what used to put zod in the browser bundle.
  */
-
-export const bulkUnitBands = ["20-49", "50-99", "100-199", "200-499", "500+"] as const;
-export const bulkPropertyTypes = [
-  "condominium",
-  "residential",
-  "office",
-  "commercial",
-  "retail",
-  "restaurant",
-  "hotel",
-  "factory",
-  "school",
-  "other",
-] as const;
-export const bulkServiceTypes = ["normal", "chemical", "both", "advice"] as const;
-export const bulkAcTypes = ["wall", "cassette", "floor", "mixed", "unsure"] as const;
-export const bulkFrequencies = ["one-time", "recurring"] as const;
 
 const phoneRegex = /^\+?[0-9][0-9\s()-]{7,19}$/;
 const dateRegex = /^\d{4}-\d{2}-\d{2}$/;
@@ -76,11 +66,3 @@ export const bulkQuoteSchema = z.object({
 });
 
 export type BulkQuoteInput = z.infer<typeof bulkQuoteSchema>;
-
-export interface BulkQuoteApiResponse {
-  ok: boolean;
-  message: string;
-  reference?: string;
-  fieldErrors?: Record<string, string>;
-  emailed?: boolean;
-}

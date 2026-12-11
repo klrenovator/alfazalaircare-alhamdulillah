@@ -8,8 +8,12 @@ import { Label } from "@/components/ui/label";
 import { Select } from "@/components/ui/select";
 import { Textarea } from "@/components/ui/textarea";
 import { WhatsAppIcon } from "@/components/icons/whatsapp";
-import type { QuoteApiResponse, QuoteInput } from "@/lib/quote-schema";
-import { propertyTypeOptions, serviceOptions } from "@/lib/quote-schema";
+import type { QuoteInput } from "@/lib/quote-schema";
+import {
+  propertyTypeOptions,
+  serviceOptions,
+  type QuoteApiResponse,
+} from "@/lib/quote-options";
 import {
   serviceOptionLabels,
   propertyTypeLabels,
