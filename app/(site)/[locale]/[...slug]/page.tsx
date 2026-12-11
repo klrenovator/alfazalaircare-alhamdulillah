@@ -32,7 +32,6 @@ import {
   areaDescriptionFallback,
   problemDescriptionFallback,
   serpDescription,
-  serpTitle,
   serviceDescriptionFallback,
 } from "@/lib/i18n/description";
 import { routes, type RouteKey } from "@/lib/i18n/routes";
@@ -293,7 +292,7 @@ const staticMeta: Record<
     key: "about",
     copy: {
       en: {
-        title: "About ALFAZAL AIR CARE — Air-Cond Specialists in the Klang Valley",
+        title: "About us — air-cond specialists, Klang Valley",
         description:
           "An air-cond specialist, not a general handyman. How we diagnose, quote and warrant our work across Kuala Lumpur and Selangor.",
       },
@@ -510,7 +509,7 @@ export async function generateMetadata({
       return localizedMetadata({
         locale,
         key: service.route,
-        title: serpTitle(service.headline[locale]),
+        title: service.headline[locale],
         description: serpDescription({
           primary: service.summary[locale],
           fallback: serviceDescriptionFallback[locale],
@@ -523,7 +522,7 @@ export async function generateMetadata({
       return localizedMetadata({
         locale,
         key: system.route,
-        title: serpTitle(copy.title),
+        title: copy.title,
         description: serpDescription({ primary: copy.description }),
       });
     }
@@ -532,7 +531,7 @@ export async function generateMetadata({
       return localizedMetadata({
         locale,
         key: bulkSystemMeta[page.system].route,
-        title: serpTitle(copy.title),
+        title: copy.title,
         description: serpDescription({ primary: copy.description }),
       });
     }
@@ -541,7 +540,7 @@ export async function generateMetadata({
       return localizedMetadata({
         locale,
         key: bulkServicePages[page.page].route,
-        title: serpTitle(copy.title),
+        title: copy.title,
         description: serpDescription({ primary: copy.description }),
       });
     }
@@ -550,7 +549,7 @@ export async function generateMetadata({
       return localizedMetadata({
         locale,
         key: segments[page.page].route,
-        title: serpTitle(copy.title),
+        title: copy.title,
         description: serpDescription({ primary: copy.description }),
       });
     }
@@ -559,7 +558,7 @@ export async function generateMetadata({
       return localizedMetadata({
         locale,
         key: hpPageMeta[page.page].route,
-        title: serpTitle(copy.title),
+        title: copy.title,
         description: serpDescription({ primary: copy.description }),
       });
     }
@@ -568,7 +567,7 @@ export async function generateMetadata({
       return localizedMetadata({
         locale,
         key: programmes[page.page].route,
-        title: serpTitle(copy.title),
+        title: copy.title,
         description: serpDescription({ primary: copy.description }),
       });
     }
@@ -577,7 +576,7 @@ export async function generateMetadata({
       return localizedMetadata({
         locale,
         key: unitServiceMeta[page.system][page.service].route,
-        title: serpTitle(copy.title),
+        title: copy.title,
         description: serpDescription({ primary: copy.description }),
       });
     }
@@ -587,7 +586,7 @@ export async function generateMetadata({
       return localizedMetadata({
         locale,
         key: problem.route,
-        title: serpTitle(problem.headline[locale]),
+        title: problem.headline[locale],
         description: serpDescription({
           primary: problem.summary[locale],
           fallback: problemDescriptionFallback[locale],
@@ -602,7 +601,7 @@ export async function generateMetadata({
       return localizedMetadata({
         locale,
         key: "blog",
-        title: serpTitle(post.title[locale]),
+        title: post.title[locale],
         description: serpDescription({
           primary: post.excerpt[locale],
           fallback: serviceDescriptionFallback[locale],
@@ -624,7 +623,7 @@ export async function generateMetadata({
       return localizedMetadata({
         locale,
         key: "blogCategory",
-        title: serpTitle(category.seoTitle[locale]),
+        title: category.seoTitle[locale],
         description: serpDescription({
           primary: category.blurb[locale],
           fallback: serviceDescriptionFallback[locale],
@@ -643,7 +642,7 @@ export async function generateMetadata({
       return localizedMetadata({
         locale,
         key: "brands",
-        title: serpTitle(brand.headline[locale]),
+        title: brand.headline[locale],
         description: serpDescription({
           primary: brand.summary[locale],
           fallback: serviceDescriptionFallback[locale],
@@ -659,7 +658,7 @@ export async function generateMetadata({
         locale,
         key: "serviceAreas",
         // The title template appends the brand once; never add it here.
-        title: serpTitle(area.headline[locale]),
+        title: area.headline[locale],
         description: serpDescription({
           primary: area.summary[locale],
           fallback: areaDescriptionFallback[locale],
@@ -721,7 +720,7 @@ export async function generateMetadata({
       return localizedMetadata({
         locale,
         key: meta.key,
-        title: serpTitle(c.title),
+        title: c.title,
         description: serpDescription({ primary: c.description }),
       });
     }

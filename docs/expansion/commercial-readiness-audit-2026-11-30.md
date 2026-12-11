@@ -336,3 +336,66 @@ Still open, and honestly labelled as polish rather than defects:
 - **Infrastructure items** (durable lead store, error monitoring, uptime check,
   persistent rate limiting) need an external account, so they stay with the
   owner-dependent list.
+
+---
+
+## 14. Title packaging, again — clause cuts instead of a vague ellipsis
+
+§13 shipped a rule that appended the brand only when the whole headline fitted
+in 66 SERP width units. It produced no truncation on paper, but it left 134
+titles *longer* than Google will ever print, and the site's own `seo` gate
+failed them. This pass replaces that rule with one that always keeps the brand
+and always fits the budget.
+
+`fitTitle()` in `lib/i18n/metadata.ts`, applied to every content page:
+
+1. **Fits as is** (headline + `| ALFAZAL AIR CARE` ≤ 66 units) — unchanged.
+2. **Ends a clause inside the budget** — cut at the *last* `?`, `:`, `—` or `,`
+   that still fits. No ellipsis: what remains is a complete thought.
+   `Air-cond brands in Malaysia: what actually separates them, and what a
+   service contract should promise` → `Air-cond brands in Malaysia`.
+3. **No clause to cut on** — take whole words up to the budget and mark it with
+   an ellipsis, so the truncation is ours and lands on a word boundary. Chinese
+   has no spaces, so it is cut per character instead.
+
+Cutting at the *first* clause boundary was tried and rejected: it turned
+"Kaodim, Recommend.my, ServisHero or direct?" into `Kaodim, Recommend.my` in
+both the EN and the MS variant of the same article, and the `seo` gate caught
+the collision.
+
+| Measure | Before §14 | After §14 |
+| --- | --- | --- |
+| Titles over 66 units | 134 | **0** |
+| Titles ending in `…` | 235 (pre-§13) | **63** |
+| Duplicate titles | 0 | **0** |
+| Descriptions outside 90–160 units | 0 | **0** |
+
+Other fixes in the same pass:
+
+- **`&amp;` in the gates.** `seo.mjs` and `audit-full.mjs` measured the raw
+  `&amp;`, so `Service & Installation` counted as four characters too long.
+  Both now decode entities before measuring. Three "too long" titles were false
+  positives.
+- **Chinese sentence joins.** `serpDescription()` joined a primary and a
+  fallback sentence with a half-width `.` even in Chinese, which printed as
+  `污垢.动工前`. It now uses `。` with no space for CJK.
+- **The claims scan was reading React payload.** `audit-full.mjs` scanned the
+  visible `<main>` text *and* the tag-stripped HTML, so a route string or a
+  class name could look like a sentence. It now reads visible text only, and it
+  classifies each hit by its sentence:
+
+  | Class | Meaning | Count |
+  | --- | --- | --- |
+  | `promise` | we or our team offer it — must be zero | **0** |
+  | `limitation` | the sentence denies or limits it | 38 |
+  | `mention` | neutral or editorial use | 41 |
+
+  "A rattling unit is usually not an emergency" and "we would rather not promise
+  a same-day slot we cannot hold" are limitations; "emergency replacement costs
+  the equipment plus a week of lost business" is a mention. None of the 840
+  URLs makes a first-person emergency, same-day or 24/7 promise.
+
+Gate status after this pass: crawl 0 broken / 0 orphans · locales PASS · seo 0
+issues, 0 duplicate titles or descriptions · a11y 0 · contrast 19/19 AA ·
+schema 0 collisions · search 38/38 · guides, mixed-pricing, privacy, analytics
+PASS · post-links PASS · segment-audit 0 · audit-full 840 URLs, 0 issues.

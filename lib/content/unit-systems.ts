@@ -19,7 +19,7 @@ export interface UnitSystemFaq {
 }
 
 export interface UnitSystemCopy {
-  /** Meta title seed — clamped to SERP width by `serpTitle`. */
+  /** Meta title seed — the brand suffix is dropped if the result will not fit. */
   title: string;
   /** Meta description seed — clamped by `serpDescription`. */
   description: string;
