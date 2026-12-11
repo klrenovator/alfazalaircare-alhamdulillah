@@ -1,6 +1,7 @@
 import { NextResponse } from "next/server";
-import { quoteSchema, type QuoteApiResponse } from "@/lib/quote-schema";
-import { siteConfig } from "@/lib/site";
+import { quoteSchema } from "@/lib/quote-schema";
+import type { QuoteApiResponse } from "@/lib/quote-options";
+import { publishedPhone, siteConfig } from "@/lib/site";
 
 /**
  * Quote request endpoint.
@@ -165,9 +166,17 @@ export async function POST(request: Request) {
     ok: true,
     reference,
     emailed,
+    /**
+     * The fallback sentence is conditional on there being a WhatsApp number to
+     * hand off to. While `siteConfig.phone` is still the placeholder, both
+     * forms hide that button — promising it here would describe a button the
+     * visitor cannot see.
+     */
     message: emailed
       ? `Thanks ${data.name.split(" ")[0]}! Your request (${reference}) is with our team — we'll reply during working hours (Mon–Sat 9am–7pm).`
-      : `Thanks ${data.name.split(" ")[0]}! Your request is logged as ${reference}. For the fastest reply, tap "Continue on WhatsApp" — your details are pre-filled.`,
+      : publishedPhone
+        ? `Thanks ${data.name.split(" ")[0]}! Your request is logged as ${reference}. For the fastest reply, tap "Continue on WhatsApp" — your details are pre-filled.`
+        : `Thanks ${data.name.split(" ")[0]}! Your request is logged as ${reference}. We'll reply during working hours (Mon–Sat 9am–7pm).`,
   });
 }
 

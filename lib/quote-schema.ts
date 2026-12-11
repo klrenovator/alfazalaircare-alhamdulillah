@@ -1,32 +1,15 @@
 import { z } from "zod";
+import { propertyTypeValues, serviceValues } from "@/lib/quote-options";
 
 /**
- * Shared quote-request validation schema.
+ * Shared quote-request validation schema — server only.
  *
- * Import the *type* in client components (`import type { QuoteInput }`) so the
- * zod runtime never ships to the browser — the form is validated again on the
- * server where it matters.
+ * This module must never be imported by a client component for its *values*:
+ * that is what put the zod runtime in the browser bundle. The value lists and
+ * the response shape live in `lib/quote-options.ts`; client components import
+ * from there, and take `QuoteInput` from here as a `import type` (erased at
+ * build time).
  */
-/**
- * Accepted service values. Labels live in `lib/i18n/form-options.ts` because
- * they are translated for every locale.
- */
-export const serviceOptions = [
-  { value: "chemical-wash" },
-  { value: "normal-service" },
-  { value: "chemical-overhaul" },
-  { value: "installation" },
-  { value: "repair" },
-  { value: "gas-top-up" },
-  { value: "maintenance-plan" },
-  { value: "not-sure" },
-] as const;
-
-export const propertyTypeOptions = [
-  { value: "residential" },
-  { value: "commercial" },
-] as const;
-
 const phoneRegex = /^\+?[0-9][0-9\s()-]{7,19}$/;
 
 export const quoteSchema = z.object({
@@ -42,20 +25,10 @@ export const quoteSchema = z.object({
   email: z
     .union([z.literal(""), z.email("Enter a valid e-mail address.")])
     .optional(),
-  service: z.enum(
-    [
-      "chemical-wash",
-      "normal-service",
-      "chemical-overhaul",
-      "installation",
-      "repair",
-      "gas-top-up",
-      "maintenance-plan",
-      "not-sure",
-    ],
-    { message: "Please choose the service you need." },
-  ),
-  propertyType: z.enum(["residential", "commercial"], {
+  service: z.enum(serviceValues, {
+    message: "Please choose the service you need.",
+  }),
+  propertyType: z.enum(propertyTypeValues, {
     message: "Please choose a property type.",
   }),
   area: z
@@ -79,15 +52,3 @@ export const quoteSchema = z.object({
 });
 
 export type QuoteInput = z.infer<typeof quoteSchema>;
-
-export interface QuoteFieldErrors {
-  [field: string]: string;
-}
-
-export interface QuoteApiResponse {
-  ok: boolean;
-  message: string;
-  reference?: string;
-  fieldErrors?: QuoteFieldErrors;
-  emailed?: boolean;
-}

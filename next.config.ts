@@ -1,5 +1,22 @@
 import type { NextConfig } from "next";
 
+/**
+ * Loud, at build time, in the place the owner actually reads: the deploy log.
+ *
+ * Without these two variables the quotation endpoints still accept a lead and
+ * return a reference, but nothing leaves the server — the lead exists only as
+ * a line in the function log. The site looks finished while being unable to
+ * receive a customer, so say so on every build until it is configured.
+ */
+if (!process.env.RESEND_API_KEY || !process.env.QUOTE_NOTIFY_EMAIL) {
+  console.warn(
+    "\n⚠  Leads are NOT being e-mailed.\n" +
+      "   RESEND_API_KEY and QUOTE_NOTIFY_EMAIL are not both set, so /api/quote and\n" +
+      "   /api/bulk-quote only write to the server log. Set both in Vercel to switch\n" +
+      "   e-mail delivery on; no code change is needed.\n",
+  );
+}
+
 const nextConfig: NextConfig = {
   reactStrictMode: true,
   poweredByHeader: false,
