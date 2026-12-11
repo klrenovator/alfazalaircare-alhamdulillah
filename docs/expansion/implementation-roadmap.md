@@ -215,9 +215,11 @@ number per unit per year, with the repairs and access lines that committees
 forget. Both are wired into the commercial-building, property-management,
 facility-management and hotel pages, and both carry the published rates so the
 arithmetic can be checked. Report: `docs/expansion/bulk-commercial-depth-2026-11-30.md`.
-The next build in this cluster — a mixed-fleet mode for the bulk calculator —
-needs an owner decision on how wall and cassette rates combine above 100 units,
-where both ladders are quotation-only.
+The mixed-fleet calculator followed: one job, one quantity band, each type priced
+from its own ladder, and a written quotation instead of a figure from 100 units up
+(where both ladders stop publishing). The rule, the two worked examples and the
+gate that checks the page against `bulk.json` and `bulk-cassette.json` are in
+`docs/expansion/mixed-fleet-calculator.md`.
 
 **Phase 9 (measurement) — the layer is built; two switches are the owner's.**
 

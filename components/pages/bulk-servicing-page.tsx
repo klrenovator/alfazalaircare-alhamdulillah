@@ -17,6 +17,8 @@ import { HomeCta } from "@/components/sections/home-cta";
 import { GuideBand } from "@/components/sections/guide-links";
 import { guideSet } from "@/lib/content/guides";
 import { BulkPricingCalculator } from "@/components/bulk/bulk-pricing-calculator";
+import { MixedFleetCalculator } from "@/components/bulk/mixed-fleet-calculator";
+import { MixedFleetExample } from "@/components/bulk/mixed-fleet-example";
 import { BulkQuoteForm } from "@/components/bulk/bulk-quote-form";
 import { bulkFaqs, bulkPageCopy } from "@/lib/content/bulk-servicing";
 import {
@@ -572,6 +574,34 @@ export function BulkServicingPage({ locale }: { locale: Locale }) {
           <div className="mt-7">
             <BulkPricingCalculator locale={locale} />
           </div>
+        </div>
+      </section>
+
+      {/* ── Mixed fleet ────────────────────────────────────────────────── */}
+      <section
+        id="mixed-fleet"
+        className="border-t border-border bg-white py-12 sm:py-14 lg:py-16"
+      >
+        <div className="container-page">
+          <SectionHeading
+            eyebrow={c.mixed.eyebrow}
+            title={c.mixed.title}
+            description={c.mixed.body}
+            align="left"
+            className="max-w-3xl"
+          />
+          <div className="mt-7">
+            <MixedFleetCalculator locale={locale} />
+          </div>
+          <div className="mt-8">
+            <h3 className="font-display text-[15px] font-extrabold text-ink-950">
+              {c.mixed.exampleTitle}
+            </h3>
+            <p className="mt-1.5 max-w-3xl text-[13.5px] leading-relaxed text-ink-600">
+              {c.mixed.exampleBody}
+            </p>
+          </div>
+          <MixedFleetExample locale={locale} />
         </div>
       </section>
 
