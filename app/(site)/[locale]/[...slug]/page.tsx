@@ -624,7 +624,7 @@ export async function generateMetadata({
       return localizedMetadata({
         locale,
         key: "blogCategory",
-        title: serpTitle(category.label[locale]),
+        title: serpTitle(category.seoTitle[locale]),
         description: serpDescription({
           primary: category.blurb[locale],
           fallback: serviceDescriptionFallback[locale],

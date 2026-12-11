@@ -181,9 +181,9 @@ consent banner, sticky bar and form. Worth doing, in order:
    `MobileCallBar` and `FloatingWhatsApp` are all `"use client"` and mount
    everywhere; the first two could hydrate lazily (after idle) without losing
    anything.
-2. **`middleware.ts` → `proxy.ts`.** Next 16.4 warns on every build that the
-   `middleware` convention is deprecated. Renaming it is mechanical but touches
-   routing, so it deserves its own PR and a full crawl afterwards.
+2. ~~**`middleware.ts` → `proxy.ts`.**~~ **Done** (see §13): Next 16.4 warned on
+   every build that the `middleware` convention is deprecated. Migrated, with
+   the rewrite/redirect matrix re-tested afterwards.
 3. **Per-section OG images.** 199 of 279 English pages share one `og-image.png`.
    In a market where links are shared on WhatsApp, a page-specific preview is
    free click-through. `next/og` can generate them for tools and area pages from
@@ -191,21 +191,28 @@ consent banner, sticky bar and form. Worth doing, in order:
 
 ---
 
-## 7. P2 — SERP packaging details
+## 7. P2 — SERP packaging details — **fixed** (see §13)
 
-Measured across all 279 English pages:
+Measured across all 279 English pages before the fix:
 
 | Issue | Count | Detail |
 | --- | --- | --- |
-| Titles over 60 characters | 9 | worst 63 — e.g. *Aircon Repair or Replace Calculator Malaysia*; the brand suffix tips them into truncation |
-| Titles under 30 characters | 3 | the three blog topic hubs: *Pricing \| ALFAZAL AIR CARE* (26), *Technical* (28), *Commercial* (29) — they carry no query |
-| Descriptions outside 110–160 | 7 | three over (161–166, truncated in SERP), four short (97–104, wasted space) |
-| Titles containing an ellipsis | 1 | `/problems/not-cooling` reads *"…but not cooling? Here… \| ALFAZAL AIR CARE"* |
+| Titles over 60 characters | 9 | worst 63 — the calculator pages used `metaTitle` directly instead of `serpTitle`, so they never went through the width budget |
+| Titles under 30 characters | 3 | the three blog topic hubs: *Pricing \| ALFAZAL AIR CARE* (26), *Technical* (28), *Commercial* (29) — navigation words with no query in them |
+| Descriptions outside 110–160 | 8 | four over (161–168, truncated in the SERP), four short |
 
-None of these is an emergency; together they are a free 3–5% of click-through.
-They are content edits, not code, and belong in a single small PR.
+After the pass: **0 titles over 60 and 0 descriptions over 160 across all 840
+URLs**, in all three locales. What changed:
 
----
+- the eight offline calculator titles lost their redundant "Malaysia" (the site
+  is Malaysian, the page does not have to say so twice);
+- the seven blog topic hubs got real search titles — *What air-cond work costs
+  in Malaysia*, *Refrigerant and pressure, explained* — in EN, MS and ZH,
+  instead of the navigation label;
+- four long descriptions were rewritten to finish inside the snippet.
+
+Short descriptions were deliberately left short: padding them to hit 110
+characters would have made them worse, and a short description is not truncated.
 
 ## 8. P2 — the gap in the content library
 
@@ -302,3 +309,30 @@ audit-full 840 URLs `issues: []`.
    trims, per-section OG images.
 5. **Then:** lazy-hydrate the layout client components, `proxy.ts` migration,
    error monitoring and a form uptime check.
+
+---
+
+## 13. Follow-up pass — website-only work, same day
+
+The owner asked for the site itself to be finished before any business details,
+WhatsApp or Google Business Profile work begins. That closed the items above
+that were code or copy rather than missing data:
+
+| Item | Result |
+| --- | --- |
+| `middleware.ts` → `proxy.ts` | Next 16 build warning gone. Rewrite/redirect matrix re-tested: `/` 200, `/about` 200 (`Content-Language: en-MY`), `/en/about` 308 → `/about`, `/ms/kuki` 200 (`ms-MY`), `/blog/topic` 308 → `/blog`, `/blog/<slug>.jpg` 200, unknown path 404 with the branded page |
+| Titles and descriptions | 0 over budget on all 840 URLs (was 9 titles / 4 descriptions), topic hubs rebuilt around real queries |
+| zod out of the browser bundle | −107 KB raw per page (shipped in §11) |
+| Build warning for undelivered leads | present on every build until credentials exist |
+
+Still open, and honestly labelled as polish rather than defects:
+
+- **Per-section OG images.** 199 pages still share `og-image.png`. Next/og cards
+  per section would improve WhatsApp and social previews; left out of this pass
+  because the brand fonts are vendored as `.woff2`, which satori cannot read
+  without adding a font-conversion step to the build.
+- **`sitemap.xml` `lastmod`** is the build date for static pages. Google treats
+  an unreliable `lastmod` as no signal, which is an acceptable outcome here.
+- **Infrastructure items** (durable lead store, error monitoring, uptime check,
+  persistent rate limiting) need an external account, so they stay with the
+  owner-dependent list.

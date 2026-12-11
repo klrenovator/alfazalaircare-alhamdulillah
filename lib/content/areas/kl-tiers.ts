@@ -451,7 +451,7 @@ export const kampungSungaiPenchala: AreaContent = {
   region: { en: "Kuala Lumpur", ms: "Kuala Lumpur", zh: "吉隆坡" },
   parent: { en: "Kuala Lumpur", ms: "Kuala Lumpur", zh: "吉隆坡" },
   headline: {
-    en: "Air-Cond Service in Kampung Sungai Penchala",
+    en: "Air-cond Service in Sg Penchala",
     ms: "Servis Aircond di Kampung Sungai Penchala",
     zh: "双溪本查拉村空调服务",
   },

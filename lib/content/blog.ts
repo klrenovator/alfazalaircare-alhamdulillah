@@ -5350,6 +5350,14 @@ const categoryOrder = [
 export interface BlogCategory {
   key: string;
   label: Record<"en" | "ms" | "zh", string>;
+  /**
+   * What the topic page is called in a search result.
+   *
+   * `label` is a navigation word ("Pricing", "Technical"); on its own it tells a
+   * searcher nothing and competes with nobody. This is the phrase the page
+   * actually wants to rank for.
+   */
+  seoTitle: Record<"en" | "ms" | "zh", string>;
   /** One line explaining what belongs in this category. */
   blurb: Record<"en" | "ms" | "zh", string>;
   posts: BlogPost[];
@@ -5393,6 +5401,44 @@ const categoryBlurbs: Record<string, Record<"en" | "ms" | "zh", string>> = {
   },
 };
 
+const categorySeoTitles: Record<string, Record<"en" | "ms" | "zh", string>> = {
+  maintenance: {
+    en: "Air-cond servicing and maintenance guides",
+    ms: "Panduan servis & penyelenggaraan aircond",
+    zh: "空调保养与清洗指南",
+  },
+  troubleshooting: {
+    en: "Air-cond fault diagnosis guides",
+    ms: "Panduan diagnosis kerosakan aircond",
+    zh: "空调故障诊断指南",
+  },
+  guides: {
+    en: "Air-cond buying, sizing and installation guides",
+    ms: "Panduan beli, saiz dan pemasangan aircond",
+    zh: "空调选购、选型与安装指南",
+  },
+  pricing: {
+    en: "What air-cond work costs in Malaysia",
+    ms: "Kos kerja aircond di Malaysia",
+    zh: "马来西亚空调费用指南",
+  },
+  energy: {
+    en: "Air-cond electricity cost and savings",
+    ms: "Kos elektrik dan penjimatan aircond",
+    zh: "空调用电成本与省电",
+  },
+  technical: {
+    en: "Refrigerant and pressure, explained",
+    ms: "Refrigeran, tekanan dan kejuruteraan aircond",
+    zh: "冷媒、压力与空调工程",
+  },
+  commercial: {
+    en: "Commercial air-cond and contract guides",
+    ms: "Panduan aircond komersial dan kontrak",
+    zh: "商用空调与合同指南",
+  },
+};
+
 export const categories: BlogCategory[] = categoryOrder
   .map((key) => {
     const list = posts.filter((post) => post.categoryKey === key);
@@ -5401,6 +5447,7 @@ export const categories: BlogCategory[] = categoryOrder
     return {
       key,
       label: first.category,
+      seoTitle: categorySeoTitles[key] ?? first.category,
       blurb: categoryBlurbs[key] ?? first.category,
       posts: list,
     };

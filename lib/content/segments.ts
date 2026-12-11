@@ -95,7 +95,7 @@ export const segmentKeys: SegmentKey[] = [
 export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
   office: {
     en: {
-      title: "Office Aircond Servicing in KL and Selangor",
+      title: "Office Aircond Servicing, KL & Selangor",
       description:
         "Office air-cond servicing planned around working hours: staggered bays, cassette and wall units on one schedule, a per-unit record and one invoice.",
       eyebrow: "Segment · offices",

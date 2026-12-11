@@ -251,7 +251,7 @@ export const cassetteServiceCopy: Record<UnitServiceKey, Record<Locale, UnitServ
   wash: {
     en: {
       navLabel: "Chemical wash",
-      title: "Ceiling Cassette Chemical Wash from RM 190",
+      title: "Cassette Chemical Wash from RM 190",
       description:
         "Ceiling cassette chemical wash from RM 190: coil-safe treatment of the evaporator, blower assembly cleaned inside the casing, drain pan and pump line flushed, panel washed.",
       eyebrow: "Ceiling cassette · chemical wash",

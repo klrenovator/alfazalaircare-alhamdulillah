@@ -487,7 +487,7 @@ export const wallServiceCopy: Record<UnitServiceKey, Record<Locale, UnitServiceC
   overhaul: {
     en: {
       navLabel: "Chemical overhaul",
-      title: "Wall-Mounted Chemical Overhaul 640/780/890",
+      title: "Wall Chemical Overhaul 640/780/890",
       description:
         "Wall-mounted chemical overhaul at RM 640 / 780 / 890: the unit comes off the wall, the coil is cleaned front and back, the blower and pan are stripped, then it is reinstalled and tested.",
       eyebrow: "Wall-mounted · chemical overhaul",
