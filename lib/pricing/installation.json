@@ -1,0 +1,30 @@
+{
+  "meta": {
+    "title": "Standard aircond installation prices and installation-only quantity discounts",
+    "source": "Owner-approved: FINAL MASTER PROMPT, bulk aircond installation (2026-12-12)",
+    "approved": "2026-12-12",
+    "currency": "RM",
+    "basis": "Standard installation charge per unit, by unit type and capacity band. The quantity discount applies to the eligible installation charges only. It never applies to the total bill, and never to materials, wiring, piping, trunking, hacking, access equipment, dismantling, disposal or transport.",
+    "rounding": "Money is rounded to two decimal places.",
+    "relationship": "This is a separate ladder from the servicing bulk rates in bulk.json and bulk-cassette.json. The two are never blended, and the servicing ladder is unchanged by this file.",
+    "inclusions": "Standard installation as published on /pricing: bracket, power switch, 7 feet of copper, 7 feet of wiring, 10 feet of drain, 10 feet of insulation, vacuum and commissioning test. Anything beyond that is a separately quoted line item and is excluded from the discount."
+  },
+  "rates": [
+    { "id": "wall-1-0-1-5", "type": "wall", "band": "1.0–1.5 HP", "price": 360 },
+    { "id": "wall-2-0-2-5", "type": "wall", "band": "2.0–2.5 HP", "price": 420 },
+    { "id": "wall-3-0-3-5", "type": "wall", "band": "3.0–3.5 HP", "price": 460 },
+    { "id": "cassette-1-0-1-5", "type": "cassette", "band": "1.0–1.5 HP", "price": 390 },
+    { "id": "cassette-2-0-2-5", "type": "cassette", "band": "2.0–2.5 HP", "price": 450 },
+    { "id": "cassette-3-0-3-5", "type": "cassette", "band": "3.0–3.5 HP", "price": 520 },
+    { "id": "cassette-4-0-5-0", "type": "cassette", "band": "4.0–5.0 HP", "price": 580 },
+    { "id": "cassette-5-5-6-0", "type": "cassette", "band": "5.5–6.0 HP", "price": 650 }
+  ],
+  "tiers": [
+    { "id": "tier-1-4", "min": 1, "max": 4, "discountPercent": 0 },
+    { "id": "tier-5-9", "min": 5, "max": 9, "discountPercent": 5 },
+    { "id": "tier-10-19", "min": 10, "max": 19, "discountPercent": 10 },
+    { "id": "tier-20-49", "min": 20, "max": 49, "discountPercent": 15 },
+    { "id": "tier-50-99", "min": 50, "max": 99, "discountPercent": 20 },
+    { "id": "tier-100-plus", "min": 100, "max": null, "discountPercent": 25 }
+  ]
+}
