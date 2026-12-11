@@ -37,11 +37,28 @@ unit rate — and it is the only version that survives being invoiced.
 | Server-rendered worked examples | `components/bulk/mixed-fleet-example.tsx` |
 | Copy, three locales | `lib/content/bulk-servicing.ts` → `mixed` |
 | Page section | `/aircond-bulk-servicing#mixed-fleet` |
+| Inbound pointer (four pages) | `components/bulk/mixed-fleet-link.tsx` |
+| Pointer copy, three locales | `lib/content/bulk-servicing.ts` → `mixedFleetLinkCopy` |
 
 `mixedFleetQuote()` returns the band, one line per type (label, units, per-unit
 rate, subtotal) and a total — or `quotationOnly: true` with `total: null`, which
 is the flag the UI obeys. Zero-unit lines are dropped, so a wall-only job and a
 cassette-only job both fall out of the same function.
+
+### Who links here
+
+The four pages that price a single system each carry one line under their own
+calculator (`MixedFleetLink`) pointing at the mixed one, because that is exactly
+where a visitor discovers the building has two kinds of unit:
+
+`/wall-mounted-aircond-bulk-servicing` ·
+`/ceiling-cassette-aircond-bulk-servicing` · `/bulk-aircond-chemical-wash` ·
+`/bulk-aircond-routine-servicing`
+
+The sentence lives once — `mixedFleetLinkCopy` — and the href is built with
+`href(locale, "bulkServicing")`, so the Malay page links to
+`/ms/servis-pukal-aircond#mixed-fleet` rather than to an English URL. One string
+set, one component, four pages: they cannot drift.
 
 ## The two examples on the page
 
