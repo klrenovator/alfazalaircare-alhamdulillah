@@ -733,7 +733,7 @@ export function BulkServicingPage({ locale }: { locale: Locale }) {
                 key={step.title}
                 className="rounded-2xl border border-white/10 bg-white/[0.04] p-4"
               >
-                <span className="font-display text-[11px] font-bold tracking-[0.2em] text-brand-300">
+                <span aria-hidden="true" className="font-display text-[11px] font-bold tracking-[0.2em] text-brand-300">
                   0{index + 1}
                 </span>
                 <h3 className="mt-1.5 font-display text-[14px] font-bold leading-snug text-white">
