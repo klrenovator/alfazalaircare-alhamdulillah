@@ -10,7 +10,7 @@ export const notCooling: ProblemContent = {
   name: { en: "Air-cond Not Cooling", ms: "Aircond Tidak Sejuk", zh: "空调不冷" },
   headline: {
     en: "Air-cond running but not cooling? Here is the order we check it in",
-    ms: "Aircond menyala tetapi tidak sejuk? Ini urutan pemeriksaan kami",
+    ms: "Tidak sejuk walaupun menyala? Ini urutan pemeriksaan kami",
     zh: "空调有在运转却不冷？这是我们的检查顺序",
   },
   summary: {

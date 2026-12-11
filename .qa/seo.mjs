@@ -1,6 +1,15 @@
 const BASE = "http://127.0.0.1:3310";
 const SITE = "https://www.alfazalaircare.com";
 
+const decodeEntities = (s) =>
+  s
+    .replace(/&amp;/g, "&")
+    .replace(/&lt;/g, "<")
+    .replace(/&gt;/g, ">")
+    .replace(/&quot;/g, '"')
+    .replace(/&#x27;|&#39;/g, "'")
+    .replace(/&nbsp;/g, " ");
+
 const norm = (u) => {
   try {
     const x = new URL(u, BASE);
@@ -26,7 +35,7 @@ for (const path of paths) {
   const res = await fetch(BASE + path, { redirect: "manual" });
   const html = await res.text();
 
-  const title = (html.match(/<title>([\s\S]*?)<\/title>/) || [])[1]?.trim() || "";
+  const title = decodeEntities((html.match(/<title>([\s\S]*?)<\/title>/) || [])[1]?.trim() || "");
   const desc = (html.match(/<meta name="description" content="([^"]*)"/) || [])[1] || "";
   const canonical = (html.match(/<link rel="canonical" href="([^"]*)"/) || [])[1] || "";
   const robots = (html.match(/<meta name="robots" content="([^"]*)"/) || [])[1] || "";

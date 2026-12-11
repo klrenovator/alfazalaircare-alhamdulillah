@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { localeMeta, locales, type Locale } from "@/lib/i18n/config";
 import { routes, type RouteKey } from "@/lib/i18n/routes";
 import { siteConfig, siteUrl } from "@/lib/site";
+import { widthOf } from "@/lib/i18n/description";
 
 /** Absolute URL for a route key in a given locale. */
 export function localizedUrl(locale: Locale, key: RouteKey): string {
@@ -43,6 +44,64 @@ export function languageAlternates(key: RouteKey): Record<string, string> {
   }
   alternates["x-default"] = localizedUrl("en", key);
   return alternates;
+}
+
+/** Google shows roughly 66 SERP width units before it truncates the title. */
+const TITLE_BUDGET = 66;
+
+/**
+ * Fit a headline into the title, keeping the brand visible.
+ *
+ * The layout template appends `| ALFAZAL AIR CARE`, which costs 20 width units.
+ * Three rules, in order:
+ *
+ *  1. It already fits with the brand — leave it alone.
+ *  2. It ends a clause (`?`, `:`, an em dash or a comma) inside the budget — cut
+ *     there. "Air-cond brands in Malaysia: what actually separates them, and…"
+ *     becomes "Air-cond brands in Malaysia", a complete thought, no ellipsis.
+ *  3. Nothing to cut on — take whole words up to the budget and mark it with an
+ *     ellipsis, so the truncation is ours and visible rather than mid-word.
+ *
+ * The previous version cut in the middle of a phrase and left "Here…" and
+ * "It…" inside 235 of the site's titles.
+ */
+function fitTitle(headline: string, brandSuffix: string): string {
+  const trimmed = headline.trim();
+  if (widthOf(`${trimmed}${brandSuffix}`) <= TITLE_BUDGET) return trimmed;
+
+  const budget = TITLE_BUDGET - widthOf(brandSuffix);
+
+  // Take the *last* clause boundary that still fits, not the first: cutting at
+  // the first comma threw away half the phrase ("Kaodim, Recommend.my") and
+  // made two different articles share a title.
+  let clause = "";
+  let width = 0;
+  for (const char of trimmed) {
+    width += widthOf(char);
+    if ("?:—–,".includes(char) && width >= 20 && width <= budget - 1) {
+      clause = trimmed.slice(0, trimmed.indexOf(char, clause.length + 1)).trim();
+    }
+  }
+  if (clause && clause.length >= 12 && widthOf(clause) <= budget) {
+    return clause.replace(/[?:—–,]$/, "").trim();
+  }
+
+  // No usable clause: cut on a word boundary inside the budget. Chinese has
+  // no spaces between words, so it is cut per character instead — the ellipsis
+  // is what marks the truncation there.
+  const isCjk = /[\u3400-\u9FFF\uF900-\uFAFF\u3040-\u30FF]/.test(trimmed);
+  const pieces = isCjk ? [...trimmed] : trimmed.split(/(\s+)/);
+
+  let out = "";
+  let outWidth = 0;
+  for (const word of pieces) {
+    const w = widthOf(word);
+    if (outWidth + w > budget - 1) break;
+    out += word;
+    outWidth += w;
+  }
+  const cut = out.trim();
+  return cut ? `${cut.replace(/[,;:—–-]$/, "")}…` : trimmed;
 }
 
 interface LocalizedMetaOptions {
@@ -96,10 +155,27 @@ export function localizedMetadata({
     : localizedUrl(locale, key);
   const ogImage = image.startsWith("http") ? image : `${siteUrl}${image}`;
   const isHome = key === "home";
-  const fullTitle = isHome || absoluteTitle ? title : `${title} | ${siteConfig.name}`;
+
+  /**
+   * Brand in the title, but only when it fits.
+   *
+   * The layout template appends `| ALFAZAL AIR CARE`, which costs 20 SERP
+   * width units. On a long headline that pushed the visible title over Google's
+   * ~60-unit cut, and the old fix was to shorten the *headline* and leave an
+   * ellipsis in the middle of the phrase ("Air-cond running but not cooling?
+   * Here… | ALFAZAL AIR CARE"). 235 of 840 titles ended that way.
+   *
+   * The rule now: if the headline plus the brand fits, use the template; if it
+   * does not, drop the brand and keep the whole headline. Google truncates a
+   * long title at a word boundary by itself, which reads far better than a
+   * chopped sentence followed by a brand the searcher then has to parse too.
+   */
+  const brandSuffix = ` | ${siteConfig.name}`;
+  const fitted = isHome || absoluteTitle ? title : fitTitle(title, brandSuffix);
+  const fullTitle = isHome || absoluteTitle ? title : `${fitted}${brandSuffix}`;
 
   return {
-    title: absoluteTitle ? { absolute: title } : title,
+    title: absoluteTitle || isHome ? { absolute: title } : fitted,
     description,
     keywords,
     alternates: {

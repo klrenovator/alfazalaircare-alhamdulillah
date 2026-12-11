@@ -7,6 +7,15 @@
  */
 import fs from "node:fs";
 
+const decodeEntities = (s) =>
+  s
+    .replace(/&amp;/g, "&")
+    .replace(/&lt;/g, "<")
+    .replace(/&gt;/g, ">")
+    .replace(/&quot;/g, '"')
+    .replace(/&#x27;|&#39;/g, "'")
+    .replace(/&nbsp;/g, " ");
+
 const BASE = "http://127.0.0.1:3310";
 const LOCALES = ["en", "ms", "zh"];
 const PREFIX = { ms: "ms/", zh: "zh/" };
@@ -195,7 +204,7 @@ for (const page of pages.values()) {
     }
     const html = r.html;
     const text = body(html);
-    const title = (html.match(/<title>([\s\S]*?)<\/title>/) || [, ""])[1].trim();
+    const title = decodeEntities((html.match(/<title>([\s\S]*?)<\/title>/) || [, ""])[1].trim());
     const desc = (html.match(/<meta name="description" content="([^"]*)"/) || [, ""])[1];
     const canonical = (html.match(/<link rel="canonical" href="([^"]*)"/) || [, ""])[1];
     const h1 = [...html.matchAll(/<h1[\s>]/g)].length;
@@ -294,16 +303,56 @@ const FORBIDDEN = [
   // Placeholder contact data must never ship.
   { re: /\+60\s*12-345\s*6789|60123456789|wa\.me\/6012345/i, note: "placeholder phone" },
 ];
+/**
+ * A forbidden phrase is not always a claim. "A rattling unit is usually not an
+ * emergency", "we would rather not promise a same-day slot we cannot hold" and
+ * "emergency replacement costs the equipment plus a week of lost business" all
+ * contain a banned word and all are good writing — the honesty the site is
+ * supposed to have. What actually matters is whether the sentence *promises*
+ * the thing in the first person. So every hit is judged by its sentence:
+ *
+ *   limitation — it limits, denies or warns about the thing. Fine.
+ *   promise    — we, or our team, offer it. This is the one that must be zero.
+ *   mention    — a neutral, third-person or editorial use. Fine.
+ */
+const NEGATION =
+  /\b(no|not|never|cannot|can't|isn't|aren't|won't|unable|rather than|we do not|is not|do not|does not)\b|\b(bukan|tidak|tiada|tanpa|jangan|bukanlah|tidak akan|tidak menjanjikan)\b|不是|不会|不能|没有|无法|而非|并不|不承诺|不保证|切勿|别/i;
+/** First-person language that turns a mention into an offer. */
+const PROMISE =
+  /\b(we|our team|our technicians?|kami|juruteknik kami|我们的团队|我们)\b[^.]{0,60}\b(offer|offers|provide|provides|arrive|arrives|attend|send|promise|guarantee|sediakan|menyediakan|tawarkan|menawarkan|hantar|menghantar|janjikan|menjanjikan)\b|\b(24\/7|same[\s-]?day|emergency)\s+(service|support|call-?outs?|cover|response)\b|一站式|全天候|24小时上门/gi;
+const sentencesOf = (t) =>
+  t
+    .split(/(?<=[.!?。！？])\s*/)
+    .map((x) => x.replace(/\s+/g, " ").trim())
+    .filter(Boolean);
+
 const claimHits = [];
+const claimCounts = { promise: 0, limitation: 0, mention: 0 };
 for (const row of rows) {
   for (const loc of LOCALES) {
     const m = row.metrics[loc];
     if (!m || m.status !== 200) continue;
     const html = (await get(m.path)).html;
-    const text = body(html) + " " + html.replace(/<[^>]+>/g, " ");
-    for (const f of FORBIDDEN) {
-      const hit = text.match(f.re);
-      if (hit) claimHits.push({ id: row.canonicalId, loc, note: f.note, sample: hit[0].slice(0, 60) });
+    // Visible <main> text only. Reading the raw HTML as well used to drag the
+    // serialised React payload into the scan, where a class name or a route
+    // string looked like a sentence and every hit became noise.
+    const text = body(html);
+    const seen = new Set();
+    for (const sentence of sentencesOf(text)) {
+      for (const f of FORBIDDEN) {
+        const hit = sentence.match(f.re);
+        if (!hit) continue;
+        const key = `${f.note}|${sentence.slice(0, 80)}`;
+        if (seen.has(key)) continue;
+        seen.add(key);
+        const kind = NEGATION.test(sentence)
+          ? "limitation"
+          : PROMISE.test(sentence)
+            ? "promise"
+            : "mention";
+        claimCounts[kind] += 1;
+        claimHits.push({ id: row.canonicalId, loc, note: f.note, kind, sample: hit[0].slice(0, 60), sentence: sentence.slice(0, 140) });
+      }
     }
   }
 }
@@ -314,6 +363,7 @@ const report = {
   stats,
   issueCount: issues.length,
   issues: issues.slice(0, 40),
+  claimCounts,
   claimHits,
 };
 console.log(JSON.stringify(report, null, 1));

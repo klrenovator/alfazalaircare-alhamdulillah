@@ -15,7 +15,7 @@ import type { Locale } from "@/lib/i18n/config";
  */
 const CJK = /[\u3400-\u9FFF\uF900-\uFAFF\u3040-\u30FF\uAC00-\uD7AF]/;
 
-function widthOf(text: string): number {
+export function widthOf(text: string): number {
   let width = 0;
   for (const char of text) width += CJK.test(char) ? 2 : 1;
   return width;
@@ -64,8 +64,12 @@ export function serpDescription({
   let text = base;
 
   if (fallback && widthOf(base) < min) {
-    const joiner = CJK.test(base) ? "" : " ";
-    text = `${base.replace(/[.。]$/, "")}.${joiner}${fallback}`.trim();
+    // Join two sentences in the script's own punctuation: a half-width full
+    // stop between two Chinese characters reads as a typo, not a sentence break.
+    const cjk = CJK.test(base);
+    const stop = cjk ? "。" : ".";
+    const joiner = cjk ? "" : " ";
+    text = `${base.replace(/[.。]$/, "")}${stop}${joiner}${fallback}`.trim();
   }
 
   return trimTo(text, max);
@@ -97,42 +101,3 @@ export const problemDescriptionFallback: Record<Locale, string> = {
   ms: "Punca mengikut urutan, semakan selamat yang anda boleh buat sendiri, dan apa yang juruteknik uji sebelum sebut harga.",
   zh: "按可能性排列的原因、可自行安全检查的项目，以及技师报价前会检测的内容。",
 };
-
-/* ── Page titles ─────────────────────────────────────────────────────────── */
-
-const BRAND = "ALFAZAL AIR CARE";
-
-/**
- * Build a title that survives the SERP without losing the brand.
- *
- * The layout template appends `| ALFAZAL AIR CARE`, so a long headline pushes
- * the brand past Google's ~60-character cut and the snippet ends in "…". This
- * trims the *headline* to keep the brand visible, cutting on a clause boundary
- * rather than mid-word. If the headline is short enough it is returned intact.
- */
-export function serpTitle(headline: string, max = 62): string {
-  const suffix = ` | ${BRAND}`;
-  if (widthOf(`${headline}${suffix}`) <= max) return headline;
-
-  const budget = max - widthOf(suffix) - 1; // room for the ellipsis
-  if (budget < 20) return headline;
-
-  // Cut on a clause boundary first: colon, dash, comma, then a word.
-  const clauseMatch = headline.match(/^.{0,20,}?[?:—–,]/);
-  if (clauseMatch && clauseMatch[0].length <= budget) {
-    return clauseMatch[0].replace(/[?:—–,]$/, "").trim();
-  }
-
-  // Character-accurate cut that respects CJK width.
-  let cut = "";
-  let width = 0;
-  for (const char of headline) {
-    const w = CJK.test(char) ? 2 : 1;
-    if (width + w > budget - 1) break;
-    cut += char;
-    width += w;
-  }
-  const lastSpace = cut.lastIndexOf(" ");
-  if (!CJK.test(headline) && lastSpace > cut.length * 0.6) cut = cut.slice(0, lastSpace);
-  return `${cut.trim().replace(/[,;:—–-]$/, "")}…`;
-}
