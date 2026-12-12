@@ -15,6 +15,7 @@ import aircondHandoverDefectsDlp from "./aircond-handover-defects-dlp";
 import aircondHpRoomSizeGuide from "./aircond-hp-room-size-guide";
 import aircondInstallationChecklist from "./aircond-installation-checklist";
 import aircondInstallationMistakes from "./aircond-installation-mistakes";
+import aircondInstallationOccupiedBuilding from "./aircond-installation-occupied-building";
 import aircondInstallationTimeline from "./aircond-installation-timeline";
 import aircondMaintenanceBudgetPerBuilding from "./aircond-maintenance-budget-per-building";
 import aircondMouldPrevention from "./aircond-mould-prevention";
@@ -80,6 +81,7 @@ export const posts: BlogPost[] = [
   aircondHpRoomSizeGuide, // aircond-hp-room-size-guide
   aircondInstallationChecklist, // aircond-installation-checklist
   aircondInstallationMistakes, // aircond-installation-mistakes
+  aircondInstallationOccupiedBuilding, // aircond-installation-occupied-building
   aircondInstallationTimeline, // aircond-installation-timeline
   aircondMaintenanceBudgetPerBuilding, // aircond-maintenance-budget-per-building
   aircondMouldPrevention, // aircond-mould-prevention
