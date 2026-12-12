@@ -228,6 +228,26 @@ export const routes = {
     ms: "servis/aircond-dinding/3-5-hp",
     zh: "wall-mounted-aircond-servicing/3-5-hp",
   },
+  cassetteHp1_0: {
+    en: "ceiling-cassette-aircond-servicing/1-0-hp",
+    ms: "servis/aircond-cassette/1-0-hp",
+    zh: "ceiling-cassette-aircond-servicing/1-0-hp",
+  },
+  cassetteHp1_5: {
+    en: "ceiling-cassette-aircond-servicing/1-5-hp",
+    ms: "servis/aircond-cassette/1-5-hp",
+    zh: "ceiling-cassette-aircond-servicing/1-5-hp",
+  },
+  cassetteHp2_0: {
+    en: "ceiling-cassette-aircond-servicing/2-0-hp",
+    ms: "servis/aircond-cassette/2-0-hp",
+    zh: "ceiling-cassette-aircond-servicing/2-0-hp",
+  },
+  cassetteHp2_5: {
+    en: "ceiling-cassette-aircond-servicing/2-5-hp",
+    ms: "servis/aircond-cassette/2-5-hp",
+    zh: "ceiling-cassette-aircond-servicing/2-5-hp",
+  },
 
   /** Bulk servicing for 20+ units — its own landing page, not a service detail. */
   bulkServicing: {
