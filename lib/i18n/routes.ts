@@ -248,6 +248,16 @@ export const routes = {
     ms: "servis/aircond-cassette/2-5-hp",
     zh: "ceiling-cassette-aircond-servicing/2-5-hp",
   },
+  cassetteHp3_0: {
+    en: "ceiling-cassette-aircond-servicing/3-0-hp",
+    ms: "servis/aircond-cassette/3-0-hp",
+    zh: "ceiling-cassette-aircond-servicing/3-0-hp",
+  },
+  cassetteHp3_5: {
+    en: "ceiling-cassette-aircond-servicing/3-5-hp",
+    ms: "servis/aircond-cassette/3-5-hp",
+    zh: "ceiling-cassette-aircond-servicing/3-5-hp",
+  },
 
   /** Bulk servicing for 20+ units — its own landing page, not a service detail. */
   bulkServicing: {
