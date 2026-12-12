@@ -36,6 +36,7 @@ import aircondUsedHomeChecklist from "./aircond-used-home-checklist";
 import aircondWarrantyGuide from "./aircond-warranty-guide";
 import authorisedServiceCentreVsIndependent from "./authorised-service-centre-vs-independent";
 import bestAircondBrandsMalaysia2026 from "./best-aircond-brands-malaysia-2026";
+import bulkAircondInstallationMalaysia from "./bulk-aircond-installation-malaysia";
 import bulkAircondServicingBuildingPlan from "./bulk-aircond-servicing-building-plan";
 import bulkAircondServicingMalaysia from "./bulk-aircond-servicing-malaysia";
 import cassetteAircondDrainPumpFailure from "./cassette-aircond-drain-pump-failure";
@@ -100,6 +101,7 @@ export const posts: BlogPost[] = [
   aircondWarrantyGuide, // aircond-warranty-guide
   authorisedServiceCentreVsIndependent, // authorised-service-centre-vs-independent
   bestAircondBrandsMalaysia2026, // best-aircond-brands-malaysia-2026
+  bulkAircondInstallationMalaysia, // bulk-aircond-installation-malaysia
   bulkAircondServicingBuildingPlan, // bulk-aircond-servicing-building-plan
   bulkAircondServicingMalaysia, // bulk-aircond-servicing-malaysia
   cassetteAircondDrainPumpFailure, // cassette-aircond-drain-pump-failure
