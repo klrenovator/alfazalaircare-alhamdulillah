@@ -40,7 +40,7 @@ import { type UnitServiceKey, unitServiceByRoute, unitServiceMeta } from "@/lib/
 import { unitServiceCopyTable } from "@/lib/content/unit-services-index";
 import { bulkServiceCopy, bulkServicePages } from "@/lib/content/bulk-services";
 import { programmeCopy, programmes, type ProgrammeKey } from "@/lib/content/programmes";
-import { hpPageCopy, hpPageMeta, type HpPageKey } from "@/lib/content/hp-pages";
+import { hpPageCopy, hpPageKeys, hpPageMeta, type HpPageKey } from "@/lib/content/hp-pages";
 import { segmentCopy, segments, type SegmentKey } from "@/lib/content/segments";
 import { SegmentPage } from "@/components/pages/segment-page";
 import { bulkSystemCopy, bulkSystemMeta } from "@/lib/content/bulk-systems";
@@ -93,6 +93,12 @@ function resolve(locale: Locale, slug: string[]): PageKind | null {
     (Object.keys(routes) as RouteKey[]).find((key) => routes[key][locale] === value);
 
   const key = findRoute(path);
+
+  // Band pages and single-HP pages share one renderer; the route table says
+  // which band each single HP belongs to.
+  const hpKey = hpPageKeys.find((pageKey) => hpPageMeta[pageKey].route === key);
+  if (hpKey) return { kind: "hpBand", page: hpKey };
+
   if (key) {
     switch (key) {
       case "about":
