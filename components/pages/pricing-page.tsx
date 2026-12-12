@@ -386,6 +386,24 @@ function ItemTable({
   );
 }
 
+const installCallout = {
+  en: {
+    title: "Installing five units or more?",
+    body: "The installation charge takes the same ladder: 5% at 5–9 units, 10% at 10–19, 15% at 20–49, 20% at 50–99 and 25% from 100. Wall-mounted and ceiling cassette count together, and materials stay at published rates.",
+    cta: "See bulk installation rates",
+  },
+  ms: {
+    title: "Memasang lima unit atau lebih?",
+    body: "Caj pemasangan menerima tangga yang sama: 5% pada 5–9 unit, 10% pada 10–19, 15% pada 20–49, 20% pada 50–99 dan 25% dari 100. Unit dinding dan cassette dikira bersama, dan bahan kekal pada kadar diterbitkan.",
+    cta: "Lihat kadar pemasangan pukal",
+  },
+  zh: {
+    title: "要装五台或更多？",
+    body: "安装费走同一条阶梯：5–9 台 5%、10–19 台 10%、20–49 台 15%、50–99 台 20%、100 台起 25%。壁挂机与天花机合并计算，材料按公布价。",
+    cta: "查看批量安装价",
+  },
+} as const;
+
 const bulkCallout = {
   en: {
     title: "Servicing a whole building?",
@@ -492,6 +510,26 @@ export function PricingPage({ locale }: { locale: Locale }) {
                 className="inline-flex shrink-0 items-center gap-1.5 rounded-xl bg-brand-600 px-4 py-2.5 text-[12.5px] font-semibold text-white transition hover:bg-brand-700"
               >
                 {bulkCallout[locale].cta}
+                <ArrowRight aria-hidden className="size-3.5" />
+              </Link>
+            </div>
+          </div>
+
+          <div className="rounded-2xl border border-border bg-muted/30 p-5 sm:p-6">
+            <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+              <div>
+                <p className="font-display text-[15px] font-extrabold text-ink-950">
+                  {installCallout[locale].title}
+                </p>
+                <p className="mt-1 max-w-2xl text-[12.5px] leading-relaxed text-ink-600">
+                  {installCallout[locale].body}
+                </p>
+              </div>
+              <Link
+                href={href(locale, "bulkInstallation")}
+                className="inline-flex shrink-0 items-center gap-1.5 rounded-xl border border-brand-600 bg-white px-4 py-2.5 text-[12.5px] font-semibold text-brand-800 transition hover:bg-brand-50"
+              >
+                {installCallout[locale].cta}
                 <ArrowRight aria-hidden className="size-3.5" />
               </Link>
             </div>

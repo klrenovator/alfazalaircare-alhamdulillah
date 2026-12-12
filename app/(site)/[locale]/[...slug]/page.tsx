@@ -44,6 +44,8 @@ import { hpPageCopy, hpPageKeys, hpPageMeta, type HpPageKey } from "@/lib/conten
 import { segmentCopy, segments, type SegmentKey } from "@/lib/content/segments";
 import { SegmentPage } from "@/components/pages/segment-page";
 import { bulkSystemCopy, bulkSystemMeta } from "@/lib/content/bulk-systems";
+import { bulkInstallCopy, bulkInstallMeta } from "@/lib/content/bulk-installation";
+import { BulkInstallationPage } from "@/components/pages/bulk-installation-page";
 
 /**
  * Single catch-all route for every inner page in every language.
@@ -66,6 +68,7 @@ type PageKind =
   | { kind: "pricing" }
   | { kind: "bulk" }
   | { kind: "bulkSystem"; system: "wall" | "cassette" }
+  | { kind: "bulkInstall"; page: "both" | "wall" | "cassette" }
   | { kind: "bulkService"; page: "chemicalWash" | "routine" }
   | { kind: "programme"; page: ProgrammeKey }
   | { kind: "hpBand"; page: HpPageKey }
@@ -127,6 +130,12 @@ function resolve(locale: Locale, slug: string[]): PageKind | null {
         return { kind: "legal", doc: "terms" };
       case "cookies":
         return { kind: "legal", doc: "cookies" };
+      case "bulkInstallation":
+        return { kind: "bulkInstall", page: "both" };
+      case "bulkInstallWall":
+        return { kind: "bulkInstall", page: "wall" };
+      case "bulkInstallCassette":
+        return { kind: "bulkInstall", page: "cassette" };
       case "bulkWall":
         return { kind: "bulkSystem", system: "wall" };
       case "bulkCassette":
@@ -287,6 +296,7 @@ const staticMeta: Record<
     | "unitSystem"
     | "unitService"
     | "bulkSystem"
+    | "bulkInstall"
     | "bulkService"
     | "programme"
     | "hpBand"
@@ -532,6 +542,15 @@ export async function generateMetadata({
         description: serpDescription({ primary: copy.description }),
       });
     }
+    case "bulkInstall": {
+      const copy = bulkInstallCopy(page.page, locale);
+      return localizedMetadata({
+        locale,
+        key: bulkInstallMeta[page.page].route,
+        title: copy.title,
+        description: serpDescription({ primary: copy.description }),
+      });
+    }
     case "bulkSystem": {
       const copy = bulkSystemCopy[page.system][locale];
       return localizedMetadata({
@@ -766,6 +785,8 @@ export default async function InnerPage({
       return (
         <UnitServicePage locale={locale} systemKey={page.system} serviceKey={page.service} />
       );
+    case "bulkInstall":
+      return <BulkInstallationPage locale={locale} pageKey={page.page} />;
     case "bulkSystem":
       return <BulkSystemPage locale={locale} systemKey={page.system} />;
     case "bulkService":
