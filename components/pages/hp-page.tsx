@@ -83,6 +83,13 @@ export function HpPage({ locale, pageKey }: { locale: Locale; pageKey: HpPageKey
   const rows = rowsForBand(meta.system, band.label);
   const tiers = bandBulkTiers(band);
 
+  // The 100+ rung now carries a published rate (25% off the band), so the
+  // "contact us" row is only needed while the ladder still ends in a tier with
+  // no numbers of its own.
+  const hasPublishedTopTier = (tiers ?? []).some(
+    (tier) => tier.max === null && tier.rates !== null,
+  );
+
   const servicingRow = rows.find((row) => row.category === "Normal Servicing");
   const washRow = rows.find((row) => row.category === "Chemical Wash");
 
@@ -278,17 +285,19 @@ export function HpPage({ locale, pageKey }: { locale: Locale; pageKey: HpPageKey
                         </td>
                       </tr>
                     ))}
-                  <tr>
-                    <th scope="row" className="px-4 py-2.5 text-left font-semibold text-ink-950">
-                      {u.quotationTier}
-                    </th>
-                    <td
-                      colSpan={2}
-                      className="px-4 py-2.5 text-right text-[12.5px] text-ink-500"
-                    >
-                      {CONTACT_FOR_QUOTATION[locale]}
-                    </td>
-                  </tr>
+                  {hasPublishedTopTier ? null : (
+                    <tr>
+                      <th scope="row" className="px-4 py-2.5 text-left font-semibold text-ink-950">
+                        {u.quotationTier}
+                      </th>
+                      <td
+                        colSpan={2}
+                        className="px-4 py-2.5 text-right text-[12.5px] text-ink-500"
+                      >
+                        {CONTACT_FOR_QUOTATION[locale]}
+                      </td>
+                    </tr>
+                  )}
                 </tbody>
               </table>
             </div>
