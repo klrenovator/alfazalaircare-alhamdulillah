@@ -306,6 +306,16 @@ const post: BlogPost = {
         answer:
           "Because the machine is bigger, the coil face is larger and the visit takes longer. The price follows the capacity band, not the postcode or the day of the week.",
       },
+      {
+        question: "Do you charge extra for the outdoor unit?",
+        answer:
+          "No. The published price covers the indoor unit, the outdoor unit, the filters, the drain pan and the outdoor coil clean on one visit. Anything beyond that — gas, spare parts, brackets — is a separate published line, quoted before work starts.",
+      },
+      {
+        question: "What happens if the technician finds a fault mid-service?",
+        answer:
+          "They stop and show you. You get the fault, the part price from the price list, and the choice to go ahead or to pay only for the service already done. Nothing is added to the invoice without your agreement.",
+      },
     ],
     ms: [
       {
@@ -338,6 +348,16 @@ const post: BlogPost = {
         answer:
           "Kerana mesinnya lebih besar, muka gegelung lebih luas dan lawatan mengambil masa lebih lama. Harga mengikut kelas kapasiti, bukan poskod atau hari dalam minggu.",
       },
+      {
+        question: "Adakah caj tambahan untuk unit luar?",
+        answer:
+          "Tidak. Harga yang diterbitkan meliputi unit dalam, unit luar, penapis, dulang saliran dan cucian gegelung luar dalam satu lawatan. Selain itu — gas, alat ganti, braket — ialah baris berasingan yang disebut sebelum kerja bermula.",
+      },
+      {
+        question: "Apa berlaku jika juruteknik menemui kerosakan semasa servis?",
+        answer:
+          "Mereka berhenti dan menunjukkannya. Anda dapat kerosakan, harga alat ganti daripada senarai harga, dan pilihan untuk meneruskan atau membayar servis yang sudah dilakukan sahaja. Tiada tambahan tanpa persetujuan anda.",
+      },
     ],
     zh: [
       {
@@ -369,6 +389,16 @@ const post: BlogPost = {
           "为什么 3.0–3.5 匹壁挂机是 RM 170，而 1.0–1.5 匹是 RM 120？",
         answer:
           "因为机器更大、翅片面积更大、一次上门用时更长。价格跟匹数段走，不跟地区或星期几走。",
+      },
+      {
+        question: "室外机要另外收费吗？",
+        answer:
+          "不用。公布价已包含室内机、室外机、滤网、接水盘与室外冷凝器的清洗，一次上门完成。除此之外 —— 冷媒、零件、支架 —— 都是价目表上的独立条目，动工前先报给你。",
+      },
+      {
+        question: "保养途中发现故障怎么办？",
+        answer:
+          "技师会停下来给你看。你会拿到故障说明、价目表上的零件价格，以及继续维修或只为已完成的保养付费的选择。未经你同意，账单不会多出一项。",
       },
     ],
   },
