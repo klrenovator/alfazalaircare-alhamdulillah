@@ -176,6 +176,13 @@ export interface BlogPost {
    * numbers have actually been checked — it renders as a dated claim.
    */
   pricesChecked?: string;
+  /**
+   * One sentence telling the reader how this guide differs from its nearest
+   * sibling. Four pairs of posts answer adjacent questions (HP vs BTU, brands
+   * vs how to judge brands, wash vs overhaul, not cold vs not cold after a
+   * service); without this line the pairs read as duplicates of each other.
+   */
+  differentiator?: Localized<string>;
   readingMinutes: number;
   /**
    * Body sections. `bullets` renders as a checklist, `table` as a simple

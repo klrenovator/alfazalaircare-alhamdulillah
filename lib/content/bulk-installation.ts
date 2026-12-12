@@ -153,17 +153,17 @@ export function bulkInstallCopy(
     both: {
       en: "Five or more units and the installation charge drops 5%, twenty drops 15%, a hundred drops 25%. Approved rates for both systems, what the charge includes, and what is added at published rates.",
       ms: "Lima unit atau lebih dan caj pemasangan turun 5%, dua puluh turun 15%, seratus turun 25%. Kadar diluluskan untuk kedua-dua sistem, apa yang termasuk, dan apa yang ditambah pada kadar diterbitkan.",
-      zh: "五台起安装费减 5%，二十台减 15%，一百台减 25%。两种机型的核准价、费用包含什么，以及按公布价加收的部分。",
+      zh: "五台起安装费减 5%，二十台减 15%，一百台减 25%，折扣只打在安装费上。这一页给出壁挂机与天花机的核准价、每台包含的铜管与排水配额，以及超出后每尺加收多少。",
     },
     wall: {
       en: "Wall-mounted installation from RM 360 a unit, less 5–25% by quantity. What the charge covers, where the allowances stop and what extra copper actually costs.",
       ms: "Pemasangan unit dinding dari RM 360 seunit, kurang 5–25% mengikut kuantiti. Apa yang diliputi, di mana elaun berhenti dan berapa kos tembaga tambahan.",
-      zh: "壁挂机安装每台 RM 360 起，按数量再减 5–25%。费用包含什么、配额到哪里为止、多加铜管实际多少钱。",
+      zh: "壁挂机安装每台 RM 360 起，按数量再减 5–25%。这一页写清费用包含什么、每台 7 尺铜管与电线、10 尺排水管与保温从哪里算起，超出后每尺加收多少，以及哪些项目永远不在安装费之内。",
     },
     cassette: {
       en: "Ceiling cassette installation RM 390 to RM 650 a unit, less 5–25% by quantity. Panel work, drain and commissioning included; everything else at published rates.",
       ms: "Pemasangan cassette siling RM 390 hingga RM 650 seunit, kurang 5–25% mengikut kuantiti. Kerja panel, saliran dan pentauliahan termasuk; selebihnya pada kadar diterbitkan.",
-      zh: "天花机安装每台 RM 390 至 RM 650，按数量再减 5–25%。面板作业、排水与调试包含在内；其余按公布价。",
+      zh: "天花机安装每台 RM 390 至 RM 650，按数量再减 5–25%。面板作业、排水与调试包含在内，其余材料按公布价另计。这一页列出每一档的固定价、整体计算示例，以及超出配额后的每尺收费。",
     },
   };
 

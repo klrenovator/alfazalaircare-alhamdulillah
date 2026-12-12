@@ -19,6 +19,14 @@ const post: BlogPost = {
     zh: "吹出来的风只是室温，通常跑不出七种原因。四种便宜、两种不便宜，还有一种代表压缩机已经没救了。",
   },
   date: "2026-11-30",
+  differentiator: {
+    en:
+      "This is the symptom map: every reason a unit stops cooling, cheapest first. If the unit was serviced recently and is still not cold, the after-service guide is the more useful one.",
+    ms:
+      "Ini peta gejala: setiap sebab unit berhenti menyejukkan, bermula dengan yang paling murah. Jika unit baru diservis dan masih tidak sejuk, panduan selepas servis lebih berguna.",
+    zh:
+      "这是症状地图：机器不冷的每一个原因，从最便宜的查起。如果刚保养过还是不冷，看「保养后仍不冷」那篇更有用。",
+  },
   readingMinutes: 5,
   image: {
     src: "/blog/aircond-not-cold-causes.jpg",

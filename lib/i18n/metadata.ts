@@ -115,6 +115,12 @@ interface LocalizedMetaOptions {
   pathOverride?: string;
   /** Shared slug for hreflang when `pathOverride` is used. */
   slugOverride?: string;
+  /**
+   * Explicit hreflang map. Needed where the alternate is not the same path with
+   * a different prefix — the blog's page 2, for instance, must not claim to be
+   * an alternate of the blog root.
+   */
+  languagesOverride?: Record<string, string>;
   title: string;
   description: string;
   /** Home page bypasses the title template. */
@@ -138,6 +144,7 @@ export function localizedMetadata({
   key,
   pathOverride,
   slugOverride,
+  languagesOverride,
   title,
   description,
   absoluteTitle,
@@ -181,9 +188,10 @@ export function localizedMetadata({
     alternates: {
       canonical,
       languages:
-        pathOverride && slugOverride
+        languagesOverride ??
+        (pathOverride && slugOverride
           ? slugLanguageAlternates(key, slugOverride)
-          : languageAlternates(key),
+          : languageAlternates(key)),
     },
     openGraph: {
       type,

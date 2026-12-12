@@ -399,6 +399,11 @@ export function href(locale: Locale, key: RouteKey): string {
  * prefix is localised — so `/blog/topic/maintenance` becomes
  * `/ms/blog/kategori/maintenance`.
  */
+/** Page 1 stays at the blog root; every later page gets its own crawlable URL. */
+export function blogPageHref(locale: Locale, page: number): string {
+  return page <= 1 ? href(locale, "blog") : `${href(locale, "blog")}/page/${page}`;
+}
+
 export function blogCategoryHref(locale: Locale, key: string): string {
   return `${href(locale, "blogCategory")}/${key}`;
 }

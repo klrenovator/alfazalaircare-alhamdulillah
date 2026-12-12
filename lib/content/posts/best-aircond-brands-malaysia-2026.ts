@@ -15,6 +15,14 @@ const post: BlogPost = {
     zh: "马来西亚住家最常选的三個牌子，按维修技师看得见的东西比较：零件、维修、噪音、价格，以及什么会坏。",
   },
   date: "2026-11-30",
+  differentiator: {
+    en:
+      "This page is a shortlist: which brands are worth looking at in Malaysia and why. It does not tell you which machine suits your room — the judging page does that.",
+    ms:
+      "Halaman ini senarai pendek: jenama mana yang patut dilihat di Malaysia dan mengapa. Ia tidak memberitahu mesin mana sesuai untuk bilik anda — halaman penilaian melakukannya.",
+    zh:
+      "这页是候选清单：在马来西亚哪些品牌值得看、为什么。它不会告诉你哪台适合你的房间 —— 那由「怎么判断」那篇负责。",
+  },
   readingMinutes: 4,
   image: {
     src: "/blog/best-aircond-brands-malaysia-2026.jpg",
