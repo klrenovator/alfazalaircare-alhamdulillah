@@ -86,6 +86,15 @@ const post: BlogPost = {
           "Three sentences, no legal language, and they remove the argument entirely. A tenancy that has them can be renewed without a discussion about the air-cond, which is the outcome both sides actually want.",
         ],
       },
+      {
+        heading: "The receipt is the fourth line",
+        paragraphs: [
+          "The agreement says who pays. The receipt is what decides the argument when both sides think they are right. A one-line invoice for \"air-cond service RM 180\" settles nothing: it does not say which unit, what was found, or whether the fault was a tenant-caused dirty filter or a landlord-owned leaking valve.",
+          "A receipt that settles an argument has five things on it: the unit it belongs to (the room, or a sticker number), what was done, what was measured before and after (gas pressure, amp draw, outlet temperature), what was found and not fixed, and a photograph taken at the end. That is not paperwork for its own sake — it is the difference between a landlord paying for a repair and a landlord paying for a repair twice.",
+          "For a tenant, the same receipt is protection in the other direction. If the unit fails again in three weeks, the record shows it was reported and attended, which is what stops a deposit deduction for something that was never the tenant's fault. Save the photo, keep the message confirming the visit, and note the date the fault was first reported.",
+          "The habit that makes all of this work is small: every visit gets a written note the same day, sent to the other party, saying what was found and what was done. Two lines in a WhatsApp thread, with a photo, is enough, and it costs nothing until the day it is the only evidence anyone has.",
+        ],
+      },
     ],
     ms: [
       {
@@ -146,6 +155,15 @@ const post: BlogPost = {
           "Tiga ayat, tanpa bahasa undang-undang, dan ia menyingkirkan pertengkaran sepenuhnya. Penyewaan yang memilikinya boleh diperbaharui tanpa perbincangan tentang aircond, dan itulah hasil yang kedua-dua pihak sebenarnya mahu.",
         ],
       },
+      {
+        heading: "Resit ialah baris keempat",
+        paragraphs: [
+          "Perjanjian menyatakan siapa membayar. Resit yang menentukan pertikaian apabila kedua-dua pihak merasakan mereka betul. Invois satu baris \"servis aircond RM 180\" tidak menyelesaikan apa-apa: ia tidak menyatakan unit mana, apa yang ditemui, atau sama ada kerosakan itu penapis kotor akibat penyewa atau injap bocor milik tuan rumah.",
+          "Resit yang menyelesaikan pertikaian mempunyai lima perkara: unit yang berkenaan (bilik, atau nombor pelekat), apa yang dibuat, apa yang diukur sebelum dan selepas (tekanan gas, arus amp, suhu keluar), apa yang ditemui tetapi tidak dibaiki, dan gambar pada akhir kerja. Itu bukan dokumen kosong — itulah beza antara tuan rumah membayar sekali dan membayar dua kali.",
+          "Bagi penyewa, resit yang sama ialah perlindungan arah sebaliknya. Jika unit rosak semula dalam tiga minggu, rekod menunjukkan ia telah dilaporkan dan dikendalikan, dan itulah yang menghalang potongan deposit untuk sesuatu yang bukan salah penyewa. Simpan gambar, simpan mesej yang mengesahkan lawatan, dan catat tarikh ia pertama dilaporkan.",
+          "Tabiat yang menjadikan semuanya berfungsi kecil sahaja: setiap lawatan mendapat nota bertulis pada hari yang sama, dihantar kepada pihak satu lagi. Dua baris dalam WhatsApp, dengan gambar, sudah cukup — dan ia tidak berharga apa-apa sehingga hari ia menjadi satu-satunya bukti.",
+        ],
+      },
     ],
     zh: [
       {
@@ -204,6 +222,15 @@ const post: BlogPost = {
         paragraphs: [
           "一：租户按厂家周期做保养，并保留发票。二：房东按书面判断，负责修复因年龄或缺陷造成的失效。三：因使用造成的损坏归租户，以交楼时的状况报告为准。",
           "三句话，没有法律术语，把争吵整个拿掉。有这三句的租约，续约时不用再谈空调 —— 而这正是双方真正想要的结果。",
+        ],
+      },
+      {
+        heading: "收据，就是第四条",
+        paragraphs: [
+          "租约写谁付钱；收据决定双方都觉得自己有理时谁赢。一张只写「空调保养 RM 180」的发票什么都解决不了：没写哪台机器、没写发现了什么，也没写是租户没洗的滤网，还是业主该换的漏阀。",
+          "能解决争议的收据有五样东西：属于哪台机器（房间或贴纸编号）、做了什么、做之前与之后的读数（冷媒压力、电流、出风温度）、发现了但没修的问题、以及完工时的一张照片。这不是为留档而留档，而是「业主付一次」和「业主付两次」的差别。",
+          "对租户来说，同一张收据是反方向的保护。三周后机器又坏，记录证明问题已报修并已处理 —— 这正是阻止「不是租户的错却扣了押金」的东西。留住照片、留住确认上门的讯息、记下第一次报修的日期。",
+          "让这一切成立的习惯很小：每次上门当天写一条书面记录，发给另一方，写清发现什么、做了什么。WhatsApp 里两行加一张照片就够，而且它一直不花成本，直到有一天它是唯一的证据。",
         ],
       },
     ],

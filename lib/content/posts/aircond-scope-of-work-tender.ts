@@ -81,6 +81,15 @@ const post: BlogPost = {
         },
       },
       {
+        heading: "9. The walk-through that closes the tender",
+        paragraphs: [
+          "A tender without a site walk-through is priced from a drawing, and drawings lie about air-conditioning more often than about anything else in a building. The walk-through is where the bidder counts the outdoor positions, measures the longest pipe run, finds out which risers are full, and discovers that two of the units on the schedule are in a room that is now a server room.",
+          "What should come out of it is a short written note, signed by both sides: the units actually seen and their condition, the outdoor positions approved and the ones that need a decision, the pipe and drain routes that are easy and the two that are not, the access arrangement (keys, lift windows, working hours) and a list of anything the bidder is assuming because it could not be seen. That note is what makes the submitted prices comparable — two bids against the same note are comparable, two bids against a drawing are not.",
+          "The assumption list is the part bidders leave out and clients regret. \"Assuming all outdoor units are within ten feet of a riser\" is not a caveat; it is a price. If it turns out to be false on day one, the tender price stops being the price, and the dispute is about whose reading of the drawing was right rather than about the work.",
+          "Close the tender by attaching the note to every bid and making it part of the contract. A scope of work that says what was seen, what was assumed and what happens if an assumption fails is a scope a client can hold a contractor to — and the same document is what a maintenance contract is renewed against two years later.",
+        ],
+      },
+      {
         heading: "The three clauses that cause most disputes",
         paragraphs: [
           "First: \"chemical wash included as required\". Required by whom, and how often? Either state the interval per system or price it separately.",
@@ -141,6 +150,15 @@ const post: BlogPost = {
             ["Serahan rekod", "Apa yang bangunan simpan", "Sejarah hilang apabila kontrak bertukar"],
           ],
         },
+      },
+      {
+        heading: "9. Lawatan tapak yang menutup tender",
+        paragraphs: [
+          "Tender tanpa lawatan tapak disebut harga daripada pelan, dan pelan lebih kerap tersilap tentang penghawa dingin daripada apa-apa lain dalam bangunan. Di situlah pembida mengira kedudukan luaran, mengukur laluan paip terpanjang, mendapati riser mana yang sudah penuh, dan menemui dua unit dalam jadual berada di bilik yang kini menjadi bilik pelayan.",
+          "Yang patut keluar daripadanya ialah nota bertulis pendek, ditandatangani kedua-dua pihak: unit yang benar-benar dilihat dan keadaannya, kedudukan luaran yang diluluskan dan yang perlu keputusan, laluan paip dan saliran yang mudah dengan dua yang tidak, aturan akses (kunci, tetingkap lif, waktu kerja) dan senarai andaian kerana sesuatu tidak dapat dilihat. Nota itulah yang menjadikan harga yang diserahkan boleh dibandingkan.",
+          "Senarai andaian ialah bahagian yang pembida tinggalkan dan klien sesali. \"Menganggap semua unit luaran dalam sepuluh kaki dari riser\" bukan kaveat; itu harga. Jika ternyata salah pada hari pertama, harga tender berhenti menjadi harga.",
+          "Tutup tender dengan melampirkan nota itu pada setiap bidaan dan jadikannya sebahagian kontrak. Skop kerja yang menyatakan apa yang dilihat, apa yang diandaikan dan apa yang berlaku jika andaian gagal ialah skop yang boleh dipegang.",
+        ],
       },
       {
         heading: "Tiga klausa yang menyebabkan kebanyakan pertikaian",
@@ -210,6 +228,15 @@ const post: BlogPost = {
           "第一：「按需要包含化学清洗」。按谁的需要、多久一次？要么按系统写明间隔，要么单独报价。",
           "第二：「包含合理金额以内的所有维修」。「合理」不是数字。写明配件额度，或者把配件排除、要求审批。",
           "第三：「24 小时内响应」。对什么、从什么时候开始算 —— 电话那一刻，还是批准那一刻？带时钟的类别才叫条款，一个孤零零的数字只是愿望。",
+        ],
+      },
+      {
+        heading: "九、收标前的那一次走场",
+        paragraphs: [
+          "没有走场的标，是按图纸报的价；而图纸在空调这件事上出错，比建筑里任何其他专业都多。走场时投标方会数室外机位、量最长的管路、发现哪些竖井已经满了，也会发现清单上有两台机器所在的房间现在成了机房。",
+          "走场应该产出一份双方签字的短书面记录：实际看到的机器与状况、已核准的室外机位和仍需决定的机位、容易与困难的两条管路和排水路径、进出安排（钥匙、电梯时段、施工时间），以及因为看不到而做出的每一条假设。这份记录才让各家报价可比 —— 对着同一份记录的两份标才可比，对着图纸的两份标不可比。",
+          "假设清单是投标方最常省略、业主最后悔的部分。「假设所有室外机距竖井十英尺以内」不是免责声明，那就是一个价格。第一天发现不成立，标价就不再是价格。",
+          "收标时把这份记录附在每份标书上并写进合同。说清了看到什么、假设什么、假设不成立怎么办的工作范围，才是业主能拿住承包商的依据。",
         ],
       },
     ],

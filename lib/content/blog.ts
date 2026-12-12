@@ -1020,7 +1020,7 @@ const legacyPosts: BlogPost[] = [
             "A basic service, done properly, is about an hour of work per wall unit and covers: filters removed and washed; blower housing brushed and vacuumed; the accessible face of the coil cleaned with a coil-safe product; drain pan and drain hose flushed under pressure; drain fall checked; supply and return air temperatures measured; gas pressure read against ambient; capacitor and running current checked; electrical terminals inspected for heat damage.",
             "Notice what is not on that list. The back of the coil. The inside of the blower wheel. Anything behind the casing. Those are the places where heavy biological growth lives in a fouled unit, and a basic service can spray toward them but cannot clean them.",
             "That is why a basic service restores performance on a unit that is dusty, and fails to restore it on a unit that is fouled. The dust was on the surfaces it can reach. The growth is not.",
-          ],
+          ]
         },
         {
           heading: "What a chemical wash adds",
@@ -1029,6 +1029,16 @@ const legacyPosts: BlogPost[] = [
             "It also cleans the parts that a service only wipes: the inside of the blower housing, the drain pan's interior surface, the trough under the coil where biofilm accumulates fastest because that is where condensate pools.",
             "The measurable difference is airflow. A fouled blower wheel can lose a third of its airflow while still sounding normal, because the dust coats every blade evenly and the wheel stays balanced. Only a wash — or an overhaul — gets that back. A service cannot, because the wheel is inside a housing.",
           ],
+          table: {
+            head: ["What it reaches", "Basic service", "Chemical wash"],
+            rows: [
+              ["Filters and visible surfaces", "Washed", "Washed"],
+              ["Blower wheel", "Wiped where reachable", "Washed out of its housing"],
+              ["Evaporator coil face", "Brushed, dry", "Chemically treated and rinsed"],
+              ["Drain pan and drain line", "Flushed", "Flushed and treated"],
+              ["Time on site, per unit", "45–60 minutes", "Two to three hours"],
+            ],
+          }
         },
         {
           heading: "Telling them apart when you are being quoted",
@@ -1078,7 +1088,7 @@ const legacyPosts: BlogPost[] = [
             "Servis biasa, jika dilakukan dengan betul, ialah kira-kira sejam kerja setiap unit dinding dan meliputi: penapis ditanggalkan dan dibasuh; perumahan blower diberus dan divakum; muka gegelung yang boleh dicapai dicuci dengan produk selamat gegelung; dulang dan hos saliran dibilas di bawah tekanan; kecondongan saliran diperiksa; suhu udara masuk dan keluar diukur; tekanan gas dibaca berbanding persekitaran; kapasitor dan arus berjalan diperiksa; terminal elektrik diperiksa untuk kerosakan haba.",
             "Perhatikan apa yang tiada dalam senarai itu. Bahagian belakang gegelung. Bahagian dalam roda blower. Apa sahaja di belakang selongsong. Itulah tempat pertumbuhan biologi berat berada dalam unit yang kotor, dan servis biasa boleh menyembur ke arahnya tetapi tidak boleh mencucinya.",
             "Itulah sebabnya servis biasa memulihkan prestasi pada unit yang berdebu, dan gagal memulihkannya pada unit yang kotor. Habuk itu ada pada permukaan yang boleh dicapai. Pertumbuhan itu tidak.",
-          ],
+          ]
         },
         {
           heading: "Apa yang cucian kimia tambah",
@@ -1087,6 +1097,16 @@ const legacyPosts: BlogPost[] = [
             "Ia juga mencuci bahagian yang hanya dilap oleh servis: bahagian dalam perumahan blower, permukaan dalam dulang saliran, dan alur di bawah gegelung tempat biofilm paling cepat terkumpul kerana di situlah kondensat bertakung.",
             "Perbezaan yang boleh diukur ialah aliran udara. Roda blower yang kotor boleh kehilangan satu pertiga aliran udaranya sambil bunyinya masih normal, kerana habuk menyaluti setiap bilah secara sekata dan roda kekal seimbang. Hanya cucian — atau overhaul — dapat memulihkannya. Servis tidak boleh, kerana roda itu di dalam selongsong.",
           ],
+          table: {
+            head: ["Apa yang disentuh", "Servis biasa", "Cuci kimia"],
+            rows: [
+              ["Penapis dan permukaan kelihatan", "Dicuci", "Dicuci"],
+              ["Roda blower", "Dilap di tempat yang boleh dicapai", "Dicuci keluar dari rumahnya"],
+              ["Muka gegelung penyejat", "Diberus, kering", "Dirawat kimia dan dibilas"],
+              ["Dulang dan paip saliran", "Dibilas", "Dibilas dan dirawat"],
+              ["Masa di tapak, seunit", "45–60 minit", "Dua hingga tiga jam"],
+            ],
+          }
         },
         {
           heading: "Membezakan keduanya ketika anda disebut harga",
@@ -1136,7 +1156,7 @@ const legacyPosts: BlogPost[] = [
             "一次做对的常规保养，每台壁挂机大约一小时，包含：拆下并清洗滤网；刷洗并吸净风轮腔体；用对盘管安全的产品清洗可触及的盘管表面；带压冲洗接水盘与排水软管；检查排水坡度；测量送风与回风温度；对照环境温度读取冷媒压力；检查电容与运行电流；检查电气端子有无过热损伤。",
             "注意其中没有什么：盘管背面、风轮内部、外壳后面的一切。而这些正是脏机器上厚重生物膜所在的位置 —— 常规保养能朝那里喷，但洗不掉。",
             "这就是为什么常规保养能让积灰的机器恢复性能，却对糊死的机器无效。灰在它够得着的表面上；生物膜不在。",
-          ],
+          ]
         },
         {
           heading: "化学清洗多做了什么",
@@ -1145,6 +1165,16 @@ const legacyPosts: BlogPost[] = [
             "它还清洗了常规保养只能擦一擦的部分：风轮腔体内壁、接水盘内表面、以及盘管下方那道槽 —— 冷凝水在那里积存，所以生物膜长得最快。",
             "可测量的差别是风量。脏风轮可以掉三分之一的送风量，声音却仍然正常，因为灰是均匀糊在每片扇叶上的，风轮保持平衡。只有清洗 —— 或大修 —— 才能把它拿回来。常规保养做不到，因为风轮在腔体里。",
           ],
+          table: {
+            head: ["触及的部位", "常规保养", "化学清洗"],
+            rows: [
+              ["滤网与可见表面", "清洗", "清洗"],
+              ["风轮", "能擦到的位置擦拭", "拆出外壳彻底清洗"],
+              ["蒸发器翅片", "干刷", "化学处理并冲洗"],
+              ["接水盘与排水管", "疏通冲洗", "疏通冲洗并处理"],
+              ["每台现场时间", "45–60 分钟", "两到三小时"],
+            ],
+          }
         },
         {
           heading: "被报价时怎么分辨两者",
@@ -1264,13 +1294,22 @@ const legacyPosts: BlogPost[] = [
             "It is not a diagnosis. A service does not tell you whether the compressor is weak, whether the system is undercharged, whether the thermistor reads correctly at 26 degrees, or whether the unit was ever the right capacity for the room. Those are different tests, done with different instruments, and most service prices do not include them.",
             "So when a unit is still not cold an hour after the technician leaves, the usual cause is not that the service was done badly. It is that the service was never going to solve that particular fault, and nobody said so before booking.",
           ],
+          table: {
+            head: ["What you noticed", "A service can fix it", "What it actually needs"],
+            rows: [
+              ["Cool, but airflow is weak", "Yes, if the filter or coil face is the cause", "Nothing further"],
+              ["Not cold at all, gas pressure low", "No — a service does not add gas", "Leak test, then a top-up"],
+              ["Musty smell returns within weeks", "Partly", "Chemical wash or overhaul"],
+              ["Water dripping from the indoor unit", "Yes, if the drain was blocked", "Drain re-routed if it keeps blocking"],
+            ],
+          }
         },
         {
           heading: "One: the fault was never a cleaning problem",
           paragraphs: [
             "This is the most common reason and the least satisfying. The unit was cleaned correctly and it is still warm because the fault is mechanical or electrical: a failing capacitor that stops the compressor starting reliably, a thermistor reading high so the unit thinks the room is colder than it is, a control board not energising the outdoor unit, a compressor that has lost compression.",
             "A technician doing a service may notice some of these — a compressor that hums without starting is hard to miss — but the job he was booked for does not include proving them. If your complaint is performance rather than dirt, say so at booking so the visit is priced as a diagnostic instead.",
-          ],
+          ]
         },
         {
           heading: "Two: gas was low, and a service does not add gas",
@@ -1331,13 +1370,22 @@ const legacyPosts: BlogPost[] = [
             "Ia bukan diagnosis. Servis tidak memberitahu anda sama ada kompressor lemah, sama ada sistem kurang cas, sama ada termistor membaca dengan betul pada 26 darjah, atau sama ada unit itu pernah bersaiz betul untuk bilik. Itu ujian berbeza, dengan alat berbeza, dan kebanyakan harga servis tidak memasukkannya.",
             "Jadi apabila unit masih tidak sejuk sejam selepas juruteknik beredar, punca biasa bukanlah servis dilakukan dengan teruk. Punca biasa ialah servis itu memang tidak akan menyelesaikan kerosakan tersebut, dan tiada siapa memberitahu anda sebelum tempahan.",
           ],
+          table: {
+            head: ["Apa yang anda perasan", "Servis boleh baiki", "Apa yang sebenarnya perlu"],
+            rows: [
+              ["Sejuk, tetapi aliran udara lemah", "Ya, jika penapis atau muka gegelung puncanya", "Tiada apa lagi"],
+              ["Tidak sejuk langsung, tekanan gas rendah", "Tidak — servis tidak menambah gas", "Ujian kebocoran, kemudian tambah gas"],
+              ["Bau hapak kembali dalam beberapa minggu", "Sebahagian", "Cuci kimia atau overhaul"],
+              ["Air menitis dari unit dalaman", "Ya, jika saliran tersumbat", "Laluan saliran diubah jika berulang"],
+            ],
+          }
         },
         {
           heading: "Satu: kerosakan itu memang bukan masalah kebersihan",
           paragraphs: [
             "Ini punca paling biasa dan paling tidak memuaskan. Unit dicuci dengan betul dan ia masih hangat kerana kerosakannya mekanikal atau elektrik: kapasitor yang lemah sehingga kompressor tidak bermula dengan konsisten, termistor yang membaca tinggi sehingga unit menyangka bilik lebih sejuk daripada sebenarnya, papan kawalan yang tidak memberi tenaga kepada unit luaran, kompressor yang telah hilang mampatan.",
             "Juruteknik yang membuat servis mungkin perasan sebahagian daripadanya — kompressor yang berdengung tanpa bermula sukar dilepaskan — tetapi kerja yang ditempah tidak termasuk membuktikannya. Jika aduan anda tentang prestasi dan bukan kotoran, nyatakan semasa tempahan supaya lawatan dihargakan sebagai diagnostik.",
-          ],
+          ]
         },
         {
           heading: "Dua: gas rendah, dan servis tidak menambah gas",
@@ -1398,13 +1446,22 @@ const legacyPosts: BlogPost[] = [
             "但它不是诊断。保养不会告诉您压缩机是否衰弱、系统是否缺冷媒、热敏电阻在 26 度时读数是否准确、或者这台机器当初匹数是否配得上这个房间。那些是另一种检测，用另一种仪表，而大多数保养报价并不包含。",
             "所以当技师走了一小时机器还是不冷，通常不是因为保养做得差，而是这次保养本来就不可能修好那个故障 —— 而预约时没人跟您说清楚。",
           ],
+          table: {
+            head: ["你注意到的现象", "保养能解决", "实际需要"],
+            rows: [
+              ["还冷，但风很弱", "能，如果原因是滤网或翅片表面", "不需要别的"],
+              ["完全不冷，冷媒压力偏低", "不能 —— 保养不加冷媒", "先查漏，再补充"],
+              ["霉味几周内回来", "部分", "化学清洗或大修"],
+              ["室内机滴水", "能，如果是排水堵塞", "反复堵塞就要重排排水"],
+            ],
+          }
         },
         {
           heading: "一、这个故障本来就不是清洁问题",
           paragraphs: [
             "这是最常见、也最让人不甘心的原因。机器被正确清洗了，却依然不冷，因为故障是机械或电气的：电容衰弱导致压缩机启动不可靠；热敏电阻读数偏高，让机器以为房间比实际更凉；控制板不给室外机供电；压缩机已经失去压缩能力。",
             "做保养的技师可能会注意到其中一部分 —— 压缩机嗡嗡响却不启动很难被忽略 —— 但这不是他接的活。如果您的诉求是性能而不是脏，预约时就说清楚，让这次上门按诊断计价。",
-          ],
+          ]
         },
         {
           heading: "二、冷媒偏少，而保养不加冷媒",
@@ -1549,7 +1606,7 @@ const legacyPosts: BlogPost[] = [
             "Most modern wall units store the last code and will show it on demand. The usual method is a button combination on the remote held for around five seconds while pointing at the unit — commonly the timer-cancel or the fan-speed plus temperature pair. The indoor display then shows a two-character alphanumeric code, sometimes followed by a second one.",
             "Daikin units typically show codes like A5, C4, U0 or H6. Panasonic units generally use an H or F prefix followed by two digits, such as H11 or F90. Mitsubishi and Acson differ again. Because the mapping varies by model and generation, treat any code you read on a forum as a hint and confirm it against your own model's service manual or the sticker inside the indoor unit's front panel.",
             "If your remote has no code function, count the blinks. Many units blink a set number of times, pause, then repeat. The count and the pause pattern are the code. Photograph or film it — a video is far easier to interpret than a description over the phone.",
-          ],
+          ]
         },
         {
           heading: "The codes worth knowing",
@@ -1560,6 +1617,15 @@ const legacyPosts: BlogPost[] = [
             "Refrigerant and pressure faults — U0, F90-series and similar — indicate a system that is short of gas or has a pressure abnormality. This is the one family where the code and the cause are furthest apart: the code tells you the system is unhappy about pressure, not whether the gas leaked, the valve failed, or the coil is blocked.",
             "Motor and position faults — fan motor codes and position-sensor codes — mean a fan is not turning when told to, or the compressor cannot establish its rotor position. Fan motor codes are common after years of dust; position-sensor faults often point at the inverter board.",
           ],
+          table: {
+            head: ["What you see", "What it usually means", "What to do before we arrive"],
+            rows: [
+              ["A repeating blink count, then a pause", "The machine is reporting a stored fault code", "Count the blinks and note the pattern"],
+              ["Only the timer light flashing", "Often a filter reminder or a schedule", "Clean the filter, reset the timer"],
+              ["Blinks, runs, then stops", "A protection cut-out", "Stop restarting it and let it rest"],
+              ["No light at all", "Power or the control board", "Check the breaker once, then call"],
+            ],
+          }
         },
         {
           heading: "What you can safely do before the technician arrives",
@@ -1606,7 +1672,7 @@ const legacyPosts: BlogPost[] = [
             "Kebanyakan unit dinding moden menyimpan kod terakhir dan akan menunjukkannya atas permintaan. Kaedah biasa ialah gabungan butang pada alat kawalan yang ditekan sekitar lima saat sambil menghalakannya ke unit — lazimnya butang batal pemasa atau pasangan kelajuan kipas dengan suhu. Paparan dalaman kemudian menunjukkan kod alfanumerik dua aksara, kadangkala diikuti dengan satu lagi.",
             "Unit Daikin lazimnya menunjukkan kod seperti A5, C4, U0 atau H6. Unit Panasonic umumnya menggunakan awalan H atau F diikuti dua digit, seperti H11 atau F90. Mitsubishi dan Acson berbeza lagi. Kerana pemetaannya berbeza mengikut model dan generasi, anggap apa-apa kod yang anda baca di forum sebagai petunjuk dan sahkan dengan manual servis model anda sendiri atau pelekat di dalam panel hadapan unit dalaman.",
             "Jika alat kawalan anda tiada fungsi kod, kira kelipannya. Banyak unit berkelip beberapa kali, berhenti, kemudian mengulanginya. Bilangan dan corak jeda itulah kodnya. Ambil gambar atau rakam video — video jauh lebih mudah ditafsirkan daripada penerangan melalui telefon.",
-          ],
+          ]
         },
         {
           heading: "Kod yang wajar diketahui",
@@ -1617,6 +1683,15 @@ const legacyPosts: BlogPost[] = [
             "Kerosakan refrigeran dan tekanan — U0, siri F90 dan seumpamanya — menunjukkan sistem kekurangan gas atau mempunyai kelainan tekanan. Ini satu keluarga di mana kod dan puncanya paling jauh berjarak: kod memberitahu sistem tidak senang dengan tekanan, bukan sama ada gas bocor, injap gagal, atau gegelung tersumbat.",
             "Kerosakan motor dan kedudukan — kod motor kipas dan kod penderia kedudukan — bermakna kipas tidak berpusing apabila diarahkan, atau kompressor tidak dapat menetapkan kedudukan rotornya. Kod motor kipas biasa selepas bertahun habuk; kerosakan penderia kedudukan sering menunjuk kepada papan inverter.",
           ],
+          table: {
+            head: ["Apa yang anda lihat", "Maksud biasanya", "Apa yang patut dibuat sebelum kami tiba"],
+            rows: [
+              ["Bilangan kelip berulang, kemudian berhenti", "Mesin melaporkan kod kerosakan tersimpan", "Kira kelip dan catat coraknya"],
+              ["Hanya lampu pemasa berkelip", "Selalunya peringatan penapis atau jadual", "Cuci penapis, set semula pemasa"],
+              ["Berkelip, berjalan, kemudian berhenti", "Perlindungan terputus", "Berhenti menghidupkan semula"],
+              ["Tiada lampu langsung", "Kuasa atau papan kawalan", "Periksa pemutus sekali, kemudian hubungi"],
+            ],
+          }
         },
         {
           heading: "Apa yang boleh anda lakukan dengan selamat sebelum juruteknik tiba",
@@ -1663,7 +1738,7 @@ const legacyPosts: BlogPost[] = [
             "大多数现代壁挂机会保存最后一个码，并按需显示。常见做法是对着机器按住遥控器上的一组按键约五秒 —— 通常是「取消定时」键，或者风速加上温度的按键组合。室内机显示屏随后会给出一个两位的字母数字码，有时后面还跟第二个。",
             "大金（Daikin）通常显示 A5、C4、U0、H6 这类码。松下（Panasonic）一般用 H 或 F 开头加两位数字，例如 H11 或 F90。三菱和 Acson 又不同。因为映射随机型和代数而变，您在网上看来的任何码都只当线索，务必对照您自己机型的维修手册，或室内机前面板内侧那张贴纸确认。",
             "如果遥控器没有读码功能，就数闪烁次数。很多机器会闪固定次数、停顿、再重复。次数和停顿的节奏就是码。拍照或录视频 —— 视频比电话里口述好理解太多。",
-          ],
+          ]
         },
         {
           heading: "值得知道的几类码",
@@ -1674,6 +1749,15 @@ const legacyPosts: BlogPost[] = [
             "冷媒与压力故障 —— U0、F90 系列等 —— 表示系统缺冷媒或压力异常。这是四类里「码和原因离得最远」的一类：码只告诉您系统对压力不满意，并没有告诉您是漏了气、阀坏了，还是盘管堵了。",
             "电机与位置故障 —— 风扇电机码和位置传感器码 —— 说明某个风扇接到指令却没转，或者压缩机建立不了转子位置。风扇电机码在积灰多年后很常见；位置传感器故障往往指向变频板。",
           ],
+          table: {
+            head: ["你看到的", "通常表示", "我们到达前你能做的"],
+            rows: [
+              ["固定次数的闪烁，然后停顿", "机器在报出已存储的故障码", "数清闪几下并记下节奏"],
+              ["只有定时灯在闪", "多半是滤网提醒或定时设置", "清洗滤网，重置定时"],
+              ["闪、运行、然后停机", "保护装置跳开", "别再反复开机，让它休息"],
+              ["完全不亮", "电源或控制板", "检查一次断路器，然后联系我们"],
+            ],
+          }
         },
         {
           heading: "技师来之前，您可以安全地做四件事",
@@ -1798,6 +1882,14 @@ const legacyPosts: BlogPost[] = [
             "If your unit runs eight hours a night and reaches its setpoint within the first hour, an inverter will spend seven hours modulating and will save meaningfully. If your unit runs four hours and never quite gets there, the inverter spends those hours near full output and the saving shrinks toward nothing.",
             "This is why the honest answer to 'how much will I save' is a range, not a number. Anybody who quotes you a fixed percentage without asking how you use the room is selling, not advising.",
           ],
+          table: {
+            head: ["How the room is used", "Inverter advantage", "Why"],
+            rows: [
+              ["Overnight, setpoint reached early", "Largest", "Hours spent modulating at low output"],
+              ["Evening, room cools within the hour", "Moderate", "Some modulating time, some full output"],
+              ["Afternoon, doors open, setpoint never reached", "Small to none", "Runs near full output either way"],
+            ],
+          }
         },
         {
           heading: "The reason that matters more than the bill",
@@ -1868,6 +1960,14 @@ const legacyPosts: BlogPost[] = [
             "Jika unit anda beroperasi lapan jam semalam dan mencapai setpoint dalam jam pertama, inverter akan memodulasi selama tujuh jam dan akan menjimatkan dengan bermakna. Jika unit anda beroperasi empat jam dan tidak pernah benar-benar sampai, inverter menghabiskan jam-jam itu hampir pada output penuh dan penjimatan mengecil hampir kepada sifar.",
             "Itulah sebabnya jawapan jujur kepada 'berapa banyak saya akan jimat' ialah satu julat, bukan satu angka. Sesiapa yang menyebut peratusan tetap tanpa bertanya bagaimana anda menggunakan bilik itu sedang menjual, bukan menasihati.",
           ],
+          table: {
+            head: ["Cara bilik digunakan", "Kelebihan inverter", "Sebabnya"],
+            rows: [
+              ["Malam, suhu sasaran dicapai awal", "Paling besar", "Berjam-jam melaras pada output rendah"],
+              ["Petang, bilik sejuk dalam sejam", "Sederhana", "Sebahagian masa melaras, sebahagian output penuh"],
+              ["Tengah hari, pintu terbuka, sasaran tidak dicapai", "Kecil atau tiada", "Berjalan hampir output penuh juga"],
+            ],
+          }
         },
         {
           heading: "Sebab yang lebih penting daripada bil",
@@ -1938,6 +2038,14 @@ const legacyPosts: BlogPost[] = [
             "如果您的机器每晚跑八小时、头一小时就达到设定温度，变频会有七个小时在调节，省得实实在在。如果您的机器只跑四小时而且从来没真正凉下来，那这几个小时它几乎都在满输出，节省就趋近于零。",
             "这就是为什么「我能省多少」这个问题的老实答案是一个区间，不是一个数字。谁不先问您怎么用这个房间、就报您一个固定百分比，那是在卖东西，不是给建议。",
           ],
+          table: {
+            head: ["房间怎么用", "变频优势", "原因"],
+            rows: [
+              ["整夜开机，很快达到设定温度", "最大", "大部分时间在低输出下调频"],
+              ["傍晚，一小时内降到设定温度", "中等", "一部分时间调频，一部分满输出"],
+              ["下午，门常开，始终达不到设定温度", "很小或没有", "两种机型都接近满输出"],
+            ],
+          }
         },
         {
           heading: "比账单更重要的那个理由",
