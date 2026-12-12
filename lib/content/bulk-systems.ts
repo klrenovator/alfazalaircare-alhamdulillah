@@ -78,7 +78,7 @@ export const bulkSystemKeys: BulkSystemKey[] = ["wall", "cassette"];
 export const bulkSystemCopy: Record<BulkSystemKey, Record<Locale, BulkSystemCopy>> = {
   wall: {
     en: {
-      title: "Wall-Mounted Bulk Servicing, RM 105+",
+      title: "Wall-Mounted Bulk Servicing, RM 90+",
       description:
         "Bulk wall-mounted servicing: published per-unit rates at 20–49 and 50–99 units, 5% off at 5–9 and 10% at 10–19, each horsepower band priced on its own row. Written quotes from 100 units.",
       eyebrow: "Bulk · wall-mounted",
@@ -86,16 +86,16 @@ export const bulkSystemCopy: Record<BulkSystemKey, Record<Locale, BulkSystemCopy
       lead:
         "A wall-mounted fleet is the simplest thing to price at volume and the easiest to get wrong: three horsepower bands, two services, and a discount ladder that must be applied to each band's own rate rather than to one headline figure.",
       intro: [
-        "This page publishes the ladder the office actually uses. Below five units nothing changes. From five to nine units each band's own rate drops by five per cent, from ten to nineteen by ten per cent, and from twenty units a fixed bulk rate replaces the discount — never stacked on top of it. The 20–49 and 50–99 columns are the approved figures, published here and in the rate card.",
+        "This page publishes the ladder the office actually uses. Below five units nothing changes. From five to nine units each band's own rate drops by five per cent, from ten to nineteen by ten per cent, then the percentage deepens: 15% at twenty to forty-nine units, 20% at fifty to ninety-nine and 25% from a hundred. The tiers are never stacked. Every column is the band's own rate less that tier's percentage, published here and in the rate card.",
         "The part that matters on a real job is the mixed fleet. A shoplot with four 1.0–1.5 HP units and two 2.0–2.5 HP units is not \"six units at the small rate\" — each unit is charged on its own row, the totals are added, and the quote shows both lines. That is why the tables below run band by band instead of quoting one average.",
       ],
       ladderTitle: "The whole ladder, band by band",
       ladderNote:
-        "Per unit, one visit, Ringgit Malaysia. Rows 1–4 to 50–99 from the approved ladder; 100 units and above are quoted in writing, never at a published figure.",
+        "Per unit, one visit, Ringgit Malaysia. Every row is the band's own rate less the tier's percentage — 5%, 10%, 15%, 20%, and 25% from 100 units, where the final figure is confirmed in writing after a site check.",
       ladderCaption: "Wall-mounted",
       bulkTitle: "What changes at twenty units",
       bulkBody:
-        "At twenty units the discount stops and the fixed bulk rate takes over: RM 105 per unit for a 1.0–1.5 HP normal service and RM 140 for the chemical wash, with the larger bands carrying their own fixed rows. At fifty units it drops again. Above ninety-nine units the honest answer is a site check and a written price, because travel, parking, access and how many technicians the job needs start to matter more than the unit count.",
+        "At twenty units the discount deepens to 15%: RM 102 per unit for a 1.0–1.5 HP normal service and RM 136 for the chemical wash, and every larger band takes the same 15% off its own rate. At fifty units it is 20%, and from one hundred it is 25% with a written quotation confirming the job — because travel, parking, access and how many technicians it needs start to matter more than the unit count.",
       quoteEyebrow: "Written quotation",
       quoteTitle: "Send the unit count and the HP mix",
       quoteBody:
@@ -178,12 +178,12 @@ export const bulkSystemCopy: Record<BulkSystemKey, Record<Locale, BulkSystemCopy
         {
           question: "How much is a bulk wall-mounted service?",
           answer:
-            "At 20–49 units, RM 105 per unit for a 1.0–1.5 HP normal service and RM 140 for the chemical wash; 2.0–2.5 HP is RM 123 and RM 184, 3.0–3.5 HP is RM 149 and RM 219. At 50–99 units the rates drop again. Each band is priced on its own row.",
+            "At 20–49 units the tier is 15% off: RM 102 per unit for a 1.0–1.5 HP normal service and RM 136 for the chemical wash; 2.0–2.5 HP is RM 119 and RM 179, 3.0–3.5 HP is RM 145 and RM 213. At 50–99 units it is 20% and from 100 units 25%. Each band is priced from its own standard rate.",
         },
         {
           question: "Do the percentage discounts stack with the bulk rate?",
           answer:
-            "No. Five per cent applies at 5–9 units and ten per cent at 10–19. From 20 units the fixed bulk rate replaces the discount entirely — the two are never added together.",
+            "No. The ladder is 5% at 5–9 units, 10% at 10–19, 15% at 20–49, 20% at 50–99 and 25% from 100. Only the band you land in applies — the tiers are never added together.",
         },
         {
           question: "Can I mix horsepower bands in one job?",
@@ -191,14 +191,14 @@ export const bulkSystemCopy: Record<BulkSystemKey, Record<Locale, BulkSystemCopy
             "Yes, and most jobs are mixed. Each unit is charged at its own band's rate and the quantities are added, so a 2.0–2.5 HP unit is never charged the 1.0–1.5 HP rate just because it is in the same building.",
         },
         {
-          question: "Why is 100 units quotation only?",
+          question: "Why is there a written quotation from 100 units?",
           answer:
             "Because at that size the cost is driven by access, parking, lift booking, how many technicians the job needs and how many days it takes — none of which a published per-unit figure can carry honestly.",
         },
         {
           question: "Is the chemical wash cheaper in bulk too?",
           answer:
-            "Yes, but on its own rows: 20–49 units is RM 140 for 1.0–1.5 HP, RM 184 for 2.0–2.5 HP and RM 219 for 3.0–3.5 HP. Service and wash counts are never combined to reach a tier.",
+            "Yes, on its own rate: at 20–49 units a chemical wash is RM 136 for 1.0–1.5 HP, RM 179 for 2.0–2.5 HP and RM 213 for 3.0–3.5 HP. Service and wash counts are never combined to reach a tier.",
         },
       ],
       relatedTitle: "Related pages",
@@ -231,7 +231,7 @@ export const bulkSystemCopy: Record<BulkSystemKey, Record<Locale, BulkSystemCopy
       },
     },
     ms: {
-      title: "Servis Pukal Unit Dinding, RM 105+",
+      title: "Servis Pukal Unit Dinding, RM 90+",
       description:
         "Servis pukal unit dinding: kadar seunit diterbitkan untuk 20–49 dan 50–99 unit, diskaun 5% untuk 5–9 dan 10% untuk 10–19, setiap kelas kuasa pada barisnya sendiri. Sebut harga bertulis dari 100 unit.",
       eyebrow: "Pukal · unit dinding",
@@ -248,7 +248,7 @@ export const bulkSystemCopy: Record<BulkSystemKey, Record<Locale, BulkSystemCopy
       ladderCaption: "Unit dinding",
       bulkTitle: "Apa yang berubah pada dua puluh unit",
       bulkBody:
-        "Pada dua puluh unit diskaun berhenti dan kadar pukal tetap mengambil alih: RM 105 seunit untuk servis biasa 1.0–1.5 HP dan RM 140 untuk cuci kimia, dengan kelas lebih besar membawa baris tetapnya sendiri. Pada lima puluh unit ia turun lagi. Melebihi sembilan puluh sembilan unit, jawapan jujurnya ialah pemeriksaan tapak dan harga bertulis, kerana perjalanan, parkir, akses dan bilangan juruteknik mula lebih penting daripada bilangan unit.",
+        "Pada dua puluh unit diskaun naik ke 15%: RM 102 seunit untuk servis biasa 1.0–1.5 HP dan RM 136 untuk cuci kimia, dan setiap kelas lebih besar mengambil 15% yang sama daripada kadarnya sendiri. Pada lima puluh unit ia 20%, dan dari seratus unit 25% dengan sebut harga bertulis mengesahkan kerja — kerana perjalanan, parkir, akses dan bilangan juruteknik mula lebih penting daripada bilangan unit.",
       quoteEyebrow: "Sebut harga bertulis",
       quoteTitle: "Hantar bilangan unit dan campuran HP",
       quoteBody:
@@ -292,11 +292,11 @@ export const bulkSystemCopy: Record<BulkSystemKey, Record<Locale, BulkSystemCopy
       ],
       faqTitle: "Soalan pukal unit dinding",
       faqs: [
-        { question: "Berapa kos servis pukal unit dinding?", answer: "Pada 20–49 unit, RM 105 seunit untuk servis biasa 1.0–1.5 HP dan RM 140 untuk cuci kimia; 2.0–2.5 HP RM 123 dan RM 184, 3.0–3.5 HP RM 149 dan RM 219. Pada 50–99 unit kadar turun lagi. Setiap kelas dinilai pada barisnya sendiri." },
-        { question: "Adakah diskaun peratus bergabung dengan kadar pukal?", answer: "Tidak. Lima peratus untuk 5–9 unit dan sepuluh peratus untuk 10–19. Dari 20 unit kadar pukal tetap menggantikan diskaun sepenuhnya." },
+        { question: "Berapa kos servis pukal unit dinding?", answer: "Pada 20–49 unit lapisan ialah 15% diskaun: RM 102 seunit untuk servis biasa 1.0–1.5 HP dan RM 136 untuk cuci kimia; 2.0–2.5 HP RM 119 dan RM 179, 3.0–3.5 HP RM 145 dan RM 213. Pada 50–99 unit 20%, dari 100 unit 25%. Setiap kelas dinilai daripada kadar standardnya sendiri." },
+        { question: "Adakah diskaun peratus bergabung dengan kadar pukal?", answer: "Tidak. Tangganya 5% pada 5–9 unit, 10% pada 10–19, 15% pada 20–49, 20% pada 50–99 dan 25% dari 100 unit. Hanya lapisan yang anda masuki terpakai — lapisan tidak pernah ditambah." },
         { question: "Boleh campur kelas kuasa dalam satu kerja?", answer: "Boleh, dan kebanyakan kerja memang campuran. Setiap unit dicaj pada kadar kelasnya sendiri dan kuantiti dijumlahkan." },
         { question: "Mengapa 100 unit hanya sebut harga?", answer: "Kerana pada saiz itu kos ditentukan oleh akses, parkir, tempahan lif, bilangan juruteknik dan bilangan hari — tiada angka seunit yang boleh menanggungnya dengan jujur." },
-        { question: "Adakah cuci kimia juga lebih murah secara pukal?", answer: "Ya, tetapi pada barisnya sendiri: 20–49 unit ialah RM 140 untuk 1.0–1.5 HP, RM 184 untuk 2.0–2.5 HP dan RM 219 untuk 3.0–3.5 HP. Kiraan servis dan cucian tidak pernah digabung." },
+        { question: "Adakah cuci kimia juga lebih murah secara pukal?", answer: "Ya, pada kadarnya sendiri: pada 20–49 unit cuci kimia ialah RM 136 untuk 1.0–1.5 HP, RM 179 untuk 2.0–2.5 HP dan RM 213 untuk 3.0–3.5 HP. Kiraan servis dan cucian tidak pernah digabung." },
       ],
       relatedTitle: "Halaman berkaitan",
       related: [
@@ -328,23 +328,23 @@ export const bulkSystemCopy: Record<BulkSystemKey, Record<Locale, BulkSystemCopy
       },
     },
     zh: {
-      title: "壁挂机批量保养 RM 105 起每台",
+      title: "壁挂机批量保养 RM 90 起每台",
       description:
-        "壁挂机批量保养：20–49 台与 50–99 台公布每台价格，5–9 台减 5%、10–19 台减 10%，各匹数段按自己的价格行计算。100 台起书面报价。",
+        "壁挂机批量保养：5–9 台减 5%、10–19 台减 10%、20–49 台减 15%、50–99 台减 20%、100 台起减 25%，各匹数段按自己的标准价计算。",
       eyebrow: "批量 · 壁挂机",
       h1: "壁挂机批量空调保养，按匹数段计价",
       lead:
         "壁挂机机队最容易批量报价，也最容易算错：三个匹数段、两项服务，折扣必须落在每个匹数段自己的价格上，而不是一个平均数字。",
       intro: [
-        "本页公布的就是办公室实际在用的阶梯。5 台以下不变；5–9 台每段自身价格减 5%，10–19 台减 10%；20 台起固定批量价取代折扣，绝不叠加。20–49 与 50–99 两栏为已核准数字，本页与价目表同步公布。",
+        "本页公布的就是办公室实际在用的阶梯。5 台以下不变；5–9 台每段自身价格减 5%，10–19 台减 10%；之后百分比逐档加深：20–49 台 15%、50–99 台 20%、100 台起 25%，各档绝不叠加。每一栏都是该匹数段自身价格减去该档百分比，本页与价目表同步公布。",
         "真实工程里最关键的是混合机队。一间店铺有 4 台 1.0–1.5 HP 加 2 台 2.0–2.5 HP，不是「6 台按小匹数价」——每台按自己的价格行计费、再加总，报价单上两条线都要写出来。",
       ],
       ladderTitle: "完整阶梯，逐匹数段列出",
-      ladderNote: "每台、每次上门，以马币计。1–4 至 50–99 出自已核准阶梯；100 台以上只做书面报价。",
+      ladderNote: "每台、每次上门，以马币计。每一栏为该匹数段自身价格减去该档百分比，100 台起为 25%，并以书面报价确认。",
       ladderCaption: "壁挂机",
       bulkTitle: "到 20 台时改变什么",
       bulkBody:
-        "20 台起折扣停止，固定批量价接手：1.0–1.5 HP 常规保养每台 RM 105、化学清洗 RM 140，较大匹数段有各自的固定行。50 台再降一档。超过 99 台，诚实的答案是先看现场再书面报价——车程、停车、进出条件与需要几名技师，比台数更能左右成本。",
+        "20 台起折扣加深到 15%：1.0–1.5 HP 常规保养每台 RM 102、化学清洗 RM 136，较大匹数段同样按自身价格减 15%。50 台为 20%，100 台起 25%，并以书面报价确认——因为车程、停车、进出条件与所需技师人数，比台数更能左右成本。",
       quoteEyebrow: "书面报价",
       quoteTitle: "发来台数与匹数组合",
       quoteBody:
@@ -373,7 +373,7 @@ export const bulkSystemCopy: Record<BulkSystemKey, Record<Locale, BulkSystemCopy
       stepsTitle: "批量壁挂工程怎么预约",
       steps: [
         { title: "报数量与匹数", body: "提供各匹数段的台数与地址，出发前先确认适用档位。" },
-        { title: "需要时先看现场", body: "100 台起或进出条件特殊时先勘查现场——书面报价就以它为依据。" },
+        { title: "需要时先看现场", body: "100 台起或进出条件特殊时先勘查现场——公式给出方向，书面报价以现场为依据。" },
         { title: "一次排期完成", body: "按约定窗口分配技师，按顺序作业，不漏台。" },
         { title: "逐台记录与发票", body: "每台独立读数行，发票注明匹数段与档位。" },
       ],
@@ -384,11 +384,11 @@ export const bulkSystemCopy: Record<BulkSystemKey, Record<Locale, BulkSystemCopy
       ],
       faqTitle: "壁挂批量常见问题",
       faqs: [
-        { question: "壁挂批量保养多少钱？", answer: "20–49 台：1.0–1.5 HP 常规保养每台 RM 105、化学清洗 RM 140；2.0–2.5 HP 为 RM 123 与 RM 184，3.0–3.5 HP 为 RM 149 与 RM 219。50–99 台再降一档，各段按自己的价格行计算。" },
+        { question: "壁挂批量保养多少钱？", answer: "20–49 台为 15% 折扣：1.0–1.5 HP 常规保养每台 RM 102、化学清洗 RM 136；2.0–2.5 HP 为 RM 119 与 RM 179，3.0–3.5 HP 为 RM 145 与 RM 213。50–99 台 20%，100 台起 25%，各段按自身标准价计算。" },
         { question: "百分比折扣会和批量价叠加吗？", answer: "不会。5–9 台减 5%，10–19 台减 10%；20 台起固定批量价完全取代折扣，两者绝不相加。" },
         { question: "同一工程可以混合匹数吗？", answer: "可以，而且多数工程都是混合的。每台按自己匹数段的价计费，数量相加，绝不因为同栋楼就按小匹数计。" },
-        { question: "为什么 100 台只能书面报价？", answer: "到那个规模，成本取决于进出条件、停车、电梯预约、技师人数与工期，任何单一每台价格都无法诚实承担。" },
-        { question: "化学清洗批量也便宜吗？", answer: "是，但走自己的行：20–49 台时 1.0–1.5 HP 为 RM 140、2.0–2.5 HP 为 RM 184、3.0–3.5 HP 为 RM 219。保养与清洗的台数绝不合并凑档。" },
+        { question: "100 台起为什么还要书面报价？", answer: "单价是 band 自身价格减 25%，但到那个规模，成本还取决于进出条件、停车、电梯预约、技师人数与工期，所以最终金额由书面报价确认。" },
+        { question: "化学清洗批量也便宜吗？", answer: "是，按自身价格：20–49 台时 1.0–1.5 HP 为 RM 136、2.0–2.5 HP 为 RM 179、3.0–3.5 HP 为 RM 213。保养与清洗的台数绝不合并凑档。" },
       ],
       relatedTitle: "相关页面",
       related: [
@@ -431,12 +431,12 @@ export const bulkSystemCopy: Record<BulkSystemKey, Record<Locale, BulkSystemCopy
       lead:
         "Cassette fleets are quoted separately from wall units and always will be: the rates are their own, the bands run to 6.0 HP, and the labour is a ceiling job with tiles, hangers and a condensate pump rather than a bracket on a wall.",
       intro: [
-        "The published cassette rates start at RM 140 per unit at fifty or more units for a 1.0–1.5 HP normal service, and RM 145 at twenty to forty-nine. A 4.0–6.0 HP cassette is RM 265 in the twenty-unit tier — it is a bigger machine, it takes longer, and it is never charged at the small band's rate just because it sits in the same ceiling.",
+        "The published cassette rates run at 15% off at 20–49 units and 20% at 50–99, so a 1.0–1.5 HP normal service is RM 136 per unit at twenty to forty-nine and RM 128 at fifty or more. A 4.0–6.0 HP cassette is RM 247 in the twenty-unit tier — it is a bigger machine, it takes longer, and it is never charged at the small band's rate just because it sits in the same ceiling.",
         "What makes a cassette job different at volume is access. Forty cassettes across two office floors is a lift booking, a bay-by-bay plan, protection for the floor below and a working window that does not cost the tenant a day of business. That is planned before the price is confirmed, not discovered on the day.",
       ],
       ladderTitle: "The cassette ladder, all four bands",
       ladderNote:
-        "Per unit, one visit, Ringgit Malaysia. 20–49 and 50–99 are the approved fixed rates; 100 units and above are quoted in writing after a site check.",
+        "Per unit, one visit, Ringgit Malaysia. Each column is the band's own rate less the tier's percentage — 15% at 20–49, 20% at 50–99 and 25% from 100 units, where a written quotation after a site check confirms the job.",
       ladderCaption: "Ceiling cassette",
       bulkTitle: "Why the cassette rate is not the wall rate",
       bulkBody:
@@ -523,7 +523,7 @@ export const bulkSystemCopy: Record<BulkSystemKey, Record<Locale, BulkSystemCopy
         {
           question: "How much is bulk cassette servicing?",
           answer:
-            "At 20–49 units: RM 145 for 1.0–1.5 HP, RM 180 for 2.0–2.5 HP, RM 210 for 3.0–3.5 HP and RM 265 for 4.0–6.0 HP. At 50–99 units: RM 140, RM 175, RM 200 and RM 255. Chemical wash has its own published rows.",
+            "At 20–49 units: RM 136 for 1.0–1.5 HP, RM 170 for 2.0–2.5 HP, RM 196 for 3.0–3.5 HP and RM 247 for 4.0–6.0 HP. At 50–99 units: RM 128, RM 160, RM 184 and RM 232. Chemical wash is priced from its own standard rate on the same ladder.",
         },
         {
           question: "Are cassette bulk rates the same as wall bulk rates?",
@@ -584,7 +584,7 @@ export const bulkSystemCopy: Record<BulkSystemKey, Record<Locale, BulkSystemCopy
       lead:
         "Armada cassette dinilai berasingan daripada unit dinding dan akan kekal begitu: kadarnya sendiri, kelasnya hingga 6.0 HP, dan kerjanya kerja siling dengan panel, rod gantung dan pam kondensat — bukan braket di dinding.",
       intro: [
-        "Kadar pukal cassette bermula RM 140 seunit pada lima puluh unit ke atas untuk servis biasa 1.0–1.5 HP, dan RM 145 pada dua puluh hingga empat puluh sembilan. Cassette 4.0–6.0 HP ialah RM 265 dalam peringkat dua puluh unit — mesin lebih besar, kerja lebih lama, dan tidak pernah dicaj pada kadar kelas kecil semata-mata kerana berada dalam siling yang sama.",
+        "Kadar pukal cassette ialah 15% diskaun pada 20–49 unit dan 20% pada 50–99, jadi servis biasa 1.0–1.5 HP ialah RM 136 seunit pada dua puluh hingga empat puluh sembilan dan RM 128 pada lima puluh ke atas. Cassette 4.0–6.0 HP ialah RM 247 dalam peringkat dua puluh unit — mesin lebih besar, kerja lebih lama, dan tidak pernah dicaj pada kadar kelas kecil semata-mata kerana berada dalam siling yang sama.",
         "Yang membezakan kerja cassette secara pukal ialah akses. Empat puluh cassette di dua tingkat pejabat bermakna tempahan lif, pelan mengikut seksyen, perlindungan lantai di bawah dan tetingkap kerja yang tidak merugikan penyewa sehari perniagaan.",
       ],
       ladderTitle: "Tangga cassette, keempat-empat kelas",
@@ -637,7 +637,7 @@ export const bulkSystemCopy: Record<BulkSystemKey, Record<Locale, BulkSystemCopy
       ],
       faqTitle: "Soalan pukal cassette",
       faqs: [
-        { question: "Berapa kos servis pukal cassette?", answer: "Pada 20–49 unit: RM 145 untuk 1.0–1.5 HP, RM 180 untuk 2.0–2.5 HP, RM 210 untuk 3.0–3.5 HP dan RM 265 untuk 4.0–6.0 HP. Pada 50–99 unit: RM 140, RM 175, RM 200 dan RM 255. Cuci kimia ada barisnya sendiri." },
+        { question: "Berapa kos servis pukal cassette?", answer: "Pada 20–49 unit: RM 136 untuk 1.0–1.5 HP, RM 170 untuk 2.0–2.5 HP, RM 196 untuk 3.0–3.5 HP dan RM 247 untuk 4.0–6.0 HP. Pada 50–99 unit: RM 128, RM 160, RM 184 dan RM 232. Cuci kimia dikira daripada kadar standardnya pada tangga yang sama." },
         { question: "Adakah kadar cassette sama dengan unit dinding?", answer: "Tidak, dan tidak pernah dipuratakan. Cassette ialah kerja siling dengan panel, pam dan ruang; tangga dinding tidak terpakai, dan sebaliknya." },
         { question: "Boleh kerja selepas waktu pejabat?", answer: "Boleh. Untuk pejabat dan klinik, kebanyakan kerja cassette dibuat selepas tutup atau hujung minggu, mengikut seksyen." },
         { question: "Jika ada cassette 5.0 HP dan 1.5 HP?", answer: "Setiap unit dicaj pada baris kelasnya sendiri. Siling bercampur biasa berlaku di pejabat yang diperluas, dan laporan menyenaraikan setiap unit mengikut tingkat dan kedudukan." },
@@ -675,17 +675,17 @@ export const bulkSystemCopy: Record<BulkSystemKey, Record<Locale, BulkSystemCopy
     zh: {
       title: "天花卡式机批量保养 RM 140 起每台",
       description:
-        "天花卡式机批量保养：20–49 台与 50–99 台按四个匹数段（最高 6.0 HP）公布每台价格，含进出、面板与水泵作业。100 台起书面报价。",
+        "天花卡式机批量保养：按四个匹数段（最高 6.0 HP）公布每台价格，20–49 台减 15%、50–99 台减 20%、100 台起减 25%，含进出、面板与水泵作业。",
       eyebrow: "批量 · 天花卡式机",
       h1: "天花卡式机批量保养，四个匹数段齐备",
       lead:
         "卡式机机队与壁挂机分开计价，以后也是如此：自己的价格、匹数段最高到 6.0 HP，而且是天花板工程——面板、吊杆与冷凝水泵，不是墙上一块支架。",
       intro: [
-        "卡式机批量价从 50 台以上的 1.0–1.5 HP 常规保养每台 RM 140 起，20–49 台为 RM 145。4.0–6.0 HP 卡式机在 20 台档为 RM 265——机器更大、耗时更长，绝不因为同一个天花就按小匹数计费。",
+        "卡式机批量价为 20–49 台减 15%、50–99 台减 20%，即 1.0–1.5 HP 常规保养每台 RM 136（20–49 台）与 RM 128（50 台以上）。4.0–6.0 HP 卡式机在 20 台档为 RM 247——机器更大、耗时更长，绝不因为同一个天花就按小匹数计费。",
         "卡式机批量作业真正的难点是进出条件。两层办公室共 40 台，意味着电梯预约、分区施工计划、下层地面保护，以及一个不让租户损失一天营业的施工窗口。",
       ],
       ladderTitle: "卡式机阶梯，四个匹数段",
-      ladderNote: "每台、每次上门，以马币计。20–49 与 50–99 为已核准固定价；100 台起现场查看后书面报价。",
+      ladderNote: "每台、每次上门，以马币计。每一栏为该匹数段自身价格减去该档百分比——20–49 台 15%、50–99 台 20%、100 台起 25%，并在现场查看后以书面报价确认。",
       ladderCaption: "天花卡式机",
       bulkTitle: "为什么卡式机价不等于壁挂机价",
       bulkBody:
@@ -695,7 +695,7 @@ export const bulkSystemCopy: Record<BulkSystemKey, Record<Locale, BulkSystemCopy
       quoteBody:
         "改变卡式机成本的是进出条件，而不只是台数：天花高度、电梯安排、非营业时间施工，以及分层怎么排。把这些告诉我们，我们会书面报出一个方案价。",
       exampleTitle: "40 台卡式机的一层办公室",
-      exampleIntro: "一层 40 台、打烊后施工：每个匹数段各自套用 20–49 台档的固定价。",
+      exampleIntro: "一层 40 台、打烊后施工：每个匹数段各自套用 20–49 台档的 15% 折扣。",
       exampleNote: "面板复装、水泵测试与排水实测都含在每一行里；面板开口以外的天花板工程不含，动工前另行报价。",
       cardsTitle: "超过 99 台卡式机",
       cardsIntro: "100 台起，卡式机工程变成一个方案：进出计划、电梯预约、逐层排期与书面价格。",
@@ -729,7 +729,7 @@ export const bulkSystemCopy: Record<BulkSystemKey, Record<Locale, BulkSystemCopy
       ],
       faqTitle: "卡式机批量常见问题",
       faqs: [
-        { question: "卡式机批量保养多少钱？", answer: "20–49 台：1.0–1.5 HP RM 145、2.0–2.5 HP RM 180、3.0–3.5 HP RM 210、4.0–6.0 HP RM 265。50–99 台：RM 140、RM 175、RM 200、RM 255。化学清洗另有自己的价格行。" },
+        { question: "卡式机批量保养多少钱？", answer: "20–49 台：1.0–1.5 HP RM 136、2.0–2.5 HP RM 170、3.0–3.5 HP RM 196、4.0–6.0 HP RM 247。50–99 台：RM 128、RM 160、RM 184、RM 232。化学清洗按同一条阶梯由自身标准价计算。" },
         { question: "卡式机批量价与壁挂机一样吗？", answer: "不一样，也绝不平均。卡式机是有面板、水泵与天花空间的工程，壁挂阶梯不适用，反之亦然。" },
         { question: "可以非营业时间做吗？", answer: "可以。办公室与诊所的卡式机工程多安排在打烊后或周末，分区完成。" },
         { question: "有 5.0 HP 也有 1.5 HP 怎么办？", answer: "每台按自己匹数段的价格行计费。逐步扩建的办公室常有混合天花，报告会按楼层与位置列出每台的匹数段。" },

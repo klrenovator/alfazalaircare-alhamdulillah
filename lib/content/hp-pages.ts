@@ -116,7 +116,7 @@ export const hpPageCopy: Record<HpPageKey, Record<Locale, HpPageCopy>> = {
       ],
       bulkTitle: "Bulk rates for this band",
       bulkBody:
-        "The published ladder for 1.0–1.5 HP, per unit. From 20 units the bulk rate replaces the percentage discount entirely; from 100 units the job is quoted in writing after a site check.",
+        "The published ladder for 1.0–1.5 HP, per unit. From 20 units the percentage deepens to 15%, then 20% at 50–99 and 25% from 100 units, where a written quotation after a site check confirms the job.",
       bulkColumnUnits: "Units",
       bulkColumnService: "Normal servicing",
       bulkColumnWash: "Chemical wash",
@@ -311,7 +311,7 @@ export const hpPageCopy: Record<HpPageKey, Record<Locale, HpPageCopy>> = {
       ],
       bulkTitle: "本档批量价",
       bulkBody:
-        "1.0–1.5 匹的已公布单价阶梯。20 台起批量价完全取代百分比折扣；100 台起在实地勘查后书面报价。",
+        "1.0–1.5 匹的已公布单价阶梯。20 台起百分比逐档加深：20–49 台 15%、50–99 台 20%、100 台起 25%，并在实地勘查后以书面报价确认。",
       bulkColumnUnits: "台数",
       bulkColumnService: "常规保养",
       bulkColumnWash: "化学清洗",
@@ -412,7 +412,7 @@ export const hpPageCopy: Record<HpPageKey, Record<Locale, HpPageCopy>> = {
       ],
       bulkTitle: "Bulk rates for this band",
       bulkBody:
-        "The published ladder for 2.0–2.5 HP, per unit. Same tiers as every wall band: 5 per cent at 5–9 units, 10 per cent at 10–19, fixed bulk rates at 20–49 and 50–99, written quotation from 100.",
+        "The published ladder for 2.0–2.5 HP, per unit. Same tiers as every wall band: 5% at 5–9 units, 10% at 10–19, 15% at 20–49, 20% at 50–99 and 25% from 100 units, confirmed in writing.",
       bulkColumnUnits: "Units",
       bulkColumnService: "Normal servicing",
       bulkColumnWash: "Chemical wash",
@@ -510,7 +510,7 @@ export const hpPageCopy: Record<HpPageKey, Record<Locale, HpPageCopy>> = {
       ],
       bulkTitle: "Kadar pukal untuk kelas ini",
       bulkBody:
-        "Tangga kadar yang diterbitkan untuk 2.0–2.5 HP, seunit. Tahap yang sama seperti setiap kelas dinding: 5 peratus pada 5–9 unit, 10 peratus pada 10–19, kadar pukal tetap pada 20–49 dan 50–99, sebut harga bertulis dari 100.",
+        "Tangga kadar yang diterbitkan untuk 2.0–2.5 HP, seunit. Tahap yang sama seperti setiap kelas dinding: 5% pada 5–9 unit, 10% pada 10–19, 15% pada 20–49, 20% pada 50–99 dan 25% dari 100 unit, disahkan secara bertulis.",
       bulkColumnUnits: "Unit",
       bulkColumnService: "Servis biasa",
       bulkColumnWash: "Cuci kimia",
@@ -607,7 +607,7 @@ export const hpPageCopy: Record<HpPageKey, Record<Locale, HpPageCopy>> = {
       ],
       bulkTitle: "本档批量价",
       bulkBody:
-        "2.0–2.5 匹的已公布单价阶梯。与所有壁挂档相同：5–9 台 5%，10–19 台 10%，20–49 与 50–99 台为固定批量价，100 台起书面报价。",
+        "2.0–2.5 匹的已公布单价阶梯。与所有壁挂档相同：5–9 台 5%，10–19 台 10%，20–49 台 15%，50–99 台 20%，100 台起 25%，并附书面确认。",
       bulkColumnUnits: "台数",
       bulkColumnService: "常规保养",
       bulkColumnWash: "化学清洗",
@@ -708,7 +708,7 @@ export const hpPageCopy: Record<HpPageKey, Record<Locale, HpPageCopy>> = {
       ],
       bulkTitle: "Bulk rates for this band",
       bulkBody:
-        "The published ladder for 3.0–3.5 HP, per unit. The tiers match every other wall band; from 100 units the job is quoted in writing after a site check.",
+        "The published ladder for 3.0–3.5 HP, per unit. The tiers match every other wall band — 5%, 10%, 15%, 20% and 25% from 100 units — and a written quotation after a site check confirms the job.",
       bulkColumnUnits: "Units",
       bulkColumnService: "Normal servicing",
       bulkColumnWash: "Chemical wash",
@@ -903,7 +903,7 @@ export const hpPageCopy: Record<HpPageKey, Record<Locale, HpPageCopy>> = {
       ],
       bulkTitle: "本档批量价",
       bulkBody:
-        "3.0–3.5 匹的已公布单价阶梯，档位与所有壁挂档一致；100 台起在实地勘查后书面报价。",
+        "3.0–3.5 匹的已公布单价阶梯，档位与所有壁挂档一致：5%、10%、15%、20%、100 台起 25%，并在实地勘查后以书面报价确认。",
       bulkColumnUnits: "台数",
       bulkColumnService: "常规保养",
       bulkColumnWash: "化学清洗",
@@ -1005,7 +1005,7 @@ export const hpPageCopy: Record<HpPageKey, Record<Locale, HpPageCopy>> = {
       ],
       bulkTitle: "Bulk rates for this band",
       bulkBody:
-        "The published cassette ladder for 1.0–1.5 HP, per unit. 20–49 and 50–99 are the owner's fixed bulk rates; from 100 units the job is quoted in writing after a site check.",
+        "The published cassette ladder for 1.0–1.5 HP, per unit. 20–49 takes 15% off, 50–99 takes 20% and 100 units and above take 25%, with the job confirmed in writing after a site check.",
       bulkColumnUnits: "Units",
       bulkColumnService: "Normal servicing",
       bulkColumnWash: "Chemical wash",
@@ -1105,7 +1105,7 @@ export const hpPageCopy: Record<HpPageKey, Record<Locale, HpPageCopy>> = {
       ],
       bulkTitle: "Kadar pukal untuk kelas ini",
       bulkBody:
-        "Tangga kadar cassette yang diterbitkan untuk 1.0–1.5 HP, seunit. 20–49 dan 50–99 ialah kadar pukal tetap pemilik; dari 100 unit kerja disebut harga secara bertulis selepas pemeriksaan tapak.",
+        "Tangga kadar cassette yang diterbitkan untuk 1.0–1.5 HP, seunit. 20–49 memberi diskaun 15%, 50–99 20% dan 100 unit ke atas 25%, dengan kerja disahkan secara bertulis selepas pemeriksaan tapak.",
       bulkColumnUnits: "Unit",
       bulkColumnService: "Servis biasa",
       bulkColumnWash: "Cuci kimia",
@@ -1204,7 +1204,7 @@ export const hpPageCopy: Record<HpPageKey, Record<Locale, HpPageCopy>> = {
       ],
       bulkTitle: "本档批量价",
       bulkBody:
-        "1.0–1.5 匹的已公布卡式阶梯，每台单价。20–49 与 50–99 是业主定的固定批量价；100 台起在实地勘查后书面报价。",
+        "1.0–1.5 匹的已公布卡式阶梯，每台单价。20–49 台减 15%、50–99 台减 20%、100 台起减 25%，并在实地勘查后以书面报价确认。",
       bulkColumnUnits: "台数",
       bulkColumnService: "常规保养",
       bulkColumnWash: "化学清洗",
@@ -1306,7 +1306,7 @@ export const hpPageCopy: Record<HpPageKey, Record<Locale, HpPageCopy>> = {
       ],
       bulkTitle: "Bulk rates for this band",
       bulkBody:
-        "The published cassette ladder for 2.0–2.5 HP, per unit. 20–49 and 50–99 are the owner's fixed bulk rates; from 100 units the job is quoted in writing after a site check.",
+        "The published cassette ladder for 2.0–2.5 HP, per unit. 20–49 takes 15% off, 50–99 takes 20% and 100 units and above take 25%, with the job confirmed in writing after a site check.",
       bulkColumnUnits: "Units",
       bulkColumnService: "Normal servicing",
       bulkColumnWash: "Chemical wash",
@@ -1406,7 +1406,7 @@ export const hpPageCopy: Record<HpPageKey, Record<Locale, HpPageCopy>> = {
       ],
       bulkTitle: "Kadar pukal untuk kelas ini",
       bulkBody:
-        "Tangga kadar cassette yang diterbitkan untuk 2.0–2.5 HP, seunit. 20–49 dan 50–99 ialah kadar pukal tetap pemilik; dari 100 unit kerja disebut harga secara bertulis selepas pemeriksaan tapak.",
+        "Tangga kadar cassette yang diterbitkan untuk 2.0–2.5 HP, seunit. 20–49 memberi diskaun 15%, 50–99 20% dan 100 unit ke atas 25%, dengan kerja disahkan secara bertulis selepas pemeriksaan tapak.",
       bulkColumnUnits: "Unit",
       bulkColumnService: "Servis biasa",
       bulkColumnWash: "Cuci kimia",
@@ -1505,7 +1505,7 @@ export const hpPageCopy: Record<HpPageKey, Record<Locale, HpPageCopy>> = {
       ],
       bulkTitle: "本档批量价",
       bulkBody:
-        "2.0–2.5 匹的已公布卡式阶梯，每台单价。20–49 与 50–99 是业主定的固定批量价；100 台起在实地勘查后书面报价。",
+        "2.0–2.5 匹的已公布卡式阶梯，每台单价。20–49 台减 15%、50–99 台减 20%、100 台起减 25%，并在实地勘查后以书面报价确认。",
       bulkColumnUnits: "台数",
       bulkColumnService: "常规保养",
       bulkColumnWash: "化学清洗",
@@ -1607,7 +1607,7 @@ export const hpPageCopy: Record<HpPageKey, Record<Locale, HpPageCopy>> = {
       ],
       bulkTitle: "Bulk rates for this band",
       bulkBody:
-        "The published cassette ladder for 3.0–3.5 HP, per unit. 20–49 and 50–99 are the owner's fixed bulk rates; from 100 units the job is quoted in writing after a site check.",
+        "The published cassette ladder for 3.0–3.5 HP, per unit. 20–49 takes 15% off, 50–99 takes 20% and 100 units and above take 25%, with the job confirmed in writing after a site check.",
       bulkColumnUnits: "Units",
       bulkColumnService: "Normal servicing",
       bulkColumnWash: "Chemical wash",
@@ -1707,7 +1707,7 @@ export const hpPageCopy: Record<HpPageKey, Record<Locale, HpPageCopy>> = {
       ],
       bulkTitle: "Kadar pukal untuk kelas ini",
       bulkBody:
-        "Tangga kadar cassette yang diterbitkan untuk 3.0–3.5 HP, seunit. 20–49 dan 50–99 ialah kadar pukal tetap pemilik; dari 100 unit kerja disebut harga secara bertulis selepas pemeriksaan tapak.",
+        "Tangga kadar cassette yang diterbitkan untuk 3.0–3.5 HP, seunit. 20–49 memberi diskaun 15%, 50–99 20% dan 100 unit ke atas 25%, dengan kerja disahkan secara bertulis selepas pemeriksaan tapak.",
       bulkColumnUnits: "Unit",
       bulkColumnService: "Servis biasa",
       bulkColumnWash: "Cuci kimia",
@@ -1806,7 +1806,7 @@ export const hpPageCopy: Record<HpPageKey, Record<Locale, HpPageCopy>> = {
       ],
       bulkTitle: "本档批量价",
       bulkBody:
-        "3.0–3.5 匹的已公布卡式阶梯，每台单价。20–49 与 50–99 是业主定的固定批量价；100 台起在实地勘查后书面报价。",
+        "3.0–3.5 匹的已公布卡式阶梯，每台单价。20–49 台减 15%、50–99 台减 20%、100 台起减 25%，并在实地勘查后以书面报价确认。",
       bulkColumnUnits: "台数",
       bulkColumnService: "常规保养",
       bulkColumnWash: "化学清洗",
@@ -1908,7 +1908,7 @@ export const hpPageCopy: Record<HpPageKey, Record<Locale, HpPageCopy>> = {
       ],
       bulkTitle: "Bulk rates for this band",
       bulkBody:
-        "The published cassette ladder for 4.0–6.0 HP, per unit. 20–49 and 50–99 are the owner's fixed bulk rates; from 100 units the job is quoted in writing after a site check.",
+        "The published cassette ladder for 4.0–6.0 HP, per unit. 20–49 takes 15% off, 50–99 takes 20% and 100 units and above take 25%, with the job confirmed in writing after a site check.",
       bulkColumnUnits: "Units",
       bulkColumnService: "Normal servicing",
       bulkColumnWash: "Chemical wash",
@@ -2008,7 +2008,7 @@ export const hpPageCopy: Record<HpPageKey, Record<Locale, HpPageCopy>> = {
       ],
       bulkTitle: "Kadar pukal untuk kelas ini",
       bulkBody:
-        "Tangga kadar cassette yang diterbitkan untuk 4.0–6.0 HP, seunit. 20–49 dan 50–99 ialah kadar pukal tetap pemilik; dari 100 unit kerja disebut harga secara bertulis selepas pemeriksaan tapak.",
+        "Tangga kadar cassette yang diterbitkan untuk 4.0–6.0 HP, seunit. 20–49 memberi diskaun 15%, 50–99 20% dan 100 unit ke atas 25%, dengan kerja disahkan secara bertulis selepas pemeriksaan tapak.",
       bulkColumnUnits: "Unit",
       bulkColumnService: "Servis biasa",
       bulkColumnWash: "Cuci kimia",
@@ -2107,7 +2107,7 @@ export const hpPageCopy: Record<HpPageKey, Record<Locale, HpPageCopy>> = {
       ],
       bulkTitle: "本档批量价",
       bulkBody:
-        "4.0–6.0 匹的已公布卡式阶梯，每台单价。20–49 与 50–99 是业主定的固定批量价；100 台起在实地勘查后书面报价。",
+        "4.0–6.0 匹的已公布卡式阶梯，每台单价。20–49 台减 15%、50–99 台减 20%、100 台起减 25%，并在实地勘查后以书面报价确认。",
       bulkColumnUnits: "台数",
       bulkColumnService: "常规保养",
       bulkColumnWash: "化学清洗",

@@ -80,7 +80,7 @@ export const cassetteServiceCopy: Record<UnitServiceKey, Record<Locale, UnitServ
         {
           question: "How much is ceiling cassette servicing?",
           answer:
-            "RM 160 for 1.0–1.5 HP, RM 200 for 2.0–2.5 HP, RM 230 for 3.0–3.5 HP and RM 290 for 4.0–6.0 HP, per unit for one visit. Five to nine units take 5% off and ten to nineteen take 10%; from 20 units the published cassette bulk rate applies — RM 145 for a 1.0–1.5 HP unit at 20–49, and RM 140 at 50–99.",
+            "RM 160 for 1.0–1.5 HP, RM 200 for 2.0–2.5 HP, RM 230 for 3.0–3.5 HP and RM 290 for 4.0–6.0 HP, per unit for one visit. Five to nine units take 5% off and ten to nineteen take 10%; from 20 units the ladder continues at 15%, then 20% at 50–99 and 25% from 100 — so a 1.0–1.5 HP cassette is RM 136 at 20–49 units, RM 128 at 50–99 and RM 120 from 100, with a written quotation confirming the job.",
         },
         {
           question: "How long does a cassette service take?",
@@ -163,7 +163,7 @@ export const cassetteServiceCopy: Record<UnitServiceKey, Record<Locale, UnitServ
       ],
       faqTitle: "Soalan servis cassette",
       faqs: [
-        { question: "Berapa kos servis cassette siling?", answer: "RM 160 untuk 1.0–1.5 HP, RM 200 untuk 2.0–2.5 HP, RM 230 untuk 3.0–3.5 HP dan RM 290 untuk 4.0–6.0 HP, seunit untuk satu lawatan. 5–9 unit diskaun 5% dan 10–19 unit 10%; dari 20 unit kadar pukal cassette yang diterbitkan terpakai — RM 145 untuk 1.0–1.5 HP pada 20–49 unit, dan RM 140 pada 50–99." },
+        { question: "Berapa kos servis cassette siling?", answer: "RM 160 untuk 1.0–1.5 HP, RM 200 untuk 2.0–2.5 HP, RM 230 untuk 3.0–3.5 HP dan RM 290 untuk 4.0–6.0 HP, seunit untuk satu lawatan. 5–9 unit diskaun 5% dan 10–19 unit 10%; dari 20 unit tangga diteruskan pada 15%, kemudian 20% pada 50–99 dan 25% dari 100 unit — jadi cassette 1.0–1.5 HP ialah RM 136 pada 20–49 unit, RM 128 pada 50–99 dan RM 120 dari 100 unit, dengan sebut harga bertulis mengesahkan kerja." },
         { question: "Berapa lama servis cassette?", answer: "60–90 minit seunit. Panel, ujian pam dan pemasangan semula menjadikannya lebih lama daripada servis unit dinding kapasiti sama." },
         { question: "Perlukah siling dibuka?", answer: "Tidak. Servis dibuat melalui bukaan panel. Membuka ruang siling hanya perlu untuk pemasangan, overhaul atau penggantian pam, dan ia disebut harga berasingan." },
         { question: "Bagaimana jika pam rosak?", answer: "Kami tunjukkan keputusan ujian dan sebut harga penggantian. Ia tidak termasuk dalam harga servis kerana pam yang berfungsi tidak perlukan alat ganti." },
@@ -227,7 +227,7 @@ export const cassetteServiceCopy: Record<UnitServiceKey, Record<Locale, UnitServ
       ],
       faqTitle: "卡式机保养常见问题",
       faqs: [
-        { question: "卡式机保养多少钱？", answer: "1.0–1.5 HP RM 160、2.0–2.5 HP RM 200、3.0–3.5 HP RM 230、4.0–6.0 HP RM 290，每台每次上门。5–9 台减 5%、10–19 台减 10%；20 台起适用已公布的卡式机批量价——20–49 台时 1.0–1.5 HP 每台 RM 145，50–99 台为 RM 140。" },
+        { question: "卡式机保养多少钱？", answer: "1.0–1.5 HP RM 160、2.0–2.5 HP RM 200、3.0–3.5 HP RM 230、4.0–6.0 HP RM 290，每台每次上门。5–9 台减 5%、10–19 台减 10%；20 台起阶梯继续：20–49 台 15%、50–99 台 20%、100 台起 25%——1.0–1.5 HP 卡式机即 RM 136、RM 128、RM 120，最终以书面报价确认。" },
         { question: "需要多长时间？", answer: "每台 60–90 分钟。面板、水泵测试与复装，使它比同匹数的壁挂机保养更久。" },
         { question: "需要打开天花板吗？", answer: "不需要。保养从面板开口进行。打开天花空间只用于安装、大修或更换水泵，那些另行报价。" },
         { question: "水泵坏了怎么办？", answer: "我们会给你看测试结果并报更换价格。它不包含在保养价里，因为正常的泵不需要换零件；但每次上门都会测试。" },
@@ -334,7 +334,7 @@ export const cassetteServiceCopy: Record<UnitServiceKey, Record<Locale, UnitServ
         {
           question: "Can you wash several cassettes in one night?",
           answer:
-            "Yes, and it is how most offices are done — after hours, bay by bay, so every unit is back before opening. From 20 units the published cassette bulk rates apply, and from 100 units the job is quoted in writing after a site check.",
+            "Yes, and it is how most offices are done — after hours, bay by bay, so every unit is back before opening. From 20 units the percentage ladder carries on at 15%, then 20% at 50–99 and 25% from 100, where a written quotation after a site check confirms the job.",
         },
         {
           question: "Does a wash stop water leaking into the ceiling?",

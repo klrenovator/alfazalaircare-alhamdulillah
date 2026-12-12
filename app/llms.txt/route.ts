@@ -70,7 +70,7 @@ function quantitySection(): string[] {
     standard: "Standard rate",
     percent: "Percentage off the standard rate",
     fixed: "Fixed bulk rate",
-    custom: "Quotation only",
+    custom: "25% off the standard rate",
     corporate: "Corporate quotation only",
     enterprise: "Enterprise quotation only",
   };
@@ -122,7 +122,7 @@ function quantitySection(): string[] {
     "",
     cassetteBulkMeta.basis,
     "",
-    "| Capacity | 5–9 (5% off) | 10–19 (10% off) | 20–49 (fixed) | 50–99 (fixed) | 100+ |",
+    "| Capacity | 5–9 (5% off) | 10–19 (10% off) | 20–49 (15% off) | 50–99 (20% off) | 100+ (25% off) |",
     "| --- | --- | --- | --- | --- | --- |",
   );
   for (const capacity of cassetteBulkCapacities) {
@@ -134,7 +134,7 @@ function quantitySection(): string[] {
         : QUOTATION;
     };
     lines.push(
-      `| ${capacity.label} | ${cell("discount-5")} | ${cell("discount-10")} | ${cell("bulk-20")} | ${cell("bulk-50")} | ${QUOTATION} |`,
+      `| ${capacity.label} | ${cell("discount-5")} | ${cell("discount-10")} | ${cell("bulk-20")} | ${cell("bulk-50")} | ${cell("custom-100")} |`,
     );
   }
   lines.push(

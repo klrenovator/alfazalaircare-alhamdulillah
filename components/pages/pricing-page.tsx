@@ -389,17 +389,17 @@ function ItemTable({
 const bulkCallout = {
   en: {
     title: "Servicing a whole building?",
-    body: "From 20 units, fixed bulk rates apply: RM 105 per unit for a normal service and RM 140 for a chemical wash on the 20–49 band, with a written quotation from 100 units.",
+    body: "From 20 units the tier is 15% off: RM 102 per unit for a normal service and RM 136 for a chemical wash on a 1.0–1.5 HP wall unit, then 20% at 50–99 and 25% from 100 units, where a written quotation confirms the job.",
     cta: "See bulk servicing rates",
   },
   ms: {
     title: "Menservis seluruh bangunan?",
-    body: "Dari 20 unit, kadar pukal tetap terpakai: RM 105 seunit untuk servis biasa dan RM 140 untuk cuci kimia pada jalur 20–49, dengan sebut harga bertulis dari 100 unit.",
+    body: "Dari 20 unit lapisan ialah 15% diskaun: RM 102 seunit untuk servis biasa dan RM 136 untuk cuci kimia pada unit dinding 1.0–1.5 HP, kemudian 20% pada 50–99 dan 25% dari 100 unit, dengan sebut harga bertulis mengesahkan kerja.",
     cta: "Lihat kadar servis pukal",
   },
   zh: {
     title: "要保养整栋楼？",
-    body: "从 20 台起适用固定批量价：20–49 台常规保养 RM 105／台、化学清洗 RM 140／台，100 台以上提供书面报价。",
+    body: "从 20 台起为 15% 折扣：1.0–1.5 HP 壁挂机常规保养 RM 102／台、化学清洗 RM 136／台；50–99 台 20%，100 台起 25%，并以书面报价确认。",
     cta: "查看批量保养价格",
   },
 };

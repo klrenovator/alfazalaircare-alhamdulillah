@@ -77,6 +77,7 @@ type CassetteJson = {
     min: number;
     max: number | null;
     pricing: string;
+    discountPercent?: number;
     fixed?: Record<string, { servicing: number; chemicalWash: number }>;
   }[];
 };
@@ -136,14 +137,17 @@ export function cassetteQuantityTiers(
   }));
 
   const bulk = json.bulkTiers.map((tier): CassetteTier => {
-    const pinned = tier.fixed?.[capacityId];
+    const percent = tier.discountPercent ?? 0;
     return {
       id: tier.id as CassetteTierId,
       min: tier.min,
       max: tier.max,
       pricing: tier.pricing as CassetteTierPricing,
-      discountPercent: 0,
-      rates: pinned ? { servicing: pinned.servicing, chemicalWash: pinned.chemicalWash } : null,
+      discountPercent: percent,
+      rates: {
+        servicing: roundRinggit(base.servicing * (1 - percent / 100)),
+        chemicalWash: roundRinggit(base.chemicalWash * (1 - percent / 100)),
+      },
     };
   });
 
@@ -186,7 +190,7 @@ export function cassetteQuoteForUnits(
     units: count,
     perUnit,
     total: perUnit === null ? null : perUnit * count,
-    publishedBulkRate: tier.pricing === "fixed",
+    publishedBulkRate: tier.rates !== null && tier.min >= CASSETTE_BULK_STARTS_AT,
   };
 }
 

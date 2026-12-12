@@ -92,7 +92,7 @@ const post: BlogPost = {
       {
         heading: "Where the ladder stops, and why that matters to a budget",
         paragraphs: [
-          "On both ladders, a hundred units and above is quotation only. That is not a negotiating tactic: at that size the access, the staging, the number of crews and the condition of the fleet change the job enough that a fixed per-unit figure would be a guess, and a guess in a budget paper becomes a shortfall.",
+          "On both ladders, a hundred units and above is the 25% tier, and the final figure is confirmed in writing after a survey. That is not a negotiating tactic: at that size the access, the staging, the number of crews and the condition of the fleet change the job enough that the published rate is a starting point, and an unverified number in a budget paper becomes a shortfall.",
           "So a building of a hundred and twenty units should budget from a written quotation after a site check, refreshed each year, rather than from a published rate that does not exist. If a supplier offers you a fixed rate at that size without looking, they are either quoting the work they can see from the car park or planning to make it up on variations.",
         ],
       },
@@ -172,7 +172,7 @@ const post: BlogPost = {
         heading: "Di mana tangga berhenti, dan mengapa ia penting kepada belanjawan",
         paragraphs: [
           "Pada kedua-dua tangga, seratus unit ke atas adalah sebut harga sahaja. Itu bukan taktik berunding: pada saiz itu akses, pentas kerja, bilangan kru dan keadaan armada mengubah kerja cukup banyak sehingga angka seunit tetap akan menjadi tekaan, dan tekaan dalam kertas belanjawan menjadi kekurangan.",
-          "Jadi bangunan dengan seratus dua puluh unit patut membelanjakan berdasarkan sebut harga bertulis selepas tinjauan tapak, diperbaharui setiap tahun, bukan berdasarkan kadar terbitan yang tidak wujud. Jika pembekal menawarkan kadar tetap pada saiz itu tanpa melihat, mereka sama ada menyebut kerja yang dapat dilihat dari tempat letak kereta, atau merancang untuk menutupnya dengan kerja tambahan.",
+          "Jadi bangunan dengan seratus dua puluh unit patut membelanjakan berdasarkan sebut harga bertulis selepas tinjauan tapak, diperbaharui setiap tahun — lapisan 25% memberi titik mula, bukan angka akhir. Jika pembekal menawarkan kadar tetap pada saiz itu tanpa melihat, mereka sama ada menyebut kerja yang dapat dilihat dari tempat letak kereta, atau merancang untuk menutupnya dengan kerja tambahan.",
         ],
       },
       {
@@ -251,7 +251,7 @@ const post: BlogPost = {
         heading: "阶梯在哪里停下，以及这对预算意味着什么",
         paragraphs: [
           "两条阶梯上，一百台以上都只接受报价。这不是谈判手法：到了那个规模，进出条件、作业平台、班组数量和机组状况对工程的影响太大，一个固定的每台价只能算猜；而预算文件里的猜测会变成缺口。",
-          "所以一百二十台的大楼，应当依据现场勘察后的书面报价编预算，并且每年更新，而不是依据一个并不存在的公开单价。如果供应商不看现场就能给你固定价，那要么他在报「从停车场看得见的那些活」，要么打算靠追加把它补回来。",
+          "所以一百二十台的大楼，应当依据现场勘察后的书面报价编预算，并且每年更新——25% 档位只是起点，不是最终数字。如果供应商不看现场就能给你固定价，那要么他在报「从停车场看得见的那些活」，要么打算靠追加把它补回来。",
         ],
       },
       {
@@ -296,7 +296,7 @@ const post: BlogPost = {
       {
         question: "What about a building with more than a hundred units?",
         answer:
-          "From a hundred units every band is quotation only, on both ladders. We survey, then quote in writing: access, staging, crew numbers and the condition of the fleet all matter at that size. A published fixed rate there would be a guess, and guesses belong in a contingency line, not in a contract.",
+          "From a hundred units every band sits at 25%, and we survey before putting a final figure in writing: access, staging, crew numbers and the condition of the fleet all matter at that size. Treating the published 25% as the final number would be a guess, and guesses belong in a contingency line, not in a contract.",
       },
       {
         question: "Are repairs included in the per-unit rate?",
@@ -350,7 +350,7 @@ const post: BlogPost = {
       {
         question: "一百台以上的大楼怎么算？",
         answer:
-          "一百台以上，两条阶梯都只接受报价。我们会先勘察再书面报价：进出条件、作业平台、班组数量、机组状况在那个规模上都影响很大。那种规模公布固定单价只是猜，而猜测应当放在备用金里，不是放在合同里。",
+          "一百台以上，两条阶梯都落在 25% 档。我们会先勘察再书面报价：进出条件、作业平台、班组数量、机组状况在那个规模上都影响很大。把公布的 25% 当作最终数字只是猜，而猜测应当放在备用金里，不是放在合同里。",
       },
       {
         question: "每台单价包含维修吗？",

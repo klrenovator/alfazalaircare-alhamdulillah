@@ -2,18 +2,35 @@
   "meta": {
     "title": "Quantity discounts and bulk servicing rates",
     "source": "Owner-approved: MASTER IMPLEMENTATION PROMPT, BULK AIRCON SERVICING SYSTEM",
-    "approved": "2026-11-30",
+    "approved": "2026-12-12",
     "currency": "RM",
     "bulkStartsAt": 20,
-    "basis": "Standard wall-mounted unit, one visit, price per unit. Normal service and chemical wash are priced separately. Each capacity band takes the same percentage off its own standard rate.",
-    "rounding": "Derived rates are rounded to the nearest ringgit.",
+    "basis": "Standard rate per unit, one visit. The quantity discount is a percentage off that standard servicing charge only — it does not touch gas, parts or materials.",
+    "rounding": "Derived per-unit rates are rounded to the nearest ringgit (half up).",
     "perBandFixed": "2026-11-30 — every wall band now carries its own published 20–49 and 50–99 fixed rate, exactly as printed in the Bulk & Discounts tab, so no bulk cell depends on a percentage calculation.",
-    "capacityExtension": "2026-11-30 — owner extended the ladder to every approved wall-mounted capacity (2.0–2.5 HP and 3.0–3.5 HP) at the same percentage off each capacity's own standard rate. The 1.0–1.5 HP figures are unchanged."
+    "capacityExtension": "2026-11-30 — owner extended the ladder to every approved wall-mounted capacity (2.0–2.5 HP and 3.0–3.5 HP) at the same percentage off each capacity's own standard rate. The 1.0–1.5 HP figures are unchanged.",
+    "tiers2026": "2026-12-12 — owner replaced the fixed 20–49 and 50–99 rates with the same ladder used for installation: 5% at 5–9, 10% at 10–19, 15% at 20–49, 20% at 50–99 and 25% from 100 units, each off the band's own standard rate. From 100 units the rate is published and the job is still confirmed by written quotation.",
+    "bandNote": "Wall-mounted bands 1.0–1.5 (RM 120/160), 2.0–2.5 (RM 140/210), 3.0–3.5 (RM 170/250)."
   },
   "capacities": [
-    { "id": "w15", "label": "1.0–1.5 HP", "servicing": 120, "chemicalWash": 160 },
-    { "id": "w25", "label": "2.0–2.5 HP", "servicing": 140, "chemicalWash": 210 },
-    { "id": "w35", "label": "3.0–3.5 HP", "servicing": 170, "chemicalWash": 250 }
+    {
+      "id": "w15",
+      "label": "1.0–1.5 HP",
+      "servicing": 120,
+      "chemicalWash": 160
+    },
+    {
+      "id": "w25",
+      "label": "2.0–2.5 HP",
+      "servicing": 140,
+      "chemicalWash": 210
+    },
+    {
+      "id": "w35",
+      "label": "3.0–3.5 HP",
+      "servicing": 170,
+      "chemicalWash": 250
+    }
   ],
   "base": {
     "servicing": 120,
@@ -21,36 +38,38 @@
     "reference": "Wall-mounted 1.0–1.5 HP, standard published rate"
   },
   "percentTiers": [
-    { "min": 5, "max": 9, "discountPercent": 5 },
-    { "min": 10, "max": 19, "discountPercent": 10 }
+    {
+      "min": 5,
+      "max": 9,
+      "discountPercent": 5
+    },
+    {
+      "min": 10,
+      "max": 19,
+      "discountPercent": 10
+    }
   ],
   "bulkTiers": [
     {
       "id": "bulk-20",
       "min": 20,
       "max": 49,
-      "pricing": "fixed",
-      "discountPercent": 12.5,
-      "fixed": {
-        "w15": { "servicing": 105, "chemicalWash": 140 },
-        "w25": { "servicing": 123, "chemicalWash": 184 },
-        "w35": { "servicing": 149, "chemicalWash": 219 }
-      }
+      "pricing": "percent",
+      "discountPercent": 15
     },
     {
       "id": "bulk-50",
       "min": 50,
       "max": 99,
-      "pricing": "fixed",
-      "discountPercent": 16.6667,
-      "fixed": {
-        "w15": { "servicing": 100, "chemicalWash": 135 },
-        "w25": { "servicing": 117, "chemicalWash": 175 },
-        "w35": { "servicing": 142, "chemicalWash": 208 }
-      }
+      "pricing": "percent",
+      "discountPercent": 20
     },
-    { "id": "custom-100", "min": 100, "max": 199, "pricing": "custom" },
-    { "id": "corporate-200", "min": 200, "max": 499, "pricing": "corporate" },
-    { "id": "enterprise-500", "min": 500, "max": null, "pricing": "enterprise" }
+    {
+      "id": "custom-100",
+      "min": 100,
+      "max": null,
+      "pricing": "percent",
+      "discountPercent": 25
+    }
   ]
 }

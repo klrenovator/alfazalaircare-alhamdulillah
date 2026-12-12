@@ -9,9 +9,9 @@ import data from "./bulk.json";
  *   1–4    standard rate, no discount
  *   5–9    5% off the standard rate
  *   10–19  10% off the standard rate
- *   20–49  fixed bulk rate (12.5% off the standard rate)
- *   50–99  fixed bulk rate (16.6667% off the standard rate)
- *   100+   quotation only — never a published fixed price
+ *   20–49  15% off the standard rate
+ *   50–99  20% off the standard rate
+ *   100+   25% off, and still confirmed by written quotation
  *
  * The ladder runs on every approved wall-mounted capacity band, each one taking
  * the same percentage off *its own* standard rate: 1.0–1.5 HP (RM 120 / RM 160),
@@ -19,8 +19,10 @@ import data from "./bulk.json";
  * 1.0–1.5 HP figures are the numbers the owner approved first and are pinned in
  * `bulk.json`; the other capacity bands are derived, never typed by hand.
  *
- * Bulk rates do not stack with the percentage discounts: once a job reaches 20
- * units the bulk rate replaces the discount entirely.
+ * One ladder, one arithmetic: every tier is a percentage off the band's own
+ * standard servicing charge, and tiers never stack — the highest one reached
+ * replaces the lower ones. The owner unified this with the installation ladder
+ * on 2026-12-12; the earlier fixed 20–49 and 50–99 rates are gone.
  *
  * Wall-mounted splits are not manufactured above 3.5 HP, so nothing above that
  * band is published anywhere on the site — those rows are absent from
@@ -161,22 +163,17 @@ export function quantityTiers(capacityId: BulkCapacityId = DEFAULT_CAPACITY): Qu
   });
 
   const bulk = json.bulkTiers.map((tier): QuantityTier => {
-    const fixed = tier.pricing === "fixed";
-    const pinned = tier.fixed?.[capacityId];
+    const percent = tier.discountPercent ?? 0;
     return {
       id: tier.id as QuantityTierId,
       min: tier.min,
       max: tier.max ?? null,
       pricing: tier.pricing as TierPricing,
-      discountPercent: 0,
-      rates: fixed
-        ? pinned
-          ? { servicing: pinned.servicing, chemicalWash: pinned.chemicalWash }
-          : {
-              servicing: discountedRate(base.servicing, tier.discountPercent ?? 0),
-              chemicalWash: discountedRate(base.chemicalWash, tier.discountPercent ?? 0),
-            }
-        : null,
+      discountPercent: percent,
+      rates: {
+        servicing: discountedRate(base.servicing, percent),
+        chemicalWash: discountedRate(base.chemicalWash, percent),
+      },
     };
   });
 
@@ -220,7 +217,7 @@ export function quoteForUnits(
     units: count,
     perUnit,
     total: perUnit === null ? null : perUnit * count,
-    publishedBulkRate: tier.pricing === "fixed",
+    publishedBulkRate: tier.rates !== null && tier.min >= BULK_STARTS_AT,
   };
 }
 
@@ -231,7 +228,7 @@ export function tierRangeLabel(tier: QuantityTier, unitWord = "units"): string {
   return `${tier.min}–${tier.max} ${unitWord}`;
 }
 
-/** The five bulk cards on the landing page: two fixed, three quotation-only. */
+/** The bulk cards on the landing page: every tier from 20 units up. */
 export function publishedBulkTiers(capacityId: BulkCapacityId = DEFAULT_CAPACITY): QuantityTier[] {
   return quantityTiers(capacityId).filter((tier) => tier.min >= BULK_STARTS_AT);
 }
