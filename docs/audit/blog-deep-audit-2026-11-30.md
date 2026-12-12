@@ -286,3 +286,29 @@ Known backlog, excluding anything owner-side:
 5. **Bulk relocation/dismantling post** — the only rung of the bulk ladder with no guide.
 6. **GTM measurement** of the quote forms and calculator completions — owner-side accounts, but
    the data layer can be prepared in advance.
+
+---
+
+## 7. What was done about it (same day)
+
+| Finding | Fix | PR |
+|---|---|---|
+| 0 of 82 posts linked to any per-HP page, bulk page, calculator or area page | `lib/content/blog-links.ts`: intent rules on the slug + a "Prices by capacity" chip row. Built site now links **all 15 per-HP URLs, all 8 calculators, 5 bulk targets**, and 56 of 82 posts reach at least one capacity page | #92 |
+| Two posts under the 1,200-word floor | `aircond-scope-of-work-tender` 1,079 → **1,458**; `landlord-or-tenant-aircond-repairs` 1,154 → **1,499** | #93 |
+| Four posts with no table | Tables added to the post-service diagnosis, chemical-wash comparison, blinking-code and inverter guides | #93 |
+| Two posts with no photograph | Both bulk-installation posts now carry a photograph and three-locale alt text | #93 |
+| No table of contents on 11–14 section posts | "In this guide" TOC with anchors and `scroll-mt`, in en/ms/zh | #93 |
+| 3 FAQs on 77 posts | `pricesChecked` field + "Prices checked November 2026" on the ten price-quoting guides; FAQs 3 → 6 on the five highest-intent guides (72 posts still at three) | #94 |
+| Bulk dismantling/relocation had no guide | New post: what a dismantle includes, the published rows, why the ladder never reaches them, how to sequence a strip-out | #95 |
+
+Measured after: **83 posts**, min 1,285 words, median 1,390, **0** under the floor, **0** without a table,
+**0** without a photo, **0** audit issues across **894 URLs**.
+
+Still open from section 3:
+
+1. **Blog index pagination** — `/blog` still ships one 592 KB document with 83 cards. Wants `/blog/page/2…`
+   with canonicals and sitemap entries, not a "load more" button.
+2. **Migrate the 18 inline posts** out of `lib/content/blog.ts` (5,700 lines) into `lib/content/posts/`, so one
+   bulk edit cannot miss them.
+3. **The four overlapping pairs** — differentiation copy, not deletion.
+4. **FAQs on the remaining 72 posts** — three each; the next pass should target the twenty with commercial intent.
