@@ -15,6 +15,14 @@ const post: BlogPost = {
     zh: "同样的匹数，在不同牌子是不同的 BTU；同一个房间，朝向不同也需要不同匹数。这是第一次就选对的方法。",
   },
   date: "2026-11-30",
+  differentiator: {
+    en:
+      "This is the lookup table: room size and usage straight to a capacity. If you want the arithmetic behind it — BTU per HP, ceiling height, west-facing glass — the BTU sizing page has it.",
+    ms:
+      "Ini jadual rujukan: saiz bilik dan penggunaannya terus kepada kapasiti. Jika anda mahu kiraannya — BTU per HP, ketinggian siling, kaca menghadap barat — halaman saiz BTU ada.",
+    zh:
+      "这是查表页：房间大小与用途直接对到匹数。想看背后的算法 —— 每匹 BTU、层高、西晒玻璃 —— 请到 BTU 计算那篇。",
+  },
   readingMinutes: 4,
   image: {
     src: "/blog/aircond-hp-room-size-guide.jpg",

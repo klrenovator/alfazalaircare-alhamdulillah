@@ -24,6 +24,14 @@ const legacyPosts: BlogPost[] = [
       zh: "多数「不够冷」的问题，源自多年前买错匹数。这是实际的算法、马来西亚的经验法则，以及它何时会出错。",
     },
     date: "2026-11-30",
+    differentiator: {
+      en:
+        "This is the arithmetic page: what 9,000 BTU per HP actually means, how ceiling height and glass change the number, and when to round up. For a room-by-room table with the sizes already worked out, read the room-size guide instead.",
+      ms:
+        "Ini halaman kiraan: apa maksud 9,000 BTU per HP, cara ketinggian siling dan kaca mengubah angka, dan bila perlu dibundarkan ke atas. Untuk jadual bilik demi bilik, baca panduan saiz bilik.",
+      zh:
+        "这是算法页：每匹 9,000 BTU 到底是什么意思、层高与玻璃会怎么改数字、什么时候要往上取。要一间间房间对照的表，请看房间面积指南。",
+    },
     readingMinutes: 4,
     image: {
       src: "/blog/aircond-hp-btu-sizing.jpg",
@@ -413,6 +421,14 @@ const legacyPosts: BlogPost[] = [
       zh: "两者不能互相替代，价差也是实打实的。以下是诚实的判断方式。",
     },
     date: "2026-11-28",
+    differentiator: {
+      en:
+        "This page compares a chemical wash with a full overhaul. For the step before it — a normal service against a wash — read the basic-service comparison.",
+      ms:
+        "Halaman ini membandingkan cuci kimia dengan overhaul penuh. Untuk langkah sebelumnya — servis biasa berbanding cucian — baca perbandingan servis biasa.",
+      zh:
+        "这页比较化学清洗与完整大修。它前一级 —— 常规保养对清洗 —— 请看常规保养对比那篇。",
+    },
     readingMinutes: 4,
     image: {
       src: "/blog/chemical-wash-vs-overhaul.jpg",
@@ -1047,6 +1063,14 @@ const legacyPosts: BlogPost[] = [
       zh: "RM 120 的保养和 RM 160 的化学清洗，不是同一件事的两个价钱。以下是两者各自停在哪儿，让您看得出对方报的是哪一项。",
     },
     date: "2026-12-01",
+    differentiator: {
+      en:
+        "This page compares a normal service with a chemical wash. If your unit needs the next step up — the coil out and soaked — read the wash vs overhaul comparison instead.",
+      ms:
+        "Halaman ini membandingkan servis biasa dengan cuci kimia. Jika unit anda perlukan langkah seterusnya — gegelung dikeluarkan dan direndam — baca perbandingan cuci vs overhaul.",
+      zh:
+        "这页比较常规保养与化学清洗。如果要再往上一级 —— 把翅片拆出浸泡 —— 请看清洗与大修的对比那篇。",
+    },
     readingMinutes: 7,
     image: {
       src: "/blog/chemical-wash-vs-basic-service.jpg",
@@ -1328,6 +1352,14 @@ const legacyPosts: BlogPost[] = [
       zh: "保养是清洗，不是诊断。大多数「还是不够冷」的投诉就出在这个缺口上 —— 而且通常能在工单上看出来。",
     },
     date: "2026-12-01",
+    differentiator: {
+      en:
+        "This page is about a unit that was serviced and still is not cold — what the technician owes you, and which faults a service cannot reach. For a general symptom map, start with the not-cold causes guide.",
+      ms:
+        "Halaman ini tentang unit yang sudah diservis tetapi masih tidak sejuk — apa yang juruteknik tanggung, dan kerosakan mana yang tidak dapat dicapai servis. Untuk peta gejala umum, mulakan dengan panduan punca tidak sejuk.",
+      zh:
+        "这页讲「保养过还是不冷」—— 技师该负责什么、哪些故障保养根本够不着。要看一般的症状地图，请从不冷原因那篇开始。",
+    },
     readingMinutes: 7,
     image: {
       src: "/blog/aircond-not-cold-after-service.jpg",
@@ -4055,6 +4087,14 @@ const legacyPosts: BlogPost[] = [
       zh: "我们每周都在装这些机器，但我们不卖机器 —— 所以这是老实的版本：没有哪个品牌赢，有四件事比那个标更重要。",
     },
     date: "2026-12-01",
+    differentiator: {
+      en:
+        "This page is the method: what to check on the label, what a warranty really covers and where showroom claims fall apart. For the shortlist of brands, start with the brands guide.",
+      ms:
+        "Halaman ini kaedahnya: apa yang perlu diperiksa pada label, apa yang sebenarnya diliputi waranti, dan di mana dakwaan bilik pameran gugur. Untuk senarai jenama, mulakan dengan panduan jenama.",
+      zh:
+        "这页讲方法：标签上要看什么、保修实际保什么、展示厅的说法在哪里站不住脚。要看品牌清单，请从品牌指南开始。",
+    },
     readingMinutes: 6,
     image: {
       src: "/blog/aircond-brands-malaysia-what-matters.jpg",
@@ -5676,4 +5716,26 @@ export const categoryByKey = Object.fromEntries(
 
 export function getCategory(key: string): BlogCategory | undefined {
   return categoryByKey[key];
+}
+
+/* ── Pagination ───────────────────────────────────────────────────────────── */
+
+/**
+ * The index used to ship every card on one page: 83 articles, images included,
+ * 592 KB of HTML for a reader who wanted the newest ten. Twenty-four to a page
+ * keeps the first screen about one topic cluster and still lets a crawler walk
+ * the whole archive through the numbered links.
+ */
+export const POSTS_PER_PAGE = 24;
+
+/** Newest first. Shared by the index, the category hubs and the sitemap. */
+export const postsNewestFirst: BlogPost[] = [...posts].sort((a, b) =>
+  a.date < b.date ? 1 : a.date > b.date ? -1 : a.slug < b.slug ? -1 : 1,
+);
+
+export const blogPageCount = Math.max(1, Math.ceil(posts.length / POSTS_PER_PAGE));
+
+export function postsForPage(page: number): BlogPost[] {
+  const index = Math.min(Math.max(page, 1), blogPageCount) - 1;
+  return postsNewestFirst.slice(index * POSTS_PER_PAGE, index * POSTS_PER_PAGE + POSTS_PER_PAGE);
 }

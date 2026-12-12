@@ -1,5 +1,5 @@
 import type { MetadataRoute } from "next";
-import { categories, posts } from "@/lib/content/blog";
+import { blogPageCount, categories, posts, postsNewestFirst } from "@/lib/content/blog";
 import { problems, publishedAreas, services } from "@/lib/content";
 import { publishedBrands } from "@/lib/content/brands";
 import { locales, localeMeta, type Locale } from "@/lib/i18n/config";
@@ -199,6 +199,29 @@ export default function sitemap(): MetadataRoute.Sitemap {
   push("privacy", "yearly");
   push("terms", "yearly");
   push("cookies", "yearly");
+
+  // Blog pagination — page 1 is the blog root, so pages start at 2.
+  for (let pageNo = 2; pageNo <= blogPageCount; pageNo += 1) {
+    const languages: Record<string, string> = {};
+    for (const locale of locales) {
+      const prefix = locale === "en" ? "" : `/${locale}`;
+      languages[localeMeta[locale].hreflang] =
+        `${siteUrl}${prefix}/${routes.blog[locale]}/page/${pageNo}`;
+    }
+    languages["x-default"] = `${siteUrl}/blog/page/${pageNo}`;
+
+    for (const locale of locales) {
+      const prefix = locale === "en" ? "" : `/${locale}`;
+      entries.push({
+        url: `${siteUrl}${prefix}/${routes.blog[locale]}/page/${pageNo}`,
+        // A page of the archive moves only when a newer article lands.
+        lastModified: new Date(postsNewestFirst[0]?.date ?? Date.now()),
+        changeFrequency: "weekly",
+        priority: 0.6,
+        alternates: { languages },
+      });
+    }
+  }
 
   // Blog posts — identical slug in every locale, localised prefix.
   for (const post of posts) {

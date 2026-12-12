@@ -158,6 +158,15 @@ export function BlogPostPage({ locale, post }: { locale: Locale; post: BlogPost 
       <section className="bg-white py-12 sm:py-14 lg:py-16">
         <div className="container-page grid gap-10 lg:grid-cols-[1fr_18rem] lg:gap-14">
           <article className="min-w-0 max-w-2xl">
+            {post.differentiator ? (
+              <p className="mb-8 flex items-start gap-2.5 rounded-2xl border border-brand-600/20 bg-brand-50/40 p-4 text-[13.5px] leading-relaxed text-ink-700">
+                <span className="mt-0.5 inline-flex size-5 shrink-0 items-center justify-center rounded-full bg-brand-600/10 text-[11px] font-bold text-brand-800">
+                  i
+                </span>
+                {post.differentiator[locale]}
+              </p>
+            ) : null}
+
             {post.image ? (
               <figure className="mb-8">
                 <div className="overflow-hidden rounded-2xl border border-border bg-muted">

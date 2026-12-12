@@ -22,11 +22,19 @@ import { ProgrammePage } from "@/components/pages/programme-page";
 import { HpPage } from "@/components/pages/hp-page";
 import { BulkSystemPage } from "@/components/pages/bulk-system-page";
 import { ServicesIndexPage } from "@/components/pages/services-index";
-import { categories, getCategory, postBySlug, posts } from "@/lib/content/blog";
+import {
+  blogPageCount,
+  categories,
+  getCategory,
+  postBySlug,
+  posts,
+} from "@/lib/content/blog";
+import { blogIndexCopy } from "@/lib/content/blog-index-copy";
 import { getArea, publishedAreas, problemByRoute, services, serviceByRoute } from "@/lib/content";
 import { brandBySlug, publishedBrands } from "@/lib/content/brands";
 import { AreaDetailPage } from "@/components/pages/area-detail";
-import { locales, type Locale } from "@/lib/i18n/config";
+import { localeMeta, locales, type Locale } from "@/lib/i18n/config";
+import { siteUrl } from "@/lib/site";
 import { localizedMetadata } from "@/lib/i18n/metadata";
 import {
   areaDescriptionFallback,
@@ -84,6 +92,7 @@ type PageKind =
   | { kind: "areas" }
   | { kind: "area"; slug: string }
   | { kind: "blog" }
+  | { kind: "blogPage"; page: number }
   | { kind: "post"; slug: string }
   | { kind: "category"; key: string }
   | { kind: "legal"; doc: "privacy" | "terms" | "cookies" };
@@ -233,8 +242,18 @@ function resolve(locale: Locale, slug: string[]): PageKind | null {
     return null;
   }
 
-  // Blog posts: <blog-prefix>/<slug> — the slug is identical in every locale.
+  // Blog pagination: <blog-prefix>/page/<n>. Page 1 is the root itself.
   const blogPrefix = routes.blog[locale];
+  if (path.startsWith(`${blogPrefix}/page/`)) {
+    const rest = path.slice(blogPrefix.length + "/page/".length);
+    if (/^[0-9]+$/.test(rest)) {
+      const n = Number(rest);
+      if (n >= 2 && n <= blogPageCount) return { kind: "blogPage", page: n };
+    }
+    return null;
+  }
+
+  // Blog posts: <blog-prefix>/<slug> — the slug is identical in every locale.
   if (path.startsWith(`${blogPrefix}/`)) {
     const postSlug = path.slice(blogPrefix.length + 1);
     if (postBySlug(postSlug)) return { kind: "post", slug: postSlug };
@@ -263,6 +282,10 @@ export function generateStaticParams() {
         locale,
         slug: [...routes.blogCategory[locale].split("/"), category.key],
       });
+    }
+
+    for (let page = 2; page <= blogPageCount; page += 1) {
+      params.push({ locale, slug: [...routes.blog[locale].split("/"), "page", String(page)] });
     }
 
     for (const post of posts) {
@@ -297,6 +320,7 @@ const staticMeta: Record<
     | "unitService"
     | "bulkSystem"
     | "bulkInstall"
+    | "blogPage"
     | "bulkService"
     | "programme"
     | "hpBand"
@@ -519,6 +543,41 @@ export async function generateMetadata({
   if (!page) return {};
 
   switch (page.kind) {
+    case "blogPage": {
+      const suffix =
+        locale === "en"
+          ? `Page ${page.page}`
+          : locale === "ms"
+            ? `Halaman ${page.page}`
+            : `第 ${page.page} 页`;
+      // The archive pages need their own visible headline: a shared one plus a
+      // suffix got cut at the brand and left three identical <title> tags.
+      const pageTitle =
+        locale === "en"
+          ? `Air-cond guides — page ${page.page} of ${blogPageCount}`
+          : locale === "ms"
+            ? `Panduan aircond — halaman ${page.page} daripada ${blogPageCount}`
+            : `空调指南 — 第 ${page.page} 页，共 ${blogPageCount} 页`;
+      // Each page of the archive is its own URL, so it needs its own hreflang
+      // set and its own description — never the root's.
+      const languages: Record<string, string> = {};
+      for (const l of locales) {
+        const prefix = l === "en" ? "" : `/${l}`;
+        languages[localeMeta[l].hreflang] = `${siteUrl}${prefix}/${routes.blog[l]}/page/${page.page}`;
+      }
+      languages["x-default"] = `${siteUrl}/${routes.blog.en}/page/${page.page}`;
+      return localizedMetadata({
+        locale,
+        key: "blog",
+        pathOverride: `${routes.blog[locale]}/page/${page.page}`,
+        languagesOverride: languages,
+        title: pageTitle,
+        description: serpDescription({
+          primary: `${suffix}: ${blogIndexCopy[locale].description}`,
+          fallback: blogIndexCopy[locale].description,
+        }),
+      });
+    }
     case "service": {
       const service = serviceByRoute[page.route];
       if (!service) return {};
@@ -833,6 +892,8 @@ export default async function InnerPage({
     }
     case "blog":
       return <BlogIndexPage locale={locale} />;
+    case "blogPage":
+      return <BlogIndexPage locale={locale} page={page.page} />;
     case "post": {
       const post = postBySlug(page.slug);
       if (!post) notFound();

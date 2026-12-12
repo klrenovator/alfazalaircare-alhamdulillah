@@ -3,10 +3,10 @@ import Link from "next/link";
 import { ArrowRight, CalendarDays, Clock } from "lucide-react";
 import { PageHeader } from "@/components/page-header";
 import { HomeCta } from "@/components/sections/home-cta";
-import { categories, posts } from "@/lib/content/blog";
+import { blogPageCount, categories, posts, postsForPage } from "@/lib/content/blog";
 import { dictionaries } from "@/lib/i18n/dictionary";
 import type { Locale } from "@/lib/i18n/config";
-import { blogCategoryHref, href } from "@/lib/i18n/routes";
+import { blogCategoryHref, blogPageHref, href } from "@/lib/i18n/routes";
 
 const copy = {
   en: {
@@ -17,6 +17,10 @@ const copy = {
     read: "Read the guide",
     min: "min read",
     topics: "Browse by topic",
+    pageOf: (page: number, total: number) => `Page ${page} of ${total}`,
+    previous: "Newer guides",
+    next: "Older guides",
+    pagination: "More guides",
   },
   ms: {
     eyebrow: "Panduan",
@@ -26,6 +30,10 @@ const copy = {
     read: "Baca panduan",
     min: "min baca",
     topics: "Telusur mengikut topik",
+    pageOf: (page: number, total: number) => `Halaman ${page} daripada ${total}`,
+    previous: "Panduan lebih baharu",
+    next: "Panduan lebih lama",
+    pagination: "Panduan lain",
   },
   zh: {
     eyebrow: "指南",
@@ -35,18 +43,25 @@ const copy = {
     read: "阅读指南",
     min: "分钟阅读",
     topics: "按分类浏览",
+    pageOf: (page: number, total: number) => `第 ${page} 页，共 ${total} 页`,
+    previous: "较新的指南",
+    next: "较早的指南",
+    pagination: "更多指南",
   },
 };
 
-export function BlogIndexPage({ locale }: { locale: Locale }) {
+export function BlogIndexPage({ locale, page = 1 }: { locale: Locale; page?: number }) {
   const t = dictionaries[locale];
   const c = copy[locale];
-  const sorted = [...posts].sort((a, b) => (a.date < b.date ? 1 : -1));
+  const total = blogPageCount;
+  const current = Math.min(Math.max(page, 1), total);
+  const sorted = postsForPage(current);
+  const numbers = Array.from({ length: total }, (_, i) => i + 1);
 
   return (
     <>
       <PageHeader
-        eyebrow={c.eyebrow}
+        eyebrow={current === 1 ? c.eyebrow : c.pageOf(current, total)}
         title={c.title}
         description={c.description}
         homeLabel={t.a11y.home}
@@ -135,6 +150,54 @@ export function BlogIndexPage({ locale }: { locale: Locale }) {
             </article>
           ))}
         </div>
+
+        {total > 1 ? (
+          <nav aria-label={c.pagination} className="container-page mt-10">
+            <ul className="flex flex-wrap items-center gap-2">
+              {current > 1 ? (
+                <li>
+                  <Link
+                    href={current === 2 ? href(locale, "blog") : blogPageHref(locale, current - 1)}
+                    rel="prev"
+                    className="inline-flex items-center gap-1.5 rounded-lg border border-border bg-white px-3 py-1.5 text-[12.5px] font-semibold text-ink-700 transition hover:border-brand-200 hover:text-brand-700"
+                  >
+                    {c.previous}
+                  </Link>
+                </li>
+              ) : null}
+              {numbers.map((number) => {
+                const isCurrent = number === current;
+                return (
+                  <li key={number}>
+                    <Link
+                      href={number === 1 ? href(locale, "blog") : blogPageHref(locale, number)}
+                      aria-current={isCurrent ? "page" : undefined}
+                      className={
+                        isCurrent
+                          ? "inline-flex min-w-9 items-center justify-center rounded-lg bg-brand-600 px-3 py-1.5 text-[12.5px] font-bold text-white"
+                          : "inline-flex min-w-9 items-center justify-center rounded-lg border border-border bg-white px-3 py-1.5 text-[12.5px] font-semibold text-ink-700 transition hover:border-brand-200 hover:text-brand-700"
+                      }
+                    >
+                      {number}
+                    </Link>
+                  </li>
+                );
+              })}
+              {current < total ? (
+                <li>
+                  <Link
+                    href={blogPageHref(locale, current + 1)}
+                    rel="next"
+                    className="inline-flex items-center gap-1.5 rounded-lg border border-border bg-white px-3 py-1.5 text-[12.5px] font-semibold text-ink-700 transition hover:border-brand-200 hover:text-brand-700"
+                  >
+                    {c.next}
+                    <ArrowRight aria-hidden className="size-3.5" />
+                  </Link>
+                </li>
+              ) : null}
+            </ul>
+          </nav>
+        ) : null}
       </section>
 
       <HomeCta locale={locale} />
