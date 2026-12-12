@@ -281,6 +281,27 @@ export const routes = {
     zh: "aircond-bulk-servicing",
   },
 
+  /**
+   * Bulk installation: one hub for both systems and one page per system, so a
+   * building can quote the type it is actually buying. Separate from the
+   * servicing ladder on purpose — the two ladders are never blended.
+   */
+  bulkInstallation: {
+    en: "aircond-bulk-installation",
+    ms: "pemasangan-pukal-aircond",
+    zh: "aircond-bulk-installation",
+  },
+  bulkInstallWall: {
+    en: "wall-mounted-aircond-bulk-installation",
+    ms: "pemasangan-pukal-aircond-dinding",
+    zh: "wall-mounted-aircond-bulk-installation",
+  },
+  bulkInstallCassette: {
+    en: "ceiling-cassette-aircond-bulk-installation",
+    ms: "pemasangan-pukal-aircond-cassette",
+    zh: "ceiling-cassette-aircond-bulk-installation",
+  },
+
   /** Bulk rates for one equipment system — the wall and cassette ladders differ. */
   bulkWall: {
     en: "wall-mounted-aircond-bulk-servicing",

@@ -523,7 +523,24 @@ export function BulkSystemPage({
                 </li>
               ))}
             </ul>
-            <div className="mt-5 flex items-start gap-2 rounded-xl border border-border bg-white p-4 text-[12.5px] leading-relaxed text-ink-600">
+            <Link
+              href={href(locale, isCassette ? "bulkInstallCassette" : "bulkInstallWall")}
+              className="mt-3 flex items-center justify-between gap-3 rounded-xl border border-brand-300 bg-brand-50/50 px-4 py-2.5 text-[13.5px] font-semibold text-brand-900 transition hover:border-brand-500 hover:bg-brand-50"
+            >
+              {isCassette
+                ? locale === "en"
+                  ? "Installing cassettes in bulk? 5–25% off the installation charge"
+                  : locale === "ms"
+                    ? "Memasang cassette secara pukal? 5–25% diskaun caj pemasangan"
+                    : "批量安装天花机？安装费减 5–25%"
+                : locale === "en"
+                  ? "Installing wall units in bulk? 5–25% off the installation charge"
+                  : locale === "ms"
+                    ? "Memasang unit dinding secara pukal? 5–25% diskaun caj pemasangan"
+                    : "批量安装壁挂机？安装费减 5–25%"}
+              <ArrowRight className="size-3.5 shrink-0" aria-hidden />
+            </Link>
+            <div className="mt-3 flex items-start gap-2 rounded-xl border border-border bg-white p-4 text-[12.5px] leading-relaxed text-ink-600">
               <ShieldCheck className="mt-0.5 size-4 shrink-0 text-brand-700" aria-hidden />
               {u.warranty}
             </div>

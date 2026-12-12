@@ -38,9 +38,9 @@ const RULES: Rule[] = [
     match: /bulk|maintenance-budget|commercial-hvac|amc|building-plan/i,
     targets: [
       { key: "bulkServicing" },
+      { key: "bulkInstallation" },
       { key: "bulkCassette" },
       { key: "bulkWall" },
-      { tool: "aircon-servicing-cost-estimator" },
     ],
   },
   {
@@ -67,6 +67,7 @@ const RULES: Rule[] = [
     match: /install|piping|outdoor-unit|electrical|dismantle|relocat|condo-aircond/i,
     targets: [
       { key: "installation" },
+      { key: "bulkInstallation" },
       { tool: "aircon-installation-cost-estimator" },
       { key: "wallHp2_0" },
     ],
@@ -152,6 +153,11 @@ const LABELS: Record<string, Record<Locale, string>> = {
   bulkServicing: { en: "Bulk servicing, 20+ units", ms: "Servis pukal, 20+ unit", zh: "批量保养，20 台起" },
   bulkCassette: { en: "Bulk cassette rates", ms: "Kadar pukal cassette", zh: "天花机批量价格" },
   bulkWall: { en: "Bulk wall-mounted rates", ms: "Kadar pukal unit dinding", zh: "壁挂机批量价格" },
+  bulkInstallation: {
+    en: "Bulk installation, 5–25% off",
+    ms: "Pemasangan pukal, 5–25% diskaun",
+    zh: "批量安装，减 5–25%",
+  },
   // Tools
   "aircon-btu-calculator": { en: "BTU calculator", ms: "Kalkulator BTU", zh: "BTU 计算器" },
   "aircon-hp-calculator": { en: "HP calculator", ms: "Kalkulator HP", zh: "匹数计算器" },

@@ -16,7 +16,8 @@ import { JsonLd } from "@/components/json-ld";
 import { HomeCta } from "@/components/sections/home-cta";
 import { GuideBand } from "@/components/sections/guide-links";
 import { guideSet } from "@/lib/content/guides";
-import { BulkPricingCalculator } from "@/components/bulk/bulk-pricing-calculator";
+
+import { AllInEstimator } from "@/components/bulk/all-in-estimator";
 import { MixedFleetCalculator } from "@/components/bulk/mixed-fleet-calculator";
 import { MixedFleetExample } from "@/components/bulk/mixed-fleet-example";
 import { BulkQuoteForm } from "@/components/bulk/bulk-quote-form";
@@ -524,6 +525,26 @@ export function BulkServicingPage({ locale }: { locale: Locale }) {
                 eyebrow: bulkSystemCopy[key][locale].eyebrow,
                 lead: bulkSystemCopy[key][locale].lead,
               })),
+              ...(
+                [
+                  ["bulkInstallWall", "wall"],
+                  ["bulkInstallCassette", "cassette"],
+                ] as const
+              ).map(([route, system]) => ({
+                href: href(locale, route),
+                eyebrow:
+                  locale === "en"
+                    ? `Bulk installation · ${system === "wall" ? "wall-mounted" : "ceiling cassette"}`
+                    : locale === "ms"
+                      ? `Pemasangan pukal · ${system === "wall" ? "unit dinding" : "cassette siling"}`
+                      : `批量安装 · ${system === "wall" ? "壁挂机" : "天花卡式机"}`,
+                lead:
+                  locale === "en"
+                    ? "Installation takes the same 5–25% ladder, on the installation charge only. Materials stay at published rates."
+                    : locale === "ms"
+                      ? "Pemasangan menerima tangga 5–25% yang sama, pada caj pemasangan sahaja. Bahan kekal pada kadar diterbitkan."
+                      : "安装走同一条 5–25% 阶梯，只打在安装费上。材料按公布价。",
+              })),
               ...bulkServicePageKeys.map((key) => ({
                 href: href(locale, bulkServicePages[key].route),
                 eyebrow: bulkServiceCopy[key][locale].eyebrow,
@@ -572,7 +593,10 @@ export function BulkServicingPage({ locale }: { locale: Locale }) {
             className="max-w-3xl"
           />
           <div className="mt-7">
-            <BulkPricingCalculator locale={locale} />
+            {/* The all-in estimator replaced the servicing-only box: same
+                arithmetic, but it also answers the wash, overhaul and
+                installation questions the page raises. */}
+            <AllInEstimator locale={locale} initialService="servicing" id="bulk-estimator" />
           </div>
         </div>
       </section>
