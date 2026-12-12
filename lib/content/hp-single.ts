@@ -29,7 +29,10 @@ export type HpSingleKey =
   | "cassetteHp2_0"
   | "cassetteHp2_5"
   | "cassetteHp3_0"
-  | "cassetteHp3_5";
+  | "cassetteHp3_5"
+  | "cassetteHp4_0"
+  | "cassetteHp5_0"
+  | "cassetteHp6_0";
 
 export const hpSingleMeta: Record<
   HpSingleKey,
@@ -47,6 +50,9 @@ export const hpSingleMeta: Record<
   cassetteHp2_5: { band: "cassette25", system: "cassette", route: "cassetteHp2_5", label: "2.5 HP" },
   cassetteHp3_0: { band: "cassette35", system: "cassette", route: "cassetteHp3_0", label: "3.0 HP" },
   cassetteHp3_5: { band: "cassette35", system: "cassette", route: "cassetteHp3_5", label: "3.5 HP" },
+  cassetteHp4_0: { band: "cassette46", system: "cassette", route: "cassetteHp4_0", label: "4.0 HP" },
+  cassetteHp5_0: { band: "cassette46", system: "cassette", route: "cassetteHp5_0", label: "5.0 HP" },
+  cassetteHp6_0: { band: "cassette46", system: "cassette", route: "cassetteHp6_0", label: "6.0 HP" },
 };
 
 export const hpSingleOverrides: Record<
@@ -1210,6 +1216,286 @@ export const hpSingleOverrides: Record<
         {
           question: "3.5 匹以上是什么？",
           answer: "卡式机 4.0–6.0 匹区间，有独立的保养价（保养 RM 290、清洗 RM 320）与安装行。",
+        },
+      ],
+    },
+  },
+
+  cassetteHp4_0: {
+    en: {
+      title: "4.0 HP Cassette Aircond Service Price, RM 290",
+      description:
+        "A 4.0 HP ceiling cassette is 42,000 BTU/hr — a restaurant floor, a showroom or a hall of about 70 m². Servicing is RM 290, a chemical wash RM 320.",
+      eyebrow: "Capacity · ceiling cassette 4.0 HP",
+      h1: "4.0 HP ceiling cassette aircond servicing",
+      lead: "Forty-two thousand BTU/hr, about 70 m², and the first size in the big-cassette band. Servicing is RM 290, a chemical wash RM 320, an overhaul RM 1,250.",
+      intro: [
+        "A 4.0 HP cassette is 42,000 BTU/hr — roughly 70 m² of ordinary room, and less in a restaurant where the kitchen door opens all service or a showroom with a full glass front. It is the size where a cassette stops being an office fitting and starts being building services.",
+        "The band it belongs to runs 4.0–6.0 HP, and inside that band the sheet does something it does nowhere else: servicing and overhaul are approved for the whole range, but installation splits into two rows — RM 580 for 4.0–4.5 HP and RM 650 for 5.0–6.0 HP — because the heavier machine is a different lift and a different pair of hands.",
+      ],
+      priceNote:
+        "4.0 HP is priced in the 4.0–6.0 HP band: RM 290 for a normal service and RM 320 for a chemical wash. A chemical overhaul is RM 1,250, standard installation is RM 580, and dismantling is RM 280.",
+      faqs: [
+        {
+          question: "Is a 4.0 HP cassette priced with the 6.0 HP one?",
+          answer:
+            "For servicing, yes: RM 290 a service and RM 320 a wash across the whole 4.0–6.0 HP band. Installation is the exception — RM 580 up to 4.5 HP and RM 650 from 5.0 HP — and dismantling follows the same split at RM 280 and RM 350.",
+        },
+        {
+          question: "How big a space will a 4.0 HP cassette cool?",
+          answer:
+            "About 70 m² on the bedroom load model. A restaurant floor, a mall unit or a showroom carries more load per square metre, so the usable area is smaller than the arithmetic suggests.",
+        },
+        {
+          question: "Why is a 4.0 HP cassette more to service than a 3.5 HP one?",
+          answer:
+            "RM 290 against RM 230. The coil face is bigger, the wash is longer, the condensate volume is higher and the unit is heavier to handle above a ceiling — that is what the extra ringgit is buying.",
+        },
+      ],
+    },
+    ms: {
+      title: "Harga Servis Aircond Cassette 4.0 HP, RM 290",
+      description:
+        "Cassette siling 4.0 HP ialah 42,000 BTU/j — ruang restoran, bilik pameran atau dewan kira-kira 70 m². Servis RM 290, cuci kimia RM 320.",
+      eyebrow: "Kapasiti · cassette siling 4.0 HP",
+      h1: "Servis aircond cassette siling 4.0 HP",
+      lead: "Empat puluh dua ribu BTU/j, kira-kira 70 m², dan saiz pertama dalam kelas cassette besar. Servis RM 290, cuci kimia RM 320, overhaul RM 1,250.",
+      intro: [
+        "Cassette 4.0 HP ialah 42,000 BTU/j — kira-kira 70 m² ruang biasa, dan lebih kecil di restoran yang pintu dapurnya terbuka atau bilik pameran berkaca penuh.",
+        "Kelasnya 4.0–6.0 HP, dan dalam kelas itu helaian melakukan sesuatu yang tiada di tempat lain: servis dan overhaul diluluskan untuk seluruh julat, tetapi pemasangan terbahagi kepada dua baris — RM 580 untuk 4.0–4.5 HP dan RM 650 untuk 5.0–6.0 HP.",
+      ],
+      priceNote:
+        "4.0 HP dinilai dalam kelas 4.0–6.0 HP: RM 290 untuk servis biasa dan RM 320 untuk cuci kimia. Overhaul kimia RM 1,250, pemasangan standard RM 580, dan tanggal unit RM 280.",
+      faqs: [
+        {
+          question: "Adakah cassette 4.0 HP dinilai sama dengan 6.0 HP?",
+          answer:
+            "Untuk servis, ya: RM 290 servis dan RM 320 cucian bagi seluruh kelas 4.0–6.0 HP. Pemasangan dikecualikan — RM 580 hingga 4.5 HP dan RM 650 dari 5.0 HP.",
+        },
+        {
+          question: "Berapa besar ruang yang boleh disejukkan oleh cassette 4.0 HP?",
+          answer:
+            "Kira-kira 70 m² pada model bilik tidur. Restoran, unit pusat beli-belah atau bilik pameran membawa beban lebih tinggi setiap meter persegi.",
+        },
+        {
+          question: "Mengapa servis 4.0 HP lebih mahal daripada 3.5 HP?",
+          answer:
+            "RM 290 berbanding RM 230. Muka gegelung lebih besar, cucian lebih panjang, kondensat lebih banyak dan unit lebih berat di atas siling.",
+        },
+      ],
+    },
+    zh: {
+      title: "4.0 匹卡式机保养价格，RM 290",
+      description:
+        "4.0 匹天花卡式机为 42,000 BTU/小时 —— 餐厅、展厅或约 70 平方米的礼堂。常规保养 RM 290，化学清洗 RM 320。",
+      eyebrow: "匹数 · 天花卡式机 4.0 匹",
+      h1: "4.0 匹天花卡式机保养",
+      lead: "四万二千 BTU/小时，约 70 平方米 —— 大匹数卡式机的第一档。常规保养 RM 290，化学清洗 RM 320，化学大修 RM 1,250。",
+      intro: [
+        "4.0 匹卡式机为 42,000 BTU/小时，约 70 平方米普通房间；餐厅厨房门常开或整面玻璃的展厅会更小。",
+        "它所属的区间是 4.0–6.0 匹，这一段价目表有个特殊之处：保养与大修覆盖整段，安装却分成两行 —— 4.0–4.5 匹 RM 580，5.0–6.0 匹 RM 650，因为更重的机器需要不同的吊装与人力。",
+      ],
+      priceNote:
+        "4.0 匹属于 4.0–6.0 匹区间：常规保养 RM 290，化学清洗 RM 320。化学大修 RM 1,250，标准安装 RM 580，拆机 RM 280。",
+      faqs: [
+        {
+          question: "4.0 匹和 6.0 匹卡式机同价吗？",
+          answer:
+            "保养同价：整个 4.0–6.0 匹区间都是 RM 290 保养、RM 320 清洗。安装例外 —— 4.5 匹以内 RM 580，5.0 匹起 RM 650。",
+        },
+        {
+          question: "4.0 匹卡式机能冷多大空间？",
+          answer: "按卧室负荷模型约 70 平方米。餐厅、商场单元或展厅每平方米负荷更高，实际可用面积更小。",
+        },
+        {
+          question: "为什么 4.0 匹保养比 3.5 匹贵？",
+          answer: "RM 290 对 RM 230。蒸发器更大、清洗更久、冷凝水更多，吊顶上操作也更重。",
+        },
+      ],
+    },
+  },
+
+  cassetteHp5_0: {
+    en: {
+      title: "5.0 HP Cassette Aircond Service Price, RM 290",
+      description:
+        "A 5.0 HP ceiling cassette is 48,000 BTU/hr and suits a hall, a mall unit or a factory floor of about 80 m². Servicing is RM 290 and a chemical wash RM 320.",
+      eyebrow: "Capacity · ceiling cassette 5.0 HP",
+      h1: "5.0 HP ceiling cassette aircond servicing",
+      lead: "Forty-eight thousand BTU/hr, about 80 m², and the point where installation moves to the second, heavier row. Servicing is RM 290, a chemical wash RM 320.",
+      intro: [
+        "A 5.0 HP cassette is 48,000 BTU/hr — around 80 m² of ordinary room, and this is the size where a single cassette is usually covering a hall or a mall unit rather than a room with four walls. It is also where the installation row changes: RM 650 rather than RM 580, because from 5.0 HP the machine is handled as a two-person lift.",
+        "Servicing stays on the same band rate. That is deliberate: the visit is the same work whether the cassette is 4.0 HP or 6.0 HP, so the sheet prices the service by band and the installation by weight of machine.",
+      ],
+      priceNote:
+        "5.0 HP is serviced on the 4.0–6.0 HP band rate — RM 290 service, RM 320 wash — while installation uses the heavier row at RM 650, and dismantling is RM 350.",
+      faqs: [
+        {
+          question: "Why does a 5.0 HP cassette cost more to install than a 4.0 HP one?",
+          answer:
+            "Because the sheet splits installation at 4.5 HP: RM 580 for the lighter machines and RM 650 from 5.0 HP. Servicing is unaffected — it stays at RM 290 across the whole band.",
+        },
+        {
+          question: "How big a space will a 5.0 HP cassette cool?",
+          answer:
+            "About 80 m² on the bedroom load model. A factory floor or a mall unit with open frontage is a heavier load and needs the calculation rather than the rule of thumb.",
+        },
+        {
+          question: "Is dismantling a 5.0 HP cassette included?",
+          answer:
+            "No. Dismantling and relocation are their own approved lines — RM 350 from 5.0 HP, against RM 280 up to 4.5 HP — and they are quoted beside the service.",
+        },
+      ],
+    },
+    ms: {
+      title: "Harga Servis Aircond Cassette 5.0 HP, RM 290",
+      description:
+        "Cassette siling 5.0 HP ialah 48,000 BTU/j dan sesuai untuk dewan, unit pusat beli-belah atau lantai kilang kira-kira 80 m². Servis RM 290 dan cuci kimia RM 320.",
+      eyebrow: "Kapasiti · cassette siling 5.0 HP",
+      h1: "Servis aircond cassette siling 5.0 HP",
+      lead: "Empat puluh lapan ribu BTU/j, kira-kira 80 m², dan titik di mana pemasangan beralih ke baris kedua yang lebih berat. Servis RM 290, cuci kimia RM 320.",
+      intro: [
+        "Cassette 5.0 HP ialah 48,000 BTU/j — sekitar 80 m² ruang biasa, dan pada saiz ini satu cassette biasanya meliputi dewan atau unit pusat beli-belah. Di sinilah baris pemasangan berubah: RM 650 dan bukan RM 580.",
+        "Servis kekal pada kadar kelas yang sama, kerana lawatannya kerja yang sama sama ada 4.0 HP atau 6.0 HP.",
+      ],
+      priceNote:
+        "5.0 HP diservis pada kadar kelas 4.0–6.0 HP — RM 290 servis, RM 320 cucian — manakala pemasangan menggunakan baris lebih berat RM 650, dan tanggal unit RM 350.",
+      faqs: [
+        {
+          question: "Mengapa pemasangan 5.0 HP lebih mahal daripada 4.0 HP?",
+          answer:
+            "Helaian memisahkan pemasangan pada 4.5 HP: RM 580 untuk mesin lebih ringan dan RM 650 dari 5.0 HP. Servis tidak terjejas.",
+        },
+        {
+          question: "Berapa besar ruang yang boleh disejukkan oleh cassette 5.0 HP?",
+          answer:
+            "Kira-kira 80 m² pada model bilik tidur. Lantai kilang atau unit pusat beli-belah membawa beban lebih tinggi.",
+        },
+        {
+          question: "Adakah tanggal unit 5.0 HP termasuk?",
+          answer:
+            "Tidak. Tanggal dan pindah unit ialah baris berasingan — RM 350 dari 5.0 HP, berbanding RM 280 hingga 4.5 HP.",
+        },
+      ],
+    },
+    zh: {
+      title: "5.0 匹卡式机保养价格，RM 290",
+      description:
+        "5.0 匹天花卡式机为 48,000 BTU/小时，适合约 80 平方米的礼堂、商场单元或厂房。常规保养 RM 290，化学清洗 RM 320。",
+      eyebrow: "匹数 · 天花卡式机 5.0 匹",
+      h1: "5.0 匹天花卡式机保养",
+      lead: "四万八千 BTU/小时，约 80 平方米 —— 也是安装转入更重一行的匹数。常规保养 RM 290，化学清洗 RM 320。",
+      intro: [
+        "5.0 匹卡式机为 48,000 BTU/小时，约 80 平方米普通空间；这个匹数通常是一台机器覆盖礼堂或商场单元。安装行也在这里变化：RM 650 而不是 RM 580。",
+        "保养仍按同一档价格，因为 4.0 匹到 6.0 匹的上门工作是相同的。",
+      ],
+      priceNote:
+        "5.0 匹按 4.0–6.0 匹区间计价 —— 保养 RM 290、清洗 RM 320；安装则用更重的一行 RM 650，拆机 RM 350。",
+      faqs: [
+        {
+          question: "为什么 5.0 匹安装比 4.0 匹贵？",
+          answer: "价目表在 4.5 匹分界：较轻机器 RM 580，5.0 匹起 RM 650。保养不受影响。",
+        },
+        {
+          question: "5.0 匹卡式机能冷多大空间？",
+          answer: "按卧室负荷模型约 80 平方米。厂房或开放式商场单元负荷更高。",
+        },
+        {
+          question: "拆机包含在 5.0 匹的报价里吗？",
+          answer: "不含。拆机与移机是独立核准项 —— 5.0 匹起 RM 350，4.5 匹以内 RM 280。",
+        },
+      ],
+    },
+  },
+
+  cassetteHp6_0: {
+    en: {
+      title: "6.0 HP Cassette Aircond Service Price, RM 290",
+      description:
+        "A 6.0 HP ceiling cassette is the top of the range at around 54,000 BTU/hr — showrooms, halls and large retail floors. Servicing is RM 290, a chemical wash RM 320.",
+      eyebrow: "Capacity · ceiling cassette 6.0 HP",
+      h1: "6.0 HP ceiling cassette aircond servicing",
+      lead: "The top of the cassette range: roughly 54,000 BTU/hr on the 9,000-per-HP shorthand, a machine that takes two people to take down. Servicing is RM 290, a chemical wash RM 320.",
+      intro: [
+        "A 6.0 HP cassette is the largest unit on the approved sheet — around 54,000 BTU/hr on the 9,000 BTU/hr per HP shorthand. It is a showroom, hall or large retail floor machine, and it is the one size where 'we will service it at the weekend' has to mean a plan rather than an afternoon.",
+        "The band does not change what the visit costs: RM 290 for a service and RM 320 for a wash across 4.0–6.0 HP. What changes is the handling. Installation is the RM 650 row, dismantling is RM 350, and an overhaul at RM 1,250 is a booked day with two technicians and the coil out of the ceiling.",
+      ],
+      priceNote:
+        "6.0 HP is serviced at the band rate: RM 290 service and RM 320 wash. Installation is RM 650 on the 5.0–6.0 HP row, dismantling is RM 350 and a chemical overhaul is RM 1,250.",
+      faqs: [
+        {
+          question: "What is the largest cassette you service?",
+          answer:
+            "6.0 HP, on the 4.0–6.0 HP row at RM 290 service and RM 320 wash. Standard installation is RM 650 and dismantling RM 350 on the same row.",
+        },
+        {
+          question: "How big a space will a 6.0 HP cassette cool?",
+          answer:
+            "Around 90 m² at 600 BTU/hr per m², less for a showroom with a glass frontage or a hall with a crowd in it. Past this size the answer is more units, not a bigger one.",
+        },
+        {
+          question: "How long does a 6.0 HP chemical overhaul take?",
+          answer:
+            "A booked day with two technicians: the machine comes out of the ceiling, the coil is treated off the ladder rather than overhead, and the drain and pump are rebuilt before it goes back.",
+        },
+      ],
+    },
+    ms: {
+      title: "Harga Servis Aircond Cassette 6.0 HP, RM 290",
+      description:
+        "Cassette siling 6.0 HP ialah julat teratas pada kira-kira 54,000 BTU/j — bilik pameran, dewan dan ruang runcit besar. Servis RM 290, cuci kimia RM 320.",
+      eyebrow: "Kapasiti · cassette siling 6.0 HP",
+      h1: "Servis aircond cassette siling 6.0 HP",
+      lead: "Penghujung julat cassette: kira-kira 54,000 BTU/j pada kiraan 9,000 setiap HP, mesin yang perlu dua orang untuk diturunkan. Servis RM 290, cuci kimia RM 320.",
+      intro: [
+        "Cassette 6.0 HP ialah unit terbesar pada helaian yang diluluskan — sekitar 54,000 BTU/j. Ia mesin bilik pameran, dewan atau ruang runcit besar.",
+        "Kelas tidak mengubah kos lawatan: RM 290 untuk servis dan RM 320 untuk cucian bagi 4.0–6.0 HP. Yang berubah ialah pengendalian: pemasangan RM 650, tanggal unit RM 350, dan overhaul RM 1,250 ialah hari yang ditempah dengan dua juruteknik.",
+      ],
+      priceNote:
+        "6.0 HP diservis pada kadar kelas: RM 290 servis dan RM 320 cucian. Pemasangan RM 650 pada baris 5.0–6.0 HP, tanggal unit RM 350 dan overhaul kimia RM 1,250.",
+      faqs: [
+        {
+          question: "Apakah cassette terbesar yang anda servis?",
+          answer:
+            "6.0 HP, pada baris 4.0–6.0 HP dengan RM 290 servis dan RM 320 cucian. Pemasangan standard RM 650 dan tanggal unit RM 350.",
+        },
+        {
+          question: "Berapa besar ruang yang boleh disejukkan oleh cassette 6.0 HP?",
+          answer:
+            "Sekitar 90 m² pada 600 BTU/j setiap m², lebih kecil untuk bilik pameran berkaca atau dewan yang penuh.",
+        },
+        {
+          question: "Berapa lama overhaul kimia 6.0 HP?",
+          answer:
+            "Satu hari yang ditempah dengan dua juruteknik: mesin diturunkan, gegelung dirawat di luar siling, dan saliran serta pam dibaiki sebelum dipasang semula.",
+        },
+      ],
+    },
+    zh: {
+      title: "6.0 匹卡式机保养价格，RM 290",
+      description:
+        "6.0 匹天花卡式机是本档最大机型，约 54,000 BTU/小时 —— 展厅、礼堂与大型零售空间。常规保养 RM 290，化学清洗 RM 320。",
+      eyebrow: "匹数 · 天花卡式机 6.0 匹",
+      h1: "6.0 匹天花卡式机保养",
+      lead: "卡式机档位的顶端：按每匹 9,000 BTU/小时折算约 54,000 BTU/小时，需要两个人才能卸下的机器。常规保养 RM 290，化学清洗 RM 320。",
+      intro: [
+        "6.0 匹卡式机是核准表上最大的机型，约 54,000 BTU/小时，用于展厅、礼堂或大型零售空间。",
+        "保养费不会因匹数变化：4.0–6.0 匹区间都是 RM 290 保养、RM 320 清洗。变化的是操作方式：安装 RM 650、拆机 RM 350，而 RM 1,250 的化学大修是一整天、两位师傅。",
+      ],
+      priceNote:
+        "6.0 匹按区间计价：保养 RM 290，清洗 RM 320。安装属 5.0–6.0 匹这一行 RM 650，拆机 RM 350，化学大修 RM 1,250。",
+      faqs: [
+        {
+          question: "你们保养的最大卡式机是多少？",
+          answer: "6.0 匹，属 4.0–6.0 匹这一行：保养 RM 290、清洗 RM 320；标准安装 RM 650、拆机 RM 350。",
+        },
+        {
+          question: "6.0 匹卡式机能冷多大空间？",
+          answer: "按每平方米 600 BTU/小时约 90 平方米；玻璃幕墙展厅或人多礼堂会更小。再大就要多台，而不是更大一台。",
+        },
+        {
+          question: "6.0 匹化学大修要多久？",
+          answer: "一整天、两位师傅：机器卸下吊顶，蒸发器在地面处理，排水与水泵修复后再装回。",
         },
       ],
     },
