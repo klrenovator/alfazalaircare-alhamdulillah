@@ -25,6 +25,16 @@ const post: BlogPost = {
   },
   date: "2026-11-30",
   readingMinutes: 9,
+  image: {
+    src: "/blog/aircond-installation-checklist.jpg",
+    width: 1200,
+    height: 630,
+    alt: {
+      en: "A technician checking a newly installed wall-mounted air-cond unit against a handover checklist",
+      ms: "Juruteknik memeriksa unit aircond dinding yang baru dipasang mengikut senarai semak penyerahan",
+      zh: "技师按交付清单检查刚安装好的壁挂式空调",
+    },
+  },
   body: {
     en: [
       {

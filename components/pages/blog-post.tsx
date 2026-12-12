@@ -29,6 +29,16 @@ export function BlogPostPage({ locale, post }: { locale: Locale; post: BlogPost 
   const t = dictionaries[locale];
   const path = `${href(locale, "blog")}/${post.slug}`;
   // The pages every figure in this guide comes from — see lib/content/blog-links.ts.
+  // Section anchors for the table of contents. Ids are derived from the heading
+  // text so they stay stable when a paragraph changes, and they are unique
+  // within a post because two sections never share a heading.
+  const sectionId = (heading: string, index: number) =>
+    `${index}-${heading
+      .toLowerCase()
+      .replace(/[^a-z0-9]+/g, "-")
+      .replace(/^-|-$/g, "")
+      .slice(0, 60)}`;
+  const sections = post.body[locale];
   const guideItems = guideLinks(post.slug, locale);
   const chips = capacityChips(post.slug, locale);
   // Related guides: same category first, then the newest guides from elsewhere.
@@ -71,6 +81,8 @@ export function BlogPostPage({ locale, post }: { locale: Locale; post: BlogPost 
       : locale === "ms"
         ? "Dalam kelompok yang sama"
         : "同一组文章";
+  const tocLabel =
+    locale === "en" ? "In this guide" : locale === "ms" ? "Dalam panduan ini" : "本篇内容";
   const relatedLabel =
     locale === "en"
       ? "Related services and fixes"
@@ -147,8 +159,35 @@ export function BlogPostPage({ locale, post }: { locale: Locale; post: BlogPost 
               </figure>
             ) : null}
 
-            {post.body[locale].map((section) => (
-              <section key={section.heading} className="mb-8 last:mb-0">
+            {sections.length >= 5 ? (
+              <nav
+                aria-label={tocLabel}
+                className="mb-9 rounded-2xl border border-border bg-muted/40 p-5"
+              >
+                <h2 className="text-[11px] font-bold uppercase tracking-[0.14em] text-ink-500">
+                  {tocLabel}
+                </h2>
+                <ol className="mt-3 grid gap-1.5 sm:grid-cols-2">
+                  {sections.map((section, index) => (
+                    <li key={section.heading}>
+                      <a
+                        href={`#${sectionId(section.heading, index)}`}
+                        className="text-[13px] font-semibold leading-snug text-ink-700 underline-offset-2 transition hover:text-brand-700 hover:underline"
+                      >
+                        {section.heading}
+                      </a>
+                    </li>
+                  ))}
+                </ol>
+              </nav>
+            ) : null}
+
+            {sections.map((section, index) => (
+              <section
+                key={section.heading}
+                id={sectionId(section.heading, index)}
+                className="mb-8 scroll-mt-28 last:mb-0"
+              >
                 <h2 className="font-display text-[1.35rem] font-extrabold leading-snug tracking-tight text-ink-950">
                   {section.heading}
                 </h2>

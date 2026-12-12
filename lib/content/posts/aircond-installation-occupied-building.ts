@@ -24,6 +24,16 @@ const post: BlogPost = {
   },
   date: "2026-11-30",
   readingMinutes: 8,
+  image: {
+    src: "/blog/condo-aircond-installation-rules.jpg",
+    width: 1200,
+    height: 630,
+    alt: {
+      en: "Outdoor air-cond units on a condominium service ledge, with pipe runs to the floors below",
+      ms: "Unit aircond luaran di birai servis kondominium, dengan laluan paip ke tingkat bawah",
+      zh: "公寓服务平台上成排的空调室外机，以及通往楼下的管路",
+    },
+  },
   body: {
     en: [
       {
