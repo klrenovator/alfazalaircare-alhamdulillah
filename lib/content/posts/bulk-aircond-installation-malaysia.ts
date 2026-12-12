@@ -289,6 +289,16 @@ const post: BlogPost = {
         answer:
           "It depends on access and phasing rather than on the units themselves. A building that can give daytime access and clear pipe routes finishes far sooner than one that needs after-hours work, floor by floor.",
       },
+      {
+        question: "Can we mix wall units and cassettes in one order?",
+        answer:
+          "Yes, and they count together towards the ladder. Each row is priced at its own published rate first, then the single discount for the total unit count is applied to the installation charge.",
+      },
+      {
+        question: "Does the discount apply before or after materials?",
+        answer:
+          "Before anything else is added. The percentage comes off the installation charge on each row; copper, wiring, drain, brackets and any hacking stay at the published rate, so a long pipe run is never discounted.",
+      },
     ],
     ms: [
       {
@@ -321,6 +331,16 @@ const post: BlogPost = {
         answer:
           "Ia bergantung pada akses dan fasa, bukan pada unitnya. Bangunan yang boleh memberi akses siang dan laluan paip yang jelas siap jauh lebih awal.",
       },
+      {
+        question: "Bolehkah unit dinding dan cassette dicampur dalam satu pesanan?",
+        answer:
+          "Boleh, dan kedua-duanya dikira bersama untuk tangga diskaun. Setiap baris dinilai pada kadar diterbitkannya dahulu, kemudian satu diskaun untuk jumlah unit dikenakan pada caj pemasangan.",
+      },
+      {
+        question: "Diskaun dikenakan sebelum atau selepas bahan?",
+        answer:
+          "Sebelum apa-apa ditambah. Peratusan ditolak daripada caj pemasangan setiap baris; tembaga, wayar, saliran, braket dan kerja menebuk kekal pada kadar diterbitkan, jadi laluan paip panjang tidak pernah didiskaunkan.",
+      },
     ],
     zh: [
       {
@@ -348,6 +368,16 @@ const post: BlogPost = {
       {
         question: "四十台的安装要多久？",
         answer: "取决于进出条件与分期，而不是机器本身。能白天施工、管路走向清楚的楼，完成得快得多。",
+      },
+      {
+        question: "可以同一张单里混装壁挂机和天花机吗？",
+        answer:
+          "可以，而且两者合并计算阶梯。每一行先按自己的公布价计价，再按总台数把同一个折扣打在安装费上。",
+      },
+      {
+        question: "折扣是在材料之前还是之后？",
+        answer:
+          "在所有附加项之前。百分比从每行的安装费里扣；铜管、电线、排水、支架与打墙一律按公布价，所以长管路永远不会被打折。",
       },
     ],
   },
