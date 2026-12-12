@@ -10,6 +10,12 @@ import { problemByRoute, serviceByRoute } from "@/lib/content";
 import { dictionaries } from "@/lib/i18n/dictionary";
 import type { Locale } from "@/lib/i18n/config";
 import { href, blogCategoryHref } from "@/lib/i18n/routes";
+import {
+  capacityChips,
+  guideLinkHeading,
+  guideLinkIntro,
+  guideLinks,
+} from "@/lib/content/blog-links";
 import { siteUrl } from "@/lib/site";
 import type { BlogPost } from "@/lib/content/types";
 import {
@@ -22,6 +28,9 @@ import {
 export function BlogPostPage({ locale, post }: { locale: Locale; post: BlogPost }) {
   const t = dictionaries[locale];
   const path = `${href(locale, "blog")}/${post.slug}`;
+  // The pages every figure in this guide comes from — see lib/content/blog-links.ts.
+  const guideItems = guideLinks(post.slug, locale);
+  const chips = capacityChips(post.slug, locale);
   // Related guides: same category first, then the newest guides from elsewhere.
   // Deterministic (date, then slug) so the same URL always renders the same
   // links, and no post is left linked only from the index.
@@ -234,6 +243,52 @@ export function BlogPostPage({ locale, post }: { locale: Locale; post: BlogPost 
                     </li>
                   ))}
                 </ul>
+              </div>
+            ) : null}
+
+            {guideItems.length > 0 ? (
+              <div className="mt-8 rounded-2xl border border-border bg-white p-5 sm:p-6">
+                <h2 className="text-[11px] font-bold uppercase tracking-[0.14em] text-ink-500">
+                  {guideLinkHeading(locale)}
+                </h2>
+                <p className="mt-2 text-[12.5px] leading-relaxed text-ink-600">
+                  {guideLinkIntro(locale)}
+                </p>
+                <ul className="mt-3 grid gap-2 sm:grid-cols-2">
+                  {guideItems.map((item) => (
+                    <li key={item.href}>
+                      <Link
+                        href={item.href}
+                        className="group flex items-center justify-between gap-2 rounded-xl border border-border bg-muted/30 px-3.5 py-2.5 text-[13px] font-semibold text-ink-800 transition hover:border-brand-200 hover:text-brand-700"
+                      >
+                        {item.label}
+                        <ArrowRight
+                          aria-hidden
+                          className="size-3.5 shrink-0 text-ink-400 transition group-hover:text-brand-600"
+                        />
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+                {chips ? (
+                  <div className="mt-4 border-t border-border pt-3">
+                    <p className="text-[11px] font-bold uppercase tracking-[0.14em] text-ink-500">
+                      {chips.heading}
+                    </p>
+                    <ul className="mt-2 flex flex-wrap gap-1.5">
+                      {chips.items.map((chip) => (
+                        <li key={chip.href}>
+                          <Link
+                            href={chip.href}
+                            className="inline-flex items-center rounded-lg border border-border bg-white px-2.5 py-1 text-[12px] font-semibold text-ink-700 transition hover:border-brand-300 hover:text-brand-800"
+                          >
+                            {chip.label}
+                          </Link>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                ) : null}
               </div>
             ) : null}
 
