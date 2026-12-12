@@ -19,6 +19,7 @@ const post: BlogPost = {
     zh: "R32、R410A、R22 价格不同是有理由的。这是加气应该包含什么、该多少钱，以及「买两次冷媒」的警号。",
   },
   date: "2026-11-30",
+  pricesChecked: "2026-11-30",
   readingMinutes: 4,
   image: {
     src: "/blog/aircond-gas-price-malaysia-2026.jpg",

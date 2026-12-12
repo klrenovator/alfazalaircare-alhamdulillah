@@ -81,6 +81,12 @@ export function BlogPostPage({ locale, post }: { locale: Locale; post: BlogPost 
       : locale === "ms"
         ? "Dalam kelompok yang sama"
         : "同一组文章";
+  const pricesCheckedLabel =
+    locale === "en"
+      ? "Prices checked"
+      : locale === "ms"
+        ? "Harga disemak"
+        : "价格已核对";
   const tocLabel =
     locale === "en" ? "In this guide" : locale === "ms" ? "Dalam panduan ini" : "本篇内容";
   const relatedLabel =
@@ -136,6 +142,16 @@ export function BlogPostPage({ locale, post }: { locale: Locale; post: BlogPost 
             <Clock aria-hidden className="size-3.5" />
             {post.readingMinutes} {readingLabel}
           </span>
+          {post.pricesChecked ? (
+            <span className="inline-flex items-center gap-1.5">
+              <Check aria-hidden className="size-3.5" />
+              {pricesCheckedLabel}{" "}
+              {new Date(post.pricesChecked).toLocaleDateString(
+                locale === "en" ? "en-MY" : locale === "ms" ? "ms-MY" : "zh-CN",
+                { year: "numeric", month: "long" },
+              )}
+            </span>
+          ) : null}
         </div>
       </PageHeader>
 

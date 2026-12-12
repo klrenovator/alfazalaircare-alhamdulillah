@@ -313,7 +313,25 @@ const legacyPosts: BlogPost[] = [
         question: "Does ceiling height really matter, or is that exaggerated?",
         answer: "It matters because an air-cond cools a volume, not a floor area. Going from 2.7 m to 3.5 m adds about 30 per cent more air to cool and more warm air stratifying above the occupants. In a high-ceilinged condo living room, size up one step or expect the setpoint to be decoration.",
       },
-    ],
+          {
+            question:
+              "Is 9,000 BTU per HP accurate enough to size a room?",
+            answer:
+              "It is a shorthand for the common Malaysia range, not a law. Check the label on the unit you are buying: the same nominal HP is often 9,000, 9,500 or 10,000 BTU/hr depending on the brand, and the label is what the machine actually does.",
+          },
+          {
+            question:
+              "My room falls between two sizes — which way do I go?",
+            answer:
+              "Up, when the room has a west-facing wall, a lot of glass, a kitchen or more than two people in it most evenings. Down only when the room is shaded, small and used by one or two people.",
+          },
+          {
+            question:
+              "Does ceiling height change the calculation?",
+            answer:
+              "Yes. The 600 BTU/hr per square metre figure assumes a normal residential ceiling of about 2.6–2.8 metres. A double-height living room or a shoplot with a 4-metre ceiling has far more air to move, and the estimate has to be raised accordingly.",
+          },
+        ],
     ms: [
       {
         question: "Bilik saya 200 kaki persegi dengan matahari petang. Cukupkah 1.5 HP?",
@@ -327,7 +345,25 @@ const legacyPosts: BlogPost[] = [
         question: "Adakah tinggi siling benar-benar penting, atau ia dilebih-lebihkan?",
         answer: "Ia penting kerana aircond menyejukkan isipadu, bukan luas lantai. Naik dari 2.7 m ke 3.5 m menambah kira-kira 30 peratus lebih banyak udara untuk disejukkan dan lebih banyak udara panas terkumpul di atas penghuni. Di ruang tamu kondominium bersiling tinggi, naik satu tahap atau terima bahawa suhu yang ditetapkan itu hanya hiasan.",
       },
-    ],
+          {
+            question:
+              "Adakah 9,000 BTU per HP cukup tepat untuk saiz bilik?",
+            answer:
+              "Ia ringkasan bagi julat biasa di Malaysia, bukan undang-undang. Periksa label unit yang anda beli: HP nominal yang sama sering 9,000, 9,500 atau 10,000 BTU/j mengikut jenama, dan label itulah yang sebenarnya.",
+          },
+          {
+            question:
+              "Bilik saya terletak antara dua saiz — ke arah mana?",
+            answer:
+              "Ke atas, apabila bilik menghadap barat, banyak kaca, ada dapur, atau lebih dua orang hampir setiap malam. Ke bawah hanya apabila bilik terlindung, kecil dan digunakan satu dua orang.",
+          },
+          {
+            question:
+              "Adakah ketinggian siling mengubah kiraan?",
+            answer:
+              "Ya. Angka 600 BTU/j setiap meter persegi mengandaikan siling kediaman biasa sekitar 2.6–2.8 meter. Ruang tamu dua tingkat atau kedai dengan siling empat meter mempunyai lebih banyak udara untuk digerakkan.",
+          },
+        ],
     zh: [
       {
         question: "我的房间 200 平方英尺、有西晒，1.5 匹够吗？",
@@ -341,7 +377,25 @@ const legacyPosts: BlogPost[] = [
         question: "层高真的重要，还是被夸大了？",
         answer: "重要，因为冷气冷却的是体积，不是地面积。从 2.7 米升到 3.5 米，要多冷却约 30% 的空气，而且更多热气会积在人头顶。层高很高的公寓客厅，往上加一档，否则设定温度只是装饰。",
       },
-    ],
+          {
+            question:
+              "每匹 9,000 BTU 足够准确吗？",
+            answer:
+              "那是马来西亚常见区间的简写，不是定律。请看你所买机器上的标签：同一个名义匹数在不同品牌常是 9,000、9,500 或 10,000 BTU/hr，标签才是机器真正做到的。",
+          },
+          {
+            question:
+              "房间正好卡在两档之间，往哪边走？",
+            answer:
+              "往大走：西晒、玻璃多、有厨房，或几乎每晚超过两个人在里面。只有在房间遮阴、面积小、只用一两个人时才往小走。",
+          },
+          {
+            question:
+              "层高会改变算法吗？",
+            answer:
+              "会。每平方米 600 BTU/hr 假设的是约 2.6–2.8 米的住宅层高。挑高客厅或四米层高的店面，要移动的空气多得多，估算必须相应上调。",
+          },
+        ],
   },
   },
   {
@@ -3599,7 +3653,25 @@ const legacyPosts: BlogPost[] = [
         question: "Does a higher price guarantee a better installation?",
         answer: "No, and this is where the guide matters more than the number. What guarantees a better installation is a scope that names the vacuum, the pipe length, the bracket and the drain flush — and a crew that will let you watch the vacuum stage without hurrying you away.",
       },
-    ],
+          {
+            question:
+              "Is copper pipe included in the installation price?",
+            answer:
+              "Seven feet of copper pair, seven feet of wiring, ten feet of drain and ten feet of insulation are included per unit. Anything beyond that is charged per foot at the published rate, and it is never discounted by quantity.",
+          },
+          {
+            question:
+              "Does the installation charge cover taking the old unit away?",
+            answer:
+              "No. Dismantling is its own approved line — RM 180 for a 3.0–3.5 HP wall unit, RM 280 for a cassette up to 4.5 HP and RM 350 from 5.0 HP. It is quoted separately so the installation price stays comparable between bids.",
+          },
+          {
+            question:
+              "Does the bulk discount reduce the material cost too?",
+            answer:
+              "No. The 5–25% ladder applies to the installation charge only. Copper, trunking, brackets, hacking, dismantling and transport stay at their published rates.",
+          },
+        ],
     ms: [
       {
         question: "Kenapa sebut harga termurah biasanya yang membesar?",
@@ -3613,7 +3685,25 @@ const legacyPosts: BlogPost[] = [
         question: "Adakah harga lebih tinggi menjamin pemasangan lebih baik?",
         answer: "Tidak, dan di sinilah panduan ini lebih penting daripada angkanya. Yang menjamin pemasangan lebih baik ialah skop yang menyebut vakum, panjang paip, braket dan kumbahan saliran — dan krew yang membiarkan anda melihat peringkat vakum tanpa menyuruh anda beredar.",
       },
-    ],
+          {
+            question:
+              "Adakah paip tembaga termasuk dalam harga pemasangan?",
+            answer:
+              "Tujuh kaki tembaga, tujuh kaki wayar, sepuluh kaki saliran dan sepuluh kaki penebat termasuk bagi setiap unit. Melebihi itu dicaj mengikut kaki pada kadar yang diterbitkan, dan tidak didiskaun mengikut kuantiti.",
+          },
+          {
+            question:
+              "Adakah caj pemasangan termasuk membuang unit lama?",
+            answer:
+              "Tidak. Tanggal unit ialah baris berasingan — RM 180 untuk unit dinding 3.0–3.5 HP, RM 280 untuk cassette hingga 4.5 HP dan RM 350 dari 5.0 HP. Ia disebut berasingan supaya harga pemasangan kekal boleh dibandingkan.",
+          },
+          {
+            question:
+              "Adakah diskaun pukal mengurangkan kos bahan juga?",
+            answer:
+              "Tidak. Tangga 5–25% terpakai pada caj pemasangan sahaja. Tembaga, trunking, braket, hacking, tanggal unit dan pengangkutan kekal pada kadar yang diterbitkan.",
+          },
+        ],
     zh: [
       {
         question: "为什么最便宜的报价，往往就是会长大的那份？",
@@ -3627,7 +3717,25 @@ const legacyPosts: BlogPost[] = [
         question: "贵的一定装得更好吗？",
         answer: "不一定，而这正是这份指南比数字更重要的地方。能保证装得更好的，是那份写明真空、管长、支架、疏通排水的范围 —— 以及一组愿意让您看着抽真空、不催您走开的师傅。",
       },
-    ],
+          {
+            question:
+              "安装价里包含铜管吗？",
+            answer:
+              "每台包含七英尺铜管、七英尺电线、十英尺排水与十英尺保温。超出部分按英尺以公布价计，且不随数量打折。",
+          },
+          {
+            question:
+              "安装费包含拆走旧机吗？",
+            answer:
+              "不包含。拆机是独立核准项 —— 3.0–3.5 匹壁挂机 RM 180，4.5 匹以下天花机 RM 280，5.0 匹起 RM 350。单独列出，才能让各家的安装价可以直接比较。",
+          },
+          {
+            question:
+              "批量折扣会连材料费一起减吗？",
+            answer:
+              "不会。5–25% 的阶梯只打在安装费上。铜管、线槽、支架、打墙、拆机与运输都按公布价。",
+          },
+        ],
   },
   },
   {

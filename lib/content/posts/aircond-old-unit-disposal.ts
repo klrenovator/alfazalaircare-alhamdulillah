@@ -15,6 +15,7 @@ const post: BlogPost = {
     zh: "一台旧挂机，铜和铝是真值钱的 —— 但里面那口气，是绝对不能放进空气里的部分。旧机处理该怎么做，一次讲清。",
   },
   date: "2026-11-30",
+  pricesChecked: "2026-11-30",
   readingMinutes: 5,
   image: {
     src: "/blog/aircond-old-unit-disposal.jpg",
