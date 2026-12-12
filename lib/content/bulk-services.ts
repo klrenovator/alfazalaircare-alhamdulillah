@@ -79,11 +79,11 @@ export const bulkServiceCopy: Record<
       ],
       pricingTitle: "The wash ladder, wall and cassette",
       pricingNote:
-        "Chemical wash only — normal service and overhaul have their own pages. Each band keeps its own wash rate; 100 units and above are quoted after a site check.",
+        "Chemical wash only — normal service and overhaul have their own pages. Each band keeps its own wash rate; 100 units and above take 25% off and are confirmed in writing after a site check.",
       wallTableTitle: "Wall-mounted · chemical wash",
       cassetteTableTitle: "Ceiling cassette · chemical wash",
       tableNote:
-        "Each cell is the per-unit wash rate for one visit. 20–49 and 50–99 are the approved fixed rates; from 100 units the job is quoted in writing.",
+        "Each cell is the per-unit wash rate for one visit. Every column applies the tier's percentage to the band's own rate — 15% at 20–49, 20% at 50–99 and 25% from 100 units, with a written quotation confirming the job.",
       scopeTitle: "What a bulk wash actually does",
       scopeIntro:
         "A chemical wash dissolves the film a water rinse leaves behind: the oily layer on the coil fins that stops air from touching metal. It is not an overhaul, and the difference matters when you are buying forty of them.",
@@ -207,7 +207,7 @@ export const bulkServiceCopy: Record<
       ],
       pricingTitle: "Tangga cuci kimia, dinding dan cassette",
       pricingNote:
-        "Cuci kimia sahaja — servis biasa dan overhaul ada halaman sendiri. Setiap kelas mengekalkan kadar cuci sendiri; 100 unit ke atas disebut harga selepas pemeriksaan tapak.",
+        "Cuci kimia sahaja — servis biasa dan overhaul ada halaman sendiri. Setiap kelas mengekalkan kadar cuci sendiri; 100 unit ke atas mendapat diskaun 25% dan disahkan secara bertulis selepas pemeriksaan tapak.",
       wallTableTitle: "Unit dinding · cuci kimia",
       cassetteTableTitle: "Cassette siling · cuci kimia",
       tableNote:
@@ -335,11 +335,11 @@ export const bulkServiceCopy: Record<
       ],
       pricingTitle: "化学清洗阶梯：壁挂机与卡式机",
       pricingNote:
-        "只含化学清洗——常规保养与化学大修各有专页。每个匹数段保留自己的清洗价；100 台起在现场查看后书面报价。",
+        "只含化学清洗——常规保养与化学大修各有专页。每个匹数段保留自己的清洗价；100 台起按 25% 计算并在现场查看后以书面报价确认。",
       wallTableTitle: "壁挂机 · 化学清洗",
       cassetteTableTitle: "天花卡式机 · 化学清洗",
       tableNote:
-        "每格为每台、每次上门的化学清洗价。20–49 与 50–99 为已核准固定价；100 台起改为书面报价。",
+        "每格为每台、每次上门的化学清洗价。每一栏为该匹数段自身价格减去该档百分比——20–49 台 15%、50–99 台 20%、100 台起 25%，并以书面报价确认。",
       scopeTitle: "批量化学清洗实际做了什么",
       scopeIntro:
         "化学清洗溶解水冲不掉的那层膜：附着在盘管翅片上的油膜，它让空气无法接触金属。它不是化学大修——一次买四十台清洗时，这个区别很重要。",
@@ -410,7 +410,7 @@ export const bulkServiceCopy: Record<
         {
           question: "批量化学清洗多少钱？",
           answer:
-            "20–49 台：1.0–1.5 HP 壁挂机 RM 140、同匹数段卡式机 RM 175；更大匹数段各有自己的价格行，50–99 台再低一档。100 台起在现场查看后书面报价。",
+            "20–49 台减 15%：1.0–1.5 HP 壁挂机 RM 136、同匹数段卡式机 RM 170；更大匹数段按自身价格减同样的 15%，50–99 台为 20%、100 台起 25%。",
         },
         {
           question: "化学清洗与化学大修一样吗？",
@@ -460,16 +460,16 @@ export const bulkServiceCopy: Record<
       h1: "Bulk routine servicing on a rhythm that holds",
       lead: "Routine servicing is the cheap visit that prevents the expensive one. At volume the work is identical to a single service — filters, blower, coils rinsed, drain proved, readings taken — but the plan, the record sheet and the invoice are built for a fleet.",
       intro: [
-        "This page publishes the routine-servicing column on its own: the approved per-unit rate for every wall and cassette band, at the quantities where a discount or a fixed bulk rate applies. It is the same data the wall and cassette bulk pages show, filtered to the one service a schedule actually repeats.",
+        "This page publishes the routine-servicing column on its own: the approved per-unit rate for every wall and cassette band, at the quantities where a quantity discount applies. It is the same data the wall and cassette bulk pages show, filtered to the one service a schedule actually repeats.",
         "What changes at volume is not the cleaning, it is the discipline: which units on which week, who signs the sheet, and what gets reported when a unit is failing rather than just dirty.",
       ],
       pricingTitle: "The routine ladder, wall and cassette",
       pricingNote:
-        "Normal service only. Chemical wash and overhaul are separate categories with their own rows; 100 units and above are quoted after a site check.",
+        "Normal service only. Chemical wash and overhaul are separate categories with their own rows; 100 units and above take 25% off and are confirmed in writing after a site check.",
       wallTableTitle: "Wall-mounted · normal service",
       cassetteTableTitle: "Ceiling cassette · normal service",
       tableNote:
-        "Each cell is the per-unit rate for one visit. 20–49 and 50–99 are the approved fixed rates; from 100 units the job is quoted in writing.",
+        "Each cell is the per-unit rate for one visit. Every column applies the tier's percentage to the band's own rate — 15% at 20–49, 20% at 50–99 and 25% from 100 units, with a written quotation confirming the job.",
       scopeTitle: "What a routine visit does, and does not",
       scopeIntro:
         "A routine service keeps a working unit working. It is not a repair visit and it is not a wash; knowing the difference is what stops a schedule from quietly turning into emergency call-outs.",
@@ -540,7 +540,7 @@ export const bulkServiceCopy: Record<
         {
           question: "How much is bulk routine servicing?",
           answer:
-            "At 20–49 units, RM 105 for a 1.0–1.5 HP wall unit and RM 145 for a cassette of the same band. At 50–99 it is RM 100 and RM 140. Larger bands carry their own rows; from 100 units we quote in writing after a site check.",
+            "At 20–49 units the discount is 15%: RM 102 for a 1.0–1.5 HP wall unit and RM 136 for a cassette of the same band. At 50–99 it is 20% off — RM 96 and RM 128. Larger bands carry their own figures; from 100 units the tier is 25% and the job is confirmed by written quotation.",
         },
         {
           question: "Is this the same as a maintenance contract?",
@@ -588,12 +588,12 @@ export const bulkServiceCopy: Record<
       h1: "Servis rutin pukal mengikut irama yang konsisten",
       lead: "Servis rutin ialah lawatan murah yang menghalang lawatan mahal. Secara pukal kerjanya sama seperti servis tunggal — penapis, blower, gegelung dibilas, saliran diuji, bacaan diambil — tetapi pelan, helaian rekod dan invois dibina untuk armada.",
       intro: [
-        "Halaman ini menerbitkan lajur servis rutin secara berasingan: kadar seunit yang diluluskan bagi setiap kelas dinding dan cassette, pada kuantiti yang layak diskaun atau kadar pukal tetap. Datanya sama seperti halaman pukal dinding dan cassette, ditapis kepada satu perkhidmatan yang benar-benar diulang oleh jadual.",
+        "Halaman ini menerbitkan lajur servis rutin secara berasingan: kadar seunit yang diluluskan bagi setiap kelas dinding dan cassette, pada kuantiti yang layak diskaun kuantiti. Datanya sama seperti halaman pukal dinding dan cassette, ditapis kepada satu perkhidmatan yang benar-benar diulang oleh jadual.",
         "Yang berubah secara pukal bukan cuciannya, tetapi disiplinnya: unit mana pada minggu mana, siapa menandatangani helaian, dan apa dilaporkan apabila unit gagal, bukan sekadar kotor.",
       ],
       pricingTitle: "Tangga servis rutin, dinding dan cassette",
       pricingNote:
-        "Servis biasa sahaja. Cuci kimia dan overhaul ialah kategori berasingan dengan baris sendiri; 100 unit ke atas disebut harga selepas pemeriksaan tapak.",
+        "Servis biasa sahaja. Cuci kimia dan overhaul ialah kategori berasingan dengan baris sendiri; 100 unit ke atas mendapat diskaun 25% dan disahkan secara bertulis selepas pemeriksaan tapak.",
       wallTableTitle: "Unit dinding · servis biasa",
       cassetteTableTitle: "Cassette siling · servis biasa",
       tableNote:
@@ -668,7 +668,7 @@ export const bulkServiceCopy: Record<
         {
           question: "Berapa kos servis rutin pukal?",
           answer:
-            "Pada 20–49 unit, RM 105 untuk unit dinding 1.0–1.5 HP dan RM 145 untuk cassette kelas sama. Pada 50–99 iaitu RM 100 dan RM 140. Kelas lebih besar ada baris sendiri; dari 100 unit kami sebut harga bertulis selepas pemeriksaan tapak.",
+            "Pada 20–49 unit diskaun ialah 15%: RM 102 untuk unit dinding 1.0–1.5 HP dan RM 136 untuk cassette kelas sama. Pada 50–99 pula 20% — RM 96 dan RM 128. Kelas lebih besar ada angka sendiri; dari 100 unit lapisan ialah 25% dan kerja disahkan melalui sebut harga bertulis.",
         },
         {
           question: "Adakah ini sama dengan kontrak penyelenggaraan?",
@@ -716,16 +716,16 @@ export const bulkServiceCopy: Record<
       h1: "按节奏执行的批量常规保养",
       lead: "常规保养是便宜的那次上门，用来挡掉昂贵的那次。批量做时，工序和单台保养完全一样——滤网、风轮、盘管冲洗、排水实测、读数记录——但计划、记录表与发票是按机队设计的。",
       intro: [
-        "本页单独公开「常规保养」这一列：壁挂机与卡式机每个匹数段已核准的每台单价，以及真正适用折扣或固定批量价的台数区间。数据与壁挂机、卡式机批量页相同，只是筛成保养计划里真正重复的那一项服务。",
+        "本页单独公开「常规保养」这一列：壁挂机与卡式机每个匹数段已核准的每台单价，以及真正适用数量折扣的台数区间。数据与壁挂机、卡式机批量页相同，只是筛成保养计划里真正重复的那一项服务。",
         "批量之后改变的不是清洁方式，而是纪律：哪一周做哪几台、记录表谁签，以及机器是「坏了」而不只是「脏了」时怎么上报。",
       ],
       pricingTitle: "常规保养阶梯：壁挂机与卡式机",
       pricingNote:
-        "只含常规保养。化学清洗与化学大修是独立类别，各有价格行；100 台起在现场查看后书面报价。",
+        "只含常规保养。化学清洗与化学大修是独立类别，各有价格行；100 台起按 25% 计算并在现场查看后以书面报价确认。",
       wallTableTitle: "壁挂机 · 常规保养",
       cassetteTableTitle: "天花卡式机 · 常规保养",
       tableNote:
-        "每格为每台、每次上门的单价。20–49 与 50–99 为已核准固定价；100 台起改为书面报价。",
+        "每格为每台、每次上门的单价。每一栏为该匹数段自身价格减去该档百分比——20–49 台 15%、50–99 台 20%、100 台起 25%，并以书面报价确认。",
       scopeTitle: "一次常规上门做什么，不做什么",
       scopeIntro:
         "常规保养让正常运转的机器继续正常运转。它不是维修上门，也不是清洗；分清这一点，排期才不会悄悄变成紧急抢修。",
@@ -796,7 +796,7 @@ export const bulkServiceCopy: Record<
         {
           question: "批量常规保养多少钱？",
           answer:
-            "20–49 台：1.0–1.5 HP 壁挂机 RM 105、同匹数段卡式机 RM 145。50–99 台为 RM 100 与 RM 140。更大匹数段各有价格行；100 台起在现场查看后书面报价。",
+            "20–49 台折扣 15%：1.0–1.5 HP 壁挂机 RM 102、同匹数段卡式机 RM 136。50–99 台为 20%——RM 96 与 RM 128。更大匹数段各有对应单价；100 台起为 25%，最终以书面报价确认。",
         },
         {
           question: "这和保养合约一样吗？",

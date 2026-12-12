@@ -2,52 +2,77 @@
   "meta": {
     "title": "Ceiling cassette bulk servicing rates",
     "source": "Owner-approved bulk brief — cassette ladder (Phase 3 of the expansion roadmap)",
-    "approved": "2026-11-30",
+    "approved": "2026-12-12",
     "currency": "RM",
     "bulkStartsAt": 20,
-    "basis": "Standard ceiling cassette, one visit, price per unit. Normal service and chemical wash are priced separately, and each capacity band keeps its own rate.",
+    "basis": "Standard rate per unit, one visit. The quantity discount is a percentage off that standard servicing charge only — it does not touch gas, parts or materials.",
     "note": "20–49 and 50–99 are fixed published rates. From 100 units every band is quoted in writing after a site check.",
     "baseRates": "Standard rates match the approved Price List exactly: 1.0–1.5 160/190 · 2.0–2.5 200/230 · 3.0–3.5 230/270 · 4.0–6.0 290/320.",
     "openQuestion": "The approved 20–49 / 50–99 fixed rates sit roughly 8.5% below the standard rate, which is marginally above the 10% band at 10–19 units. Published exactly as approved; owner to confirm whether these fixed figures stay as they are.",
-    "sourceRows": "20–49: 145/175, 180/210, 210/245, 265/290 · 50–99: 140/170, 175/205, 200/235, 255/280 (normal service / chemical wash, by capacity band)"
+    "sourceRows": "20–49: 145/175, 180/210, 210/245, 265/290 · 50–99: 140/170, 175/205, 200/235, 255/280 (normal service / chemical wash, by capacity band)",
+    "rounding": "Derived per-unit rates are rounded to the nearest ringgit (half up).",
+    "tiers2026": "2026-12-12 — owner replaced the fixed 20–49 and 50–99 rates with the same ladder used for installation: 5% at 5–9, 10% at 10–19, 15% at 20–49, 20% at 50–99 and 25% from 100 units, each off the band's own standard rate. From 100 units the rate is published and the job is still confirmed by written quotation.",
+    "bandNote": "Ceiling cassette bands 1.0–1.5 (RM 160/190), 2.0–2.5 (RM 200/230), 3.0–3.5 (RM 230/270), 4.0–6.0 (RM 290/320)."
   },
   "capacities": [
-    { "id": "c15", "label": "1.0–1.5 HP", "servicing": 160, "chemicalWash": 190 },
-    { "id": "c25", "label": "2.0–2.5 HP", "servicing": 200, "chemicalWash": 230 },
-    { "id": "c35", "label": "3.0–3.5 HP", "servicing": 230, "chemicalWash": 270 },
-    { "id": "c46", "label": "4.0–6.0 HP", "servicing": 290, "chemicalWash": 320 }
+    {
+      "id": "c15",
+      "label": "1.0–1.5 HP",
+      "servicing": 160,
+      "chemicalWash": 190
+    },
+    {
+      "id": "c25",
+      "label": "2.0–2.5 HP",
+      "servicing": 200,
+      "chemicalWash": 230
+    },
+    {
+      "id": "c35",
+      "label": "3.0–3.5 HP",
+      "servicing": 230,
+      "chemicalWash": 270
+    },
+    {
+      "id": "c46",
+      "label": "4.0–6.0 HP",
+      "servicing": 290,
+      "chemicalWash": 320
+    }
   ],
   "percentTiers": [
-    { "min": 5, "max": 9, "discountPercent": 5 },
-    { "min": 10, "max": 19, "discountPercent": 10 }
+    {
+      "min": 5,
+      "max": 9,
+      "discountPercent": 5
+    },
+    {
+      "min": 10,
+      "max": 19,
+      "discountPercent": 10
+    }
   ],
   "bulkTiers": [
     {
       "id": "bulk-20",
       "min": 20,
       "max": 49,
-      "pricing": "fixed",
-      "fixed": {
-        "c15": { "servicing": 145, "chemicalWash": 175 },
-        "c25": { "servicing": 180, "chemicalWash": 210 },
-        "c35": { "servicing": 210, "chemicalWash": 245 },
-        "c46": { "servicing": 265, "chemicalWash": 290 }
-      }
+      "pricing": "percent",
+      "discountPercent": 15
     },
     {
       "id": "bulk-50",
       "min": 50,
       "max": 99,
-      "pricing": "fixed",
-      "fixed": {
-        "c15": { "servicing": 140, "chemicalWash": 170 },
-        "c25": { "servicing": 175, "chemicalWash": 205 },
-        "c35": { "servicing": 200, "chemicalWash": 235 },
-        "c46": { "servicing": 255, "chemicalWash": 280 }
-      }
+      "pricing": "percent",
+      "discountPercent": 20
     },
-    { "id": "custom-100", "min": 100, "max": 199, "pricing": "custom" },
-    { "id": "corporate-200", "min": 200, "max": 499, "pricing": "corporate" },
-    { "id": "enterprise-500", "min": 500, "max": null, "pricing": "enterprise" }
+    {
+      "id": "custom-100",
+      "min": 100,
+      "max": null,
+      "pricing": "percent",
+      "discountPercent": 25
+    }
   ]
 }

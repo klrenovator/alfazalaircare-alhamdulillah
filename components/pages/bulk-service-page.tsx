@@ -310,7 +310,7 @@ export function BulkServicePage({
                             </th>
                           ))}
                           <th scope="col" className="px-4 py-3 font-semibold">
-                            100+ {u.units}
+                            100+ {u.units} · 25%
                           </th>
                         </tr>
                       </thead>
@@ -339,8 +339,19 @@ export function BulkServicePage({
                                 </td>
                               );
                             })}
-                            <td className="px-4 py-2.5 text-ink-500">
-                              {u.quotation}
+                            <td className="px-4 py-2.5 text-ink-700">
+                              {(() => {
+                                const custom = system.ladder.find(
+                                  (row) => row.min >= 100,
+                                );
+                                const entry = custom?.byCapacity.find(
+                                  (item) => item.capacity.id === capacity.id,
+                                );
+                                const customPrice = entry?.rates?.[service];
+                                return customPrice === undefined
+                                  ? u.quotation
+                                  : ringgit(customPrice);
+                              })()}
                             </td>
                           </tr>
                         ))}

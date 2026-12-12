@@ -46,7 +46,7 @@ const post: BlogPost = {
       {
         heading: "The quantity ladder, in one table",
         paragraphs: [
-          "Our ladder is published, which is unusual in this market. Below 20 units a percentage discount applies to the standard rate. From 20 units, a fixed bulk rate replaces both the standard rate and the discount.",
+          "Our ladder is published, which is unusual in this market. Every tier is a percentage off the band's own standard rate: 5% at 5–9 units, 10% at 10–19, 15% at 20–49, 20% at 50–99 and 25% from 100.",
         ],
         table: {
           head: ["Units", "Normal service", "Chemical wash", "Basis"],
@@ -54,8 +54,8 @@ const post: BlogPost = {
             ["1–4", "RM 120", "RM 160", "Standard rate"],
             ["5–9", "RM 114", "RM 152", "5% off standard"],
             ["10–19", "RM 108", "RM 144", "10% off standard"],
-            ["20–49", "RM 105", "RM 140", "Fixed bulk rate"],
-            ["50–99", "RM 100", "RM 135", "Fixed bulk rate"],
+            ["20–49", "RM 102", "RM 136", "15% off the band rate"],
+            ["50–99", "RM 96", "RM 128", "20% off the band rate"],
             ["100+", "Quotation", "Quotation", "Site check, then written quote"],
           ],
         },
@@ -72,16 +72,16 @@ const post: BlogPost = {
             ["1–4", "RM 120 / 160", "RM 140 / 210", "RM 170 / 250"],
             ["5–9", "RM 114 / 152", "RM 133 / 200", "RM 162 / 238"],
             ["10–19", "RM 108 / 144", "RM 126 / 189", "RM 153 / 225"],
-            ["20–49", "RM 105 / 140", "RM 123 / 184", "RM 149 / 219"],
-            ["50–99", "RM 100 / 135", "RM 117 / 175", "RM 142 / 208"],
-            ["100+", "Quotation", "Quotation", "Quotation"],
+            ["20–49", "RM 102 / 136", "RM 119 / 179", "RM 145 / 213"],
+            ["50–99", "RM 96 / 128", "RM 112 / 168", "RM 136 / 200"],
+            ["100+", "RM 90 / 120", "RM 105 / 158", "RM 128 / 188"],
           ],
         },
       },
       {
         heading: "Why the discounts stop at 20 units",
         paragraphs: [
-          "The 5% and 10% discounts exist to reward a bigger booking without pretending a five-unit job costs the same to run as a forty-unit one. At 20 units, the fixed bulk rate takes over and the percentage is switched off — the two never combine. Stacking a 10% discount on top of a bulk rate would produce a number that no longer covers a crew day, and a rate that cannot be delivered is worse than a rate that is slightly higher.",
+          "The 5% and 10% discounts exist to reward a bigger booking without pretending a five-unit job costs the same to run as a forty-unit one. At 20 units the percentage steps up to 15%, then 20% at fifty and 25% from a hundred — the tiers never combine. Stacking one tier on another would produce a number that no longer covers a crew day, and a rate that cannot be delivered is worse than a rate that is slightly higher.",
           "It is worth saying plainly: 19 units and 20 units are different jobs commercially, and the price per unit reflects that. If you are planning a 19-unit building, waiting for one more unit does not help — the band is decided by the units actually serviced on the day.",
         ],
       },
@@ -196,7 +196,7 @@ const post: BlogPost = {
       {
         heading: "Tangga kuantiti, dalam satu jadual",
         paragraphs: [
-          "Tangga kami diterbitkan, dan itu jarang dalam pasaran ini. Di bawah 20 unit, diskaun peratus dikenakan pada kadar standard. Dari 20 unit, kadar pukal tetap menggantikan kedua-dua kadar standard dan diskaun.",
+          "Tangga kami diterbitkan, dan itu jarang dalam pasaran ini. Setiap lapisan ialah peratusan daripada kadar standard kelas itu sendiri: 5% pada 5–9 unit, 10% pada 10–19, 15% pada 20–49, 20% pada 50–99 dan 25% dari 100 unit.",
         ],
         table: {
           head: ["Unit", "Servis biasa", "Cuci kimia", "Asas"],
@@ -204,9 +204,9 @@ const post: BlogPost = {
             ["1–4", "RM 120", "RM 160", "Kadar standard"],
             ["5–9", "RM 114", "RM 152", "5% kurang daripada standard"],
             ["10–19", "RM 108", "RM 144", "10% kurang daripada standard"],
-            ["20–49", "RM 105", "RM 140", "Kadar pukal tetap"],
-            ["50–99", "RM 100", "RM 135", "Kadar pukal tetap"],
-            ["100+", "Sebut harga", "Sebut harga", "Semakan tapak, kemudian sebut harga bertulis"],
+            ["20–49", "RM 102", "RM 136", "15% diskaun kadar kelas"],
+            ["50–99", "RM 96", "RM 128", "20% diskaun kadar kelas"],
+            ["100+", "RM 90 / 120", "RM 105 / 158", "RM 128 / 188"],
           ],
         },
       },
@@ -231,7 +231,7 @@ const post: BlogPost = {
       {
         heading: "Mengapa diskaun berhenti pada 20 unit",
         paragraphs: [
-          "Diskaun 5% dan 10% ada untuk menghargai tempahan lebih besar tanpa berpura-pura kerja lima unit sama kosnya dengan kerja empat puluh unit. Pada 20 unit, kadar pukal tetap mengambil alih dan peratus dimatikan — kedua-duanya tidak pernah bergabung. Menambah diskaun 10% di atas kadar pukal akan menghasilkan angka yang tidak lagi menampung kos sehari krew, dan kadar yang tidak dapat ditunaikan lebih buruk daripada kadar yang sedikit lebih tinggi.",
+          "Diskaun 5% dan 10% ada untuk menghargai tempahan lebih besar tanpa berpura-pura kerja lima unit sama kosnya dengan kerja empat puluh unit. Pada 20 unit peratus meningkat ke 15%, kemudian 20% pada lima puluh dan 25% dari seratus — lapisan tidak pernah bergabung. Menambah satu lapisan di atas lapisan lain akan menghasilkan angka yang tidak lagi menampung kos sehari krew, dan kadar yang tidak dapat ditunaikan lebih buruk daripada kadar yang sedikit lebih tinggi.",
           "Perlu dikatakan terus: 19 unit dan 20 unit ialah kerja yang berbeza dari segi komersial, dan harga seunit mencerminkannya. Jika anda merancang bangunan 19 unit, menunggu satu unit tambahan tidak membantu — jalur ditentukan oleh unit yang benar-benar diservis pada hari itu.",
         ],
       },
@@ -354,9 +354,9 @@ const post: BlogPost = {
             ["1–4", "RM 120", "RM 160", "标准价"],
             ["5–9", "RM 114", "RM 152", "标准价减 5%"],
             ["10–19", "RM 108", "RM 144", "标准价减 10%"],
-            ["20–49", "RM 105", "RM 140", "固定批量价"],
-            ["50–99", "RM 100", "RM 135", "固定批量价"],
-            ["100+", "单独报价", "单独报价", "先看现场，再书面报价"],
+            ["20–49", "RM 102", "RM 136", "该匹数段价格减 15%"],
+            ["50–99", "RM 96", "RM 128", "该匹数段价格减 20%"],
+            ["100+", "RM 90 / 120", "RM 105 / 158", "RM 128 / 188"],
           ],
         },
       },
@@ -381,7 +381,7 @@ const post: BlogPost = {
       {
         heading: "为什么折扣停在 20 台",
         paragraphs: [
-          "5% 与 10% 的存在，是为了回报更大的预约，同时不假装 5 台的活和 40 台的活成本一样。到 20 台，固定批量价接手，百分比关闭 —— 两者永不叠加。在批量价上再叠 10%，算出来的数字已经养不起一组人一天，而一个做不出来的价格，比一个稍高的价格更糟。",
+          "5% 与 10% 的存在，是为了回报更大的预约，同时不假装 5 台的活和 40 台的活成本一样。20 台起百分比升到 15%，50 台 20%，100 台 25% —— 各档永不叠加。把两档叠在一起，算出来的数字已经养不起一组人一天，而一个做不出来的价格，比一个稍高的价格更糟。",
           "说白一点：19 台和 20 台在商业上是两件不同的活，单价也反映这一点。如果你在规划 19 台的大楼，多凑一台并不会让更多机器变便宜 —— 区间看的是当天真正服务的台数。",
         ],
       },
@@ -491,7 +491,7 @@ const post: BlogPost = {
       {
         question: "Is bulk servicing actually cheaper per unit?",
         answer:
-          "Yes, from 20 units. The published 20–49 rate is RM 105 per unit for a normal service and RM 140 for a chemical wash, against RM 120 and RM 160 for one to four units. The saving comes from one mobilisation and one administration, not from a shorter service.",
+          "Yes, from 20 units — and it keeps deepening. The 20–49 tier is 15% off: RM 102 per unit for a normal service and RM 136 for a chemical wash, against RM 120 and RM 160 for one to four units. At 50–99 it is RM 96 and RM 128, and from 100 units RM 90 and RM 120 with a written quotation. The saving comes from one mobilisation and one administration, not from a shorter service.",
       },
       {
         question: "Can I mix wall-mounted and cassette units in one bulk job?",
@@ -522,7 +522,7 @@ const post: BlogPost = {
       {
         question: "Adakah servis pukal benar-benar lebih murah seunit?",
         answer:
-          "Ya, dari 20 unit. Kadar 20–49 yang diterbitkan ialah RM 105 seunit untuk servis biasa dan RM 140 untuk cuci kimia, berbanding RM 120 dan RM 160 untuk satu hingga empat unit. Penjimatan datang daripada satu pergerakan dan satu pentadbiran, bukan daripada servis yang lebih singkat.",
+          "Ya, dari 20 unit — dan ia terus meningkat. Lapisan 20–49 ialah 15% diskaun: RM 102 seunit untuk servis biasa dan RM 136 untuk cuci kimia, berbanding RM 120 dan RM 160 untuk satu hingga empat unit. Pada 50–99 ia RM 96 dan RM 128, dan dari 100 unit RM 90 dan RM 120 dengan sebut harga bertulis. Penjimatan datang daripada satu pergerakan dan satu pentadbiran, bukan daripada servis yang lebih singkat.",
       },
       {
         question: "Bolehkah unit dinding dan cassette dicampur dalam satu kerja pukal?",
@@ -553,7 +553,7 @@ const post: BlogPost = {
       {
         question: "批量保养每台真的更便宜吗？",
         answer:
-          "从 20 台起是。公布的 20–49 台单价为常规保养 RM 105／台、化学清洗 RM 140／台，而 1–4 台是 RM 120 与 RM 160。省下的是一次调度与一次行政，而不是把工序做短。",
+          "从 20 台起是，而且逐档加深。20–49 台为 15% 折扣：常规保养 RM 102／台、化学清洗 RM 136／台，而 1–4 台是 RM 120 与 RM 160。50–99 台为 RM 96 与 RM 128，100 台起 RM 90 与 RM 120，并附书面报价。省下的是一次调度与一次行政，而不是把工序做短。",
       },
       {
         question: "同一个批量项目可以混壁挂机和天花机吗？",

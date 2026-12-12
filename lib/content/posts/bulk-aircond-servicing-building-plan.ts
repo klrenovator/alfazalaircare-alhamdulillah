@@ -8,8 +8,8 @@ import type { BlogPost } from "@/lib/content/types";
  * part that decides whether a quotation turns into a one-day job or a month of
  * return visits.
  *
- * Figures match `lib/pricing/bulk.ts` (50–99 tier: RM 100 / RM 135 on the
- * 1.0–1.5 HP band; 20–49: RM 105 / RM 140). If the ladder changes, this file
+ * Figures match `lib/pricing/bulk.ts` (50–99 tier: RM 96 / RM 128 on the
+ * 1.0–1.5 HP band; 20–49: RM 102 / RM 136). If the ladder changes, this file
  * changes with it.
  */
 const post: BlogPost = {
@@ -50,14 +50,14 @@ const post: BlogPost = {
       {
         heading: "What sixty units cost, and why splitting the job costs more",
         paragraphs: [
-          "Our quantity ladder is published rather than negotiated, which makes the arithmetic checkable. Sixty wall-mounted units on the 1.0–1.5 HP band fall in the 50–99 tier: RM 100 per unit for a normal service, RM 135 for a chemical wash. One visit for the whole building is RM 6,000; the same building's chemical wash is RM 8,100.",
-          "Committees regularly propose splitting sixty units into three jobs of twenty to \"get the better rate\". It does the opposite. Twenty units sits one tier higher — RM 105 and RM 140 — so the same sixty units cost RM 6,300 instead of RM 6,000, with three mobilisations instead of one and three sets of records to reconcile at the end.",
+          "Our quantity ladder is published rather than negotiated, which makes the arithmetic checkable. Sixty wall-mounted units on the 1.0–1.5 HP band fall in the 50–99 tier, which takes 20% off: RM 96 per unit for a normal service, RM 128 for a chemical wash. One visit for the whole building is RM 5,760; the same building's chemical wash is RM 7,680.",
+          "Committees regularly propose splitting sixty units into three jobs of twenty to \"get the better rate\". It does the opposite. Twenty units sits one tier lower at 15% — RM 102 and RM 136 — so the same sixty units cost RM 6,120 instead of RM 5,760, with three mobilisations instead of one and three sets of records to reconcile at the end.",
         ],
         table: {
           head: ["Units", "Normal service", "Chemical wash", "60 units, normal", "60 units, wash"],
           rows: [
-            ["20–49 per job", "RM 105", "RM 140", "3 jobs: RM 6,300", "3 jobs: RM 8,400"],
-            ["50–99 per job", "RM 100", "RM 135", "1 job: RM 6,000", "1 job: RM 8,100"],
+            ["20–49 per job", "RM 102", "RM 136", "3 jobs: RM 6,120", "3 jobs: RM 8,160"],
+            ["50–99 per job", "RM 96", "RM 128", "1 job: RM 5,760", "1 job: RM 7,680"],
           ],
         },
       },
@@ -141,14 +141,14 @@ const post: BlogPost = {
       {
         heading: "Kos enam puluh unit, dan mengapa memecahkan kerja jadi lebih mahal",
         paragraphs: [
-          "Tangga kuantiti kami diterbitkan, bukan dirunding, jadi kiraannya boleh disemak. Enam puluh unit dinding pada jalur 1.0–1.5 HP jatuh dalam lapisan 50–99: RM 100 seunit untuk servis biasa, RM 135 untuk cucian kimia. Satu lawatan untuk seluruh bangunan ialah RM 6,000; cucian kimia bangunan yang sama ialah RM 8,100.",
-          "Jawatankuasa kerap mencadangkan supaya enam puluh unit dipecahkan kepada tiga kerja dua puluh unit untuk \"mendapat kadar lebih baik\". Ia berlaku sebaliknya. Dua puluh unit berada satu lapisan lebih tinggi — RM 105 dan RM 140 — jadi enam puluh unit yang sama berharga RM 6,300 dan bukan RM 6,000, dengan tiga pengerahan berbanding satu dan tiga set rekod untuk diselaraskan pada akhirnya.",
+          "Tangga kuantiti kami diterbitkan, bukan dirunding, jadi kiraannya boleh disemak. Enam puluh unit dinding pada jalur 1.0–1.5 HP jatuh dalam lapisan 50–99, yang memberi diskaun 20%: RM 96 seunit untuk servis biasa, RM 128 untuk cucian kimia. Satu lawatan untuk seluruh bangunan ialah RM 5,760; cucian kimia bangunan yang sama ialah RM 7,680.",
+          "Jawatankuasa kerap mencadangkan supaya enam puluh unit dipecahkan kepada tiga kerja dua puluh unit untuk \"mendapat kadar lebih baik\". Ia berlaku sebaliknya. Dua puluh unit berada satu lapisan lebih rendah pada 15% — RM 102 dan RM 136 — jadi enam puluh unit yang sama berharga RM 6,120 dan bukan RM 5,760, dengan tiga pengerahan berbanding satu dan tiga set rekod untuk diselaraskan pada akhirnya.",
         ],
         table: {
           head: ["Unit", "Servis biasa", "Cucian kimia", "60 unit, biasa", "60 unit, cucian"],
           rows: [
-            ["20–49 setiap kerja", "RM 105", "RM 140", "3 kerja: RM 6,300", "3 kerja: RM 8,400"],
-            ["50–99 setiap kerja", "RM 100", "RM 135", "1 kerja: RM 6,000", "1 kerja: RM 8,100"],
+            ["20–49 setiap kerja", "RM 102", "RM 136", "3 kerja: RM 6,120", "3 kerja: RM 8,160"],
+            ["50–99 setiap kerja", "RM 96", "RM 128", "1 kerja: RM 5,760", "1 kerja: RM 7,680"],
           ],
         },
       },
@@ -232,14 +232,14 @@ const post: BlogPost = {
       {
         heading: "六十台的价钱，以及为什么拆单更贵",
         paragraphs: [
-          "我们的数量阶梯是公开的，不是谈出来的，所以算术可以核对。六十台 1.0–1.5 HP 壁挂机落在 50–99 台区间：常规保养每台 RM 100，化学清洗 RM 135。整栋一次保养是 RM 6,000；同一栋楼的化学清洗是 RM 8,100。",
-          "委员会常提议把六十台拆成三次、每次二十台，为了「拿到更好的价」。结果相反。二十台落在高一档 —— RM 105 与 RM 140 —— 同样六十台变成 RM 6,300 而不是 RM 6,000，还要三次出动而不是一次，三套记录事后对账。",
+          "我们的数量阶梯是公开的，不是谈出来的，所以算术可以核对。六十台 1.0–1.5 HP 壁挂机落在 50–99 台区间，折扣 20%：常规保养每台 RM 96，化学清洗 RM 128。整栋一次保养是 RM 5,760；同一栋楼的化学清洗是 RM 7,680。",
+          "委员会常提议把六十台拆成三次、每次二十台，为了「拿到更好的价」。结果相反。二十台落在低一档、只有 15% —— RM 102 与 RM 136 —— 同样六十台变成 RM 6,120 而不是 RM 5,760，还要三次出动而不是一次，三套记录事后对账。",
         ],
         table: {
           head: ["台数", "常规保养", "化学清洗", "60 台常规", "60 台清洗"],
           rows: [
-            ["每次 20–49 台", "RM 105", "RM 140", "3 次：RM 6,300", "3 次：RM 8,400"],
-            ["每次 50–99 台", "RM 100", "RM 135", "1 次：RM 6,000", "1 次：RM 8,100"],
+            ["每次 20–49 台", "RM 102", "RM 136", "3 次：RM 6,120", "3 次：RM 8,160"],
+            ["每次 50–99 台", "RM 96", "RM 128", "1 次：RM 5,760", "1 次：RM 7,680"],
           ],
         },
       },

@@ -6,7 +6,7 @@
  *
  *   · the quantity band is set by the combined count;
  *   · each type keeps its own ladder — a cassette is never quoted at a wall rate;
- *   · from 100 units neither ladder publishes, so no total may appear.
+ *   · from 100 units the rate is 25% and a written quotation confirms it.
  *
  * This gate recomputes the arithmetic straight from `bulk.json` and
  * `bulk-cassette.json` and compares it with the two worked examples the page
@@ -43,14 +43,19 @@ const tiers = [
 const tierFor = (units) =>
   tiers.find((tier) => units >= tier.min && (tier.max === null || units <= tier.max));
 
-/** Published rate for one line: own ladder, own band, at the job's tier. */
+/**
+ * Published rate for one line: own ladder, own band, at the job's tier.
+ *
+ * Since 2026-12-12 every tier is a percentage off the band's own standard rate,
+ * including 100+ at 25%. Nothing is quotation-*only* any more; the written
+ * quotation above 99 units confirms the rate rather than hiding it.
+ */
 function rateFor(ladder, system, capacityLabel, tierId, service) {
   const band = ladder.capacities.find((entry) => entry.label === capacityLabel);
   if (!band) return null;
   const tier = ladder.bulkTiers.find((entry) => entry.id === tierId);
-  if (tier?.fixed?.[band.id]) return tier.fixed[band.id][service];
-  if (tier && tier.pricing !== "fixed") return null; // 100+ is quotation-only
-  const percent = tierId === "discount-5" ? 5 : tierId === "discount-10" ? 10 : 0;
+  const percent =
+    tier?.discountPercent ?? (tierId === "discount-5" ? 5 : tierId === "discount-10" ? 10 : 0);
   return Math.round(band[service] * (1 - percent / 100));
 }
 
@@ -136,16 +141,17 @@ if (!tier) {
   }
 }
 
-/* ── The 100+ example must publish nothing ───────────────────────────────── */
+/* ── The 100+ example publishes the 25% rate and asks for a written quote ── */
 if (quotationBlock !== "120") {
   problems.push(`expected the over-100 example to total 120 units, found ${quotationBlock ?? "none"}`);
 } else {
   const block = page.slice(page.indexOf('data-qa="mixed-quotation"'));
   const end = block.indexOf("</div>", block.indexOf("bulk-quote"));
   const text = (end > 0 ? block.slice(0, end) : block.slice(0, 4000)).replace(/<[^>]+>/g, " ");
-  const price = text.match(/RM\s*[\d,]{2,}/);
-  if (price) {
-    problems.push(`a price appears in the 100+ example: "${price[0]}"`);
+  const percent = text.match(/(25\s*%)/);
+  if (!percent) problems.push("the 100+ example does not show the 25% tier");
+  if (!/quotation|sebut harga|报价/i.test(text)) {
+    problems.push("the 100+ example does not say the rate is confirmed by written quotation");
   }
 }
 
@@ -169,7 +175,7 @@ for (const [, locale, href] of alternates) {
 }
 
 console.log(
-  `Mixed example: ${totalUnits} units · band ${tier?.id ?? "?"} · ${rows.length} lines · total RM ${totalRow} · over-100 example ${quotationBlock ?? "?"} units, unpublished`,
+  `Mixed example: ${totalUnits} units · band ${tier?.id ?? "?"} · ${rows.length} lines · total RM ${totalRow} · over-100 example ${quotationBlock ?? "?"} units at 25%`,
 );
 
 if (problems.length) {
@@ -178,5 +184,5 @@ if (problems.length) {
   process.exit(1);
 }
 console.log(
-  "\nPASS: the mixed-fleet numbers on the page are the ladders' own arithmetic, and nothing is published above 99 units.",
+  "\nPASS: the mixed-fleet numbers on the page are the ladders' own arithmetic, 15/20/25% included.",
 );

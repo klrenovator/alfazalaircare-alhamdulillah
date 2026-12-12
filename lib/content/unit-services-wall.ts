@@ -79,7 +79,7 @@ export const wallServiceCopy: Record<UnitServiceKey, Record<Locale, UnitServiceC
         {
           question: "How much is a wall-mounted basic service?",
           answer:
-            "RM 120 for 1.0–1.5 HP, RM 140 for 2.0–2.5 HP and RM 170 for 3.0–3.5 HP, per unit for one visit. Five to nine units take 5% off each band, ten to nineteen take 10%, and from twenty units the fixed bulk rate applies.",
+            "RM 120 for 1.0–1.5 HP, RM 140 for 2.0–2.5 HP and RM 170 for 3.0–3.5 HP, per unit for one visit. Five to nine units take 5% off each band, ten to nineteen take 10%, twenty to forty-nine take 15%, fifty to ninety-nine take 20% and from a hundred units 25% with a written quotation confirming the job.",
         },
         {
           question: "How long does it take?",
@@ -162,7 +162,7 @@ export const wallServiceCopy: Record<UnitServiceKey, Record<Locale, UnitServiceC
       ],
       faqTitle: "Soalan servis asas",
       faqs: [
-        { question: "Berapa kos servis asas unit dinding?", answer: "RM 120 untuk 1.0–1.5 HP, RM 140 untuk 2.0–2.5 HP dan RM 170 untuk 3.0–3.5 HP, seunit untuk satu lawatan. Lima hingga sembilan unit diskaun 5%, sepuluh hingga sembilan belas 10%, dan dari dua puluh unit kadar pukal tetap." },
+        { question: "Berapa kos servis asas unit dinding?", answer: "RM 120 untuk 1.0–1.5 HP, RM 140 untuk 2.0–2.5 HP dan RM 170 untuk 3.0–3.5 HP, seunit untuk satu lawatan. Lima hingga sembilan unit diskaun 5%, sepuluh hingga sembilan belas 10%, dua puluh hingga empat puluh sembilan 15%, lima puluh hingga sembilan puluh sembilan 20%, dan dari seratus unit 25% dengan sebut harga bertulis mengesahkan kerja." },
         { question: "Berapa lama ia mengambil masa?", answer: "45–90 minit seunit, bergantung pada kapasiti dan akses. Unit di atas tangga atau di sebalik perabot lebih lama; kami beritahu sebelum bermula." },
         { question: "Apa beza servis asas dan cuci kimia?", answer: "Servis asas membersihkan apa yang dicapai oleh bilasan: penapis, blower, kedua-dua permukaan gegelung, dulang. Cuci kimia merawat gegelung dengan pencuci selamat gegelung dan menyalirkan kotoran keluar melalui saluran." },
         { question: "Adakah servis asas membaiki unit yang tidak sejuk?", answer: "Kadang-kadang — penapis tersumbat atau blower kotor boleh mengurangkan aliran udara separuh. Jika perbezaan suhu masih lemah selepas dicuci, puncanya di tempat lain (gas, gegelung, kompresor) dan kami sebut harga diagnosis." },
@@ -226,7 +226,7 @@ export const wallServiceCopy: Record<UnitServiceKey, Record<Locale, UnitServiceC
       ],
       faqTitle: "常规保养常见问题",
       faqs: [
-        { question: "壁挂机常规保养多少钱？", answer: "1.0–1.5 HP RM 120、2.0–2.5 HP RM 140、3.0–3.5 HP RM 170，每台每次上门。5–9 台各段减 5%，10–19 台减 10%，20 台起用固定批量价。" },
+        { question: "壁挂机常规保养多少钱？", answer: "1.0–1.5 HP RM 120、2.0–2.5 HP RM 140、3.0–3.5 HP RM 170，每台每次上门。5–9 台各段减 5%，10–19 台减 10%，20–49 台减 15%，50–99 台减 20%，100 台起 25% 并以书面报价确认。" },
         { question: "需要多长时间？", answer: "每台 45–90 分钟，视匹数与进出条件。楼梯上方或被家具挡住的机器更久；会影响到时间，我们开工前先说明。" },
         { question: "常规保养和化学清洗的差别？", answer: "常规保养清洗冲洗能达到的地方：滤网、风轮、盘管两面和水盘。化学清洗用药剂处理盘管，并把松脱的污垢随排水冲走，去除已经附着在翅片上的那层垢。" },
         { question: "不冷的机器做常规保养能修好吗？", answer: "有时可以——滤网堵塞或风轮太脏本身就能让风量减半。清洗后温差仍然很差，问题就在别处（冷媒、盘管、压缩机），我们会报检查价格，而不是重复保养。" },
@@ -317,7 +317,7 @@ export const wallServiceCopy: Record<UnitServiceKey, Record<Locale, UnitServiceC
         {
           question: "How much is a wall-mounted chemical wash?",
           answer:
-            "RM 160 for 1.0–1.5 HP, RM 210 for 2.0–2.5 HP and RM 250 for 3.0–3.5 HP, per unit for one visit. The same 5% and 10% quantity discounts apply below 20 units, and the fixed bulk rates from 20 units.",
+            "RM 160 for 1.0–1.5 HP, RM 210 for 2.0–2.5 HP and RM 250 for 3.0–3.5 HP, per unit for one visit. The same quantity ladder carries on: 15% at 20–49 units, 20% at 50–99 and 25% from 100, with a written quotation confirming the job.",
         },
         {
           question: "How long does a wash take?",
@@ -399,7 +399,7 @@ export const wallServiceCopy: Record<UnitServiceKey, Record<Locale, UnitServiceC
       ],
       faqTitle: "Soalan cuci kimia",
       faqs: [
-        { question: "Berapa kos cuci kimia unit dinding?", answer: "RM 160 untuk 1.0–1.5 HP, RM 210 untuk 2.0–2.5 HP dan RM 250 untuk 3.0–3.5 HP, seunit untuk satu lawatan. Diskaun 5% dan 10% terpakai di bawah 20 unit, dan kadar pukal tetap dari 20 unit." },
+        { question: "Berapa kos cuci kimia unit dinding?", answer: "RM 160 untuk 1.0–1.5 HP, RM 210 untuk 2.0–2.5 HP dan RM 250 untuk 3.0–3.5 HP, seunit untuk satu lawatan. Tangga kuantiti yang sama diteruskan: 15% pada 20–49 unit, 20% pada 50–99 dan 25% dari 100 unit, dengan sebut harga bertulis mengesahkan kerja." },
         { question: "Berapa lama ia mengambil masa?", answer: "Dua hingga tiga jam seunit. Pencuci gegelung perlu masa bertindak sebelum dibilas, dan itulah perbezaan utama dengan servis 45–90 minit." },
         { question: "Perlukah unit ditanggalkan dari dinding?", answer: "Tidak. Cuci kimia dibuat di tempat pada permukaan yang boleh dicapai. Jika gegelung tidak boleh dicuci dengan betul di tempat, kerja yang betul ialah overhaul, dan kami beritahu sebelum bermula." },
         { question: "Adakah cuci kimia menghilangkan bau?", answer: "Ia membuang biofilem dan habuk yang memerangkap kelembapan penyebab bau, serta membersihkan blower dan dulang tempat kulat tumbuh. Jika bau kembali, puncanya biasanya saliran atau kelembapan." },
@@ -463,7 +463,7 @@ export const wallServiceCopy: Record<UnitServiceKey, Record<Locale, UnitServiceC
       ],
       faqTitle: "化学清洗常见问题",
       faqs: [
-        { question: "壁挂机化学清洗多少钱？", answer: "1.0–1.5 HP RM 160、2.0–2.5 HP RM 210、3.0–3.5 HP RM 250，每台每次上门。20 台以下适用 5% 与 10% 折扣，20 台起用固定批量价。" },
+        { question: "壁挂机化学清洗多少钱？", answer: "1.0–1.5 HP RM 160、2.0–2.5 HP RM 210、3.0–3.5 HP RM 250，每台每次上门。同一条阶梯继续：20–49 台减 15%、50–99 台减 20%、100 台起 25%，并以书面报价确认。" },
         { question: "需要多长时间？", answer: "每台两到三小时。药剂需要静置时间才能冲洗，这就是它与 45–90 分钟常规保养的主要差别。" },
         { question: "要把机器拆下来吗？", answer: "不用。化学清洗在机器挂在墙上的状态下、从可及面进行。若盘管在位洗不干净（背面严重积垢或长年失养），正确做法是化学大修，我们会在开工前说明。" },
         { question: "化学清洗能去掉霉味吗？", answer: "它去除锁住水分的生物膜与污垢，并清理霉菌真正生长的风轮与水盘。若味道再回来，原因通常是排水或湿度，而不是这次清洗。" },

@@ -168,15 +168,15 @@ const en: BulkPageCopy = {
   eyebrow: "Bulk servicing · 20 units and above",
   title: "Premium bulk aircond servicing for residential and commercial properties",
   description:
-    "Planned air-cond maintenance for 20 units and above — condominiums, offices, shops, restaurants, factories and multi-branch businesses across Kuala Lumpur and Selangor. Published rates for 20–49 and 50–99 units, written quotations above that.",
+    "Planned air-cond maintenance for 20 units and above — condominiums, offices, shops, restaurants, factories and multi-branch businesses across Kuala Lumpur and Selangor. Published rates for 20–49, 50–99 and 100+ units — up to 25% off each band's own rate.",
   heroPrimary: "Get a bulk servicing quotation",
   heroSecondary: "Chat with our team on WhatsApp",
   heroNote:
-    "Bulk rates start at 20 units. Below that, the standard rate and the usual 5% and 10% quantity discounts still apply.",
+    "Bulk rates start at 20 units. Below that, the standard rate and the usual 5% and 10% quantity discounts still apply, and the discount deepens at 50 and 100 units.",
   heroFacts: [
     "From 20 units",
-    "Published 20–49 and 50–99 rates",
-    "Custom quotation from 100 units",
+    "Published rates at every tier, up to 25% off",
+    "25% tier from 100 units",
     "Kuala Lumpur + Selangor",
   ],
 
@@ -202,9 +202,9 @@ const en: BulkPageCopy = {
   ladderNote1:
     "The 5% and 10% discounts apply to the standard rate and are not cumulative with each other or with the bulk rates.",
   ladderNote2:
-    "From 100 units we do not publish a fixed figure. Site access, unit type, HP mix and schedule decide the price, so it is quoted in writing after we have seen the scope.",
+    "From 100 units the tier is 25% off each band's own rate. Site access, unit type, HP mix and schedule still move the final figure, so the job is confirmed in writing after we have seen the scope.",
   ladderCapacityNote:
-    "Every approved wall-mounted band takes the same percentage off its own standard rate — 5% at 5–9 units, 10% at 10–19, then 12.5% at 20–49 and 16.6667% at 50–99, rounded to the nearest ringgit. Anything above 99 units in any band is quoted in writing.",
+    "Every approved wall-mounted band takes the same percentage off its own standard rate — 5% at 5–9 units, 10% at 10–19, 15% at 20–49, 20% at 50–99 and 25% from 100 units, rounded to the nearest ringgit. From 100 units the rate is published and the job is confirmed by written quotation.",
 
   cardsEyebrow: "Bulk rates",
   cardsTitle: "Five bands, two published rates",
@@ -218,7 +218,7 @@ const en: BulkPageCopy = {
   cardWashLabel: "Chemical wash",
   cardPerUnit: "per unit",
   cardBulkTag: "Published bulk rate",
-  cardCustomTag: "Quotation only",
+  cardCustomTag: "25% bulk rate",
   cardsFootnote:
     "Cassette, ceiling-mounted, floor-standing and ducted units are priced from their own rows, because the work is longer. We never apply wall-mounted rates to a cassette job.",
   cardsBasis:
@@ -256,9 +256,9 @@ const en: BulkPageCopy = {
     line: "Line",
     lineTotal: "Line total",
     total: "Indicative total",
-    quotationTitle: "Written quotation at this size",
+    quotationTitle: "25% off, confirmed in writing",
     quotationBody:
-      "From 100 units neither ladder publishes a figure. Send the counts and the access details, and the quotation comes back line by line, type by type.",
+      "From 100 units the tier is 25% off each band's standard rate. Send the counts and the access details and the written quotation confirms the final figures line by line, type by type.",
     note:
       "The band is set by the combined count, because one mobilisation serves the whole job. Each type is still priced from its own ladder \u2014 a cassette is never quoted at a wall rate.",
     cta: "Request this quotation",
@@ -392,7 +392,7 @@ const ms: BulkPageCopy = {
   heroSecondary: "Sembang dengan pasukan kami di WhatsApp",
   heroNote:
     "Kadar pukal bermula pada 20 unit. Di bawahnya, kadar standard dan diskaun kuantiti 5% serta 10% yang biasa masih terpakai.",
-  heroFacts: ["Dari 20 unit", "Kadar 20–49 dan 50–99 diterbitkan", "Sebut harga tersuai dari 100 unit", "Kuala Lumpur + Selangor"],
+  heroFacts: ["Dari 20 unit", "Kadar 20–49, 50–99 dan 100+ diterbitkan", "Diskaun sehingga 25%", "Kuala Lumpur + Selangor"],
 
   ladderEyebrow: "Satu tangga harga, tiada kejutan",
   ladderTitle: "Cara harga kuantiti berfungsi di seluruh laman ini",
@@ -418,7 +418,7 @@ const ms: BulkPageCopy = {
   ladderNote2:
     "Dari 100 unit kami tidak menerbitkan angka tetap. Akses tapak, jenis unit, campuran HP dan jadual menentukan harga, jadi ia disebut secara bertulis selepas kami melihat skop.",
   ladderCapacityNote:
-    "Setiap jalur unit dinding yang diluluskan mengambil peratusan yang sama daripada kadar standardnya sendiri — 5% pada 5–9 unit, 10% pada 10–19, kemudian 12.5% pada 20–49 dan 16.6667% pada 50–99, dibundarkan kepada ringgit terdekat. Apa-apa melebihi 99 unit dalam mana-mana jalur disebut secara bertulis.",
+    "Setiap jalur unit dinding yang diluluskan mengambil peratusan yang sama daripada kadar standardnya sendiri — 5% pada 5–9 unit, 10% pada 10–19, 15% pada 20–49, 20% pada 50–99 dan 25% dari 100 unit, dibundarkan kepada ringgit terdekat. Dari 100 unit kadar itu diterbitkan dan kerja disahkan melalui sebut harga bertulis.",
 
   cardsEyebrow: "Kadar pukal",
   cardsTitle: "Lima jalur, dua kadar diterbitkan",
@@ -432,7 +432,7 @@ const ms: BulkPageCopy = {
   cardWashLabel: "Cuci kimia",
   cardPerUnit: "seunit",
   cardBulkTag: "Kadar pukal diterbitkan",
-  cardCustomTag: "Sebut harga sahaja",
+  cardCustomTag: "Kadar pukal 25%",
   cardsFootnote:
     "Unit cassette, siling, berdiri lantai dan ducted dihargakan daripada barisnya sendiri, kerana kerjanya lebih lama. Kami tidak sekali-kali mengenakan kadar unit dinding pada kerja cassette.",
   cardsBasis:
@@ -470,9 +470,9 @@ const ms: BulkPageCopy = {
     line: "Baris",
     lineTotal: "Jumlah baris",
     total: "Jumlah indikatif",
-    quotationTitle: "Sebut harga bertulis pada saiz ini",
+    quotationTitle: "Diskaun 25%, disahkan secara bertulis",
     quotationBody:
-      "Dari 100 unit, kedua-dua tangga tidak menerbitkan angka. Hantar kiraan dan butiran akses, dan sebut harga akan kembali baris demi baris, mengikut jenis.",
+      "Dari 100 unit, lapisan ialah 25% diskaun daripada kadar standard setiap kelas. Hantar kiraan dan butiran akses, dan sebut harga bertulis mengesahkan angka akhir baris demi baris, mengikut jenis.",
     note:
       "Lapisan ditentukan oleh jumlah kiraan kerana satu pengerahan menyelesaikan seluruh kerja. Setiap jenis tetap dinilai dari tangganya sendiri \u2014 cassette tidak pernah disebut pada kadar dinding.",
     cta: "Minta sebut harga ini",
@@ -605,7 +605,7 @@ const zh: BulkPageCopy = {
   heroPrimary: "索取批量保养报价",
   heroSecondary: "在 WhatsApp 与我们的团队对话",
   heroNote: "批量价格从 20 台起。低于 20 台仍按标准价与原有的 5%、10% 数量折扣计算。",
-  heroFacts: ["20 台起", "公布 20–49 与 50–99 台单价", "100 台起单独报价", "吉隆坡 + 雪兰莪"],
+  heroFacts: ["20 台起", "公布 20–49、50–99 与 100 台以上单价", "最高 25% 折扣", "吉隆坡 + 雪兰莪"],
 
   ladderEyebrow: "一条价格阶梯，没有意外",
   ladderTitle: "全站统一的数量计价方式",
@@ -628,9 +628,9 @@ const zh: BulkPageCopy = {
   ladderTenValue: "标准价减 10%",
   ladderNote1: "5% 与 10% 折扣只适用于标准价，两者之间不叠加，也不与批量价叠加。",
   ladderNote2:
-    "100 台以上我们不公布固定数字。进出条件、机型、匹数组合与工期决定价格，因此要看过现场后书面报价。",
+    "100 台起为 25% 折扣，按各匹数段自身价格计算。进出条件、机型、匹数组合与工期仍会影响最终金额，因此看现场后以书面报价确认。",
   ladderCapacityNote:
-    "每个已核准的壁挂机区间，都按自身标准价扣相同的百分比 —— 5–9 台 5%、10–19 台 10%、20–49 台 12.5%、50–99 台 16.6667%，结果四舍五入到整令吉。任何区间的 100 台以上，一律以书面报价为准。",
+    "每个已核准的壁挂机区间，都按自身标准价扣相同的百分比 —— 5–9 台 5%、10–19 台 10%、20–49 台 15%、50–99 台 20%、100 台起 25%，结果四舍五入到整令吉。100 台起单价照常公布，最终以书面报价确认。",
 
   cardsEyebrow: "批量单价",
   cardsTitle: "五个区间，两个公布单价",
@@ -644,7 +644,7 @@ const zh: BulkPageCopy = {
   cardWashLabel: "化学清洗",
   cardPerUnit: "每台",
   cardBulkTag: "已公布批量价",
-  cardCustomTag: "仅接受报价",
+  cardCustomTag: "25% 批量价",
   cardsFootnote:
     "天花机、嵌入式、座地机与风管机按各自的价目行计算，因为工时更长。我们不会把壁挂机的价格套到天花机上。",
   cardsBasis: "标准壁挂机、单次上门、按台计价，并按每个已核准匹数区间分别列出。常规保养与化学清洗分别计价。",
@@ -663,7 +663,7 @@ const zh: BulkPageCopy = {
   calculatorTier: "适用区间",
   calculatorCustomTitle: "需要单独报价",
   calculatorCustomBody:
-    "超过 99 台我们以书面报价代替公布数字。把资料发给我们，我们会回一份书面方案。",
+    "100 台起为 25% 折扣，最终金额以书面方案确认。把资料发给我们，我们会回一份书面方案。",
   calculatorNote:
     "仅适用于已核准的壁挂机区间：1.0–1.5 匹、2.0–2.5 匹、3.0–3.5 匹。天花机、座地机与风管机，在知道实际组合后按各自价目报价。",
   calculatorCta: "索取这份报价",
@@ -681,9 +681,9 @@ const zh: BulkPageCopy = {
     line: "项目",
     lineTotal: "小计",
     total: "参考总额",
-    quotationTitle: "此规模需书面报价",
+    quotationTitle: "25% 优惠，以书面报价确认",
     quotationBody:
-      "达 100 台时，两条阶梯都不再公布单价。把台数与进出条件发来，报价会按机型逐行给出。",
+      "100 台起为 25% 折扣，按各匹数段的原价计算。把台数与进出条件发来，书面报价会按机型逐行确认最终金额。",
     note:
       "档位由合计台数决定，因为一次出动就完成整个工程；但每种机型仍按自己的阶梯计价 \u2014 天花机绝不按壁挂机的价格报。",
     cta: "索取此报价",
@@ -819,17 +819,17 @@ const enFaqs: Faq[] = [
   {
     question: "Do you offer bulk servicing for 20 units?",
     answer:
-      "Yes. 20 units sits at the start of the 20–49 band: RM 105 per unit for a normal service and RM 140 per unit for a chemical wash, for standard wall-mounted units.",
+      "Yes. 20 units sits in the 20–49 band, which takes 15% off: RM 102 per unit for a normal service and RM 136 for a chemical wash on a standard wall-mounted 1.0–1.5 HP unit.",
   },
   {
     question: "What is the price for 20 units?",
     answer:
-      "At the 20–49 rate, 20 wall-mounted 1.0–1.5 HP units come to RM 2,100 for a normal service (20 × RM 105) or RM 2,800 for a chemical wash (20 × RM 140). The same band on 2.0–2.5 HP is RM 123 and RM 184 per unit, and on 3.0–3.5 HP it is RM 149 and RM 219. Cassette units are priced from their own rows.",
+      "At 20–49 units, 20 wall-mounted 1.0–1.5 HP units come to RM 2,040 for a normal service (20 × RM 102) or RM 2,720 for a chemical wash (20 × RM 136). The same tier on 2.0–2.5 HP is RM 119 and RM 179 per unit, and on 3.0–3.5 HP RM 145 and RM 213. Cassette units are priced from their own rows.",
   },
   {
     question: "What is the price for 50 units?",
     answer:
-      "At the 50–99 rate, 50 wall-mounted 1.0–1.5 HP units come to RM 5,000 for a normal service (50 × RM 100) or RM 6,750 for a chemical wash (50 × RM 135). On 2.0–2.5 HP the same 50 units are RM 117 and RM 175 per unit, and on 3.0–3.5 HP they are RM 142 and RM 208.",
+      "At 50–99 units, 50 wall-mounted 1.0–1.5 HP units come to RM 4,800 for a normal service (50 × RM 96) or RM 6,400 for a chemical wash (50 × RM 128). On 2.0–2.5 HP the same 50 units are RM 112 and RM 168 per unit, and on 3.0–3.5 HP RM 136 and RM 200.",
   },
   {
     question: "Do you offer special rates for 100 or more units?",
@@ -884,7 +884,7 @@ const enFaqs: Faq[] = [
   {
     question: "Do 2.0 HP and 3.0 HP wall-mounted units get the same bulk discount?",
     answer:
-      "Yes. Every approved wall-mounted band takes the same percentage off its own standard rate. At 20–49 units that is RM 105 per unit for 1.0–1.5 HP, RM 123 for 2.0–2.5 HP and RM 149 for 3.0–3.5 HP; at 50–99 units it is RM 100, RM 117 and RM 142. Chemical wash follows the same ladder: RM 140, RM 184 and RM 219 at 20–49 units, and RM 135, RM 175 and RM 208 at 50–99 units.",
+      "Yes. Every approved wall-mounted band takes the same percentage off its own standard rate: 15% at 20–49 units, 20% at 50–99 and 25% from 100. On 1.0–1.5 HP a normal service is RM 102, RM 96 and RM 90; on 2.0–2.5 HP RM 119, RM 112 and RM 105; on 3.0–3.5 HP RM 145, RM 136 and RM 128. Chemical wash follows the same ladder: RM 136, RM 128 and RM 120 at 1.0–1.5 HP, and its own figure on every other band.",
   },
   {
     question: "Do you service high-HP air-cond systems?",
@@ -947,22 +947,22 @@ const msFaqs: Faq[] = [
   {
     question: "Adakah anda menawarkan servis pukal untuk 20 unit?",
     answer:
-      "Ya. 20 unit berada di permulaan jalur 20–49: RM 105 seunit untuk servis biasa dan RM 140 seunit untuk cuci kimia, bagi unit dinding standard.",
+      "Ya. 20 unit berada dalam jalur 20–49, yang memberi diskaun 15%: RM 102 seunit untuk servis biasa dan RM 136 seunit untuk cuci kimia bagi unit dinding standard 1.0–1.5 HP.",
   },
   {
     question: "Berapakah harga untuk 20 unit?",
     answer:
-      "Pada kadar 20–49, 20 unit dinding 1.0–1.5 HP berjumlah RM 2,100 untuk servis biasa (20 × RM 105) atau RM 2,800 untuk cuci kimia (20 × RM 140). Jalur yang sama pada 2.0–2.5 HP ialah RM 123 dan RM 184 seunit, dan pada 3.0–3.5 HP ialah RM 149 dan RM 219. Unit cassette dihargakan daripada barisnya sendiri.",
+      "Pada 20–49 unit, 20 unit dinding 1.0–1.5 HP berjumlah RM 2,040 untuk servis biasa (20 × RM 102) atau RM 2,720 untuk cuci kimia (20 × RM 136). Lapisan sama pada 2.0–2.5 HP ialah RM 119 dan RM 179 seunit, dan pada 3.0–3.5 HP RM 145 dan RM 213. Unit cassette dinilai daripada barisnya sendiri.",
   },
   {
     question: "Berapakah harga untuk 50 unit?",
     answer:
-      "Pada kadar 50–99, 50 unit dinding 1.0–1.5 HP berjumlah RM 5,000 untuk servis biasa (50 × RM 100) atau RM 6,750 untuk cuci kimia (50 × RM 135). Pada 2.0–2.5 HP, 50 unit yang sama ialah RM 117 dan RM 175 seunit, dan pada 3.0–3.5 HP ialah RM 142 dan RM 208.",
+      "Pada 50–99 unit, 50 unit dinding 1.0–1.5 HP berjumlah RM 4,800 untuk servis biasa (50 × RM 96) atau RM 6,400 untuk cuci kimia (50 × RM 128). Pada 2.0–2.5 HP, 50 unit yang sama ialah RM 112 dan RM 168 seunit, dan pada 3.0–3.5 HP RM 136 dan RM 200.",
   },
   {
     question: "Adakah anda memberi kadar istimewa untuk 100 unit ke atas?",
     answer:
-      "Kami menyebut secara individu dan bukan menerbitkan angka. Akses tapak, campuran jenis unit dan HP, fasa kerja serta kekerapan semuanya mengubah angka, jadi sebut harga bertulis selepas semakan tapak lebih jujur daripada kadar tajuk.",
+      "Setiap unit dinilai pada bandnya sendiri tolak 25%. Akses tapak, campuran jenis unit dan HP, fasa kerja serta kekerapan tetap mengubah angka akhir, jadi sebut harga bertulis selepas semakan tapak mengesahkannya.",
   },
   {
     question: "Apakah beza servis biasa dan cuci kimia?",
@@ -1012,7 +1012,7 @@ const msFaqs: Faq[] = [
   {
     question: "Adakah unit dinding 2.0 HP dan 3.0 HP mendapat diskaun pukal yang sama?",
     answer:
-      "Ya. Setiap jalur unit dinding yang diluluskan mengambil peratusan yang sama daripada kadar standardnya sendiri. Pada 20–49 unit itu bermakna RM 105 seunit untuk 1.0–1.5 HP, RM 123 untuk 2.0–2.5 HP dan RM 149 untuk 3.0–3.5 HP; pada 50–99 unit pula RM 100, RM 117 dan RM 142. Cuci kimia mengikut tangga yang sama: RM 140, RM 184 dan RM 219 pada 20–49 unit, serta RM 135, RM 175 dan RM 208 pada 50–99 unit.",
+      "Ya. Setiap jalur unit dinding yang diluluskan mengambil peratusan yang sama daripada kadar standardnya sendiri: 15% pada 20–49 unit, 20% pada 50–99 dan 25% dari 100 unit. Pada 1.0–1.5 HP servis biasa ialah RM 102, RM 96 dan RM 90; pada 2.0–2.5 HP RM 119, RM 112 dan RM 105; pada 3.0–3.5 HP RM 145, RM 136 dan RM 128. Cuci kimia mengikut tangga yang sama: RM 136, RM 128 dan RM 120 pada 1.0–1.5 HP.",
   },
   {
     question: "Adakah anda menservis sistem HP tinggi?",
@@ -1074,22 +1074,22 @@ const zhFaqs: Faq[] = [
   {
     question: "20 台可以做批量保养吗？",
     answer:
-      "可以。20 台正好是 20–49 台区间的起点：标准壁挂机的常规保养 RM 105／台，化学清洗 RM 140／台。",
+      "可以。20 台落在 20–49 台区间，折扣 15%：标准 1.0–1.5 匹壁挂机常规保养 RM 102／台，化学清洗 RM 136／台。",
   },
   {
     question: "20 台要多少钱？",
     answer:
-      "按 20–49 台的单价，20 台 1.0–1.5 匹壁挂机常规保养共 RM 2,100（20 × RM 105），化学清洗共 RM 2,800（20 × RM 140）。同一区间 2.0–2.5 匹为 RM 123 与 RM 184／台，3.0–3.5 匹为 RM 149 与 RM 219。天花机按各自的价目行计算。",
+      "20–49 台时，20 台 1.0–1.5 匹壁挂机常规保养共 RM 2,040（20 × RM 102），化学清洗共 RM 2,720（20 × RM 136）。同一区间 2.0–2.5 匹为 RM 119 与 RM 179／台，3.0–3.5 匹为 RM 145 与 RM 213。天花机按各自的价目行计算。",
   },
   {
     question: "50 台要多少钱？",
     answer:
-      "按 50–99 台的单价，50 台 1.0–1.5 匹壁挂机常规保养共 RM 5,000（50 × RM 100），化学清洗共 RM 6,750（50 × RM 135）。2.0–2.5 匹的同样 50 台为 RM 117 与 RM 175／台，3.0–3.5 匹为 RM 142 与 RM 208。",
+      "50–99 台时，50 台 1.0–1.5 匹壁挂机常规保养共 RM 4,800（50 × RM 96），化学清洗共 RM 6,400（50 × RM 128）。2.0–2.5 匹的同样 50 台为 RM 112 与 RM 168／台，3.0–3.5 匹为 RM 136 与 RM 200。",
   },
   {
     question: "100 台以上有特别价吗？",
     answer:
-      "100 台以上我们不做公开定价，而是逐个报价。进出条件、机型与匹数组合、分期方式与频率都会改变金额，看过现场后给书面报价，比一个漂亮的标题价诚实。",
+      "100 台起每台按各匹数段自身价格减 25% 计算。进出条件、机型与匹数组合、分期方式与频率仍会改变最终金额，因此看过现场后以书面报价确认。",
   },
   {
     question: "常规保养和化学清洗有什么区别？",
@@ -1139,7 +1139,7 @@ const zhFaqs: Faq[] = [
   {
     question: "2.0 匹与 3.0 匹的壁挂机也有相同的批量折扣吗？",
     answer:
-      "有。每个已核准的壁挂机区间，都按自身标准价扣相同的百分比。20–49 台时，1.0–1.5 匹每台 RM 105、2.0–2.5 匹 RM 123、3.0–3.5 匹 RM 149；50–99 台则是 RM 100、RM 117、RM 142。化学清洗走同一条阶梯：20–49 台为 RM 140、RM 184、RM 219，50–99 台为 RM 135、RM 175、RM 208。",
+      "有。每个已核准的壁挂机区间，都按自身标准价扣相同的百分比：20–49 台 15%、50–99 台 20%、100 台起 25%。1.0–1.5 匹常规保养为 RM 102、RM 96、RM 90；2.0–2.5 匹为 RM 119、RM 112、RM 105；3.0–3.5 匹为 RM 145、RM 136、RM 128。化学清洗同理，1.0–1.5 匹为 RM 136、RM 128、RM 120。",
   },
   {
     question: "高匹数系统你们做吗？",

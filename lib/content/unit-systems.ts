@@ -177,7 +177,7 @@ export const unitSystemCopy: Record<UnitSystemKey, Record<Locale, UnitSystemCopy
       ],
       bulkTitle: "Several wall units? The rate changes at 20",
       bulkBody:
-        "From five units a percentage discount applies to each band's own rate — five per cent at 5–9 units and ten per cent at 10–19. From 20 units a fixed bulk rate replaces the discount entirely, so the two are never stacked. From 100 units every capacity band is quoted in writing after a site check.",
+        "From five units a percentage discount applies to each band's own rate — five per cent at 5–9 units and ten per cent at 10–19. From 20 units the percentage deepens to 15%, then 20% at 50–99 and 25% from 100 units, so the tiers are never stacked. From 100 units every capacity band is published at 25% and confirmed in writing after a site check.",
       bulkCta: "See the bulk aircond servicing rates",
       faqTitle: "Wall-mounted servicing questions",
       faqs: [
@@ -209,7 +209,7 @@ export const unitSystemCopy: Record<UnitSystemKey, Record<Locale, UnitSystemCopy
         {
           question: "Can you do several wall units in one visit?",
           answer:
-            "Yes, and it is cheaper than separate visits. Five to nine units take five per cent off each band's rate, ten to nineteen take ten per cent, and from twenty units the fixed bulk rate applies. Mixed capacities are priced on their own row — never averaged.",
+            "Yes, and it is cheaper than separate visits. Five to nine units take five per cent off each band's rate, ten to nineteen take ten per cent, twenty to forty-nine take fifteen per cent, fifty to ninety-nine take twenty per cent and a hundred and above take twenty-five per cent. Mixed capacities are priced on their own row — never averaged.",
         },
       ],
       relatedTitle: "Related pages",
@@ -300,7 +300,7 @@ export const unitSystemCopy: Record<UnitSystemKey, Record<Locale, UnitSystemCopy
       ],
       bulkTitle: "Banyak unit dinding? Kadar berubah pada 20 unit",
       bulkBody:
-        "Dari lima unit, diskaun peratus dikenakan pada kadar setiap kelas — lima peratus untuk 5–9 unit dan sepuluh peratus untuk 10–19 unit. Dari 20 unit, kadar pukal tetap menggantikan diskaun sepenuhnya, jadi kedua-duanya tidak pernah digabungkan. Dari 100 unit, setiap kelas kapasiti disebut harga secara bertulis selepas pemeriksaan tapak.",
+        "Dari lima unit, diskaun peratus dikenakan pada kadar setiap kelas — lima peratus untuk 5–9 unit dan sepuluh peratus untuk 10–19 unit. Dari 20 unit peratusan itu meningkat ke 15%, kemudian 20% pada 50–99 dan 25% dari 100 unit, jadi lapisan tidak pernah ditambah. Dari 100 unit setiap kelas kapasiti diterbitkan pada 25% dan disahkan secara bertulis selepas pemeriksaan tapak.",
       bulkCta: "Lihat kadar servis aircond pukal",
       faqTitle: "Soalan servis unit dinding",
       faqs: [
@@ -332,7 +332,7 @@ export const unitSystemCopy: Record<UnitSystemKey, Record<Locale, UnitSystemCopy
         {
           question: "Boleh servis beberapa unit dalam satu lawatan?",
           answer:
-            "Boleh, dan ia lebih murah daripada lawatan berasingan. Lima hingga sembilan unit mendapat diskaun lima peratus, sepuluh hingga sembilan belas unit sepuluh peratus, dan dari dua puluh unit kadar pukal tetap dikenakan. Kapasiti bercampur dikira pada barisnya sendiri.",
+            "Boleh, dan ia lebih murah daripada lawatan berasingan. Lima hingga sembilan unit mendapat diskaun lima peratus, sepuluh hingga sembilan belas unit sepuluh peratus, dua puluh hingga empat puluh sembilan lima belas peratus, lima puluh hingga sembilan puluh sembilan dua puluh peratus dan seratus ke atas dua puluh lima peratus. Kapasiti bercampur dikira pada barisnya sendiri.",
         },
       ],
       relatedTitle: "Halaman berkaitan",
@@ -399,7 +399,7 @@ export const unitSystemCopy: Record<UnitSystemKey, Record<Locale, UnitSystemCopy
       ],
       bulkTitle: "多台壁挂机？20 台起价格另计",
       bulkBody:
-        "5 台起在各自匹数段的价格上打折：5–9 台减 5%，10–19 台减 10%。20 台起以固定批量价取代折扣，两者绝不叠加。100 台起，每个匹数段都在现场查看后书面报价。",
+        "5 台起在各自匹数段的价格上打折：5–9 台减 5%，10–19 台减 10%。20 台起百分比逐档加深：15%，50–99 台 20%，100 台起 25%，各档绝不叠加。100 台起照常公布单价，并在现场查看后以书面报价确认。",
       bulkCta: "查看批量空调保养价格",
       faqTitle: "壁挂机保养常见问题",
       faqs: [
@@ -408,7 +408,7 @@ export const unitSystemCopy: Record<UnitSystemKey, Record<Locale, UnitSystemCopy
         { question: "多久要做一次化学清洗？", answer: "卧室每六到十二个月；厨房、刚装修的空间或连续运转的机器每六个月。如果洗过仍不冷，正确做法是化学大修，而不是再洗一次。" },
         { question: "常规保养和化学清洗有什么不同？", answer: "常规保养清洗够得到的地方：滤网、风轮、排水盘，并冲洗两侧盘管。化学清洗用药剂处理盘管、把污垢随水排出，并彻底清理风轮与水盘。清洗去除已附着的污垢，保养维持本来就不太脏的机器。" },
         { question: "办公室或店铺的壁挂机也做吗？", answer: "做。住家、办公室、店铺、诊所、小型仓库都在我们的服务范围。不能在营业时间断冷的场所，我们安排在开店前或打烊后。" },
-        { question: "一次上门可以做多台吗？", answer: "可以，而且比分开上门便宜。5–9 台减 5%，10–19 台减 10%，20 台起用固定批量价。混合匹数各按自己的价格行计算，绝不平均。" },
+        { question: "一次上门可以做多台吗？", answer: "可以，而且比分开上门便宜。5–9 台减 5%，10–19 台减 10%，20–49 台减 15%，50–99 台减 20%，100 台起减 25%。混合匹数各按自己的价格段计算，绝不平均。" },
       ],
       relatedTitle: "相关页面",
       related: [
@@ -513,7 +513,7 @@ export const unitSystemCopy: Record<UnitSystemKey, Record<Locale, UnitSystemCopy
       ],
       bulkTitle: "Twenty cassettes or more",
       bulkBody:
-        "For 5–9 cassettes a five per cent discount applies to each band's own rate, and ten per cent for 10–19. From 20 cassettes the published cassette bulk rates take over: RM 145 per unit for a 1.0–1.5 HP normal service and RM 265 for a 4.0–6.0 HP one at 20–49 units, dropping again at 50–99. From 100 units the job is quoted in writing after a site check, because access, ceiling height, lift availability and after-hours work change the cost far more than the unit count does. These rates are the cassette ladder: the wall-mounted figures never apply to a cassette, and the two are never averaged.",
+        "For 5–9 cassettes a five per cent discount applies to each band's own rate, and ten per cent for 10–19. From 20 cassettes the ladder continues at 15% and then 20%: a 1.0–1.5 HP normal service is RM 136 per unit at 20–49 units and RM 128 at 50–99, and a 4.0–6.0 HP one is RM 247 and RM 232. From 100 units the tier is 25% and the job is confirmed by written quotation after a site check, because access, ceiling height, lift availability and after-hours work change the cost far more than the unit count does. These rates are the cassette ladder: the wall-mounted figures never apply to a cassette, and the two are never averaged.",
       bulkCta: "Bulk servicing and quotation options",
       faqTitle: "Ceiling cassette questions",
       faqs: [
@@ -612,7 +612,7 @@ export const unitSystemCopy: Record<UnitSystemKey, Record<Locale, UnitSystemCopy
       ],
       bulkTitle: "Dua puluh cassette atau lebih",
       bulkBody:
-        "Untuk 5–9 cassette, diskaun lima peratus dikenakan pada kadar setiap kelas, dan sepuluh peratus untuk 10–19. Dari 20 cassette, kadar pukal cassette yang diterbitkan mengambil alih: RM 145 seunit untuk servis biasa 1.0–1.5 HP dan RM 265 untuk 4.0–6.0 HP pada 20–49 unit, turun lagi pada 50–99. Dari 100 unit kerja disebut harga secara bertulis selepas pemeriksaan tapak, kerana akses, ketinggian siling dan ketersediaan lif mengubah kos lebih daripada bilangan unit. Kadar ini ialah tangga cassette: angka unit dinding tidak pernah terpakai, dan kedua-duanya tidak pernah dipuratakan.",
+        "Untuk 5–9 cassette, diskaun lima peratus dikenakan pada kadar setiap kelas, dan sepuluh peratus untuk 10–19. Dari 20 cassette tangga diteruskan pada 15% kemudian 20%: servis biasa 1.0–1.5 HP ialah RM 136 seunit pada 20–49 unit dan RM 128 pada 50–99, manakala 4.0–6.0 HP ialah RM 247 dan RM 232. Dari 100 unit lapisan ialah 25% dan kerja disahkan melalui sebut harga bertulis selepas pemeriksaan tapak, kerana akses, ketinggian siling dan ketersediaan lif mengubah kos lebih daripada bilangan unit. Kadar ini ialah tangga cassette: angka unit dinding tidak pernah terpakai, dan kedua-duanya tidak pernah dipuratakan.",
       bulkCta: "Pilihan servis pukal dan sebut harga",
       faqTitle: "Soalan cassette siling",
       faqs: [
@@ -687,7 +687,7 @@ export const unitSystemCopy: Record<UnitSystemKey, Record<Locale, UnitSystemCopy
       ],
       bulkTitle: "二十台以上卡式机",
       bulkBody:
-        "5–9 台在各自匹数段价格上减 5%，10–19 台减 10%。20 台起改用已公布的卡式机批量价：20–49 台时 1.0–1.5 HP 常规保养每台 RM 145、4.0–6.0 HP 为 RM 265，50–99 台再降一档。100 台起在现场查看后书面报价，因为进出条件、天花高度与电梯安排对成本的影响远大于台数。这些是卡式机自己的阶梯：壁挂机数字绝不套用，两者也绝不平均。",
+        "5–9 台在各自匹数段价格上减 5%，10–19 台减 10%。20 台起阶梯继续：15%，再到 20%——1.0–1.5 HP 常规保养在 20–49 台为 RM 136／台、50–99 台为 RM 128；4.0–6.0 HP 则为 RM 247 与 RM 232。100 台起为 25%，并在现场查看后以书面报价确认，因为进出条件、天花高度与电梯安排对成本的影响远大于台数。这些是卡式机自己的阶梯：壁挂机数字绝不套用，两者也绝不平均。",
       bulkCta: "查看批量保养与报价方案",
       faqTitle: "卡式机常见问题",
       faqs: [
