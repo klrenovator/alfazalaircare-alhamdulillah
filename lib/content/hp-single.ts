@@ -23,7 +23,11 @@ export type HpSingleKey =
   | "wallHp2_0"
   | "wallHp2_5"
   | "wallHp3_0"
-  | "wallHp3_5";
+  | "wallHp3_5"
+  | "cassetteHp1_0"
+  | "cassetteHp1_5"
+  | "cassetteHp2_0"
+  | "cassetteHp2_5";
 
 export const hpSingleMeta: Record<
   HpSingleKey,
@@ -35,6 +39,10 @@ export const hpSingleMeta: Record<
   wallHp2_5: { band: "wall25", system: "wall", route: "wallHp2_5", label: "2.5 HP" },
   wallHp3_0: { band: "wall35", system: "wall", route: "wallHp3_0", label: "3.0 HP" },
   wallHp3_5: { band: "wall35", system: "wall", route: "wallHp3_5", label: "3.5 HP" },
+  cassetteHp1_0: { band: "cassette15", system: "cassette", route: "cassetteHp1_0", label: "1.0 HP" },
+  cassetteHp1_5: { band: "cassette15", system: "cassette", route: "cassetteHp1_5", label: "1.5 HP" },
+  cassetteHp2_0: { band: "cassette25", system: "cassette", route: "cassetteHp2_0", label: "2.0 HP" },
+  cassetteHp2_5: { band: "cassette25", system: "cassette", route: "cassetteHp2_5", label: "2.5 HP" },
 };
 
 export const hpSingleOverrides: Record<
@@ -634,6 +642,383 @@ export const hpSingleOverrides: Record<
         {
           question: "拆机包含在保养价里吗？",
           answer: "不含。拆机是独立核准项 —— 这个范围的壁挂机 RM 180 —— 单独列在保养旁边，绝不并入。",
+        },
+      ],
+    },
+  },
+
+  cassetteHp1_0: {
+    en: {
+      title: "1.0 HP Cassette Aircond Service Price, RM 160",
+      description:
+        "A 1.0 HP ceiling cassette is 9,000 BTU/hr — the smallest cassette sold here, usually over a meeting room or an office cabin. Servicing is RM 160, a chemical wash RM 190.",
+      eyebrow: "Capacity · ceiling cassette 1.0 HP",
+      h1: "1.0 HP ceiling cassette aircond servicing",
+      lead: "Nine thousand BTU/hr in a ceiling unit: the smallest cassette on the approved sheet, and the one that proves a cassette is not automatically a big-room machine. Servicing is RM 160, a chemical wash RM 190.",
+      intro: [
+        "A 1.0 HP cassette is 9,000 BTU/hr, the same capacity as a 1.0 HP wall unit but in a four-way ceiling body. It goes where a wall unit cannot: a meeting room with glass on two sides, an office cabin with no free wall, a clinic room where the ceiling grid is the only available surface.",
+        "The trade is access. Everything on a cassette happens through the panel and above the ceiling — filters, coil, drain pan and the condensate pump that lifts water to the nearest stack. That pump is the part a wall unit does not have, and it is why a cassette service is priced at RM 160 rather than the wall rate.",
+      ],
+      priceNote:
+        "1.0 HP sits on the cassette 1.0–1.5 HP row: RM 160 for a normal service and RM 190 for a chemical wash. A chemical overhaul is RM 780 and a standard cassette installation is RM 390.",
+      faqs: [
+        {
+          question: "Is a 1.0 HP cassette the same price as a 1.0 HP wall unit?",
+          answer:
+            "No. The cassette is RM 160 for a normal service against RM 120 for a wall unit. The work is longer: panel off, filters and coil cleaned in place, drain pan and condensate pump proved.",
+        },
+        {
+          question: "Do small cassettes really exist?",
+          answer:
+            "Yes — 9,000 BTU/hr and 12,000 BTU/hr cassettes are sold for meeting rooms and cabins. They are priced on the cassette ladder, not the wall ladder, whichever size they are.",
+        },
+        {
+          question: "What usually fails first on a 1.0 HP cassette?",
+          answer:
+            "The condensate pump and the drain. It has no gravity fall to rely on, so a pump that stops lifting shows up as water in the ceiling tile rather than a drip you can see from the floor.",
+        },
+      ],
+    },
+    ms: {
+      title: "Harga Servis Aircond Cassette 1.0 HP, RM 160",
+      description:
+        "Cassette siling 1.0 HP ialah 9,000 BTU/j — cassette terkecil di sini, biasanya di bilik mesyuarat atau kabin pejabat. Servis RM 160, cuci kimia RM 190.",
+      eyebrow: "Kapasiti · cassette siling 1.0 HP",
+      h1: "Servis aircond cassette siling 1.0 HP",
+      lead: "Sembilan ribu BTU/j dalam unit siling: cassette terkecil pada helaian yang diluluskan. Servis RM 160, cuci kimia RM 190.",
+      intro: [
+        "Cassette 1.0 HP ialah 9,000 BTU/j, kapasiti yang sama dengan unit dinding 1.0 HP tetapi dalam badan siling empat arah. Ia dipasang di tempat unit dinding tidak boleh: bilik mesyuarat berkaca dua sisi, kabin pejabat tanpa dinding kosong, bilik klinik.",
+        "Kosnya ialah akses. Semua kerja berlaku melalui panel dan di atas siling — penapis, gegelung, dulang saliran dan pam kondensat yang menaikkan air ke paip terdekat. Pam itulah bahagian yang unit dinding tiada, dan sebabnya servis cassette RM 160.",
+      ],
+      priceNote:
+        "1.0 HP berada pada baris cassette 1.0–1.5 HP: RM 160 untuk servis biasa dan RM 190 untuk cuci kimia. Overhaul kimia RM 780 dan pemasangan cassette standard RM 390.",
+      faqs: [
+        {
+          question: "Adakah cassette 1.0 HP sama harga dengan unit dinding 1.0 HP?",
+          answer:
+            "Tidak. Cassette RM 160 untuk servis biasa berbanding RM 120 unit dinding. Kerjanya lebih panjang: panel dibuka, gegelung dibersihkan di tempat, dulang dan pam kondensat diperiksa.",
+        },
+        {
+          question: "Adakah cassette kecil benar-benar wujud?",
+          answer:
+            "Ya — cassette 9,000 BTU/j dan 12,000 BTU/j dijual untuk bilik mesyuarat dan kabin. Harganya ikut tangga cassette, bukan tangga dinding.",
+        },
+        {
+          question: "Apa yang biasanya rosak dahulu pada cassette 1.0 HP?",
+          answer:
+            "Pam kondensat dan saliran. Tiada kecerunan graviti, jadi pam yang berhenti menaikkan air muncul sebagai air pada siling, bukan titisan yang kelihatan.",
+        },
+      ],
+    },
+    zh: {
+      title: "1.0 匹卡式机保养价格，RM 160",
+      description:
+        "1.0 匹天花卡式机为 9,000 BTU/小时 —— 本站最小的卡式机，多用于会议室或办公隔间。常规保养 RM 160，化学清洗 RM 190。",
+      eyebrow: "匹数 · 天花卡式机 1.0 匹",
+      h1: "1.0 匹天花卡式机保养",
+      lead: "吊顶里的九千 BTU/小时：核准表上最小的卡式机。常规保养 RM 160，化学清洗 RM 190。",
+      intro: [
+        "1.0 匹卡式机为 9,000 BTU/小时，和 1.0 匹壁挂机容量相同，但装在四面出风的吊顶机体内。它去壁挂机去不了的地方：两面是玻璃的会议室、没有空墙的办公隔间、只有吊顶可用的诊室。",
+        "代价是检修口。卡式机的一切都在面板后、吊顶里完成 —— 滤网、蒸发器、接水盘，以及把水提到最近立管的冷凝水泵。那台泵是壁挂机没有的，也是卡式机保养定在 RM 160 而不是壁挂价的原因。",
+      ],
+      priceNote:
+        "1.0 匹属于卡式机 1.0–1.5 匹这一行：常规保养 RM 160，化学清洗 RM 190。化学大修 RM 780，标准卡式机安装 RM 390。",
+      faqs: [
+        {
+          question: "1.0 匹卡式机和 1.0 匹壁挂机同价吗？",
+          answer:
+            "不同。卡式机常规保养 RM 160，壁挂机 RM 120。卡式机工时更长：拆面板、就地清洗蒸发器、检查接水盘与冷凝水泵。",
+        },
+        {
+          question: "真的有这么小的卡式机吗？",
+          answer:
+            "有 —— 9,000 与 12,000 BTU/小时的卡式机用于会议室和隔间。它们按卡式机阶梯计价，不按壁挂机阶梯。",
+        },
+        {
+          question: "1.0 匹卡式机最先坏的是什么？",
+          answer:
+            "冷凝水泵与排水。它没有重力落差可用，泵不再提水时，表现是天花板滴水而不是看得见的水滴。",
+        },
+      ],
+    },
+  },
+
+  cassetteHp1_5: {
+    en: {
+      title: "1.5 HP Cassette Aircond Service Price, RM 160",
+      description:
+        "A 1.5 HP ceiling cassette is 12,000 BTU/hr, which suits a meeting room of about 20 m². Servicing is RM 160 and a chemical wash RM 190, the same row as 1.0 HP.",
+      eyebrow: "Capacity · ceiling cassette 1.5 HP",
+      h1: "1.5 HP ceiling cassette aircond servicing",
+      lead: "Twelve thousand BTU/hr, one meeting room of about 20 m², and the most common small cassette. Servicing is RM 160, a chemical wash RM 190.",
+      intro: [
+        "A 1.5 HP cassette delivers 12,000 BTU/hr — about 20 m² on the bedroom load model, and rather less in a meeting room with a projector, ten people and a glass wall. It is the size fitted where the ceiling is the only free surface and the room has to look tidy.",
+        "Cassettes are serviced through the panel, and the panel is also where the dirt lands: filters sit directly behind the return grille, so a room that is used every day shows a grey film on the filters within weeks. Cleaning them between visits is the cheapest maintenance in the building.",
+      ],
+      priceNote:
+        "1.5 HP shares the cassette 1.0–1.5 HP row: RM 160 for a normal service and RM 190 for a chemical wash. A chemical overhaul is RM 780 and a standard cassette installation is RM 390.",
+      faqs: [
+        {
+          question: "How much is a 1.5 HP cassette service?",
+          answer:
+            "RM 160 for a normal service and RM 190 for a chemical wash, per unit, per visit. A chemical overhaul is RM 780 and standard installation is RM 390.",
+        },
+        {
+          question: "How big a room will a 1.5 HP cassette cool?",
+          answer:
+            "About 20 m² as a bedroom load. A meeting room with people, a projector and a glass wall is heavier; if it struggles at midday the honest next size is 2.0 HP.",
+        },
+        {
+          question: "How often does a meeting-room cassette need washing?",
+          answer:
+            "A service every four to six months and a chemical wash about once a year. In a room used all day, filters should be rinsed monthly — that is a five-minute job for whoever opens the room.",
+        },
+      ],
+    },
+    ms: {
+      title: "Harga Servis Aircond Cassette 1.5 HP, RM 160",
+      description:
+        "Cassette siling 1.5 HP ialah 12,000 BTU/j, sesuai untuk bilik mesyuarat kira-kira 20 m². Servis RM 160 dan cuci kimia RM 190, baris sama dengan 1.0 HP.",
+      eyebrow: "Kapasiti · cassette siling 1.5 HP",
+      h1: "Servis aircond cassette siling 1.5 HP",
+      lead: "Dua belas ribu BTU/j, satu bilik mesyuarat kira-kira 20 m², dan cassette kecil paling biasa. Servis RM 160, cuci kimia RM 190.",
+      intro: [
+        "Cassette 1.5 HP memberi 12,000 BTU/j — kira-kira 20 m² pada model bilik tidur, dan lebih kecil di bilik mesyuarat dengan projektor, sepuluh orang dan dinding kaca.",
+        "Cassette diservis melalui panel, dan panel juga tempat habuk mendarat: penapis terletak terus di belakang gril pulangan, jadi bilik yang digunakan setiap hari menunjukkan lapisan kelabu dalam beberapa minggu.",
+      ],
+      priceNote:
+        "1.5 HP berkongsi baris cassette 1.0–1.5 HP: RM 160 untuk servis biasa dan RM 190 untuk cuci kimia. Overhaul kimia RM 780 dan pemasangan cassette standard RM 390.",
+      faqs: [
+        {
+          question: "Berapa kos servis cassette 1.5 HP?",
+          answer:
+            "RM 160 untuk servis biasa dan RM 190 untuk cuci kimia, seunit, setiap lawatan. Overhaul kimia RM 780 dan pemasangan standard RM 390.",
+        },
+        {
+          question: "Berapa besar bilik yang boleh disejukkan oleh cassette 1.5 HP?",
+          answer:
+            "Kira-kira 20 m² sebagai beban bilik tidur. Bilik mesyuarat dengan orang, projektor dan dinding kaca lebih berat; jika tersekat pada tengah hari, saiz seterusnya ialah 2.0 HP.",
+        },
+        {
+          question: "Berapa kerap cassette bilik mesyuarat perlu dicuci?",
+          answer:
+            "Servis setiap empat hingga enam bulan dan cuci kimia kira-kira sekali setahun. Penapis patut dibilas setiap bulan.",
+        },
+      ],
+    },
+    zh: {
+      title: "1.5 匹卡式机保养价格，RM 160",
+      description:
+        "1.5 匹天花卡式机为 12,000 BTU/小时，适合约 20 平方米的会议室。常规保养 RM 160，化学清洗 RM 190，与 1.0 匹同一行。",
+      eyebrow: "匹数 · 天花卡式机 1.5 匹",
+      h1: "1.5 匹天花卡式机保养",
+      lead: "一万二千 BTU/小时，一间约 20 平方米的会议室，也是最常见的小型卡式机。常规保养 RM 160，化学清洗 RM 190。",
+      intro: [
+        "1.5 匹卡式机输出 12,000 BTU/小时，按卧室负荷模型约 20 平方米；若会议室里有投影机、十个人和一面玻璃墙，实际会更小。",
+        "卡式机通过面板保养，而面板也正是灰尘落脚的地方：滤网就在回风口后面，天天使用的房间几周内就会蒙上一层灰膜。",
+      ],
+      priceNote:
+        "1.5 匹与 1.0 匹同属卡式机 1.0–1.5 匹这一行：常规保养 RM 160，化学清洗 RM 190。化学大修 RM 780，标准安装 RM 390。",
+      faqs: [
+        {
+          question: "1.5 匹卡式机保养多少钱？",
+          answer: "常规保养 RM 160，化学清洗 RM 190，每台每次。化学大修 RM 780，标准安装 RM 390。",
+        },
+        {
+          question: "1.5 匹卡式机能冷多大房间？",
+          answer: "按卧室负荷约 20 平方米。会议室人多、有投影机和玻璃墙时负荷更高，正午压不住就应上 2.0 匹。",
+        },
+        {
+          question: "会议室卡式机多久洗一次？",
+          answer: "每四到六个月保养一次、约一年一次化学清洗。滤网建议每月冲洗。",
+        },
+      ],
+    },
+  },
+
+  cassetteHp2_0: {
+    en: {
+      title: "2.0 HP Cassette Aircond Service Price, RM 200",
+      description:
+        "A 2.0 HP ceiling cassette is 18,000 BTU/hr — a small retail floor, a clinic or a meeting room of about 30 m². Servicing is RM 200, a chemical wash RM 230.",
+      eyebrow: "Capacity · ceiling cassette 2.0 HP",
+      h1: "2.0 HP ceiling cassette aircond servicing",
+      lead: "Eighteen thousand BTU/hr, a room of about 30 m², and the size where a cassette starts replacing two wall units. Servicing is RM 200, a chemical wash RM 230.",
+      intro: [
+        "A 2.0 HP cassette is 18,000 BTU/hr. In a meeting room or a clinic that is about 30 m²; in a retail floor with a glass frontage it is less, because the glass and the door traffic add load the floor area does not show.",
+        "Two things make this size different to service. The coil is large enough that a chemical wash is a real job rather than a rinse, and the condensate pump is working harder because the lift is longer. Both are why the approved rate steps to RM 200 and why a wash is quoted separately at RM 230.",
+      ],
+      priceNote:
+        "2.0 HP is on the cassette 2.0–2.5 HP row: RM 200 for a normal service and RM 230 for a chemical wash. A chemical overhaul is RM 880 and a standard cassette installation is RM 450.",
+      faqs: [
+        {
+          question: "Is a 2.0 HP cassette serviced at the same price as 2.5 HP?",
+          answer:
+            "Yes. Both are on the 2.0–2.5 HP row: RM 200 for a normal service and RM 230 for a chemical wash. Overhaul is RM 880 either way.",
+        },
+        {
+          question: "One 2.0 HP cassette or two wall units for a shop?",
+          answer:
+            "If the ceiling is accessible and the room has to look tidy, one cassette. If the shop has a solid wall and a lower ceiling, two wall units usually cost less to install and are easier to service.",
+        },
+        {
+          question: "How long does a 2.0 HP cassette service take?",
+          answer:
+            "Longer than a wall unit of the same capacity: the panel comes down, the filters and coil are cleaned in place, the drain pan is flushed and the condensate pump is tested.",
+        },
+      ],
+    },
+    ms: {
+      title: "Harga Servis Aircond Cassette 2.0 HP, RM 200",
+      description:
+        "Cassette siling 2.0 HP ialah 18,000 BTU/j — ruang runcit kecil, klinik atau bilik mesyuarat kira-kira 30 m². Servis RM 200, cuci kimia RM 230.",
+      eyebrow: "Kapasiti · cassette siling 2.0 HP",
+      h1: "Servis aircond cassette siling 2.0 HP",
+      lead: "Lapan belas ribu BTU/j, bilik kira-kira 30 m², dan saiz di mana cassette mula menggantikan dua unit dinding. Servis RM 200, cuci kimia RM 230.",
+      intro: [
+        "Cassette 2.0 HP ialah 18,000 BTU/j. Di bilik mesyuarat atau klinik itu kira-kira 30 m²; di ruang runcit bermuka kaca lebih kecil, kerana kaca dan lalu lintas pintu menambah beban.",
+        "Dua perkara membezakan servis saiz ini: gegelung cukup besar sehingga cuci kimia ialah kerja sebenar, dan pam kondensat bekerja lebih kuat kerana angkatan lebih panjang.",
+      ],
+      priceNote:
+        "2.0 HP berada pada baris cassette 2.0–2.5 HP: RM 200 untuk servis biasa dan RM 230 untuk cuci kimia. Overhaul kimia RM 880 dan pemasangan cassette standard RM 450.",
+      faqs: [
+        {
+          question: "Adakah servis cassette 2.0 HP sama harga dengan 2.5 HP?",
+          answer:
+            "Ya. Kedua-duanya pada baris 2.0–2.5 HP: RM 200 untuk servis biasa dan RM 230 untuk cuci kimia.",
+        },
+        {
+          question: "Satu cassette 2.0 HP atau dua unit dinding untuk kedai?",
+          answer:
+            "Jika siling boleh diakses dan ruang perlu kelihatan kemas, satu cassette. Jika ada dinding pejal dan siling rendah, dua unit dinding biasanya lebih murah dipasang.",
+        },
+        {
+          question: "Berapa lama servis cassette 2.0 HP?",
+          answer:
+            "Lebih lama daripada unit dinding kapasiti sama: panel dibuka, gegelung dibersihkan di tempat, dulang dibilas dan pam kondensat diuji.",
+        },
+      ],
+    },
+    zh: {
+      title: "2.0 匹卡式机保养价格，RM 200",
+      description:
+        "2.0 匹天花卡式机为 18,000 BTU/小时 —— 小型零售空间、诊所或约 30 平方米的会议室。常规保养 RM 200，化学清洗 RM 230。",
+      eyebrow: "匹数 · 天花卡式机 2.0 匹",
+      h1: "2.0 匹天花卡式机保养",
+      lead: "一万八千 BTU/小时，约 30 平方米 —— 也是卡式机开始取代两台壁挂机的匹数。常规保养 RM 200，化学清洗 RM 230。",
+      intro: [
+        "2.0 匹卡式机为 18,000 BTU/小时。会议室或诊所约 30 平方米；有玻璃幕墙的零售空间会更小，因为玻璃和人流带来额外负荷。",
+        "这个匹数有两个区别：蒸发器大到化学清洗是实打实的工序，而冷凝水泵因扬程更长而更吃力。",
+      ],
+      priceNote:
+        "2.0 匹属于卡式机 2.0–2.5 匹这一行：常规保养 RM 200，化学清洗 RM 230。化学大修 RM 880，标准安装 RM 450。",
+      faqs: [
+        {
+          question: "2.0 匹卡式机与 2.5 匹同价吗？",
+          answer: "同价。两者同属 2.0–2.5 匹这一行：常规保养 RM 200，化学清洗 RM 230，化学大修 RM 880。",
+        },
+        {
+          question: "店面用一台 2.0 匹卡式机还是两台壁挂机？",
+          answer:
+            "吊顶可进、外观要整洁，选卡式机；有实墙且层高较低，两台壁挂机通常安装更省、维护更易。",
+        },
+        {
+          question: "2.0 匹卡式机保养要多久？",
+          answer: "比同容量壁挂机久：拆面板、就地清洗蒸发器、冲洗接水盘并测试冷凝水泵。",
+        },
+      ],
+    },
+  },
+
+  cassetteHp2_5: {
+    en: {
+      title: "2.5 HP Cassette Aircond Service Price, RM 200",
+      description:
+        "A 2.5 HP ceiling cassette is sold as 24,000 BTU/hr and suits a hall or retail floor of about 40 m². Servicing is RM 200 and a chemical wash RM 230.",
+      eyebrow: "Capacity · ceiling cassette 2.5 HP",
+      h1: "2.5 HP ceiling cassette aircond servicing",
+      lead: "Twenty-four thousand BTU/hr, about 40 m², and the cassette size most Malaysian offices end up with. Servicing is RM 200, a chemical wash RM 230.",
+      intro: [
+        "A 2.5 HP cassette is 24,000 BTU/hr — the same market convention as the wall unit of the same badge, where the division says 2.67 HP and the sheet says 2.5. It is the standard choice for an office floor, a restaurant's dining area or a retail unit of about 40 m².",
+        "At this size the unit runs long hours and moves a lot of air, so the filters load quickly and the coil holds a film even when the filters are changed. That is what the chemical wash is for, and why a wash at this size is quoted as its own line rather than folded into the service.",
+      ],
+      priceNote:
+        "2.5 HP shares the cassette 2.0–2.5 HP row: RM 200 for a normal service and RM 230 for a chemical wash. A chemical overhaul is RM 880 and a standard cassette installation is RM 450.",
+      faqs: [
+        {
+          question: "How much is a 2.5 HP cassette service?",
+          answer:
+            "RM 200 for a normal service and RM 230 for a chemical wash, per unit. Overhaul is RM 880 and standard installation is RM 450.",
+        },
+        {
+          question: "How big a space will a 2.5 HP cassette cool?",
+          answer:
+            "About 40 m² on the bedroom model. A restaurant dining area or a shop front with doors opening all day carries more load, so the real figure is smaller.",
+        },
+        {
+          question: "Does bulk pricing apply to a floor of cassettes?",
+          answer:
+            "Yes. From twenty units the cassette ladder applies — 15% at 20–49, 20% at 50–99 and 25% from 100 — on each band's own rate, with a written quotation confirming the job.",
+        },
+      ],
+    },
+    ms: {
+      title: "Harga Servis Aircond Cassette 2.5 HP, RM 200",
+      description:
+        "Cassette siling 2.5 HP dijual sebagai 24,000 BTU/j dan sesuai untuk dewan atau ruang runcit kira-kira 40 m². Servis RM 200 dan cuci kimia RM 230.",
+      eyebrow: "Kapasiti · cassette siling 2.5 HP",
+      h1: "Servis aircond cassette siling 2.5 HP",
+      lead: "Dua puluh empat ribu BTU/j, kira-kira 40 m², dan saiz cassette yang paling banyak digunakan pejabat Malaysia. Servis RM 200, cuci kimia RM 230.",
+      intro: [
+        "Cassette 2.5 HP ialah 24,000 BTU/j — konvensyen pasaran yang sama seperti unit dinding, di mana pembahagian memberi 2.67 tetapi helaian menulis 2.5. Ia pilihan standard untuk satu tingkat pejabat, ruang makan restoran atau unit runcit kira-kira 40 m².",
+        "Pada saiz ini unit berjalan berjam-jam dan menggerakkan banyak udara, jadi penapis cepat kotor dan gegelung menyimpan lapisan walaupun penapis ditukar.",
+      ],
+      priceNote:
+        "2.5 HP berkongsi baris cassette 2.0–2.5 HP: RM 200 untuk servis biasa dan RM 230 untuk cuci kimia. Overhaul kimia RM 880 dan pemasangan cassette standard RM 450.",
+      faqs: [
+        {
+          question: "Berapa kos servis cassette 2.5 HP?",
+          answer:
+            "RM 200 untuk servis biasa dan RM 230 untuk cuci kimia, seunit. Overhaul RM 880 dan pemasangan standard RM 450.",
+        },
+        {
+          question: "Berapa besar ruang yang boleh disejukkan oleh cassette 2.5 HP?",
+          answer:
+            "Kira-kira 40 m² pada model bilik tidur. Ruang makan restoran atau hadapan kedai yang pintunya selalu terbuka membawa beban lebih tinggi.",
+        },
+        {
+          question: "Adakah harga pukal terpakai untuk satu tingkat cassette?",
+          answer:
+            "Ya. Dari dua puluh unit tangga cassette terpakai — 15% pada 20–49, 20% pada 50–99 dan 25% dari 100 — pada kadar setiap kelas, dengan sebut harga bertulis.",
+        },
+      ],
+    },
+    zh: {
+      title: "2.5 匹卡式机保养价格，RM 200",
+      description:
+        "2.5 匹天花卡式机按 24,000 BTU/小时出售，适合约 40 平方米的礼堂或零售空间。常规保养 RM 200，化学清洗 RM 230。",
+      eyebrow: "匹数 · 天花卡式机 2.5 匹",
+      h1: "2.5 匹天花卡式机保养",
+      lead: "两万四千 BTU/小时，约 40 平方米 —— 也是马来西亚办公室最常见的卡式机匹数。常规保养 RM 200，化学清洗 RM 230。",
+      intro: [
+        "2.5 匹卡式机为 24,000 BTU/小时 —— 与同标签壁挂机一样是市场惯例：除下来是 2.67，价目表写 2.5。它是一整层办公室、餐厅用餐区或约 40 平方米店铺的标准选择。",
+        "这个匹数长时间运转、风量大，滤网很快积灰；即使换滤网，蒸发器仍会留一层膜 —— 这正是化学清洗存在的原因。",
+      ],
+      priceNote:
+        "2.5 匹与 2.0 匹同属卡式机 2.0–2.5 匹这一行：常规保养 RM 200，化学清洗 RM 230。化学大修 RM 880，标准安装 RM 450。",
+      faqs: [
+        {
+          question: "2.5 匹卡式机保养多少钱？",
+          answer: "常规保养 RM 200，化学清洗 RM 230，每台。化学大修 RM 880，标准安装 RM 450。",
+        },
+        {
+          question: "2.5 匹卡式机能冷多大空间？",
+          answer: "按卧室模型约 40 平方米。餐厅用餐区或门常开的店面负荷更重。",
+        },
+        {
+          question: "一整层卡式机能按批量价吗？",
+          answer:
+            "可以。20 台起适用卡式机阶梯：20–49 台 15%、50–99 台 20%、100 台起 25%，按各匹数段自身价格计算，并附书面报价。",
         },
       ],
     },
