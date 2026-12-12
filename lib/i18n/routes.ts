@@ -192,6 +192,23 @@ export const routes = {
     zh: "ceiling-cassette-aircond-servicing/4-0-6-0-hp",
   },
 
+  /**
+   * One page per HP. These sit inside their band's ladder — a 1.0 HP page quotes
+   * the 1.0–1.5 HP band rate, because that is the approved row — but each page
+   * speaks about that one machine size: its BTU, the room it suits, and the
+   * faults that size produces.
+   */
+  wallHp1_0: {
+    en: "wall-mounted-aircond-servicing/1-0-hp",
+    ms: "servis/aircond-dinding/1-0-hp",
+    zh: "wall-mounted-aircond-servicing/1-0-hp",
+  },
+  wallHp1_5: {
+    en: "wall-mounted-aircond-servicing/1-5-hp",
+    ms: "servis/aircond-dinding/1-5-hp",
+    zh: "wall-mounted-aircond-servicing/1-5-hp",
+  },
+
   /** Bulk servicing for 20+ units — its own landing page, not a service detail. */
   bulkServicing: {
     en: "aircond-bulk-servicing",

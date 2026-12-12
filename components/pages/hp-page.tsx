@@ -69,6 +69,8 @@ export function HpPage({ locale, pageKey }: { locale: Locale; pageKey: HpPageKey
   const meta = hpPageMeta[pageKey];
   const band = bandById(meta.system, meta.bandId);
   if (!band) throw new Error(`Unknown HP band: ${meta.bandId}`);
+  /** A single-HP page names that size; a band page names the band. */
+  const bandLabel = meta.label ?? band.label;
 
   const c = hpPageCopy[pageKey][locale];
   const t = dictionaries[locale];
@@ -93,7 +95,7 @@ export function HpPage({ locale, pageKey }: { locale: Locale; pageKey: HpPageKey
             name: c.h1,
             description: c.description,
             path,
-            serviceType: `${unitTypeLabels[meta.system][locale]} ${band.label}`,
+            serviceType: `${unitTypeLabels[meta.system][locale]} ${bandLabel}`,
           }),
           getFaqSchema(
             c.faqs.map((faq) => ({ question: faq.question, answer: faq.answer })),
@@ -103,7 +105,7 @@ export function HpPage({ locale, pageKey }: { locale: Locale; pageKey: HpPageKey
             { name: t.a11y.home, path: href(locale, "home") },
             { name: t.nav.services, path: href(locale, "services") },
             { name: parentLabel, path: parentPath },
-            { name: band.label, path },
+            { name: bandLabel, path },
           ]),
         ])}
       />
@@ -118,7 +120,7 @@ export function HpPage({ locale, pageKey }: { locale: Locale; pageKey: HpPageKey
           { name: t.a11y.home, href: href(locale, "home") },
           { name: t.nav.services, href: href(locale, "services") },
           { name: parentLabel, href: parentPath },
-          { name: band.label },
+          { name: bandLabel },
         ]}
       >
         <div className="mt-6 flex flex-wrap gap-3">
@@ -225,7 +227,7 @@ export function HpPage({ locale, pageKey }: { locale: Locale; pageKey: HpPageKey
           </div>
           <p className="mt-3 flex items-start gap-2 text-[12.5px] leading-relaxed text-ink-500">
             <Info aria-hidden className="mt-0.5 size-3.5 shrink-0" />
-            {band.label} · {unitTypeLabels[meta.system][locale]}
+            {bandLabel} · {unitTypeLabels[meta.system][locale]}
           </p>
           {c.priceNote ? (
             <p className="mt-2 flex items-start gap-2 text-[12.5px] leading-relaxed text-ink-500">

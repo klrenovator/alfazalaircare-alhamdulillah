@@ -1,6 +1,7 @@
 import type { RouteKey } from "@/lib/i18n/routes";
 import type { Locale } from "@/lib/i18n/config";
 import type { HpSystem } from "@/lib/pricing/hp-bands";
+import { hpSingleMeta, hpSingleOverrides, type HpSingleKey } from "@/lib/content/hp-single";
 
 /**
  * Capacity pages for wall-mounted units: 1.0–1.5, 2.0–2.5 and 3.0–3.5 HP.
@@ -10,7 +11,7 @@ import type { HpSystem } from "@/lib/pricing/hp-bands";
  * takes, and how often it is actually needed here. No HP × service pages: those
  * intents are anchors inside these pages.
  */
-export type HpPageKey =
+export type HpBandKey =
   | "wall15"
   | "wall25"
   | "wall35"
@@ -18,6 +19,9 @@ export type HpPageKey =
   | "cassette25"
   | "cassette35"
   | "cassette46";
+
+/** A band page, or the page for one horsepower inside a band. */
+export type HpPageKey = HpBandKey | HpSingleKey;
 
 export interface HpPageCopy {
   title: string;
@@ -55,8 +59,8 @@ export interface HpPageCopy {
   warranty: string;
 }
 
-export const hpPageMeta: Record<
-  HpPageKey,
+const hpBandMeta: Record<
+  HpBandKey,
   { system: HpSystem; bandId: string; route: RouteKey }
 > = {
   wall15: { system: "wall", bandId: "1-0-1-5-hp", route: "wallHp15" },
@@ -68,7 +72,7 @@ export const hpPageMeta: Record<
   cassette46: { system: "cassette", bandId: "4-0-6-0-hp", route: "cassetteHp46" },
 };
 
-export const hpPageKeys: HpPageKey[] = [
+export const hpBandKeys: HpBandKey[] = [
   "wall15",
   "wall25",
   "wall35",
@@ -78,7 +82,11 @@ export const hpPageKeys: HpPageKey[] = [
   "cassette46",
 ];
 
-export const hpPageCopy: Record<HpPageKey, Record<Locale, HpPageCopy>> = {
+export const hpSingleKeys = Object.keys(hpSingleMeta) as HpSingleKey[];
+
+export const hpPageKeys: HpPageKey[] = [...hpBandKeys, ...hpSingleKeys];
+
+const hpBandCopy: Record<HpBandKey, Record<Locale, HpPageCopy>> = {
   wall15: {
     en: {
       title: "1.0–1.5 HP Wall Aircond Service Price",
@@ -2170,4 +2178,52 @@ export const hpPageCopy: Record<HpPageKey, Record<Locale, HpPageCopy>> = {
       warranty: "开工前书面确认价格；施工保修一个月。",
     },
   },
+};
+
+/* ── Single-HP pages, derived from their band ────────────────────────────────
+ *
+ * A 1.0 HP page and its 1.0–1.5 HP band page must quote the same figure, so the
+ * single page is built by spreading the band's copy and overlaying the parts
+ * that are about that one size. The price table, bulk ladder, timing blocks and
+ * related links come from the band untouched.
+ */
+const hpSingleCopy = Object.fromEntries(
+  hpSingleKeys.map((key) => {
+    const band = hpBandCopy[hpSingleMeta[key].band];
+    const over = hpSingleOverrides[key];
+    return [
+      key,
+      {
+        en: { ...band.en, ...over.en },
+        ms: { ...band.ms, ...over.ms },
+        zh: { ...band.zh, ...over.zh },
+      },
+    ];
+  }),
+) as Record<HpSingleKey, Record<Locale, HpPageCopy>>;
+
+export const hpPageCopy: Record<HpPageKey, Record<Locale, HpPageCopy>> = {
+  ...hpBandCopy,
+  ...hpSingleCopy,
+};
+
+export const hpPageMeta: Record<
+  HpPageKey,
+  { system: HpSystem; bandId: string; route: RouteKey; label?: string }
+> = {
+  ...hpBandMeta,
+  ...(Object.fromEntries(
+    hpSingleKeys.map((key) => {
+      const def = hpSingleMeta[key];
+      return [
+        key,
+        {
+          system: def.system,
+          bandId: hpBandMeta[def.band].bandId,
+          route: def.route,
+          label: def.label,
+        },
+      ];
+    }),
+  ) as Record<HpSingleKey, { system: HpSystem; bandId: string; route: RouteKey; label: string }>),
 };
