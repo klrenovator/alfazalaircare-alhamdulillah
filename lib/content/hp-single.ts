@@ -17,7 +17,13 @@ import type { Locale } from "@/lib/i18n/config";
 import type { RouteKey } from "@/lib/i18n/routes";
 import type { HpBandKey, HpPageCopy } from "@/lib/content/hp-pages";
 
-export type HpSingleKey = "wallHp1_0" | "wallHp1_5";
+export type HpSingleKey =
+  | "wallHp1_0"
+  | "wallHp1_5"
+  | "wallHp2_0"
+  | "wallHp2_5"
+  | "wallHp3_0"
+  | "wallHp3_5";
 
 export const hpSingleMeta: Record<
   HpSingleKey,
@@ -25,6 +31,10 @@ export const hpSingleMeta: Record<
 > = {
   wallHp1_0: { band: "wall15", system: "wall", route: "wallHp1_0", label: "1.0 HP" },
   wallHp1_5: { band: "wall15", system: "wall", route: "wallHp1_5", label: "1.5 HP" },
+  wallHp2_0: { band: "wall25", system: "wall", route: "wallHp2_0", label: "2.0 HP" },
+  wallHp2_5: { band: "wall25", system: "wall", route: "wallHp2_5", label: "2.5 HP" },
+  wallHp3_0: { band: "wall35", system: "wall", route: "wallHp3_0", label: "3.0 HP" },
+  wallHp3_5: { band: "wall35", system: "wall", route: "wallHp3_5", label: "3.5 HP" },
 };
 
 export const hpSingleOverrides: Record<
@@ -248,6 +258,382 @@ export const hpSingleOverrides: Record<
           question: "1.5 匹多久保养一次？",
           answer:
             "家里每晚都开的机器每四到六个月一次，店铺或办公室白天长开的每三个月一次。化学清洗通常一年一次。",
+        },
+      ],
+    },
+  },
+
+  wallHp2_0: {
+    en: {
+      title: "2.0 HP Wall Aircond Service Price, RM 140",
+      description:
+        "A 2.0 HP wall unit is 18,000 BTU/hr and covers roughly 30 m² — a living room rather than a bedroom. Servicing is RM 140, a chemical wash RM 210, and an overhaul RM 780.",
+      eyebrow: "Capacity · wall-mounted 2.0 HP",
+      h1: "2.0 HP wall-mounted aircond servicing",
+      lead: "Eighteen thousand BTU/hr, a room of about 30 m², and the first size where a wall unit has to move air across a whole living area rather than one bedroom. Servicing is RM 140, a chemical wash RM 210.",
+      intro: [
+        "A 2.0 HP split is 18,000 BTU/hr. At the site's bedroom load of 600 BTU/hr per square metre that is 30 m², but this size is rarely fitted to a bedroom: it goes into living rooms and open-plan areas, where a 650 BTU/hr per square metre living-room load and a door that opens to a corridor or kitchen eat into the margin quickly.",
+        "That matters for servicing. A living-room unit runs longer each day, pulls in cooking and corridor dust, and its coil clogs first on the return side. A 2.0 HP unit that has lost a third of its airflow will still cool the middle of the room while the far corner stays warm, which is why the complaint is often 'it is not cold any more' rather than 'it is broken'.",
+      ],
+      priceNote:
+        "2.0 HP is approved on the 2.0–2.5 HP row: RM 140 for a normal service and RM 210 for a chemical wash. A chemical overhaul is RM 780 and a standard wall-mounted installation is RM 420.",
+      faqs: [
+        {
+          question: "Is a 2.0 HP unit serviced at the same price as 2.5 HP?",
+          answer:
+            "Yes. The approved sheet has one row for 2.0–2.5 HP: RM 140 for a normal service and RM 210 for a chemical wash. The visit covers the same work on either machine.",
+        },
+        {
+          question: "How big a room will a 2.0 HP aircond cool?",
+          answer:
+            "About 30 m² on the bedroom model, less in a living room where the load density is higher. An open-plan space with a kitchen at one end is usually 2.5 HP, not 2.0.",
+        },
+        {
+          question: "Why does my 2.0 HP unit cool one side of the room only?",
+          answer:
+            "Usually airflow: a clogged filter, a blower carrying dust, or a coil blocked on the return side. It reduces throw before it reduces temperature, so the near half of the room still feels cool.",
+        },
+      ],
+    },
+    ms: {
+      title: "Harga Servis Aircond Dinding 2.0 HP, RM 140",
+      description:
+        "Unit dinding 2.0 HP ialah 18,000 BTU/j dan meliputi kira-kira 30 m² — ruang tamu, bukan bilik tidur. Servis RM 140, cuci kimia RM 210, overhaul RM 780.",
+      eyebrow: "Kapasiti · dinding 2.0 HP",
+      h1: "Servis aircond dinding 2.0 HP",
+      lead: "Lapan belas ribu BTU/j, bilik kira-kira 30 m², dan saiz pertama yang unit dindingnya perlu menggerakkan udara seluruh ruang tamu. Servis RM 140, cuci kimia RM 210.",
+      intro: [
+        "Split 2.0 HP ialah 18,000 BTU/j. Pada beban bilik tidur 600 BTU/j setiap meter persegi, itu 30 m², tetapi saiz ini jarang dipasang di bilik tidur: ia masuk ke ruang tamu dan ruang terbuka, di mana beban 650 BTU/j setiap meter persegi dan pintu yang terbuka ke koridor atau dapur cepat memakan margin.",
+        "Itu penting untuk servis. Unit ruang tamu berjalan lebih lama setiap hari, menarik habuk dapur dan koridor, dan gegelungnya tersumbat dahulu di bahagian pulangan. Unit 2.0 HP yang kehilangan sepertiga aliran udara masih menyejukkan tengah bilik sementara sudut jauh kekal hangat.",
+      ],
+      priceNote:
+        "2.0 HP diluluskan pada baris 2.0–2.5 HP: RM 140 untuk servis biasa dan RM 210 untuk cuci kimia. Overhaul kimia RM 780 dan pemasangan dinding standard RM 420.",
+      faqs: [
+        {
+          question: "Adakah servis 2.0 HP sama harga dengan 2.5 HP?",
+          answer:
+            "Ya. Helaian mempunyai satu baris untuk 2.0–2.5 HP: RM 140 untuk servis biasa dan RM 210 untuk cuci kimia.",
+        },
+        {
+          question: "Berapa besar bilik yang boleh disejukkan oleh 2.0 HP?",
+          answer:
+            "Kira-kira 30 m² pada model bilik tidur, lebih kecil di ruang tamu yang bebannya lebih tinggi. Ruang terbuka dengan dapur di satu hujung biasanya 2.5 HP.",
+        },
+        {
+          question: "Mengapa unit 2.0 HP hanya menyejukkan sebelah bilik?",
+          answer:
+            "Biasanya aliran udara: penapis tersumbat, blower berhabuk, atau gegelung tersekat di bahagian pulangan. Ia mengurangkan jangkauan sebelum ia mengurangkan suhu.",
+        },
+      ],
+    },
+    zh: {
+      title: "2.0 匹壁挂机保养价格，RM 140",
+      description:
+        "2.0 匹壁挂机为 18,000 BTU/小时，约可覆盖 30 平方米 —— 多为客厅而不是卧室。常规保养 RM 140，化学清洗 RM 210，化学大修 RM 780。",
+      eyebrow: "匹数 · 壁挂机 2.0 匹",
+      h1: "2.0 匹壁挂机保养",
+      lead: "一万八千 BTU/小时，一间约 30 平方米的房间 —— 也是壁挂机第一次要吹动整个客厅的匹数。常规保养 RM 140，化学清洗 RM 210。",
+      intro: [
+        "2.0 匹分体机为 18,000 BTU/小时。按每平方米 600 BTU/小时的卧室负荷，对应 30 平方米；但这个匹数很少装在卧室，而是客厅与开放空间 —— 那里的负荷密度更高，门一开向走廊或厨房，余量很快被吃掉。",
+        "这对保养有影响。客厅机每天运转更久，吸进厨房与走廊的灰，蒸发器先在后侧堵塞。2.0 匹失去三分之一风量时，房间中间还冷，远端角落却是热的 —— 所以客人的说法往往是「不如以前冷」而不是「坏了」。",
+      ],
+      priceNote:
+        "2.0 匹与 2.5 匹同一条核准行：常规保养 RM 140，化学清洗 RM 210。化学大修 RM 780，标准壁挂安装 RM 420。",
+      faqs: [
+        {
+          question: "2.0 匹的保养价和 2.5 匹一样吗？",
+          answer: "一样。核准表把 2.0–2.5 匹列在一行：常规保养 RM 140，化学清洗 RM 210。",
+        },
+        {
+          question: "2.0 匹能冷多大房间？",
+          answer:
+            "按卧室模型约 30 平方米，客厅会更小。一端带厨房的开放式空间通常要 2.5 匹而不是 2.0 匹。",
+        },
+        {
+          question: "为什么 2.0 匹只冷半边房？",
+          answer:
+            "多数是风量问题：滤网堵塞、风轮积灰，或蒸发器回风侧被堵。风量先下降，温度才跟着下降。",
+        },
+      ],
+    },
+  },
+
+  wallHp2_5: {
+    en: {
+      title: "2.5 HP Wall Aircond Service Price, RM 140",
+      description:
+        "A 2.5 HP wall unit is sold as 24,000 BTU/hr — a 2.67 HP machine by raw arithmetic, badged 2.5 here. Servicing is RM 140 and a chemical wash RM 210, the same row as 2.0 HP.",
+      eyebrow: "Capacity · wall-mounted 2.5 HP",
+      h1: "2.5 HP wall-mounted aircond servicing",
+      lead: "Twenty-four thousand BTU/hr in a room up to about 40 m², and the size where buyers get the arithmetic wrong: 24,000 ÷ 9,000 is 2.67, but Malaysian sheets sell it as 2.5 HP. Servicing is RM 140.",
+      intro: [
+        "The 2.5 HP badge is a market convention, not a division. A 24,000 BTU/hr unit divides to 2.67 HP at 9,000 BTU/hr per HP, and rounding that up would call it a 3.0 HP machine and overstate the equipment a room needs — which is why the site's own capacity model keeps 24,000 BTU/hr on the 2.5 HP line.",
+        "In practice this is the size for a large living room, an open-plan ground floor, or a shop front of about 40 m². It runs at high load for long stretches, so the parts that wear are the ones servicing protects: a coil that stays wet, a drain that carries more condensate than a bedroom unit ever will, and a blower that moves enough air to collect a visible film of dust in a season.",
+      ],
+      priceNote:
+        "2.5 HP and 2.0 HP share one approved row: RM 140 for a normal service and RM 210 for a chemical wash. A chemical overhaul is RM 780; a standard wall-mounted installation is RM 420.",
+      faqs: [
+        {
+          question: "Is a 2.5 HP unit really 2.67 HP?",
+          answer:
+            "By division yes — 24,000 BTU/hr against 9,000 BTU/hr per HP. Malaysian price sheets still call it 2.5 HP, and this site follows the sheet rather than rounding up to 3.0 HP, which would overstate the equipment.",
+        },
+        {
+          question: "What room is a 2.5 HP wall unit for?",
+          answer:
+            "About 40 m² on the bedroom model: a large living room, an open-plan ground floor, or a shop front. If the space has a kitchen at one end or a glass frontage, the honest answer may be two units rather than one bigger one.",
+        },
+        {
+          question: "Does a 2.5 HP unit need servicing more often?",
+          answer:
+            "It collects more dust because it moves more air, and it runs longer each day. Every four to six months for a home unit, every three for a shop, and a chemical wash about once a year.",
+        },
+      ],
+    },
+    ms: {
+      title: "Harga Servis Aircond Dinding 2.5 HP, RM 140",
+      description:
+        "Unit dinding 2.5 HP dijual sebagai 24,000 BTU/j — 2.67 HP jika dibahagi terus, tetapi digelar 2.5 HP di sini. Servis RM 140 dan cuci kimia RM 210.",
+      eyebrow: "Kapasiti · dinding 2.5 HP",
+      h1: "Servis aircond dinding 2.5 HP",
+      lead: "Dua puluh empat ribu BTU/j untuk bilik sehingga kira-kira 40 m², dan saiz di mana ramai tersilap kira: 24,000 ÷ 9,000 ialah 2.67, tetapi helaian Malaysia menjualnya sebagai 2.5 HP. Servis RM 140.",
+      intro: [
+        "Gelaran 2.5 HP ialah konvensyen pasaran, bukan pembahagian. Unit 24,000 BTU/j membahagi kepada 2.67 HP pada 9,000 BTU/j setiap HP, dan membundarkannya ke atas akan memanggilnya 3.0 HP — melebihkan peralatan yang bilik perlukan.",
+        "Dalam praktiknya ini saiz untuk ruang tamu besar, ruang bawah terbuka, atau hadapan kedai kira-kira 40 m². Ia berjalan pada beban tinggi untuk tempoh panjang, jadi bahagian yang haus ialah yang dilindungi servis: gegelung yang kekal basah, saliran yang membawa lebih banyak kondensat, dan blower yang mengumpul lapisan habuk.",
+      ],
+      priceNote:
+        "2.5 HP dan 2.0 HP berkongsi satu baris: RM 140 untuk servis biasa dan RM 210 untuk cuci kimia. Overhaul kimia RM 780; pemasangan dinding standard RM 420.",
+      faqs: [
+        {
+          question: "Adakah 2.5 HP sebenarnya 2.67 HP?",
+          answer:
+            "Jika dibahagi, ya — 24,000 BTU/j berbanding 9,000 BTU/j setiap HP. Helaian harga Malaysia tetap memanggilnya 2.5 HP, dan laman ini mengikut helaian.",
+        },
+        {
+          question: "Untuk bilik apa unit dinding 2.5 HP?",
+          answer:
+            "Kira-kira 40 m² pada model bilik tidur: ruang tamu besar, ruang bawah terbuka, atau hadapan kedai.",
+        },
+        {
+          question: "Adakah 2.5 HP perlu diservis lebih kerap?",
+          answer:
+            "Ia mengumpul lebih banyak habuk kerana menggerakkan lebih banyak udara dan berjalan lebih lama. Setiap empat hingga enam bulan untuk rumah, tiga bulan untuk kedai.",
+        },
+      ],
+    },
+    zh: {
+      title: "2.5 匹壁挂机保养价格，RM 140",
+      description:
+        "2.5 匹壁挂机按 24,000 BTU/小时出售 —— 直接换算为 2.67 匹，但在本地标签为 2.5 匹。常规保养 RM 140，化学清洗 RM 210。",
+      eyebrow: "匹数 · 壁挂机 2.5 匹",
+      h1: "2.5 匹壁挂机保养",
+      lead: "两万四千 BTU/小时，可覆盖约 40 平方米 —— 也是买家最容易算错的匹数：24,000 ÷ 9,000 是 2.67，本地价目表却写作 2.5 匹。常规保养 RM 140。",
+      intro: [
+        "2.5 匹是市场惯例，不是除法结果。24,000 BTU/小时按每匹 9,000 BTU/小时算为 2.67 匹；若向上取整会变成 3.0 匹，等于高估房间需要的设备 —— 所以本站的选型模型把它留在 2.5 匹。",
+        "实际应用上，这是大客厅、开放式底楼或约 40 平方米店面的匹数。它长时间在高负荷下运转，所以真正磨损的是保养在保护的部分：长期潮湿的蒸发器、冷凝水量更大的排水，以及积灰的风轮。",
+      ],
+      priceNote:
+        "2.5 匹与 2.0 匹同一条核准行：常规保养 RM 140，化学清洗 RM 210。化学大修 RM 780；标准壁挂安装 RM 420。",
+      faqs: [
+        {
+          question: "2.5 匹实际上是不是 2.67 匹？",
+          answer:
+            "按除法是 —— 24,000 对每匹 9,000 BTU/小时。本地价目表仍称 2.5 匹，本站按价目表，不向上取整成 3.0 匹。",
+        },
+        {
+          question: "2.5 匹壁挂机适合什么房间？",
+          answer: "按卧室模型约 40 平方米：大客厅、开放式底楼或店面。",
+        },
+        {
+          question: "2.5 匹需要更频繁保养吗？",
+          answer:
+            "它吹动更多空气、运转更久，所以积灰更快。住家每四到六个月一次，店铺每三个月一次。",
+        },
+      ],
+    },
+  },
+
+  wallHp3_0: {
+    en: {
+      title: "3.0 HP Wall Aircond Service Price, RM 170",
+      description:
+        "A 3.0 HP wall unit is 27,000 BTU/hr and covers roughly 45 m². Servicing is RM 170, a chemical wash RM 250, a chemical overhaul RM 890 and dismantling RM 180.",
+      eyebrow: "Capacity · wall-mounted 3.0 HP",
+      h1: "3.0 HP wall-mounted aircond servicing",
+      lead: "Twenty-seven thousand BTU/hr, a room of about 45 m², and the point where a wall-mounted unit is being asked to do a cassette's job. Servicing is RM 170, a chemical wash RM 250.",
+      intro: [
+        "A 3.0 HP split is 27,000 BTU/hr — about 45 m² on the bedroom load model. At this size the indoor unit is physically bigger, the coil face is larger, and there is more condensate to carry away, which is why the visit is longer than a bedroom unit's and why the approved rate steps up to RM 170.",
+        "This is also the size where the choice between a wall unit and a ceiling cassette starts to matter. A wall unit at 3.0 HP throws air along one wall; a room of 45 m² with people spread across it often ends up with the cassette instead. Both are priced from their own rows, and neither is ever quoted at the other's rate.",
+      ],
+      priceNote:
+        "3.0 HP sits on the 3.0–3.5 HP row: RM 170 for a normal service and RM 250 for a chemical wash. A chemical overhaul is RM 890, dismantling RM 180 and a standard wall-mounted installation RM 460.",
+      faqs: [
+        {
+          question: "Is 3.0 HP the same price as 3.5 HP to service?",
+          answer:
+            "Yes. Both are on the 3.0–3.5 HP row: RM 170 for a normal service and RM 250 for a chemical wash. Overhaul is RM 890 on either.",
+        },
+        {
+          question: "How big a room will a 3.0 HP aircond cool?",
+          answer:
+            "Around 45 m² on the bedroom model. A hall or a room with a glass frontage carries more load, and a cassette is usually the better shape of unit at this size.",
+        },
+        {
+          question: "How long does a 3.0 HP service take?",
+          answer:
+            "Longer than a 1.0–1.5 HP visit: the coil face is bigger, there is more condensate line to prove, and the outdoor unit is heavier. The published rate covers the longer visit rather than an extra charge on the day.",
+        },
+      ],
+    },
+    ms: {
+      title: "Harga Servis Aircond Dinding 3.0 HP, RM 170",
+      description:
+        "Unit dinding 3.0 HP ialah 27,000 BTU/j dan meliputi kira-kira 45 m². Servis RM 170, cuci kimia RM 250, overhaul kimia RM 890, tanggal unit RM 180.",
+      eyebrow: "Kapasiti · dinding 3.0 HP",
+      h1: "Servis aircond dinding 3.0 HP",
+      lead: "Dua puluh tujuh ribu BTU/j, bilik kira-kira 45 m², dan titik di mana unit dinding diminta melakukan kerja cassette. Servis RM 170, cuci kimia RM 250.",
+      intro: [
+        "Split 3.0 HP ialah 27,000 BTU/j — kira-kira 45 m² pada model bilik tidur. Pada saiz ini unit dalaman lebih besar, muka gegelung lebih luas, dan lebih banyak kondensat perlu dialirkan, sebab itu lawatannya lebih panjang dan kadarnya RM 170.",
+        "Ini juga saiz di mana pilihan antara unit dinding dan cassette mula penting. Unit dinding 3.0 HP meniup udara sepanjang satu dinding; bilik 45 m² dengan orang bertaburan selalunya berakhir dengan cassette.",
+      ],
+      priceNote:
+        "3.0 HP berada pada baris 3.0–3.5 HP: RM 170 untuk servis biasa dan RM 250 untuk cuci kimia. Overhaul kimia RM 890, tanggal unit RM 180, pemasangan dinding standard RM 460.",
+      faqs: [
+        {
+          question: "Adakah servis 3.0 HP sama harga dengan 3.5 HP?",
+          answer:
+            "Ya. Kedua-duanya pada baris 3.0–3.5 HP: RM 170 untuk servis biasa dan RM 250 untuk cuci kimia.",
+        },
+        {
+          question: "Berapa besar bilik yang boleh disejukkan oleh 3.0 HP?",
+          answer:
+            "Sekitar 45 m² pada model bilik tidur. Dewan atau bilik bermuka kaca membawa beban lebih tinggi, dan cassette biasanya bentuk yang lebih baik.",
+        },
+        {
+          question: "Berapa lama servis 3.0 HP?",
+          answer:
+            "Lebih lama daripada lawatan 1.0–1.5 HP: muka gegelung lebih luas, saliran lebih panjang diperiksa, dan unit luaran lebih berat.",
+        },
+      ],
+    },
+    zh: {
+      title: "3.0 匹壁挂机保养价格，RM 170",
+      description:
+        "3.0 匹壁挂机为 27,000 BTU/小时，约可覆盖 45 平方米。常规保养 RM 170，化学清洗 RM 250，化学大修 RM 890，拆机 RM 180。",
+      eyebrow: "匹数 · 壁挂机 3.0 匹",
+      h1: "3.0 匹壁挂机保养",
+      lead: "两万七千 BTU/小时，约 45 平方米 —— 也是壁挂机开始被要求做卡式机工作的匹数。常规保养 RM 170，化学清洗 RM 250。",
+      intro: [
+        "3.0 匹分体机为 27,000 BTU/小时，按卧室模型约 45 平方米。这个匹数的室内机更大、蒸发器面积更大、冷凝水更多，所以上门时间更长，核准价也升到 RM 170。",
+        "也是在这一档，壁挂机与天花卡式机的选择开始重要。3.0 匹壁挂机沿一面墙送风；45 平方米、人分散坐的房间，通常最后选卡式机。",
+      ],
+      priceNote:
+        "3.0 匹属于 3.0–3.5 匹这一行：常规保养 RM 170，化学清洗 RM 250。化学大修 RM 890，拆机 RM 180，标准壁挂安装 RM 460。",
+      faqs: [
+        {
+          question: "3.0 匹和 3.5 匹保养价一样吗？",
+          answer: "一样。两者同属 3.0–3.5 匹这一行：常规保养 RM 170，化学清洗 RM 250。",
+        },
+        {
+          question: "3.0 匹能冷多大房间？",
+          answer: "按卧室模型约 45 平方米。礼堂或有玻璃幕墙的房间负荷更高，此时卡式机通常是更合适的机型。",
+        },
+        {
+          question: "3.0 匹保养要多久？",
+          answer: "比 1.0–1.5 匹久：蒸发器面积更大、冷凝水管更长要检查、室外机更重。公布的单价已包含这段更长的工时。",
+        },
+      ],
+    },
+  },
+
+  wallHp3_5: {
+    en: {
+      title: "3.5 HP Wall Aircond Service Price, RM 170",
+      description:
+        "A 3.5 HP wall unit is 36,000 BTU/hr and covers roughly 60 m² — the largest wall-mounted split sold here. Servicing is RM 170 and a chemical wash RM 250.",
+      eyebrow: "Capacity · wall-mounted 3.5 HP",
+      h1: "3.5 HP wall-mounted aircond servicing",
+      lead: "Thirty-six thousand BTU/hr, about 60 m², and the top of the wall-mounted range. Servicing is RM 170, a chemical wash RM 250, an overhaul RM 890.",
+      intro: [
+        "A 3.5 HP split is 36,000 BTU/hr — roughly 60 m² on this site's bedroom load model, and the largest wall-mounted machine on the approved sheet. Above this, the sheet moves to ceiling cassettes, which is a different installation, a different labour job and a different price row.",
+        "At 3.5 HP the unit is heavy, the coil face is wide, and the outdoor unit is the part that decides how long the visit takes. Everything that applies to a 3.0 HP unit applies here: the same approved row (RM 170 service, RM 250 wash), the same longer visit, and the same rule that a cassette is never quoted at a wall rate or the other way round.",
+      ],
+      priceNote:
+        "3.5 HP shares the 3.0–3.5 HP row: RM 170 for a normal service and RM 250 for a chemical wash. A chemical overhaul is RM 890, dismantling RM 180 and a standard wall-mounted installation RM 460.",
+      faqs: [
+        {
+          question: "What is the largest wall-mounted unit you price?",
+          answer:
+            "3.5 HP, on the 3.0–3.5 HP row. Beyond that the approved sheet lists ceiling cassettes, which carry their own rates and their own installation rows.",
+        },
+        {
+          question: "How big a room will a 3.5 HP aircond cool?",
+          answer:
+            "About 60 m² on the bedroom model. For a hall or a space with people spread across it, a cassette is usually the better answer even where a 3.5 HP wall unit would fit.",
+        },
+        {
+          question: "Is dismantling a 3.5 HP unit included in the service price?",
+          answer:
+            "No. Dismantling is a separate approved line — RM 180 for a wall-mounted unit in this range — and it is quoted beside the service, never folded into it.",
+        },
+      ],
+    },
+    ms: {
+      title: "Harga Servis Aircond Dinding 3.5 HP, RM 170",
+      description:
+        "Unit dinding 3.5 HP ialah 36,000 BTU/j dan meliputi kira-kira 60 m² — split dinding terbesar di sini. Servis RM 170 dan cuci kimia RM 250.",
+      eyebrow: "Kapasiti · dinding 3.5 HP",
+      h1: "Servis aircond dinding 3.5 HP",
+      lead: "Tiga puluh enam ribu BTU/j, kira-kira 60 m², dan penghujung julat unit dinding. Servis RM 170, cuci kimia RM 250, overhaul RM 890.",
+      intro: [
+        "Split 3.5 HP ialah 36,000 BTU/j — kira-kira 60 m² pada model bilik tidur laman ini, dan mesin dinding terbesar pada helaian yang diluluskan. Melebihi ini, helaian beralih kepada cassette siling.",
+        "Pada 3.5 HP unitnya berat, muka gegelung luas, dan unit luaran ialah bahagian yang menentukan tempoh lawatan. Semua yang terpakai pada 3.0 HP terpakai di sini: baris yang sama (RM 170 servis, RM 250 cucian), lawatan yang sama panjang.",
+      ],
+      priceNote:
+        "3.5 HP berkongsi baris 3.0–3.5 HP: RM 170 untuk servis biasa dan RM 250 untuk cuci kimia. Overhaul kimia RM 890, tanggal unit RM 180, pemasangan dinding standard RM 460.",
+      faqs: [
+        {
+          question: "Apakah unit dinding terbesar yang anda harga?",
+          answer:
+            "3.5 HP, pada baris 3.0–3.5 HP. Melebihi itu helaian menyenaraikan cassette siling dengan kadarnya sendiri.",
+        },
+        {
+          question: "Berapa besar bilik yang boleh disejukkan oleh 3.5 HP?",
+          answer:
+            "Kira-kira 60 m² pada model bilik tidur. Untuk dewan, cassette biasanya jawapan yang lebih baik.",
+        },
+        {
+          question: "Adakah tanggal unit termasuk dalam harga servis?",
+          answer:
+            "Tidak. Tanggal unit ialah baris berasingan — RM 180 untuk unit dinding dalam julat ini — dan disebut bersama, bukan dicampur.",
+        },
+      ],
+    },
+    zh: {
+      title: "3.5 匹壁挂机保养价格，RM 170",
+      description:
+        "3.5 匹壁挂机为 36,000 BTU/小时，约可覆盖 60 平方米 —— 本站最大的壁挂分体机。常规保养 RM 170，化学清洗 RM 250。",
+      eyebrow: "匹数 · 壁挂机 3.5 匹",
+      h1: "3.5 匹壁挂机保养",
+      lead: "三万六千 BTU/小时，约 60 平方米 —— 壁挂机档位的顶端。常规保养 RM 170，化学清洗 RM 250，化学大修 RM 890。",
+      intro: [
+        "3.5 匹分体机为 36,000 BTU/小时，按本站卧室模型约 60 平方米，也是核准表上最大的壁挂机。再往上，核准表就进入天花卡式机 —— 不同的安装、不同的工时、不同的价格行。",
+        "3.5 匹的机器很重、蒸发器面很宽，决定上门时长的是室外机。3.0 匹适用的规则在这里同样适用：同一行价格（保养 RM 170、清洗 RM 250），同样更长的上门时间。",
+      ],
+      priceNote:
+        "3.5 匹与 3.0 匹共享 3.0–3.5 匹这一行：常规保养 RM 170，化学清洗 RM 250。化学大修 RM 890，拆机 RM 180，标准壁挂安装 RM 460。",
+      faqs: [
+        {
+          question: "你们定价的最大壁挂机是多少？",
+          answer: "3.5 匹，属于 3.0–3.5 匹这一行。再往上核准表是天花卡式机，有各自的单价与安装行。",
+        },
+        {
+          question: "3.5 匹能冷多大房间？",
+          answer: "按卧室模型约 60 平方米。礼堂或人员分散的空间，卡式机通常是更好的选择。",
+        },
+        {
+          question: "拆机包含在保养价里吗？",
+          answer: "不含。拆机是独立核准项 —— 这个范围的壁挂机 RM 180 —— 单独列在保养旁边，绝不并入。",
         },
       ],
     },

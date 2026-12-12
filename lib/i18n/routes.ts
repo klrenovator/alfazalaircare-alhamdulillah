@@ -208,6 +208,26 @@ export const routes = {
     ms: "servis/aircond-dinding/1-5-hp",
     zh: "wall-mounted-aircond-servicing/1-5-hp",
   },
+  wallHp2_0: {
+    en: "wall-mounted-aircond-servicing/2-0-hp",
+    ms: "servis/aircond-dinding/2-0-hp",
+    zh: "wall-mounted-aircond-servicing/2-0-hp",
+  },
+  wallHp2_5: {
+    en: "wall-mounted-aircond-servicing/2-5-hp",
+    ms: "servis/aircond-dinding/2-5-hp",
+    zh: "wall-mounted-aircond-servicing/2-5-hp",
+  },
+  wallHp3_0: {
+    en: "wall-mounted-aircond-servicing/3-0-hp",
+    ms: "servis/aircond-dinding/3-0-hp",
+    zh: "wall-mounted-aircond-servicing/3-0-hp",
+  },
+  wallHp3_5: {
+    en: "wall-mounted-aircond-servicing/3-5-hp",
+    ms: "servis/aircond-dinding/3-5-hp",
+    zh: "wall-mounted-aircond-servicing/3-5-hp",
+  },
 
   /** Bulk servicing for 20+ units — its own landing page, not a service detail. */
   bulkServicing: {
