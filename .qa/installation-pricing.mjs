@@ -74,8 +74,8 @@ check(
     ["cassette", "1.0–1.5 HP", 390],
     ["cassette", "2.0–2.5 HP", 450],
     ["cassette", "3.0–3.5 HP", 520],
-    ["cassette", "4.0–5.0 HP", 580],
-    ["cassette", "5.5–6.0 HP", 650],
+    ["cassette", "4.0–4.5 HP", 580],
+    ["cassette", "5.0–6.0 HP", 650],
   ],
 );
 
@@ -128,7 +128,7 @@ check("mixed discounted installation", mixed.discountedSubtotal, 3807);
 /* ── 5. Materials are never discounted, and never in the tier count ──────── */
 
 const withExtras = quoteInstallation({
-  lines: [{ rateId: "cassette-5-5-6-0", quantity: 5 }],
+  lines: [{ rateId: "cassette-5-0-6-0", quantity: 5 }],
   additionalCharge: 1500,
 });
 check("extras units", withExtras.units, 5);
@@ -144,7 +144,7 @@ function verseQuantity() {
   const q = quoteInstallation({
     lines: [
       { rateId: "wall-3-0-3-5", quantity: 100 },
-      { rateId: "cassette-4-0-5-0", quantity: 101 },
+      { rateId: "cassette-4-0-4-5", quantity: 101 },
     ],
     additionalCharge: 1250.555,
   });

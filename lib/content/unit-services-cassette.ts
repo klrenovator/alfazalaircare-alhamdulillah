@@ -795,7 +795,7 @@ export const cassetteServiceCopy: Record<UnitServiceKey, Record<Locale, UnitServ
         {
           question: "How much is ceiling cassette installation?",
           answer:
-            "RM 390 for 1.0–1.5 HP, RM 450 for 2.0–2.5 HP, RM 520 for 3.0–3.5 HP, RM 580 for 4.0–5.0 HP and RM 650 for 5.5–6.0 HP, labour only, including the opening, rods, piping to allowance, drain, vacuum and commissioning.",
+            "RM 390 for 1.0–1.5 HP, RM 450 for 2.0–2.5 HP, RM 520 for 3.0–3.5 HP, RM 580 for 4.0–4.5 HP and RM 650 for 5.0–6.0 HP, labour only, including the opening, rods, piping to allowance, drain, vacuum and commissioning.",
         },
         {
           question: "Is the cassette supplied?",
@@ -878,7 +878,7 @@ export const cassetteServiceCopy: Record<UnitServiceKey, Record<Locale, UnitServ
       ],
       faqTitle: "Soalan pemasangan cassette",
       faqs: [
-        { question: "Berapa kos pemasangan cassette siling?", answer: "RM 390 untuk 1.0–1.5 HP, RM 450 untuk 2.0–2.5 HP, RM 520 untuk 3.0–3.5 HP, RM 580 untuk 4.0–5.0 HP dan RM 650 untuk 5.5–6.0 HP, kerja sahaja, termasuk bukaan, rod, paip dalam elaun, saliran, vakum dan pentauliahan." },
+        { question: "Berapa kos pemasangan cassette siling?", answer: "RM 390 untuk 1.0–1.5 HP, RM 450 untuk 2.0–2.5 HP, RM 520 untuk 3.0–3.5 HP, RM 580 untuk 4.0–4.5 HP dan RM 650 untuk 5.0–6.0 HP, kerja sahaja, termasuk bukaan, rod, paip dalam elaun, saliran, vakum dan pentauliahan." },
         { question: "Adakah cassette dibekalkan?", answer: "Tidak. Anda membeli unit dan kami memasangnya — kami tidak menaikkan harga perkakasan." },
         { question: "Berapa kos tanggal cassette?", answer: "RM 200 untuk 1.0–2.5 HP, RM 280 untuk 3.0–4.5 HP dan RM 350 untuk 5.0–6.0 HP. Gas dipam turun dahulu." },
         { question: "Boleh kerja di pejabat yang sibuk?", answer: "Boleh, dengan perancangan. Kami bekerja mengikut seksyen, melindungi lantai, dan boleh datang selepas waktu kerja atau hujung minggu." },
@@ -942,7 +942,7 @@ export const cassetteServiceCopy: Record<UnitServiceKey, Record<Locale, UnitServ
       ],
       faqTitle: "卡式机安装常见问题",
       faqs: [
-        { question: "卡式机安装多少钱？", answer: "1.0–1.5 HP RM 390、2.0–2.5 HP RM 450、3.0–3.5 HP RM 520、4.0–5.0 HP RM 580、5.5–6.0 HP RM 650，仅人工，含开孔、吊杆、用量内管路、排水、抽真空与调试。" },
+        { question: "卡式机安装多少钱？", answer: "1.0–1.5 HP RM 390、2.0–2.5 HP RM 450、3.0–3.5 HP RM 520、4.0–4.5 HP RM 580、5.0–6.0 HP RM 650，仅人工，含开孔、吊杆、用量内管路、排水、抽真空与调试。" },
         { question: "机器包含在内吗？", answer: "不含。你买机器我们安装，硬件不加价，机器保修仍在你名下。" },
         { question: "拆机多少钱？", answer: "1.0–2.5 HP RM 200、3.0–4.5 HP RM 280、5.0–6.0 HP RM 350。先收回冷媒，机器可搬到别处再装。" },
         { question: "繁忙办公室里能做吗？", answer: "可以，但要安排。我们分区施工、保护地面，也能安排在打烊后或周末，让人上班前天花已经复原。" },

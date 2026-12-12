@@ -1876,16 +1876,16 @@ export const hpPageCopy: Record<HpPageKey, Record<Locale, HpPageCopy>> = {
         "Ceiling cassette 4.0–6.0 HP servicing from RM 290 and chemical wash from RM 320: restaurants, showrooms and malls, and why installation has two prices in this band.",
       eyebrow: "Capacity · ceiling cassette 4.0–6.0 HP",
       h1: "4.0–6.0 HP ceiling cassette aircond servicing",
-      lead: "The big cassettes: restaurants, mall units, showrooms and halls. Servicing is RM 290, a chemical wash RM 320, an overhaul RM 1,250 — and this is the one band where installation splits into two prices, 4.0–5.0 and 5.5–6.0 HP.",
+      lead: "The big cassettes: restaurants, mall units, showrooms and halls. Servicing is RM 290, a chemical wash RM 320, an overhaul RM 1,250 — and this is the one band where installation splits into two prices, 4.0–4.5 and 5.0–6.0 HP.",
       intro: [
         "This band covers everything from a 4.0 HP cassette in a restaurant to a 6.0 HP unit over a showroom floor. The servicing and overhaul rows are approved for the whole band; the installation, dismantling and relocation rows are not, and the table says so rather than averaging them into one figure.",
-        "That is not a pricing trick, it is how the sheet is written: a 6.0 HP cassette is a heavier machine that needs different handling, so its installation has its own row — RM 650 against RM 580 for the 4.0–5.0 HP size. Both are published; neither is an average.",
+        "That is not a pricing trick, it is how the sheet is written: a 6.0 HP cassette is a heavier machine that needs different handling, so its installation has its own row — RM 650 for 5.0–6.0 HP against RM 580 for 4.0–4.5 HP. Both are published; neither is an average.",
       ],
       priceTitle: "Approved prices for this band",
       priceBody:
         "Fixed prices per unit, ceiling cassette 4.0–6.0 HP. Servicing, wash and overhaul apply across the band; installation, dismantling and relocation carry their own narrower ranges, shown in the table.",
       priceNote:
-        "Installation has two rows here (4.0–5.0 HP and 5.5–6.0 HP), and dismantling and relocation have two more (3.0–4.5 HP, which covers 4.0–4.5 HP, and 5.0–6.0 HP). The row that matches your unit is the figure you will be quoted.",
+        "Installation has two rows here (4.0–4.5 HP and 5.0–6.0 HP), and dismantling and relocation use their own band (3.0–4.5 HP for the smaller machines and 5.0–6.0 HP for the larger ones). The row that matches your unit is the figure you will be quoted.",
       columnService: "Work",
       columnScope: "Applies to",
       columnPrice: "Price",
@@ -1942,7 +1942,7 @@ export const hpPageCopy: Record<HpPageKey, Record<Locale, HpPageCopy>> = {
         {
           question: "Why are there two installation prices?",
           answer:
-            "Because the sheet has two rows: RM 580 for 4.0–5.0 HP and RM 650 for 5.5–6.0 HP. The machine above 5.0 HP is heavier and priced as its own job rather than averaged across the band.",
+            "Because the sheet has two rows: RM 580 for 4.0–4.5 HP and RM 650 for 5.0–6.0 HP. The machine from 5.0 HP up is heavier and priced as its own job rather than averaged across the band.",
         },
         {
           question: "What about dismantling a 4 HP unit?",
@@ -1976,16 +1976,16 @@ export const hpPageCopy: Record<HpPageKey, Record<Locale, HpPageCopy>> = {
         "Servis cassette siling 4.0–6.0 HP dari RM 290 dan cuci kimia dari RM 320: restoran, bilik pameran dan pusat beli-belah, serta sebab pemasangan ada dua harga.",
       eyebrow: "Kapasiti · cassette siling 4.0–6.0 HP",
       h1: "Servis aircond cassette siling 4.0–6.0 HP",
-      lead: "Cassette besar: restoran, unit pusat beli-belah, bilik pameran dan dewan. Servis RM 290, cuci kimia RM 320, overhaul RM 1,250 — dan inilah satu-satunya kelas di mana pemasangan terbahagi kepada dua harga, 4.0–5.0 dan 5.5–6.0 HP.",
+      lead: "Cassette besar: restoran, unit pusat beli-belah, bilik pameran dan dewan. Servis RM 290, cuci kimia RM 320, overhaul RM 1,250 — dan inilah satu-satunya kelas di mana pemasangan terbahagi kepada dua harga, 4.0–4.5 dan 5.0–6.0 HP.",
       intro: [
         "Kelas ini meliputi segala-galanya daripada cassette 4.0 HP di restoran hingga unit 6.0 HP di atas lantai bilik pameran. Baris servis dan overhaul diluluskan untuk seluruh kelas; baris pemasangan, tanggal unit dan pindah unit tidak, dan jadual menyatakannya dan bukan memuratakan semuanya menjadi satu angka.",
-        "Itu bukan helah harga, itu cara helaian ditulis: cassette 6.0 HP ialah mesin lebih berat yang memerlukan pengendalian berbeza, jadi pemasangannya ada baris sendiri — RM 650 berbanding RM 580 untuk saiz 4.0–5.0 HP. Kedua-duanya diterbitkan; tiada satu pun purata.",
+        "Itu bukan helah harga, itu cara helaian ditulis: cassette 6.0 HP ialah mesin lebih berat yang memerlukan pengendalian berbeza, jadi pemasangannya ada baris sendiri — RM 650 untuk 5.0–6.0 HP berbanding RM 580 untuk 4.0–4.5 HP. Kedua-duanya diterbitkan; tiada satu pun purata.",
       ],
       priceTitle: "Harga yang diluluskan untuk kelas ini",
       priceBody:
         "Harga tetap seunit, cassette siling 4.0–6.0 HP. Servis, cucian dan overhaul meliputi seluruh kelas; pemasangan, tanggal unit dan pindah unit membawa julat lebih sempit masing-masing seperti dalam jadual.",
       priceNote:
-        "Pemasangan ada dua baris di sini (4.0–5.0 HP dan 5.5–6.0 HP), dan tanggal unit serta pindah unit ada dua lagi (3.0–4.5 HP, yang meliputi 4.0–4.5 HP, dan 5.0–6.0 HP). Baris yang sepadan dengan unit anda ialah angka yang akan disebut.",
+        "Pemasangan ada dua baris di sini (4.0–4.5 HP dan 5.0–6.0 HP), manakala tanggal unit dan pindah unit menggunakan kelasnya sendiri (3.0–4.5 HP untuk mesin lebih kecil dan 5.0–6.0 HP untuk yang lebih besar). Baris yang sepadan dengan unit anda ialah angka yang akan disebut.",
       columnService: "Kerja",
       columnScope: "Untuk",
       columnPrice: "Harga",
@@ -2042,7 +2042,7 @@ export const hpPageCopy: Record<HpPageKey, Record<Locale, HpPageCopy>> = {
         {
           question: "Mengapa ada dua harga pemasangan?",
           answer:
-            "Kerana helaian mempunyai dua baris: RM 580 untuk 4.0–5.0 HP dan RM 650 untuk 5.5–6.0 HP. Mesin melebihi 5.0 HP lebih berat dan disebut harga sebagai kerja tersendiri, bukan dipuratakan seluruh kelas.",
+            "Kerana helaian mempunyai dua baris: RM 580 untuk 4.0–4.5 HP dan RM 650 untuk 5.0–6.0 HP. Mesin dari 5.0 HP ke atas lebih berat dan disebut harga sebagai kerja tersendiri, bukan dipuratakan seluruh kelas.",
         },
         {
           question: "Bagaimana pula tanggal unit 4 HP?",
@@ -2076,16 +2076,16 @@ export const hpPageCopy: Record<HpPageKey, Record<Locale, HpPageCopy>> = {
         "天花卡式 4.0–6.0 匹常规保养 RM 290 起、化学清洗 RM 320 起：餐厅、展厅与商场，以及为什么这一档的安装有两个价格。",
       eyebrow: "匹数 · 天花卡式 4.0–6.0 匹",
       h1: "4.0–6.0 匹天花卡式空调保养",
-      lead: "大型卡式机：餐厅、商场铺位、展厅和礼堂。常规保养 RM 290，化学清洗 RM 320，化学大修 RM 1,250 —— 也是唯一一档，安装分成两个价格：4.0–5.0 与 5.5–6.0 匹。",
+      lead: "大型卡式机：餐厅、商场铺位、展厅和礼堂。常规保养 RM 290，化学清洗 RM 320，化学大修 RM 1,250 —— 也是唯一一档，安装分成两个价格：4.0–4.5 与 5.0–6.0 匹。",
       intro: [
         "这一档从餐厅里的 4.0 匹，一路覆盖到展厅上方的 6.0 匹。常规保养与化学大修按整档核准；安装、拆机和移机则不是，表格如实分开列出，而不是平均成一个数字。",
-        "这不是定价花招，而是表就是这么写的：6.0 匹卡式机更重、搬运方式不同，所以安装有自己的一行 —— RM 650，而 4.0–5.0 匹是 RM 580。两个都是公布价，都不是平均值。",
+        "这不是定价花招，而是表就是这么写的：6.0 匹卡式机更重、搬运方式不同，所以安装有自己的一行 —— 5.0–6.0 匹为 RM 650，而 4.0–4.5 匹是 RM 580。两个都是公布价，都不是平均值。",
       ],
       priceTitle: "本档已核准价格",
       priceBody:
         "天花卡式 4.0–6.0 匹，每台固定价。保养、清洗与大修覆盖整档；安装、拆机和移机各带自己的较窄范围，见表格。",
       priceNote:
-        "本页安装有两行（4.0–5.0 匹与 5.5–6.0 匹），拆机与移机另有两行（3.0–4.5 匹，覆盖 4.0–4.5 匹；以及 5.0–6.0 匹）。与你机器对应的那一行，才是会报给你的数字。",
+        "本页安装有两行（4.0–4.5 匹与 5.0–6.0 匹），拆机与移机按自己的分段（较小的机器为 3.0–4.5 匹，较大的为 5.0–6.0 匹）。与你机器对应的那一行，才是会报给你的数字。",
       columnService: "项目",
       columnScope: "适用",
       columnPrice: "价格",
@@ -2141,7 +2141,7 @@ export const hpPageCopy: Record<HpPageKey, Record<Locale, HpPageCopy>> = {
         {
           question: "为什么安装有两个价格？",
           answer:
-            "因为表里有两行：4.0–5.0 匹 RM 580，5.5–6.0 匹 RM 650。超过 5.0 匹的机器更重，按独立工程计价，而不是用整档平均。",
+            "因为表里有两行：4.0–4.5 匹 RM 580，5.0–6.0 匹 RM 650。5.0 匹及以上的机器更重，按独立工程计价，而不是用整档平均。",
         },
         {
           question: "4 匹机的拆机怎么算？",

@@ -16,8 +16,8 @@
     { "id": "cassette-1-0-1-5", "type": "cassette", "band": "1.0–1.5 HP", "price": 390 },
     { "id": "cassette-2-0-2-5", "type": "cassette", "band": "2.0–2.5 HP", "price": 450 },
     { "id": "cassette-3-0-3-5", "type": "cassette", "band": "3.0–3.5 HP", "price": 520 },
-    { "id": "cassette-4-0-5-0", "type": "cassette", "band": "4.0–5.0 HP", "price": 580 },
-    { "id": "cassette-5-5-6-0", "type": "cassette", "band": "5.5–6.0 HP", "price": 650 }
+    { "id": "cassette-4-0-4-5", "type": "cassette", "band": "4.0–4.5 HP", "price": 580 },
+    { "id": "cassette-5-0-6-0", "type": "cassette", "band": "5.0–6.0 HP", "price": 650 }
   ],
   "tiers": [
     { "id": "tier-1-4", "min": 1, "max": 4, "discountPercent": 0 },

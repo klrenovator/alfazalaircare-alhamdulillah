@@ -377,26 +377,26 @@
     {
       "category": "New Installation",
       "service": "Standard installation",
-      "specification": "Ceiling Cassette | 4.0–5.0 HP",
+      "specification": "Ceiling Cassette | 4.0–4.5 HP",
       "priceFrom": 580,
       "priceTo": null,
       "priceType": "Fixed",
       "unit": "per unit",
       "approved": true,
       "unitType": "cassette",
-      "hp": "4.0–5.0"
+      "hp": "4.0–4.5"
     },
     {
       "category": "New Installation",
       "service": "Standard installation",
-      "specification": "Ceiling Cassette | 5.5–6.0 HP",
+      "specification": "Ceiling Cassette | 5.0–6.0 HP",
       "priceFrom": 650,
       "priceTo": null,
       "priceType": "Fixed",
       "unit": "per unit",
       "approved": true,
       "unitType": "cassette",
-      "hp": "5.5–6.0"
+      "hp": "5.0–6.0"
     },
     {
       "category": "Dismantling",
@@ -929,26 +929,26 @@
     {
       "category": "Extra Materials",
       "service": "Copper pipe",
-      "specification": "4.0–5.0 HP",
+      "specification": "4.0–4.5 HP",
       "priceFrom": 35,
       "priceTo": null,
       "priceType": "Fixed",
       "unit": "per ft",
       "approved": true,
       "unitType": null,
-      "hp": "4.0–5.0"
+      "hp": "4.0–4.5"
     },
     {
       "category": "Extra Materials",
       "service": "Copper pipe",
-      "specification": "5.5–6.0 HP",
+      "specification": "5.0–6.0 HP",
       "priceFrom": 35,
       "priceTo": null,
       "priceType": "Fixed",
       "unit": "per ft",
       "approved": true,
       "unitType": null,
-      "hp": "5.5–6.0"
+      "hp": "5.0–6.0"
     },
     {
       "category": "Extra Materials",
