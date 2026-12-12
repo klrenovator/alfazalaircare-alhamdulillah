@@ -27,6 +27,7 @@ const post: BlogPost = {
     zh: "60 台的工程成败在门口，不在盘管：排期、住户通知，以及让下一次更便宜的单机记录。",
   },
   date: "2026-11-30",
+  pricesChecked: "2026-11-30",
   readingMinutes: 6,
   image: {
     src: "/blog/bulk-aircond-servicing-building-plan.jpg",

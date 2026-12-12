@@ -310,6 +310,24 @@ const post: BlogPost = {
         question: "Can a unit that is only two years old be the problem?",
         answer: "It happens more than people expect, and it is almost never the compressor. New units fail on installation details: a flare that was not torqued, a drain with the wrong fall, or a unit charged by feel instead of by weight. The first-month symptoms are documented on our guide to new units that do not cool.",
       },
+        {
+          question:
+            "Is there anything I can check before booking a visit?",
+          answer:
+            "Three things, safely: whether the filter is clean, whether the remote is set to cool rather than dry or fan, and whether the outdoor unit is running at all. If the outdoor fan never starts, stop restarting it and book a diagnostic.",
+        },
+        {
+          question:
+            "Does a normal service fix a unit that is low on gas?",
+          answer:
+            "No. A service cleans; it does not add refrigerant. If the pressure is low, the leak has to be found first, and the top-up is a separate line at the published rate.",
+        },
+        {
+          question:
+            "How do I know whether it is the compressor before anyone arrives?",
+          answer:
+            "You cannot, reliably — and that is the point of the diagnostic. A compressor that has failed usually trips the breaker or starts and cuts out within seconds, but the same symptoms come from a capacitor, a control board or a blocked drain safety switch.",
+        },
     ],
     ms: [
       {
@@ -324,6 +342,24 @@ const post: BlogPost = {
         question: "Bolehkah unit berusia dua tahun sahaja sudah bermasalah?",
         answer: "Ia berlaku lebih kerap daripada sangkaan orang, dan hampir tidak pernah kompressor. Unit baharu gagal pada butiran pemasangan: flare yang tidak diketatkan dengan tork betul, saliran dengan cerun salah, atau unit yang diisi mengikut rasa dan bukan mengikut berat. Simptom bulan pertama didokumenkan dalam panduan unit baharu kami yang tidak sejuk.",
       },
+        {
+          question:
+            "Ada apa-apa yang boleh saya periksa sebelum menempah lawatan?",
+          answer:
+            "Tiga perkara, dengan selamat: sama ada penapis bersih, sama ada alat kawalan jauh ditetapkan ke sejuk dan bukan kering atau kipas, dan sama ada unit luaran berjalan langsung. Jika kipas luaran tidak bermula, berhenti menghidupkan semula dan tempah diagnostik.",
+        },
+        {
+          question:
+            "Adakah servis biasa membaiki unit yang kekurangan gas?",
+          answer:
+            "Tidak. Servis membersihkan; ia tidak menambah refrijeran. Jika tekanan rendah, kebocoran perlu dicari dahulu, dan tambah gas ialah baris berasingan pada kadar yang diterbitkan.",
+        },
+        {
+          question:
+            "Bagaimana saya tahu sama ada kompresor yang rosak sebelum sesiapa tiba?",
+          answer:
+            "Anda tidak boleh, dengan pasti — dan itulah sebabnya diagnostik. Kompresor yang gagal biasanya memutuskan pemutus atau hidup dan mati dalam beberapa detik, tetapi gejala sama datang dari kapasitor, papan kawalan atau suis keselamatan saliran yang tersumbat.",
+        },
     ],
     zh: [
       {
@@ -338,6 +374,24 @@ const post: BlogPost = {
         question: "才两年的机器也会有问题吗？",
         answer: "比大家想的常见，而且几乎从来不是压缩机。新机出问题多在安装细节：喇叭口扭力不对、排水坡度做反、凭感觉而不是按重量充注。第一个月的症状，在我们那篇「新机不冷」的指南里写得更细。",
       },
+        {
+          question:
+            "预约之前我自己能先查什么？",
+          answer:
+            "三件安全的事：滤网是否干净、遥控器是否设在制冷而不是除湿或送风、室外机到底有没有在运转。如果室外风扇根本不启动，别再反复开机，直接安排诊断。",
+        },
+        {
+          question:
+            "常规保养能修好坏疑冷媒偏少的机器吗？",
+          answer:
+            "不能。保养是清洁，不加冷媒。压力偏低要先查漏，补充冷媒是单独一行，按公布价收取。",
+        },
+        {
+          question:
+            "在人来之前，我怎么知道是不是压缩机坏了？",
+          answer:
+            "靠猜并不可靠 —— 这正是要上门诊断的原因。压缩机故障通常会跳闸或启动几秒即停，但同样的症状也可能来自电容、控制板或堵塞的排水安全开关。",
+        },
     ],
   },
   related: {

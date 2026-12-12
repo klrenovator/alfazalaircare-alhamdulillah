@@ -23,6 +23,7 @@ const post: BlogPost = {
     zh: "为什么 20 台会让价格变样、5% 与 10% 折扣到那时为什么失效，以及一份整栋楼的报价单应该包含什么。",
   },
   date: "2026-11-30",
+  pricesChecked: "2026-11-30",
   readingMinutes: 8,
   image: {
     src: "/blog/bulk-aircond-servicing-malaysia.jpg",

@@ -26,6 +26,7 @@ const post: BlogPost = {
     zh: "两次保养加一次化学清洗，按公开批量价目计算，再加上委员会总会漏掉的两项：零件与施工设备。",
   },
   date: "2026-11-30",
+  pricesChecked: "2026-11-30",
   readingMinutes: 6,
   image: {
     src: "/blog/aircond-maintenance-budget-per-building.jpg",

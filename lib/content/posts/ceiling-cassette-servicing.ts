@@ -15,6 +15,7 @@ const post: BlogPost = {
     zh: "卡式机跟挂机不是一回事：它住在天花板上面、靠泵排水而不是靠重力，而你看不见的那个接水盘，正是味道的来源。",
   },
   date: "2026-11-30",
+  pricesChecked: "2026-11-30",
   readingMinutes: 5,
   image: {
     src: "/blog/ceiling-cassette-servicing.jpg",
@@ -286,6 +287,24 @@ const post: BlogPost = {
         question: "Can the panel be cleaned without touching the coil?",
         answer: "You can wipe the grille, and it will look better for a week. The dust that matters is on the blower and the back faces of the coil, and none of it is reachable with the panel on. That is why a panel wipe is not a service.",
       },
+      {
+        question:
+          "Is a cassette more expensive to service than a wall-mounted unit?",
+        answer:
+          "Yes, at every matching capacity. A 1.0–1.5 HP wall unit is RM 120 for a service and RM 160 for a flush wash; a cassette of the same capacity is RM 160 and RM 190, because the panel comes off and the work happens overhead.",
+      },
+      {
+        question:
+          "Does the bulk ladder apply to cassettes?",
+        answer:
+          "It does, and wall-mounted and cassette units count together when the tier is set. Each unit is still priced from its own row, so a cassette is never charged at a wall rate.",
+      },
+      {
+        question:
+          "What does the 4.0–6.0 HP band cost?",
+        answer:
+          "RM 290 for a normal service, RM 320 for a chemical wash and RM 1,250 for an overhaul. Installation on that band is RM 580 up to 4.5 HP and RM 650 from 5.0 HP, and dismantling is RM 280 and RM 350 on the same split.",
+      },
     ],
     ms: [
       {
@@ -300,6 +319,24 @@ const post: BlogPost = {
         question: "Bolehkah panel dicuci tanpa menyentuh gegelung?",
         answer: "Anda boleh lap gril, dan ia akan kelihatan lebih baik untuk seminggu. Habuk yang penting ada pada blower dan muka belakang gegelung, dan tiada satu pun boleh dicapai dengan panel terpasang. Itulah sebabnya lap panel bukan servis.",
       },
+      {
+        question:
+          "Adakah cassette lebih mahal untuk diservis berbanding unit dinding?",
+        answer:
+          "Ya, pada setiap kapasiti yang sama. Unit dinding 1.0–1.5 HP ialah RM 120 untuk servis dan RM 160 untuk cucian; cassette kapasiti sama ialah RM 160 dan RM 190, kerana panelnya dibuka dan kerja dilakukan di atas kepala.",
+      },
+      {
+        question:
+          "Adakah tangga pukal terpakai pada cassette?",
+        answer:
+          "Ya, dan unit dinding serta cassette dikira bersama apabila lapisan ditentukan. Setiap unit tetap dinilai pada barisnya sendiri.",
+      },
+      {
+        question:
+          "Berapa kos kelas 4.0–6.0 HP?",
+        answer:
+          "RM 290 untuk servis biasa, RM 320 untuk cuci kimia dan RM 1,250 untuk overhaul. Pemasangan pada kelas itu RM 580 hingga 4.5 HP dan RM 650 dari 5.0 HP, tanggal unit RM 280 dan RM 350 pada pembahagian yang sama.",
+      },
     ],
     zh: [
       {
@@ -313,6 +350,24 @@ const post: BlogPost = {
       {
         question: "不碰盘管，只擦面板行吗？",
         answer: "格栅可以擦，好看一个星期。真正要紧的灰在风轮和盘管背面，面板不拆，一样都够不着 —— 这就是为什么「擦面板」不算保养。",
+      },
+      {
+        question:
+          "天花机保养比壁挂机贵吗？",
+        answer:
+          "同匹数下更贵。1.0–1.5 匹壁挂机保养 RM 120、化学清洗 RM 160；同匹数天花机为 RM 160 与 RM 190，因为要拆面板、在头顶作业。",
+      },
+      {
+        question:
+          "批量阶梯适用于天花机吗？",
+        answer:
+          "适用，而且壁挂机与天花机合并计算档位。每台仍按自己的价格行计价，天花机绝不按壁挂机价。",
+      },
+      {
+        question:
+          "4.0–6.0 匹段多少钱？",
+        answer:
+          "常规保养 RM 290、化学清洗 RM 320、大修 RM 1,250。该段安装 4.5 匹以下 RM 580、5.0 匹起 RM 650；拆机分别为 RM 280 与 RM 350。",
       },
     ],
   },

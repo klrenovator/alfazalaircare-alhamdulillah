@@ -20,6 +20,7 @@ const post: BlogPost = {
     zh: "三种保养等级各自在做什么、我们在吉隆坡与雪兰莪的收费，以及会让价格上下浮动的四件事。",
   },
   date: "2026-11-30",
+  pricesChecked: "2026-11-30",
   readingMinutes: 5,
   image: {
     src: "/blog/aircond-service-price-malaysia-2026.jpg",
@@ -287,6 +288,24 @@ const post: BlogPost = {
         question: "Is the RM 120 diagnostic fee deducted from the repair?",
         answer: "Yes, when the repair goes ahead on the same visit. If you decide to think about it, the RM 120 stands as the fee for finding out what is wrong — the diagnosis is the work you received. We never bill both.",
       },
+      {
+        question:
+          "Does the 5–25% bulk discount apply to servicing, or only to installation?",
+        answer:
+          "Both. The ladder is the same: 5% at 5–9 units, 10% at 10–19, 15% at 20–49, 20% at 50–99 and 25% from 100. It applies to the servicing charge, and it never applies to gas, copper, wiring, drain work or parts.",
+      },
+      {
+        question:
+          "Is gas included in the service price?",
+        answer:
+          "No. A normal service does not add gas, and a gas top-up is its own line at the published rate with no quantity discount — the discount is on labour, not on refrigerant.",
+      },
+      {
+        question:
+          "Why is a 3.0–3.5 HP wall unit RM 170 when a 1.0–1.5 HP is RM 120?",
+        answer:
+          "Because the machine is bigger, the coil face is larger and the visit takes longer. The price follows the capacity band, not the postcode or the day of the week.",
+      },
     ],
     ms: [
       {
@@ -301,6 +320,24 @@ const post: BlogPost = {
         question: "Adakah fi diagnostik RM 120 ditolak daripada kos pembaikan?",
         answer: "Ya, apabila pembaikan diteruskan pada lawatan yang sama. Jika anda mahu berfikir dahulu, RM 120 kekal sebagai fi untuk mengetahui apa yang rosak — diagnosis itulah kerja yang anda terima. Kami tidak mengenakan kedua-duanya.",
       },
+      {
+        question:
+          "Adakah diskaun pukal 5–25% terpakai pada servis, atau hanya pemasangan?",
+        answer:
+          "Kedua-duanya. Tangganya sama: 5% pada 5–9 unit, 10% pada 10–19, 15% pada 20–49, 20% pada 50–99 dan 25% dari 100. Ia terpakai pada caj servis, dan tidak sekali-kali pada gas, tembaga, wayar, kerja saliran atau alat ganti.",
+      },
+      {
+        question:
+          "Adakah gas termasuk dalam harga servis?",
+        answer:
+          "Tidak. Servis biasa tidak menambah gas, dan tambah gas ialah baris sendiri pada kadar yang diterbitkan tanpa diskaun kuantiti — diskaun itu pada kerja, bukan pada refrijeran.",
+      },
+      {
+        question:
+          "Mengapa unit dinding 3.0–3.5 HP RM 170 sedangkan 1.0–1.5 HP RM 120?",
+        answer:
+          "Kerana mesinnya lebih besar, muka gegelung lebih luas dan lawatan mengambil masa lebih lama. Harga mengikut kelas kapasiti, bukan poskod atau hari dalam minggu.",
+      },
     ],
     zh: [
       {
@@ -314,6 +351,24 @@ const post: BlogPost = {
       {
         question: "RM 120 检测费会从维修费里扣掉吗？",
         answer: "会，前提是同次上门继续维修。如果您想先考虑，RM 120 就是查出毛病这件事的费用 —— 诊断本身也是您已经拿到的服务。两项不会同时收。",
+      },
+      {
+        question:
+          "5–25% 的批量折扣适用于保养，还是只适用于安装？",
+        answer:
+          "两者都适用。阶梯相同：5–9 台 5%、10–19 台 10%、20–49 台 15%、50–99 台 20%、100 台起 25%。它打在保养费上，绝不打在冷媒、铜管、电线、排水工程或零件上。",
+      },
+      {
+        question:
+          "保养价里包含冷媒吗？",
+        answer:
+          "不包含。常规保养不加冷媒，补充冷媒是单独一行，按公布价收取，不享数量折扣 —— 折扣是工钱的折扣，不是冷媒的折扣。",
+      },
+      {
+        question:
+          "为什么 3.0–3.5 匹壁挂机是 RM 170，而 1.0–1.5 匹是 RM 120？",
+        answer:
+          "因为机器更大、翅片面积更大、一次上门用时更长。价格跟匹数段走，不跟地区或星期几走。",
       },
     ],
   },

@@ -24,6 +24,7 @@ const post: BlogPost = {
     zh: "安装先按台计价，再按数量打折 —— 5 台 5%、10 台 10%、20 台 15%、50 台 20%、100 台 25%。折扣覆盖什么、绝不覆盖什么，以及四十台的工程实际怎么排。",
   },
   date: "2026-11-30",
+  pricesChecked: "2026-11-30",
   readingMinutes: 9,
   image: {
     src: "/blog/aircond-installation-checklist.jpg",

@@ -15,6 +15,7 @@ const post: BlogPost = {
     zh: "匹数不是瓦数，贴纸也不是你的账单。这里是算法，附 1.0、1.5、2.0 匹变频与非变频的真实数字。",
   },
   date: "2026-11-30",
+  pricesChecked: "2026-11-30",
   readingMinutes: 5,
   image: {
     src: "/blog/aircond-electricity-cost-per-hour.jpg",

@@ -170,6 +170,12 @@ export interface BlogPost {
   excerpt: Localized;
   /** ISO date. */
   date: string;
+  /**
+   * ISO date the RM figures in this guide were last reconciled with
+   * `lib/pricing`. Only set it on posts that quote prices, and only after the
+   * numbers have actually been checked — it renders as a dated claim.
+   */
+  pricesChecked?: string;
   readingMinutes: number;
   /**
    * Body sections. `bullets` renders as a checklist, `table` as a simple
