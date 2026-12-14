@@ -307,6 +307,16 @@ const post: BlogPost = {
         question: "Can a used unit be taken down and reinstalled elsewhere?",
         answer: "Yes, but it is a dismantle-and-relocate job rather than a move: the gas is recovered, the flare joints are remade, and a fresh vacuum is pulled. Ask what happens to the gas before agreeing a price, because a unit that is simply cut and moved will need a full charge.",
       },
+      {
+        question: "The unit is old but works. Should that change my offer?",
+        answer:
+          "It should. An R22 unit is a countdown: once it needs gas, it cannot simply be topped up forever. Price the replacement into the offer, or ask for it to be done before handover.",
+      },
+      {
+        question: "What is the quickest tell that a unit has been neglected?",
+        answer:
+          "The coil, seen through the grille with a torch. A grey felt of dust across the fins means the last few services were filter-only, and it is the cheapest thing to fix before it becomes a compressor problem.",
+      },
     ],
     ms: [
       {
@@ -321,6 +331,16 @@ const post: BlogPost = {
         question: "Bolehkah unit terpakai ditanggalkan dan dipasang di tempat lain?",
         answer: "Boleh, tetapi ia kerja tanggal-dan-pindah, bukan sekadar mengalih: gas dipulihkan, sambungan flare dibuat semula, dan vakum baharu ditarik. Tanya apa berlaku pada gas sebelum bersetuju harga, kerana unit yang hanya dipotong dan dialih akan perlukan cas penuh.",
       },
+      {
+        question: "Unit lama tetapi berfungsi. Patutkah itu mengubah tawaran saya?",
+        answer:
+          "Patut. Unit R22 ialah kiraan detik: apabila ia perlukan gas, ia tidak boleh ditambah selamanya. Masukkan kos penggantian dalam tawaran, atau minta ia dilakukan sebelum serahan.",
+      },
+      {
+        question: "Apakah tanda terpantas unit telah diabaikan?",
+        answer:
+          "Gegelung, dilihat melalui gril dengan lampu suluh. Habuk kelabu tebal pada sirip bermakna beberapa servis terakhir hanya penapis, dan ia perkara paling murah untuk dibetulkan sebelum menjadi masalah kompresor.",
+      },
     ],
     zh: [
       {
@@ -334,6 +354,16 @@ const post: BlogPost = {
       {
         question: "二手机器能拆下来装到别处吗？",
         answer: "能，但那是「拆机搬运」，不是「搬一台机器」：冷媒要回收、喇叭口要重做、要重新抽真空。谈价之前先问冷媒怎么处理，因为直接剪管搬走的机器，得整机重新充注。",
+      },
+      {
+        question: "机器旧但还能用，这会影响我的出价吗？",
+        answer:
+          "会。R22 的机器像倒计时：一旦需要加冷媒，就不能一直加下去。把更换成本算进出价，或要求在交场前做好。",
+      },
+      {
+        question: "最快的「被忽视」迹象是什么？",
+        answer:
+          "拿手电从格栅看翅片。翅片上糊着一层灰毡，说明前几次保养只洗了滤网；这正好是最便宜就能修好的问题，别等它拖成压缩机故障。",
       },
     ],
   },

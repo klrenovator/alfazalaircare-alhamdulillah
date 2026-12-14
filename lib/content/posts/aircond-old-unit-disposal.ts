@@ -248,6 +248,16 @@ const post: BlogPost = {
         question: "Do I need to remove the old bracket too?",
         answer: "If the new unit is the same size and the bracket is sound, it can be reused — and reusing a good bracket is normal. If it is rusted, bent or was never right for the wall, remove it with the unit, because the next failure would be a falling machine, not a leak.",
       },
+      {
+        question: "Does the old unit's gas get released when it is removed?",
+        answer:
+          "It should not. A proper removal pumps the refrigerant back into the outdoor unit and closes the valves, or recovers it into a cylinder. Anyone who vents it to save ten minutes is breaking the law and leaving oil in the pipes.",
+      },
+      {
+        question: "Is it worth removing the old unit myself to save money?",
+        answer:
+          "Rarely. The line set holds pressure and oil, and a cut in the wrong place sprays both. The trade-in value of a scrap unit is small; damage to a wall, a ceiling or an eye is not.",
+      },
     ],
     ms: [
       {
@@ -262,6 +272,16 @@ const post: BlogPost = {
         question: "Perlukah braket lama ditanggalkan juga?",
         answer: "Jika unit baharu sama saiz dan braket kukuh, ia boleh digunakan semula — dan menggunakan semula braket yang baik itu normal. Jika ia berkarat, bengkok atau tidak pernah sesuai untuk dinding itu, tanggalkannya bersama unit, kerana kegagalan seterusnya ialah mesin jatuh, bukan kebocoran.",
       },
+      {
+        question: "Adakah gas unit lama dilepaskan semasa ia ditanggalkan?",
+        answer:
+          "Tidak sepatutnya. Penanggalan yang betul mengepam refrigeran kembali ke unit luar dan menutup injap, atau memulihkannya ke silinder. Sesiapa yang melepaskannya untuk jimat sepuluh minit melanggar undang-undang dan meninggalkan minyak dalam paip.",
+      },
+      {
+        question: "Berbaloi ke jika saya tanggalkan unit lama sendiri untuk jimat?",
+        answer:
+          "Jarang. Set paip menyimpan tekanan dan minyak, dan potongan di tempat salah menyembur kedua-duanya. Nilai sekerap unit kecil; kerosakan pada dinding, siling atau mata tidak.",
+      },
     ],
     zh: [
       {
@@ -275,6 +295,16 @@ const post: BlogPost = {
       {
         question: "旧支架要不要一起拆掉？",
         answer: "新机同尺寸、支架还结实，可以沿用 —— 沿用好的支架是正常的。要是锈了、弯了、或者本来就不适合那面墙，就跟着机器一起拆：下一次的故障会是机器掉下来，不是漏气。",
+      },
+      {
+        question: "拆机时旧机的冷媒会被放掉吗？",
+        answer:
+          "不该。正确拆法是先把冷媒泵回室外机并关阀，或用回收机收进钢瓶。为了省十分钟直接放空的，既违法，也会让管路里留下冷冻油。",
+      },
+      {
+        question: "自己拆旧机省钱值得吗？",
+        answer:
+          "通常不值得。管路里带压力和冷冻油，切错位置两样一起喷出来。旧机当废料值不了多少，弄坏墙面、吊顶或眼睛的代价不小。",
       },
     ],
   },

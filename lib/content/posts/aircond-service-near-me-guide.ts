@@ -286,6 +286,16 @@ const post: BlogPost = {
         question: "Can I book a visit for the same week?",
         answer: "Usually yes for a service or a wash, booked into a two-hour window on a working day, Monday to Saturday. What we will not do is promise a slot we cannot hold: the visit is scheduled in advance, and after-hours work is arranged and quoted separately rather than sold as an emergency call-out.",
       },
+      {
+        question: "Is a workshop with hundreds of five-star reviews safer than a small one?",
+        answer:
+          "Not automatically. Volume brings review velocity, and velocity can be bought. What you can check is whether the reviews describe the same technician turning up twice, and whether the price quoted on the phone is the price on the invoice.",
+      },
+      {
+        question: "Should I pay a deposit before the visit?",
+        answer:
+          "For a normal service, no. A deposit is reasonable for parts ordered for you or a booked slot in peak season, and it should come with a written scope. A deposit for a routine wash protects nobody but the seller.",
+      },
     ],
     ms: [
       {
@@ -300,6 +310,16 @@ const post: BlogPost = {
         question: "Bolehkah saya menempah lawatan minggu ini?",
         answer: "Biasanya boleh untuk servis atau cucian, ditempah dalam tetingkap dua jam pada hari bekerja, Isnin hingga Sabtu. Yang kami tidak akan lakukan ialah menjanjikan slot yang tidak dapat dipegang: lawatan dijadualkan lebih awal, dan kerja luar waktu diatur serta disebut harga berasingan dan bukan dijual sebagai panggilan kecemasan.",
       },
+      {
+        question: "Adakah bengkel dengan ratusan ulasan lima bintang lebih selamat daripada yang kecil?",
+        answer:
+          "Tidak secara automatik. Jumlah besar membawa kelajuan ulasan, dan kelajuan boleh dibeli. Yang boleh anda periksa ialah sama ada ulasan menyebut juruteknik yang sama datang dua kali, dan sama ada harga yang disebut di telefon sama dengan invois.",
+      },
+      {
+        question: "Perlukah saya bayar deposit sebelum lawatan?",
+        answer:
+          "Untuk servis biasa, tidak. Deposit munasabah untuk alat ganti yang ditempah khas atau slot dalam musim puncak, dan ia perlu disertai skop bertulis. Deposit untuk cucian rutin tidak melindungi sesiapa kecuali penjual.",
+      },
     ],
     zh: [
       {
@@ -313,6 +333,16 @@ const post: BlogPost = {
       {
         question: "可以约本周上门吗？",
         answer: "保养或清洗通常可以，安排在周一至周六工作日的一个两小时时段。我们不会做的，是答应一个守不住的时段：上门都是提前排定，非营业时段的工程另行安排与报价，而不是包装成紧急出车。",
+      },
+      {
+        question: "评价几百条五星的工坊一定比小店稳吗？",
+        answer:
+          "不一定。量大带来评价速度，而速度是可以买的。你能查的是：评价里是不是同一位技师第二次上门，电话里报的价和发票上的价是否一致。",
+      },
+      {
+        question: "上门前要先付订金吗？",
+        answer:
+          "例行保养不用。为你专门的订件或旺季的预约时段，收订金合理，但要附书面范围。只为一次例行清洗收订金，保护的只有卖家。",
       },
     ],
   },

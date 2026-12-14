@@ -289,6 +289,16 @@ const post: BlogPost = {
         question: "A guest broke the remote. Who pays?",
         answer: "The guest, through the platform deposit or the booking terms, if the breakage is reported with photographs at checkout. If it is discovered two weeks later, it usually becomes the owner cost — which is why short-stay handovers should include a two-minute photograph of each unit.",
       },
+      {
+        question: "The tenant says the air-cond is broken. Who arranges the repair?",
+        answer:
+          "The tenancy agreement should say, and it should name a service interval. In practice the landlord pays for the machine and the tenant pays for negligence, so the first step is a written report from one technician, not a new unit.",
+      },
+      {
+        question: "Can a short-stay unit be serviced less often because guests are careful?",
+        answer:
+          "Guests are the reason it needs more. A unit running eight hours a day in a closed room collects moisture and dust faster, and the first complaint you hear is a smell no cleaner can fix on a Saturday night.",
+      },
     ],
     ms: [
       {
@@ -303,6 +313,16 @@ const post: BlogPost = {
         question: "Tetamu merosakkan remote. Siapa bayar?",
         answer: "Tetamu, melalui deposit platform atau terma tempahan, jika kerosakan dilaporkan dengan gambar semasa daftar keluar. Jika ia ditemui dua minggu kemudian, ia biasanya menjadi kos pemilik — itulah sebabnya serah terima jangka pendek patut termasuk gambar dua minit bagi setiap unit.",
       },
+      {
+        question: "Penyewa kata aircond rosak. Siapa uruskan pembaikan?",
+        answer:
+          "Perjanjian sewa patut menyatakannya, dan ia patut menyebut selang servis. Dalam praktiknya tuan rumah bayar mesin dan penyewa bayar kecuaian, jadi langkah pertama ialah laporan bertulis daripada seorang juruteknik, bukan unit baru.",
+      },
+      {
+        question: "Bolehkah unit penginapan jangka pendek diservis lebih jarang kerana tetamu berhati-hati?",
+        answer:
+          "Tetamu itulah sebabnya ia perlu lebih kerap. Unit yang berjalan lapan jam sehari dalam bilik tertutup mengumpul lembapan dan habuk lebih cepat, dan aduan pertama yang anda dengar ialah bau yang tiada tukang cuci boleh selesaikan pada malam Sabtu.",
+      },
     ],
     zh: [
       {
@@ -316,6 +336,16 @@ const post: BlogPost = {
       {
         question: "客人弄坏遥控，谁付？",
         answer: "如果退房时拍照报备，就按平台押金或订房条款由客人付。如果两周后才发现，通常变成业主的成本 —— 这也是短租交房时该给每台机器拍两分钟照片的原因。",
+      },
+      {
+        question: "房客说空调坏了，谁来安排修？",
+        answer:
+          "租约里应该写明，而且应该写明保养周期。实务上是房东付机器、房客付疏忽，所以第一步是让一位技师出一份书面报告，而不是换新机。",
+      },
+      {
+        question: "短租的房子房客很小心，可以少保养吗？",
+        answer:
+          "房客正是要更勤的原因。每天在密闭房间里跑八小时，积湿积尘更快，而你听到的第一句投诉，是周六晚上没人能处理的异味。",
       },
     ],
   },

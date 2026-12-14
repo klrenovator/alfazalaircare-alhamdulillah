@@ -277,6 +277,16 @@ const post: BlogPost = {
         question: "How long should a proper diagnosis take?",
         answer: "Twenty to forty minutes on a straightforward split: pressures, temperatures, current, then the parts that match. A technician who quotes a repair in three minutes without connecting a gauge is quoting from experience with a different unit.",
       },
+      {
+        question: "How long should I try fixes myself before calling?",
+        answer:
+          "One evening. Check the remote, the breaker, the filter and the outdoor unit's airflow, and write down what changed. If it is still wrong the next morning, stop: repeating a reset hides the fault from the technician.",
+      },
+      {
+        question: "The unit works again after a power cycle. Is the problem gone?",
+        answer:
+          "No. A reset clears the symptom, not the cause: a pressure switch, a sensor or a board that dropped out will do it again, usually on the hottest day. Note the date and what it was doing at the time.",
+      },
     ],
     ms: [
       {
@@ -291,6 +301,16 @@ const post: BlogPost = {
         question: "Berapa lama diagnosis yang wajar?",
         answer: "Dua puluh hingga empat puluh minit pada split yang mudah: tekanan, suhu, arus, kemudian alat yang sepadan. Juruteknik yang menyebut pembaikan dalam tiga minit tanpa menyambung gauge sedang menyebut berdasarkan pengalaman dengan unit lain.",
       },
+      {
+        question: "Berapa lama patut saya cuba sendiri sebelum memanggil?",
+        answer:
+          "Satu petang. Periksa alat kawalan, pemutus, penapis dan aliran udara unit luar, dan catat apa yang berubah. Jika masih salah keesokan paginya, berhenti: mengulang set semula menyembunyikan kerosakan daripada juruteknik.",
+      },
+      {
+        question: "Unit berfungsi semula selepas kuasa dikitar semula. Masalah sudah hilang?",
+        answer:
+          "Tidak. Set semula menghapuskan gejala, bukan puncanya: suis tekanan, sensor atau papan yang terputus akan berulang, biasanya pada hari paling panas. Catat tarikh dan apa yang berlaku ketika itu.",
+      },
     ],
     zh: [
       {
@@ -304,6 +324,16 @@ const post: BlogPost = {
       {
         question: "一次像样的诊断要多久？",
         answer: "普通分体机二十到四十分钟：压力、温度、电流，再对照相应零件。三分钟没接表就报出维修方案的，是在按另一台机器的经验报价。",
+      },
+      {
+        question: "自己试多久才该叫人？",
+        answer:
+          "一个晚上。看遥控、开关、滤网和室外机的通风，把变化记下来。第二天早上还是不对就停手：反复复位只会把故障藏起来，让技师更难判断。",
+      },
+      {
+        question: "断电重开就正常了，问题算解决了吗？",
+        answer:
+          "没有。复位清掉的是症状，不是原因：压力开关、传感器或主板掉线还会再来，而且通常在最热的那天。记下日期和当时机器在做什么。",
       },
     ],
   },

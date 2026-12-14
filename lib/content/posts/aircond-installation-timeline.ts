@@ -293,6 +293,16 @@ const post: BlogPost = {
         question: "Why does the vacuum stage take so long if it looks like nothing is happening?",
         answer: "Because nothing visible is happening, and that is the point. Moisture and air left in the line set react with the refrigerant and form acids and ice at the expansion device. A crew that skips it saves twenty minutes and costs the compressor years.",
       },
+      {
+        question: "Does a second unit on the same day double the time?",
+        answer:
+          "No, and that is why bulk installation is quoted per unit. The expensive part is the setup: access, the hole, the bracket and the vacuum pump. The second unit on the same wall reuses all of it, so each extra unit adds far less than the first.",
+      },
+      {
+        question: "Can the installation be done while we are using the room?",
+        answer:
+          "For a wall unit, yes: the mess is the drilling and the water test, both short. For a cassette or anything needing ceiling work, the room is effectively out of use for the day. Plan the phasing before the day, not during it.",
+      },
     ],
     ms: [
       {
@@ -307,6 +317,16 @@ const post: BlogPost = {
         question: "Kenapa peringkat vakum mengambil masa lama sedangkan tiada apa kelihatan berlaku?",
         answer: "Kerana tiada apa yang kelihatan berlaku, dan itulah maksudnya. Kelembapan dan udara yang tertinggal dalam set paip bertindak balas dengan refrigeran dan membentuk asid serta ais di alat pengembangan. Krew yang melangkaunya menjimatkan dua puluh minit dan merugikan kompressor bertahun-tahun.",
       },
+      {
+        question: "Adakah unit kedua pada hari yang sama menggandakan masa?",
+        answer:
+          "Tidak, dan sebab itulah pemasangan pukal disebut seunit. Bahagian yang mahal ialah persediaan: akses, lubang, braket dan pam vakum. Unit kedua di dinding yang sama menggunakan semuanya semula, jadi setiap unit tambahan menambah jauh lebih sedikit daripada yang pertama.",
+      },
+      {
+        question: "Bolehkah pemasangan dilakukan ketika bilik masih digunakan?",
+        answer:
+          "Untuk unit dinding, boleh: kekacauan ialah gerudi dan ujian air, kedua-duanya singkat. Untuk cassette atau apa-apa yang memerlukan kerja siling, bilik itu praktikalnya tidak boleh digunakan sepanjang hari. Rancang peringkat sebelum hari itu, bukan semasa.",
+      },
     ],
     zh: [
       {
@@ -320,6 +340,16 @@ const post: BlogPost = {
       {
         question: "抽真空那一段看着什么都没发生，为什么要那么久？",
         answer: "正因为什么都没发生 —— 那就是重点。留在管里的水汽和空气会跟冷媒反应，在膨胀装置那里生成酸和冰。跳过它，省二十分钟，赔上压缩机好几年。",
+      },
+      {
+        question: "同一天装第二台会花双倍时间吗？",
+        answer:
+          "不会，这也是批量安装按台计价的原因。最贵的是准备：进场、开孔、支架与抽真空。同一面墙的第二台全部沿用，所以每多一台增加的时间远少于第一台。",
+      },
+      {
+        question: "房间还在用的时候能施工吗？",
+        answer:
+          "壁挂机可以：主要的乱只是钻孔与试水，都很短。天花机或任何要动吊顶的工程，那个房间当天基本不能用。分段安排在开工前定，不要等现场再说。",
       },
     ],
   },
