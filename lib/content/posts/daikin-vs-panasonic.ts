@@ -269,6 +269,16 @@ const post: BlogPost = {
         question: "Is a cheap inverter from either brand a risk?",
         answer: "The board is, not the brand. Entry-level inverter models from both use proprietary control boards that cost a meaningful fraction of a new unit to replace, and they are less likely to be held by an independent parts shop. If a repair is quoted above roughly half the price of a new unit, replacement is the honest recommendation — and we say so before doing the work.",
       },
+      {
+        question: "Which one is easier to get parts for in Malaysia?",
+        answer:
+          "Both are well supported in the Klang Valley, but the specific part matters: boards and compressors are stocked differently by model, not by brand. Ask your technician which model numbers they see most often.",
+      },
+      {
+        question: "Do both brands need the same servicing?",
+        answer:
+          "Yes. A wash is a wash. The differences show up in access: how the blower and the drain pan come out, and whether the panel clips survive being taken off twice a year.",
+      },
     ],
     ms: [
       {
@@ -283,6 +293,16 @@ const post: BlogPost = {
         question: "Adakah inverter murah daripada mana-mana jenama berisiko?",
         answer: "Papannya, bukan jenamanya. Model inverter peringkat masuk daripada kedua-dua jenama menggunakan papan kawalan proprietari yang kosnya sebahagian besar harga unit baharu, dan lebih jarang disimpan kedai alat ganti bebas. Jika pembaikan disebut melebihi kira-kira separuh harga unit baharu, penggantian ialah cadangan yang jujur — dan kami katakan sebelum kerja bermula.",
       },
+      {
+        question: "Mana lebih mudah mendapat alat ganti di Malaysia?",
+        answer:
+          "Kedua-duanya disokong baik di Lembah Klang, tetapi alat ganti tertentu penting: papan dan kompresor disimpan mengikut model, bukan jenama. Tanya juruteknik anda model mana yang paling kerap mereka temui.",
+      },
+      {
+        question: "Adakah kedua-dua jenama memerlukan servis yang sama?",
+        answer:
+          "Ya. Cucian tetap cucian. Perbezaannya muncul pada akses: bagaimana blower dan dulang saliran keluar, dan sama ada klip panel tahan ditanggalkan dua kali setahun.",
+      },
     ],
     zh: [
       {
@@ -296,6 +316,16 @@ const post: BlogPost = {
       {
         question: "两个牌子的便宜变频机有风险吗？",
         answer: "风险在电板，不在牌子。两个牌子的入门变频机都用专用控制板，换一块的价格占新机相当大比例，独立零件店也较少备货。如果维修报价超过新机价的一半左右，换新才是诚实的建议 —— 我们会在动手前说清楚。",
+      },
+      {
+        question: "在马来西亚哪个更容易拿到零件？",
+        answer:
+          "两个在巴生谷的支援都不错，但关键看具体零件：主板和压缩机是按机型备货，不是按品牌。问你的技师最常遇到哪些型号。",
+      },
+      {
+        question: "两个牌子的保养一样吗？",
+        answer:
+          "一样，洗就是洗。差别在拆装：风轮和接水盘怎么拿出来，面板卡扣经不经得起一年拆两次。",
       },
     ],
   },

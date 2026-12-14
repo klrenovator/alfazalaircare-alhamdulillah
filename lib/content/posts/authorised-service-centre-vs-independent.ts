@@ -286,6 +286,16 @@ const post: BlogPost = {
         question: "Do independents get genuine parts?",
         answer: "The good ones do, and will show you the box if you ask. The ones that do not are the reason the question exists: a copied board can work perfectly for a year and then fail in a way that is hard to trace.",
       },
+      {
+        question: "Will an independent void my warranty if the unit is still under it?",
+        answer:
+          "Not automatically, but a manufacturer can refuse a claim if the failure traces back to that work. For a unit inside its warranty, the safe order is the authorised centre first, then whoever you trust afterwards.",
+      },
+      {
+        question: "Are authorised centres more expensive for a routine wash?",
+        answer:
+          "Usually, yes, and the gap is the overhead rather than the skill. For a wash the work is the same; for a board, a compressor or a refrigerant change, the authorised route has the parts and the software.",
+      },
     ],
     ms: [
       {
@@ -300,6 +310,16 @@ const post: BlogPost = {
         question: "Adakah bengkel bebas mendapat alat ganti tulen?",
         answer: "Yang baik dapat, dan akan tunjukkan kotaknya jika anda tanya. Yang tidak, itulah sebabnya soalan ini wujud: papan tiruan boleh berfungsi sempurna setahun dan kemudian gagal dengan cara yang sukar dikesan.",
       },
+      {
+        question: "Adakah juruteknik bebas membatalkan waranti jika unit masih dalam tempohnya?",
+        answer:
+          "Tidak secara automatik, tetapi pengeluar boleh menolak tuntutan jika kegagalan berpunca daripada kerja itu. Untuk unit dalam tempoh waranti, urutan selamat ialah pusat sah dahulu, kemudian sesiapa yang anda percaya.",
+      },
+      {
+        question: "Adakah pusat sah lebih mahal untuk cucian rutin?",
+        answer:
+          "Biasanya ya, dan jurangnya ialah overhed bukan kemahiran. Untuk cucian kerjanya sama; untuk papan, kompresor atau penukaran refrigeran, laluan sah mempunyai alat ganti dan perisiannya.",
+      },
     ],
     zh: [
       {
@@ -313,6 +333,16 @@ const post: BlogPost = {
       {
         question: "独立维修拿得到正厂零件吗？",
         answer: "做得好的拿得到，您问，他会把盒子给您看。拿不到的那些，就是这个问题的由来：仿制电板可能完美工作一年，然后用一种很难追查的方式坏掉。",
+      },
+      {
+        question: "机器还在保修期内，找独立技师会让保修失效吗？",
+        answer:
+          "不会自动失效，但如果故障能追到那次工作，厂家可以拒赔。还在保修期内的机器，安全顺序是先找授权中心，之后随你信任谁。",
+      },
+      {
+        question: "例行清洗在授权中心更贵吗？",
+        answer:
+          "通常更贵，贵在开销而不是手艺。清洗本身活是一样的；但换主板、压缩机或换冷媒，授权那边有件也有软件。",
       },
     ],
   },

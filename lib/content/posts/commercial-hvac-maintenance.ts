@@ -286,6 +286,16 @@ const post: BlogPost = {
         question: "How many units can one crew cover in a day?",
         answer: "For a standard chemical wash on wall units, a two-person crew plans around four to six, and fewer if the units are cassettes with ceiling access or the rooms need to be cleared first. A schedule that assumes more than that is a schedule that will run late.",
       },
+      {
+        question: "How often should a restaurant's units be washed?",
+        answer:
+          "More often than an office's. Grease and cooking vapour coat the coil and the blower, and a quarterly wash is normal where food is cooked daily. The frequency should follow the dirt, not the invoice cycle.",
+      },
+      {
+        question: "Do we need a contract to get a proper service?",
+        answer:
+          "No, but a contract buys the two things ad-hoc visits cannot: a named schedule and a written history. If the building has more than a handful of units, the history is what keeps renewals and budgets sane.",
+      },
     ],
     ms: [
       {
@@ -300,6 +310,16 @@ const post: BlogPost = {
         question: "Berapa unit boleh diliputi satu krew sehari?",
         answer: "Untuk cucian kimia standard pada unit dinding, krew dua orang merancang sekitar empat hingga enam, dan kurang jika unit ialah cassette dengan akses siling atau bilik perlu dikosongkan dahulu. Jadual yang menganggap lebih daripada itu ialah jadual yang akan lewat.",
       },
+      {
+        question: "Berapa kerap unit restoran perlu dicuci?",
+        answer:
+          "Lebih kerap daripada pejabat. Lemak dan wap masakan menyaluti gegelung dan blower, dan cucian setiap suku tahun adalah normal di tempat makanan dimasak setiap hari. Kekerapan patut mengikut kotoran, bukan kitaran invois.",
+      },
+      {
+        question: "Perlukah kami kontrak untuk mendapat servis yang betul?",
+        answer:
+          "Tidak, tetapi kontrak membeli dua perkara yang lawatan ad-hoc tidak boleh beri: jadual bernama dan sejarah bertulis. Jika bangunan ada lebih daripada beberapa unit, sejarah itulah yang memastikan pembaharuan dan bajet terkawal.",
+      },
     ],
     zh: [
       {
@@ -313,6 +333,16 @@ const post: BlogPost = {
       {
         question: "一组人一天能做几台？",
         answer: "挂壁机的标准化学清洗，两人一组大约四到六台；如果是带天花检修口的卡式机，或者房间要先清空，就更少。按更多的量排出来的工期，注定会延误。",
+      },
+      {
+        question: "餐厅的机器多久洗一次？",
+        answer:
+          "比办公室勤。油烟会糊在翅片和风轮上，天天做饭的场所按季度清洗是常态。频率该跟着脏的程度走，不是跟着开票周期走。",
+      },
+      {
+        question: "一定要签合约才有像样的保养吗？",
+        answer:
+          "不一定，但合约能买到按次上门买不到的两样：写明的排期和书面的历史。楼里机器一多，历史记录就是让续约和预算不乱的东西。",
       },
     ],
   },

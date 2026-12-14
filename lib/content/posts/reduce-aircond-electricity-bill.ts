@@ -285,6 +285,16 @@ const post: BlogPost = {
         question: "Will servicing alone reduce my bill noticeably?",
         answer: "On a unit with a blocked coil, yes — the compressor draws more current for the same cooling, and a wash restores both. On a clean unit, a wash changes very little, which is why the first step is to check whether the coil is actually blocked.",
       },
+      {
+        question: "Is 26°C really comfortable enough?",
+        answer:
+          "For most people in Malaysian humidity, yes, once the air is moving. The saving comes from the set point, not from suffering: each degree above 24°C is roughly 5 to 10 percent of the running cost.",
+      },
+      {
+        question: "Do ceiling fans help the air-cond or just the bill?",
+        answer:
+          "Both, and cheaply. A fan lets you raise the set point by a degree or two and still feel cool, which lowers the compressor's work for a few watts of fan power.",
+      },
     ],
     ms: [
       {
@@ -299,6 +309,16 @@ const post: BlogPost = {
         question: "Adakah servis sahaja mengurangkan bil saya dengan ketara?",
         answer: "Pada unit dengan gegelung tersumbat, ya — kompressor menarik arus lebih untuk penyejukan sama, dan cucian memulihkan kedua-duanya. Pada unit yang bersih, cucian mengubah sedikit sahaja, sebab itulah langkah pertama ialah memeriksa sama ada gegelung benar-benar tersumbat.",
       },
+      {
+        question: "Adakah 26°C benar-benar cukup selesa?",
+        answer:
+          "Bagi kebanyakan orang dalam kelembapan Malaysia, ya, asalkan udara bergerak. Penjimatan datang dari titik set, bukan dari penderitaan: setiap darjah di atas 24°C kira-kira 5 hingga 10 peratus kos operasi.",
+      },
+      {
+        question: "Adakah kipas siling membantu aircond atau hanya bil?",
+        answer:
+          "Kedua-duanya, dan murah. Kipas membolehkan anda menaikkan titik set satu atau dua darjah dan masih rasa sejuk, yang mengurangkan kerja kompresor dengan hanya beberapa watt kuasa kipas.",
+      },
     ],
     zh: [
       {
@@ -312,6 +332,16 @@ const post: BlogPost = {
       {
         question: "只做保养，账单会明显降吗？",
         answer: "盘管堵住的机器，会 —— 同样的冷量，压缩机要拉更多电流，洗一次两头都恢复。本来就干净的机器，洗了变化很小 —— 所以第一步是确认盘管到底有没有堵。",
+      },
+      {
+        question: "26°C 真的够舒服吗？",
+        answer:
+          "在马来西亚的湿度里，只要空气在动，多数人是够的。省下来的来自设定温度，不是来自受罪：比 24°C 每高一度，运行费用大约省 5 到 10%。",
+      },
+      {
+        question: "吊扇是帮空调，还是只帮电费？",
+        answer:
+          "两个都帮，而且便宜。有风时设定温度可以调高一到两度仍然觉得凉，压缩机少干活，只多花几瓦的风扇电。",
       },
     ],
   },

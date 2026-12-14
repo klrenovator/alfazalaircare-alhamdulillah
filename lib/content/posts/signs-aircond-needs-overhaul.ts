@@ -316,6 +316,16 @@ const post: BlogPost = {
         question: "How long does the smell stay away after an overhaul?",
         answer: "A year is typical, which is why we suggest one wash or overhaul a year rather than a fragrance treatment every quarter. It comes back faster if the drain does not drain, if the room is never ventilated, or if the unit is run with the windows shut for weeks.",
       },
+      {
+        question: "The wash worked for three weeks. Is that a sign of an overhaul?",
+        answer:
+          "It is one of the clearest. When the smell or the weak airflow returns inside a month, the coil or the blower is loaded beyond what a wash reaches, and the coil needs to come out.",
+      },
+      {
+        question: "Is an overhaul worth it on a ten-year-old unit?",
+        answer:
+          "Sometimes yes. If the compressor is healthy and the coil is intact, an overhaul buys years. If the unit is on R22 and has already lost gas twice, the money is better spent on a replacement.",
+      },
     ],
     ms: [
       {
@@ -330,6 +340,16 @@ const post: BlogPost = {
         question: "Berapa lama bau hilang selepas overhaul?",
         answer: "Setahun adalah biasa, dan itulah sebabnya kami mencadangkan satu cucian atau overhaul setahun dan bukan rawatan pewangi setiap suku tahun. Ia kembali lebih cepat jika saliran tidak mengalir, jika bilik tidak pernah dibuka tingkap, atau jika unit dijalankan dengan tingkap tertutup berminggu-minggu.",
       },
+      {
+        question: "Cucian bertahan tiga minggu. Adakah itu tanda perlukan overhaul?",
+        answer:
+          "Ia salah satu tanda paling jelas. Apabila bau atau aliran lemah kembali dalam sebulan, gegelung atau blower sudah dipenuhi kotoran melebihi jangkauan cucian, dan gegelung perlu dikeluarkan.",
+      },
+      {
+        question: "Berbaloikah overhaul pada unit berusia sepuluh tahun?",
+        answer:
+          "Kadang-kadang ya. Jika kompresor sihat dan gegelung utuh, overhaul membeli beberapa tahun. Jika unit R22 dan sudah dua kali kehilangan gas, wang itu lebih baik untuk penggantian.",
+      },
     ],
     zh: [
       {
@@ -343,6 +363,16 @@ const post: BlogPost = {
       {
         question: "大修之后味道能撑多久？",
         answer: "一般一年，所以我们的建议是一年洗或大修一次，而不是每季做一次香氛。若排水不畅、房间从不通风，或门窗紧闭连开数周，味道会提早回来。",
+      },
+      {
+        question: "洗完只撑了三周，是不是该做大修？",
+        answer:
+          "这是最明确的信号之一。异味或风弱在一个月内回来，说明翅片或风轮积的垢已经超出清洗能到的地方，翅片得拆出来。",
+      },
+      {
+        question: "十年老机值得做大修吗？",
+        answer:
+          "有时值得。压缩机健康、翅片完好，大修能再买几年。但如果机器是 R22、而且已经漏过两次冷媒，那笔钱更适合拿去换机。",
       },
     ],
   },

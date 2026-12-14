@@ -258,6 +258,16 @@ const post: BlogPost = {
         answer:
           "Make building it part of the contract: a survey in the first month, labels on every unit, and the register handed over as a deliverable. It is the single most useful thing a first-year contract can produce.",
       },
+      {
+        question: "Can one scope cover several buildings with different equipment?",
+        answer:
+          "Yes, if it names the equipment per building and the visit content per type. A single line saying cassette and split is not a scope; it is a price waiting to be argued about.",
+      },
+      {
+        question: "How specific should the reporting requirement be?",
+        answer:
+          "Specific enough to be checked: units seen, units washed, faults found with photographs, gas pressures where measured, and what was recommended but not done. A one-line visit note is not a record.",
+      },
     ],
     ms: [
       {
@@ -275,6 +285,16 @@ const post: BlogPost = {
         answer:
           "Jadikan pembinaannya sebahagian daripada kontrak: tinjauan pada bulan pertama, label pada setiap unit, dan daftar diserahkan sebagai hasil kerja. Ia perkara paling berguna yang boleh dihasilkan oleh kontrak tahun pertama.",
       },
+      {
+        question: "Bolehkah satu skop meliputi beberapa bangunan dengan peralatan berbeza?",
+        answer:
+          "Boleh, jika ia menyebut peralatan bagi setiap bangunan dan kandungan lawatan mengikut jenis. Satu baris yang menyebut cassette dan split bukan skop; ia harga yang menunggu untuk dipertikaikan.",
+      },
+      {
+        question: "Berapa terperinci keperluan pelaporan sepatutnya?",
+        answer:
+          "Cukup terperinci untuk diperiksa: unit dilihat, unit dicuci, kerosakan dengan gambar, tekanan gas jika diukur, dan apa yang disyorkan tetapi tidak dibuat. Nota lawatan satu baris bukan rekod.",
+      },
     ],
     zh: [
       {
@@ -291,6 +311,16 @@ const post: BlogPost = {
         question: "现在我们还没有台账怎么办？",
         answer:
           "把「建台账」写进合同：第一个月做一次普查、每台贴编号、台账作为交付物交出来。这是一年合同能产出的最有用的一样东西。",
+      },
+      {
+        question: "一份范围能涵盖几栋设备不同的楼吗？",
+        answer:
+          "能，前提是逐栋点名设备、逐类写明每次上门做什么。只写一句天花机和分体机，那不是范围，是一个等着被吵的价钱。",
+      },
+      {
+        question: "报告要求该写到多细？",
+        answer:
+          "细到能被核对：看了几台、洗了几台、发现的故障附照片、测过的冷媒压力，以及建议做但没做的事项。一行字的「已上门」不算记录。",
       },
     ],
   },

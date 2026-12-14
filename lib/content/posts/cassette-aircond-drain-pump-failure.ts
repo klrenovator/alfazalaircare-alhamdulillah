@@ -231,6 +231,16 @@ const post: BlogPost = {
         answer:
           "Almost all of them, because the pan sits below the drain outlet. A few installations use a gravity drain where the ceiling void allows a fall to an outside wall; those are more reliable and worth asking for when the building permits it.",
       },
+      {
+        question: "The pump is noisy but the unit still drains. Can it wait?",
+        answer:
+          "Not long. A pump that has started to rattle or buzz intermittently is usually a float or a bearing on the way out, and the failure mode is water in the ceiling, not a slow decline.",
+      },
+      {
+        question: "Can a cassette be converted to gravity drain?",
+        answer:
+          "Sometimes, if the ceiling void and the route allow a fall. It removes a part that fails, but it also removes the flexibility that let the unit hang there. Ask for the fall in millimetres per metre, in writing.",
+      },
     ],
     ms: [
       {
@@ -248,6 +258,16 @@ const post: BlogPost = {
         answer:
           "Hampir semuanya, kerana dulang berada di bawah alur keluar saliran. Sebilangan kecil pemasangan menggunakan saliran graviti di tempat ruang siling membenarkan cerun ke dinding luar; itu lebih boleh dipercayai dan berbaloi diminta apabila bangunan membenarkannya.",
       },
+      {
+        question: "Pam berbunyi tetapi unit masih mengalirkan air. Boleh tunggu?",
+        answer:
+          "Tidak lama. Pam yang mula berdetar atau berdengung berselang biasanya apungan atau galas yang hampir rosak, dan cara gagalnya ialah air di siling, bukan penurunan perlahan.",
+      },
+      {
+        question: "Bolehkah cassette ditukar kepada saliran graviti?",
+        answer:
+          "Kadang-kadang, jika ruang siling dan laluan membenarkan kejatuhan. Ia membuang satu bahagian yang boleh rosak, tetapi ia juga membuang fleksibiliti yang membolehkan unit digantung di situ. Minta kejatuhan dalam milimeter per meter, secara bertulis.",
+      },
     ],
     zh: [
       {
@@ -264,6 +284,16 @@ const post: BlogPost = {
         question: "每台卡式机都有泵吗？",
         answer:
           "几乎都有，因为接水盘在排水口下方。少数安装在天花净空足够找坡到外墙时走重力排水；那种更可靠，建筑条件允许时值得主动要求。",
+      },
+      {
+        question: "泵有声音但还在排水，可以等吗？",
+        answer:
+          "不能等太久。开始间歇异响的泵通常是浮子或轴承快坏了，它坏的后果是天花板里进水，不是慢慢变差。",
+      },
+      {
+        question: "天花机能改成自然排水吗？",
+        answer:
+          "有时可以，取决于吊顶空间和管路有没有落差。这样是去掉一个会坏的零件，但也去掉了让机器能挂在那里的弹性。要对方书面写出每米的落差毫米数。",
       },
     ],
   },

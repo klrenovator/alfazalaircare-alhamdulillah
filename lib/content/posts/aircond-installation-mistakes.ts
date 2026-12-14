@@ -400,6 +400,16 @@ const post: BlogPost = {
         question: "Our unit was installed badly by the developer. Will you redo it?",
         answer: "We will, and we quote it as a proper installation minus whatever can be reused — often the brackets and the electrical point. Report the defects to the developer first, because the defect period exists for exactly this, and our photographs help that claim either way.",
       },
+      {
+        question: "How can I tell whether the installer vacuumed the line set?",
+        answer:
+          "Ask to see the pump running and the gauge holding. If you arrive after the fact, look at the invoice: a proper job lists vacuuming as a line item with a duration, not as part of a general installation charge.",
+      },
+      {
+        question: "Does a slightly short pipe run matter?",
+        answer:
+          "It matters less than a long one, but the charge has to match the length. Too much refrigerant in a short run raises pressure and shortens compressor life; the installer should adjust by weight, not by feel.",
+      },
     ],
     ms: [
       {
@@ -414,6 +424,16 @@ const post: BlogPost = {
         question: "Unit kami dipasang teruk oleh pemaju. Adakah anda akan buat semula?",
         answer: "Kami akan, dan kami sebut harga sebagai pemasangan yang betul tolak apa yang boleh digunakan semula — selalunya braket dan titik elektrik. Laporkan kecacatan kepada pemaju dahulu, kerana tempoh kecacatan wujud untuk perkara ini, dan gambar kami membantu tuntutan itu sama ada.",
       },
+      {
+        question: "Bagaimana saya tahu sama ada pemasang melakukan vakum pada set paip?",
+        answer:
+          "Minta lihat pam berjalan dan tolok menahan. Jika anda tiba selepas kerja selesai, periksa invois: kerja yang betul menyenaraikan vakum sebagai item dengan tempoh, bukan sebahagian caj pemasangan umum.",
+      },
+      {
+        question: "Adakah paip sedikit pendek itu penting?",
+        answer:
+          "Kurang penting daripada paip panjang, tetapi isian mesti sepadan dengan panjang. Terlalu banyak refrigeran dalam laluan pendek menaikkan tekanan dan memendekkan hayat kompresor; pemasang patut melaras mengikut berat, bukan rasa.",
+      },
     ],
     zh: [
       {
@@ -427,6 +447,16 @@ const post: BlogPost = {
       {
         question: "我们的机器是发展商装坏的，你们会重做吗？",
         answer: "会，报价按一次正规安装扣除还能沿用的部分 —— 通常是支架和电源点。请先向发展商报缺陷，缺陷责任期就是为此而设，我们的照片对这项索赔也有帮助。",
+      },
+      {
+        question: "怎么知道技师有没有对管路抽真空？",
+        answer:
+          "要求看泵在跑、表能顶住。如果你是事后才到，就看发票：正规的会把抽真空单列，写上时长，而不是并进一个笼统的安装费里。",
+      },
+      {
+        question: "管路偏短要紧吗？",
+        answer:
+          "没有偏长那么要紧，但充注量必须对上长度。短管里冷媒过多会抬高压力、缩短压缩机寿命；技师该按重量调，不是凭感觉。",
       },
     ],
   },

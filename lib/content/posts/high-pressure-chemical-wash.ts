@@ -301,6 +301,16 @@ const post: BlogPost = {
         question: "Will the wash damage the coil if it is old?",
         answer: "It can, if a straight jet is used close to brittle fins. That is exactly why the fan pattern, the distance and the direction matter, and why we wash the coil from the front and clean the back only after removing it. An old coil that is handled properly survives; one that is blasted does not.",
       },
+      {
+        question: "Does a pressure wash damage the coil fins?",
+        answer:
+          "It can, if the nozzle is held close or the fin pack is already thin. A competent wash uses pressure on the blower and the drain pan and a gentler method on the coil face. Ask which they use where.",
+      },
+      {
+        question: "Will one flush stop the unit leaking water indoors?",
+        answer:
+          "Usually yes, when the cause is a blocked drain or a sludge-filled pan. It will not fix a cracked pan, a dislodged pipe or a frozen coil, and those are the four leaks the page lists.",
+      },
     ],
     ms: [
       {
@@ -315,6 +325,16 @@ const post: BlogPost = {
         question: "Adakah cucian merosakkan gegelung jika ia sudah lama?",
         answer: "Boleh, jika jet lurus digunakan dekat dengan sirip rapuh. Itulah sebabnya corak kipas, jarak dan arah penting, dan sebabnya kami mencuci gegelung dari depan dan membersihkan belakang hanya selepas menanggalkannya. Gegelung lama yang dikendalikan dengan betul akan bertahan; yang ditembak tidak.",
       },
+      {
+        question: "Adakah cucian bertekanan merosakkan sirip gegelung?",
+        answer:
+          "Boleh, jika muncung didekatkan atau sirip sudah nipis. Cucian cekap menggunakan tekanan pada blower dan dulang saliran serta kaedah lebih lembut pada muka gegelung. Tanya mana satu digunakan di mana.",
+      },
+      {
+        question: "Adakah satu bilasan menghentikan unit membocorkan air di dalam?",
+        answer:
+          "Biasanya ya, apabila puncanya saliran tersumbat atau dulang penuh lumpur. Ia tidak membaiki dulang retak, paip tercabut atau gegelung beku, dan itulah empat kebocoran yang disenaraikan.",
+      },
     ],
     zh: [
       {
@@ -328,6 +348,16 @@ const post: BlogPost = {
       {
         question: "老盘管会被洗坏吗？",
         answer: "如果近距离用直射水柱冲脆掉的翅片，会。这正是扇形水雾、距离和方向重要的原因，也是我们只从正面洗盘管、背面要拆下来才清的原因。处理得当的旧盘管撑得住；被水柱硬冲的撑不住。",
+      },
+      {
+        question: "高压冲洗会打坏翅片吗？",
+        answer:
+          "会，如果枪嘴贴太近或翅片本来就薄。合格的清洗是把压力用在风轮和接水盘上，翅片那一面用更温和的方式。问清楚哪一处用哪种。",
+      },
+      {
+        question: "冲一次就能不再室内漏水吗？",
+        answer:
+          "多数可以，前提是排水堵了或接水盘积泥。接水盘开裂、管子脱位、翅片结冰这些它修不好 —— 那正是文里列的四种漏法。",
       },
     ],
   },
