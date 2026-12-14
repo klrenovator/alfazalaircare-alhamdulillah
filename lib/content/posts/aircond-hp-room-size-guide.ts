@@ -312,6 +312,16 @@ const post: BlogPost = {
         question: "Do these figures work for a shop-lot?",
         answer: "Only as a starting point. A shop-lot has an open frontage, a door that opens every minute and often cooking heat, so the floor-area rule breaks badly. Over 600 sq ft with an open front, plan for two units or get a heat-load calculation rather than trusting a table.",
       },
+      {
+        question: "Is a bigger unit always the safer choice?",
+        answer:
+          "No. Oversizing cools too fast, then cycles: the room gets cold, the compressor stops, the humidity stays high and the unit wears out faster. Match the room, then round up only when there is real cause.",
+      },
+      {
+        question: "Does the room's use matter as much as its size?",
+        answer:
+          "More, sometimes. A 120 sq ft room with two people and a computer needs less than the same room with six people and a west-facing window. Count the people and the glass, not only the floor area.",
+      },
     ],
     ms: [
       {
@@ -326,6 +336,16 @@ const post: BlogPost = {
         question: "Adakah angka ini sesuai untuk kedai?",
         answer: "Hanya sebagai titik permulaan. Kedai mempunyai bahagian hadapan terbuka, pintu yang dibuka setiap minit dan kerap haba memasak, jadi peraturan luas lantai gagal teruk. Melebihi 600 kaki persegi dengan hadapan terbuka, rancang dua unit atau dapatkan pengiraan beban haba daripada mempercayai jadual.",
       },
+      {
+        question: "Adakah unit lebih besar sentiasa pilihan lebih selamat?",
+        answer:
+          "Tidak. Terlalu besar menyejukkan terlalu cepat lalu berkitar: bilik sejuk, kompresor berhenti, kelembapan kekal tinggi dan unit lebih cepat haus. Padankan bilik, kemudian bundarkan ke atas hanya jika ada sebab sebenar.",
+      },
+      {
+        question: "Adakah penggunaan bilik sama penting dengan saiznya?",
+        answer:
+          "Kadang-kadang lebih. Bilik 120 kaki persegi dengan dua orang dan satu komputer perlu kurang daripada bilik sama dengan enam orang dan tingkap menghadap barat. Kira orang dan kaca, bukan hanya luas lantai.",
+      },
     ],
     zh: [
       {
@@ -339,6 +359,16 @@ const post: BlogPost = {
       {
         question: "这些数字适用于店屋吗？",
         answer: "只能当起点。店屋正面敞开、门一分钟开一次，还常有厨房热源，面积法则在这里失效得很厉害。600 平方英尺以上又敞开正面，请按两台规划，或做一次热负荷计算，而不是相信一张表。",
+      },
+      {
+        question: "买大一点总是更保险吗？",
+        answer:
+          "不是。匹数过大降温太快，然后反复起停：房间冷了、压缩机停了、湿度还高，机器反而更快磨损。先对上房间，真有理由才往上取。",
+      },
+      {
+        question: "房间的使用方式真的和面积一样重要吗？",
+        answer:
+          "有时更重要。120 平方尺、两个人一台电脑，比同样面积六个人加西晒窗要小。要算人数和玻璃，不只看楼面面积。",
       },
     ],
   },

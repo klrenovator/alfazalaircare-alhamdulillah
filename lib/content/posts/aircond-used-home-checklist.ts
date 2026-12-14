@@ -317,6 +317,16 @@ const post: BlogPost = {
         answer:
           "The coil, seen through the grille with a torch. A grey felt of dust across the fins means the last few services were filter-only, and it is the cheapest thing to fix before it becomes a compressor problem.",
       },
+      {
+        question: "The check takes ten minutes — is that enough to trust the unit?",
+        answer:
+          "It is enough to decide whether to ask for a professional inspection. Ten minutes will not find a slow leak; it will find a neglected coil, a stained ceiling, a noisy fan and a bracket that is failing.",
+      },
+      {
+        question: "Should the seller's last service invoice be part of the deal?",
+        answer:
+          "Yes, and ask for it before signing. An invoice with the date, the serials and what was done tells you whether the machine has been maintained or merely wiped down.",
+      },
     ],
     ms: [
       {
@@ -341,6 +351,16 @@ const post: BlogPost = {
         answer:
           "Gegelung, dilihat melalui gril dengan lampu suluh. Habuk kelabu tebal pada sirip bermakna beberapa servis terakhir hanya penapis, dan ia perkara paling murah untuk dibetulkan sebelum menjadi masalah kompresor.",
       },
+      {
+        question: "Semakan sepuluh minit cukup untuk mempercayai unit itu?",
+        answer:
+          "Cukup untuk memutuskan sama ada perlu pemeriksaan profesional. Sepuluh minit tidak akan menemui kebocoran perlahan; ia akan menemui gegelung terabai, siling berbekas, kipas bising dan braket yang hampir gagal.",
+      },
+      {
+        question: "Patutkah invois servis terakhir penjual menjadi sebahagian urusan?",
+        answer:
+          "Ya, dan minta sebelum menandatangani. Invois dengan tarikh, nombor siri dan kerja yang dibuat memberitahu sama ada mesin diselenggara atau hanya dilap.",
+      },
     ],
     zh: [
       {
@@ -364,6 +384,16 @@ const post: BlogPost = {
         question: "最快的「被忽视」迹象是什么？",
         answer:
           "拿手电从格栅看翅片。翅片上糊着一层灰毡，说明前几次保养只洗了滤网；这正好是最便宜就能修好的问题，别等它拖成压缩机故障。",
+      },
+      {
+        question: "十分钟的检查足以信任这台机器吗？",
+        answer:
+          "足以决定要不要请专业人士再看一遍。十分钟找不到慢漏，但找得到被荒废的翅片、天花板上的水痕、吵的风机和快撑不住的支架。",
+      },
+      {
+        question: "卖家的最后一次保养发票该写进交易吗？",
+        answer:
+          "该，而且要在签字前拿到。有日期、有机号、有做过的项目，才能看出这台机器是被保养过，还是只被擦过。",
       },
     ],
   },

@@ -228,6 +228,16 @@ const post: BlogPost = {
         answer:
           "The measured number is what carries it. A claim written as \"26°C supply air after 20 minutes\" is hard to dispute; \"not cold enough\" is a matter of opinion, and opinions do not survive a handover meeting.",
       },
+      {
+        question: "Can a defect be raised after the DLP has expired?",
+        answer:
+          "It can be raised, but it is no longer the developer's obligation. That is why the air-cond belongs on the handover list even when it runs: a unit that cools in the first week can still be short of gas by the fourth.",
+      },
+      {
+        question: "What if the developer sends their own technician?",
+        answer:
+          "Accept it, and ask for the reading, not the opinion: superheat or subcool, gas pressure, and the temperature drop across the coil. A number written on the report is what wins the argument later.",
+      },
     ],
     ms: [
       {
@@ -245,6 +255,16 @@ const post: BlogPost = {
         answer:
           "Angka yang diukur itulah yang membawanya. Tuntutan yang ditulis sebagai \"udara bekalan 26°C selepas 20 minit\" sukar dipertikaikan; \"tidak cukup sejuk\" ialah pendapat, dan pendapat tidak bertahan dalam mesyuarat serahan.",
       },
+      {
+        question: "Bolehkah kecacatan dibangkitkan selepas DLP tamat?",
+        answer:
+          "Boleh dibangkitkan, tetapi ia bukan lagi kewajipan pemaju. Sebab itulah aircond perlu ada dalam senarai serahan walaupun ia berfungsi: unit yang sejuk pada minggu pertama boleh kekurangan gas pada minggu keempat.",
+      },
+      {
+        question: "Bagaimana jika pemaju menghantar juruteknik mereka sendiri?",
+        answer:
+          "Terima, dan minta bacaan, bukan pendapat: superheat atau subcool, tekanan gas, dan penurunan suhu merentas gegelung. Nombor yang ditulis dalam laporan itulah yang menang kemudian.",
+      },
     ],
     zh: [
       {
@@ -261,6 +281,16 @@ const post: BlogPost = {
         question: "开发商不肯修我清单上的项目怎么办？",
         answer:
           "靠测出来的数字。写成「运行 20 分钟后出风 26°C」很难辩；写成「不够冷」就是观点，而观点过不了交楼会议。",
+      },
+      {
+        question: "缺陷保证期过了还能报缺陷吗？",
+        answer:
+          "可以报，但已不是发展商的责任。这也是空调必须写进交场清单的原因：第一周会冷的机器，第四周可能已经少冷媒了。",
+      },
+      {
+        question: "发展商派自己的技师来怎么办？",
+        answer:
+          "接受，但要读数，不要听说法：过热度或过冷度、冷媒压力、翅片前后的温差。写在报告上的数字，才是日后争得赢的东西。",
       },
     ],
   },

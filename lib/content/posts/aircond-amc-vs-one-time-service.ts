@@ -314,6 +314,16 @@ const post: BlogPost = {
         question: "Can I cancel a contract mid-term?",
         answer: "Ask before signing, and get the answer in writing. A provider that will not state an exit condition in the document is telling you what month eight will feel like.",
       },
+      {
+        question: "Does a contract include gas and spare parts?",
+        answer:
+          "Usually not, and the contract should say so plainly. Gas, compressors, boards and motors are normally outside the fee or capped per year. Ask what the cap is, and what happens the month you exceed it.",
+      },
+      {
+        question: "What if we use the units far less than we expected?",
+        answer:
+          "Then the contract paid for visits you did not need. That is why the annual check-in matters: a building with two lightly used units usually does better on pay-as-you-go plus one wash a year.",
+      },
     ],
     ms: [
       {
@@ -328,6 +338,16 @@ const post: BlogPost = {
         question: "Bolehkah saya membatalkan kontrak pertengahan tempoh?",
         answer: "Tanya sebelum menandatangani, dan dapatkan jawapannya secara bertulis. Penyedia yang enggan menyatakan syarat keluar dalam dokumen sedang memberitahu anda bagaimana bulan kelapan akan terasa.",
       },
+      {
+        question: "Adakah kontrak meliputi gas dan alat ganti?",
+        answer:
+          "Biasanya tidak, dan kontrak patut menyatakannya dengan jelas. Gas, kompresor, papan dan motor lazimnya di luar yuran atau dihadkan setahun. Tanya hadnya, dan apa berlaku pada bulan anda melebihinya.",
+      },
+      {
+        question: "Bagaimana jika kami menggunakan unit jauh lebih kurang daripada jangkaan?",
+        answer:
+          "Maka kontrak itu membayar lawatan yang tidak diperlukan. Sebab itulah semakan tahunan penting: bangunan dengan dua unit yang jarang digunakan biasanya lebih baik secara bayar-semasa ditambah satu cucian setahun.",
+      },
     ],
     zh: [
       {
@@ -341,6 +361,16 @@ const post: BlogPost = {
       {
         question: "可以中途取消合约吗？",
         answer: "签之前问，并且要书面答复。不愿把退出条件写进文件的供应商，等于在告诉您第八个月会是什么感觉。",
+      },
+      {
+        question: "合约含冷媒和零件吗？",
+        answer:
+          "通常不含，合约里应该写清楚。冷媒、压缩机、主板和电机一般不在年费内，或按年封顶。问清楚封顶是多少，超出的那个月怎么算。",
+      },
+      {
+        question: "如果实际用得比预期少很多呢？",
+        answer:
+          "那就是为不需要的上门付了钱。这也是年度复核的意义：只有两台轻微使用的机器，按次付费加一年一次清洗通常更划算。",
       },
     ],
   },

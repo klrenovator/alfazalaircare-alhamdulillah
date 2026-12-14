@@ -291,6 +291,16 @@ const post: BlogPost = {
         question: "Can I get a written quotation before committing?",
         answer: "Yes, and you should. A quotation that names the unit type, the service, and what is excluded is the only document that helps if the invoice arrives higher than the price you were shown.",
       },
+      {
+        question: "Who do I call when a platform's technician damages something?",
+        answer:
+          "The platform, in writing, the same day, with photographs. The marketplace is the contracting party for the booking, so the complaint goes to it, not to a technician whose full name you were never given.",
+      },
+      {
+        question: "Is a platform better for a one-off job in an unfamiliar area?",
+        answer:
+          "Often, yes. You get a vetted name without knowing the local market, and the payment trail is on record. For a building with repeated work, direct is cheaper because the margin the platform takes stops being worth paying.",
+      },
     ],
     ms: [
       {
@@ -305,6 +315,16 @@ const post: BlogPost = {
         question: "Bolehkah saya dapat sebut harga bertulis sebelum komited?",
         answer: "Boleh, dan patut. Sebut harga yang menyatakan jenis unit, servis, dan apa yang dikecualikan ialah satu-satunya dokumen yang membantu jika invois datang lebih tinggi daripada harga yang ditunjukkan.",
       },
+      {
+        question: "Siapa perlu saya hubungi jika juruteknik platform merosakkan sesuatu?",
+        answer:
+          "Platform itu, secara bertulis, pada hari yang sama, dengan gambar. Marketplace ialah pihak berkontrak untuk tempahan itu, jadi aduan pergi kepadanya, bukan kepada juruteknik yang namanya tidak pernah diberikan.",
+      },
+      {
+        question: "Adakah platform lebih baik untuk kerja sekali di kawasan yang tidak dikenali?",
+        answer:
+          "Selalunya ya. Anda dapat nama yang disaring tanpa mengenali pasaran setempat, dan jejak pembayaran tercatat. Untuk bangunan dengan kerja berulang, terus kepada operator lebih murah kerana margin platform tidak lagi berbaloi.",
+      },
     ],
     zh: [
       {
@@ -318,6 +338,16 @@ const post: BlogPost = {
       {
         question: "可以先拿到书面报价再决定吗？",
         answer: "可以，而且应该。写明机型、服务内容、以及什么不包含的报价，是账单比当初显示的价格高时，唯一帮得上您的文件。",
+      },
+      {
+        question: "平台技师弄坏东西，我该找谁？",
+        answer:
+          "找平台，当天书面提出，附照片。预约的合同方是平台，所以投诉对象是它，而不是那位你从没拿到全名的技师。",
+      },
+      {
+        question: "在不熟悉的地区只做一次，平台更合适吗？",
+        answer:
+          "常常是。你不了解当地行情时，平台给的是筛过的名字，付款也有记录。但如果是一栋要反复做事的楼，直接找营运方更便宜，因为平台的抽成不再值得付。",
       },
     ],
   },

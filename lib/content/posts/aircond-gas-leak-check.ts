@@ -298,6 +298,16 @@ const post: BlogPost = {
         question: "How long should the repair itself take?",
         answer: "A flare joint is an hour to an hour and a half including the vacuum and recharge. A coil replacement is a four-to-six-hour job on a wall unit, because the coil comes out, the circuit is opened, brazed and then tested before anything is charged.",
       },
+      {
+        question: "Can a leak be found without taking the unit apart?",
+        answer:
+          "Sometimes. A pressure test and an electronic sniffer locate most leaks on the joints and valves without opening the coil. A leak inside the coil or a concealed pipe usually needs the system opened.",
+      },
+      {
+        question: "The gas lasted three years the first time. Why only eight months now?",
+        answer:
+          "Because the first charge was the factory fill and the second was a top-up after a leak began. Time between charges shortens as the leak grows, which is why a repair is cheaper than a third top-up.",
+      },
     ],
     ms: [
       {
@@ -312,6 +322,16 @@ const post: BlogPost = {
         question: "Berapa lama pembaikan itu sendiri?",
         answer: "Sambungan flare ialah sejam hingga sejam setengah termasuk vakum dan pengisian semula. Penggantian gegelung ialah kerja empat hingga enam jam pada unit dinding, kerana gegelung dikeluarkan, litar dibuka, dipateri dan kemudian diuji sebelum apa-apa diisi.",
       },
+      {
+        question: "Bolehkah kebocoran dikesan tanpa membuka unit?",
+        answer:
+          "Kadang-kadang. Ujian tekanan dan pengesan elektronik mengesan kebanyakan kebocoran pada sambungan dan injap tanpa membuka gegelung. Kebocoran dalam gegelung atau paip tersembunyi biasanya memerlukan sistem dibuka.",
+      },
+      {
+        question: "Gas bertahan tiga tahun kali pertama. Kenapa hanya lapan bulan sekarang?",
+        answer:
+          "Kerana isian pertama ialah isian kilang dan yang kedua ialah tambahan selepas kebocoran bermula. Jarak antara isian memendek apabila kebocoran membesar, sebab itu pembaikan lebih murah daripada tambahan ketiga.",
+      },
     ],
     zh: [
       {
@@ -325,6 +345,16 @@ const post: BlogPost = {
       {
         question: "修理本身要多久？",
         answer: "喇叭口接头连同抽真空和充注，一到一小时半。壁挂机换盘管是四到六小时的工程，因为盘管要取出、回路要打开、烧焊后还要测试，才能充注。",
+      },
+      {
+        question: "不拆机器也能找到漏点吗？",
+        answer:
+          "有时可以。压力测试和电子检漏仪能在不拆翅片的情况下找到接头和阀门的漏点。翅片内部或暗管的漏，通常要把系统打开。",
+      },
+      {
+        question: "第一次冷媒用了三年，现在为什么只撑八个月？",
+        answer:
+          "因为第一次是出厂充注，第二次是漏了之后的补充。随着漏点变大，两次充注之间的时间越来越短 —— 这就是修比第三次加注便宜的原因。",
       },
     ],
   },

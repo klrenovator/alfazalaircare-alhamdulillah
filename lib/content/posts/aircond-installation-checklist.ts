@@ -247,6 +247,16 @@ const post: BlogPost = {
         question: "Does the checklist change for a cassette or a ducted unit?",
         answer: "The visible signs are similar, but the handover is longer: you should see the drain pump tested, the ceiling tiles put back the same way, and a note of which remote or wall controller serves which zone.",
       },
+      {
+        question: "What is the one check people skip that costs the most?",
+        answer:
+          "The vacuum. Ten minutes with a pump and a gauge is the difference between a system that lasts and one that fails in two years. If the installer does not connect a pump, the rest of the checklist does not matter.",
+      },
+      {
+        question: "Should I pay the balance before the unit is tested?",
+        answer:
+          "No. Run it for at least twenty minutes, check both ends for noise and water, and confirm the drain actually drains. Payment is the last step, not the middle one.",
+      },
     ],
     ms: [
       {
@@ -261,6 +271,16 @@ const post: BlogPost = {
         question: "Adakah senarai semak berubah untuk unit kaset atau bersalur?",
         answer: "Tanda yang kelihatan serupa, tetapi serah terima lebih panjang: anda patut melihat pam saliran diuji, jubin siling dipasang semula seperti asal, dan catatan remote atau pengawal dinding mana menyajikan zon mana.",
       },
+      {
+        question: "Apakah pemeriksaan yang paling kerap dilangkau dan paling mahal akibatnya?",
+        answer:
+          "Vakum. Sepuluh minit dengan pam dan tolok ialah beza antara sistem yang tahan dan yang rosak dalam dua tahun. Jika pemasang tidak menyambung pam, seluruh senarai semak tidak bermakna.",
+      },
+      {
+        question: "Patutkah saya bayar baki sebelum unit diuji?",
+        answer:
+          "Tidak. Jalankan sekurang-kurangnya dua puluh minit, periksa kedua-dua hujung untuk bunyi dan air, dan pastikan saliran benar-benar mengalir. Bayaran ialah langkah terakhir, bukan pertengahan.",
+      },
     ],
     zh: [
       {
@@ -274,6 +294,16 @@ const post: BlogPost = {
       {
         question: "卡式机或风管机的清单不一样吗？",
         answer: "看得见的标志类似，但交机更长：您应该看到排水泵被测试、天花板块按原样装回，以及一张写明哪个遥控或墙控管哪个区的记录。",
+      },
+      {
+        question: "最常被跳过、代价最大的一步是什么？",
+        answer:
+          "抽真空。抽气泵加压力表十分钟，决定这套系统能用十年还是两年就出问题。技师没接泵，清单上其他项都不必看了。",
+      },
+      {
+        question: "机器还没测试就该付尾款吗？",
+        answer:
+          "不该。至少跑二十分钟，两头都听声音、看水，确认排水真的在排。付款是最后一步，不是中间那一步。",
       },
     ],
   },
