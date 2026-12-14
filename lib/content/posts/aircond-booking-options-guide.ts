@@ -277,6 +277,16 @@ const post: BlogPost = {
         question: "Why will nobody give me an exact time?",
         answer: "Because a wash runs longer on a dirty unit, and the visit before yours is the one that decides. A window of two to three hours is honest; a precise time given a week ahead is a guess wearing a suit.",
       },
+      {
+        question: "Is a phone call still the fastest way to book?",
+        answer:
+          "For a same-day job, usually yes: the person taking the call can see the day's route. WhatsApp is better when you need to send a photo of the unit or the fault. Neither replaces writing down the address and the unit count.",
+      },
+      {
+        question: "What should I send so the quote is not changed on arrival?",
+        answer:
+          "The unit type, the number of units, the floor and whether there is lift access, and one photo of the indoor unit and one of the outdoor unit. That is enough to price the visit rather than guess at it.",
+      },
     ],
     ms: [
       {
@@ -291,6 +301,16 @@ const post: BlogPost = {
         question: "Kenapa tiada siapa boleh beri masa yang tepat?",
         answer: "Kerana cucian mengambil masa lebih lama pada unit kotor, dan lawatan sebelum anda yang menentukannya. Tetingkap dua hingga tiga jam itu jujur; masa tepat yang diberi seminggu lebih awal ialah tekaan berbaju.",
       },
+      {
+        question: "Adakah panggilan telefon masih cara terpantas untuk menempah?",
+        answer:
+          "Untuk kerja hari sama, biasanya ya: orang yang menjawab dapat melihat laluan hari itu. WhatsApp lebih baik apabila anda perlu menghantar gambar unit atau kerosakan. Kedua-duanya tidak menggantikan menulis alamat dan bilangan unit.",
+      },
+      {
+        question: "Apa yang patut saya hantar supaya sebut harga tidak berubah semasa tiba?",
+        answer:
+          "Jenis unit, bilangan unit, tingkat dan sama ada ada lif, serta satu gambar unit dalam dan satu unit luar. Itu cukup untuk menilai lawatan dan bukan meneka.",
+      },
     ],
     zh: [
       {
@@ -304,6 +324,16 @@ const post: BlogPost = {
       {
         question: "为什么没人肯给准确时间？",
         answer: "因为脏机器的清洗会拖长，而决定您这一趟的，是您前面那一趟。两到三小时的时段是诚实的；提前一周给出的精确时间，是穿了西装的猜测。",
+      },
+      {
+        question: "打电话还是最快的预约方式吗？",
+        answer:
+          "当天要做的活，通常是的：接电话的人看得到当天的路线。需要发机器或故障照片时，WhatsApp 更好。两者都替代不了把地址和台数写清楚。",
+      },
+      {
+        question: "要发什么，报价才不会到现场又变？",
+        answer:
+          "机型、台数、楼层以及有没有电梯，再各一张室内机和室外机的照片。有这些就能按实际的活报价，而不是猜。",
       },
     ],
   },

@@ -283,6 +283,16 @@ const post: BlogPost = {
         question: "The display is blank but the unit runs. Is that a fault?",
         answer: "Many units have a display-off button, and some switch it off automatically at night. If the unit cools normally and the remote still reaches it, nothing is wrong; if the remote is also ignored, treat it as a receiver or power issue.",
       },
+      {
+        question: "Does dry mode cool the room?",
+        answer:
+          "Barely. It runs the coil cold to pull moisture out while limiting fan speed, so the room feels better without dropping much in temperature. It is for humidity, not for a hot afternoon.",
+      },
+      {
+        question: "Why does the remote stop responding after a power cut?",
+        answer:
+          "Most units reset to their default mode and the remote's clock drifts. Re-send the time and the timer rather than pressing buttons at random, which on some units toggles the unit off.",
+      },
     ],
     ms: [
       {
@@ -297,6 +307,16 @@ const post: BlogPost = {
         question: "Paparan kosong tetapi unit berjalan. Adakah itu kerosakan?",
         answer: "Banyak unit ada butang matikan paparan, dan sesetengah mematikannya sendiri pada waktu malam. Jika unit menyejuk normal dan remote masih sampai, tiada apa salah; jika remote juga diabaikan, anggap ia masalah penerima atau kuasa.",
       },
+      {
+        question: "Adakah mod kering menyejukkan bilik?",
+        answer:
+          "Hampir tidak. Ia menjalankan gegelung sejuk untuk mengeluarkan lembapan sambil mengehadkan kelajuan kipas, jadi bilik terasa lebih baik tanpa suhu turun banyak. Ia untuk kelembapan, bukan untuk petang panas.",
+      },
+      {
+        question: "Kenapa alat kawalan berhenti bertindak selepas kuasa terputus?",
+        answer:
+          "Kebanyakan unit kembali ke mod lalai dan jam alat kawalan beralih. Hantar semula masa dan pemasa daripada menekan butang secara rawak, yang pada sesetengah unit mematikan unit.",
+      },
     ],
     zh: [
       {
@@ -310,6 +330,16 @@ const post: BlogPost = {
       {
         question: "显示屏黑着但机器在跑，是坏了吗？",
         answer: "很多机器有「关显示」键，有些夜里还会自动关。如果制冷正常、遥控也还指挥得动，那就没问题；如果遥控也叫不动，就按接收端或电源问题处理。",
+      },
+      {
+        question: "除湿模式会降温吗？",
+        answer:
+          "几乎不会。它让翅片变冷来抽湿，同时压低风速，所以体感好一些但温度降得不多。它是对付湿气的，不是对付炎热下午的。",
+      },
+      {
+        question: "为什么停电之后遥控失灵了？",
+        answer:
+          "多数机器会回到默认模式，遥控的时钟也跑掉了。重新设定时间和定时，别乱按 —— 有些机器会因此直接关机。",
       },
     ],
   },

@@ -283,6 +283,16 @@ const post: BlogPost = {
         question: "The unit above the cot drips. Is that dangerous?",
         answer: "It is a drain problem, not an electrical one, but it is urgent for a different reason: water on a mattress, and mould in the ceiling board above a sleeping child. Stop using the unit until it is fixed, and have the drain flushed rather than wiped.",
       },
+      {
+        question: "Is 24°C too cold for a baby's room overnight?",
+        answer:
+          "It is a reasonable target, not a rule. What matters is the airflow not pointing at the cot, the room not dropping below about 23°C, and the unit not cycling the air dry. Check the baby, not only the thermostat.",
+      },
+      {
+        question: "Should we use the air-cond or just a fan?",
+        answer:
+          "In Malaysian humidity, usually both: the unit removes the moisture that makes heat feel worse, and a fan on low moves the cooled air without pointing at the cot. A fan alone in a closed room at 32°C just moves warm air.",
+      },
     ],
     ms: [
       {
@@ -297,6 +307,16 @@ const post: BlogPost = {
         question: "Unit di atas katil bayi menitis. Adakah itu berbahaya?",
         answer: "Ia masalah saliran, bukan elektrik, tetapi ia mendesak atas sebab lain: air pada tilam, dan kulat pada papan siling di atas anak yang tidur. Berhenti menggunakan unit sehingga dibaiki, dan minta saliran dikumbah dan bukan dilap.",
       },
+      {
+        question: "Adakah 24°C terlalu sejuk untuk bilik bayi pada waktu malam?",
+        answer:
+          "Ia sasaran munasabah, bukan peraturan. Yang penting aliran udara tidak menghala ke buaian, bilik tidak turun di bawah kira-kira 23°C, dan unit tidak mengeringkan udara. Periksa bayi, bukan hanya termostat.",
+      },
+      {
+        question: "Patut kami guna aircond atau kipas sahaja?",
+        answer:
+          "Dalam kelembapan Malaysia, biasanya kedua-duanya: unit membuang lembapan yang membuat panas terasa lebih teruk, dan kipas perlahan menggerakkan udara sejuk tanpa menghala ke buaian. Kipas sahaja dalam bilik tertutup pada 32°C hanya menggerakkan udara panas.",
+      },
     ],
     zh: [
       {
@@ -310,6 +330,16 @@ const post: BlogPost = {
       {
         question: "婴儿床上方那台在滴水，危险吗？",
         answer: "是排水问题，不是电气问题，但它另有紧急之处：水会滴到床垫上，睡着的孩子头顶那块天花会发霉。修好之前先停用，而且要做的是疏通排水，不是擦一擦。",
+      },
+      {
+        question: "婴儿房整夜 24°C 会不会太冷？",
+        answer:
+          "那是合理的目标值，不是铁律。关键是风不要对着婴儿床吹、室温不要低于约 23°C、机器别把空气吹得太干。看孩子的状态，不只看恒温器。",
+      },
+      {
+        question: "该开空调还是只用风扇？",
+        answer:
+          "在马来西亚的湿度下，通常两个都要：空调去掉让人更难受的湿气，低档风扇把凉空气带动起来而不对着床吹。32°C 的密闭房间里只开风扇，只是在搅热空气。",
       },
     ],
   },
