@@ -281,6 +281,16 @@ const post: BlogPost = {
         question: "Does running the unit longer at a higher setpoint cost less than short bursts at a low one?",
         answer: "Usually yes, for a room that stays occupied. A low setpoint on a hot room drives the compressor hard from the start, and the walls and furniture then hold that heat for the rest of the evening — the same load, paid twice.",
       },
+      {
+        question: "Is it cheaper to leave an air-cond on all day than to switch it off and on?",
+        answer:
+          "Only on an inverter, and only when the room stays occupied. An inverter idling at low speed draws less than the pull-down that follows a cold start; a non-inverter gains nothing and loses on every restart.",
+      },
+      {
+        question: "Do these figures include the tiered tariff?",
+        answer:
+          "No. One flat rate is used so units can be compared honestly. Your bill is tiered, so the same kWh costs more in a high-use month. Multiply the hourly figure by your own marginal rate, not the headline one.",
+      },
     ],
     ms: [
       {
@@ -295,6 +305,16 @@ const post: BlogPost = {
         question: "Adakah berjalan lebih lama pada suhu lebih tinggi lebih murah daripada semburan pendek pada suhu rendah?",
         answer: "Biasanya ya, untuk bilik yang kekal didiami. Suhu rendah pada bilik panas memacu kompressor keras dari awal, dan dinding serta perabot kemudian menyimpan haba itu sepanjang malam — beban yang sama, dibayar dua kali.",
       },
+      {
+        question: "Adakah lebih murah biarkan aircond hidup sepanjang hari daripada tutup dan buka?",
+        answer:
+          "Hanya pada inverter, dan hanya jika bilik sentiasa diduduki. Inverter yang melahu pada kelajuan rendah menggunakan kurang daripada tarikan selepas mula sejuk; unit bukan inverter tidak untung dan rugi pada setiap permulaan semula.",
+      },
+      {
+        question: "Adakah angka ini mengambil kira tarif berperingkat?",
+        answer:
+          "Tidak. Satu kadar rata digunakan supaya unit boleh dibandingkan dengan adil. Bil anda berperingkat, jadi kWh yang sama lebih mahal pada bulan penggunaan tinggi. Darab angka sejam dengan kadar marginal anda sendiri, bukan kadar utama.",
+      },
     ],
     zh: [
       {
@@ -308,6 +328,16 @@ const post: BlogPost = {
       {
         question: "高温长时间开，真的比低温短时开省钱吗？",
         answer: "对一个一直有人的房间，通常是。热房间里设低温，压缩机一上来就满负荷，墙和家具再把那份热存一整晚 —— 同一份负荷，付两次。",
+      },
+      {
+        question: "让空调整天开着比反复开关更省吗？",
+        answer:
+          "只有变频机、而且房间一直有人时才如此。变频机低速维持的耗电低于冷启动后的拉低过程；定频机不但没好处，每次重启都更亏。",
+      },
+      {
+        question: "这些数字含阶梯电价吗？",
+        answer:
+          "不含。这里用统一费率，好让不同机型公平比较。你的电费是阶梯的，用电多的月份同样一度电更贵。请用你自己的边际电价去乘每小时数字，而不是用标价费率。",
       },
     ],
   },

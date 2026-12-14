@@ -286,6 +286,16 @@ const post: BlogPost = {
         question: "Is it safe to keep using the unit if I reset it each time?",
         answer: "No, and each reset is a test on the compressor. If the trip is a short, repeated resets stress the windings; if it is overcurrent, they heat a compressor that is already struggling. Wait for the diagnosis instead of buying a compressor.",
       },
+      {
+        question: "It trips only when the compressor starts. Is the unit or the breaker at fault?",
+        answer:
+          "Usually the unit: a failing compressor, a shorted winding or a weak start capacitor draws far more than the breaker allows. A breaker that has been tripping for months can also be tired, so test both before replacing either.",
+      },
+      {
+        question: "Can I just fit a bigger breaker?",
+        answer:
+          "No. The breaker protects the cable, not the air-cond: a bigger one lets the same fault cook the wiring instead of clearing it. If the circuit trips, the answer is a fault find, not a higher rating.",
+      },
     ],
     ms: [
       {
@@ -300,6 +310,16 @@ const post: BlogPost = {
         question: "Adakah selamat terus menggunakan unit jika saya reset setiap kali?",
         answer: "Tidak, dan setiap reset ialah ujian pada kompressor. Jika trip itu pintasan, reset berulang menekan belitan; jika ia arus berlebihan, ia memanaskan kompressor yang sudah bergelut. Tunggu diagnosis daripada membeli kompressor.",
       },
+      {
+        question: "Ia trip hanya apabila kompresor bermula. Unit atau pemutus yang rosak?",
+        answer:
+          "Biasanya unit: kompresor yang hampir rosak, belitan terpintas atau kapasitor permulaan lemah menarik jauh melebihi had pemutus. Pemutus yang berbulan-bulan trip juga boleh lemah, jadi uji kedua-duanya sebelum menukar mana-mana.",
+      },
+      {
+        question: "Bolehkah saya pasang pemutus yang lebih besar?",
+        answer:
+          "Tidak. Pemutus melindungi kabel, bukan aircond: yang lebih besar membiarkan kerosakan yang sama memasak wayar dan bukan memutuskannya. Jika litar trip, jawapannya ialah siasatan kerosakan, bukan kadaran lebih tinggi.",
+      },
     ],
     zh: [
       {
@@ -313,6 +333,16 @@ const post: BlogPost = {
       {
         question: "每次都复位，继续用安全吗？",
         answer: "不安全，每一次复位都是对压缩机的一次试验。如果跳闸是短路，反复复位在磨绕组；如果是过流，它在加热一台本来就在硬撑的压缩机。等诊断，别急着一台压缩机。",
+      },
+      {
+        question: "只在压缩机启动时跳闸，是机器还是开关的问题？",
+        answer:
+          "通常是机器：将坏的压缩机、短路的绕组或失效的启动电容，电流都远超开关的允许值。跳了几个月的开关本身也会疲乏，所以两边都要测，再决定换哪一个。",
+      },
+      {
+        question: "可以直接换一个更大的开关吗？",
+        answer:
+          "不行。开关保护的是电线，不是空调：换个更大的，同一个故障会去烧线而不跳闸。回路跳闸要查故障，不是提高额定值。",
       },
     ],
   },

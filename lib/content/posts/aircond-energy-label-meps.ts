@@ -298,6 +298,16 @@ const post: BlogPost = {
         question: "Should I pay the premium for the most efficient model?",
         answer: "If the unit runs eight hours a night all year, the premium usually pays back over five to seven years — but only if the installation is right. On a unit used two hours a day in a spare room, the premium is a donation.",
       },
+      {
+        question: "Does a higher star rating always mean a lower bill?",
+        answer:
+          "No. Stars compare units of the same capacity on a test cycle. A 5-star 1.0 HP and a 4-star 1.5 HP can cost the same to run in different rooms, because the bigger machine moves more air. Match the capacity first, then read the stars.",
+      },
+      {
+        question: "Does the label cover the outdoor unit I actually get?",
+        answer:
+          "It covers the matched pair as tested. If the installer pairs your indoor unit with a different outdoor unit or a different line set, the number on the sticker no longer describes what you bought.",
+      },
     ],
     ms: [
       {
@@ -312,6 +322,16 @@ const post: BlogPost = {
         question: "Patutkah saya bayar lebih untuk model paling cekap?",
         answer: "Jika unit berjalan lapan jam semalam sepanjang tahun, premium itu biasanya berbalik dalam lima hingga tujuh tahun — tetapi hanya jika pemasangannya betul. Pada unit yang digunakan dua jam sehari di bilik simpanan, premium itu ialah derma.",
       },
+      {
+        question: "Adakah lebih banyak bintang sentiasa bermakna bil lebih rendah?",
+        answer:
+          "Tidak. Bintang membandingkan unit dengan kapasiti sama dalam kitaran ujian. 1.0 HP 5 bintang dan 1.5 HP 4 bintang boleh sama kosnya di bilik berbeza, kerana mesin lebih besar menggerakkan lebih banyak udara. Padankan kapasiti dahulu, kemudian baca bintang.",
+      },
+      {
+        question: "Adakah label itu meliputi unit luar yang saya dapat?",
+        answer:
+          "Ia meliputi pasangan yang diuji bersama. Jika pemasang menggandingkan unit dalam anda dengan unit luar atau set paip berbeza, nombor pada pelekat tidak lagi menggambarkan apa yang anda beli.",
+      },
     ],
     zh: [
       {
@@ -325,6 +345,16 @@ const post: BlogPost = {
       {
         question: "最省电的型号值得加价吗？",
         answer: "若整年每晚开八小时，加价通常五到七年回本 —— 前提是装得好。放在客房一天开两小时的机器上，那份加价就是捐款。",
+      },
+      {
+        question: "星级越高就一定越省电费吗？",
+        answer:
+          "不一定。星级比较的是同匹数机型在测试工况下的表现。5 星 1.0 匹和 4 星 1.5 匹在不同房间里的运行成本可能一样，因为大机器送风更多。先对上匹数，再看星级。",
+      },
+      {
+        question: "标签涵盖我实际拿到的那台室外机吗？",
+        answer:
+          "它涵盖的是受测的整套配对。如果安装商把你的室内机配上别的室外机或不同的管路，贴纸上的数字就不再描述你买到的东西。",
       },
     ],
   },

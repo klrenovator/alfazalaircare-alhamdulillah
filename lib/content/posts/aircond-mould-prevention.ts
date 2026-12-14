@@ -319,6 +319,16 @@ const post: BlogPost = {
         question: "Our unit smells again two months after a wash. What is being missed?",
         answer: "Usually the drain: if water is not leaving the pan, the pan stays wet and the film rebuilds in weeks. The second possibility is a drain that discharges into the ceiling void, which keeps the space above the unit humid all year.",
       },
+      {
+        question: "Will a chemical wash stop the smell coming back?",
+        answer:
+          "It removes what is there, not what feeds it. If the room stays above roughly 60% humidity and the coil stays wet after every switch-off, mould returns in weeks. A wash every 12 to 18 months plus the fan-dry habit is what keeps it away.",
+      },
+      {
+        question: "Is the black growth on the blower dangerous?",
+        answer:
+          "It is spores and biofilm being blown into the room, and it is the usual cause of the musty smell and of morning coughs in a bedroom. It also unbalances the blower, which is why the unit gets noisier as it spreads.",
+      },
     ],
     ms: [
       {
@@ -333,6 +343,16 @@ const post: BlogPost = {
         question: "Unit kami berbau semula dua bulan selepas cucian. Apa yang terlepas?",
         answer: "Biasanya saliran: jika air tidak keluar dari dulang, dulang kekal basah dan filem itu terbina semula dalam beberapa minggu. Kemungkinan kedua ialah saliran yang dilepaskan ke dalam ruang siling, yang mengekalkan kelembapan di atas unit sepanjang tahun.",
       },
+      {
+        question: "Adakah cuci kimia menghalang bau itu kembali?",
+        answer:
+          "Ia membuang apa yang ada, bukan apa yang memberinya makan. Jika bilik kekal melebihi kira-kira 60% kelembapan dan gegelung basah selepas setiap tutup, kulat kembali dalam beberapa minggu. Cucian setiap 12 hingga 18 bulan serta tabiat keringkan dengan kipas yang menahannya.",
+      },
+      {
+        question: "Adakah kulat hitam pada blower berbahaya?",
+        answer:
+          "Ia spora dan biofilem yang ditiup ke dalam bilik, dan itulah punca biasa bau hapak serta batuk pagi di bilik tidur. Ia juga mengganggu keseimbangan blower, sebab itu unit semakin bising apabila ia merebak.",
+      },
     ],
     zh: [
       {
@@ -346,6 +366,16 @@ const post: BlogPost = {
       {
         question: "洗完两个月又有味道，漏了什么？",
         answer: "通常是排水：水没离开接水盘，盘就一直湿，膜几周内就重新长起来。第二种可能是排水排进天花夹层，让机器上方整年都是潮的。",
+      },
+      {
+        question: "化学清洗能让霉味不再回来吗？",
+        answer:
+          "它清掉已经长出来的，清不掉养它的条件。房间湿度长期高于约 60%、每次关机后翅片都湿着，霉菌几周就会回来。12 至 18 个月洗一次，加上关机前送风吹干的习惯，才守得住。",
+      },
+      {
+        question: "风轮上的黑东西危险吗？",
+        answer:
+          "那是被吹进房间的孢子与生物膜，也是霉味和卧室晨起咳嗽的常见原因。它还会让风轮失衡，所以蔓延开来时机器会越来越吵。",
       },
     ],
   },

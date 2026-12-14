@@ -307,6 +307,16 @@ const post: BlogPost = {
         question: "Why does it only make the noise at night?",
         answer: "Three reasons, and all are testable: the room is quieter so you hear it, the unit has been running for hours and something has warmed up or iced over, and demand is lower so the compressor cycles more often. Note the time in your recording and the diagnosis gets shorter.",
       },
+      {
+        question: "The noise starts only in the afternoon, what does that suggest?",
+        answer:
+          "Heat. A fan blade that has lost a balance weight, a loose bracket or a compressor working harder all become audible as the day warms up. Note the time and the outdoor temperature: it narrows the list before anyone opens the casing.",
+      },
+      {
+        question: "Can I chase a rattle myself before calling anyone?",
+        answer:
+          "For two causes, yes: press the casing to see whether the rattle stops, and check the unit sits level on its bracket. Anything inside the casing, from the blower to the motor mounts, should not be a DIY job.",
+      },
     ],
     ms: [
       {
@@ -321,6 +331,16 @@ const post: BlogPost = {
         question: "Kenapa bunyi hanya pada waktu malam?",
         answer: "Tiga sebab, dan semuanya boleh diuji: bilik lebih senyap jadi anda mendengarnya, unit sudah berjalan berjam-jam dan sesuatu sudah panas atau berais, dan permintaan lebih rendah jadi kompressor berkitar lebih kerap. Catat waktunya dalam rakaman dan diagnosis menjadi lebih pendek.",
       },
+      {
+        question: "Bunyi hanya bermula pada waktu petang, apa maksudnya?",
+        answer:
+          "Haba. Bilah kipas yang hilang pemberat imbangan, braket longgar atau kompresor yang bekerja lebih kuat semuanya kedengaran apabila hari semakin panas. Catat waktu dan suhu luar: ia menyempitkan senarai sebelum sesiapa membuka selongsong.",
+      },
+      {
+        question: "Bolehkah saya siasat bunyi berdetar sendiri sebelum memanggil?",
+        answer:
+          "Untuk dua punca, boleh: tekan selongsong untuk lihat sama ada detaran berhenti, dan periksa unit duduk rata pada braket. Apa-apa di dalam selongsong, dari blower ke tapak motor, bukan kerja sendiri.",
+      },
     ],
     zh: [
       {
@@ -334,6 +354,16 @@ const post: BlogPost = {
       {
         question: "为什么只在晚上响？",
         answer: "三个原因，都能验证：房间安静了所以您听得见；机器已经开了几个小时，某个部件热了或结了冰；负荷低，压缩机的循环次数反而更多。录音时记下时间，诊断就短一半。",
+      },
+      {
+        question: "噪音只在下午出现，说明什么？",
+        answer:
+          "说明和温度有关。风叶掉了配重、支架松了、压缩机负荷变重，都会随着白天变热而变得听得到。记下时间与室外温度，在有人拆壳之前就能把范围缩小。",
+      },
+      {
+        question: "叫人之前我可以自己先查异响吗？",
+        answer:
+          "有两种原因可以：按压外壳看异响是否停止，检查机器是否平放在支架上。壳子里面的一切 —— 从风轮到电机脚垫 —— 都不该自己动手。",
       },
     ],
   },

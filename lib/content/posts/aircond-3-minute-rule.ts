@@ -298,6 +298,16 @@ const post: BlogPost = {
         question: "The unit clicks and does nothing for three minutes, every time. Is it broken?",
         answer: "That is usually the protection working exactly as designed, especially on a unit with a short-cycle lockout. If the clicks continue after ten minutes and the outdoor fan never starts, then it is a fault — a capacitor, a board or a pressure switch.",
       },
+      {
+        question: "Does the three-minute rule apply to inverter units too?",
+        answer:
+          "Yes. Inverters soften the start, but the compressor still needs the refrigerant pressures to equalise before it restarts, so most inverters hold three minutes themselves. The rule on the remote buys nothing there: wait for the unit, not the clock.",
+      },
+      {
+        question: "Can short cycling actually break a compressor?",
+        answer:
+          "Not the first time. Repeated short cycling overheats the windings and hammers the mounts, and the damage shows up months later as a unit that trips or hums. It is the accumulation, not one mistake, that costs you.",
+      },
     ],
     ms: [
       {
@@ -312,6 +322,16 @@ const post: BlogPost = {
         question: "Unit berbunyi klik dan tidak berbuat apa-apa selama tiga minit, setiap kali. Adakah ia rosak?",
         answer: "Itu biasanya perlindungan berfungsi seperti direka, terutamanya pada unit dengan kunci kitaran pendek. Jika klik berterusan selepas sepuluh minit dan kipas luaran tidak pernah bermula, maka ia kerosakan — kapasitor, papan atau suis tekanan.",
       },
+      {
+        question: "Adakah peraturan tiga minit terpakai pada unit inverter?",
+        answer:
+          "Ya. Inverter melembutkan permulaan, tetapi kompresor masih perlu tekanan refrigeran menyamai sebelum ia bermula semula, jadi kebanyakan inverter menahan tiga minit sendiri. Peraturan pada alat kawalan tidak memberi apa-apa di situ: tunggu unit, bukan jam.",
+      },
+      {
+        question: "Bolehkah kitaran pendek benar-benar merosakkan kompresor?",
+        answer:
+          "Bukan kali pertama. Kitaran pendek berulang memanaskan belitan dan menghantam tapak, dan kerosakan muncul berbulan kemudian sebagai unit yang trip atau berdengung. Pengulangan, bukan satu kesilapan, yang merugikan.",
+      },
     ],
     zh: [
       {
@@ -325,6 +345,16 @@ const post: BlogPost = {
       {
         question: "每次关机都「咔」一声、三分钟没反应，是坏了吗？",
         answer: "那通常是保护按设计在工作，尤其是带短循环锁定的机器。如果十分钟后还在咔、室外风机始终不转，那才是故障 —— 电容、电板或压力开关。",
+      },
+      {
+        question: "变频机也需要遵守三分钟规则吗？",
+        answer:
+          "需要。变频把启动放软，但压缩机仍要等冷媒压力平衡后才能重启，多数变频机自己就守着三分钟。这时候在遥控上守毫无用处：要等机器，不是等时钟。",
+      },
+      {
+        question: "短循环真的会烧坏压缩机吗？",
+        answer:
+          "一次不会。反复短循环会让绕组过热、把减震脚震松，几个月后才以跳闸或异响的形式出现。让你花钱的是累积，不是那一次。",
       },
     ],
   },

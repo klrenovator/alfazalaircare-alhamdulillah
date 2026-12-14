@@ -301,6 +301,16 @@ const post: BlogPost = {
         question: "Does visible trunking hurt the resale value of a flat?",
         answer: "Rarely as much as an unexplained hole in the plaster does. A clean trunking run along a wall corner reads as deliberate; a badly patched concealed run reads as a problem, especially to an inspector.",
       },
+      {
+        question: "How long can the pipe run be before the unit loses cooling?",
+        answer:
+          "It depends on the model, but the manual gives a maximum and a maximum lift for a reason. Beyond roughly 15 metres, or with too many bends, capacity drops and oil return becomes unreliable. Ask for the number in the manual, not a rule of thumb.",
+      },
+      {
+        question: "Can concealed piping be added after the ceiling is up?",
+        answer:
+          "Only with damage. The honest order is pipe first, then ceiling, then paint. Opening a finished ceiling for a line set costs more than doing it once, properly, at the right stage.",
+      },
     ],
     ms: [
       {
@@ -315,6 +325,16 @@ const post: BlogPost = {
         question: "Adakah trunking kelihatan menjejaskan nilai jualan flat?",
         answer: "Jarang seburuk lubang yang tidak dijelaskan pada lepa. Laluan trunking yang kemas di sudut dinding kelihatan disengajakan; laluan tersembunyi yang ditampal teruk kelihatan seperti masalah, terutamanya kepada pemeriksa.",
       },
+      {
+        question: "Berapa panjang paip sebelum unit hilang kesejukan?",
+        answer:
+          "Bergantung pada model, tetapi manual memberi maksimum dan ketinggian maksimum atas sebab. Melebihi kira-kira 15 meter, atau dengan terlalu banyak selekoh, kapasiti menurun dan pulangan minyak menjadi tidak pasti. Minta nombor dari manual, bukan petua kasar.",
+      },
+      {
+        question: "Bolehkah paip tersembunyi ditambah selepas siling dipasang?",
+        answer:
+          "Hanya dengan kerosakan. Urutan jujur ialah paip dahulu, kemudian siling, kemudian cat. Membuka siling siap untuk set paip lebih mahal daripada melakukannya sekali, betul, pada peringkat yang tepat.",
+      },
     ],
     zh: [
       {
@@ -328,6 +348,16 @@ const post: BlogPost = {
       {
         question: "明管会不会影响转售？",
         answer: "很少比一块说不清的补墙更糟。沿墙角的整齐明管，看起来是「刻意这样做的」；补得难看的暗管，看起来像「出过问题」，验房时尤其明显。",
+      },
+      {
+        question: "管路多长机器才开始掉冷？",
+        answer:
+          "看机型，但说明书给最大值和最大提升高度是有原因的。超过约 15 米，或弯头太多，能力会下降，回油也变得不可靠。要说明书上的数字，不要口头经验值。",
+      },
+      {
+        question: "吊顶做好了还能加暗管吗？",
+        answer:
+          "只能靠破坏来做。诚实的顺序是先走管、再上吊顶、最后刷漆。为管路拆开做好的吊顶，比在正确阶段一次做好要贵得多。",
       },
     ],
   },

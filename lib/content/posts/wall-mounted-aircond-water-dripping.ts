@@ -219,6 +219,16 @@ const post: BlogPost = {
         answer:
           "Two common reasons: the drain was not proved with water after the flush, or the unit was moved slightly while the casing was off. Both are installation-side mistakes, and both are the company's job to put right, not a new fault to be quoted.",
       },
+      {
+        question: "The drip stops by itself after a while. Should I still book a visit?",
+        answer:
+          "Yes, but not urgently. A drain that clears itself is a drain that is nearly blocked, and it will wet the wall again on the next humid week. Ask for the drain to be flushed and the pan cleaned, not just the filter.",
+      },
+      {
+        question: "Water is coming from the outdoor unit, is that normal?",
+        answer:
+          "Condensate from the outdoor coil is normal on a humid day, in small amounts. A steady stream, or water from the indoor unit's casing, points to a drain or a frozen coil and needs a visit.",
+      },
     ],
     ms: [
       {
@@ -236,6 +246,16 @@ const post: BlogPost = {
         answer:
           "Dua sebab biasa: saliran tidak dibuktikan dengan air selepas dibilas, atau unit tersentuh sedikit semasa selongsong dibuka. Kedua-duanya kesilapan pihak pemasangan, dan kedua-duanya tanggungjawab syarikat untuk membetulkan, bukan kerosakan baharu untuk disebut harga.",
       },
+      {
+        question: "Titisan berhenti sendiri selepas beberapa ketika. Perlu saya tetap tempah lawatan?",
+        answer:
+          "Ya, tetapi tidak mendesak. Saliran yang membersihkan sendiri ialah saliran yang hampir tersumbat, dan ia akan membasahi dinding semula pada minggu lembap berikutnya. Minta saliran dibilas dan dulang dicuci, bukan hanya penapis.",
+      },
+      {
+        question: "Air keluar dari unit luar, adakah itu normal?",
+        answer:
+          "Kondensat dari gegelung luar normal pada hari lembap, dalam jumlah kecil. Aliran berterusan, atau air dari selongsong unit dalam, menunjuk kepada saliran atau gegelung beku dan memerlukan lawatan.",
+      },
     ],
     zh: [
       {
@@ -252,6 +272,16 @@ const post: BlogPost = {
         question: "为什么上次保养之后才开始滴？",
         answer:
           "两个常见原因：冲完排水没有倒水验证，或者拆外壳时机器被碰歪了一点。两者都是施工方的失误，属于该由公司修好的范围，不是可以拿来报价的新故障。",
+      },
+      {
+        question: "滴水过一阵子自己停了，还需要约人吗？",
+        answer:
+          "要，但不急。会自己停的排水就是快堵住的排水，下个潮湿的星期还会再弄湿墙面。要求冲洗排水管、清洗接水盘，而不是只洗滤网。",
+      },
+      {
+        question: "室外机在滴水，正常吗？",
+        answer:
+          "潮湿天室外翅片有少量冷凝水是正常的。持续的水流，或水从室内机外壳出来，说明排水有问题或翅片结冰，需要上门。",
       },
     ],
   },

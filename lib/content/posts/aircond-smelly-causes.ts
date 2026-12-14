@@ -265,6 +265,16 @@ const post: BlogPost = {
         question: "The smell is only in one room, and that unit is off. What is it?",
         answer: "Then it is probably not the unit. Check the drain from the floor above, a bathroom extractor that discharges into the ceiling void, a floor trap that has dried out, or standing water under a sink. If it persists with the unit switched off at the breaker, the air-cond is not the source and washing it will not help.",
       },
+      {
+        question: "The smell goes away after ten minutes of running. Does it still need work?",
+        answer:
+          "Yes. That pattern is mould on the coil drying out as the unit runs. It returns every time the unit sits wet. Cleaning the coil and the pan, then drying with the fan, breaks the cycle.",
+      },
+      {
+        question: "Can a spray or a fragrance puck fix the smell?",
+        answer:
+          "For a week, at best. Fragrance covers the source and adds moisture; the biofilm underneath keeps growing. If a product claims to clean without water, ask what happens to what it loosens.",
+      },
     ],
     ms: [
       {
@@ -279,6 +289,16 @@ const post: BlogPost = {
         question: "Bau hanya di satu bilik, dan unit bilik itu dimatikan. Apa itu?",
         answer: "Maka ia mungkin bukan unit itu. Periksa saliran dari tingkat atas, pengekstrak bilik air yang melepaskan ke dalam siling, perangkap lantai yang sudah kering, atau air bertakung di bawah sinki. Jika ia kekal walaupun unit dimatikan pada pemutus, aircond bukan puncanya dan mencucinya tidak akan membantu.",
       },
+      {
+        question: "Bau hilang selepas sepuluh minit unit berjalan. Masih perlu kerja?",
+        answer:
+          "Ya. Corak itu ialah kulat pada gegelung yang mengering apabila unit berjalan. Ia kembali setiap kali unit dibiarkan basah. Membersihkan gegelung dan dulang, kemudian mengeringkan dengan kipas, memutuskan kitaran itu.",
+      },
+      {
+        question: "Bolehkah semburan atau pewangi menyelesaikan bau itu?",
+        answer:
+          "Paling lama seminggu. Pewangi menutup sumber dan menambah lembapan; biofilem di bawahnya terus membesar. Jika produk mendakwa membersihkan tanpa air, tanya apa jadi kepada kotoran yang dilepaskannya.",
+      },
     ],
     zh: [
       {
@@ -292,6 +312,16 @@ const post: BlogPost = {
       {
         question: "只有一个房间有味道，而那台的机器是关着的？",
         answer: "那大概率不是它。检查楼上的排水、把废气排进天花夹层的浴室抽风机、已经干涸的地漏，或洗手盆下面的积水。如果关掉电闸后味道仍在，冷气不是源头，洗它也没用。",
+      },
+      {
+        question: "异味开十分钟就没了，还需要处理吗？",
+        answer:
+          "需要。这个规律说明翅片上有霉菌，机器一跑就把它吹干。每次湿着停机它都会回来。洗翅片和接水盘，再用送风吹干，才算断了循环。",
+      },
+      {
+        question: "喷剂或香氛能解决异味吗？",
+        answer:
+          "最多撑一个星期。香氛只是盖住来源，还添了湿气；里面的生物膜照长。标榜不用水就能清洗的产品，要问它松脱下来的东西最后去了哪里。",
       },
     ],
   },

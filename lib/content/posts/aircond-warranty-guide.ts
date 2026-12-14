@@ -312,6 +312,16 @@ const post: BlogPost = {
         question: "What if the drain drips again after a month?",
         answer: "After the month, it is a new visit rather than a warranty claim, and that is worth knowing before it happens. It is also why we flush the drain during a wash rather than wiping the pan — a drain that has been flushed properly rarely comes back within the month.",
       },
+      {
+        question: "Does servicing by an independent technician void the manufacturer warranty?",
+        answer:
+          "Not by law, if the work is competent and documented. What voids a claim is damage caused by the work, or a missing service record at the moment you claim. Keep the invoice with the date, the serial number and what was done.",
+      },
+      {
+        question: "What is normally excluded from an installation warranty?",
+        answer:
+          "Cosmetic damage, damage by other trades after handover, water staining from a drain the owner asked to be routed a certain way, and anything caused by a power surge. Ask for the exclusion list in writing before work starts.",
+      },
     ],
     ms: [
       {
@@ -326,6 +336,16 @@ const post: BlogPost = {
         question: "Bagaimana jika saliran menitis semula selepas sebulan?",
         answer: "Selepas sebulan, ia lawatan baharu dan bukan tuntutan waranti, dan itu wajar diketahui sebelum berlaku. Itulah juga sebabnya kami mengumbah saliran semasa cucian dan bukan sekadar mengelap dulang — saliran yang dikumbah betul jarang kembali dalam bulan itu.",
       },
+      {
+        question: "Adakah servis oleh juruteknik bebas membatalkan waranti pengeluar?",
+        answer:
+          "Bukan di sisi undang-undang, jika kerja dilakukan dengan cekap dan didokumenkan. Yang membatalkan tuntutan ialah kerosakan akibat kerja itu, atau tiada rekod servis ketika anda menuntut. Simpan invois dengan tarikh, nombor siri dan kerja yang dibuat.",
+      },
+      {
+        question: "Apa yang biasanya dikecualikan daripada waranti pemasangan?",
+        answer:
+          "Kerosakan kosmetik, kerosakan oleh tukang lain selepas serahan, kesan air daripada laluan saliran yang diminta pemilik, dan apa-apa akibat lonjakan kuasa. Minta senarai pengecualian secara bertulis sebelum kerja bermula.",
+      },
     ],
     zh: [
       {
@@ -339,6 +359,16 @@ const post: BlogPost = {
       {
         question: "一个月后排水又滴怎么办？",
         answer: "过了一个月，那是新的上门，不是保修索赔 —— 这点最好事先知道。这也是我们在清洗时疏通排水、而不是只擦接水盘的原因：真正通过了的排水，很少在一个月内回来。",
+      },
+      {
+        question: "找独立技师保养会让原厂保修失效吗？",
+        answer:
+          "依法不会 —— 前提是做得合格、有记录。真正会让索赔失效的，是这项工作造成的损坏，或者索赔时拿不出保养记录。发票上要有日期、机号和做过的项目。",
+      },
+      {
+        question: "安装保修通常不含什么？",
+        answer:
+          "外观损伤、交场后其他工种造成的损坏、因业主要求走某条排水线而留下的水痕，以及雷击或电压冲击造成的故障。开工前把除外清单要到手写下来。",
       },
     ],
   },

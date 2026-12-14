@@ -322,6 +322,16 @@ const post: BlogPost = {
         question: "Our unit sits on a ledge four floors up. Will technicians refuse it?",
         answer: "Some will, and it is better to ask before booking than on the day. Ledge access needs a second person and fall protection, which changes the crew size but not the price per unit. We confirm the anchor point with management before the visit.",
       },
+      {
+        question: "Can the outdoor unit go on the roof?",
+        answer:
+          "It can, but the pipe run and the pump height matter. Every extra metre of lift and of pipe costs capacity, and a roof that heats to 50°C makes the condenser work harder all afternoon. It is a last choice, not a first.",
+      },
+      {
+        question: "Does shading the outdoor unit make it quieter?",
+        answer:
+          "It makes it work less, which is usually the same thing. A unit in direct afternoon sun runs at higher pressure and higher fan speed; a simple shade that still leaves the airflow clear lowers both.",
+      },
     ],
     ms: [
       {
@@ -336,6 +346,16 @@ const post: BlogPost = {
         question: "Unit kami di birai tingkat empat. Adakah juruteknik menolaknya?",
         answer: "Ada yang menolak, dan lebih baik bertanya sebelum menempah daripada pada hari itu. Akses birai memerlukan orang kedua dan perlindungan jatuh, yang mengubah saiz krew tetapi bukan harga seunit. Kami sahkan titik sauh dengan pengurusan sebelum lawatan.",
       },
+      {
+        question: "Bolehkah unit luar diletakkan di atas bumbung?",
+        answer:
+          "Boleh, tetapi panjang paip dan ketinggian pam penting. Setiap meter tambahan angkat dan paip mengurangkan kapasiti, dan bumbung yang panas hingga 50°C membuat kondenser bekerja lebih kuat sepanjang petang. Ia pilihan terakhir, bukan pertama.",
+      },
+      {
+        question: "Adakah memberi naungan kepada unit luar menjadikannya lebih senyap?",
+        answer:
+          "Ia mengurangkan kerja unit, yang biasanya perkara sama. Unit di bawah matahari petang terus beroperasi pada tekanan dan kelajuan kipas lebih tinggi; naungan ringkas yang tidak menghalang aliran udara menurunkan kedua-duanya.",
+      },
     ],
     zh: [
       {
@@ -349,6 +369,16 @@ const post: BlogPost = {
       {
         question: "我们的机器在四楼的窄檐上，技师会拒接吗？",
         answer: "有人会，所以预约前问清楚，比当天才知道好。机位作业需要第二个人和防坠装备，这会改变人手，但不改变单台价格。我们会在上门前和管理处确认锚点。",
+      },
+      {
+        question: "室外机可以放到屋顶吗？",
+        answer:
+          "可以，但管长和泵送高度很关键。每多一米提升和管长都在吃掉能力，而屋顶下午能热到 50°C，冷凝器整个下午都更吃力。这是最后的选择，不是首选。",
+      },
+      {
+        question: "给室外机遮阴会让它更安静吗？",
+        answer:
+          "会，因为它没那么吃力，通常是一回事。被西晒直射的机器压力更高、风机转速更高；一个不挡风的简单遮阳棚把两者都降下来。",
       },
     ],
   },

@@ -289,6 +289,16 @@ const post: BlogPost = {
         question: "The old unit worked on this wiring for years. Why is it a problem now?",
         answer: "Because a new unit may draw more, and because wiring ages: insulation hardens, terminals loosen and heat. A circuit that carried a smaller load for a decade can still fail its first month with a larger one, which is why the check happens before, not after.",
       },
+      {
+        question: "My unit is only 1.0 HP, does it still need its own circuit?",
+        answer:
+          "Yes. A dedicated circuit is about the fault path, not the load: on a shared circuit the air-cond's start-up surge trips everything else and the wiring heats with whatever else is running. Capacity sizes the cable, not whether the circuit exists.",
+      },
+      {
+        question: "What does the earth wire actually do?",
+        answer:
+          "It gives fault current a low-resistance path back to the board so the breaker trips instead of the casing going live. Without it an RCD cannot protect you, and on a metal-cased outdoor unit that is the difference between a trip and a shock.",
+      },
     ],
     ms: [
       {
@@ -303,6 +313,16 @@ const post: BlogPost = {
         question: "Unit lama berfungsi pada pendawaian ini bertahun-tahun. Kenapa ia masalah sekarang?",
         answer: "Kerana unit baharu mungkin menarik lebih banyak arus, dan kerana pendawaian menua: penebat mengeras, terminal longgar dan panas. Litar yang membawa beban lebih kecil selama sedekad masih boleh gagal pada bulan pertama dengan beban lebih besar, sebab itulah pemeriksaan dibuat sebelum, bukan selepas.",
       },
+      {
+        question: "Unit saya hanya 1.0 HP, masih perlu litar sendiri?",
+        answer:
+          "Ya. Litar khas adalah tentang laluan kerosakan, bukan beban: pada litar kongsi, lonjakan permulaan aircond mengetipkan peralatan lain dan wayar turut panas dengan beban lain. Kapasiti menentukan saiz kabel, bukan sama ada litar itu perlu.",
+      },
+      {
+        question: "Apa fungsi sebenar wayar bumi?",
+        answer:
+          "Ia memberi arus kerosakan laluan rendah rintangan kembali ke papan supaya pemutus trip, bukan selongsong menjadi hidup. Tanpanya RCD tidak dapat melindungi anda, dan pada unit luar berselongsong logam itulah beza antara trip dan kejutan.",
+      },
     ],
     zh: [
       {
@@ -316,6 +336,16 @@ const post: BlogPost = {
       {
         question: "旧机在这套线路上用了好多年，为什么现在成问题？",
         answer: "因为新机可能更吃电，也因为线路会老：绝缘变硬、端子松了会发热。一条扛了十年小负荷的回路，换上大负荷后第一个月照样可能出事 —— 所以检查要在装之前，不在之后。",
+      },
+      {
+        question: "只是 1.0 匹，还需要独立回路吗？",
+        answer:
+          "需要。独立回路管的是故障路径，不是负载：并用的回路上，空调启动的冲击会把别的东西一起跳掉，电线也会随其他负载发热。匹数决定线径，不决定这条回路该不该存在。",
+      },
+      {
+        question: "地线到底起什么作用？",
+        answer:
+          "它给故障电流一条低电阻的路回到配电箱，让开关跳闸，而不是让外壳带电。没有它漏电保护也保不了你；对金属外壳的室外机，这就是跳闸与触电的区别。",
       },
     ],
   },

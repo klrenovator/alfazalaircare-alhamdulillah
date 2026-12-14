@@ -308,6 +308,16 @@ const post: BlogPost = {
         question: "The technician says it cannot be repaired without opening it. Is that acceptable?",
         answer: "No. A diagnosis before a quotation is the whole job: pressures, insulation test, capacitor reading, coil condition. If nothing was measured, you have been given an opinion, and a second opinion costs RM 120 rather than a new unit.",
       },
+      {
+        question: "The repair is half the price of a new unit. Which is the better decision?",
+        answer:
+          "Look at age and refrigerant first. An R22 unit needing a compressor is money into a machine that cannot be re-gassed later; a five-year-old R32 unit needing a fan motor is a cheap extension of its life.",
+      },
+      {
+        question: "Does a failed compressor always mean replace the whole system?",
+        answer:
+          "No, but often the same thing in practice. The compressor is the most expensive part, the system has to be opened and re-charged, and the rest of the machine is usually the same age. Get both numbers before deciding.",
+      },
     ],
     ms: [
       {
@@ -322,6 +332,16 @@ const post: BlogPost = {
         question: "Juruteknik kata ia tidak boleh dibaiki tanpa membukanya. Adakah itu wajar?",
         answer: "Tidak. Diagnosis sebelum sebut harga ialah keseluruhan kerja itu: tekanan, ujian penebat, bacaan kapasitor, keadaan gegelung. Jika tiada apa diukur, anda diberi pendapat, dan pendapat kedua berharga RM 120 dan bukan sebuah unit baharu.",
       },
+      {
+        question: "Kos pembaikan separuh harga unit baru. Mana lebih baik?",
+        answer:
+          "Lihat umur dan refrigeran dahulu. Unit R22 yang perlukan kompresor ialah wang ke dalam mesin yang tidak boleh diisi gas semula nanti; unit R32 lima tahun yang perlukan motor kipas ialah lanjutan hayat yang murah.",
+      },
+      {
+        question: "Adakah kompresor rosak sentiasa bermakna ganti seluruh sistem?",
+        answer:
+          "Tidak, tetapi selalunya begitu dalam praktik. Kompresor ialah bahagian termahal, sistem perlu dibuka dan diisi semula, dan seluruh mesin biasanya seusia. Dapatkan kedua-dua angka sebelum memutuskan.",
+      },
     ],
     zh: [
       {
@@ -335,6 +355,16 @@ const post: BlogPost = {
       {
         question: "师傅说「不拆开就判断不了」，这说得通吗？",
         answer: "说不通。报价之前的诊断就是整份工作：压力、绝缘测试、电容读数、盘管状况。什么都没量，您拿到的是意见；第二个意见要 RM 120，而不是一台新机。",
+      },
+      {
+        question: "维修费是新机的一半，该修还是换？",
+        answer:
+          "先看机龄和冷媒。R22 的机器要换压缩机，等于往一台以后无法再充注冷媒的机器里投钱；五年新的 R32 只要换风机电机，是便宜的延寿。",
+      },
+      {
+        question: "压缩机坏了就一定要整套换掉吗？",
+        answer:
+          "不一定，但实务上常常等于如此。压缩机是最贵的部件，系统要拆开重新充注，机器其余部分通常同样老旧。两个报价都拿到再决定。",
       },
     ],
   },

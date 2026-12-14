@@ -219,6 +219,16 @@ const post: BlogPost = {
         answer:
           "It depends on the model, and the manual states it — typically around 250–300mm for the casing plus room for the drain to fall or a pump to sit. Measure the void before choosing, not after.",
       },
+      {
+        question: "Can a 4-way cassette be turned into a 1-way by closing the vents?",
+        answer:
+          "Not properly. The louvres are shaped to throw air in a pattern, and closing two of them raises the static pressure the fan was not set for. You get a noisier unit and a room that still cools unevenly.",
+      },
+      {
+        question: "Does a cassette always need a drain pump?",
+        answer:
+          "Not always, but usually in a shoplot or condo where the drain cannot fall to an outside wall. Where a natural fall exists, a pump is one more thing to fail; where it does not, a pump is the only reason the unit can hang there.",
+      },
     ],
     ms: [
       {
@@ -236,6 +246,16 @@ const post: BlogPost = {
         answer:
           "Ia bergantung pada model, dan manual menyatakannya — biasanya sekitar 250–300mm untuk selongsong serta ruang untuk saliran menurun atau pam. Ukur ruang itu sebelum memilih, bukan selepas.",
       },
+      {
+        question: "Bolehkah cassette 4-hala dijadikan 1-hala dengan menutup penyekat?",
+        answer:
+          "Tidak dengan betul. Penyekat dibentuk untuk melempar udara dalam corak tertentu, dan menutup dua daripadanya menaikkan tekanan statik yang kipas tidak ditetapkan untuknya. Anda dapat unit lebih bising dan bilik yang masih tidak sekata.",
+      },
+      {
+        question: "Adakah cassette sentiasa memerlukan pam saliran?",
+        answer:
+          "Tidak selalu, tetapi biasanya di shoplot atau kondo yang salirannya tidak boleh jatuh ke dinding luar. Jika ada kejatuhan semula jadi, pam hanyalah satu lagi bahagian yang boleh rosak; jika tiada, pam itulah sebab unit boleh digantung di situ.",
+      },
     ],
     zh: [
       {
@@ -252,6 +272,16 @@ const post: BlogPost = {
         question: "卡式机需要多深的天花？",
         answer:
           "看机型，手册上写着 —— 一般电壳本体要 250–300mm 左右，另外还要留出排水找坡或者放泵的空间。选型之前量，不是装完再量。",
+      },
+      {
+        question: "可以把四向天花机关掉两个出风口当单向用吗？",
+        answer:
+          "不行。导风叶片是按特定气流形状做的，关掉两个会让风机在设计之外的高静压下工作。结果只是更吵，房间照样不均衡。",
+      },
+      {
+        question: "天花机一定要装排水泵吗？",
+        answer:
+          "不一定，但在排水无法自然落到外墙的店铺或公寓里通常要装。有自然落差时，泵是多一个会坏的零件；没有落差时，泵是这台机器能挂在那里的唯一原因。",
       },
     ],
   },
