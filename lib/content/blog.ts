@@ -712,6 +712,16 @@ const legacyPosts: BlogPost[] = [
         question: "Will an overhaul damage an old coil?",
         answer: "It can, if it is done carelessly. Old aluminium fins are brittle and a coil that has been eaten thin by years of unneutralised chemical can fail during handling. That is one of the reasons we inspect and pressure-test before quoting an overhaul rather than after.",
       },
+      {
+        question: "If the overhaul is better, why not do it every time?",
+        answer:
+          "Because it costs two to three times a wash and the coil has to come out of the unit. On a clean unit that is money and risk for nothing. An overhaul earns its place when a wash no longer holds.",
+      },
+      {
+        question: "Can a unit be washed and overhauled on the same visit?",
+        answer:
+          "It can, but ask what the second one adds. If the coil is coming out anyway, the wash is inside the overhaul, and a line for both on one invoice should be explained, not assumed.",
+      },
     ],
     ms: [
       {
@@ -726,6 +736,16 @@ const legacyPosts: BlogPost[] = [
         question: "Adakah overhaul merosakkan gegelung lama?",
         answer: "Boleh, jika dilakukan dengan cuai. Sirip aluminium lama rapuh dan gegelung yang telah menipis akibat bahan kimia tidak dineutralkan selama bertahun-tahun boleh gagal semasa dikendalikan. Itulah salah satu sebab kami memeriksa dan menguji tekanan sebelum menyebut harga overhaul, bukan selepas.",
       },
+      {
+        question: "Jika overhaul lebih baik, kenapa tidak buat setiap kali?",
+        answer:
+          "Kerana kosnya dua hingga tiga kali cucian dan gegelung perlu dikeluarkan. Pada unit yang bersih itu wang dan risiko tanpa faedah. Overhaul berbaloi apabila cucian tidak lagi bertahan.",
+      },
+      {
+        question: "Bolehkah unit dicuci dan di-overhaul dalam lawatan sama?",
+        answer:
+          "Boleh, tetapi tanya apa yang ditambah oleh yang kedua. Jika gegelung memang dikeluarkan, cucian berada di dalam overhaul, dan dua baris pada satu invois patut dijelaskan, bukan diandaikan.",
+      },
     ],
     zh: [
       {
@@ -739,6 +759,16 @@ const legacyPosts: BlogPost[] = [
       {
         question: "大修会弄坏旧盘管吗？",
         answer: "手法粗就会。老旧铝翅片变脆，被多年未中和的药水吃薄的盘管，在搬动时确实可能坏掉。这也是我们先检查、先做压力测试、再报大修价的原因。",
+      },
+      {
+        question: "既然大修更彻底，为什么不每次都做？",
+        answer:
+          "因为费用是清洗的两到三倍，而且要把翅片拆出来。干净的机器上，那是白花的钱和白担的风险。清洗撑不住的时候，大修才值。",
+      },
+      {
+        question: "可以在同一次上门里既清洗又大修吗？",
+        answer:
+          "可以，但要问第二项到底加了什么。翅片既然要拆，清洗就已经含在大修里；一张单上收两笔，应该被解释，而不是被默认。",
       },
     ],
   },
@@ -1017,6 +1047,16 @@ const legacyPosts: BlogPost[] = [
         question: "My unit is R22 — will parts and gas still be available in five years?",
         answer: "Gas, increasingly expensive and increasingly restricted; parts, thinning every year. That is the honest outlook, and it is why we advise against spending heavily on an R22 machine that is already past ten years. A repair that costs half a new unit on R22 usually is not money well spent.",
       },
+      {
+        question: "Can a unit be topped up with whatever gas the technician brings?",
+        answer:
+          "No. Each refrigerant has its own pressure and oil, and mixing them ruins the compressor. Ask what is in your system (it is on the outdoor unit's nameplate) and check that the cylinder matches.",
+      },
+      {
+        question: "Is R22 illegal to service in Malaysia now?",
+        answer:
+          "Servicing existing R22 equipment is not banned, but the refrigerant is being phased down and is increasingly expensive and hard to source. That arithmetic is what makes a repair on an old R22 unit a poor bet.",
+      },
     ],
     ms: [
       {
@@ -1031,6 +1071,16 @@ const legacyPosts: BlogPost[] = [
         question: "Unit saya R22 — adakah gas dan alat ganti masih ada dalam lima tahun?",
         answer: "Gas, semakin mahal dan semakin terhad; alat ganti, semakin nipis setiap tahun. Itulah gambaran jujur, dan sebabnya kami menasihatkan supaya tidak berbelanja besar pada mesin R22 yang sudah melebihi sepuluh tahun. Pembaikan yang menelan separuh harga unit baharu pada R22 biasanya bukan wang yang berbaloi.",
       },
+      {
+        question: "Bolehkah unit ditambah dengan apa-apa gas yang dibawa juruteknik?",
+        answer:
+          "Tidak. Setiap refrigeran mempunyai tekanan dan minyak sendiri, dan mencampurkannya merosakkan kompresor. Tanya apa yang ada dalam sistem anda (tertulis pada plat unit luar) dan pastikan silinder sepadan.",
+      },
+      {
+        question: "Adakah R22 haram untuk diservis di Malaysia sekarang?",
+        answer:
+          "Servis peralatan R22 sedia ada tidak diharamkan, tetapi refrigeran itu sedang dikurangkan dan semakin mahal serta sukar diperoleh. Kiraan itulah yang membuat pembaikan pada unit R22 lama kurang berbaloi.",
+      },
     ],
     zh: [
       {
@@ -1044,6 +1094,16 @@ const legacyPosts: BlogPost[] = [
       {
         question: "我的机器是 R22，五年后还有冷媒和零件吗？",
         answer: "冷媒会越来越贵、越来越受限；零件会一年比一年薄。这是诚实的判断，也是我们不建议在已经超过十年的 R22 机器上大把花钱的原因。花掉半台新机价钱的 R22 维修，通常不划算。",
+      },
+      {
+        question: "技师带什么冷媒来都可以加吗？",
+        answer:
+          "不行。每种冷媒有自己的压力和冷冻油，混了会毁压缩机。问清楚你的系统里是哪种（室外机铭牌上写着），再看钢瓶对不对得上。",
+      },
+      {
+        question: "现在马来西亚保养 R22 机器违法吗？",
+        answer:
+          "保养已有的 R22 设备不违法，但这种冷媒正在被削减，越来越贵也越来越难拿。正是这笔账，让老 R22 机器的维修变得不划算。",
       },
     ],
   },
@@ -1306,6 +1366,16 @@ const legacyPosts: BlogPost[] = [
         question: "How often does a unit need the chemical wash rather than the basic one?",
         answer: "On most Malaysian homes, once a year for the home wash and a basic rinse in between if the unit runs hard. A unit near a road or a site, or one that smells within months of a wash, tends to need the deeper job each time.",
       },
+      {
+        question: "How do I know which one my unit needs right now?",
+        answer:
+          "Look at the coil through the grille and listen at start-up. Grey felt across the fins, a musty smell or weak airflow that a filter wash did not fix means a chemical wash. Clogged filters and a dirty pan mean a basic service.",
+      },
+      {
+        question: "Can a basic service be enough for a unit in a rented room?",
+        answer:
+          "Often yes, if the unit is a few years old and the room is not humid. The honest test is quarterly: if the smell returns before the next visit, the unit has moved past a basic service.",
+      },
     ],
     ms: [
       {
@@ -1320,6 +1390,16 @@ const legacyPosts: BlogPost[] = [
         question: "Berapa kerap unit perlukan cucian kimia dan bukan yang asas?",
         answer: "Pada kebanyakan rumah di Malaysia, sekali setahun untuk cucian rumah dan bilasan asas di antaranya jika unit berjalan kuat. Unit berhampiran jalan atau tapak, atau yang berbau dalam beberapa bulan selepas cucian, cenderung perlukan kerja lebih mendalam setiap kali.",
       },
+      {
+        question: "Bagaimana saya tahu unit saya perlukan yang mana sekarang?",
+        answer:
+          "Lihat gegelung melalui gril dan dengar ketika mula. Habuk kelabu pada sirip, bau hapak atau aliran lemah yang tidak hilang selepas cuci penapis bermakna cuci kimia. Penapis tersumbat dan dulang kotor bermakna servis biasa.",
+      },
+      {
+        question: "Cukupkah servis biasa untuk unit di bilik sewa?",
+        answer:
+          "Selalunya ya, jika unit berusia beberapa tahun dan bilik tidak lembap. Ujian jujurnya setiap suku tahun: jika bau kembali sebelum lawatan seterusnya, unit sudah melepasi servis biasa.",
+      },
     ],
     zh: [
       {
@@ -1333,6 +1413,16 @@ const legacyPosts: BlogPost[] = [
       {
         question: "多久需要化学清洗，而不是基本保养？",
         answer: "马来西亚多数家庭：一年一次化学清洗，中间加一次基本冲洗（如果开得凶）。靠马路或工地的、或者洗完几个月又有味道的，往往每次都该做深的那一件。",
+      },
+      {
+        question: "怎么知道机器现在该做哪一种？",
+        answer:
+          "从格栅看翅片，开机时听。翅片上糊着灰毡、有霉味、或洗过滤网后风还是弱，就是化学清洗。滤网堵、接水盘脏，常规保养就够。",
+      },
+      {
+        question: "出租房的机器做常规保养够吗？",
+        answer:
+          "机器只用了几年、房间也不潮的话，通常够。诚实的判断是按季度看：下一次上门之前味道就回来了，说明它已经超出常规保养的范围。",
       },
     ],
   },
@@ -1619,6 +1709,16 @@ const legacyPosts: BlogPost[] = [
         question: "Should the workshop come back for free?",
         answer: "If the visit was for a no-cooling complaint and nothing was measured, yes — a wash was sold as a diagnosis. If you booked a wash and the problem is gas or a failing part, the return is a new job, and the quotation should have said so at booking.",
       },
+      {
+        question: "Can a service itself cause a unit to stop cooling?",
+        answer:
+          "It can: a dislodged sensor, a wire left unclipped, a drain pump unplugged or a valve not reopened after a pump-down. That is why the first call is to the operator who did the work, not to a new one.",
+      },
+      {
+        question: "How soon should I call back?",
+        answer:
+          "Within 48 hours, while the visit is fresh and the paperwork is open. A week later it becomes a new fault on both sides, and the second technician will tell you so.",
+      },
     ],
     ms: [
       {
@@ -1633,6 +1733,16 @@ const legacyPosts: BlogPost[] = [
         question: "Patutkah bengkel kembali secara percuma?",
         answer: "Jika lawatan itu untuk aduan tidak sejuk dan tiada apa diukur, ya — cucian dijual sebagai diagnosis. Jika anda menempah cucian dan masalahnya gas atau alat yang gagal, kepulangan itu kerja baharu, dan sebut harga sepatutnya menyatakannya semasa tempahan.",
       },
+      {
+        question: "Bolehkah servis itu sendiri menyebabkan unit tidak sejuk?",
+        answer:
+          "Boleh: sensor tersasar, wayar tidak diklip, pam saliran tercabut atau injap tidak dibuka semula selepas pump-down. Sebab itulah panggilan pertama kepada operator yang membuat kerja itu, bukan yang baru.",
+      },
+      {
+        question: "Berapa cepat saya patut menelefon semula?",
+        answer:
+          "Dalam 48 jam, selagi lawatan masih baru dan dokumen masih terbuka. Seminggu kemudian ia menjadi kerosakan baru bagi kedua-dua pihak, dan juruteknik kedua akan memberitahu anda begitu.",
+      },
     ],
     zh: [
       {
@@ -1646,6 +1756,16 @@ const legacyPosts: BlogPost[] = [
       {
         question: "工场该免费回来吗？",
         answer: "如果这趟是为了「不冷」而来、又什么数据都没量，那该 —— 他们把洗机当诊断卖了。如果您约的就是洗机，而问题是冷媒或零件，那就是新的一单；报价在预约时就该讲清楚。",
+      },
+      {
+        question: "保养本身会不会让机器不冷？",
+        answer:
+          "会：传感器被碰歪、线没卡回去、排水泵插头掉了、或收氟后阀门没重开。所以第一个电话应该打给做这趟活的人，而不是换一个新技师。",
+      },
+      {
+        question: "多久内该回电？",
+        answer:
+          "48 小时内，趁着这趟活还新、单子还开着。拖到一周后，两边都会当成新的故障，第二位技师也会这么告诉你。",
       },
     ],
   },
@@ -1894,6 +2014,16 @@ const legacyPosts: BlogPost[] = [
         question: "Does clearing the code fix anything?",
         answer: "It clears the display and lets you try again, which is useful once. If the same code returns within a day or two, nothing was fixed, and repeatedly resetting a protection can cost a compressor — the code is telling you which protection tripped, not asking to be silenced.",
       },
+      {
+        question: "Should I reset the unit to clear the code?",
+        answer:
+          "Once, to see whether it returns. A code that comes straight back is a hard fault and resetting again only erases the timing that helps diagnosis. Write the blink pattern down before you touch anything.",
+      },
+      {
+        question: "Do all brands use the same blink codes?",
+        answer:
+          "No. The same pattern means different things on different brands and even across models. That is why the manual, or the sticker inside the indoor unit's cover, beats any list found online.",
+      },
     ],
     ms: [
       {
@@ -1908,6 +2038,16 @@ const legacyPosts: BlogPost[] = [
         question: "Adakah menghapuskan kod membaiki apa-apa?",
         answer: "Ia menghapuskan paparan dan membolehkan anda cuba sekali lagi, yang berguna sekali. Jika kod sama kembali dalam sehari dua, tiada apa diperbaiki, dan mereset perlindungan berulang boleh merugikan kompressor — kod itu memberitahu perlindungan mana yang melantik, bukan meminta didiamkan.",
       },
+      {
+        question: "Patutkah saya set semula unit untuk memadam kod?",
+        answer:
+          "Sekali, untuk lihat sama ada ia kembali. Kod yang kembali serta-merta ialah kerosakan keras dan menetap semula hanya memadam masa yang membantu diagnosis. Catat corak kelip sebelum menyentuh apa-apa.",
+      },
+      {
+        question: "Adakah semua jenama menggunakan kod kelip yang sama?",
+        answer:
+          "Tidak. Corak yang sama bermaksud berbeza pada jenama berbeza dan juga antara model. Sebab itulah manual, atau pelekat di dalam penutup unit dalam, lebih baik daripada senarai dalam talian.",
+      },
     ],
     zh: [
       {
@@ -1921,6 +2061,16 @@ const legacyPosts: BlogPost[] = [
       {
         question: "把代码清掉，能修好吗？",
         answer: "能清掉显示、让您再试一次，一次有用。如果同一个代码一两天内回来，那什么都没修好；反复复位一个保护，代价可能是一台压缩机 —— 代码是在告诉您哪个保护跳了，不是在求您把它静音。",
+      },
+      {
+        question: "要不要复位把故障码清掉？",
+        answer:
+          "复一次，看看它会不会回来。马上又出现的码是硬故障，再复只会抹掉有助于判断的时间信息。动手之前先把闪灯规律记下来。",
+      },
+      {
+        question: "所有品牌的闪灯码一样吗？",
+        answer:
+          "不一样。同一个规律在不同品牌、甚至不同机型上意义都不同。所以手册，或室内机盖板内侧的贴纸，比网上的清单可靠。",
       },
     ],
   },
@@ -2205,6 +2355,16 @@ const legacyPosts: BlogPost[] = [
         question: "Can I put an inverter unit on the old wiring and old pipework?",
         answer: "Usually yes on the wiring if the circuit is sound and dedicated, but the pipework matters more: an inverter system is more sensitive to moisture and to the wrong charge for the run length. If the old line set has been open, replace it rather than flush and hope.",
       },
+      {
+        question: "Does an inverter still save money if the room is used two hours a night?",
+        answer:
+          "Barely. The saving comes from running slowly for long periods; a short evening session is mostly pull-down, where the inverter has no advantage. Size and insulation matter more at that usage.",
+      },
+      {
+        question: "Are inverter units more expensive to repair?",
+        answer:
+          "The board is, and that is the part that fails most. A non-inverter is simpler to diagnose and cheaper to fix, which is worth weighing against the running cost if the unit is in a rental.",
+      },
     ],
     ms: [
       {
@@ -2219,6 +2379,16 @@ const legacyPosts: BlogPost[] = [
         question: "Bolehkah saya pasang unit inverter pada pendawaian dan paip lama?",
         answer: "Selalunya boleh pada pendawaian jika litar itu sihat dan khusus, tetapi paip lebih penting: sistem inverter lebih sensitif terhadap kelembapan dan terhadap cas yang salah untuk panjang laluan. Jika set paip lama pernah terdedah, gantikan dan bukan bilas lalu berharap.",
       },
+      {
+        question: "Adakah inverter masih menjimatkan jika bilik digunakan dua jam semalam?",
+        answer:
+          "Hampir tidak. Penjimatan datang dari berjalan perlahan untuk tempoh panjang; sesi petang yang singkat kebanyakannya tarikan, di mana inverter tiada kelebihan. Saiz dan penebatan lebih penting pada penggunaan itu.",
+      },
+      {
+        question: "Adakah unit inverter lebih mahal untuk dibaiki?",
+        answer:
+          "Papannya ya, dan itulah bahagian yang paling kerap rosak. Unit bukan inverter lebih mudah didiagnosis dan lebih murah dibaiki, yang wajar ditimbang dengan kos operasi jika unit di rumah sewa.",
+      },
     ],
     zh: [
       {
@@ -2232,6 +2402,16 @@ const legacyPosts: BlogPost[] = [
       {
         question: "旧的线路和旧管路能装变频机吗？",
         answer: "线路只要回路健康且独立，通常可以；管路更关键：变频系统对水汽和「按管长该有的冷媒量」更敏感。旧管路如果曾经敞开过，换掉，不要冲一冲然后指望它。",
+      },
+      {
+        question: "每晚只用两小时，变频还省吗？",
+        answer:
+          "几乎不省。省电来自长时间低速运行；一个短短的晚上主要是拉低温度的过程，变频在那时没有优势。这种用法下，匹数和隔热更关键。",
+      },
+      {
+        question: "变频机的维修更贵吗？",
+        answer:
+          "主板更贵，而那正是最常坏的部件。定频机诊断简单、维修便宜；如果机器在出租房里，这一点值得和电费一起算。",
       },
     ],
   },
@@ -2498,6 +2678,16 @@ const legacyPosts: BlogPost[] = [
         question: "What should I do before moving into a second-hand home?",
         answer: "Wash both units before you sleep in the room — smell is the usual inheritance, not just dust — and ask for a drain test while the technician is there. It costs one visit and settles whether the drainage was done properly by whoever installed it.",
       },
+      {
+        question: "How long should a full checklist take on one wall unit?",
+        answer:
+          "Forty-five minutes to an hour for a proper service, longer for a wash. Anything under twenty minutes is a filter and a wipe, whatever the checklist says.",
+      },
+      {
+        question: "Which items can I tick myself between visits?",
+        answer:
+          "Filters, the drain pan inspection, the outdoor unit's clearance and a listen at start-up. The rest needs the casing off, and that is where a checklist becomes a service.",
+      },
     ],
     ms: [
       {
@@ -2512,6 +2702,16 @@ const legacyPosts: BlogPost[] = [
         question: "Apa yang perlu saya buat sebelum masuk rumah terpakai?",
         answer: "Cuci kedua-dua unit sebelum anda tidur di bilik itu — bau ialah warisan biasa, bukan sekadar habuk — dan minta ujian saliran semasa juruteknik ada. Ia berharga satu lawatan dan menyelesaikan persoalan sama ada saliran dibuat dengan betul oleh pemasang asal.",
       },
+      {
+        question: "Berapa lama senarai semak penuh untuk satu unit dinding?",
+        answer:
+          "Empat puluh lima minit hingga sejam untuk servis yang betul, lebih lama untuk cucian. Apa-apa di bawah dua puluh minit ialah penapis dan lap, apa pun kata senarai semak.",
+      },
+      {
+        question: "Item mana yang boleh saya tanda sendiri antara lawatan?",
+        answer:
+          "Penapis, pemeriksaan dulang saliran, ruang unit luar dan mendengar ketika mula. Selebihnya memerlukan selongsong dibuka, dan di situlah senarai semak menjadi servis.",
+      },
     ],
     zh: [
       {
@@ -2525,6 +2725,16 @@ const legacyPosts: BlogPost[] = [
       {
         question: "搬进二手屋之前该做什么？",
         answer: "先洗再睡 —— 二手屋继承下来的通常是气味，不只是灰尘 —— 并趁技师在场做一次排水测试。这只是一趟上门的钱，却能一次弄清楚上一手到底有没有把排水做好。",
+      },
+      {
+        question: "一台壁挂机照清单做完该花多久？",
+        answer:
+          "正规保养四十五分钟到一小时，清洗更久。二十分钟以内的，不管清单怎么写，都只是洗滤网加擦拭。",
+      },
+      {
+        question: "两次上门之间哪些项我可以自己打勾？",
+        answer:
+          "滤网、看接水盘、室外机周围留空、开机听声音。其余都要拆外壳，而拆外壳之后，清单才真的变成一次保养。",
       },
     ],
   },
@@ -2800,6 +3010,16 @@ const legacyPosts: BlogPost[] = [
         question: "Will a top-up make my bill go up or down?",
         answer: "Down, slightly, if the unit was genuinely undercharged — it runs shorter for the same cooling. If the unit was already correctly charged, a top-up changes nothing except the pressure, and overcharging is its own fault.",
       },
+      {
+        question: "Is it true that gas needs topping up every year?",
+        answer:
+          "No. A sealed system does not consume refrigerant; if it needs gas, it has a leak. A yearly top-up is a yearly leak being paid for twice, once in gas and once in the damage it causes.",
+      },
+      {
+        question: "Does a colder setting use more gas?",
+        answer:
+          "It uses more electricity, not more refrigerant. The charge is fixed; the set point changes how hard the compressor works, and that shows on the bill, not in the gas.",
+      },
     ],
     ms: [
       {
@@ -2814,6 +3034,16 @@ const legacyPosts: BlogPost[] = [
         question: "Adakah tambah gas menaikkan atau menurunkan bil saya?",
         answer: "Menurun, sedikit, jika unit benar-benar kurang cas — ia berjalan lebih singkat untuk penyejukan sama. Jika unit sudah cukup cas, tambah gas tidak mengubah apa-apa selain tekanan, dan cas berlebihan ialah kerosakan tersendiri.",
       },
+      {
+        question: "Betulkah gas perlu ditambah setiap tahun?",
+        answer:
+          "Tidak. Sistem tertutup tidak menggunakan refrigeran; jika ia perlukan gas, ia bocor. Tambahan setiap tahun ialah kebocoran yang dibayar dua kali, sekali dalam gas dan sekali dalam kerosakan yang ditimbulkannya.",
+      },
+      {
+        question: "Adakah tetapan lebih sejuk menggunakan lebih banyak gas?",
+        answer:
+          "Ia menggunakan lebih banyak elektrik, bukan lebih banyak refrigeran. Isian tetap; titik set mengubah berapa kuat kompresor bekerja, dan itu muncul pada bil, bukan pada gas.",
+      },
     ],
     zh: [
       {
@@ -2827,6 +3057,16 @@ const legacyPosts: BlogPost[] = [
       {
         question: "加气会让电费上升还是下降？",
         answer: "如果确实欠注，会略微下降 —— 同样的冷量，机器跑得更短。本来充注正常的，加气除了压力变化什么都不会改变，而充注过量本身就是一种故障。",
+      },
+      {
+        question: "冷媒真的每年都要加吗？",
+        answer:
+          "不用。密闭系统不会消耗冷媒；需要加就说明在漏。每年加一次，等于为同一个漏点付两次钱：一次是冷媒，一次是它造成的损坏。",
+      },
+      {
+        question: "温度调更低会用更多冷媒吗？",
+        answer:
+          "用更多电，不是更多冷媒。充注量是固定的；设定温度只是改变压缩机干得多辛苦，反映在电费上，不在冷媒上。",
       },
     ],
   },
@@ -3093,6 +3333,16 @@ const legacyPosts: BlogPost[] = [
         question: "What if I skip a year entirely?",
         answer: "On a bedroom unit, you will notice weaker airflow and a mustier smell before anything fails. On an office unit running ten hours a day, a skipped year is how a drain blocks and a ceiling tile is lost — the failures there are more expensive than the service.",
       },
+      {
+        question: "Does a bedroom unit need fewer services than one in a shop?",
+        answer:
+          "Usually one a year versus two or three, because the load is lighter and the air is cleaner. The honest signal is the smell and the airflow, not the calendar alone.",
+      },
+      {
+        question: "What happens if I skip a year?",
+        answer:
+          "The filter loads, the coil films over, and the unit starts running longer for the same cooling. Nothing dramatic in year one; by year three the coil needs a wash it would not have needed.",
+      },
     ],
     ms: [
       {
@@ -3107,6 +3357,16 @@ const legacyPosts: BlogPost[] = [
         question: "Bagaimana jika saya langkau setahun terus?",
         answer: "Pada unit bilik tidur, anda akan perasan aliran udara lebih lemah dan bau hapak sebelum apa-apa gagal. Pada unit pejabat yang berjalan sepuluh jam sehari, setahun yang dilangkau ialah cara saliran tersumbat dan jubin siling hilang — kegagalan di situ lebih mahal daripada servisnya.",
       },
+      {
+        question: "Adakah unit bilik tidur perlukan servis lebih jarang daripada di kedai?",
+        answer:
+          "Biasanya sekali setahun berbanding dua atau tiga kali, kerana bebannya lebih ringan dan udaranya lebih bersih. Isyarat jujurnya ialah bau dan aliran udara, bukan kalendar semata-mata.",
+      },
+      {
+        question: "Apa jadi jika saya langkau setahun?",
+        answer:
+          "Penapis penuh, gegelung bersalut, dan unit mula berjalan lebih lama untuk pendinginan yang sama. Tiada yang dramatik pada tahun pertama; menjelang tahun ketiga gegelung perlukan cucian yang sepatutnya tidak perlu.",
+      },
     ],
     zh: [
       {
@@ -3120,6 +3380,16 @@ const legacyPosts: BlogPost[] = [
       {
         question: "整年不保养会怎样？",
         answer: "卧室机，您会先感觉到风变弱、有霉味，然后才是坏。办公室一天十小时的机器，漏掉一年，就是排水堵、掉一块天花板的路径 —— 那种坏的代价，比保养贵。",
+      },
+      {
+        question: "卧室的机器要比店铺的少保养吗？",
+        answer:
+          "通常一年一次，对比两到三次，因为负荷轻、空气也干净些。诚实的信号是味道和风量，不只是日历。",
+      },
+      {
+        question: "跳过一年会怎样？",
+        answer:
+          "滤网积满、翅片结膜，机器为了同样的冷量开始跑得更久。第一年没什么戏剧性；到第三年，翅片就需要一次本来不必做的清洗。",
       },
     ],
   },
@@ -3386,6 +3656,16 @@ const legacyPosts: BlogPost[] = [
         question: "Is a ceiling stain always a drain problem?",
         answer: "Almost always, unless there is a roof or a pipe above. A unit that discharges into the ceiling void stains slowly and is easy to mistake for a roof leak, so ask whether the drain outlet goes somewhere you can see.",
       },
+      {
+        question: "Can I still use the unit while it is dripping?",
+        answer:
+          "Only briefly, and not over anything electrical. Water inside the casing usually means a blocked drain or ice, and continued running makes both worse. Switch it off and get the drain seen to.",
+      },
+      {
+        question: "Why does it only leak on very humid days?",
+        answer:
+          "Because the drain is nearly blocked: it copes with normal condensate and overflows when the load peaks. That is the cheapest moment to clear it, before it becomes a permanent leak.",
+      },
     ],
     ms: [
       {
@@ -3400,6 +3680,16 @@ const legacyPosts: BlogPost[] = [
         question: "Adakah kesan siling selalu masalah saliran?",
         answer: "Hampir selalu, kecuali ada bumbung atau paip di atas. Unit yang melepaskan ke ruang siling mengotorkan perlahan dan mudah disalah anggap sebagai kebocoran bumbung, jadi tanya sama ada alur keluar saliran pergi ke tempat yang anda boleh lihat.",
       },
+      {
+        question: "Bolehkah saya terus menggunakan unit semasa ia menitis?",
+        answer:
+          "Hanya sebentar, dan bukan di atas apa-apa yang berkenaan elektrik. Air dalam selongsong biasanya bermakna saliran tersumbat atau ais, dan penggunaan berterusan memburukkan kedua-duanya. Matikan dan dapatkan saliran diperiksa.",
+      },
+      {
+        question: "Kenapa ia hanya bocor pada hari sangat lembap?",
+        answer:
+          "Kerana saliran hampir tersumbat: ia menampung kondensat biasa dan melimpah apabila beban memuncak. Itulah saat paling murah untuk membersihkannya, sebelum ia menjadi kebocoran kekal.",
+      },
     ],
     zh: [
       {
@@ -3413,6 +3703,16 @@ const legacyPosts: BlogPost[] = [
       {
         question: "天花上的水痕一定都是排水问题吗？",
         answer: "几乎总是，除非上面有屋顶或水管。把排水排进天花夹层的机器，是慢慢染上去的，很容易被当成屋顶漏水 —— 所以问一句：排水出口去了一个您看得见的地方吗？",
+      },
+      {
+        question: "还在滴水的时候能继续用吗？",
+        answer:
+          "最多短时间，而且不要在有电的东西上方。水出现在外壳里，通常是排水堵了或结冰，继续开会把两个都弄得更糟。关机，安排人看排水。",
+      },
+      {
+        question: "为什么只在很潮的日子才漏？",
+        answer:
+          "因为排水快堵满了：平时能应付，负荷一高就溢出。这是最便宜的时候去通，别等它变成常漏。",
       },
     ],
   },
@@ -4041,6 +4341,16 @@ const legacyPosts: BlogPost[] = [
         question: "Does a wash extend life, or just comfort?",
         answer: "Both, and the life part is the less obvious one. A blocked coil raises the compressor current and its running temperature, which is exactly what shortens a compressor life. The comfort is what you notice; the years are what you do not.",
       },
+      {
+        question: "Does a more expensive unit really last longer in Malaysia's humidity?",
+        answer:
+          "Not by itself. Humidity attacks every brand equally; what separates them is how well the unit was installed and whether the coil was kept clean. A cheap unit serviced properly outlasts a premium one that never was.",
+      },
+      {
+        question: "Is ten years a realistic expectation for a split unit?",
+        answer:
+          "For a well-maintained unit in a bedroom, yes. For a restaurant or a unit running ten hours a day, expect closer to six or seven before a major part fails.",
+      },
     ],
     ms: [
       {
@@ -4055,6 +4365,16 @@ const legacyPosts: BlogPost[] = [
         question: "Adakah cucian memanjangkan hayat, atau hanya keselesaan?",
         answer: "Kedua-duanya, dan bahagian hayat itu yang kurang jelas. Gegelung tersumbat menaikkan arus kompressor dan suhu operasinya, iaitu tepat apa yang memendekkan hayat kompressor. Keselesaan ialah apa yang anda perasan; tahun-tahunnya ialah apa yang anda tidak perasan.",
       },
+      {
+        question: "Adakah unit lebih mahal benar-benar tahan lebih lama dalam kelembapan Malaysia?",
+        answer:
+          "Bukan dengan sendirinya. Kelembapan menyerang setiap jenama sama rata; yang membezakan ialah sebaik mana unit dipasang dan sama ada gegelung dijaga bersih. Unit murah yang diservis betul mengatasi unit premium yang tidak pernah diservis.",
+      },
+      {
+        question: "Adakah sepuluh tahun jangkaan realistik untuk unit split?",
+        answer:
+          "Untuk unit terjaga di bilik tidur, ya. Untuk restoran atau unit yang berjalan sepuluh jam sehari, jangkakan lebih dekat enam atau tujuh tahun sebelum bahagian utama gagal.",
+      },
     ],
     zh: [
       {
@@ -4068,6 +4388,16 @@ const legacyPosts: BlogPost[] = [
       {
         question: "洗机是延长寿命，还是只是舒服？",
         answer: "两者都是，而「寿命」这半边不太明显。盘管堵住会推高压缩机电流和运转温度 —— 那正是缩短压缩机寿命的东西。舒服是您感觉得到的，那些年数是您感觉不到的。",
+      },
+      {
+        question: "在马来西亚的湿度里，贵一点的机器真的更耐久吗？",
+        answer:
+          "不是自动的。湿度对每个品牌一视同仁；拉开差距的是装得好不好、翅片有没有保持干净。便宜机装对了、按时保养，会比从没保养过的高价机更耐用。",
+      },
+      {
+        question: "分体机用十年是现实预期吗？",
+        answer:
+          "卧室里保养得好的机器，是。餐厅或一天跑十小时的机器，大件出问题前大概六年到七年。",
       },
     ],
   },
@@ -4348,6 +4678,16 @@ const legacyPosts: BlogPost[] = [
         question: "Should the warranty length decide the purchase?",
         answer: "It should be one of four things you compare, not the first. Length means little if the claim needs a board that is not stocked, and much if the brand replaces parts without argument. Ask what actually happens when a claim is made.",
       },
+      {
+        question: "Which single spec matters most on the nameplate?",
+        answer:
+          "Capacity in BTU, then the refrigerant. Capacity decides whether the room can be cooled at all; the refrigerant decides what servicing will cost you in five years' time.",
+      },
+      {
+        question: "Is a longer warranty always better?",
+        answer:
+          "Only if it covers the parts that fail. Ask what the compressor cover is, what it excludes, and who performs the work under it. A long warranty serviced by nobody local is a leaflet.",
+      },
     ],
     ms: [
       {
@@ -4362,6 +4702,16 @@ const legacyPosts: BlogPost[] = [
         question: "Patutkah tempoh waranti menentukan pembelian?",
         answer: "Ia patut menjadi satu daripada empat perkara yang anda bandingkan, bukan yang pertama. Tempoh tidak bermakna jika tuntutan memerlukan papan yang tidak disimpan, dan sangat bermakna jika jenama mengganti alat tanpa berhujah. Tanya apa yang benar-benar berlaku apabila tuntutan dibuat.",
       },
+      {
+        question: "Spesifikasi mana paling penting pada plat nama?",
+        answer:
+          "Kapasiti dalam BTU, kemudian refrigeran. Kapasiti menentukan sama ada bilik boleh disejukkan; refrigeran menentukan kos servis dalam lima tahun.",
+      },
+      {
+        question: "Adakah waranti lebih panjang sentiasa lebih baik?",
+        answer:
+          "Hanya jika ia meliputi bahagian yang rosak. Tanya apa perlindungan kompresor, apa yang dikecualikan, dan siapa melakukan kerja di bawahnya. Waranti panjang yang tiada sesiapa tempatan menyokongnya hanyalah risalah.",
+      },
     ],
     zh: [
       {
@@ -4375,6 +4725,16 @@ const legacyPosts: BlogPost[] = [
       {
         question: "该让保修期长短决定买哪台吗？",
         answer: "它该是比较的四件事之一，不是第一件。索赔时要等一块没备货的电板，期限长短意义不大；品牌换件不啰嗦，期限就很有意义。问清楚「真的索赔起来会发生什么」。",
+      },
+      {
+        question: "铭牌上哪一项最要紧？",
+        answer:
+          "先是 BTU 匹数，然后是冷媒。匹数决定房间能不能冷下来；冷媒决定五年后保养要花你多少钱。",
+      },
+      {
+        question: "保修期越长越好吗？",
+        answer:
+          "只有在它覆盖会坏的部件时才是。问清楚压缩机保多久、除外什么、由谁施工。本地没人接的长保修，只是一张传单。",
       },
     ],
   },
@@ -4626,6 +4986,16 @@ const legacyPosts: BlogPost[] = [
         question: "How long can a dismantled unit sit before it is reinstalled?",
         answer: "Weeks, if the ends are sealed and it is stored upright and dry. Months, in a humid store room with open pipe ends, is how a working unit becomes a compressor replacement.",
       },
+      {
+        question: "Can the same line set be reused at the new place?",
+        answer:
+          "Rarely. The pipe is cut to the old run, and bending it again often kinks or cracks it. Price a new line set unless the new site happens to need the same length and the old pipe is still soft.",
+      },
+      {
+        question: "Does the gas travel with the unit?",
+        answer:
+          "It can, if the technician pumps it down into the outdoor unit and closes the valves before disconnecting. Without that step the unit arrives empty and needs a full charge, which is a different price.",
+      },
     ],
     ms: [
       {
@@ -4640,6 +5010,16 @@ const legacyPosts: BlogPost[] = [
         question: "Berapa lama unit yang ditanggalkan boleh disimpan sebelum dipasang semula?",
         answer: "Beberapa minggu, jika hujungnya ditutup dan disimpan menegak serta kering. Berbulan-bulan, di stor lembap dengan hujung paip terbuka, ialah cara unit yang berfungsi menjadi penggantian kompressor.",
       },
+      {
+        question: "Bolehkah set paip yang sama digunakan semula di tempat baru?",
+        answer:
+          "Jarang. Paip dipotong mengikut laluan lama, dan membengkokkannya semula sering memicit atau meretakkannya. Anggarkan set paip baru melainkan tapak baru memerlukan panjang yang sama dan paip lama masih lembut.",
+      },
+      {
+        question: "Adakah gas bergerak bersama unit?",
+        answer:
+          "Boleh, jika juruteknik mengepamnya ke unit luar dan menutup injap sebelum mencabut. Tanpa langkah itu unit tiba kosong dan perlu isian penuh, yang harganya berbeza.",
+      },
     ],
     zh: [
       {
@@ -4653,6 +5033,16 @@ const legacyPosts: BlogPost[] = [
       {
         question: "拆下来的机器能放多久再装？",
         answer: "几周没问题，前提是管口封好、直立、干燥存放。在潮湿的储藏室里、管口敞着放几个月，就是把一台还能用的机器变成一次压缩机更换。",
+      },
+      {
+        question: "原来的管路能拿到新家再用吗？",
+        answer:
+          "很少能。管子是按旧路线裁的，再弯一次常常压扁或裂开。除非新址正好同长度、旧管也还软，否则按新管路报价。",
+      },
+      {
+        question: "冷媒会跟着机器一起搬吗？",
+        answer:
+          "可以，前提是技师在拆管前把冷媒收进室外机并关阀。少了这一步，机器到手是空的，要重新充注，那是另一个价钱。",
       },
     ],
   },
@@ -4922,6 +5312,16 @@ const legacyPosts: BlogPost[] = [
         question: "Does the tariff change often enough to matter?",
         answer: "It changes when the regulator announces it, which is not often, but your blended rate changes every month with your usage. Read it off the bill each time rather than using last year number.",
       },
+      {
+        question: "Does a 1.0 HP unit always use exactly 746 watts?",
+        answer:
+          "No. That is the mechanical rating; the input power on the nameplate is higher, and an inverter varies it with load. Use the input figure, not the horsepower.",
+      },
+      {
+        question: "Why is my bill higher in the same month every year?",
+        answer:
+          "Weather, guests, and the tier: the same hours cost more once the household crosses into a higher block. Compare kWh, not ringgit, when you are trying to find a change.",
+      },
     ],
     ms: [
       {
@@ -4936,6 +5336,16 @@ const legacyPosts: BlogPost[] = [
         question: "Adakah tarif berubah cukup kerap untuk penting?",
         answer: "Ia berubah apabila pengawal selia mengumumkannya, yang tidak kerap, tetapi kadar campuran anda berubah setiap bulan dengan penggunaan anda. Bacalah daripada bil setiap kali dan bukan daripada angka tahun lepas.",
       },
+      {
+        question: "Adakah unit 1.0 HP sentiasa menggunakan tepat 746 watt?",
+        answer:
+          "Tidak. Itu kadaran mekanikal; kuasa masukan pada plat nama lebih tinggi, dan inverter mengubahnya mengikut beban. Guna angka masukan, bukan kuasa kuda.",
+      },
+      {
+        question: "Kenapa bil saya lebih tinggi pada bulan yang sama setiap tahun?",
+        answer:
+          "Cuaca, tetamu, dan blok tarif: jam yang sama lebih mahal apabila isi rumah melangkau ke blok lebih tinggi. Bandingkan kWh, bukan ringgit, apabila anda cuba mengesan perubahan.",
+      },
     ],
     zh: [
       {
@@ -4949,6 +5359,16 @@ const legacyPosts: BlogPost[] = [
       {
         question: "电价会不会常变到值得关注？",
         answer: "监管宣布时才会变，不算频繁；但您的混合电价每个月都随用量在变。每次都从账单上读，不要用去年的数字。",
+      },
+      {
+        question: "1.0 匹的机器一定正好用 746 瓦吗？",
+        answer:
+          "不是。那是机械功率；铭牌上的输入功率更高，变频还会随负荷变化。用输入功率的数字，不要用匹数换算。",
+      },
+      {
+        question: "为什么每年同一个月电费都更高？",
+        answer:
+          "天气、来客，还有阶梯：跨进更高的一档，同样的小时数就更贵。要找出变化，比 kWh，不要比令吉。",
       },
     ],
   },
@@ -5239,6 +5659,16 @@ const legacyPosts: BlogPost[] = [
         question: "Is a register overkill for twelve units?",
         answer: "Twelve units is where it starts paying: at that size, one failed compressor is a visible line in the year, and the difference between repairing and replacing is usually decided by the history rather than the fault of the day.",
       },
+      {
+        question: "What should a commercial AMC include that a home one does not?",
+        answer:
+          "Response times in writing, a report per visit, access arrangements for after-hours work, and a named contact. A commercial contract without those is a residential contract with a bigger number.",
+      },
+      {
+        question: "Is a per-unit price always fairer than a lump sum?",
+        answer:
+          "It is easier to audit. A per-unit rate lets you check the invoice against the register; a lump sum hides which units were actually seen, which is exactly what a renewal argument turns on.",
+      },
     ],
     ms: [
       {
@@ -5253,6 +5683,16 @@ const legacyPosts: BlogPost[] = [
         question: "Adakah daftar berlebihan untuk dua belas unit?",
         answer: "Dua belas unit ialah saiz ia mula berbaloi: pada saiz itu, satu kompressor gagal ialah baris yang kelihatan dalam tahun itu, dan perbezaan antara membaiki dan mengganti biasanya ditentukan sejarah dan bukan kerosakan hari itu.",
       },
+      {
+        question: "Apa yang AMC komersial patut sertakan yang AMC rumah tidak?",
+        answer:
+          "Masa tindak balas secara bertulis, laporan setiap lawatan, aturan akses untuk kerja selepas waktu, dan kenalan bernama. Kontrak komersial tanpa itu ialah kontrak kediaman dengan angka lebih besar.",
+      },
+      {
+        question: "Adakah harga per unit sentiasa lebih adil daripada jumlah sekaligus?",
+        answer:
+          "Ia lebih mudah diaudit. Kadar per unit membolehkan anda menyemak invois dengan daftar; jumlah sekaligus menyembunyikan unit mana yang benar-benar dilihat, dan itulah yang menentukan perbahasan pembaharuan.",
+      },
     ],
     zh: [
       {
@@ -5266,6 +5706,16 @@ const legacyPosts: BlogPost[] = [
       {
         question: "十二台机器，做台账是不是过度了？",
         answer: "十二台正是它开始回本的地方：这个规模上，一台压缩机坏掉在整年里是显眼的一笔，而「修还是换」通常由历史决定，不由当天那个故障决定。",
+      },
+      {
+        question: "商用合约该有什么是家用合约没有的？",
+        answer:
+          "书面的响应时限、每次上门的报告、非办公时间的进场安排，以及具名联系人。没有这些的「商用合约」，只是数字大一点的住宅合约。",
+      },
+      {
+        question: "按台计价一定比包干价公平吗？",
+        answer:
+          "至少更容易核对。按台能拿发票去对清单；包干价把「到底看了哪几台」藏起来，而续约时争的正是这一条。",
       },
     ],
   },
@@ -5538,6 +5988,16 @@ const legacyPosts: BlogPost[] = [
         question: "Is a flooded unit worth repairing at all?",
         answer: "If the compressor casing was submerged, no — the oil is contaminated and cannot be changed on a sealed unit. If only the indoor unit got wet, often yes: a board, a motor and new lagging is cheaper than a replacement, and the copper can be saved.",
       },
+      {
+        question: "The unit was submerged. Can it be dried out and used?",
+        answer:
+          "The electronics and the motor bearings usually cannot. A unit that sat in floodwater needs the board, the motor and the insulation checked, and often the honest answer is replacement rather than a repair that fails in a month.",
+      },
+      {
+        question: "After renovation dust, is a filter clean enough?",
+        answer:
+          "No. Renovation dust settles on the blower and the pan and coats the coil. A filter rinse leaves the rest of it, which is why the smell and the weak airflow come back within days.",
+      },
     ],
     ms: [
       {
@@ -5552,6 +6012,16 @@ const legacyPosts: BlogPost[] = [
         question: "Adakah unit yang dibanjiri berbaloi dibaiki langsung?",
         answer: "Jika casis kompressor tenggelam, tidak — minyaknya tercemar dan tidak boleh ditukar pada unit tertutup. Jika hanya unit dalaman basah, selalunya ya: papan, motor dan lapisan baharu lebih murah daripada penggantian, dan tembaganya boleh diselamatkan.",
       },
+      {
+        question: "Unit telah ditenggelami air. Boleh dikeringkan dan digunakan?",
+        answer:
+          "Elektronik dan galas motor biasanya tidak. Unit yang direndam air banjir memerlukan papan, motor dan penebatan diperiksa, dan selalunya jawapan jujurnya ialah penggantian daripada pembaikan yang gagal dalam sebulan.",
+      },
+      {
+        question: "Selepas habuk renovasi, cukupkah penapis dicuci?",
+        answer:
+          "Tidak. Habuk renovasi mendap pada blower dan dulang serta menyaluti gegelung. Membilas penapis meninggalkan selebihnya, sebab itulah bau dan aliran lemah kembali dalam beberapa hari.",
+      },
     ],
     zh: [
       {
@@ -5565,6 +6035,16 @@ const legacyPosts: BlogPost[] = [
       {
         question: "泡过水的机器还值得修吗？",
         answer: "压缩机壳泡过水，不值得 —— 油被污染，封闭机组换不了油。只有室内机进水，往往值得：一块电板、一个马达、新保温，比换机便宜，铜管还能救。",
+      },
+      {
+        question: "机器被水淹过，晾干还能用吗？",
+        answer:
+          "电路和电机轴承通常不行。泡过洪水的机器要查主板、电机和绝缘，诚实的答案往往是换机，而不是修完一个月又坏。",
+      },
+      {
+        question: "装修灰之后，洗滤网就够了吗？",
+        answer:
+          "不够。装修灰会沉在风轮和接水盘上、糊在翅片上。冲滤网把其余的都留下了 —— 这就是味道和风弱几天内又回来的原因。",
       },
     ],
   },
