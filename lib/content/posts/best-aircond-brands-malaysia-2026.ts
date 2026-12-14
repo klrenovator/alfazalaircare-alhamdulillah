@@ -294,6 +294,16 @@ const post: BlogPost = {
         question: "Which matters more, brand or installer?",
         answer: "The installer, by a wide margin, and this is the one claim in this article we would defend with our own money. The same model installed with a vacuumed line set, a correct drain fall and a bracket that does not sag will outlast a premium unit installed in an afternoon.",
       },
+      {
+        question: "Is the most expensive brand the safest choice?",
+        answer:
+          "No. What decides the next ten years is whether the parts are available locally and whether the installer did the job properly. A mid-priced unit installed well outlasts a premium one installed in a hurry.",
+      },
+      {
+        question: "Does brand matter more than capacity?",
+        answer:
+          "Capacity matters more, and placement matters more again. A well-sized unit of any of the major brands beats an oversized one, and a badly placed outdoor unit cancels whatever the badge promised.",
+      },
     ],
     ms: [
       {
@@ -308,6 +318,16 @@ const post: BlogPost = {
         question: "Mana lebih penting, jenama atau pemasang?",
         answer: "Pemasang, dengan jurang yang lebar, dan ini satu-satunya dakwaan dalam artikel ini yang kami sanggup pertahankan dengan wang sendiri. Model yang sama dipasang dengan set paip divakum, cerun saliran betul dan braket yang tidak melendut akan bertahan lebih lama daripada unit premium yang dipasang dalam satu petang.",
       },
+      {
+        question: "Adakah jenama termahal pilihan paling selamat?",
+        answer:
+          "Tidak. Yang menentukan sepuluh tahun akan datang ialah sama ada alat ganti ada di pasaran tempatan dan sama ada pemasang melakukannya dengan betul. Unit harga sederhana yang dipasang baik mengatasi unit premium yang dipasang tergesa-gesa.",
+      },
+      {
+        question: "Adakah jenama lebih penting daripada kapasiti?",
+        answer:
+          "Kapasiti lebih penting, dan kedudukan lebih penting lagi. Unit bersaiz betul daripada mana-mana jenama utama mengalahkan unit terlalu besar, dan unit luar yang salah tempat membatalkan apa yang dijanjikan jenama.",
+      },
     ],
     zh: [
       {
@@ -321,6 +341,16 @@ const post: BlogPost = {
       {
         question: "品牌和安装师傅，哪个更重要？",
         answer: "师傅，而且差距很大 —— 这是本文里我们愿意用自己的钱去担保的一句话。同一台机器，抽过真空、排水坡度对、支架不下垂，会比一台「装了一个下午」的高级机活得更久。",
+      },
+      {
+        question: "最贵的品牌最保险吗？",
+        answer:
+          "不是。决定接下来十年的是零件在本地有没有货、安装做得对不对。装得好的中价机，比赶工装好的高价机更耐用。",
+      },
+      {
+        question: "品牌比匹数更重要吗？",
+        answer:
+          "匹数更重要，摆放位置更重要。尺寸合适的任何大牌都好过匹数过大；室外机放错位置，牌子上写什么都白搭。",
       },
     ],
   },

@@ -289,6 +289,16 @@ const post: BlogPost = {
         question: "Do we have to close the shop for the work?",
         answer: "For a new fit-out, no — the work happens before opening. For a unit replacement in a trading shop, the visit is scheduled in a window that suits you, and it is worth telling us at booking whether the shop can be closed or must keep trading.",
       },
+      {
+        question: "Does a shoplot need a fresh-air system as well?",
+        answer:
+          "If it holds people for hours with the doors shut, yes, by regulation and by sense. A split or cassette recirculates; it does not bring in oxygen. Ask what the fresh-air provision is before the ceiling closes.",
+      },
+      {
+        question: "Can installation start before the fit-out is finished?",
+        answer:
+          "The pipe routes and the ceiling voids should be done first, the units hung before the ceiling goes up, and commissioning last. Doing it the other way round means opening finished surfaces.",
+      },
     ],
     ms: [
       {
@@ -303,6 +313,16 @@ const post: BlogPost = {
         question: "Perlukah kami menutup kedai untuk kerja itu?",
         answer: "Untuk ubah suai baharu, tidak — kerja berlaku sebelum dibuka. Untuk penggantian unit di kedai yang beroperasi, lawatan dijadualkan dalam tetingkap yang sesuai, dan wajar memberitahu kami semasa menempah sama ada kedai boleh ditutup atau mesti terus beroperasi.",
       },
+      {
+        question: "Adakah shoplot memerlukan sistem udara segar juga?",
+        answer:
+          "Jika ia menampung orang berjam-jam dengan pintu tertutup, ya, dari segi peraturan dan akal. Split atau cassette mengitar semula udara; ia tidak membawa oksigen. Tanya apa peruntukan udara segar sebelum siling ditutup.",
+      },
+      {
+        question: "Bolehkah pemasangan bermula sebelum kerja dalaman selesai?",
+        answer:
+          "Laluan paip dan ruang siling perlu dibuat dahulu, unit digantung sebelum siling dinaikkan, dan pentauliahan terakhir. Urutan sebaliknya bermakna membuka permukaan yang sudah siap.",
+      },
     ],
     zh: [
       {
@@ -316,6 +336,16 @@ const post: BlogPost = {
       {
         question: "施工期间店铺要停业吗？",
         answer: "新装修的店不用，开业前做完。已经在营业的店换机，会按您合适的时段排；预约时请告诉我们，店是可以关，还是必须继续做生意。",
+      },
+      {
+        question: "店铺也需要新风系统吗？",
+        answer:
+          "如果门关着、一待就是几个小时，需要 —— 按规范也需要，按道理也需要。分体机或天花机只是循环室内空气，不会送进氧气。吊顶封板前先问清新风怎么安排。",
+      },
+      {
+        question: "装修还没做完可以先装空调吗？",
+        answer:
+          "要先走管、留好吊顶空间，吊顶封板前把机器挂上，最后调试。顺序反了，就得拆开已经做好的饰面。",
       },
     ],
   },

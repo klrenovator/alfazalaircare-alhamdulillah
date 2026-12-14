@@ -354,6 +354,16 @@ const post: BlogPost = {
         answer:
           "If the coil is sound: yes for a capacitor, a fan motor or a drain pump. If the compressor has failed on a coil that has been running short of gas, or the fins crumble when touched, replacement is usually the cheaper answer over three years.",
       },
+      {
+        question: "Which of these failures is the most common?",
+        answer:
+          "A filter that is never washed, by a wide margin. It costs nothing to prevent, it happens in most homes, and it starts the chain: restricted airflow, a frozen coil, then a compressor working in bad conditions.",
+      },
+      {
+        question: "Does an oversized unit really die younger?",
+        answer:
+          "It cycles more: quick cold, quick stop, humidity left high, then start again. More starts means more wear on the compressor and the electricals, and the room never quite feels right.",
+      },
     ],
     ms: [
       {
@@ -371,6 +381,16 @@ const post: BlogPost = {
         answer:
           "Jika gegelung sihat: ya untuk kapasitor, motor kipas atau pam saliran. Jika kompressor rosak pada gegelung yang berjalan kekurangan gas, atau sirip hancur apabila disentuh, penggantian biasanya lebih murah dalam tempoh tiga tahun.",
       },
+      {
+        question: "Antara kegagalan ini, mana paling biasa?",
+        answer:
+          "Penapis yang tidak pernah dicuci, jauh mendahului. Ia percuma untuk dicegah, berlaku di kebanyakan rumah, dan ia memulakan rantaian: aliran udara terhad, gegelung beku, kemudian kompresor bekerja dalam keadaan buruk.",
+      },
+      {
+        question: "Adakah unit terlalu besar benar-benar lebih cepat rosak?",
+        answer:
+          "Ia lebih kerap berkitar: sejuk cepat, berhenti cepat, kelembapan kekal tinggi, kemudian mula semula. Lebih banyak permulaan bermakna lebih banyak haus pada kompresor dan sistem elektrik, dan bilik tidak pernah betul-betul selesa.",
+      },
     ],
     zh: [
       {
@@ -387,6 +407,16 @@ const post: BlogPost = {
         question: "十二年的机器还值得修吗？",
         answer:
           "盘管还健康的话：换电容、风扇电机、排水泵都值得。如果压缩机是缺气跑坏、或者翅片一碰就碎，三年摊下来通常是换机更便宜。",
+      },
+      {
+        question: "这些死因里哪个最常见？",
+        answer:
+          "从不洗滤网，遥遥领先。预防不花钱，却发生在大多数家庭，而且它启动了那串链条：风量受限、翅片结冰、压缩机在恶劣条件下工作。",
+      },
+      {
+        question: "匹数过大真的会短命吗？",
+        answer:
+          "它更频繁起停：快冷、快停、湿度还高，然后再启动。启动次数多，压缩机和电气部件磨损就多，房间也始终谈不上舒服。",
       },
     ],
   },

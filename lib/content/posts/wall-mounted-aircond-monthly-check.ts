@@ -243,6 +243,16 @@ const post: BlogPost = {
         answer:
           "No. Those cycles dry the coil and may run the fan to reduce moisture. They cannot remove dust from the blower wheel or clear a drain pan, which is where both of the common complaints start.",
       },
+      {
+        question: "Does this replace the annual service?",
+        answer:
+          "No, and it is not meant to. Ten minutes a month keeps the filter and the drain from becoming the reason a service is needed early; it does not clean a coil or a blower.",
+      },
+      {
+        question: "What is the one thing most people miss in this check?",
+        answer:
+          "The drain pan. Look up with a torch: standing water, slime or a tide mark means the drain is starting to block, which is the cheapest thing to fix and the most expensive to ignore.",
+      },
     ],
     ms: [
       {
@@ -260,6 +270,16 @@ const post: BlogPost = {
         answer:
           "Tidak. Kitaran itu mengeringkan gegelung dan mungkin menjalankan kipas untuk mengurangkan lembapan. Ia tidak boleh menyingkirkan habuk pada roda blower atau membersihkan dulang takungan, dan di situlah kedua-dua aduan biasa bermula.",
       },
+      {
+        question: "Adakah ini menggantikan servis tahunan?",
+        answer:
+          "Tidak, dan ia bukan untuk itu. Sepuluh minit sebulan menghalang penapis dan saliran menjadi sebab servis perlu awal; ia tidak mencuci gegelung atau blower.",
+      },
+      {
+        question: "Apakah satu perkara yang paling kerap terlepas dalam semakan ini?",
+        answer:
+          "Dulang saliran. Lihat ke atas dengan lampu suluh: air bertakung, lendir atau kesan paras bermakna saliran mula tersumbat, iaitu perkara paling murah untuk dibaiki dan paling mahal untuk diabaikan.",
+      },
     ],
     zh: [
       {
@@ -276,6 +296,16 @@ const post: BlogPost = {
         question: "机器有自清洁按钮，够吗？",
         answer:
           "不够。那种循环是把盘管吹干、可能转转风扇除湿，但它清不到风轮上的灰，也清不了接水盘 —— 而两种最常见的投诉都是从这两处开始的。",
+      },
+      {
+        question: "这个能代替年度保养吗？",
+        answer:
+          "不能，也不是用来代替的。每月十分钟是防止滤网和排水提前变成要上门的原因；它洗不了翅片，也洗不了风轮。",
+      },
+      {
+        question: "这个检查里最常被忽略的是什么？",
+        answer:
+          "接水盘。拿手电往上看：有积水、有黏液、有水痕，说明排水开始堵了 —— 这是最便宜就能修、也最贵去忽视的一件事。",
       },
     ],
   },

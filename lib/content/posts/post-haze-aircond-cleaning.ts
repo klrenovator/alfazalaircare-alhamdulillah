@@ -286,6 +286,16 @@ const post: BlogPost = {
         question: "Does the outdoor unit need cleaning after haze?",
         answer: "It needs a rinse if the coil face is visibly dull, because a coated outdoor coil rejects heat more slowly and the compressor runs longer for the same cooling. Power off at the breaker, hose from the inside out, and never with a pressure jet.",
       },
+      {
+        question: "Does a wash straight after the haze help or is it wasted?",
+        answer:
+          "It helps, but timing matters: the week the air settles is the right moment, because the fine particles have finished arriving. Washing during the worst days means the coil is dirty again within a fortnight.",
+      },
+      {
+        question: "The indoor unit smells after renovation. Is that different from haze?",
+        answer:
+          "Yes. Renovation dust is coarse and settles on the blower and the pan; it also carries paint and adhesive vapour that coat the coil. That job needs the blower cleaned and the coil washed, not a filter rinse.",
+      },
     ],
     ms: [
       {
@@ -300,6 +310,16 @@ const post: BlogPost = {
         question: "Adakah unit luaran perlu dicuci selepas jerebu?",
         answer: "Ia perlu dibilas jika muka gegelung kelihatan kusam, kerana gegelung luaran bersalut menolak haba lebih perlahan dan kompressor berjalan lebih lama untuk penyejukan yang sama. Kuasa dimatikan pada pemutus, hos dari dalam ke luar, dan jangan sekali-kali dengan jet tekanan.",
       },
+      {
+        question: "Adakah cucian sejurus selepas jerebu membantu atau sia-sia?",
+        answer:
+          "Ia membantu, tetapi masanya penting: minggu udara reda ialah saat yang tepat, kerana zarah halus sudah berhenti tiba. Mencuci ketika hari paling teruk bermakna gegelung kotor semula dalam dua minggu.",
+      },
+      {
+        question: "Unit dalam berbau selepas renovasi. Adakah ia berbeza daripada jerebu?",
+        answer:
+          "Ya. Habuk renovasi kasar dan mendap pada blower dan dulang; ia juga membawa wap cat dan pelekat yang menyaluti gegelung. Kerja itu memerlukan blower dicuci dan gegelung dibasuh, bukan penapis dibilas.",
+      },
     ],
     zh: [
       {
@@ -313,6 +333,16 @@ const post: BlogPost = {
       {
         question: "烟霾过后室外机要洗吗？",
         answer: "盘管正面明显发暗就该冲一下：外面糊了一层，排热就慢，同样的冷量压缩机要跑更久。做法是电闸断电、由内向外用水管冲，绝不能用高压水枪。",
+      },
+      {
+        question: "雾霾过后马上洗有用，还是白洗？",
+        answer:
+          "有用，但时机重要：空气落定的那一周才是对的时候，因为细颗粒已经不再来了。最糟的那几天洗，两周后翅片又脏了。",
+      },
+      {
+        question: "装修后室内机有味道，和雾霾一样吗？",
+        answer:
+          "不一样。装修灰粗，会沉在风轮和接水盘上；它还带着油漆和胶的挥发物糊在翅片上。这种活要洗风轮、洗翅片，不是冲一下滤网。",
       },
     ],
   },

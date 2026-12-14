@@ -228,6 +228,16 @@ const post: BlogPost = {
         answer:
           "For a bedroom used at night, every twelve to eighteen months is usually enough. For a living room used all day, a kitchen unit, or a unit near a road or a renovation, every six to twelve months is the honest interval. The test is airflow, not the calendar.",
       },
+      {
+        question: "Should I watch the technician work?",
+        answer:
+          "Yes, at least at the start and the end: see the filter come out, the water test go in, and the drain run. Watching is not distrust; it is how you learn what a normal visit looks like.",
+      },
+      {
+        question: "What should the unit look like when the visit is finished?",
+        answer:
+          "Dry, level, with the casing fully clipped and no water in the pan or on the floor. Run it before the technician leaves and check both ends: cold air in, warm air and a dry floor out.",
+      },
     ],
     ms: [
       {
@@ -245,6 +255,16 @@ const post: BlogPost = {
         answer:
           "Untuk bilik tidur yang digunakan pada waktu malam, setiap dua belas hingga lapan belas bulan biasanya memadai. Untuk ruang tamu yang digunakan sepanjang hari, unit dapur, atau unit berhampiran jalan atau kerja ubah suai, selang enam hingga dua belas bulan ialah yang jujur. Ujiannya ialah aliran udara, bukan kalendar.",
       },
+      {
+        question: "Patutkah saya melihat juruteknik bekerja?",
+        answer:
+          "Ya, sekurang-kurangnya pada permulaan dan akhir: lihat penapis keluar, ujian air masuk, dan saliran mengalir. Melihat bukan tanda tidak percaya; ia cara anda belajar rupa lawatan biasa.",
+      },
+      {
+        question: "Bagaimana unit patut kelihatan selepas lawatan selesai?",
+        answer:
+          "Kering, rata, selongsong diklip sepenuhnya dan tiada air dalam dulang atau di lantai. Jalankan sebelum juruteknik pergi dan periksa kedua-dua hujung: udara sejuk masuk, udara hangat dan lantai kering keluar.",
+      },
     ],
     zh: [
       {
@@ -261,6 +281,16 @@ const post: BlogPost = {
         question: "每年都做化学清洗值得吗？",
         answer:
           "夜里用的卧室，十二到十八个月一次通常够。整天用的客厅、厨房机，或者临街、刚装修过的机器，六到十二个月才是诚实的间隔。判断依据是风量，不是日历。",
+      },
+      {
+        question: "该不该看着技师做？",
+        answer:
+          "该，至少开头和收尾要看：看滤网拆出来、试水倒进去、排水在流。看不是不信任，是你学着辨认一次正常的上门长什么样。",
+      },
+      {
+        question: "做完之后机器该是什么样？",
+        answer:
+          "干、平、外壳卡扣全到位，接水盘和地上都没有水。技师走之前开机试：先进冷风，室外出热风、地面是干的。",
       },
     ],
   },

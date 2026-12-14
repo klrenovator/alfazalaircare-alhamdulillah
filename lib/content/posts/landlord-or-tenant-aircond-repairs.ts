@@ -252,6 +252,16 @@ const post: BlogPost = {
         answer:
           "The cause decides it. Get a written finding before agreeing to anything, and produce the service invoices if the finding is wear. Without both documents, whoever speaks first usually loses.",
       },
+      {
+        question: "The tenant never cleaned the filters. Who pays for the wash?",
+        answer:
+          "The tenant, if the agreement says cleaning is theirs, and the evidence is a photo of the filter. Without a move-in record showing the unit was clean, the argument is usually settled by whoever is more tired.",
+      },
+      {
+        question: "Does the landlord have to replace a unit that still works?",
+        answer:
+          "No. A working unit that is old is still a working unit. What the landlord owes is a machine that cools; what the tenant owes is to report a fault before it becomes a failure.",
+      },
     ],
     ms: [
       {
@@ -269,6 +279,16 @@ const post: BlogPost = {
         answer:
           "Puncanya yang menentukan. Dapatkan penemuan bertulis sebelum bersetuju apa-apa, dan kemukakan invois servis jika penemuan itu kehausan. Tanpa kedua-dua dokumen, siapa bercakap dahulu biasanya kalah.",
       },
+      {
+        question: "Penyewa tidak pernah mencuci penapis. Siapa bayar cucian?",
+        answer:
+          "Penyewa, jika perjanjian menyatakan cucian tanggungjawab mereka, dan buktinya ialah gambar penapis. Tanpa rekod masuk yang menunjukkan unit bersih, pertikaian biasanya diselesaikan oleh pihak yang lebih letih.",
+      },
+      {
+        question: "Patutkah tuan rumah menggantikan unit yang masih berfungsi?",
+        answer:
+          "Tidak. Unit lama yang berfungsi tetap unit yang berfungsi. Tuan rumah berhutang mesin yang menyejukkan; penyewa berhutang melaporkan kerosakan sebelum ia menjadi kegagalan.",
+      },
     ],
     zh: [
       {
@@ -285,6 +305,16 @@ const post: BlogPost = {
         question: "租期内坏了谁付？",
         answer:
           "由原因决定。在答应任何事之前先拿一份书面判断；如果判断是磨损，就拿出保养发票。两份文件都没有的时候，先开口的那一方通常输。",
+      },
+      {
+        question: "房客从没洗过滤网，清洗费谁出？",
+        answer:
+          "如果合约写明清洗归房客，就房客出，证据是滤网的照片。没有入住时机器是干净的记录，这类争执通常由比较累的那一方认输收场。",
+      },
+      {
+        question: "房东必须换掉还能用的旧机吗？",
+        answer:
+          "不必。能用的旧机还是能用的机器。房东欠的是一台会冷的机器，房客欠的是在故障变成损坏之前报上来。",
       },
     ],
   },

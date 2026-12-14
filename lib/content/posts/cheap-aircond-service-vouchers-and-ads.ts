@@ -284,6 +284,16 @@ const post: BlogPost = {
         question: "Should I always take the cheapest quote?",
         answer: "Take the cheapest quote that states the same scope as the others. Two quotes at different prices are only comparable once you know both include the blower, the drain flush and the same unit type — otherwise you are comparing a wash with a rinse.",
       },
+      {
+        question: "Is an RM 99 service always a scam?",
+        answer:
+          "No, but it is always a filter-and-wipe service. If that is what your unit needs, it is fair value. If the coil is clogged, the visit ends with a quotation you did not plan for.",
+      },
+      {
+        question: "What should the voucher state before I buy it?",
+        answer:
+          "What is included, what is charged extra and at what rate, whether the outdoor unit is covered, and whether the price changes by capacity. A voucher that answers those four is comparable; one that does not is advertising.",
+      },
     ],
     ms: [
       {
@@ -298,6 +308,16 @@ const post: BlogPost = {
         question: "Patutkah saya sentiasa ambil sebut harga termurah?",
         answer: "Ambil sebut harga termurah yang menyatakan skop sama seperti yang lain. Dua sebut harga pada harga berbeza hanya boleh dibandingkan setelah anda tahu kedua-duanya termasuk blower, kumbahan saliran dan jenis unit sama — jika tidak, anda membandingkan cucian dengan bilasan.",
       },
+      {
+        question: "Adakah servis RM 99 sentiasa penipuan?",
+        answer:
+          "Tidak, tetapi ia sentiasa servis penapis dan lap. Jika itu yang unit anda perlukan, ia berbaloi. Jika gegelung tersumbat, lawatan berakhir dengan sebut harga yang tidak anda rancang.",
+      },
+      {
+        question: "Apa yang voucher patut nyatakan sebelum saya beli?",
+        answer:
+          "Apa yang termasuk, apa yang dicaj tambahan dan pada kadar berapa, sama ada unit luar diliputi, dan sama ada harga berubah mengikut kapasiti. Voucher yang menjawab empat perkara itu boleh dibandingkan; yang tidak, ialah iklan.",
+      },
     ],
     zh: [
       {
@@ -311,6 +331,16 @@ const post: BlogPost = {
       {
         question: "是不是永远选最便宜的报价？",
         answer: "选「范围写得跟别家一样」的最便宜那份。两份不同价格的报价，只有在您确认两边都含风轮、含疏通排水、同一机型之后才能比 —— 否则您比的是「洗」和「冲」。",
+      },
+      {
+        question: "RM 99 的保养一定是骗人的吗？",
+        answer:
+          "不一定，但它一定是洗滤网加擦拭。如果机器正好只需要这个，那价格是公道的。如果翅片堵了，这一趟会以一张你没预料到的报价收场。",
+      },
+      {
+        question: "买之前优惠券上应该写清什么？",
+        answer:
+          "包含什么、额外收什么按什么价、室外机含不含、价格会不会按匹数变。这四条答得出来的券可以比价；答不出来的，只是广告。",
       },
     ],
   },

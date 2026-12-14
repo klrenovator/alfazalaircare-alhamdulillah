@@ -287,6 +287,16 @@ const post: BlogPost = {
         question: "Who pays if the drilling damages a concealed pipe or cable?",
         answer: "That is why the drawing and the approval exist. If work was done where the office approved and something concealed was hit, the building and the owner usually settle it; if it was drilled somewhere unapproved, the installer and the owner carry it.",
       },
+      {
+        question: "Do I need approval to replace a unit with the same model?",
+        answer:
+          "Usually yes, even for a like-for-like swap: the JMB wants the outdoor unit's position and the bracket on record. Approval is normally free; the fine for drilling without it is not.",
+      },
+      {
+        question: "Who is responsible if the installer damages a common area?",
+        answer:
+          "The installer's insurance, then you as the owner. That is why the papers matter: an approved drawing and a named contractor put the responsibility where it belongs before anyone lifts a drill.",
+      },
     ],
     ms: [
       {
@@ -301,6 +311,16 @@ const post: BlogPost = {
         question: "Siapa bayar jika penggerudian merosakkan paip atau kabel tersembunyi?",
         answer: "Itulah sebabnya lakaran dan kelulusan wujud. Jika kerja dibuat di tempat yang diluluskan pejabat dan sesuatu yang tersembunyi terkena, bangunan dan pemilik biasanya menyelesaikannya; jika digerudi di tempat yang tidak diluluskan, pemasang dan pemilik menanggungnya.",
       },
+      {
+        question: "Perlukah kelulusan untuk menggantikan unit dengan model sama?",
+        answer:
+          "Biasanya ya, walaupun untuk penggantian sama jenis: JMB mahu kedudukan unit luar dan braket direkodkan. Kelulusan biasanya percuma; denda menebuk tanpanya tidak.",
+      },
+      {
+        question: "Siapa bertanggungjawab jika pemasang merosakkan kawasan bersama?",
+        answer:
+          "Insurans pemasang, kemudian anda sebagai pemilik. Sebab itulah dokumen penting: pelan diluluskan dan kontraktor bernama meletakkan tanggungjawab di tempatnya sebelum sesiapa mengangkat gerudi.",
+      },
     ],
     zh: [
       {
@@ -314,6 +334,16 @@ const post: BlogPost = {
       {
         question: "打孔打穿暗管或电缆，谁赔？",
         answer: "这就是图纸和批文存在的理由。在管理处批准的位置施工、打中了隐蔽管线，通常由大楼和业主处理；在没批准的地方打，安装方和业主自己承担。",
+      },
+      {
+        question: "同型号换机也需要批准吗？",
+        answer:
+          "通常要，就算是一换一：管委会要留下室外机位置和支架的记录。批准一般免费，未经批准就钻孔的罚款不免费。",
+      },
+      {
+        question: "技师弄坏公共区域，谁负责？",
+        answer:
+          "先看技师的保险，然后是你这个业主。文件就是这么重要：一份获批的图纸和一个具名承包商，在有人动钻之前就把责任放到了该在的地方。",
       },
     ],
   },

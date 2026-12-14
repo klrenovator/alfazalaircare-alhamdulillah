@@ -263,6 +263,16 @@ const post: BlogPost = {
         question: "My unit runs on R22. Can it be converted to R32?",
         answer: "No. R32 and R22 need different oils and run at different pressures, so a conversion means replacing the indoor unit, the outdoor unit and the line set — that is a new system, not a gas change. Anyone offering a cheap R22-to-R32 conversion is offering a compressor failure with a warranty attached.",
       },
+      {
+        question: "Is the gas price quoted per kilogram or per unit?",
+        answer:
+          "Per kilogram, and the quantity is the point. A wall unit holds a known charge, so a top-up should be a stated weight at a stated rate. A price per unit with no weight in it cannot be checked, and usually is not meant to be.",
+      },
+      {
+        question: "Does an R32 system cost more to top up than R22?",
+        answer:
+          "The gas itself is not the expensive part; the leak test and the recovery are. R32 works at higher pressure, so the joints and the vacuum have to be right, which is where the labour sits.",
+      },
     ],
     ms: [
       {
@@ -277,6 +287,16 @@ const post: BlogPost = {
         question: "Unit saya guna R22. Boleh ditukar kepada R32?",
         answer: "Tidak. R32 dan R22 menggunakan minyak berbeza dan beroperasi pada tekanan berbeza, jadi menukar bermaksud mengganti unit dalaman, unit luaran dan set paip — itu sistem baharu, bukan tukar gas. Sesiapa yang menawarkan penukaran R22 ke R32 dengan murah sedang menawarkan kegagalan kompressor berserta jaminan.",
       },
+      {
+        question: "Adakah harga gas disebut per kilogram atau per unit?",
+        answer:
+          "Per kilogram, dan kuantitinya yang penting. Unit dinding menyimpan isian yang diketahui, jadi tambahan sepatutnya berat yang dinyatakan pada kadar yang dinyatakan. Harga per unit tanpa berat tidak boleh disemak, dan biasanya memang tidak bertujuan untuk disemak.",
+      },
+      {
+        question: "Adakah sistem R32 lebih mahal untuk ditambah berbanding R22?",
+        answer:
+          "Gasnya bukan bahagian yang mahal; ujian kebocoran dan pemulihan itulah kosnya. R32 beroperasi pada tekanan lebih tinggi, jadi sambungan dan vakum mesti betul, dan di situlah buruhnya.",
+      },
     ],
     zh: [
       {
@@ -290,6 +310,16 @@ const post: BlogPost = {
       {
         question: "我的机器用 R22，可以改成 R32 吗？",
         answer: "不行。R32 与 R22 用的油不同、运行压力也不同，所谓改等于把室内机、室外机和管路整套换掉 —— 那是新系统，不是换冷媒。谁用便宜价钱提供 R22 改 R32，就是在卖一次带保修的压缩机故障。",
+      },
+      {
+        question: "冷媒是按公斤还是按台报价？",
+        answer:
+          "按公斤，重点是量。壁挂机的充注量是已知的，所以加注应该是「几公斤、什么单价」。不写重量的按台报价无法核对，通常也不打算让你核对。",
+      },
+      {
+        question: "R32 系统加注比 R22 贵吗？",
+        answer:
+          "贵的不在气体本身，而在检漏和回收。R32 工作压力更高，接头和抽真空都不能马虎，工钱就出在这里。",
       },
     ],
   },

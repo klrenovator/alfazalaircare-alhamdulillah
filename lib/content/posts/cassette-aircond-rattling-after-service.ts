@@ -213,6 +213,16 @@ const post: BlogPost = {
         answer:
           "Then the service report should have recorded it. A report that says nothing about a noise that a customer can hear from the floor is an incomplete report, and that is the point to make.",
       },
+      {
+        question: "The rattle started the same day as the wash. Is that a coincidence?",
+        answer:
+          "Almost never. Panel clips not seated, a filter frame not fully home, or a screw left loose will rattle at the first vibration. Call the operator back within the week, while the job is still their responsibility.",
+      },
+      {
+        question: "Can I reseat the panel myself?",
+        answer:
+          "You can check it: press each corner and see whether the rattle stops. Clips that need force, or a panel that has to come down, are the technician's job — the drain and the wiring sit right behind it.",
+      },
     ],
     ms: [
       {
@@ -230,6 +240,16 @@ const post: BlogPost = {
         answer:
           "Maka laporan servis sepatutnya merekodkannya. Laporan yang tidak menyebut bunyi yang boleh didengar pelanggan dari lantai ialah laporan tidak lengkap, dan itulah perkara yang perlu dinyatakan.",
       },
+      {
+        question: "Detaran bermula pada hari cucian. Kebetulan?",
+        answer:
+          "Hampir tidak pernah. Klip panel tidak duduk, bingkai penapis tidak masuk sepenuhnya, atau skru tertinggal longgar akan berdetar pada getaran pertama. Panggil operator semula dalam minggu itu, selagi kerja masih tanggungjawab mereka.",
+      },
+      {
+        question: "Bolehkah saya dudukkan panel semula sendiri?",
+        answer:
+          "Anda boleh periksa: tekan setiap penjuru dan lihat sama ada detaran berhenti. Klip yang perlu daya, atau panel yang perlu diturunkan, ialah kerja juruteknik — saliran dan pendawaian berada tepat di belakangnya.",
+      },
     ],
     zh: [
       {
@@ -246,6 +266,16 @@ const post: BlogPost = {
         question: "公司说「本来就这样」怎么办？",
         answer:
           "那报告里就该记着。一份对客户站在地上都能听见的噪音只字不提的报告，是不完整的报告 —— 这就是要说的点。",
+      },
+      {
+        question: "异响就是清洗那天开始的，是巧合吗？",
+        answer:
+          "几乎不是。面板卡扣没卡到位、滤网框没完全归位、或螺丝没锁紧，第一次震动就会响。趁这活还是他们的责任，一周内叫回来。",
+      },
+      {
+        question: "我可以自己把面板按回去吗？",
+        answer:
+          "可以检查：逐角按压，看异响是否停。需要出力的卡扣，或要整块拆下来的面板，是技师的活 —— 排水和电线就在它后面。",
       },
     ],
   },

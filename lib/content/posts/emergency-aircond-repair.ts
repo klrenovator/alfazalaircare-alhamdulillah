@@ -271,6 +271,16 @@ const post: BlogPost = {
         question: "What should I have ready before they arrive?",
         answer: "The breaker isolated if water is involved, a photograph of the drip line and the unit, the model number, and the answer to one question: when did it start? Those four turn the visit from an inspection into a repair.",
       },
+      {
+        question: "Water is pouring through the ceiling. Is that an emergency?",
+        answer:
+          "Yes, if it is still running: switch the unit off at the isolator first, then call. Water and live electrics in the same ceiling void is the one situation where waiting until morning is not acceptable.",
+      },
+      {
+        question: "A burning smell but the unit is off. What now?",
+        answer:
+          "Leave it off and do not reset the breaker. A burnt smell means something has already failed; the fault find is the work, not the restart.",
+      },
     ],
     ms: [
       {
@@ -285,6 +295,16 @@ const post: BlogPost = {
         question: "Apa yang perlu saya sediakan sebelum mereka tiba?",
         answer: "Pemutus diasingkan jika ada air, gambar garis titisan dan unit, nombor model, dan jawapan kepada satu soalan: bila ia bermula? Empat itu menukar lawatan daripada pemeriksaan menjadi pembaikan.",
       },
+      {
+        question: "Air mencurah melalui siling. Adakah itu kecemasan?",
+        answer:
+          "Ya, jika ia masih berjalan: matikan unit pada pengasing dahulu, kemudian hubungi. Air dan elektrik hidup dalam ruang siling yang sama ialah satu keadaan di mana menunggu pagi tidak boleh diterima.",
+      },
+      {
+        question: "Bau terbakar tetapi unit sudah dimatikan. Apa sekarang?",
+        answer:
+          "Biarkan mati dan jangan set semula pemutus. Bau terbakar bermakna sesuatu sudah rosak; kerja yang perlu ialah siasatan kerosakan, bukan menghidupkan semula.",
+      },
     ],
     zh: [
       {
@@ -298,6 +318,16 @@ const post: BlogPost = {
       {
         question: "他们到之前，我该准备什么？",
         answer: "涉及水就先断电；拍下滴水的位置和机器；记下型号；再想清楚一个问题：什么时候开始的。这四样，能把这一趟从「检查」变成「维修」。",
+      },
+      {
+        question: "水从天花板涌下来，算紧急吗？",
+        answer:
+          "算，而且如果机器还在跑：先断开隔离开关，再打电话。同一个吊顶里有水和带电的线，是唯一不能等到早上的情况。",
+      },
+      {
+        question: "闻到焦味但机器已经关了，怎么办？",
+        answer:
+          "保持关着，也不要复位开关。焦味说明已经有东西坏了；该做的是查故障，不是再通电。",
       },
     ],
   },

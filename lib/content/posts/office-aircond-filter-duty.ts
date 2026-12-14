@@ -228,6 +228,16 @@ const post: BlogPost = {
         answer:
           "Filter changes on an AHU or FCU are still a routine, but the access is different and often needs a permit. That is a conversation with the building's M&E team, not an office admin with a tap.",
       },
+      {
+        question: "Is filter cleaning in a typical office contract?",
+        answer:
+          "Sometimes, and it is the clause most often assumed rather than read. Put it in the schedule with a frequency and a name, or it becomes nobody's job between visits.",
+      },
+      {
+        question: "How often do office filters actually need cleaning?",
+        answer:
+          "In a normal office, every two to four weeks. In a dusty or crowded floor, weekly. The unit will tell you: reduced airflow, a musty smell at start-up and a room that takes longer to cool are all the same message.",
+      },
     ],
     ms: [
       {
@@ -245,6 +255,16 @@ const post: BlogPost = {
         answer:
           "Penukaran penapis pada AHU atau FCU masih satu rutin, tetapi aksesnya berbeza dan selalunya memerlukan permit. Itu perbualan dengan pasukan M&E bangunan, bukan admin pejabat dengan paip air.",
       },
+      {
+        question: "Adakah cucian penapis termasuk dalam kontrak pejabat biasa?",
+        answer:
+          "Kadang-kadang, dan itulah klausa yang paling kerap diandaikan bukan dibaca. Masukkan dalam jadual dengan kekerapan dan nama, atau ia menjadi kerja tiada tuan antara lawatan.",
+      },
+      {
+        question: "Berapa kerap penapis pejabat perlu dicuci?",
+        answer:
+          "Di pejabat biasa, setiap dua hingga empat minggu. Di tingkat berdebu atau sesak, setiap minggu. Unit akan memberitahu anda: aliran udara berkurang, bau hapak ketika mula dan bilik yang lebih lama menyejuk semuanya mesej yang sama.",
+      },
     ],
     zh: [
       {
@@ -261,6 +281,16 @@ const post: BlogPost = {
         question: "如果楼里是中央空调不是分体机呢？",
         answer:
           "AHU 或 FCU 换滤网也还是例行工作，但进出方式不同，常常要办许可。那是跟楼宇机电团队谈的事，不是行政拿个水龙头能解决的。",
+      },
+      {
+        question: "一般办公室合约含洗滤网吗？",
+        answer:
+          "有时含，而这正是最常靠假定、最少被读的那一条。要在排期里写清频率和负责人，否则两次上门之间就是没人管。",
+      },
+      {
+        question: "办公室滤网实际多久洗一次？",
+        answer:
+          "普通办公室两到四周一次，灰尘大或人多的楼层每周一次。机器会告诉你：风变小、开机有霉味、房间降温变慢，都是同一句话。",
       },
     ],
   },

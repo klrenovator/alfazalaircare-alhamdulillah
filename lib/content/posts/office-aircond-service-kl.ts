@@ -298,6 +298,16 @@ const post: BlogPost = {
         question: "Do you give a per-unit report the finance team can file?",
         answer: "Yes: type, horsepower, location, what was found, what was done, what is likely to fail next, with photographs, and one line per unit. It is the same document we would want if we were paying the invoice.",
       },
+      {
+        question: "How many visits does a 20-unit office need a year?",
+        answer:
+          "Two services and one wash is the common pattern: a scheduled service each quarter and a full wash once. A floor with servers or a lot of paper needs the wash twice.",
+      },
+      {
+        question: "What should the invoice show for an office?",
+        answer:
+          "The unit list with locations, what was done to each, the faults found with photographs, and the next visit date. An invoice that only totals a figure cannot be reconciled with a budget.",
+      },
     ],
     ms: [
       {
@@ -312,6 +322,16 @@ const post: BlogPost = {
         question: "Adakah anda memberi laporan seunit yang boleh difailkan oleh pasukan kewangan?",
         answer: "Ya: jenis, kuasa kuda, lokasi, apa ditemui, apa dibuat, apa yang mungkin rosak seterusnya, bersama gambar, dan satu baris bagi setiap unit. Ia dokumen yang sama yang kami sendiri mahu lihat jika kami yang membayar invois.",
       },
+      {
+        question: "Berapa lawatan setahun diperlukan pejabat 20 unit?",
+        answer:
+          "Dua servis dan satu cucian ialah corak biasa: servis berjadual setiap suku tahun dan satu cucian penuh. Tingkat dengan pelayan atau banyak kertas memerlukan cucian dua kali.",
+      },
+      {
+        question: "Apa yang invois patut tunjukkan untuk pejabat?",
+        answer:
+          "Senarai unit dengan lokasi, apa yang dibuat pada setiap satu, kerosakan yang ditemui dengan gambar, dan tarikh lawatan seterusnya. Invois yang hanya menjumlahkan angka tidak boleh diselaraskan dengan bajet.",
+      },
     ],
     zh: [
       {
@@ -325,6 +345,16 @@ const post: BlogPost = {
       {
         question: "会给财务部能归档的按台报告吗？",
         answer: "会：机型、匹数、位置、发现什么、做了什么、接下来可能坏什么，附照片，每台一行。这份文件，换成我们自己付账时也想拿到。",
+      },
+      {
+        question: "20 台机器的办公室一年要几次上门？",
+        answer:
+          "常见是两次保养加一次清洗：每季度一次例行保养，全年一次整洗。有服务器或纸张多的楼层，清洗要做两次。",
+      },
+      {
+        question: "办公室的发票该显示什么？",
+        answer:
+          "带位置的机器清单、每台做了什么、发现的故障附照片、下次上门日期。只给一个总额的发票，对不上预算。",
       },
     ],
   },

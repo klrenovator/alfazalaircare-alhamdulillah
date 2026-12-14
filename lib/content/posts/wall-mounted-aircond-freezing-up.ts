@@ -222,6 +222,16 @@ const post: BlogPost = {
         answer:
           "Two to four hours with the unit off, longer if the ice is thick or the room is cold. Do not speed it up with hot water — the coil is thin and a thermal shock can crack a braze.",
       },
+      {
+        question: "Can I just switch it to fan mode and carry on?",
+        answer:
+          "For a few minutes, to thaw it, yes. Running it in cool again straight away re-freezes it, and every freeze cycle puts water where it does not belong. Find the cause before the next cooling run.",
+      },
+      {
+        question: "Gas is not the only reason it freezes. What else?",
+        answer:
+          "A blocked filter or coil, a fan that is not moving air, or a restriction in the line set. All three reduce the heat the coil can absorb, and the coil drops below zero with a perfectly correct charge.",
+      },
     ],
     ms: [
       {
@@ -239,6 +249,16 @@ const post: BlogPost = {
         answer:
           "Dua hingga empat jam dengan unit dimatikan, lebih lama jika ais tebal atau bilik sejuk. Jangan percepatkan dengan air panas — gegelung itu nipis dan kejutan haba boleh meretakkan kimpalan.",
       },
+      {
+        question: "Bolehkah saya tukar ke mod kipas dan teruskan?",
+        answer:
+          "Untuk beberapa minit, untuk mencairkan ais, boleh. Menjalankannya semula dalam mod sejuk serta-merta membekukannya semula, dan setiap kitaran beku meletakkan air di tempat yang salah. Cari puncanya sebelum pendinginan seterusnya.",
+      },
+      {
+        question: "Gas bukan satu-satunya sebab ia membeku. Apa lagi?",
+        answer:
+          "Penapis atau gegelung tersumbat, kipas yang tidak menggerakkan udara, atau sekatan dalam set paip. Ketiga-tiganya mengurangkan haba yang boleh diserap gegelung, dan gegelung turun di bawah sifar walaupun isian betul.",
+      },
     ],
     zh: [
       {
@@ -255,6 +275,16 @@ const post: BlogPost = {
         question: "结冰的机器要多久才化开？",
         answer:
           "关机状态下两到四个小时，冰厚或者房间冷会更久。不要用热水催 —— 盘管很薄，热冲击会把钎焊接头震裂。",
+      },
+      {
+        question: "可以切到送风模式继续用吗？",
+        answer:
+          "化冰时开几分钟可以。马上又切回制冷会再结冰，而每一次结冰都把水留在不该有水的方。下一次制冷前，先找出原因。",
+      },
+      {
+        question: "结冰不只是缺冷媒吧，还有什么原因？",
+        answer:
+          "滤网或翅片堵了、风机不送风、或管路里有阻塞。这三种都会让翅片吸不到热，就算冷媒量完全正确也会结冰。",
       },
     ],
   },

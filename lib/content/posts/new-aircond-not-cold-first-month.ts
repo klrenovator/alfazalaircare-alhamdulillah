@@ -307,6 +307,16 @@ const post: BlogPost = {
         question: "Can complaining too early be a problem?",
         answer: "Only if you have nothing to show. Photographs and two temperature readings cost nothing and are what turn a conversation into a decision. Without them, month one becomes an argument about perception, and month thirteen becomes your problem.",
       },
+      {
+        question: "How long should I give it before complaining?",
+        answer:
+          "A day, not a month. Measure the air off the vent and the room temperature a metre away, and write both down. A new unit that cannot pull a room down in normal conditions is a warranty conversation, not a preference.",
+      },
+      {
+        question: "Can a bad installation make a good unit feel weak?",
+        answer:
+          "Yes, and that is the usual answer: a short charge, a kinked line set, an outdoor unit boxed in without airflow or a room whose door does not close. The machine is rarely the culprit in month one.",
+      },
     ],
     ms: [
       {
@@ -321,6 +331,16 @@ const post: BlogPost = {
         question: "Adakah mengadu terlalu awal itu masalah?",
         answer: "Hanya jika anda tiada apa-apa untuk ditunjukkan. Gambar dan dua bacaan suhu tidak berharga apa-apa dan itulah yang menukar perbualan menjadi keputusan. Tanpanya, bulan pertama menjadi perdebatan tentang tanggapan, dan bulan ketiga belas menjadi masalah anda.",
       },
+      {
+        question: "Berapa lama patut saya tunggu sebelum membuat aduan?",
+        answer:
+          "Satu hari, bukan sebulan. Ukur suhu udara keluar dari lubang dan suhu bilik satu meter jauhnya, dan catat kedua-duanya. Unit baru yang tidak dapat menyejukkan bilik dalam keadaan normal ialah perbualan waranti, bukan pilihan.",
+      },
+      {
+        question: "Bolehkah pemasangan buruk membuat unit baik terasa lemah?",
+        answer:
+          "Ya, dan itulah jawapan biasa: isian kurang, set paip terlipat, unit luar terkurung tanpa aliran udara atau bilik yang pintunya tidak tertutup. Mesin jarang menjadi punca pada bulan pertama.",
+      },
     ],
     zh: [
       {
@@ -334,6 +354,16 @@ const post: BlogPost = {
       {
         question: "太早投诉会有问题吗？",
         answer: "只有在您什么证据都没有的时候才有。照片和两支温度读数不花钱，却能把一场对话变成一次决定。没有它们，第一个月就变成「感觉」之争，第十三个月就变成您自己的问题。",
+      },
+      {
+        question: "该等多久才去投诉？",
+        answer:
+          "等一天，不是等一个月。量出风口温度和一米外的室温，两个都记下来。正常情况下拉不下温度的新机，是保修问题，不是偏好问题。",
+      },
+      {
+        question: "安装做得差会让好机器显得没力吗？",
+        answer:
+          "会，而且这通常就是答案：充注不足、管路折扁、室外机被围住没有风、或房间门关不严。第一个月出问题，很少是机器的错。",
       },
     ],
   },

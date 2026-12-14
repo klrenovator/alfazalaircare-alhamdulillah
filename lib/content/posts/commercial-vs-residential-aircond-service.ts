@@ -301,6 +301,16 @@ const post: BlogPost = {
         question: "Who signs off the work if the tenant is not the owner?",
         answer: "Whoever holds the authority to approve the spend, and that should be named on the quotation before the visit. We photograph and document every unit either way, so the owner, the tenant and the management office all end up with the same record.",
       },
+      {
+        question: "Can a home operator handle a small office?",
+        answer:
+          "Often yes, for a handful of split units in office hours. What changes is the paperwork: an office needs an invoice with the unit list, and a schedule that survives staff turnover.",
+      },
+      {
+        question: "Why is after-hours work priced higher?",
+        answer:
+          "Because it costs more to run: technicians on shift, access escorts, lifts booked. A scope that assumes after-hours work for every visit is paying for flexibility it may not need every month.",
+      },
     ],
     ms: [
       {
@@ -315,6 +325,16 @@ const post: BlogPost = {
         question: "Siapa yang meluluskan kerja jika penyewa bukan pemilik?",
         answer: "Sesiapa yang memegang kuasa meluluskan perbelanjaan, dan itu perlu dinyatakan dalam sebut harga sebelum lawatan. Kami mengambil gambar dan mendokumenkan setiap unit sama ada, supaya pemilik, penyewa dan pejabat pengurusan mendapat rekod yang sama.",
       },
+      {
+        question: "Bolehkah operator kediaman mengendalikan pejabat kecil?",
+        answer:
+          "Selalunya boleh, untuk beberapa unit split dalam waktu pejabat. Yang berubah ialah dokumen: pejabat perlukan invois dengan senarai unit, dan jadual yang kekal walaupun kakitangan berganti.",
+      },
+      {
+        question: "Kenapa kerja selepas waktu pejabat lebih mahal?",
+        answer:
+          "Kerana kos menjalankannya lebih tinggi: juruteknik syif, pengiring akses, lif ditempah. Skop yang menganggap kerja selepas waktu untuk setiap lawatan membayar fleksibiliti yang mungkin tidak diperlukan setiap bulan.",
+      },
     ],
     zh: [
       {
@@ -328,6 +348,16 @@ const post: BlogPost = {
       {
         question: "租客不是业主，谁签核？",
         answer: "谁能批准这笔支出就由谁签，而且这个人的名字要在上门前写在报价上。无论如何我们每台都拍照记录，业主、租客和管理处最后拿到的是同一份记录。",
+      },
+      {
+        question: "做住宅的师傅能应付小办公室吗？",
+        answer:
+          "往往可以，几台分体机、办公时间内没问题。变的是文书：办公室要的是带机器清单的发票，以及人员换了还照样运转的排期。",
+      },
+      {
+        question: "为什么非办公时间的活更贵？",
+        answer:
+          "因为成本更高：技师要排班、要有人带路、电梯要预约。每次上门都按非办公时间报价，等于为一个不一定每个月都需要的弹性付费。",
       },
     ],
   },

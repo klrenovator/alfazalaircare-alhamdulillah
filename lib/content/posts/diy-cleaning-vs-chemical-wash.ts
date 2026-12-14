@@ -304,6 +304,16 @@ const post: BlogPost = {
         question: "How often should a professional do the job instead?",
         answer: "Once a year for most homes, twice if the unit runs overnight all year or sits near a road or construction. A DIY rinse in between is the right way to use both.",
       },
+      {
+        question: "Can I use a coil spray without rinsing it out?",
+        answer:
+          "No. A no-rinse product leaves a film that collects dust faster than bare aluminium. If you cannot rinse, use water and a soft brush on the accessible face only.",
+      },
+      {
+        question: "How do I know the blower wheel needs a professional?",
+        answer:
+          "Run the unit on low and listen: a pulsing whoosh or a rattle that scales with speed means the wheel is loaded or unbalanced. You cannot reach it properly without removing the casing and the drain pan.",
+      },
     ],
     ms: [
       {
@@ -318,6 +328,16 @@ const post: BlogPost = {
         question: "Berapa kerap profesional patut buat kerja ini?",
         answer: "Setahun sekali untuk kebanyakan rumah, dua kali jika unit berjalan sepanjang malam sepanjang tahun atau berhampiran jalan raya atau tapak pembinaan. Bilasan DIY di antaranya ialah cara terbaik menggunakan kedua-duanya.",
       },
+      {
+        question: "Bolehkah saya guna semburan gegelung tanpa membilasnya?",
+        answer:
+          "Tidak. Produk tanpa bilas meninggalkan lapisan yang mengumpul habuk lebih cepat daripada aluminium kosong. Jika anda tidak boleh membilas, guna air dan berus lembut pada muka yang boleh dicapai sahaja.",
+      },
+      {
+        question: "Bagaimana saya tahu blower perlu juruteknik?",
+        answer:
+          "Jalankan unit pada kelajuan rendah dan dengar: desiran berdenyut atau detaran yang meningkat dengan kelajuan bermakna blower penuh atau tidak seimbang. Anda tidak boleh mencapainya dengan betul tanpa membuka selongsong dan dulang saliran.",
+      },
     ],
     zh: [
       {
@@ -331,6 +351,16 @@ const post: BlogPost = {
       {
         question: "那专业清洗该多久一次？",
         answer: "多数家庭一年一次；整年整夜开、或靠马路与工地的，两次。中间的 DIY 冲洗，是让两者各发挥作用的方式。",
+      },
+      {
+        question: "翅片清洁剂可以不用水冲吗？",
+        answer:
+          "不行。免冲产品会留下一层膜，比裸铝更快吸灰。如果冲不了，就只用清水和软刷，处理够得着的那一面。",
+      },
+      {
+        question: "怎么判断风轮需要专业清洗？",
+        answer:
+          "开低档听：一阵阵的呼呼声，或随转速变大的异响，说明风轮积垢或不平衡。不拆外壳和接水盘，够不到该洗的地方。",
       },
     ],
   },
