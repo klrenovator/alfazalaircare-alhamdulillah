@@ -33,7 +33,7 @@ export type MixedSystem = "wall" | "cassette";
 
 export interface MixedLineInput {
   system: MixedSystem;
-  /** `w15`…`w35` for wall, `c15`…`c46` for cassette. */
+  /** `w15`…`w35` for wall, `c15`…`c50` for cassette (five bands). */
   capacityId: string;
   units: number;
 }

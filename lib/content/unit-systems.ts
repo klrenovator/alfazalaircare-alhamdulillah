@@ -431,14 +431,14 @@ export const unitSystemCopy: Record<UnitSystemKey, Record<Locale, UnitSystemCopy
     en: {
       title: "Ceiling Cassette Aircond Servicing KL",
       description:
-        "Ceiling cassette aircond servicing across four capacity bands, from RM 160 for a normal service and RM 190 for a chemical wash. Panel, blower, drain pan and pump explained.",
+        "Ceiling cassette aircond servicing across five capacity bands, from RM 160 for a normal service and RM 190 for a chemical wash. Panel, blower, drain pan and pump explained.",
       eyebrow: "Ceiling cassette units",
       h1: "Ceiling cassette aircond servicing, from 1.0 HP to 6.0 HP",
       lead:
         "A ceiling cassette hides its working parts above your head: a drop panel with filters, a blower assembly, a coil, and a drain pan under pressure from a condensate pump. That makes it comfortable, quiet and much less forgiving of a skipped service than a wall unit.",
       intro: [
         "Cassettes are what most offices, clinics, restaurants and shop-lots in the Klang Valley run, usually four or more in an open ceiling grid. When one starts dripping, the water does not run down a wall where you can see it — it stains the ceiling tile or lands on a desk. When the blower and coil load up, the room loses cooling quietly, and nobody notices until an afternoon meeting feels warm.",
-        "We service cassettes across four capacity bands: 1.0–1.5 HP for small rooms, 2.0–2.5 HP for meeting rooms and shopfronts, 3.0–3.5 HP for open office floors, and 4.0–6.0 HP for restaurants, showrooms and halls. Each band has its own published rate. Cassette servicing is a different job from wall-unit servicing — the panel comes off, the ceiling void is opened, and the drain and pump are tested rather than assumed.",
+        "We service cassettes across five capacity bands: 1.0–1.5 HP for small rooms, 2.0–2.5 HP for meeting rooms and shopfronts, 3.0–3.5 HP for open office floors, and 4.0–4.5 and 5.0–6.0 HP for restaurants, showrooms and halls. Each band has its own published rate. Cassette servicing is a different job from wall-unit servicing — the panel comes off, the ceiling void is opened, and the drain and pump are tested rather than assumed.",
       ],
       priceTitle: "Ceiling cassette prices by capacity",
       priceNote:
@@ -513,14 +513,14 @@ export const unitSystemCopy: Record<UnitSystemKey, Record<Locale, UnitSystemCopy
       ],
       bulkTitle: "Twenty cassettes or more",
       bulkBody:
-        "For 5–9 cassettes a five per cent discount applies to each band's own rate, and ten per cent for 10–19. From 20 cassettes the ladder continues at 15% and then 20%: a 1.0–1.5 HP normal service is RM 136 per unit at 20–49 units and RM 128 at 50–99, and a 4.0–6.0 HP one is RM 247 and RM 232. From 100 units the tier is 25% and the job is confirmed by written quotation after a site check, because access, ceiling height, lift availability and after-hours work change the cost far more than the unit count does. These rates are the cassette ladder: the wall-mounted figures never apply to a cassette, and the two are never averaged.",
+        "For 5–9 cassettes a five per cent discount applies to each band's own rate, and ten per cent for 10–19. From 20 cassettes the ladder continues at 15% and then 20%: a 1.0–1.5 HP normal service is RM 136 per unit at 20–49 units and RM 128 at 50–99, and a 5.0–6.0 HP one is RM 247 and RM 232. From 100 units the tier is 25% and the job is confirmed by written quotation after a site check, because access, ceiling height, lift availability and after-hours work change the cost far more than the unit count does. These rates are the cassette ladder: the wall-mounted figures never apply to a cassette, and the two are never averaged.",
       bulkCta: "Bulk servicing and quotation options",
       faqTitle: "Ceiling cassette questions",
       faqs: [
         {
           question: "How much does ceiling cassette servicing cost?",
           answer:
-            "A normal service is RM 160 for 1.0–1.5 HP, RM 200 for 2.0–2.5 HP, RM 230 for 3.0–3.5 HP and RM 290 for 4.0–6.0 HP. A chemical wash is RM 190, RM 230, RM 270 and RM 320 for the same bands. Per unit, per visit, confirmed in writing.",
+            "A normal service is RM 160 for 1.0–1.5 HP, RM 200 for 2.0–2.5 HP, RM 230 for 3.0–3.5 HP and RM 290 for 4.0–4.5 and 5.0–6.0 HP. A chemical wash is RM 190, RM 230, RM 270 and RM 320 for the same bands. Per unit, per visit, confirmed in writing.",
         },
         {
           question: "Why does cassette servicing cost more than wall-unit servicing?",
@@ -545,7 +545,7 @@ export const unitSystemCopy: Record<UnitSystemKey, Record<Locale, UnitSystemCopy
         {
           question: "Do you service 5 HP and 6 HP cassettes?",
           answer:
-            "Yes. Cassettes run up to 6.0 HP, and the 4.0–6.0 HP band is published at RM 290 for a normal service and RM 320 for a chemical wash. Larger units may need two technicians and a lift booking, which we arrange with you beforehand.",
+            "Yes. Cassettes run up to 6.0 HP, and the 5.0–6.0 HP band is published at RM 290 for a normal service and RM 320 for a chemical wash. Larger units may need two technicians and a lift booking, which we arrange with you beforehand.",
         },
       ],
       relatedTitle: "Related pages",
@@ -566,14 +566,14 @@ export const unitSystemCopy: Record<UnitSystemKey, Record<Locale, UnitSystemCopy
     ms: {
       title: "Servis Aircond Cassette Siling KL",
       description:
-        "Servis aircond cassette siling dalam empat kelas kapasiti, dari RM 160 untuk servis biasa dan RM 190 untuk cuci kimia. Panel, blower, dulang takungan dan pam dijelaskan.",
+        "Servis aircond cassette siling dalam lima kelas kapasiti, dari RM 160 untuk servis biasa dan RM 190 untuk cuci kimia. Panel, blower, dulang takungan dan pam dijelaskan.",
       eyebrow: "Unit cassette siling",
       h1: "Servis aircond cassette siling, dari 1.0 HP hingga 6.0 HP",
       lead:
         "Cassette siling menyembunyikan bahagian kerjanya di atas kepala anda: panel turun dengan penapis, pemasangan blower, gegelung, dan dulang takungan yang bergantung pada pam kondensat. Ia selesa dan senyap, tetapi jauh kurang bertolak ansur jika servis dilangkau.",
       intro: [
         "Cassette ialah peralatan yang digunakan oleh kebanyakan pejabat, klinik, restoran dan kedai di Lembah Klang, biasanya empat unit atau lebih dalam grid siling terbuka. Apabila satu mula menitis, air tidak mengalir di dinding yang dapat dilihat — ia mengotorkan panel siling atau menitis ke meja. Apabila blower dan gegelung kotor, bilik kehilangan kesejukan secara senyap.",
-        "Kami menyervis cassette dalam empat kelas kapasiti: 1.0–1.5 HP untuk bilik kecil, 2.0–2.5 HP untuk bilik mesyuarat dan hadapan kedai, 3.0–3.5 HP untuk lantai pejabat terbuka, dan 4.0–6.0 HP untuk restoran, bilik pameran dan dewan. Setiap kelas mempunyai kadarnya sendiri. Kerja cassette berbeza daripada unit dinding — panel dibuka, ruang siling dimasuki, dan saliran serta pam diuji.",
+        "Kami menyervis cassette dalam lima kelas kapasiti: 1.0–1.5 HP untuk bilik kecil, 2.0–2.5 HP untuk bilik mesyuarat dan hadapan kedai, 3.0–3.5 HP untuk lantai pejabat terbuka, dan 4.0–4.5 dan 5.0–6.0 HP untuk restoran, bilik pameran dan dewan. Setiap kelas mempunyai kadarnya sendiri. Kerja cassette berbeza daripada unit dinding — panel dibuka, ruang siling dimasuki, dan saliran serta pam diuji.",
       ],
       priceTitle: "Harga cassette siling mengikut kapasiti",
       priceNote:
@@ -612,16 +612,16 @@ export const unitSystemCopy: Record<UnitSystemKey, Record<Locale, UnitSystemCopy
       ],
       bulkTitle: "Dua puluh cassette atau lebih",
       bulkBody:
-        "Untuk 5–9 cassette, diskaun lima peratus dikenakan pada kadar setiap kelas, dan sepuluh peratus untuk 10–19. Dari 20 cassette tangga diteruskan pada 15% kemudian 20%: servis biasa 1.0–1.5 HP ialah RM 136 seunit pada 20–49 unit dan RM 128 pada 50–99, manakala 4.0–6.0 HP ialah RM 247 dan RM 232. Dari 100 unit lapisan ialah 25% dan kerja disahkan melalui sebut harga bertulis selepas pemeriksaan tapak, kerana akses, ketinggian siling dan ketersediaan lif mengubah kos lebih daripada bilangan unit. Kadar ini ialah tangga cassette: angka unit dinding tidak pernah terpakai, dan kedua-duanya tidak pernah dipuratakan.",
+        "Untuk 5–9 cassette, diskaun lima peratus dikenakan pada kadar setiap kelas, dan sepuluh peratus untuk 10–19. Dari 20 cassette tangga diteruskan pada 15% kemudian 20%: servis biasa 1.0–1.5 HP ialah RM 136 seunit pada 20–49 unit dan RM 128 pada 50–99, manakala 5.0–6.0 HP ialah RM 247 dan RM 232. Dari 100 unit lapisan ialah 25% dan kerja disahkan melalui sebut harga bertulis selepas pemeriksaan tapak, kerana akses, ketinggian siling dan ketersediaan lif mengubah kos lebih daripada bilangan unit. Kadar ini ialah tangga cassette: angka unit dinding tidak pernah terpakai, dan kedua-duanya tidak pernah dipuratakan.",
       bulkCta: "Pilihan servis pukal dan sebut harga",
       faqTitle: "Soalan cassette siling",
       faqs: [
-        { question: "Berapa kos servis cassette siling?", answer: "Servis biasa ialah RM 160 untuk 1.0–1.5 HP, RM 200 untuk 2.0–2.5 HP, RM 230 untuk 3.0–3.5 HP dan RM 290 untuk 4.0–6.0 HP. Cuci kimia pula RM 190, RM 230, RM 270 dan RM 320. Seunit, setiap lawatan, disahkan secara bertulis." },
+        { question: "Berapa kos servis cassette siling?", answer: "Servis biasa ialah RM 160 untuk 1.0–1.5 HP, RM 200 untuk 2.0–2.5 HP, RM 230 untuk 3.0–3.5 HP dan RM 290 untuk 4.0–4.5 dan 5.0–6.0 HP. Cuci kimia pula RM 190, RM 230, RM 270 dan RM 320. Seunit, setiap lawatan, disahkan secara bertulis." },
         { question: "Mengapa servis cassette lebih mahal daripada unit dinding?", answer: "Kerana akses. Panel ditanggalkan, ruang siling dibuka, blower berada dalam selongsong, dan dulang takungan mempunyai pam serta suis apungan yang perlu diuji. Kerjanya lebih lama dengan lebih banyak bahagian, dan harganya dikira pada barisnya sendiri." },
         { question: "Adakah anda menggantikan pam kondensat?", answer: "Ya, apabila pam benar-benar rosak — ia diuji setiap lawatan dan disebut harga berasingan sebelum diganti. Ia tidak termasuk dalam harga servis kerana pam yang berfungsi tidak memerlukan alat ganti." },
         { question: "Boleh servis cassette di pejabat semasa kami bekerja?", answer: "Boleh. Kami bekerja mengikut seksyen atau tingkat supaya bahagian lain kekal sejuk, dan kami boleh datang sebelum dibuka atau selepas ditutup jika bunyi atau akses menjadi masalah." },
         { question: "Berapa kerap cassette perlu dicuci kimia?", answer: "Setiap enam hingga dua belas bulan untuk pejabat waktu biasa, lebih kerap untuk restoran, klinik dan runcit sibuk. Jika gegelung tidak lagi memindahkan haba selepas dicuci, kerja yang betul ialah overhaul." },
-        { question: "Adakah anda menyervis cassette 5 HP dan 6 HP?", answer: "Ya. Cassette berjalan sehingga 6.0 HP, dan kelas 4.0–6.0 HP diterbitkan pada RM 290 untuk servis biasa dan RM 320 untuk cuci kimia. Unit lebih besar mungkin memerlukan dua juruteknik dan tempahan lif, yang kami atur lebih awal." },
+        { question: "Adakah anda menyervis cassette 5 HP dan 6 HP?", answer: "Ya. Cassette berjalan sehingga 6.0 HP, dan kelas 5.0–6.0 HP diterbitkan pada RM 290 untuk servis biasa dan RM 320 untuk cuci kimia. Unit lebih besar mungkin memerlukan dua juruteknik dan tempahan lif, yang kami atur lebih awal." },
       ],
       relatedTitle: "Halaman berkaitan",
       related: [
@@ -641,14 +641,14 @@ export const unitSystemCopy: Record<UnitSystemKey, Record<Locale, UnitSystemCopy
     zh: {
       title: "天花卡式空调保养 — 吉隆坡与雪兰莪",
       description:
-        "天花卡式空调保养覆盖四个匹数段，常规保养 RM 160 起，化学清洗 RM 190 起。面板、风轮、水盘与冷凝水泵逐项说明。",
+        "天花卡式空调保养覆盖五个匹数段，常规保养 RM 160 起，化学清洗 RM 190 起。面板、风轮、水盘与冷凝水泵逐项说明。",
       eyebrow: "天花卡式机",
       h1: "天花卡式空调保养，1.0 HP 至 6.0 HP",
       lead:
         "卡式机把工作部件藏在天花板里：带滤网的下垂面板、风轮组件、盘管，以及靠冷凝水泵排水的水盘。它安静、舒适，但也比壁挂机更不能承受跳过一次保养。",
       intro: [
         "巴生谷的办公室、诊所、餐厅和店铺大多使用卡式机，一个开放式天花格通常装四台以上。当其中一台开始滴水，水不会沿墙面流下来让你看见，而是弄脏天花板或滴在办公桌上。风轮与盘管积尘后，房间是悄悄失去制冷力的，直到下午开会时才发现闷热。",
-        "我们按四个匹数段保养卡式机：1.0–1.5 HP 用于小房间，2.0–2.5 HP 用于会议室与店面，3.0–3.5 HP 用于开放式办公室，4.0–6.0 HP 用于餐厅、展厅与大厅。每个匹数段都有自己的公开价格。卡式机的保养与壁挂机是两份不同的工作：要拆面板、进入天花空间，并且实测排水与水泵。",
+        "我们按五个匹数段保养卡式机：1.0–1.5 HP 用于小房间，2.0–2.5 HP 用于会议室与店面，3.0–3.5 HP 用于开放式办公室，4.0–4.5、5.0–6.0 HP 用于餐厅、展厅与大厅。每个匹数段都有自己的公开价格。卡式机的保养与壁挂机是两份不同的工作：要拆面板、进入天花空间，并且实测排水与水泵。",
       ],
       priceTitle: "卡式机价格（按匹数）",
       priceNote:
@@ -687,16 +687,16 @@ export const unitSystemCopy: Record<UnitSystemKey, Record<Locale, UnitSystemCopy
       ],
       bulkTitle: "二十台以上卡式机",
       bulkBody:
-        "5–9 台在各自匹数段价格上减 5%，10–19 台减 10%。20 台起阶梯继续：15%，再到 20%——1.0–1.5 HP 常规保养在 20–49 台为 RM 136／台、50–99 台为 RM 128；4.0–6.0 HP 则为 RM 247 与 RM 232。100 台起为 25%，并在现场查看后以书面报价确认，因为进出条件、天花高度与电梯安排对成本的影响远大于台数。这些是卡式机自己的阶梯：壁挂机数字绝不套用，两者也绝不平均。",
+        "5–9 台在各自匹数段价格上减 5%，10–19 台减 10%。20 台起阶梯继续：15%，再到 20%——1.0–1.5 HP 常规保养在 20–49 台为 RM 136／台、50–99 台为 RM 128；5.0–6.0 HP 则为 RM 247 与 RM 232。100 台起为 25%，并在现场查看后以书面报价确认，因为进出条件、天花高度与电梯安排对成本的影响远大于台数。这些是卡式机自己的阶梯：壁挂机数字绝不套用，两者也绝不平均。",
       bulkCta: "查看批量保养与报价方案",
       faqTitle: "卡式机常见问题",
       faqs: [
-        { question: "卡式机保养多少钱？", answer: "常规保养：1.0–1.5 HP RM 160、2.0–2.5 HP RM 200、3.0–3.5 HP RM 230、4.0–6.0 HP RM 290。化学清洗依次为 RM 190、RM 230、RM 270、RM 320。每台、每次上门，书面确认。" },
+        { question: "卡式机保养多少钱？", answer: "常规保养：1.0–1.5 HP RM 160、2.0–2.5 HP RM 200、3.0–3.5 HP RM 230、4.0–4.5、5.0–6.0 HP RM 290。化学清洗依次为 RM 190、RM 230、RM 270、RM 320。每台、每次上门，书面确认。" },
         { question: "为什么卡式机比壁挂机贵？", answer: "因为进出与结构。要拆面板、进入天花空间，风轮在机壳内部，水盘还带水泵与浮球开关需要测试。工序更长、检查部件更多，所以按自己的价格行定价，而不是由壁挂机价格换算。" },
         { question: "你们更换冷凝水泵吗？", answer: "更换。水泵每次上门都会测试，确实故障才单独报价。它不包含在保养价内，因为正常的泵不需要更换零件。" },
         { question: "办公室里还有人在上班，能保养吗？", answer: "可以。我们分区域或分层作业，让其他区域保持制冷；噪音或进出有影响时，也可以安排在开店前或打烊后。" },
         { question: "卡式机多久做一次化学清洗？", answer: "正常工时的办公室每六到十二个月；餐厅、诊所与繁忙零售更频繁。洗过仍不传热，就该做化学大修，而不是再洗一次。" },
-        { question: "5 HP、6 HP 的卡式机也做吗？", answer: "做。卡式机可到 6.0 HP，4.0–6.0 HP 段的公开价是常规保养 RM 290、化学清洗 RM 320。更大的机器可能需要两名技师与电梯预约，我们会提前安排。" },
+        { question: "5 HP、6 HP 的卡式机也做吗？", answer: "做。卡式机可到 6.0 HP，5.0–6.0 HP 段的公开价是常规保养 RM 290、化学清洗 RM 320。更大的机器可能需要两名技师与电梯预约，我们会提前安排。" },
       ],
       relatedTitle: "相关页面",
       related: [

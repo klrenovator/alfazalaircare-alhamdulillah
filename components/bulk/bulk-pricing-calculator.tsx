@@ -45,9 +45,9 @@ function trackEvent(name: EventName, data: Record<string, string | number>) {
 
 /** Cassette ladder note — the wall note names wall bands, so it cannot be reused. */
 export const cassetteNote: Record<Locale, string> = {
-  en: "Cassette bands: 1.0–1.5, 2.0–2.5, 3.0–3.5 and 4.0–6.0 HP. Per unit, one visit; the cassette ladder is never blended with the wall ladder.",
-  ms: "Kelas cassette: 1.0–1.5, 2.0–2.5, 3.0–3.5 dan 4.0–6.0 HP. Seunit, satu lawatan; tangga cassette tidak pernah dicampur dengan tangga unit dinding.",
-  zh: "卡式机匹数段：1.0–1.5、2.0–2.5、3.0–3.5、4.0–6.0 HP。每台、每次上门；卡式机阶梯绝不与壁挂机混算。",
+  en: "Cassette bands: 1.0–1.5, 2.0–2.5, 3.0–3.5, 4.0–4.5 and 5.0–6.0 HP. Per unit, one visit; the cassette ladder is never blended with the wall ladder.",
+  ms: "Kelas cassette: 1.0–1.5, 2.0–2.5, 3.0–3.5, 4.0–4.5 dan 5.0–6.0 HP. Seunit, satu lawatan; tangga cassette tidak pernah dicampur dengan tangga unit dinding.",
+  zh: "卡式机匹数段：1.0–1.5、2.0–2.5、3.0–3.5、4.0–4.5、5.0–6.0 HP。每台、每次上门；卡式机阶梯绝不与壁挂机混算。",
 };
 
 export function BulkPricingCalculator({
@@ -58,7 +58,7 @@ export function BulkPricingCalculator({
   note,
 }: {
   locale: Locale;
-  /** Cassette uses its own ladder and its own four capacity bands. */
+  /** Cassette uses its own ladder and its own five capacity bands. */
   system?: "wall" | "cassette";
   /** Locks the calculator to one service on the service-specific bulk pages. */
   fixedService?: BulkServiceKey;

@@ -47,25 +47,18 @@ export const estimatorBands: Record<EstimatorSystem, EstimatorBand[]> = {
   ],
 };
 
-/** The cassette bulk ladder publishes 4.0–6.0 HP as one band; the install rows split it. */
-const cassetteBulkBandFor = (bandId: string): "c15" | "c25" | "c35" | "c46" =>
-  bandId === "c40" || bandId === "c50" ? "c46" : (bandId as "c15" | "c25" | "c35");
-
 /**
- * The cassette overhaul rows are published in four bands, not five: 4.0–4.5 and
- * 5.0–6.0 share the single 4.0–6.0 overhaul price. Reading them with the install
- * split returned nothing at all for a 4.5 HP or 6.0 HP cassette.
+ * Cassette bands are the same five everywhere — 1.0–1.5, 2.0–2.5, 3.0–3.5,
+ * 4.0–4.5 and 5.0–6.0 HP — on the owner's sheet, in the bulk ladder, in the
+ * installation rows and in the overhaul rows. One band id, one sheet row.
  */
-const cassetteOverhaulHpFor = (bandId: string): string =>
-  bandId === "c40" || bandId === "c50" || bandId === "c46"
-    ? "4.0–6.0"
-    : bandId === "c15"
-      ? "1.0–1.5"
-      : bandId === "c25"
-        ? "2.0–2.5"
-        : bandId === "c35"
-          ? "3.0–3.5"
-          : "";
+const CASSETTE_OVERHAUL_HP: Record<string, string> = {
+  c15: "1.0–1.5",
+  c25: "2.0–2.5",
+  c35: "3.0–3.5",
+  c40: "4.0–4.5",
+  c50: "5.0–6.0",
+};
 
 const WALL_OVERHAUL_HP: Record<string, string> = {
   w15: "1.0–1.5",
@@ -91,7 +84,7 @@ const CASSETTE_INSTALL_RATE: Record<string, string> = {
 
 /** Price-list lookup for the overhaul rows, which are per unit and not on a ladder. */
 function overhaulRate(system: EstimatorSystem, bandId: string): number | null {
-  const hp = system === "wall" ? WALL_OVERHAUL_HP[bandId] : cassetteOverhaulHpFor(bandId);
+  const hp = system === "wall" ? WALL_OVERHAUL_HP[bandId] : CASSETTE_OVERHAUL_HP[bandId];
   if (!hp) return null;
   const row = publicRows.find(
     (entry) =>
@@ -112,7 +105,7 @@ export function baseRate(
       const capacity = bulkCapacities.find((entry) => entry.id === bandId);
       return capacity ? capacity[service] : null;
     }
-    const capacity = cassetteBulkCapacities.find((entry) => entry.id === cassetteBulkBandFor(bandId));
+    const capacity = cassetteBulkCapacities.find((entry) => entry.id === bandId);
     return capacity ? capacity[service] : null;
   }
 
@@ -140,7 +133,7 @@ export function discountFor(
   const tiers =
     system === "wall"
       ? quantityTiers(bandId as never)
-      : cassetteQuantityTiers(cassetteBulkBandFor(bandId) as never);
+      : cassetteQuantityTiers(bandId as never);
   const tier = [...tiers].reverse().find((entry) => units >= entry.min) ?? tiers[0];
   return { percent: tier.discountPercent, laddered: true };
 }

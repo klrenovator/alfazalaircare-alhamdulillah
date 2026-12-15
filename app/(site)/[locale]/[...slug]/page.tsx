@@ -171,8 +171,10 @@ function resolve(locale: Locale, slug: string[]): PageKind | null {
         return { kind: "hpBand", page: "cassette25" };
       case "cassetteHp35":
         return { kind: "hpBand", page: "cassette35" };
-      case "cassetteHp46":
-        return { kind: "hpBand", page: "cassette46" };
+      case "cassetteHp45":
+        return { kind: "hpBand", page: "cassette45" };
+      case "cassetteHp56":
+        return { kind: "hpBand", page: "cassette56" };
       case "officeServicing":
         return { kind: "segment", page: "office" };
       case "commercialBuildingServicing":

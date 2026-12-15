@@ -18,7 +18,8 @@ export type HpBandKey =
   | "cassette15"
   | "cassette25"
   | "cassette35"
-  | "cassette46";
+  | "cassette45"
+  | "cassette56";
 
 /** A band page, or the page for one horsepower inside a band. */
 export type HpPageKey = HpBandKey | HpSingleKey;
@@ -69,7 +70,8 @@ const hpBandMeta: Record<
   cassette15: { system: "cassette", bandId: "1-0-1-5-hp", route: "cassetteHp15" },
   cassette25: { system: "cassette", bandId: "2-0-2-5-hp", route: "cassetteHp25" },
   cassette35: { system: "cassette", bandId: "3-0-3-5-hp", route: "cassetteHp35" },
-  cassette46: { system: "cassette", bandId: "4-0-6-0-hp", route: "cassetteHp46" },
+  cassette45: { system: "cassette", bandId: "4-0-4-5-hp", route: "cassetteHp45" },
+  cassette56: { system: "cassette", bandId: "5-0-6-0-hp", route: "cassetteHp56" },
 };
 
 export const hpBandKeys: HpBandKey[] = [
@@ -79,7 +81,8 @@ export const hpBandKeys: HpBandKey[] = [
   "cassette15",
   "cassette25",
   "cassette35",
-  "cassette46",
+  "cassette45",
+  "cassette56",
 ];
 
 export const hpSingleKeys = Object.keys(hpSingleMeta) as HpSingleKey[];
@@ -1666,7 +1669,7 @@ const hpBandCopy: Record<HpBandKey, Record<Locale, HpPageCopy>> = {
       related: [
         { label: "Ceiling cassette servicing hub", key: "cassetteServicing" },
         { label: "2.0–2.5 HP cassette servicing", key: "cassetteHp25" },
-        { label: "4.0–6.0 HP cassette servicing", key: "cassetteHp46" },
+        { label: "5.0–6.0 HP cassette servicing", key: "cassetteHp56" },
         { label: "Cassette chemical overhaul", key: "cassetteOverhaul" },
         { label: "Bulk cassette rates, 20+ units", key: "bulkCassette" },
         { label: "Full price list", key: "pricing" },
@@ -1766,7 +1769,7 @@ const hpBandCopy: Record<HpBandKey, Record<Locale, HpPageCopy>> = {
       related: [
         { label: "Hab servis cassette siling", key: "cassetteServicing" },
         { label: "Servis cassette 2.0–2.5 HP", key: "cassetteHp25" },
-        { label: "Servis cassette 4.0–6.0 HP", key: "cassetteHp46" },
+        { label: "Servis cassette 5.0–6.0 HP", key: "cassetteHp56" },
         { label: "Overhaul kimia cassette", key: "cassetteOverhaul" },
         { label: "Kadar pukal cassette, 20+ unit", key: "bulkCassette" },
         { label: "Senarai harga penuh", key: "pricing" },
@@ -1865,7 +1868,7 @@ const hpBandCopy: Record<HpBandKey, Record<Locale, HpPageCopy>> = {
       related: [
         { label: "天花卡式机保养总览", key: "cassetteServicing" },
         { label: "2.0–2.5 匹卡式机保养", key: "cassetteHp25" },
-        { label: "4.0–6.0 匹卡式机保养", key: "cassetteHp46" },
+        { label: "5.0–6.0 匹卡式机保养", key: "cassetteHp56" },
         { label: "卡式机化学大修", key: "cassetteOverhaul" },
         { label: "卡式机批量价，20 台以上", key: "bulkCassette" },
         { label: "完整价目表", key: "pricing" },
@@ -1877,46 +1880,44 @@ const hpBandCopy: Record<HpBandKey, Record<Locale, HpPageCopy>> = {
       warranty: "开工前书面确认价格；施工保修一个月。",
     },
   },
-  cassette46: {
+  cassette45: {
     en: {
-      title: "4.0–6.0 HP Cassette Aircond Service Price",
+      title: "4.0–4.5 HP Cassette Aircond Service Price",
       description:
-        "Ceiling cassette 4.0–6.0 HP servicing from RM 290 and chemical wash from RM 320: restaurants, showrooms and malls, and why installation has two prices in this band.",
-      eyebrow: "Capacity · ceiling cassette 4.0–6.0 HP",
-      h1: "4.0–6.0 HP ceiling cassette aircond servicing",
-      lead: "The big cassettes: restaurants, mall units, showrooms and halls. Servicing is RM 290, a chemical wash RM 320, an overhaul RM 1,250 — and this is the one band where installation splits into two prices, 4.0–4.5 and 5.0–6.0 HP.",
+        "Ceiling cassette 4.0–4.5 HP servicing from RM 290, chemical wash RM 320 and overhaul RM 1,250: restaurant floors and showrooms, and where the next band begins.",
+      eyebrow: "Capacity · ceiling cassette 4.0–4.5 HP",
+      h1: "4.0–4.5 HP ceiling cassette aircond servicing",
+      lead: "The large cassette in a restaurant, a showroom or a hall: servicing RM 290 per unit, chemical wash RM 320, chemical overhaul RM 1,250, standard installation RM 580, dismantling RM 280 and relocation RM 910. Each of those is this band's own approved row — nothing here is an average across the big cassettes.",
       intro: [
-        "This band covers everything from a 4.0 HP cassette in a restaurant to a 6.0 HP unit over a showroom floor. The servicing and overhaul rows are approved for the whole band; the installation, dismantling and relocation rows are not, and the table says so rather than averaging them into one figure.",
-        "That is not a pricing trick, it is how the sheet is written: a 6.0 HP cassette is a heavier machine that needs different handling, so its installation has its own row — RM 650 for 5.0–6.0 HP against RM 580 for 4.0–4.5 HP. Both are published; neither is an average.",
+        "4.0 and 4.5 HP are the same sheet row, so they are the same price everywhere: a 4.0 HP unit and a 4.5 HP unit cost RM 290 to service and RM 320 to wash. The visit does not change inside the band either — panel down, filters and blower washed, coil cleaned, drain and pump proved, gas pressure read.",
+        "The band ends at 4.5 HP on purpose. From 5.0 HP the cassette is a heavier machine with its own installation row (RM 650 against RM 580 here), its own dismantling figure (RM 350 against RM 280) and its own relocation total. If the nameplate on your unit reads 5.0 HP or above, the 5.0–6.0 HP page is the one that applies.",
       ],
       priceTitle: "Approved prices for this band",
       priceBody:
-        "Fixed prices per unit, ceiling cassette 4.0–6.0 HP. Servicing, wash and overhaul apply across the band; installation, dismantling and relocation carry their own narrower ranges, shown in the table.",
-      priceNote:
-        "Installation has two rows here (4.0–4.5 HP and 5.0–6.0 HP), and dismantling and relocation use their own band (3.0–4.5 HP for the smaller machines and 5.0–6.0 HP for the larger ones). The row that matches your unit is the figure you will be quoted.",
+        "Fixed prices per unit, ceiling cassette 4.0–4.5 HP. Servicing, chemical wash, chemical overhaul, installation, dismantling and relocation all carry this band's own published figure. Extra pipe, brackets, gas and anything beyond the standard installation run are quoted separately and approved before work starts.",
       columnService: "Work",
       columnScope: "Applies to",
       columnPrice: "Price",
       useTitle: "What this band is sized for",
       useIntro:
-        "Where the big cassettes belong — and why handling, not floor area, sets part of the price.",
+        "Where a 4.0–4.5 HP cassette is the right machine — and the one situation where the honest answer is the band above.",
       uses: [
         {
           title: "A restaurant floor",
-          body: "Grease and constant occupancy load the coil faster than an office ever will. A wash every six months is the honest starting point, and the filters need washing far more often than that.",
+          body: "Grease and constant occupancy load the coil faster than an office ever will, and the panel is usually over the seating, not a corridor. A wash every six months is the honest starting point; the filters need washing far more often than that, and the kitchen extract is what makes the difference.",
         },
         {
-          title: "A mall unit or a showroom",
-          body: "Tall ceilings, large glass and doors that never close. The load is dominated by the envelope, so the cassette size follows the calculation rather than the floor area alone.",
+          title: "A showroom or a small hall",
+          body: "Tall glazing and doors that open all day push the load onto the envelope rather than the floor area. This band is the usual answer for a single open space up to roughly the size of a shop lot, and the cassette sits over the centre of it so the throw reaches the glass.",
         },
         {
-          title: "The band where handling sets the price",
-          body: "Above 5.0 HP the machine is heavy enough that installation and dismantling are priced on their own rows. Two technicians and planned access are part of the day, not an extra.",
+          title: "Where the machine is still a two-person lift",
+          body: "At this size the indoor unit is light enough for a planned two-technician lift from a platform, which is why installation is the RM 580 row and not the heavy row. Ceiling height and access still set the day: say so when booking and it is planned, not improvised.",
         },
       ],
       bulkTitle: "Bulk rates for this band",
       bulkBody:
-        "The published cassette ladder for 4.0–6.0 HP, per unit. 20–49 takes 15% off, 50–99 takes 20% and 100 units and above take 25%, with the job confirmed in writing after a site check.",
+        "The published cassette ladder for 4.0–4.5 HP, per unit: 20–49 takes 15% off, 50–99 takes 20% and 100 units and above take 25%, with the job confirmed in writing after a site check. The ladder is this band's own rate — it never borrows the wall-mounted percentages or the 5.0–6.0 HP row.",
       bulkColumnUnits: "Units",
       bulkColumnService: "Normal servicing",
       bulkColumnWash: "Chemical wash",
@@ -1924,11 +1925,11 @@ const hpBandCopy: Record<HpBandKey, Record<Locale, HpPageCopy>> = {
       timing: [
         {
           label: "Normal service",
-          body: "60–90 minutes per cassette, longer where the ceiling is high or the panel is large enough to need two people to refit.",
+          body: "60–90 minutes per cassette, longer where the ceiling is high or the panel needs two people to refit.",
         },
         {
           label: "Chemical wash",
-          body: "Two to three hours: the largest coil face on the site, more rinse water, and a pump line that has to be cleared and proved.",
+          body: "Two to three hours: the largest coil face most sites have, more rinse water, and a pump line that has to be cleared and proved before the panel goes back.",
         },
         {
           label: "Chemical overhaul",
@@ -1937,86 +1938,84 @@ const hpBandCopy: Record<HpBandKey, Record<Locale, HpPageCopy>> = {
       ],
       rhythmTitle: "How often this band needs it",
       rhythm: [
-        "Restaurants: every six months, with filters washed between visits. Showrooms and mall units: every six months, and more often where the doors stay open.",
-        "At this size a missed wash shows up as a warm dining room during service — the most expensive time of day to discover it.",
+        "Restaurants: every six months, with filters washed between visits. Showrooms: every six months, and sooner where the doors stay open or the unit sits over a kitchen pass.",
+        "At this size a missed wash shows up as a warm dining room during service — the most expensive time of day to find out.",
       ],
-      faqTitle: "4.0–6.0 HP cassette questions",
+      faqTitle: "4.0–4.5 HP cassette questions",
       faqs: [
         {
-          question: "How much is servicing a 5 HP cassette?",
+          question: "How much is servicing a 4.5 HP cassette?",
           answer:
-            "RM 290 for normal servicing and RM 320 for a chemical wash at 4.0–6.0 HP. A chemical overhaul is RM 1,250.",
+            "RM 290 for a normal service and RM 320 for a chemical wash. A 4.0 HP unit on the same row is charged the same, and a chemical overhaul for either is RM 1,250.",
         },
         {
-          question: "Why are there two installation prices?",
+          question: "Is a 4.0 HP cassette priced differently from a 4.5 HP one?",
           answer:
-            "Because the sheet has two rows: RM 580 for 4.0–4.5 HP and RM 650 for 5.0–6.0 HP. The machine from 5.0 HP up is heavier and priced as its own job rather than averaged across the band.",
+            "No. The approved sheet has one row for 4.0–4.5 HP, so both are RM 290 to service, RM 320 to wash, RM 1,250 to overhaul and RM 580 to install. The band is the price.",
         },
         {
-          question: "What about dismantling a 4 HP unit?",
+          question: "What does installation and dismantling cost in this band?",
           answer:
-            "Dismantling is approved at RM 280 for 3.0–4.5 HP, which covers a 4.0 HP unit, and RM 350 for 5.0–6.0 HP. Relocation follows the same split.",
+            "Standard installation is RM 580 per unit, dismantling RM 280, and relocation — dismantling, transport and reinstallation — is RM 910. Extra copper, wire, drain, brackets and access work are quoted on top.",
         },
         {
-          question: "Can a 6 HP cassette be serviced without scaffolding?",
+          question: "When does the 5.0–6.0 HP page apply instead?",
           answer:
-            "Normally yes, from a platform placed under the panel. If the ceiling is very high or the unit sits over a stairwell, say so when booking so the access is planned rather than improvised.",
+            "When the nameplate reads 5.0 HP or more. From 5.0 HP the machine is heavier: installation is RM 650, dismantling RM 350 and relocation RM 1,050, while servicing and washing stay at RM 290 and RM 320 because the owner publishes one rate for both large bands.",
         },
       ],
       relatedTitle: "Related pages",
       related: [
         { label: "Ceiling cassette servicing hub", key: "cassetteServicing" },
         { label: "3.0–3.5 HP cassette servicing", key: "cassetteHp35" },
+        { label: "5.0–6.0 HP cassette servicing", key: "cassetteHp56" },
         { label: "Cassette chemical wash", key: "cassetteWash" },
-        { label: "Cassette chemical overhaul", key: "cassetteOverhaul" },
         { label: "Bulk cassette rates, 20+ units", key: "bulkCassette" },
         { label: "Full price list", key: "pricing" },
       ],
       quoteBody:
         "Tell us the unit sizes, the ceiling height and how the space is used. You get the matching rows confirmed, the price in writing and a visit window.",
-      bookCta: "Book a 4.0–6.0 HP cassette service",
+      bookCta: "Book a 4.0–4.5 HP cassette service",
       quoteCta: "Request a quotation",
       warranty: "Price confirmed in writing before work; one-month workmanship warranty.",
     },
     ms: {
-      title: "Harga Servis Aircond Cassette 4.0–6.0 HP",
+      title: "Harga Servis Aircond Cassette 4.0–4.5 HP",
       description:
-        "Servis cassette siling 4.0–6.0 HP dari RM 290 dan cuci kimia dari RM 320: restoran, bilik pameran dan pusat beli-belah, serta sebab pemasangan ada dua harga.",
-      eyebrow: "Kapasiti · cassette siling 4.0–6.0 HP",
-      h1: "Servis aircond cassette siling 4.0–6.0 HP",
-      lead: "Cassette besar: restoran, unit pusat beli-belah, bilik pameran dan dewan. Servis RM 290, cuci kimia RM 320, overhaul RM 1,250 — dan inilah satu-satunya kelas di mana pemasangan terbahagi kepada dua harga, 4.0–4.5 dan 5.0–6.0 HP.",
+        "Servis cassette siling 4.0–4.5 HP dari RM 290, cuci kimia RM 320 dan overhaul RM 1,250: lantai restoran dan bilik pameran, serta di mana kelas seterusnya bermula.",
+      eyebrow: "Kapasiti · cassette siling 4.0–4.5 HP",
+      h1: "Servis aircond cassette siling 4.0–4.5 HP",
+      lead: "Cassette besar di restoran, bilik pameran atau dewan: servis RM 290 seunit, cuci kimia RM 320, overhaul kimia RM 1,250, pemasangan standard RM 580, tanggal unit RM 280 dan pindah unit RM 910. Setiap angka itu ialah baris kelas ini sendiri — tiada satu pun purata seluruh cassette besar.",
       intro: [
-        "Kelas ini meliputi segala-galanya daripada cassette 4.0 HP di restoran hingga unit 6.0 HP di atas lantai bilik pameran. Baris servis dan overhaul diluluskan untuk seluruh kelas; baris pemasangan, tanggal unit dan pindah unit tidak, dan jadual menyatakannya dan bukan memuratakan semuanya menjadi satu angka.",
-        "Itu bukan helah harga, itu cara helaian ditulis: cassette 6.0 HP ialah mesin lebih berat yang memerlukan pengendalian berbeza, jadi pemasangannya ada baris sendiri — RM 650 untuk 5.0–6.0 HP berbanding RM 580 untuk 4.0–4.5 HP. Kedua-duanya diterbitkan; tiada satu pun purata.",
+        "4.0 dan 4.5 HP ialah baris yang sama pada helaian, jadi harganya sama di semua tempat: unit 4.0 HP dan unit 4.5 HP kedua-duanya RM 290 untuk servis dan RM 320 untuk cucian. Lawatannya juga tidak berubah dalam kelas ini — panel dibuka, penapis dan blower dibasuh, gegelung dicuci, saliran dan pam dibuktikan, tekanan gas dibaca.",
+        "Kelas ini berakhir pada 4.5 HP dengan sengaja. Dari 5.0 HP cassette ialah mesin lebih berat dengan baris pemasangan sendiri (RM 650 berbanding RM 580 di sini), angka tanggal unit sendiri (RM 350 berbanding RM 280) dan jumlah pindah unit sendiri. Jika plat nama unit anda tertulis 5.0 HP ke atas, halaman 5.0–6.0 HP yang terpakai.",
       ],
       priceTitle: "Harga yang diluluskan untuk kelas ini",
       priceBody:
-        "Harga tetap seunit, cassette siling 4.0–6.0 HP. Servis, cucian dan overhaul meliputi seluruh kelas; pemasangan, tanggal unit dan pindah unit membawa julat lebih sempit masing-masing seperti dalam jadual.",
-      priceNote:
-        "Pemasangan ada dua baris di sini (4.0–4.5 HP dan 5.0–6.0 HP), manakala tanggal unit dan pindah unit menggunakan kelasnya sendiri (3.0–4.5 HP untuk mesin lebih kecil dan 5.0–6.0 HP untuk yang lebih besar). Baris yang sepadan dengan unit anda ialah angka yang akan disebut.",
+        "Harga tetap seunit, cassette siling 4.0–4.5 HP. Servis, cuci kimia, overhaul kimia, pemasangan, tanggal unit dan pindah unit semuanya membawa angka terbitan kelas ini sendiri. Paip tambahan, bracket, gas dan apa-apa melebihi kerja pemasangan standard disebut harga berasingan dan diluluskan sebelum kerja bermula.",
       columnService: "Kerja",
       columnScope: "Untuk",
       columnPrice: "Harga",
       useTitle: "Untuk apa kelas ini sesuai",
       useIntro:
-        "Di mana cassette besar wajar — dan mengapa pengendalian, bukan keluasan lantai, menentukan sebahagian harganya.",
+        "Di mana cassette 4.0–4.5 HP ialah mesin yang betul — dan satu keadaan di mana jawapan jujurnya ialah kelas di atasnya.",
       uses: [
         {
           title: "Lantai restoran",
-          body: "Gris dan hunian berterusan membebankan gegelung lebih cepat daripada pejabat. Cucian setiap enam bulan ialah titik permulaan yang jujur, dan penapis perlu dibasuh jauh lebih kerap daripada itu.",
+          body: "Gris dan hunian berterusan membebankan gegelung lebih cepat daripada pejabat, dan panelnya biasanya di atas tempat duduk, bukan lorong. Cucian setiap enam bulan ialah titik permulaan yang jujur; penapis perlu dibasuh jauh lebih kerap, dan penyedut dapur itulah yang membuat perbezaan.",
         },
         {
-          title: "Unit pusat beli-belah atau bilik pameran",
-          body: "Siling tinggi, kaca besar dan pintu yang tidak pernah tutup. Beban didominasi oleh selubung bangunan, jadi saiz cassette mengikut kiraan dan bukan keluasan lantai semata-mata.",
+          title: "Bilik pameran atau dewan kecil",
+          body: "Kaca tinggi dan pintu yang terbuka sepanjang hari meletakkan beban pada selubung bangunan, bukan keluasan lantai. Kelas ini jawapan biasa untuk satu ruang terbuka seluas lebih kurang satu lot kedai, dan cassette diletakkan di tengahnya supaya tiupan sampai ke kaca.",
         },
         {
-          title: "Kelas di mana pengendalian menentukan harga",
-          body: "Melebihi 5.0 HP mesin cukup berat sehingga pemasangan dan tanggal unit disebut harga pada barisnya sendiri. Dua juruteknik dan akses terancang ialah sebahagian daripada hari itu, bukan tambahan.",
+          title: "Apabila mesin masih boleh diangkat dua orang",
+          body: "Pada saiz ini unit dalaman cukup ringan untuk diangkat dua juruteknik dari platform, sebab itulah pemasangannya baris RM 580 dan bukan baris berat. Ketinggian siling dan akses tetap menentukan hari itu: beritahu semasa tempahan supaya dirancang, bukan diimprovisasi.",
         },
       ],
       bulkTitle: "Kadar pukal untuk kelas ini",
       bulkBody:
-        "Tangga kadar cassette yang diterbitkan untuk 4.0–6.0 HP, seunit. 20–49 memberi diskaun 15%, 50–99 20% dan 100 unit ke atas 25%, dengan kerja disahkan secara bertulis selepas pemeriksaan tapak.",
+        "Tangga kadar cassette yang diterbitkan untuk 4.0–4.5 HP, seunit: 20–49 memberi diskaun 15%, 50–99 20% dan 100 unit ke atas 25%, dengan kerja disahkan secara bertulis selepas pemeriksaan tapak. Tangga ini menggunakan kadar kelas ini sendiri — ia tidak meminjam peratus dinding atau baris 5.0–6.0 HP.",
       bulkColumnUnits: "Unit",
       bulkColumnService: "Servis biasa",
       bulkColumnWash: "Cuci kimia",
@@ -2024,11 +2023,11 @@ const hpBandCopy: Record<HpBandKey, Record<Locale, HpPageCopy>> = {
       timing: [
         {
           label: "Servis biasa",
-          body: "60–90 minit setiap cassette, lebih lama jika siling tinggi atau panel cukup besar sehingga memerlukan dua orang untuk dipasang kembali.",
+          body: "60–90 minit setiap cassette, lebih lama jika siling tinggi atau panel perlu dua orang untuk dipasang kembali.",
         },
         {
           label: "Cuci kimia",
-          body: "Dua hingga tiga jam: permukaan gegelung terbesar di tapak, lebih banyak air bilasan, dan laluan pam yang mesti dibersihkan dan dibuktikan.",
+          body: "Dua hingga tiga jam: permukaan gegelung terbesar di kebanyakan tapak, lebih banyak air bilasan, dan laluan pam yang mesti dibersihkan dan dibuktikan sebelum panel dipasang kembali.",
         },
         {
           label: "Overhaul kimia",
@@ -2037,28 +2036,319 @@ const hpBandCopy: Record<HpBandKey, Record<Locale, HpPageCopy>> = {
       ],
       rhythmTitle: "Berapa kerap kelas ini memerlukannya",
       rhythm: [
-        "Restoran: setiap enam bulan, dengan penapis dibasuh antara lawatan. Bilik pameran dan unit pusat beli-belah: setiap enam bulan, dan lebih kerap jika pintu sentiasa terbuka.",
+        "Restoran: setiap enam bulan, dengan penapis dibasuh antara lawatan. Bilik pameran: setiap enam bulan, dan lebih awal jika pintu sentiasa terbuka atau unit berada di atas laluan dapur.",
         "Pada saiz ini, cucian yang terlepas muncul sebagai ruang makan yang panas waktu puncak — waktu paling mahal untuk menyedarinya.",
       ],
-      faqTitle: "Soalan cassette 4.0–6.0 HP",
+      faqTitle: "Soalan cassette 4.0–4.5 HP",
       faqs: [
         {
-          question: "Berapa kos servis cassette 5 HP?",
+          question: "Berapa kos servis cassette 4.5 HP?",
           answer:
-            "RM 290 untuk servis biasa dan RM 320 untuk cuci kimia pada 4.0–6.0 HP. Overhaul kimia RM 1,250.",
+            "RM 290 untuk servis biasa dan RM 320 untuk cuci kimia. Unit 4.0 HP pada baris yang sama dikenakan harga yang sama, dan overhaul kimia bagi kedua-duanya ialah RM 1,250.",
         },
         {
-          question: "Mengapa ada dua harga pemasangan?",
+          question: "Adakah cassette 4.0 HP berbeza harga daripada 4.5 HP?",
           answer:
-            "Kerana helaian mempunyai dua baris: RM 580 untuk 4.0–4.5 HP dan RM 650 untuk 5.0–6.0 HP. Mesin dari 5.0 HP ke atas lebih berat dan disebut harga sebagai kerja tersendiri, bukan dipuratakan seluruh kelas.",
+            "Tidak. Helaian yang diluluskan mempunyai satu baris untuk 4.0–4.5 HP, jadi kedua-duanya RM 290 untuk servis, RM 320 untuk cucian, RM 1,250 untuk overhaul dan RM 580 untuk pemasangan. Kelas itulah harganya.",
         },
         {
-          question: "Bagaimana pula tanggal unit 4 HP?",
+          question: "Berapa kos pemasangan dan tanggal unit dalam kelas ini?",
           answer:
-            "Tanggal unit diluluskan pada RM 280 untuk 3.0–4.5 HP, yang meliputi unit 4.0 HP, dan RM 350 untuk 5.0–6.0 HP. Pindah unit mengikut pembahagian yang sama.",
+            "Pemasangan standard RM 580 seunit, tanggal unit RM 280, dan pindah unit — tanggal, pengangkutan dan pemasangan semula — RM 910. Tembaga, wayar, saliran, bracket dan kerja akses tambahan disebut harga berasingan.",
         },
         {
-          question: "Boleh cassette 6 HP diservis tanpa perancah?",
+          question: "Bilakah halaman 5.0–6.0 HP terpakai?",
+          answer:
+            "Apabila plat nama tertulis 5.0 HP atau lebih. Dari 5.0 HP mesin lebih berat: pemasangan RM 650, tanggal unit RM 350 dan pindah unit RM 1,050, manakala servis dan cucian kekal RM 290 dan RM 320 kerana pemilik menerbitkan satu kadar untuk kedua-dua kelas besar.",
+        },
+      ],
+      relatedTitle: "Halaman berkaitan",
+      related: [
+        { label: "Hab servis cassette siling", key: "cassetteServicing" },
+        { label: "Servis cassette 3.0–3.5 HP", key: "cassetteHp35" },
+        { label: "Servis cassette 5.0–6.0 HP", key: "cassetteHp56" },
+        { label: "Cuci kimia cassette", key: "cassetteWash" },
+        { label: "Kadar pukal cassette, 20+ unit", key: "bulkCassette" },
+        { label: "Senarai harga penuh", key: "pricing" },
+      ],
+      quoteBody:
+        "Beritahu saiz unit, ketinggian siling dan cara ruang digunakan. Anda mendapat baris yang sepadan disahkan, harga bertulis dan tetingkap lawatan.",
+      bookCta: "Tempah servis cassette 4.0–4.5 HP",
+      quoteCta: "Minta sebut harga",
+      warranty: "Harga disahkan secara bertulis sebelum kerja; jaminan kerja sebulan.",
+    },
+    zh: {
+      title: "4.0–4.5 匹天花卡式机保养价格",
+      description:
+        "天花卡式机 4.0–4.5 匹保养 RM 290 起、化学清洗 RM 320、大修 RM 1,250：餐厅与展厅场景，以及下一档从何开始。",
+      eyebrow: "匹数 · 天花卡式机 4.0–4.5 匹",
+      h1: "4.0–4.5 匹天花卡式机保养",
+      lead: "餐厅、展厅或大厅里的大匹数卡式机：保养每台 RM 290、化学清洗 RM 320、化学大修 RM 1,250、标准安装 RM 580、拆机 RM 280、移机 RM 910。每一项都是这一档自己的价目行，不是把大匹数平均出来的数字。",
+      intro: [
+        "4.0 与 4.5 匹在价目表上是同一行，所以价格处处相同：4.0 匹与 4.5 匹保养都是 RM 290、清洗都是 RM 320。上门内容也不因匹数而变——拆面板、洗滤网与风轮、清盘管、验证排水与水泵、读取冷媒压力。",
+        "这一档刻意止于 4.5 匹。从 5.0 匹起，卡式机更重，安装有自己的行（RM 650，本档为 RM 580）、拆机有自己的数字（RM 350，本档为 RM 280）、移机也有自己的合计。如果机器铭牌写着 5.0 匹或以上，适用的是 5.0–6.0 匹页面。",
+      ],
+      priceTitle: "本档的核准价格",
+      priceBody:
+        "每台固定价格，天花卡式机 4.0–4.5 匹。保养、化学清洗、化学大修、安装、拆机与移机都使用本档自己的公布数字。超出标准安装范围的铜管、支架、冷媒另计，开工前书面确认。",
+      columnService: "项目",
+      columnScope: "适用",
+      columnPrice: "价格",
+      useTitle: "这一档适合什么场合",
+      useIntro: "4.0–4.5 匹卡式机合适的场合，以及唯一该往上选一档的情况。",
+      uses: [
+        {
+          title: "餐厅楼面",
+          body: "油烟与长时间营业让盘管积垢远快于办公室，而且面板通常在座位上方而不是走道。每六个月做一次清洗是诚实的起点；滤网要洗得比这频繁得多，厨房抽风才是关键差异。",
+        },
+        {
+          title: "展厅或小型大厅",
+          body: "大面积玻璃与整天开合的门，把负荷压在建筑外壳而不是楼面面积上。一个店铺单位大小的开阔空间，通常就是这一档，卡式机装在中部，让送风够到玻璃。",
+        },
+        {
+          title: "还需要两人抬机的时候",
+          body: "这个尺寸的室内机仍可由两位师傅从工作平台抬装，所以安装是 RM 580 这一行，而不是重机行。层高与进出通道仍决定当天进度：预约时说明，就能提前规划而不是现场临时凑。",
+        },
+      ],
+      bulkTitle: "本档的批量价",
+      bulkBody:
+        "4.0–4.5 匹的公布卡式机阶梯，每台：20–49 台减 15%，50–99 台减 20%，100 台以上减 25%，现场查看后书面确认。阶梯用的是本档自己的基准价，不套用壁挂机百分比，也不套用 5.0–6.0 匹那一行。",
+      bulkColumnUnits: "台数",
+      bulkColumnService: "常规保养",
+      bulkColumnWash: "化学清洗",
+      timingTitle: "上门需要多久",
+      timing: [
+        {
+          label: "常规保养",
+          body: "每台 60–90 分钟；层高较高或面板需要两人复位时更久。",
+        },
+        {
+          label: "化学清洗",
+          body: "两到三小时：多数现场里最大的盘管面、更多冲洗用水，以及必须在装回面板前疏通并验证的排水泵管路。",
+        },
+        {
+          label: "化学大修",
+          body: "预约一整天、两位师傅；如果盘管要拆下场外浸泡，通常还要第二次上门。",
+        },
+      ],
+      rhythmTitle: "这一档多久需要一次",
+      rhythm: [
+        "餐厅：每六个月一次，中间洗滤网。展厅：每六个月一次；门常开、或机器在厨房出菜口上方，就要更早。",
+        "这个尺寸漏掉一次清洗，会在营业高峰变成「餐厅不凉」——那是一天里最贵的时候才发现。",
+      ],
+      faqTitle: "4.0–4.5 匹卡式机常见问题",
+      faqs: [
+        {
+          question: "4.5 匹卡式机保养多少钱？",
+          answer: "常规保养 RM 290，化学清洗 RM 320。同一行的 4.0 匹价格相同，两者的化学大修都是 RM 1,250。",
+        },
+        {
+          question: "4.0 匹和 4.5 匹价格不同吗？",
+          answer: "不同价。核准表里 4.0–4.5 匹是一行，所以保养 RM 290、清洗 RM 320、大修 RM 1,250、安装 RM 580 都一样。档位就是价格。",
+        },
+        {
+          question: "这一档的安装与拆机怎么算？",
+          answer: "标准安装每台 RM 580，拆机 RM 280，移机（拆机 + 运输 + 重装）RM 910。额外的铜管、电线、排水、支架与施工条件另计。",
+        },
+        {
+          question: "什么时候改看 5.0–6.0 匹页面？",
+          answer:
+            "铭牌写着 5.0 匹或以上时。从 5.0 匹起机器更重：安装 RM 650、拆机 RM 350、移机 RM 1,050；保养与清洗仍是 RM 290 与 RM 320，因为业主对大匹数只公布一个价格。",
+        },
+      ],
+      relatedTitle: "相关页面",
+      related: [
+        { label: "天花卡式机保养总览", key: "cassetteServicing" },
+        { label: "3.0–3.5 匹卡式机保养", key: "cassetteHp35" },
+        { label: "5.0–6.0 匹卡式机保养", key: "cassetteHp56" },
+        { label: "卡式机化学清洗", key: "cassetteWash" },
+        { label: "卡式机批量价，20 台以上", key: "bulkCassette" },
+        { label: "完整价目表", key: "pricing" },
+      ],
+      quoteBody: "告诉我们机器匹数、层高与空间用途，我们会确认对应的价格行、给出书面价格和上门时段。",
+      bookCta: "预约 4.0–4.5 匹卡式机保养",
+      quoteCta: "索取报价",
+      warranty: "开工前书面确认价格；施工保修一个月。",
+    },
+  },
+  cassette56: {
+    en: {
+      title: "5.0–6.0 HP Cassette Aircond Service Price",
+      description:
+        "Ceiling cassette 5.0–6.0 HP servicing from RM 290 and chemical wash RM 320, with the heavy-machine rows: installation RM 650, dismantling RM 350, relocation RM 1,050.",
+      eyebrow: "Capacity · ceiling cassette 5.0–6.0 HP",
+      h1: "5.0–6.0 HP ceiling cassette aircond servicing",
+      lead: "The heaviest cassette on the site: mall units, lift lobbies, halls and large showrooms. Servicing is RM 290 and a chemical wash RM 320, exactly as on the 4.0–4.5 HP row — what changes above 5.0 HP is handling, so installation is RM 650, dismantling RM 350 and relocation RM 1,050.",
+      intro: [
+        "A 5.0 HP and a 6.0 HP cassette share one row on the approved sheet, so they cost the same to look after: RM 290 for a service, RM 320 for a wash, RM 1,250 for a chemical overhaul. The owner publishes a single servicing rate for both large bands, and this page does not invent a premium on top of it.",
+        "What is different is the machine. From 5.0 HP the indoor unit is heavy enough that installation and dismantling are priced on their own rows and quoted as a planned lift: two technicians, a platform under the panel, and an agreed route for the unit through the building. The work itself takes longer at this size — a larger coil face, more rinse water, and a drain pump that has to be proved before the ceiling is closed.",
+      ],
+      priceTitle: "Approved prices for this band",
+      priceBody:
+        "Fixed prices per unit, ceiling cassette 5.0–6.0 HP. Servicing, chemical wash, chemical overhaul, installation, dismantling and relocation all carry this band's own published figure. Extra pipe, brackets, gas, access equipment and anything beyond the standard installation run are quoted separately and approved before work starts.",
+      columnService: "Work",
+      columnScope: "Applies to",
+      columnPrice: "Price",
+      useTitle: "What this band is sized for",
+      useIntro:
+        "Where the 5.0–6.0 HP machine belongs — and why the price is set by handling as much as by cooling load.",
+      uses: [
+        {
+          title: "A lift lobby or a mall unit",
+          body: "Open to the concourse, doors never shut, and a ceiling void shared with everything else in the building. Access has to be agreed with the building before the visit, which is why this work is booked rather than squeezed into a slot.",
+        },
+        {
+          title: "A hall, a reception or a large showroom",
+          body: "One machine covering a space that people walk through all day. The load is set by the envelope and the footfall, and the cassette sits over the middle so the throw reaches the far wall rather than pooling under the panel.",
+        },
+        {
+          title: "The heavy row, quoted honestly",
+          body: "Two technicians, a platform, and a route for a machine that will not go up a ladder. Dismantling is RM 350 and relocation RM 1,050 — the figures are published, so the quote does not depend on who answers the phone.",
+        },
+      ],
+      bulkTitle: "Bulk rates for this band",
+      bulkBody:
+        "The published cassette ladder for 5.0–6.0 HP, per unit: 20–49 takes 15% off, 50–99 takes 20% and 100 units and above take 25%, with the job confirmed in writing after a site check. A mixed fleet is priced band by band — a 6.0 HP unit never takes the 4.0–4.5 HP row.",
+      bulkColumnUnits: "Units",
+      bulkColumnService: "Normal servicing",
+      bulkColumnWash: "Chemical wash",
+      timingTitle: "How long the visit takes",
+      timing: [
+        {
+          label: "Normal service",
+          body: "90 minutes to two hours per cassette: a bigger panel to remove and refit, and usually a second pair of hands for the lift.",
+        },
+        {
+          label: "Chemical wash",
+          body: "Three hours and up. The coil face is the largest on the site, the rinse water has further to go, and the pump line is longer than on a wall unit.",
+        },
+        {
+          label: "Chemical overhaul",
+          body: "A booked day with two technicians and the coil out of the ceiling; often a second visit to refit once it has been soaked and flushed.",
+        },
+      ],
+      rhythmTitle: "How often this band needs it",
+      rhythm: [
+        "Public-facing units — lobbies, malls, halls — every six months, and sooner where the doors stay open or the space is over a kitchen. Filters between visits, always.",
+        "At this size the failure is public: a warm lobby is the first thing a visitor notices, and by then the coil has been running wet for months.",
+      ],
+      faqTitle: "5.0–6.0 HP cassette questions",
+      faqs: [
+        {
+          question: "Why is a 6.0 HP cassette serviced at the same price as a 4.0 HP one?",
+          answer:
+            "Because the owner publishes one servicing rate for both large bands: RM 290 a service and RM 320 a wash. The heavier machine is reflected in installation (RM 650), dismantling (RM 350) and relocation (RM 1,050), not in the visit price.",
+        },
+        {
+          question: "How much is installation for a 6.0 HP cassette?",
+          answer:
+            "RM 650 per unit, standard installation, against RM 580 on the 4.0–4.5 HP row. It is a planned lift with two technicians and agreed access; extra copper, brackets, drain runs and hacking are quoted separately.",
+        },
+        {
+          question: "What does relocation cost in this band?",
+          answer:
+            "RM 1,050 per unit: dismantling RM 350, transport RM 50 and reinstallation RM 650, each a published figure. A same-place reinstall with no transport is dismantling plus installation.",
+        },
+        {
+          question: "Can a 6.0 HP cassette be serviced without scaffolding?",
+          answer:
+            "Normally yes, from a platform placed under the panel. If the ceiling is very high or the unit sits over a stairwell, say so when booking so the access is planned rather than improvised.",
+        },
+      ],
+      relatedTitle: "Related pages",
+      related: [
+        { label: "Ceiling cassette servicing hub", key: "cassetteServicing" },
+        { label: "4.0–4.5 HP cassette servicing", key: "cassetteHp45" },
+        { label: "Cassette chemical overhaul", key: "cassetteOverhaul" },
+        { label: "Cassette installation pricing", key: "cassetteInstall" },
+        { label: "Bulk cassette rates, 20+ units", key: "bulkCassette" },
+        { label: "Full price list", key: "pricing" },
+      ],
+      quoteBody:
+        "Send the unit sizes, ceiling height, lift access and how the space is used. You get the heavy rows confirmed in writing, the price, and a visit window that fits the building.",
+      bookCta: "Book a 5.0–6.0 HP cassette service",
+      quoteCta: "Request a quotation",
+      warranty: "Price confirmed in writing before work; one-month workmanship warranty.",
+    },
+    ms: {
+      title: "Harga Servis Aircond Cassette 5.0–6.0 HP",
+      description:
+        "Servis cassette siling 5.0–6.0 HP dari RM 290 dan cuci kimia RM 320, dengan baris mesin berat: pemasangan RM 650, tanggal unit RM 350, pindah unit RM 1,050.",
+      eyebrow: "Kapasiti · cassette siling 5.0–6.0 HP",
+      h1: "Servis aircond cassette siling 5.0–6.0 HP",
+      lead: "Cassette paling berat di tapak: unit pusat beli-belah, lobi lif, dewan dan bilik pameran besar. Servis RM 290 dan cuci kimia RM 320, sama seperti baris 4.0–4.5 HP — yang berubah melebihi 5.0 HP ialah pengendalian, jadi pemasangan RM 650, tanggal unit RM 350 dan pindah unit RM 1,050.",
+      intro: [
+        "Cassette 5.0 HP dan 6.0 HP berkongsi satu baris pada helaian yang diluluskan, jadi kos penjagaannya sama: RM 290 untuk servis, RM 320 untuk cucian, RM 1,250 untuk overhaul kimia. Pemilik menerbitkan satu kadar servis untuk kedua-dua kelas besar, dan halaman ini tidak mencipta tambahan di atasnya.",
+        "Yang berbeza ialah mesinnya. Dari 5.0 HP unit dalaman cukup berat sehingga pemasangan dan tanggal unit disebut harga pada barisnya sendiri dan dijadualkan sebagai angkatan terancang: dua juruteknik, platform di bawah panel, dan laluan yang dipersetujui untuk membawa unit melalui bangunan. Kerjanya juga lebih lama pada saiz ini — permukaan gegelung lebih besar, lebih banyak air bilasan, dan pam saliran yang mesti dibuktikan sebelum siling ditutup.",
+      ],
+      priceTitle: "Harga yang diluluskan untuk kelas ini",
+      priceBody:
+        "Harga tetap seunit, cassette siling 5.0–6.0 HP. Servis, cuci kimia, overhaul kimia, pemasangan, tanggal unit dan pindah unit semuanya membawa angka terbitan kelas ini sendiri. Paip, bracket, gas, peralatan akses dan apa-apa melebihi kerja pemasangan standard disebut harga berasingan dan diluluskan sebelum kerja bermula.",
+      columnService: "Kerja",
+      columnScope: "Untuk",
+      columnPrice: "Harga",
+      useTitle: "Untuk apa kelas ini sesuai",
+      useIntro:
+        "Di mana mesin 5.0–6.0 HP wajar — dan mengapa harganya ditentukan oleh pengendalian sebanyak beban penyejukan.",
+      uses: [
+        {
+          title: "Lobi lif atau unit pusat beli-belah",
+          body: "Terbuka ke ruang legar, pintu tidak pernah tutup, dan ruang siling dikongsi dengan segala-galanya dalam bangunan. Akses mesti dipersetujui dengan pihak bangunan sebelum lawatan, sebab itulah kerja ini ditempah dan bukan diselitkan ke dalam slot.",
+        },
+        {
+          title: "Dewan, ruang penerima atau bilik pameran besar",
+          body: "Satu mesin meliputi ruang yang dilalui orang sepanjang hari. Beban ditentukan oleh selubung bangunan dan jumlah kunjungan, dan cassette diletakkan di tengah supaya tiupan sampai ke dinding jauh, bukan bertakung di bawah panel.",
+        },
+        {
+          title: "Baris berat, disebut dengan jujur",
+          body: "Dua juruteknik, satu platform, dan laluan untuk mesin yang tidak akan naik tangga. Tanggal unit RM 350 dan pindah unit RM 1,050 — angkanya diterbitkan, jadi sebut harga tidak bergantung pada siapa yang menjawab telefon.",
+        },
+      ],
+      bulkTitle: "Kadar pukal untuk kelas ini",
+      bulkBody:
+        "Tangga kadar cassette yang diterbitkan untuk 5.0–6.0 HP, seunit: 20–49 memberi diskaun 15%, 50–99 20% dan 100 unit ke atas 25%, dengan kerja disahkan secara bertulis selepas pemeriksaan tapak. Armada campuran dinilai kelas demi kelas — unit 6.0 HP tidak pernah mengambil baris 4.0–4.5 HP.",
+      bulkColumnUnits: "Unit",
+      bulkColumnService: "Servis biasa",
+      bulkColumnWash: "Cuci kimia",
+      timingTitle: "Berapa lama lawatan",
+      timing: [
+        {
+          label: "Servis biasa",
+          body: "90 minit hingga dua jam setiap cassette: panel lebih besar untuk dibuka dan dipasang semula, dan biasanya sepasang tangan tambahan untuk mengangkat.",
+        },
+        {
+          label: "Cuci kimia",
+          body: "Tiga jam ke atas. Permukaan gegelung paling besar di tapak, air bilasan perlu pergi lebih jauh, dan laluan pam lebih panjang daripada unit dinding.",
+        },
+        {
+          label: "Overhaul kimia",
+          body: "Satu hari yang ditempah dengan dua juruteknik dan gegelung keluar dari siling; selalunya lawatan kedua untuk memasang semula selepas direndam dan dibilas.",
+        },
+      ],
+      rhythmTitle: "Berapa kerap kelas ini memerlukannya",
+      rhythm: [
+        "Unit yang dilihat orang ramai — lobi, pusat beli-belah, dewan — setiap enam bulan, dan lebih awal jika pintu sentiasa terbuka atau ruang berada di atas dapur. Penapis antara lawatan, sentiasa.",
+        "Pada saiz ini kegagalan itu umum: lobi yang panas ialah perkara pertama yang pelawat perasan, dan pada masa itu gegelung sudah berbulan-bulan basah.",
+      ],
+      faqTitle: "Soalan cassette 5.0–6.0 HP",
+      faqs: [
+        {
+          question: "Mengapa servis cassette 6.0 HP sama harga dengan 4.0 HP?",
+          answer:
+            "Kerana pemilik menerbitkan satu kadar servis untuk kedua-dua kelas besar: RM 290 servis dan RM 320 cucian. Mesin lebih berat itu dicerminkan dalam pemasangan (RM 650), tanggal unit (RM 350) dan pindah unit (RM 1,050), bukan dalam harga lawatan.",
+        },
+        {
+          question: "Berapa kos pemasangan cassette 6.0 HP?",
+          answer:
+            "RM 650 seunit, pemasangan standard, berbanding RM 580 pada baris 4.0–4.5 HP. Ia angkatan terancang dengan dua juruteknik dan akses yang dipersetujui; tembaga, bracket, laluan saliran dan pemecahan tambahan disebut harga berasingan.",
+        },
+        {
+          question: "Berapa kos pindah unit dalam kelas ini?",
+          answer:
+            "RM 1,050 seunit: tanggal unit RM 350, pengangkutan RM 50 dan pemasangan semula RM 650, setiap satu angka yang diterbitkan. Pemasangan semula di tempat sama tanpa pengangkutan ialah tanggal unit campur pemasangan.",
+        },
+        {
+          question: "Boleh cassette 6.0 HP diservis tanpa perancah?",
           answer:
             "Biasanya boleh, dari platform di bawah panel. Jika siling sangat tinggi atau unit berada di atas ruang tangga, beritahu semasa tempahan supaya akses dirancang dan bukan diimprovisasi.",
         },
@@ -2066,95 +2356,93 @@ const hpBandCopy: Record<HpBandKey, Record<Locale, HpPageCopy>> = {
       relatedTitle: "Halaman berkaitan",
       related: [
         { label: "Hab servis cassette siling", key: "cassetteServicing" },
-        { label: "Servis cassette 3.0–3.5 HP", key: "cassetteHp35" },
-        { label: "Cuci kimia cassette", key: "cassetteWash" },
+        { label: "Servis cassette 4.0–4.5 HP", key: "cassetteHp45" },
         { label: "Overhaul kimia cassette", key: "cassetteOverhaul" },
+        { label: "Harga pemasangan cassette", key: "cassetteInstall" },
         { label: "Kadar pukal cassette, 20+ unit", key: "bulkCassette" },
         { label: "Senarai harga penuh", key: "pricing" },
       ],
       quoteBody:
-        "Beritahu saiz unit, ketinggian siling dan cara ruang itu digunakan. Anda akan menerima baris yang sepadan, harga bertulis dan tetingkap lawatan.",
-      bookCta: "Tempah servis cassette 4.0–6.0 HP",
+        "Hantar saiz unit, ketinggian siling, akses lif dan cara ruang digunakan. Anda mendapat baris berat disahkan secara bertulis, harganya, dan tetingkap lawatan yang sesuai dengan bangunan.",
+      bookCta: "Tempah servis cassette 5.0–6.0 HP",
       quoteCta: "Minta sebut harga",
       warranty: "Harga disahkan secara bertulis sebelum kerja; jaminan kerja sebulan.",
     },
     zh: {
-      title: "4.0–6.0 匹天花卡式空调保养价格",
+      title: "5.0–6.0 匹天花卡式机保养价格",
       description:
-        "天花卡式 4.0–6.0 匹常规保养 RM 290 起、化学清洗 RM 320 起：餐厅、展厅与商场，以及为什么这一档的安装有两个价格。",
-      eyebrow: "匹数 · 天花卡式 4.0–6.0 匹",
-      h1: "4.0–6.0 匹天花卡式空调保养",
-      lead: "大型卡式机：餐厅、商场铺位、展厅和礼堂。常规保养 RM 290，化学清洗 RM 320，化学大修 RM 1,250 —— 也是唯一一档，安装分成两个价格：4.0–4.5 与 5.0–6.0 匹。",
+        "天花卡式机 5.0–6.0 匹保养 RM 290 起、化学清洗 RM 320，并附重机行：安装 RM 650、拆机 RM 350、移机 RM 1,050。",
+      eyebrow: "匹数 · 天花卡式机 5.0–6.0 匹",
+      h1: "5.0–6.0 匹天花卡式机保养",
+      lead: "现场最重的卡式机：商场单元、电梯厅、大厅与大型展厅。保养 RM 290、化学清洗 RM 320，与 4.0–4.5 匹这一行完全相同——5.0 匹以上改变的是操作方式，所以安装 RM 650、拆机 RM 350、移机 RM 1,050。",
       intro: [
-        "这一档从餐厅里的 4.0 匹，一路覆盖到展厅上方的 6.0 匹。常规保养与化学大修按整档核准；安装、拆机和移机则不是，表格如实分开列出，而不是平均成一个数字。",
-        "这不是定价花招，而是表就是这么写的：6.0 匹卡式机更重、搬运方式不同，所以安装有自己的一行 —— 5.0–6.0 匹为 RM 650，而 4.0–4.5 匹是 RM 580。两个都是公布价，都不是平均值。",
+        "5.0 匹与 6.0 匹在核准表上是同一行，所以养护成本相同：保养 RM 290、清洗 RM 320、化学大修 RM 1,250。业主对两个大匹数档只公布一个保养价，本页不会在其上加价。",
+        "不同的是机器。从 5.0 匹起，室内机重到安装与拆机必须按独立行报价，并按计划吊装安排：两位师傅、面板下方的工作平台，以及事先与大楼谈妥的搬运路线。这个尺寸的作业本身也更久——盘管面更大、冲洗用水更多、排水泵必须在封顶前验证。",
       ],
-      priceTitle: "本档已核准价格",
+      priceTitle: "本档的核准价格",
       priceBody:
-        "天花卡式 4.0–6.0 匹，每台固定价。保养、清洗与大修覆盖整档；安装、拆机和移机各带自己的较窄范围，见表格。",
-      priceNote:
-        "本页安装有两行（4.0–4.5 匹与 5.0–6.0 匹），拆机与移机按自己的分段（较小的机器为 3.0–4.5 匹，较大的为 5.0–6.0 匹）。与你机器对应的那一行，才是会报给你的数字。",
+        "每台固定价格，天花卡式机 5.0–6.0 匹。保养、化学清洗、化学大修、安装、拆机与移机都使用本档自己的公布数字。超出标准安装范围的铜管、支架、冷媒与吊装设备另计，开工前书面确认。",
       columnService: "项目",
       columnScope: "适用",
       columnPrice: "价格",
-      useTitle: "这一档适合什么空间",
-      useIntro: "大型卡式机该出现的地方 —— 以及为什么价格有一部分由搬运决定，而不是面积。",
+      useTitle: "这一档适合什么场合",
+      useIntro: "5.0–6.0 匹机器适用的场合，以及为什么价格既取决于冷负荷，也取决于操作方式。",
       uses: [
         {
-          title: "餐厅大厅",
-          body: "油烟加上持续的人流，让蒸发器积灰比办公室快得多。每六个月清洗一次是诚实的起点，而滤网要比这洗得勤得多。",
+          title: "电梯厅或商场单元",
+          body: "向中庭敞开、门永不关闭，吊顶空间与整栋楼的其他系统共用。上门前必须与物业谈妥进出与作业时段，所以这类工程是预约安排，而不是挤进空档。",
         },
         {
-          title: "商场铺位或展厅",
-          body: "层高、落地玻璃、门永远关不上。负荷主要由围护结构决定，所以匹数跟着计算走，而不是只看地面面积。",
+          title: "大厅、前台或大型展厅",
+          body: "一台机器覆盖整天有人走动的空间。负荷取决于外墙与客流，卡式机装在中间，让送风够到远端墙面，而不是在面板下打转。",
         },
         {
-          title: "由搬运决定价格的一档",
-          body: "超过 5.0 匹，机器重到安装与拆机必须各按自己的价格行计价。两位师傅和事先规划的进出，是这一天的一部分，不是加项。",
+          title: "重机行，价格写明白",
+          body: "两位师傅、一个工作平台，以及一条不可能靠梯子完成的搬运路线。拆机 RM 350、移机 RM 1,050——数字是公布的，报价不取决于接电话的是谁。",
         },
       ],
-      bulkTitle: "本档批量价",
+      bulkTitle: "本档的批量价",
       bulkBody:
-        "4.0–6.0 匹的已公布卡式阶梯，每台单价。20–49 台减 15%、50–99 台减 20%、100 台起减 25%，并在实地勘查后以书面报价确认。",
+        "5.0–6.0 匹的公布卡式机阶梯，每台：20–49 台减 15%，50–99 台减 20%，100 台以上减 25%，现场查看后书面确认。混合机队按档分别计价——6.0 匹不会套用 4.0–4.5 匹那一行。",
       bulkColumnUnits: "台数",
       bulkColumnService: "常规保养",
       bulkColumnWash: "化学清洗",
-      timingTitle: "上门要多久",
+      timingTitle: "上门需要多久",
       timing: [
         {
           label: "常规保养",
-          body: "每台 60–90 分钟；层高较高，或面板大到需要两个人才能装回时，会更久。",
+          body: "每台 90 分钟到两小时：面板更大，拆装更慢，通常还需要多一双手协助抬装。",
         },
         {
           label: "化学清洗",
-          body: "两到三小时：现场最大的蒸发器受风面、更多冲洗用水，水泵管路必须疏通并验证。",
+          body: "三小时以上。盘管面是现场最大的，冲洗水要走更远，排水管路也比壁挂机长。",
         },
         {
           label: "化学大修",
-          body: "要预约的一整天，两位师傅；若蒸发器要带回工场浸泡，通常还要第二次上门装回。",
+          body: "预约一整天、两位师傅，盘管拆出吊顶；浸泡冲洗后往往还要第二次上门装回。",
         },
       ],
       rhythmTitle: "这一档多久需要一次",
       rhythm: [
-        "餐厅：每六个月一次，中间自己洗滤网。展厅与商场铺位：每六个月一次，门一直开的地方更勤。",
-        "这个尺寸一旦漏掉一次清洗，就会在营业高峰表现为「餐厅不凉」——那是一天里最贵的时候才发现。",
+        "面向公众的机器——电梯厅、商场、大厅——每六个月一次；门常开或空间在厨房上方，就要更早。中间一定要洗滤网。",
+        "这个尺寸的故障是公开的：大厅一热，访客第一个察觉，而那时盘管已经湿着跑了几个月。",
       ],
-      faqTitle: "4.0–6.0 匹卡式机常见问题",
+      faqTitle: "5.0–6.0 匹卡式机常见问题",
       faqs: [
         {
-          question: "5 匹卡式机保养多少钱？",
+          question: "为什么 6.0 匹保养与 4.0 匹同价？",
           answer:
-            "4.0–6.0 匹一档，常规保养 RM 290，化学清洗 RM 320。化学大修 RM 1,250。",
+            "因为业主对两个大匹数档只公布一个保养价：保养 RM 290、清洗 RM 320。更重的机器体现在安装（RM 650）、拆机（RM 350）与移机（RM 1,050），而不是上门价。",
         },
         {
-          question: "为什么安装有两个价格？",
+          question: "6.0 匹卡式机安装多少钱？",
           answer:
-            "因为表里有两行：4.0–4.5 匹 RM 580，5.0–6.0 匹 RM 650。5.0 匹及以上的机器更重，按独立工程计价，而不是用整档平均。",
+            "标准安装每台 RM 650，而 4.0–4.5 匹为 RM 580。这包含计划吊装、两位师傅与事先谈妥的进出方式；额外铜管、支架、排水与打墙另计。",
         },
         {
-          question: "4 匹机的拆机怎么算？",
+          question: "这一档移机怎么算？",
           answer:
-            "拆机按 3.0–4.5 匹为 RM 280，覆盖 4.0 匹机型；5.0–6.0 匹为 RM 350。移机同样按这个分界。",
+            "每台 RM 1,050：拆机 RM 350 + 运输 RM 50 + 重装 RM 650，每一项都是公布数字。原地重装不运输，就是拆机加重装。",
         },
         {
           question: "6 匹卡式机不用搭棚也能保养吗？",
@@ -2165,15 +2453,14 @@ const hpBandCopy: Record<HpBandKey, Record<Locale, HpPageCopy>> = {
       relatedTitle: "相关页面",
       related: [
         { label: "天花卡式机保养总览", key: "cassetteServicing" },
-        { label: "3.0–3.5 匹卡式机保养", key: "cassetteHp35" },
-        { label: "卡式机化学清洗", key: "cassetteWash" },
+        { label: "4.0–4.5 匹卡式机保养", key: "cassetteHp45" },
         { label: "卡式机化学大修", key: "cassetteOverhaul" },
+        { label: "卡式机安装价格", key: "cassetteInstall" },
         { label: "卡式机批量价，20 台以上", key: "bulkCassette" },
         { label: "完整价目表", key: "pricing" },
       ],
-      quoteBody:
-        "告诉我们机器匹数、层高与空间用途，我们会确认对应的价格行、给出书面价格和上门时段。",
-      bookCta: "预约 4.0–6.0 匹卡式机保养",
+      quoteBody: "把机器匹数、层高、电梯进出条件与空间用途发给我们，我们把重机行书面确认、报出价格，并给出配合大楼时段的安排。",
+      bookCta: "预约 5.0–6.0 匹卡式机保养",
       quoteCta: "索取报价",
       warranty: "开工前书面确认价格；施工保修一个月。",
     },

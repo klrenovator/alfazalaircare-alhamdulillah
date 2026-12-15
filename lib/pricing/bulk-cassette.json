@@ -7,12 +7,12 @@
     "bulkStartsAt": 20,
     "basis": "Standard rate per unit, one visit. The quantity discount is a percentage off that standard servicing charge only — it does not touch gas, parts or materials.",
     "note": "20–49 and 50–99 are fixed published rates. From 100 units every band is quoted in writing after a site check.",
-    "baseRates": "Standard rates match the approved Price List exactly: 1.0–1.5 160/190 · 2.0–2.5 200/230 · 3.0–3.5 230/270 · 4.0–6.0 290/320.",
-    "openQuestion": "The approved 20–49 / 50–99 fixed rates sit roughly 8.5% below the standard rate, which is marginally above the 10% band at 10–19 units. Published exactly as approved; owner to confirm whether these fixed figures stay as they are.",
-    "sourceRows": "20–49: 145/175, 180/210, 210/245, 265/290 · 50–99: 140/170, 175/205, 200/235, 255/280 (normal service / chemical wash, by capacity band)",
+    "baseRates": "Standard rates match the approved Price List exactly, five bands: 1.0–1.5 160/190 · 2.0–2.5 200/230 · 3.0–3.5 230/270 · 4.0–4.5 290/320 · 5.0–6.0 290/320.",
+    "openQuestion": "The 4.0–4.5 and 5.0–6.0 bands carry the same published servicing rate. If the owner ever prices the 6.0 HP machine separately, only this file changes.",
+    "sourceRows": "Owner sheet: servicing and chemical wash rows for the five capacity bands (1.0–1.5, 2.0–2.5, 3.0–3.5, 4.0–4.5, 5.0–6.0 HP). The 4.0–6.0 row was split on 15 Dec 2026; the owner publishes one figure (290/320) for both large bands.",
     "rounding": "Derived per-unit rates are rounded to the nearest ringgit (half up).",
     "tiers2026": "2026-12-12 — owner replaced the fixed 20–49 and 50–99 rates with the same ladder used for installation: 5% at 5–9, 10% at 10–19, 15% at 20–49, 20% at 50–99 and 25% from 100 units, each off the band's own standard rate. From 100 units the rate is published and the job is still confirmed by written quotation.",
-    "bandNote": "Ceiling cassette bands 1.0–1.5 (RM 160/190), 2.0–2.5 (RM 200/230), 3.0–3.5 (RM 230/270), 4.0–6.0 (RM 290/320)."
+    "bandNote": "Ceiling cassette bands 1.0–1.5 (RM 160/190), 2.0–2.5 (RM 200/230), 3.0–3.5 (RM 230/270), 4.0–4.5 (RM 290/320), 5.0–6.0 (RM 290/320) — the same five bands the owner's sheet prices every other cassette service on."
   },
   "capacities": [
     {
@@ -34,8 +34,14 @@
       "chemicalWash": 270
     },
     {
-      "id": "c46",
-      "label": "4.0–6.0 HP",
+      "id": "c40",
+      "label": "4.0–4.5 HP",
+      "servicing": 290,
+      "chemicalWash": 320
+    },
+    {
+      "id": "c50",
+      "label": "5.0–6.0 HP",
       "servicing": 290,
       "chemicalWash": 320
     }

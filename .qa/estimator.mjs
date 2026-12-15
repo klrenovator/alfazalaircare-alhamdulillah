@@ -9,7 +9,7 @@
  *   1. every base rate matches the owner's approved sheet
  *   2. the 5–25% ladder is identical across services and lands on the boundaries
  *   3. an overhaul is never discounted, at any quantity
- *   4. the cassette 4.5 HP split maps to the right bulk band and install row
+ *   4. each cassette band maps to its own bulk band, overhaul row and install row
  *   5. the estimator's own arithmetic agrees with a calculator
  *   6. materials are listed and never discounted
  *
@@ -89,8 +89,9 @@ const CASSETTE = ["c15", "c25", "c35", "c40", "c50"];
 const APPROVED = {
   servicing: { wall: [120, 140, 170], cassette: [160, 200, 230, 290, 290] },
   chemicalWash: { wall: [160, 210, 250], cassette: [190, 230, 270, 320, 320] },
-  // The cassette overhaul sheet is published in four bands: 4.0–4.5 and
-  // 5.0–6.0 both fall under the single 4.0–6.0 row.
+  // Five bands on the sheet, five rows here: 4.0–4.5 and 5.0–6.0 carry the same
+  // published overhaul figure (RM 1,250) because the owner prices one row for
+  // both large cassettes.
   chemicalOverhaul: { wall: [640, 780, 890], cassette: [780, 880, 1070, 1250, 1250] },
   installation: { wall: [360, 420, 460], cassette: [390, 450, 520, 580, 650] },
 };
