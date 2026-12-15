@@ -227,7 +227,7 @@ const post: BlogPost = {
     ],
   },
   related: {
-    services: ["repair"],
+    services: ["repair", "servicing"],
     problems: ["pcb", "notTurningOn"],
   },
 faqs: {
