@@ -295,7 +295,7 @@ const post: BlogPost = {
     ],
   },
   related: {
-    services: ["installation"],
+    services: ["installation", "servicing"],
     problems: ["notCooling"],
   },
 faqs: {

@@ -51,22 +51,48 @@ export const estimatorBands: Record<EstimatorSystem, EstimatorBand[]> = {
 const cassetteBulkBandFor = (bandId: string): "c15" | "c25" | "c35" | "c46" =>
   bandId === "c40" || bandId === "c50" ? "c46" : (bandId as "c15" | "c25" | "c35");
 
-const cassetteHpFor = (bandId: string): string =>
-  bandId === "c40" ? "4.0–4.5" : bandId === "c50" ? "5.0–6.0" : bandId === "c46" ? "4.0–6.0" : "";
+/**
+ * The cassette overhaul rows are published in four bands, not five: 4.0–4.5 and
+ * 5.0–6.0 share the single 4.0–6.0 overhaul price. Reading them with the install
+ * split returned nothing at all for a 4.5 HP or 6.0 HP cassette.
+ */
+const cassetteOverhaulHpFor = (bandId: string): string =>
+  bandId === "c40" || bandId === "c50" || bandId === "c46"
+    ? "4.0–6.0"
+    : bandId === "c15"
+      ? "1.0–1.5"
+      : bandId === "c25"
+        ? "2.0–2.5"
+        : bandId === "c35"
+          ? "3.0–3.5"
+          : "";
 
-const cassetteInstallRateId = (bandId: string): string =>
-  bandId === "c40" ? "cassette-4-0-4-5" : bandId === "c50" ? "cassette-5-0-6-0" : `cassette-${bandId === "c15" ? "1-0-1-5" : bandId === "c25" ? "2-0-2-5" : "3-0-3-5"}`;
+const WALL_OVERHAUL_HP: Record<string, string> = {
+  w15: "1.0–1.5",
+  w25: "2.0–2.5",
+  w35: "3.0–3.5",
+};
+
+const WALL_INSTALL_RATE: Record<string, string> = {
+  w15: "wall-1-0-1-5",
+  w25: "wall-2-0-2-5",
+  w35: "wall-3-0-3-5",
+};
+
+const CASSETTE_INSTALL_RATE: Record<string, string> = {
+  c15: "cassette-1-0-1-5",
+  c25: "cassette-2-0-2-5",
+  c35: "cassette-3-0-3-5",
+  c40: "cassette-4-0-4-5",
+  c50: "cassette-5-0-6-0",
+};
+
+
 
 /** Price-list lookup for the overhaul rows, which are per unit and not on a ladder. */
 function overhaulRate(system: EstimatorSystem, bandId: string): number | null {
-  const hp =
-    system === "wall"
-      ? bandId === "w15"
-        ? "1.0–1.5"
-        : bandId === "w25"
-          ? "2.0–2.5"
-          : "3.0–3.5"
-      : cassetteHpFor(bandId);
+  const hp = system === "wall" ? WALL_OVERHAUL_HP[bandId] : cassetteOverhaulHpFor(bandId);
+  if (!hp) return null;
   const row = publicRows.find(
     (entry) =>
       entry.category === "Chemical Overhaul" &&
@@ -92,14 +118,10 @@ export function baseRate(
 
   if (service === "chemicalOverhaul") return overhaulRate(system, bandId);
 
-  const rateId =
-    system === "wall"
-      ? bandId === "w15"
-        ? "wall-1-0-1-5"
-        : bandId === "w25"
-          ? "wall-2-0-2-5"
-          : "wall-3-0-3-5"
-      : cassetteInstallRateId(bandId);
+  // Explicit maps: an unknown band must return nothing rather than quietly
+  // quoting the largest unit in the range.
+  const rateId = system === "wall" ? WALL_INSTALL_RATE[bandId] : CASSETTE_INSTALL_RATE[bandId];
+  if (!rateId) return null;
   return installationRates.find((rate) => rate.id === rateId)?.price ?? null;
 }
 
