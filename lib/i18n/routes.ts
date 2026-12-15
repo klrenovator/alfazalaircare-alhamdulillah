@@ -186,10 +186,15 @@ export const routes = {
     ms: "servis/aircond-cassette/3-0-3-5-hp",
     zh: "ceiling-cassette-aircond-servicing/3-0-3-5-hp",
   },
-  cassetteHp46: {
-    en: "ceiling-cassette-aircond-servicing/4-0-6-0-hp",
-    ms: "servis/aircond-cassette/4-0-6-0-hp",
-    zh: "ceiling-cassette-aircond-servicing/4-0-6-0-hp",
+  cassetteHp45: {
+    en: "ceiling-cassette-aircond-servicing/4-0-4-5-hp",
+    ms: "servis/aircond-cassette/4-0-4-5-hp",
+    zh: "ceiling-cassette-aircond-servicing/4-0-4-5-hp",
+  },
+  cassetteHp56: {
+    en: "ceiling-cassette-aircond-servicing/5-0-6-0-hp",
+    ms: "servis/aircond-cassette/5-0-6-0-hp",
+    zh: "ceiling-cassette-aircond-servicing/5-0-6-0-hp",
   },
 
   /**

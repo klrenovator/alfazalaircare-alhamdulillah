@@ -79,7 +79,8 @@ export function UnitSystemPage({
       "1-0-1-5-hp": "cassetteHp15",
       "2-0-2-5-hp": "cassetteHp25",
       "3-0-3-5-hp": "cassetteHp35",
-      "4-0-6-0-hp": "cassetteHp46",
+      "4-0-4-5-hp": "cassetteHp45",
+      "5-0-6-0-hp": "cassetteHp56",
     },
   };
   const capacityLinks = hpBands[isCassette ? "cassette" : "wall"]

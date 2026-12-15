@@ -23,9 +23,9 @@ const labels: Record<Locale, { legend: string; wall: string; cassette: string }>
  * separately, which is wrong once this calculator can switch systems.
  */
 const wallNotes: Record<Locale, string> = {
-  en: "Wall-mounted bands: 1.0–1.5, 2.0–2.5 and 3.0–3.5 HP — wall-mounted units above 3.5 HP do not exist. Switch to Ceiling cassette for the four cassette bands.",
-  ms: "Kelas unit dinding: 1.0–1.5, 2.0–2.5 dan 3.0–3.5 HP — unit dinding melebihi 3.5 HP tidak wujud. Tukar ke Cassette siling untuk empat kelas cassette.",
-  zh: "壁挂机匹数段：1.0–1.5、2.0–2.5、3.0–3.5 HP——壁挂机没有 3.5 HP 以上机型。切到「天花卡式机」可看四个卡式机匹数段。",
+  en: "Wall-mounted bands: 1.0–1.5, 2.0–2.5 and 3.0–3.5 HP — wall-mounted units above 3.5 HP do not exist. Switch to Ceiling cassette for the five cassette bands.",
+  ms: "Kelas unit dinding: 1.0–1.5, 2.0–2.5 dan 3.0–3.5 HP — unit dinding melebihi 3.5 HP tidak wujud. Tukar ke Cassette siling untuk lima kelas cassette.",
+  zh: "壁挂机匹数段：1.0–1.5、2.0–2.5、3.0–3.5 HP——壁挂机没有 3.5 HP 以上机型。切到「天花卡式机」可看五个卡式机匹数段。",
 };
 
 export function BulkServiceCalculator({

@@ -111,7 +111,7 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
       stock: [
         {
           title: "Cassettes over the open floor",
-          body: "Open floors are cassette country: one panel serves a cluster of desks, the ceiling void hides the pipework and the drain pump. Cassette servicing is priced per unit by capacity, from RM 160 at 1.0–1.5 HP to RM 290 at 4.0–6.0 HP, and the visit runs longer than a wall unit because the panel comes down and the pump is proved.",
+          body: "Open floors are cassette country: one panel serves a cluster of desks, the ceiling void hides the pipework and the drain pump. Cassette servicing is priced per unit by capacity, from RM 160 at 1.0–1.5 HP to RM 290 at 5.0–6.0 HP, and the visit runs longer than a wall unit because the panel comes down and the pump is proved.",
         },
         {
           title: "Wall units in the rooms nobody plans for",
@@ -245,7 +245,7 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
       stock: [
         {
           title: "Cassette di ruang terbuka",
-          body: "Lantai terbuka ialah wilayah cassette: satu panel melayani sekumpulan meja, ruang siling menyembunyikan paip dan pam saliran. Servis cassette dikenakan seunit mengikut kapasiti, dari RM 160 pada 1.0–1.5 HP hingga RM 290 pada 4.0–6.0 HP, dan lawatannya lebih lama daripada unit dinding kerana panel dibuka dan pam dibuktikan.",
+          body: "Lantai terbuka ialah wilayah cassette: satu panel melayani sekumpulan meja, ruang siling menyembunyikan paip dan pam saliran. Servis cassette dikenakan seunit mengikut kapasiti, dari RM 160 pada 1.0–1.5 HP hingga RM 290 pada 5.0–6.0 HP, dan lawatannya lebih lama daripada unit dinding kerana panel dibuka dan pam dibuktikan.",
         },
         {
           title: "Unit dinding di bilik yang tiada dalam perancangan",
@@ -379,7 +379,7 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
       stock: [
         {
           title: "开放区的卡式机",
-          body: "开放办公区是卡式机的地盘：一块面板照顾一组工位，吊顶里藏着管道和排水泵。卡式机按匹数逐台计价，1.0–1.5 匹 RM 160 起，4.0–6.0 匹 RM 290，上门时间比壁挂机长，因为要拆面板、要验证水泵。",
+          body: "开放办公区是卡式机的地盘：一块面板照顾一组工位，吊顶里藏着管道和排水泵。卡式机按匹数逐台计价，1.0–1.5 匹 RM 160 起，5.0–6.0 匹 RM 290，上门时间比壁挂机长，因为要拆面板、要验证水泵。",
         },
         {
           title: "没人规划过的房间里的壁挂机",
@@ -511,7 +511,7 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
       stock: [
         {
           title: "Cassettes in lobbies and corridors",
-          body: "Common areas run ceiling cassettes, often the largest ones in the building: 3.0–3.5 HP over a lift lobby, 4.0–6.0 HP over a reception hall. Those are the units that are seen by everybody and serviced by nobody until a tenant complains about the smell near the lifts.",
+          body: "Common areas run ceiling cassettes, often the largest ones in the building: 3.0–3.5 HP over a lift lobby, 4.0–4.5 and 5.0–6.0 HP over a reception hall. Those are the units that are seen by everybody and serviced by nobody until a tenant complains about the smell near the lifts.",
         },
         {
           title: "Wall splits in tenanted floors",
@@ -562,7 +562,7 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
       priceLinks: [
         {
           label: "Ceiling cassette capacity prices",
-          body: "Common-area cassettes, from RM 160 for 1.0–1.5 HP to RM 290 for 4.0–6.0 HP on a normal service.",
+          body: "Common-area cassettes, from RM 160 for 1.0–1.5 HP to RM 290 for 5.0–6.0 HP on a normal service.",
           key: "cassetteServicing",
         },
         {
@@ -645,7 +645,7 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
       stock: [
         {
           title: "Cassette di lobi dan koridor",
-          body: "Kawasan bersama menggunakan cassette siling, selalunya yang terbesar dalam bangunan: 3.0–3.5 HP di lobi lif, 4.0–6.0 HP di dewan penerimaan. Itulah unit yang dilihat semua orang dan tidak diservis sesiapa sehingga penyewa mengadu tentang bau berhampiran lif.",
+          body: "Kawasan bersama menggunakan cassette siling, selalunya yang terbesar dalam bangunan: 3.0–3.5 HP di lobi lif, 4.0–4.5 dan 5.0–6.0 HP di dewan penerimaan. Itulah unit yang dilihat semua orang dan tidak diservis sesiapa sehingga penyewa mengadu tentang bau berhampiran lif.",
         },
         {
           title: "Unit dinding di tingkat penyewa",
@@ -696,7 +696,7 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
       priceLinks: [
         {
           label: "Harga kapasiti cassette siling",
-          body: "Cassette kawasan bersama, dari RM 160 untuk 1.0–1.5 HP hingga RM 290 untuk 4.0–6.0 HP pada servis biasa.",
+          body: "Cassette kawasan bersama, dari RM 160 untuk 1.0–1.5 HP hingga RM 290 untuk 5.0–6.0 HP pada servis biasa.",
           key: "cassetteServicing",
         },
         {
@@ -778,7 +778,7 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
       stock: [
         {
           title: "大堂与走廊的卡式机",
-          body: "公共区用天花卡式机，往往是全楼最大的：电梯厅 3.0–3.5 匹，接待大厅 4.0–6.0 匹。这些机器人人看得见、却没人保养，直到有租户抱怨电梯口有味道。",
+          body: "公共区用天花卡式机，往往是全楼最大的：电梯厅 3.0–3.5 匹，接待大厅 4.0–4.5、5.0–6.0 匹。这些机器人人看得见、却没人保养，直到有租户抱怨电梯口有味道。",
         },
         {
           title: "租户楼层的壁挂机",
@@ -829,7 +829,7 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
       priceLinks: [
         {
           label: "天花卡式机匹数价格",
-          body: "公共区卡式机，常规保养 1.0–1.5 匹 RM 160 起，4.0–6.0 匹 RM 290。",
+          body: "公共区卡式机，常规保养 1.0–1.5 匹 RM 160 起，5.0–6.0 匹 RM 290。",
           key: "cassetteServicing",
         },
         {
@@ -1308,7 +1308,7 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
         },
         {
           title: "Cassettes in the public areas",
-          body: "Lobby, function rooms, restaurant floor, meeting rooms. Larger cassettes, 3.0–3.5 HP and 4.0–6.0 HP, running long hours with heavy footfall — and the first thing a guest notices if the air smells of damp.",
+          body: "Lobby, function rooms, restaurant floor, meeting rooms. Larger cassettes, 3.0–3.5 HP, 4.0–4.5 HP and 5.0–6.0 HP, running long hours with heavy footfall — and the first thing a guest notices if the air smells of damp.",
         },
         {
           title: "The plant we do not touch",
@@ -1360,7 +1360,7 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
         },
         {
           label: "Ceiling cassette capacity prices",
-          body: "Lobby and function-room cassettes, RM 230–290 on a normal service depending on whether they are 3.0–3.5 or 4.0–6.0 HP.",
+          body: "Lobby and function-room cassettes, RM 230–290 on a normal service depending on whether they are 3.0–3.5 HP or one of the two large bands.",
           key: "cassetteServicing",
         },
         {
@@ -1439,7 +1439,7 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
         },
         {
           title: "Cassette di kawasan awam",
-          body: "Lobi, bilik fungsi, lantai restoran, bilik mesyuarat. Cassette lebih besar, 3.0–3.5 HP dan 4.0–6.0 HP, berjalan berjam-jam dengan lalu lintas tinggi — dan perkara pertama yang tetamu perhatikan jika udaranya berbau lembap.",
+          body: "Lobi, bilik fungsi, lantai restoran, bilik mesyuarat. Cassette lebih besar, 3.0–3.5 HP dan 4.0–4.5 dan 5.0–6.0 HP, berjalan berjam-jam dengan lalu lintas tinggi — dan perkara pertama yang tetamu perhatikan jika udaranya berbau lembap.",
         },
         {
           title: "Loji yang tidak kami sentuh",
@@ -1491,7 +1491,7 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
         },
         {
           label: "Harga kapasiti cassette siling",
-          body: "Cassette lobi dan bilik fungsi, RM 230–290 pada servis biasa bergantung sama ada 3.0–3.5 atau 4.0–6.0 HP.",
+          body: "Cassette lobi dan bilik fungsi, RM 230–290 pada servis biasa bergantung sama ada 3.0–3.5 atau 4.0–4.5 dan 5.0–6.0 HP.",
           key: "cassetteServicing",
         },
         {
@@ -1569,7 +1569,7 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
         },
         {
           title: "公共区的卡式机",
-          body: "大堂、多功能厅、餐厅楼层、会议室。更大匹数的卡式机，3.0–3.5 匹与 4.0–6.0 匹，长时间运行、人流大 —— 空气一旦有霉味，客人第一个察觉的就是这里。",
+          body: "大堂、多功能厅、餐厅楼层、会议室。更大匹数的卡式机，3.0–3.5 匹与 4.0–4.5、5.0–6.0 匹，长时间运行、人流大 —— 空气一旦有霉味，客人第一个察觉的就是这里。",
         },
         {
           title: "我们不碰的机房",
@@ -1620,7 +1620,7 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
         },
         {
           label: "天花卡式机匹数价格",
-          body: "大堂与多功能厅卡式机，常规保养按 3.0–3.5 匹或 4.0–6.0 匹，RM 230–290。",
+          body: "大堂与多功能厅卡式机，常规保养按 3.0–3.5 匹或 4.0–4.5、5.0–6.0 匹，RM 230–290。",
           key: "cassetteServicing",
         },
         {
@@ -1696,7 +1696,7 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
       stock: [
         {
           title: "Cassettes over the dining floor",
-          body: "3.0–3.5 HP over a normal dining room, 4.0–6.0 HP over a bigger one. Normal servicing RM 230 and RM 290; chemical wash RM 270 and RM 320. The coil face is where the grease lands, so the wash is the visit that matters.",
+          body: "3.0–3.5 HP over a normal dining room, 4.0–4.5 and 5.0–6.0 HP over a bigger one. Normal servicing RM 230 and RM 290; chemical wash RM 270 and RM 320. The coil face is where the grease lands, so the wash is the visit that matters.",
         },
         {
           title: "Wall splits in the back of house",
@@ -1747,7 +1747,7 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
       priceLinks: [
         {
           label: "Ceiling cassette capacity prices",
-          body: "Dining-room cassettes: RM 270 for a wash at 3.0–3.5 HP and RM 320 at 4.0–6.0 HP; servicing RM 230 and RM 290.",
+          body: "Dining-room cassettes: RM 270 for a wash at 3.0–3.5 HP and RM 320 at 4.0–4.5 and 5.0–6.0 HP; servicing RM 230 and RM 290.",
           key: "cassetteServicing",
         },
         {
@@ -1828,7 +1828,7 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
       stock: [
         {
           title: "Cassette di ruang makan",
-          body: "3.0–3.5 HP untuk ruang makan biasa, 4.0–6.0 HP untuk yang lebih besar. Servis biasa RM 230 dan RM 290; cuci kimia RM 270 dan RM 320. Permukaan gegelung itulah tempat gris mendarat, jadi cucian ialah lawatan yang paling penting.",
+          body: "3.0–3.5 HP untuk ruang makan biasa, 4.0–4.5 dan 5.0–6.0 HP untuk yang lebih besar. Servis biasa RM 230 dan RM 290; cuci kimia RM 270 dan RM 320. Permukaan gegelung itulah tempat gris mendarat, jadi cucian ialah lawatan yang paling penting.",
         },
         {
           title: "Unit dinding di bahagian belakang",
@@ -1879,7 +1879,7 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
       priceLinks: [
         {
           label: "Harga kapasiti cassette siling",
-          body: "Cassette ruang makan: RM 270 untuk cucian pada 3.0–3.5 HP dan RM 320 pada 4.0–6.0 HP; servis RM 230 dan RM 290.",
+          body: "Cassette ruang makan: RM 270 untuk cucian pada 3.0–3.5 HP dan RM 320 pada 4.0–4.5 dan 5.0–6.0 HP; servis RM 230 dan RM 290.",
           key: "cassetteServicing",
         },
         {
@@ -1960,7 +1960,7 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
       stock: [
         {
           title: "餐厅上方的卡式机",
-          body: "普通餐厅 3.0–3.5 匹，大一点的 4.0–6.0 匹。常规保养 RM 230 与 RM 290，化学清洗 RM 270 与 RM 320。油落在蒸发器受风面上，所以化学清洗才是关键的那一次。",
+          body: "普通餐厅 3.0–3.5 匹，大一点的 4.0–4.5、5.0–6.0 匹。常规保养 RM 230 与 RM 290，化学清洗 RM 270 与 RM 320。油落在蒸发器受风面上，所以化学清洗才是关键的那一次。",
         },
         {
           title: "后场的壁挂机",
@@ -2010,7 +2010,7 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
       priceLinks: [
         {
           label: "天花卡式机匹数价格",
-          body: "餐厅区卡式机：3.0–3.5 匹清洗 RM 270，4.0–6.0 匹 RM 320；常规保养 RM 230 与 RM 290。",
+          body: "餐厅区卡式机：3.0–3.5 匹清洗 RM 270，4.0–4.5、5.0–6.0 匹 RM 320；常规保养 RM 230 与 RM 290。",
           key: "cassetteServicing",
         },
         {
@@ -2091,7 +2091,7 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
       stock: [
         {
           title: "Large cassettes over the common areas",
-          body: "Concourse and atrium cassettes at 4.0–6.0 HP, corridor units at 3.0–3.5 HP. Normal servicing RM 290 and RM 230; chemical wash RM 320 and RM 270. These run from opening to closing, seven days, with the doors never shut.",
+          body: "Concourse and atrium cassettes at 5.0–6.0 HP, corridor units at 3.0–3.5 HP. Normal servicing RM 290 and RM 230; chemical wash RM 320 and RM 270. These run from opening to closing, seven days, with the doors never shut.",
         },
         {
           title: "Small units inside tenant lots",
@@ -2225,7 +2225,7 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
       stock: [
         {
           title: "Cassette besar di kawasan bersama",
-          body: "Cassette concourse dan atrium pada 4.0–6.0 HP, unit koridor pada 3.0–3.5 HP. Servis biasa RM 290 dan RM 230; cuci kimia RM 320 dan RM 270. Ia berjalan dari buka hingga tutup, tujuh hari, dengan pintu tidak pernah tertutup.",
+          body: "Cassette concourse dan atrium pada 5.0–6.0 HP, unit koridor pada 3.0–3.5 HP. Servis biasa RM 290 dan RM 230; cuci kimia RM 320 dan RM 270. Ia berjalan dari buka hingga tutup, tujuh hari, dengan pintu tidak pernah tertutup.",
         },
         {
           title: "Unit kecil di dalam lot penyewa",
@@ -2359,7 +2359,7 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
       stock: [
         {
           title: "公共区的大型卡式机",
-          body: "中庭与主通道 4.0–6.0 匹，走廊 3.0–3.5 匹。常规保养 RM 290 与 RM 230，化学清洗 RM 320 与 RM 270。从开门跑到打烊，一周七天，门从不关。",
+          body: "中庭与主通道 5.0–6.0 匹，走廊 3.0–3.5 匹。常规保养 RM 290 与 RM 230，化学清洗 RM 320 与 RM 270。从开门跑到打烊，一周七天，门从不关。",
         },
         {
           title: "租户店铺里的小机器",

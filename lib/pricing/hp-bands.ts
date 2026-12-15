@@ -40,7 +40,8 @@ export const hpBands: Record<HpSystem, HpBand[]> = {
     { id: "1-0-1-5-hp", system: "cassette", label: "1.0–1.5 HP", cassetteCapacity: "c15" },
     { id: "2-0-2-5-hp", system: "cassette", label: "2.0–2.5 HP", cassetteCapacity: "c25" },
     { id: "3-0-3-5-hp", system: "cassette", label: "3.0–3.5 HP", cassetteCapacity: "c35" },
-    { id: "4-0-6-0-hp", system: "cassette", label: "4.0–6.0 HP", cassetteCapacity: "c46" },
+    { id: "4-0-4-5-hp", system: "cassette", label: "4.0–4.5 HP", cassetteCapacity: "c40" },
+    { id: "5-0-6-0-hp", system: "cassette", label: "5.0–6.0 HP", cassetteCapacity: "c50" },
   ],
 };
 

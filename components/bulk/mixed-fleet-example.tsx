@@ -17,7 +17,7 @@ const BELOW_100 = mixedFleetQuote({
   lines: [
     { system: "wall", capacityId: "w15", units: 20 },
     { system: "cassette", capacityId: "c25", units: 12 },
-    { system: "cassette", capacityId: "c46", units: 8 },
+    { system: "cassette", capacityId: "c40", units: 8 },
   ],
   service: "servicing",
 });

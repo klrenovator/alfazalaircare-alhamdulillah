@@ -21,7 +21,7 @@ import data from "./bulk-cassette.json";
  * cannot drift apart.
  */
 
-export type CassetteCapacityId = "c15" | "c25" | "c35" | "c46";
+export type CassetteCapacityId = "c15" | "c25" | "c35" | "c40" | "c50";
 
 export type CassetteTierId =
   | "standard"

@@ -32,6 +32,26 @@ const nextConfig: NextConfig = {
     formats: ["image/avif", "image/webp"],
     minimumCacheTTL: 60 * 60 * 24 * 30,
   },
+  /**
+   * The cassette 4.0–6.0 HP capacity page was split into the two bands the
+   * owner actually prices — 4.0–4.5 HP and 5.0–6.0 HP — on 15 Dec 2026. Anything
+   * holding the old URL lands on the lower of the two, which carries the same
+   * servicing figures.
+   */
+  async redirects() {
+    return [
+      {
+        source: "/ceiling-cassette-aircond-servicing/4-0-6-0-hp",
+        destination: "/ceiling-cassette-aircond-servicing/4-0-4-5-hp",
+        permanent: true,
+      },
+      {
+        source: "/servis/aircond-cassette/4-0-6-0-hp",
+        destination: "/servis/aircond-cassette/4-0-4-5-hp",
+        permanent: true,
+      },
+    ];
+  },
   async headers() {
     return [
       {

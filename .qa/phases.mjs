@@ -51,7 +51,8 @@ const P4 = [
   "cassetteHp15",
   "cassetteHp25",
   "cassetteHp35",
-  "cassetteHp46",
+  "cassetteHp45",
+  "cassetteHp56",
 ];
 const P5 = [
   "officeServicing",

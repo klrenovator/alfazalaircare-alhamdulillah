@@ -44,7 +44,8 @@ const priorities: Partial<Record<RouteKey, number>> = {
   cassetteHp15: 0.8,
   cassetteHp25: 0.8,
   cassetteHp35: 0.8,
-  cassetteHp46: 0.8,
+  cassetteHp45: 0.8,
+  cassetteHp56: 0.8,
   wallHp1_0: 0.75,
   wallHp1_5: 0.75,
   wallHp2_0: 0.75,
@@ -159,7 +160,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
   push("cassetteHp15", "monthly");
   push("cassetteHp25", "monthly");
   push("cassetteHp35", "monthly");
-  push("cassetteHp46", "monthly");
+  push("cassetteHp45", "monthly");
+  push("cassetteHp56", "monthly");
   push("wallHp1_0", "monthly");
   push("wallHp1_5", "monthly");
   push("wallHp2_0", "monthly");

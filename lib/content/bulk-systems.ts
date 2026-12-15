@@ -5,7 +5,7 @@ import type { RouteKey } from "@/lib/i18n/routes";
  * Bulk pages for one equipment system.
  *
  * A wall-mounted fleet and a cassette fleet are not the same job at volume:
- * cassettes live in a ceiling, come in four capacity bands up to 6.0 HP, and
+ * cassettes live in a ceiling, come in five capacity bands up to 6.0 HP, and
  * need panel handling, pump testing and lift bookings. The copy is written
  * separately per system and per language, and every figure is read from
  * `lib/pricing/bulk.ts` (wall) or `lib/pricing/bulk-cassette.ts` (cassette).
@@ -425,16 +425,16 @@ export const bulkSystemCopy: Record<BulkSystemKey, Record<Locale, BulkSystemCopy
     en: {
       title: "Cassette Bulk Servicing, RM 140+",
       description:
-        "Bulk ceiling cassette servicing: published per-unit rates for 20–49 and 50–99 units across all four cassette bands up to 6.0 HP, with access, panel and pump work included. Written quotes from 100 units.",
+        "Bulk ceiling cassette servicing: published per-unit rates for 20–49 and 50–99 units across all five cassette bands up to 6.0 HP, with access, panel and pump work included. Written quotes from 100 units.",
       eyebrow: "Bulk · ceiling cassette",
-      h1: "Bulk ceiling cassette servicing, all four bands",
+      h1: "Bulk ceiling cassette servicing, all five bands",
       lead:
         "Cassette fleets are quoted separately from wall units and always will be: the rates are their own, the bands run to 6.0 HP, and the labour is a ceiling job with tiles, hangers and a condensate pump rather than a bracket on a wall.",
       intro: [
-        "The published cassette rates run at 15% off at 20–49 units and 20% at 50–99, so a 1.0–1.5 HP normal service is RM 136 per unit at twenty to forty-nine and RM 128 at fifty or more. A 4.0–6.0 HP cassette is RM 247 in the twenty-unit tier — it is a bigger machine, it takes longer, and it is never charged at the small band's rate just because it sits in the same ceiling.",
+        "The published cassette rates run at 15% off at 20–49 units and 20% at 50–99, so a 1.0–1.5 HP normal service is RM 136 per unit at twenty to forty-nine and RM 128 at fifty or more. A 5.0–6.0 HP cassette is RM 247 in the twenty-unit tier — it is a bigger machine, it takes longer, and it is never charged at the small band's rate just because it sits in the same ceiling.",
         "What makes a cassette job different at volume is access. Forty cassettes across two office floors is a lift booking, a bay-by-bay plan, protection for the floor below and a working window that does not cost the tenant a day of business. That is planned before the price is confirmed, not discovered on the day.",
       ],
-      ladderTitle: "The cassette ladder, all four bands",
+      ladderTitle: "The cassette ladder, all five bands",
       ladderNote:
         "Per unit, one visit, Ringgit Malaysia. Each column is the band's own rate less the tier's percentage — 15% at 20–49, 20% at 50–99 and 25% from 100 units, where a written quotation after a site check confirms the job.",
       ladderCaption: "Ceiling cassette",
@@ -523,7 +523,7 @@ export const bulkSystemCopy: Record<BulkSystemKey, Record<Locale, BulkSystemCopy
         {
           question: "How much is bulk cassette servicing?",
           answer:
-            "At 20–49 units: RM 136 for 1.0–1.5 HP, RM 170 for 2.0–2.5 HP, RM 196 for 3.0–3.5 HP and RM 247 for 4.0–6.0 HP. At 50–99 units: RM 128, RM 160, RM 184 and RM 232. Chemical wash is priced from its own standard rate on the same ladder.",
+            "At 20–49 units: RM 136 for 1.0–1.5 HP, RM 170 for 2.0–2.5 HP, RM 196 for 3.0–3.5 HP, and RM 247 for 4.0–4.5 HP and 5.0–6.0 HP. At 50–99 units: RM 128, RM 160, RM 184 and RM 232. Chemical wash is priced from its own standard rate on the same ladder.",
         },
         {
           question: "Are cassette bulk rates the same as wall bulk rates?",
@@ -578,16 +578,16 @@ export const bulkSystemCopy: Record<BulkSystemKey, Record<Locale, BulkSystemCopy
     ms: {
       title: "Servis Pukal Cassette Siling, RM 140+",
       description:
-        "Servis pukal cassette siling: kadar seunit diterbitkan untuk 20–49 dan 50–99 unit bagi keempat-empat kelas hingga 6.0 HP, termasuk kerja akses, panel dan pam. Sebut harga bertulis dari 100 unit.",
+        "Servis pukal cassette siling: kadar seunit diterbitkan untuk 20–49 dan 50–99 unit bagi kelima-lima kelas hingga 6.0 HP, termasuk kerja akses, panel dan pam. Sebut harga bertulis dari 100 unit.",
       eyebrow: "Pukal · cassette siling",
-      h1: "Servis pukal cassette siling, keempat-empat kelas",
+      h1: "Servis pukal cassette siling, kelima-lima kelas",
       lead:
         "Armada cassette dinilai berasingan daripada unit dinding dan akan kekal begitu: kadarnya sendiri, kelasnya hingga 6.0 HP, dan kerjanya kerja siling dengan panel, rod gantung dan pam kondensat — bukan braket di dinding.",
       intro: [
-        "Kadar pukal cassette ialah 15% diskaun pada 20–49 unit dan 20% pada 50–99, jadi servis biasa 1.0–1.5 HP ialah RM 136 seunit pada dua puluh hingga empat puluh sembilan dan RM 128 pada lima puluh ke atas. Cassette 4.0–6.0 HP ialah RM 247 dalam peringkat dua puluh unit — mesin lebih besar, kerja lebih lama, dan tidak pernah dicaj pada kadar kelas kecil semata-mata kerana berada dalam siling yang sama.",
+        "Kadar pukal cassette ialah 15% diskaun pada 20–49 unit dan 20% pada 50–99, jadi servis biasa 1.0–1.5 HP ialah RM 136 seunit pada dua puluh hingga empat puluh sembilan dan RM 128 pada lima puluh ke atas. Cassette 5.0–6.0 HP ialah RM 247 dalam peringkat dua puluh unit — mesin lebih besar, kerja lebih lama, dan tidak pernah dicaj pada kadar kelas kecil semata-mata kerana berada dalam siling yang sama.",
         "Yang membezakan kerja cassette secara pukal ialah akses. Empat puluh cassette di dua tingkat pejabat bermakna tempahan lif, pelan mengikut seksyen, perlindungan lantai di bawah dan tetingkap kerja yang tidak merugikan penyewa sehari perniagaan.",
       ],
-      ladderTitle: "Tangga cassette, keempat-empat kelas",
+      ladderTitle: "Tangga cassette, kelima-lima kelas",
       ladderNote:
         "Seunit, satu lawatan, Ringgit Malaysia. 20–49 dan 50–99 ialah kadar tetap yang diluluskan; 100 unit ke atas disebut harga secara bertulis selepas pemeriksaan tapak.",
       ladderCaption: "Cassette siling",
@@ -637,7 +637,7 @@ export const bulkSystemCopy: Record<BulkSystemKey, Record<Locale, BulkSystemCopy
       ],
       faqTitle: "Soalan pukal cassette",
       faqs: [
-        { question: "Berapa kos servis pukal cassette?", answer: "Pada 20–49 unit: RM 136 untuk 1.0–1.5 HP, RM 170 untuk 2.0–2.5 HP, RM 196 untuk 3.0–3.5 HP dan RM 247 untuk 4.0–6.0 HP. Pada 50–99 unit: RM 128, RM 160, RM 184 dan RM 232. Cuci kimia dikira daripada kadar standardnya pada tangga yang sama." },
+        { question: "Berapa kos servis pukal cassette?", answer: "Pada 20–49 unit: RM 136 untuk 1.0–1.5 HP, RM 170 untuk 2.0–2.5 HP, RM 196 untuk 3.0–3.5 HP dan RM 247 untuk 4.0–4.5 dan 5.0–6.0 HP. Pada 50–99 unit: RM 128, RM 160, RM 184 dan RM 232. Cuci kimia dikira daripada kadar standardnya pada tangga yang sama." },
         { question: "Adakah kadar cassette sama dengan unit dinding?", answer: "Tidak, dan tidak pernah dipuratakan. Cassette ialah kerja siling dengan panel, pam dan ruang; tangga dinding tidak terpakai, dan sebaliknya." },
         { question: "Boleh kerja selepas waktu pejabat?", answer: "Boleh. Untuk pejabat dan klinik, kebanyakan kerja cassette dibuat selepas tutup atau hujung minggu, mengikut seksyen." },
         { question: "Jika ada cassette 5.0 HP dan 1.5 HP?", answer: "Setiap unit dicaj pada baris kelasnya sendiri. Siling bercampur biasa berlaku di pejabat yang diperluas, dan laporan menyenaraikan setiap unit mengikut tingkat dan kedudukan." },
@@ -675,16 +675,16 @@ export const bulkSystemCopy: Record<BulkSystemKey, Record<Locale, BulkSystemCopy
     zh: {
       title: "天花卡式机批量保养 RM 140 起每台",
       description:
-        "天花卡式机批量保养：按四个匹数段（最高 6.0 HP）公布每台价格，20–49 台减 15%、50–99 台减 20%、100 台起减 25%，含进出、面板与水泵作业。",
+        "天花卡式机批量保养：按五个匹数段（最高 6.0 HP）公布每台价格，20–49 台减 15%、50–99 台减 20%、100 台起减 25%，含进出、面板与水泵作业。",
       eyebrow: "批量 · 天花卡式机",
-      h1: "天花卡式机批量保养，四个匹数段齐备",
+      h1: "天花卡式机批量保养，五个匹数段齐备",
       lead:
         "卡式机机队与壁挂机分开计价，以后也是如此：自己的价格、匹数段最高到 6.0 HP，而且是天花板工程——面板、吊杆与冷凝水泵，不是墙上一块支架。",
       intro: [
-        "卡式机批量价为 20–49 台减 15%、50–99 台减 20%，即 1.0–1.5 HP 常规保养每台 RM 136（20–49 台）与 RM 128（50 台以上）。4.0–6.0 HP 卡式机在 20 台档为 RM 247——机器更大、耗时更长，绝不因为同一个天花就按小匹数计费。",
+        "卡式机批量价为 20–49 台减 15%、50–99 台减 20%，即 1.0–1.5 HP 常规保养每台 RM 136（20–49 台）与 RM 128（50 台以上）。5.0–6.0 HP 卡式机在 20 台档为 RM 247——机器更大、耗时更长，绝不因为同一个天花就按小匹数计费。",
         "卡式机批量作业真正的难点是进出条件。两层办公室共 40 台，意味着电梯预约、分区施工计划、下层地面保护，以及一个不让租户损失一天营业的施工窗口。",
       ],
-      ladderTitle: "卡式机阶梯，四个匹数段",
+      ladderTitle: "卡式机阶梯，五个匹数段",
       ladderNote: "每台、每次上门，以马币计。每一栏为该匹数段自身价格减去该档百分比——20–49 台 15%、50–99 台 20%、100 台起 25%，并在现场查看后以书面报价确认。",
       ladderCaption: "天花卡式机",
       bulkTitle: "为什么卡式机价不等于壁挂机价",
@@ -729,7 +729,7 @@ export const bulkSystemCopy: Record<BulkSystemKey, Record<Locale, BulkSystemCopy
       ],
       faqTitle: "卡式机批量常见问题",
       faqs: [
-        { question: "卡式机批量保养多少钱？", answer: "20–49 台：1.0–1.5 HP RM 136、2.0–2.5 HP RM 170、3.0–3.5 HP RM 196、4.0–6.0 HP RM 247。50–99 台：RM 128、RM 160、RM 184、RM 232。化学清洗按同一条阶梯由自身标准价计算。" },
+        { question: "卡式机批量保养多少钱？", answer: "20–49 台：1.0–1.5 HP RM 136、2.0–2.5 HP RM 170、3.0–3.5 HP RM 196、4.0–4.5、5.0–6.0 HP RM 247。50–99 台：RM 128、RM 160、RM 184、RM 232。化学清洗按同一条阶梯由自身标准价计算。" },
         { question: "卡式机批量价与壁挂机一样吗？", answer: "不一样，也绝不平均。卡式机是有面板、水泵与天花空间的工程，壁挂阶梯不适用，反之亦然。" },
         { question: "可以非营业时间做吗？", answer: "可以。办公室与诊所的卡式机工程多安排在打烊后或周末，分区完成。" },
         { question: "有 5.0 HP 也有 1.5 HP 怎么办？", answer: "每台按自己匹数段的价格行计费。逐步扩建的办公室常有混合天花，报告会按楼层与位置列出每台的匹数段。" },

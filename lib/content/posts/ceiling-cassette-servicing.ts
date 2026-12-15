@@ -301,7 +301,7 @@ const post: BlogPost = {
       },
       {
         question:
-          "What does the 4.0–6.0 HP band cost?",
+          "What does the 5.0–6.0 HP band cost?",
         answer:
           "RM 290 for a normal service, RM 320 for a chemical wash and RM 1,250 for an overhaul. Installation on that band is RM 580 up to 4.5 HP and RM 650 from 5.0 HP, and dismantling is RM 280 and RM 350 on the same split.",
       },
@@ -333,7 +333,7 @@ const post: BlogPost = {
       },
       {
         question:
-          "Berapa kos kelas 4.0–6.0 HP?",
+          "Berapa kos kelas 5.0–6.0 HP?",
         answer:
           "RM 290 untuk servis biasa, RM 320 untuk cuci kimia dan RM 1,250 untuk overhaul. Pemasangan pada kelas itu RM 580 hingga 4.5 HP dan RM 650 dari 5.0 HP, tanggal unit RM 280 dan RM 350 pada pembahagian yang sama.",
       },
@@ -365,7 +365,7 @@ const post: BlogPost = {
       },
       {
         question:
-          "4.0–6.0 匹段多少钱？",
+          "5.0–6.0 匹段多少钱？",
         answer:
           "常规保养 RM 290、化学清洗 RM 320、大修 RM 1,250。该段安装 4.5 匹以下 RM 580、5.0 匹起 RM 650；拆机分别为 RM 280 与 RM 350。",
       },
