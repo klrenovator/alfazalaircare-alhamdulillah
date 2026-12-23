@@ -80,7 +80,7 @@ export const cassetteServiceCopy: Record<UnitServiceKey, Record<Locale, UnitServ
         {
           question: "How much is ceiling cassette servicing?",
           answer:
-            "RM 160 for 1.0–1.5 HP, RM 200 for 2.0–2.5 HP, RM 230 for 3.0–3.5 HP and RM 290 for 4.0–4.5 and 5.0–6.0 HP, per unit for one visit. Five to nine units take 5% off and ten to nineteen take 10%; from 20 units the ladder continues at 15%, then 20% at 50–99 and 25% from 100 — so a 1.0–1.5 HP cassette is RM 136 at 20–49 units, RM 128 at 50–99 and RM 120 from 100, with a written quotation confirming the job.",
+            "RM 160 for 1.0–1.5 HP, RM 200 for 2.0–2.5 HP, RM 230 for 3.0–3.5 HP, RM 290 for 4.0–4.5 HP and RM 340 for 5.0–6.0 HP, per unit for one visit. Five to nine units take 5% off and ten to nineteen take 10%; from 20 units the ladder continues at 15%, then 20% at 50–99 and 25% from 100 — so a 1.0–1.5 HP cassette is RM 136 at 20–49 units, RM 128 at 50–99 and RM 120 from 100, with a written quotation confirming the job.",
         },
         {
           question: "How long does a cassette service take?",
@@ -163,7 +163,7 @@ export const cassetteServiceCopy: Record<UnitServiceKey, Record<Locale, UnitServ
       ],
       faqTitle: "Soalan servis cassette",
       faqs: [
-        { question: "Berapa kos servis cassette siling?", answer: "RM 160 untuk 1.0–1.5 HP, RM 200 untuk 2.0–2.5 HP, RM 230 untuk 3.0–3.5 HP dan RM 290 untuk 4.0–4.5 dan 5.0–6.0 HP, seunit untuk satu lawatan. 5–9 unit diskaun 5% dan 10–19 unit 10%; dari 20 unit tangga diteruskan pada 15%, kemudian 20% pada 50–99 dan 25% dari 100 unit — jadi cassette 1.0–1.5 HP ialah RM 136 pada 20–49 unit, RM 128 pada 50–99 dan RM 120 dari 100 unit, dengan sebut harga bertulis mengesahkan kerja." },
+        { question: "Berapa kos servis cassette siling?", answer: "RM 160 untuk 1.0–1.5 HP, RM 200 untuk 2.0–2.5 HP, RM 230 untuk 3.0–3.5 HP, RM 290 untuk 4.0–4.5 HP dan RM 340 untuk 5.0–6.0 HP, seunit untuk satu lawatan. 5–9 unit diskaun 5% dan 10–19 unit 10%; dari 20 unit tangga diteruskan pada 15%, kemudian 20% pada 50–99 dan 25% dari 100 unit — jadi cassette 1.0–1.5 HP ialah RM 136 pada 20–49 unit, RM 128 pada 50–99 dan RM 120 dari 100 unit, dengan sebut harga bertulis mengesahkan kerja." },
         { question: "Berapa lama servis cassette?", answer: "60–90 minit seunit. Panel, ujian pam dan pemasangan semula menjadikannya lebih lama daripada servis unit dinding kapasiti sama." },
         { question: "Perlukah siling dibuka?", answer: "Tidak. Servis dibuat melalui bukaan panel. Membuka ruang siling hanya perlu untuk pemasangan, overhaul atau penggantian pam, dan ia disebut harga berasingan." },
         { question: "Bagaimana jika pam rosak?", answer: "Kami tunjukkan keputusan ujian dan sebut harga penggantian. Ia tidak termasuk dalam harga servis kerana pam yang berfungsi tidak perlukan alat ganti." },
@@ -227,7 +227,7 @@ export const cassetteServiceCopy: Record<UnitServiceKey, Record<Locale, UnitServ
       ],
       faqTitle: "卡式机保养常见问题",
       faqs: [
-        { question: "卡式机保养多少钱？", answer: "1.0–1.5 HP RM 160、2.0–2.5 HP RM 200、3.0–3.5 HP RM 230、4.0–4.5、5.0–6.0 HP RM 290，每台每次上门。5–9 台减 5%、10–19 台减 10%；20 台起阶梯继续：20–49 台 15%、50–99 台 20%、100 台起 25%——1.0–1.5 HP 卡式机即 RM 136、RM 128、RM 120，最终以书面报价确认。" },
+        { question: "卡式机保养多少钱？", answer: "1.0–1.5 HP RM 160、2.0–2.5 HP RM 200、3.0–3.5 HP RM 230、4.0–4.5 HP RM 290、5.0–6.0 HP RM 340，每台每次上门。5–9 台减 5%、10–19 台减 10%；20 台起阶梯继续：20–49 台 15%、50–99 台 20%、100 台起 25%——1.0–1.5 HP 卡式机即 RM 136、RM 128、RM 120，最终以书面报价确认。" },
         { question: "需要多长时间？", answer: "每台 60–90 分钟。面板、水泵测试与复装，使它比同匹数的壁挂机保养更久。" },
         { question: "需要打开天花板吗？", answer: "不需要。保养从面板开口进行。打开天花空间只用于安装、大修或更换水泵，那些另行报价。" },
         { question: "水泵坏了怎么办？", answer: "我们会给你看测试结果并报更换价格。它不包含在保养价里，因为正常的泵不需要换零件；但每次上门都会测试。" },
@@ -319,7 +319,7 @@ export const cassetteServiceCopy: Record<UnitServiceKey, Record<Locale, UnitServ
         {
           question: "How much is a cassette chemical wash?",
           answer:
-            "RM 190 for 1.0–1.5 HP, RM 230 for 2.0–2.5 HP, RM 270 for 3.0–3.5 HP and RM 320 for 4.0–4.5 and 5.0–6.0 HP, per unit for one visit, confirmed in writing first.",
+            "RM 190 for 1.0–1.5 HP, RM 230 for 2.0–2.5 HP, RM 270 for 3.0–3.5 HP, RM 320 for 4.0–4.5 HP and RM 370 for 5.0–6.0 HP, per unit for one visit, confirmed in writing first.",
         },
         {
           question: "How long does it take?",
@@ -400,7 +400,7 @@ export const cassetteServiceCopy: Record<UnitServiceKey, Record<Locale, UnitServ
       ],
       faqTitle: "Soalan cuci kimia cassette",
       faqs: [
-        { question: "Berapa kos cuci kimia cassette?", answer: "RM 190 untuk 1.0–1.5 HP, RM 230 untuk 2.0–2.5 HP, RM 270 untuk 3.0–3.5 HP dan RM 320 untuk 4.0–4.5 dan 5.0–6.0 HP, seunit untuk satu lawatan, disahkan secara bertulis." },
+        { question: "Berapa kos cuci kimia cassette?", answer: "RM 190 untuk 1.0–1.5 HP, RM 230 untuk 2.0–2.5 HP, RM 270 untuk 3.0–3.5 HP, RM 320 untuk 4.0–4.5 HP dan RM 370 untuk 5.0–6.0 HP, seunit untuk satu lawatan, disahkan secara bertulis." },
         { question: "Berapa lama ia mengambil masa?", answer: "Dua hingga tiga jam seunit. Masa tindak pencuci dan cucian blower menjadikannya lebih lama daripada servis 60–90 minit." },
         { question: "Adakah siling akan dibuka?", answer: "Tidak. Cucian dibuat melalui bukaan panel. Ruang siling hanya dibuka untuk pemasangan, overhaul atau penggantian pam." },
         { question: "Boleh cuci beberapa cassette dalam satu malam?", answer: "Boleh, dan itulah cara kebanyakan pejabat dibuat — selepas waktu kerja, mengikut seksyen, supaya semua unit siap sebelum dibuka." },
@@ -464,7 +464,7 @@ export const cassetteServiceCopy: Record<UnitServiceKey, Record<Locale, UnitServ
       ],
       faqTitle: "卡式机清洗常见问题",
       faqs: [
-        { question: "卡式机化学清洗多少钱？", answer: "1.0–1.5 HP RM 190、2.0–2.5 HP RM 230、3.0–3.5 HP RM 270、4.0–4.5、5.0–6.0 HP RM 320，每台每次上门，动工前书面确认。" },
+        { question: "卡式机化学清洗多少钱？", answer: "1.0–1.5 HP RM 190、2.0–2.5 HP RM 230、3.0–3.5 HP RM 270、4.0–4.5 HP RM 320、5.0–6.0 HP RM 370，每台每次上门，动工前书面确认。" },
         { question: "需要多长时间？", answer: "每台两到三小时。药剂静置时间加上风轮清洗，使它比 60–90 分钟的保养更久。" },
         { question: "会打开天花板吗？", answer: "不会。清洗从面板开口进行；只有安装、大修或更换水泵才需要打开天花空间。" },
         { question: "一晚能洗多台吗？", answer: "可以，多数办公室就是这样做的——非营业时间分区作业，开店前全部复位。" },
@@ -488,9 +488,9 @@ export const cassetteServiceCopy: Record<UnitServiceKey, Record<Locale, UnitServ
   overhaul: {
     en: {
       navLabel: "Chemical overhaul",
-      title: "Ceiling Cassette Chemical Overhaul 780–1,250",
+      title: "Ceiling Cassette Chemical Overhaul 780–1,300",
       description:
-        "Ceiling cassette chemical overhaul at RM 780 / 880 / 1,070 / 1,250: the unit is dropped from the ceiling grid, cleaned front and back, then rehung, levelled and tested.",
+        "Ceiling cassette chemical overhaul at RM 780 / 880 / 1,070 / 1,250 / 1,300: the unit is dropped from the ceiling grid, cleaned front and back, then rehung, levelled and tested.",
       eyebrow: "Ceiling cassette · chemical overhaul",
       h1: "Ceiling cassette chemical overhaul",
       lead:
@@ -556,7 +556,7 @@ export const cassetteServiceCopy: Record<UnitServiceKey, Record<Locale, UnitServ
         {
           question: "How much is a cassette overhaul?",
           answer:
-            "RM 780 for 1.0–1.5 HP, RM 880 for 2.0–2.5 HP, RM 1,070 for 3.0–3.5 HP and RM 1,250 for 4.0–4.5 and 5.0–6.0 HP. The package covers dropping the unit, cleaning both coil faces, and rehanging and commissioning it.",
+            "RM 780 for 1.0–1.5 HP, RM 880 for 2.0–2.5 HP, RM 1,070 for 3.0–3.5 HP, RM 1,250 for 4.0–4.5 HP and RM 1,300 for 5.0–6.0 HP. The package covers the unit, cleaning both coil faces, and rehanging and commissioning it.",
         },
         {
           question: "How long does it take?",
@@ -594,9 +594,9 @@ export const cassetteServiceCopy: Record<UnitServiceKey, Record<Locale, UnitServ
     },
     ms: {
       navLabel: "Overhaul kimia",
-      title: "Overhaul Kimia Cassette Siling 780–1,250",
+      title: "Overhaul Kimia Cassette Siling 780–1,300",
       description:
-        "Overhaul kimia cassette siling pada RM 780 / 880 / 1,070 / 1,250: unit diturunkan dari grid siling, dibersihkan depan dan belakang, kemudian digantung semula dan diuji.",
+        "Overhaul kimia cassette siling pada RM 780 / 880 / 1,070 / 1,250 / 1,300: unit diturunkan dari grid siling, dibersihkan depan dan belakang, kemudian digantung semula dan diuji.",
       eyebrow: "Cassette siling · overhaul kimia",
       h1: "Overhaul kimia cassette siling",
       lead:
@@ -639,7 +639,7 @@ export const cassetteServiceCopy: Record<UnitServiceKey, Record<Locale, UnitServ
       ],
       faqTitle: "Soalan overhaul cassette",
       faqs: [
-        { question: "Berapa kos overhaul cassette?", answer: "RM 780 untuk 1.0–1.5 HP, RM 880 untuk 2.0–2.5 HP, RM 1,070 untuk 3.0–3.5 HP dan RM 1,250 untuk 4.0–4.5 dan 5.0–6.0 HP. Pakej meliputi menurunkan unit, cucian dua permukaan gegelung, menggantung semula dan pentauliahan." },
+        { question: "Berapa kos overhaul cassette?", answer: "RM 780 untuk 1.0–1.5 HP, RM 880 untuk 2.0–2.5 HP, RM 1,070 untuk 3.0–3.5 HP, RM 1,250 untuk 4.0–4.5 HP dan RM 1,300 untuk 5.0–6.0 HP. Pakej meliputi menurunkan unit, cucian dua permukaan gegelung, menggantung semula dan pentauliahan." },
         { question: "Berapa lama ia mengambil masa?", answer: "Kebanyakan overhaul cassette mengambil separuh hingga satu hari seunit, bergantung pada akses siling, lif dan tahap kekotoran gegelung." },
         { question: "Adakah panel siling akan rosak?", answer: "Panel diangkat dengan hati-hati dan dipasang semula. Jika panel sudah rapuh atau berkesan, kami beritahu sebelum bermula — penggantian panel bukan sebahagian harga servis." },
         { question: "Adakah semua cassette perlu overhaul?", answer: "Tidak semua, tetapi banyak selepas lima hingga tujuh tahun penggunaan berat. Cuci kimia tahunan dan servis empat hingga enam bulan memanjangkan jangkaan itu." },
@@ -660,9 +660,9 @@ export const cassetteServiceCopy: Record<UnitServiceKey, Record<Locale, UnitServ
     },
     zh: {
       navLabel: "化学大修",
-      title: "天花卡式机化学大修 780–1,250",
+      title: "天花卡式机化学大修 780–1,300",
       description:
-        "天花卡式机化学大修 RM 780 / 880 / 1,070 / 1,250：从天花格拆下机器，前后两面清洗，再挂回、校平并测试。",
+        "天花卡式机化学大修 RM 780 / 880 / 1,070 / 1,250 / 1,300：从天花格拆下机器，前后两面清洗，再挂回、校平并测试。",
       eyebrow: "天花卡式机 · 化学大修",
       h1: "天花卡式机化学大修",
       lead:
@@ -703,7 +703,7 @@ export const cassetteServiceCopy: Record<UnitServiceKey, Record<Locale, UnitServ
       ],
       faqTitle: "卡式机大修常见问题",
       faqs: [
-        { question: "卡式机大修多少钱？", answer: "1.0–1.5 HP RM 780、2.0–2.5 HP RM 880、3.0–3.5 HP RM 1,070、4.0–4.5、5.0–6.0 HP RM 1,250。套餐含拆机、盘管两面清洗、复挂与调试。" },
+        { question: "卡式机大修多少钱？", answer: "1.0–1.5 HP RM 780、2.0–2.5 HP RM 880、3.0–3.5 HP RM 1,070、4.0–4.5 HP RM 1,250、5.0–6.0 HP RM 1,300。套餐含拆机、盘管两面清洗、复挂与调试。" },
         { question: "需要多长时间？", answer: "多数每台半天到一天，视天花进出、电梯安排与盘管脏污程度。" },
         { question: "天花板会被弄坏吗？", answer: "会小心取下并装回。已经脆化或变色的板，我们开工前先说明；换板不在服务价内。" },
         { question: "所有卡式机迟早都要大修吗？", answer: "不一定，但重度使用五到七年后很多都需要。年度化学清洗加每四到六个月保养，可以把它推得更远。" },

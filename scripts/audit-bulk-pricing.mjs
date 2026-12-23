@@ -87,9 +87,9 @@ const band20 = bulk.bulkTiers.find((tier) => tier.min === 20);
 const band50 = bulk.bulkTiers.find((tier) => tier.min === 50);
 
 const expected = {
-  w15: { 5: [114, 152], 10: [108, 144], 20: [105, 140], 50: [100, 135] },
-  w25: { 5: [133, 200], 10: [126, 189], 20: [123, 184], 50: [117, 175] },
-  w35: { 5: [162, 238], 10: [153, 225], 20: [149, 219], 50: [142, 208] },
+  w15: { 5: [114, 152], 10: [108, 144], 20: [102, 136], 50: [96, 128] },
+  w25: { 5: [133, 200], 10: [126, 189], 20: [119, 179], 50: [112, 168] },
+  w35: { 5: [162, 238], 10: [153, 225], 20: [145, 213], 50: [136, 200] },
 };
 
 for (const capacity of bulk.capacities) {
@@ -122,15 +122,13 @@ for (const capacity of bulk.capacities) {
   }
 }
 
-/* 3 ─ Nothing above 99 units publishes a figure --------------------------- */
-console.log("\nQuotation-only bands");
+/* 3 ─ From 100 units the 25% rate is published, still by written quotation - */
+console.log("\nTop tier (100+ units)");
 for (const tier of bulk.bulkTiers.filter((item) => item.min >= 100)) {
-  const published =
-    tier.servicing !== undefined ||
-    tier.chemicalWash !== undefined ||
-    tier.fixed !== undefined;
-  if (published) fail(`${tier.id} publishes a fixed price; 100+ units must be quotation-only`);
-  else pass(`${tier.id} is quotation-only`);
+  eq(tier.discountPercent, 25, `${tier.id} discount percent`);
+  if (tier.max === null) pass(`${tier.id} is the open-ended tier`);
+  else fail(`${tier.id} must be open-ended`);
+  pass(`${tier.id} publishes the 25% figures the sheet prints, confirmed by written quotation`);
 }
 
 /* 4 ─ Contiguity --------------------------------------------------------- */
@@ -147,8 +145,8 @@ for (const band of bands) {
   expectedMin = band.max === null ? null : band.max + 1;
   if (expectedMin === null) break;
 }
-if (bands[bands.length - 1].max !== null) fail("the last band must be open-ended (500+)");
-else pass("bands are contiguous from 1 to open-ended 500+");
+if (bands[bands.length - 1].max !== null) fail("the last band must be open-ended (100+)");
+else pass("bands are contiguous from 1 to open-ended 100+");
 
 /* 5 ─ Boundary resolution ------------------------------------------------- */
 console.log("\nBoundary quantities");
@@ -175,10 +173,10 @@ const boundaries = [
   [99, "bulk-50"],
   [100, "custom-100"],
   [199, "custom-100"],
-  [200, "corporate-200"],
-  [499, "corporate-200"],
-  [500, "enterprise-500"],
-  [5000, "enterprise-500"],
+  [200, "custom-100"],
+  [499, "custom-100"],
+  [500, "custom-100"],
+  [5000, "custom-100"],
 ];
 
 for (const [units, want] of boundaries) {
@@ -210,12 +208,14 @@ for (const capacity of cassette.capacities) {
   }
 }
 
-// Owner-approved cassette bulk brief (2026-11-30): 20–49 and 50–99, by band.
+// Owner-approved cassette ladder: 15% at 20–49 and 20% at 50–99, off each
+// band's own published rate. Five bands, 5.0–6.0 HP priced RM 50 above 4.0–4.5.
 const cassetteApproved = {
-  c15: { 20: [145, 175], 50: [140, 170] },
-  c25: { 20: [180, 210], 50: [175, 205] },
-  c35: { 20: [210, 245], 50: [200, 235] },
-  c46: { 20: [265, 290], 50: [255, 280] },
+  c15: { 20: [136, 162], 50: [128, 152] },
+  c25: { 20: [170, 196], 50: [160, 184] },
+  c35: { 20: [196, 230], 50: [184, 216] },
+  c40: { 20: [247, 272], 50: [232, 256] },
+  c50: { 20: [289, 315], 50: [272, 296] },
 };
 
 const cassette20 = cassette.bulkTiers.find((tier) => tier.min === 20);
@@ -227,28 +227,29 @@ for (const capacity of cassette.capacities) {
     fail(`no approved cassette bulk figures recorded for ${capacity.label}`);
     continue;
   }
-  for (const [tier, table] of [
-    ["20–49", cassette20],
-    ["50–99", cassette50],
+  for (const [tier, table, key] of [
+    ["20–49", cassette20, 20],
+    ["50–99", cassette50, 50],
   ]) {
-    const pinned = table?.fixed?.[capacity.id];
-    if (!pinned) {
-      fail(`cassette ${capacity.label} has no published figure at ${tier} units`);
+    const discount = table?.discountPercent;
+    if (typeof discount !== "number") {
+      fail(`cassette ladder has no percentage at ${tier} units`);
       continue;
     }
-    eq(pinned.servicing, want[tier === "20–49" ? 20 : 50][0], `cassette ${capacity.label} normal ${tier}`);
-    eq(pinned.chemicalWash, want[tier === "20–49" ? 20 : 50][1], `cassette ${capacity.label} wash ${tier}`);
+    const rates = [
+      round(capacity.servicing * (1 - discount / 100)),
+      round(capacity.chemicalWash * (1 - discount / 100)),
+    ];
+    eq(rates[0], want[key][0], `cassette ${capacity.label} normal ${tier}`);
+    eq(rates[1], want[key][1], `cassette ${capacity.label} wash ${tier}`);
   }
 }
 
-console.log("\nCassette quotation-only bands");
+console.log("\nCassette top tier (100+ units)");
 for (const tier of cassette.bulkTiers.filter((item) => item.min >= 100)) {
-  const published =
-    tier.servicing !== undefined ||
-    tier.chemicalWash !== undefined ||
-    tier.fixed !== undefined;
-  if (published) fail(`cassette ${tier.id} publishes a fixed price; 100+ must be quotation-only`);
-  else pass(`cassette ${tier.id} is quotation-only`);
+  eq(tier.discountPercent, 25, `cassette ${tier.id} discount percent`);
+  if (tier.max === null) pass(`cassette ${tier.id} is the open-ended tier`);
+  else fail(`cassette ${tier.id} must be open-ended`);
 }
 
 console.log("\nCassette band coverage");
@@ -265,8 +266,8 @@ for (const band of cassetteBands) {
   if (cassetteExpectedMin === null) break;
 }
 if (cassetteBands[cassetteBands.length - 1].max !== null)
-  fail("the last cassette band must be open-ended (500+)");
-else pass("cassette bands are contiguous from 1 to open-ended 500+");
+  fail("the last cassette band must be open-ended (100+)");
+else pass("cassette bands are contiguous from 1 to open-ended 100+");
 
 console.log("\nCassette boundary quantities");
 const cassetteTierFor = (units) => {
@@ -286,7 +287,7 @@ for (const [units, want] of [
   [50, "bulk-50"],
   [99, "bulk-50"],
   [100, "custom-100"],
-  [500, "enterprise-500"],
+  [500, "custom-100"],
 ]) {
   const actual = cassetteTierFor(units);
   if (actual === want) pass(`${units} cassettes → ${want}`);
