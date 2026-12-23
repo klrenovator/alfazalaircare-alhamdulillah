@@ -7,7 +7,7 @@
     "bulkStartsAt": 20,
     "basis": "Standard rate per unit, one visit. The quantity discount is a percentage off that standard servicing charge only — it does not touch gas, parts or materials.",
     "rounding": "Derived per-unit rates are rounded to the nearest ringgit (half up).",
-    "perBandFixed": "2026-11-30 — every wall band now carries its own published 20–49 and 50–99 fixed rate, exactly as printed in the Bulk & Discounts tab, so no bulk cell depends on a percentage calculation.",
+    "perBandFixed": "2026-12-12 — the fixed 20–49 and 50–99 rates were replaced by the same percentage ladder the sheet prints: 15% off at 20–49 and 20% off at 50–99, off each band's own standard rate, so no bulk cell is a typed figure.",
     "capacityExtension": "2026-11-30 — owner extended the ladder to every approved wall-mounted capacity (2.0–2.5 HP and 3.0–3.5 HP) at the same percentage off each capacity's own standard rate. The 1.0–1.5 HP figures are unchanged.",
     "tiers2026": "2026-12-12 — owner replaced the fixed 20–49 and 50–99 rates with the same ladder used for installation: 5% at 5–9, 10% at 10–19, 15% at 20–49, 20% at 50–99 and 25% from 100 units, each off the band's own standard rate. From 100 units the rate is published and the job is still confirmed by written quotation.",
     "bandNote": "Wall-mounted bands 1.0–1.5 (RM 120/160), 2.0–2.5 (RM 140/210), 3.0–3.5 (RM 170/250)."

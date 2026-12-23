@@ -520,7 +520,7 @@ export const unitSystemCopy: Record<UnitSystemKey, Record<Locale, UnitSystemCopy
         {
           question: "How much does ceiling cassette servicing cost?",
           answer:
-            "A normal service is RM 160 for 1.0–1.5 HP, RM 200 for 2.0–2.5 HP, RM 230 for 3.0–3.5 HP and RM 290 for 4.0–4.5 and 5.0–6.0 HP. A chemical wash is RM 190, RM 230, RM 270 and RM 320 for the same bands. Per unit, per visit, confirmed in writing.",
+            "A normal service is RM 160 for 1.0–1.5 HP, RM 200 for 2.0–2.5 HP, RM 230 for 3.0–3.5 HP, RM 290 for 4.0–4.5 HP and RM 340 for 5.0–6.0 HP. A chemical wash is RM 190, RM 230, RM 270, RM 320 and RM 370 for the same five bands. Per unit, per visit, confirmed in writing.",
         },
         {
           question: "Why does cassette servicing cost more than wall-unit servicing?",
@@ -545,7 +545,7 @@ export const unitSystemCopy: Record<UnitSystemKey, Record<Locale, UnitSystemCopy
         {
           question: "Do you service 5 HP and 6 HP cassettes?",
           answer:
-            "Yes. Cassettes run up to 6.0 HP, and the 5.0–6.0 HP band is published at RM 290 for a normal service and RM 320 for a chemical wash. Larger units may need two technicians and a lift booking, which we arrange with you beforehand.",
+            "Yes. Cassettes run up to 6.0 HP, and the 5.0–6.0 HP band is published at RM 340 for a normal service and RM 370 for a chemical wash — RM 50 above the 4.0–4.5 HP band. Larger units may need two technicians and a lift booking, which we arrange with you beforehand.",
         },
       ],
       relatedTitle: "Related pages",
@@ -616,12 +616,12 @@ export const unitSystemCopy: Record<UnitSystemKey, Record<Locale, UnitSystemCopy
       bulkCta: "Pilihan servis pukal dan sebut harga",
       faqTitle: "Soalan cassette siling",
       faqs: [
-        { question: "Berapa kos servis cassette siling?", answer: "Servis biasa ialah RM 160 untuk 1.0–1.5 HP, RM 200 untuk 2.0–2.5 HP, RM 230 untuk 3.0–3.5 HP dan RM 290 untuk 4.0–4.5 dan 5.0–6.0 HP. Cuci kimia pula RM 190, RM 230, RM 270 dan RM 320. Seunit, setiap lawatan, disahkan secara bertulis." },
+        { question: "Berapa kos servis cassette siling?", answer: "Servis biasa ialah RM 160 untuk 1.0–1.5 HP, RM 200 untuk 2.0–2.5 HP, RM 230 untuk 3.0–3.5 HP, RM 290 untuk 4.0–4.5 HP dan RM 340 untuk 5.0–6.0 HP. Cuci kimia pula RM 190, RM 230, RM 270, RM 320 dan RM 370. Seunit, setiap lawatan, disahkan secara bertulis." },
         { question: "Mengapa servis cassette lebih mahal daripada unit dinding?", answer: "Kerana akses. Panel ditanggalkan, ruang siling dibuka, blower berada dalam selongsong, dan dulang takungan mempunyai pam serta suis apungan yang perlu diuji. Kerjanya lebih lama dengan lebih banyak bahagian, dan harganya dikira pada barisnya sendiri." },
         { question: "Adakah anda menggantikan pam kondensat?", answer: "Ya, apabila pam benar-benar rosak — ia diuji setiap lawatan dan disebut harga berasingan sebelum diganti. Ia tidak termasuk dalam harga servis kerana pam yang berfungsi tidak memerlukan alat ganti." },
         { question: "Boleh servis cassette di pejabat semasa kami bekerja?", answer: "Boleh. Kami bekerja mengikut seksyen atau tingkat supaya bahagian lain kekal sejuk, dan kami boleh datang sebelum dibuka atau selepas ditutup jika bunyi atau akses menjadi masalah." },
         { question: "Berapa kerap cassette perlu dicuci kimia?", answer: "Setiap enam hingga dua belas bulan untuk pejabat waktu biasa, lebih kerap untuk restoran, klinik dan runcit sibuk. Jika gegelung tidak lagi memindahkan haba selepas dicuci, kerja yang betul ialah overhaul." },
-        { question: "Adakah anda menyervis cassette 5 HP dan 6 HP?", answer: "Ya. Cassette berjalan sehingga 6.0 HP, dan kelas 5.0–6.0 HP diterbitkan pada RM 290 untuk servis biasa dan RM 320 untuk cuci kimia. Unit lebih besar mungkin memerlukan dua juruteknik dan tempahan lif, yang kami atur lebih awal." },
+        { question: "Adakah anda menyervis cassette 5 HP dan 6 HP?", answer: "Ya. Cassette berjalan sehingga 6.0 HP, dan kelas 5.0–6.0 HP diterbitkan pada RM 340 untuk servis biasa dan RM 370 untuk cuci kimia — RM 50 di atas kelas 4.0–4.5 HP. Unit lebih besar mungkin memerlukan dua juruteknik dan tempahan lif, yang kami atur lebih awal." },
       ],
       relatedTitle: "Halaman berkaitan",
       related: [
@@ -691,12 +691,12 @@ export const unitSystemCopy: Record<UnitSystemKey, Record<Locale, UnitSystemCopy
       bulkCta: "查看批量保养与报价方案",
       faqTitle: "卡式机常见问题",
       faqs: [
-        { question: "卡式机保养多少钱？", answer: "常规保养：1.0–1.5 HP RM 160、2.0–2.5 HP RM 200、3.0–3.5 HP RM 230、4.0–4.5、5.0–6.0 HP RM 290。化学清洗依次为 RM 190、RM 230、RM 270、RM 320。每台、每次上门，书面确认。" },
+        { question: "卡式机保养多少钱？", answer: "常规保养：1.0–1.5 HP RM 160、2.0–2.5 HP RM 200、3.0–3.5 HP RM 230、4.0–4.5 HP RM 290、5.0–6.0 HP RM 340。化学清洗依次为 RM 190、RM 230、RM 270、RM 320、RM 370。每台、每次上门，书面确认。" },
         { question: "为什么卡式机比壁挂机贵？", answer: "因为进出与结构。要拆面板、进入天花空间，风轮在机壳内部，水盘还带水泵与浮球开关需要测试。工序更长、检查部件更多，所以按自己的价格行定价，而不是由壁挂机价格换算。" },
         { question: "你们更换冷凝水泵吗？", answer: "更换。水泵每次上门都会测试，确实故障才单独报价。它不包含在保养价内，因为正常的泵不需要更换零件。" },
         { question: "办公室里还有人在上班，能保养吗？", answer: "可以。我们分区域或分层作业，让其他区域保持制冷；噪音或进出有影响时，也可以安排在开店前或打烊后。" },
         { question: "卡式机多久做一次化学清洗？", answer: "正常工时的办公室每六到十二个月；餐厅、诊所与繁忙零售更频繁。洗过仍不传热，就该做化学大修，而不是再洗一次。" },
-        { question: "5 HP、6 HP 的卡式机也做吗？", answer: "做。卡式机可到 6.0 HP，5.0–6.0 HP 段的公开价是常规保养 RM 290、化学清洗 RM 320。更大的机器可能需要两名技师与电梯预约，我们会提前安排。" },
+        { question: "5 HP、6 HP 的卡式机也做吗？", answer: "做。卡式机可到 6.0 HP，5.0–6.0 HP 段的公开价是常规保养 RM 340、化学清洗 RM 370，比 4.0–4.5 匹高 RM 50。更大的机器可能需要两名技师与电梯预约，我们会提前安排。" },
       ],
       relatedTitle: "相关页面",
       related: [

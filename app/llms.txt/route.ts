@@ -316,7 +316,7 @@ export function GET() {
     `- [2.0–2.5 HP ceiling cassette servicing](${siteUrl}/ceiling-cassette-aircond-servicing/2-0-2-5-hp): RM 200 service, RM 230 wash, and the bulk ladder for the band.`,
     `- [3.0–3.5 HP ceiling cassette servicing](${siteUrl}/ceiling-cassette-aircond-servicing/3-0-3-5-hp): RM 230 service, RM 270 wash, and the bulk ladder for the band.`,
     `- [4.0–4.5 HP ceiling cassette servicing](${siteUrl}/ceiling-cassette-aircond-servicing/4-0-4-5-hp): RM 290 service, RM 320 wash, RM 1,250 overhaul; installation RM 580, dismantling RM 280, relocation RM 910.`,
-    `- [5.0–6.0 HP ceiling cassette servicing](${siteUrl}/ceiling-cassette-aircond-servicing/5-0-6-0-hp): RM 290 service, RM 320 wash, RM 1,250 overhaul; installation RM 650, dismantling RM 350, relocation RM 1,050.`,
+    `- [5.0–6.0 HP ceiling cassette servicing](${siteUrl}/ceiling-cassette-aircond-servicing/5-0-6-0-hp): RM 340 service, RM 370 wash, RM 1,300 overhaul; installation RM 650, dismantling RM 350, relocation RM 1,050.`,
     `- [Office air-cond servicing](${siteUrl}/office-aircond-servicing): staggered bays, cassette and wall stock on one schedule, per-unit records.`,
     `- [Commercial building air-cond servicing](${siteUrl}/commercial-building-aircond-servicing): multi-floor access, common areas against tenanted floors, an asset register.`,
     `- [Condominium air-cond maintenance](${siteUrl}/condominium-aircond-maintenance): unit access, guardhouse and lift rules, per-unit or block invoicing.`,

@@ -1890,7 +1890,7 @@ const hpBandCopy: Record<HpBandKey, Record<Locale, HpPageCopy>> = {
       lead: "The large cassette in a restaurant, a showroom or a hall: servicing RM 290 per unit, chemical wash RM 320, chemical overhaul RM 1,250, standard installation RM 580, dismantling RM 280 and relocation RM 910. Each of those is this band's own approved row — nothing here is an average across the big cassettes.",
       intro: [
         "4.0 and 4.5 HP are the same sheet row, so they are the same price everywhere: a 4.0 HP unit and a 4.5 HP unit cost RM 290 to service and RM 320 to wash. The visit does not change inside the band either — panel down, filters and blower washed, coil cleaned, drain and pump proved, gas pressure read.",
-        "The band ends at 4.5 HP on purpose. From 5.0 HP the cassette is a heavier machine with its own installation row (RM 650 against RM 580 here), its own dismantling figure (RM 350 against RM 280) and its own relocation total. If the nameplate on your unit reads 5.0 HP or above, the 5.0–6.0 HP page is the one that applies.",
+        "The band ends at 4.5 HP on purpose. From 5.0 HP the cassette is a heavier machine with its own installation row (RM 650 against RM 580 here), its own dismantling figure (RM 350 against RM 280), its own service rates (RM 340 and RM 370 against RM 290 and RM 320 here) and its own relocation total. If the nameplate on your unit reads 5.0 HP or above, the 5.0–6.0 HP page is the one that applies.",
       ],
       priceTitle: "Approved prices for this band",
       priceBody:
@@ -1961,7 +1961,7 @@ const hpBandCopy: Record<HpBandKey, Record<Locale, HpPageCopy>> = {
         {
           question: "When does the 5.0–6.0 HP page apply instead?",
           answer:
-            "When the nameplate reads 5.0 HP or more. From 5.0 HP the machine is heavier: installation is RM 650, dismantling RM 350 and relocation RM 1,050, while servicing and washing stay at RM 290 and RM 320 because the owner publishes one rate for both large bands.",
+            "When the nameplate reads 5.0 HP or more. From 5.0 HP the machine is heavier: installation is RM 650, dismantling RM 350 and relocation RM 1,050, while servicing and washing move up RM 50 to RM 340 and RM 370, and a chemical overhaul is RM 1,300 there against RM 1,250 here.",
         },
       ],
       relatedTitle: "Related pages",
@@ -2059,7 +2059,7 @@ const hpBandCopy: Record<HpBandKey, Record<Locale, HpPageCopy>> = {
         {
           question: "Bilakah halaman 5.0–6.0 HP terpakai?",
           answer:
-            "Apabila plat nama tertulis 5.0 HP atau lebih. Dari 5.0 HP mesin lebih berat: pemasangan RM 650, tanggal unit RM 350 dan pindah unit RM 1,050, manakala servis dan cucian kekal RM 290 dan RM 320 kerana pemilik menerbitkan satu kadar untuk kedua-dua kelas besar.",
+            "Apabila plat nama tertulis 5.0 HP atau lebih. Dari 5.0 HP mesin lebih berat: pemasangan RM 650, tanggal unit RM 350 dan pindah unit RM 1,050, manakala servis dan cucian naik RM 50 kepada RM 340 dan RM 370, dan overhaul kimia di sana RM 1,300 berbanding RM 1,250 di sini.",
         },
       ],
       relatedTitle: "Halaman berkaitan",
@@ -2153,7 +2153,7 @@ const hpBandCopy: Record<HpBandKey, Record<Locale, HpPageCopy>> = {
         {
           question: "什么时候改看 5.0–6.0 匹页面？",
           answer:
-            "铭牌写着 5.0 匹或以上时。从 5.0 匹起机器更重：安装 RM 650、拆机 RM 350、移机 RM 1,050；保养与清洗仍是 RM 290 与 RM 320，因为业主对大匹数只公布一个价格。",
+            "铭牌写着 5.0 匹或以上时。从 5.0 匹起机器更重：安装 RM 650、拆机 RM 350、移机 RM 1,050；保养与清洗升 RM 50，为 RM 340 与 RM 370，化学大修 RM 1,300（这一档 RM 1,250）。",
         },
       ],
       relatedTitle: "相关页面",
@@ -2175,12 +2175,12 @@ const hpBandCopy: Record<HpBandKey, Record<Locale, HpPageCopy>> = {
     en: {
       title: "5.0–6.0 HP Cassette Aircond Service Price",
       description:
-        "Ceiling cassette 5.0–6.0 HP servicing from RM 290 and chemical wash RM 320, with the heavy-machine rows: installation RM 650, dismantling RM 350, relocation RM 1,050.",
+        "Ceiling cassette 5.0–6.0 HP servicing from RM 340 and chemical wash RM 370, with the heavy-machine rows: installation RM 650, dismantling RM 350, relocation RM 1,050.",
       eyebrow: "Capacity · ceiling cassette 5.0–6.0 HP",
       h1: "5.0–6.0 HP ceiling cassette aircond servicing",
-      lead: "The heaviest cassette on the site: mall units, lift lobbies, halls and large showrooms. Servicing is RM 290 and a chemical wash RM 320, exactly as on the 4.0–4.5 HP row — what changes above 5.0 HP is handling, so installation is RM 650, dismantling RM 350 and relocation RM 1,050.",
+      lead: "The heaviest cassette on the site: mall units, lift lobbies, halls and large showrooms. Servicing is RM 340 and a chemical wash RM 370, RM 50 above the 4.0–4.5 HP band, and the heavier machine has its own lifting rows: installation RM 650, dismantling RM 350 and relocation RM 1,050.",
       intro: [
-        "A 5.0 HP and a 6.0 HP cassette share one row on the approved sheet, so they cost the same to look after: RM 290 for a service, RM 320 for a wash, RM 1,250 for a chemical overhaul. The owner publishes a single servicing rate for both large bands, and this page does not invent a premium on top of it.",
+        "A 5.0 HP and a 6.0 HP cassette share one row on the approved sheet, so they cost the same to look after: RM 340 for a service, RM 370 for a wash, RM 1,300 for a chemical overhaul. The owner prices this band RM 50 above the lighter one because the machine is harder to handle above a ceiling; the premium is a published row, not an estimate added on the day.",
         "What is different is the machine. From 5.0 HP the indoor unit is heavy enough that installation and dismantling are priced on their own rows and quoted as a planned lift: two technicians, a platform under the panel, and an agreed route for the unit through the building. The work itself takes longer at this size — a larger coil face, more rinse water, and a drain pump that has to be proved before the ceiling is closed.",
       ],
       priceTitle: "Approved prices for this band",
@@ -2235,9 +2235,9 @@ const hpBandCopy: Record<HpBandKey, Record<Locale, HpPageCopy>> = {
       faqTitle: "5.0–6.0 HP cassette questions",
       faqs: [
         {
-          question: "Why is a 6.0 HP cassette serviced at the same price as a 4.0 HP one?",
+          question: "Why does a 6.0 HP cassette cost more to service than a 4.0 HP one?",
           answer:
-            "Because the owner publishes one servicing rate for both large bands: RM 290 a service and RM 320 a wash. The heavier machine is reflected in installation (RM 650), dismantling (RM 350) and relocation (RM 1,050), not in the visit price.",
+            "Because the heavier band has its own published rate: RM 340 for a service and RM 370 for a wash, RM 50 above the 4.0–4.5 HP band's RM 290 and RM 320, and RM 1,300 for an overhaul against RM 1,250. The lifting is priced separately too — installation RM 650 and dismantling RM 350, against RM 580 and RM 280 on the lighter band.",
         },
         {
           question: "How much is installation for a 6.0 HP cassette?",
@@ -2273,12 +2273,12 @@ const hpBandCopy: Record<HpBandKey, Record<Locale, HpPageCopy>> = {
     ms: {
       title: "Harga Servis Aircond Cassette 5.0–6.0 HP",
       description:
-        "Servis cassette siling 5.0–6.0 HP dari RM 290 dan cuci kimia RM 320, dengan baris mesin berat: pemasangan RM 650, tanggal unit RM 350, pindah unit RM 1,050.",
+        "Servis cassette siling 5.0–6.0 HP dari RM 340 dan cuci kimia RM 370, dengan baris mesin berat: pemasangan RM 650, tanggal unit RM 350, pindah unit RM 1,050.",
       eyebrow: "Kapasiti · cassette siling 5.0–6.0 HP",
       h1: "Servis aircond cassette siling 5.0–6.0 HP",
-      lead: "Cassette paling berat di tapak: unit pusat beli-belah, lobi lif, dewan dan bilik pameran besar. Servis RM 290 dan cuci kimia RM 320, sama seperti baris 4.0–4.5 HP — yang berubah melebihi 5.0 HP ialah pengendalian, jadi pemasangan RM 650, tanggal unit RM 350 dan pindah unit RM 1,050.",
+      lead: "Cassette paling berat di tapak: unit pusat beli-belah, lobi lif, dewan dan bilik pameran besar. Servis RM 340 dan cuci kimia RM 370, RM 50 di atas kelas 4.0–4.5 HP, dan mesin yang lebih berat itu ada baris angkatnya sendiri: pemasangan RM 650, tanggal unit RM 350 dan pindah unit RM 1,050.",
       intro: [
-        "Cassette 5.0 HP dan 6.0 HP berkongsi satu baris pada helaian yang diluluskan, jadi kos penjagaannya sama: RM 290 untuk servis, RM 320 untuk cucian, RM 1,250 untuk overhaul kimia. Pemilik menerbitkan satu kadar servis untuk kedua-dua kelas besar, dan halaman ini tidak mencipta tambahan di atasnya.",
+        "Cassette 5.0 HP dan 6.0 HP berkongsi satu baris pada helaian yang diluluskan, jadi kos penjagaannya sama: RM 340 untuk servis, RM 370 untuk cucian, RM 1,300 untuk overhaul kimia. Pemilik meletakkan kelas ini RM 50 di atas kelas yang lebih ringan kerana mesin lebih sukar dikendalikan di atas siling; tambahan itu baris yang diterbitkan, bukan anggaran pada hari kerja.",
         "Yang berbeza ialah mesinnya. Dari 5.0 HP unit dalaman cukup berat sehingga pemasangan dan tanggal unit disebut harga pada barisnya sendiri dan dijadualkan sebagai angkatan terancang: dua juruteknik, platform di bawah panel, dan laluan yang dipersetujui untuk membawa unit melalui bangunan. Kerjanya juga lebih lama pada saiz ini — permukaan gegelung lebih besar, lebih banyak air bilasan, dan pam saliran yang mesti dibuktikan sebelum siling ditutup.",
       ],
       priceTitle: "Harga yang diluluskan untuk kelas ini",
@@ -2333,9 +2333,9 @@ const hpBandCopy: Record<HpBandKey, Record<Locale, HpPageCopy>> = {
       faqTitle: "Soalan cassette 5.0–6.0 HP",
       faqs: [
         {
-          question: "Mengapa servis cassette 6.0 HP sama harga dengan 4.0 HP?",
+          question: "Mengapa servis cassette 6.0 HP lebih mahal daripada 4.0 HP?",
           answer:
-            "Kerana pemilik menerbitkan satu kadar servis untuk kedua-dua kelas besar: RM 290 servis dan RM 320 cucian. Mesin lebih berat itu dicerminkan dalam pemasangan (RM 650), tanggal unit (RM 350) dan pindah unit (RM 1,050), bukan dalam harga lawatan.",
+            "Kerana kelas yang lebih berat mempunyai kadarnya sendiri: RM 340 servis dan RM 370 cucian, RM 50 di atas kelas 4.0–4.5 HP (RM 290 dan RM 320), dan RM 1,300 untuk overhaul berbanding RM 1,250. Kerja angkat juga berasingan — pemasangan RM 650 dan tanggal unit RM 350, berbanding RM 580 dan RM 280 pada kelas yang lebih ringan.",
         },
         {
           question: "Berapa kos pemasangan cassette 6.0 HP?",
@@ -2371,12 +2371,12 @@ const hpBandCopy: Record<HpBandKey, Record<Locale, HpPageCopy>> = {
     zh: {
       title: "5.0–6.0 匹天花卡式机保养价格",
       description:
-        "天花卡式机 5.0–6.0 匹保养 RM 290 起、化学清洗 RM 320，并附重机行：安装 RM 650、拆机 RM 350、移机 RM 1,050。",
+        "天花卡式机 5.0–6.0 匹保养 RM 340 起、化学清洗 RM 370，并附重机行：安装 RM 650、拆机 RM 350、移机 RM 1,050。",
       eyebrow: "匹数 · 天花卡式机 5.0–6.0 匹",
       h1: "5.0–6.0 匹天花卡式机保养",
-      lead: "现场最重的卡式机：商场单元、电梯厅、大厅与大型展厅。保养 RM 290、化学清洗 RM 320，与 4.0–4.5 匹这一行完全相同——5.0 匹以上改变的是操作方式，所以安装 RM 650、拆机 RM 350、移机 RM 1,050。",
+      lead: "现场最重的卡式机：商场单元、电梯厅、大厅与大型展厅。保养 RM 340、化学清洗 RM 370，比 4.0–4.5 匹这一行高 RM 50；5.0 匹以上机器更重，安装 RM 650、拆机 RM 350、移机 RM 1,050 各有独立价目。",
       intro: [
-        "5.0 匹与 6.0 匹在核准表上是同一行，所以养护成本相同：保养 RM 290、清洗 RM 320、化学大修 RM 1,250。业主对两个大匹数档只公布一个保养价，本页不会在其上加价。",
+        "5.0 匹与 6.0 匹在核准表上是同一行，所以养护成本相同：保养 RM 340、清洗 RM 370、化学大修 RM 1,300。业主把这一档定在较轻一档之上 RM 50，这是公布的价目，不是当天临时加价。",
         "不同的是机器。从 5.0 匹起，室内机重到安装与拆机必须按独立行报价，并按计划吊装安排：两位师傅、面板下方的工作平台，以及事先与大楼谈妥的搬运路线。这个尺寸的作业本身也更久——盘管面更大、冲洗用水更多、排水泵必须在封顶前验证。",
       ],
       priceTitle: "本档的核准价格",
@@ -2430,9 +2430,9 @@ const hpBandCopy: Record<HpBandKey, Record<Locale, HpPageCopy>> = {
       faqTitle: "5.0–6.0 匹卡式机常见问题",
       faqs: [
         {
-          question: "为什么 6.0 匹保养与 4.0 匹同价？",
+          question: "为什么 6.0 匹的保养比 4.0 匹贵？",
           answer:
-            "因为业主对两个大匹数档只公布一个保养价：保养 RM 290、清洗 RM 320。更重的机器体现在安装（RM 650）、拆机（RM 350）与移机（RM 1,050），而不是上门价。",
+            "因为较重的档位有独立价目：保养 RM 340、清洗 RM 370，比 4.0–4.5 匹的 RM 290 与 RM 320 高 RM 50；化学大修 RM 1,300，较轻一档为 RM 1,250。吊装另计：安装 RM 650、拆机 RM 350，较轻一档为 RM 580 与 RM 280。",
         },
         {
           question: "6.0 匹卡式机安装多少钱？",

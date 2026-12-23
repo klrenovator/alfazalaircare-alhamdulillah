@@ -6,7 +6,7 @@ Normal Servicing	Normal aircond servicing	Ceiling Cassette | 1.0-1.5 HP	160		Fix
 Normal Servicing	Normal aircond servicing	Ceiling Cassette | 2.0-2.5 HP	200		Fixed	per unit
 Normal Servicing	Normal aircond servicing	Ceiling Cassette | 3.0-3.5 HP	230		Fixed	per unit
 Normal Servicing	Normal aircond servicing	Ceiling Cassette | 4.0-4.5 HP	290		Fixed	per unit
-Normal Servicing	Normal aircond servicing	Ceiling Cassette | 5.0-6.0 HP	290		Fixed	per unit
+Normal Servicing	Normal aircond servicing	Ceiling Cassette | 5.0-6.0 HP	340		Fixed	per unit
 Normal Servicing	Normal servicing	Floor Standing | 3.0-5.0 HP	350		Fixed	per unit
 Chemical Wash	Chemical wash	Wall Mounted | 1.0-1.5 HP	160		Fixed	per unit
 Chemical Wash	Chemical wash	Wall Mounted | 2.0-2.5 HP	210		Fixed	per unit
@@ -15,7 +15,7 @@ Chemical Wash	Chemical wash	Ceiling Cassette | 1.0-1.5 HP	190		Fixed	per unit
 Chemical Wash	Chemical wash	Ceiling Cassette | 2.0-2.5 HP	230		Fixed	per unit
 Chemical Wash	Chemical wash	Ceiling Cassette | 3.0-3.5 HP	270		Fixed	per unit
 Chemical Wash	Chemical wash	Ceiling Cassette | 4.0-4.5 HP	320		Fixed	per unit
-Chemical Wash	Chemical wash	Ceiling Cassette | 5.0-6.0 HP	320		Fixed	per unit
+Chemical Wash	Chemical wash	Ceiling Cassette | 5.0-6.0 HP	370		Fixed	per unit
 Chemical Wash	Chemical wash	Floor Standing | 3.0-5.0 HP	400		Fixed	per unit
 Chemical Overhaul	Chemical overhaul	Wall Mounted | 1.0-1.5 HP	640		Fixed	per unit
 Chemical Overhaul	Chemical overhaul	Wall Mounted | 2.0-2.5 HP	780		Fixed	per unit
@@ -24,7 +24,7 @@ Chemical Overhaul	Chemical overhaul	Ceiling Cassette | 1.0-1.5 HP	780		Fixed	per
 Chemical Overhaul	Chemical overhaul	Ceiling Cassette | 2.0-2.5 HP	880		Fixed	per unit
 Chemical Overhaul	Chemical overhaul	Ceiling Cassette | 3.0-3.5 HP	1070		Fixed	per unit
 Chemical Overhaul	Chemical overhaul	Ceiling Cassette | 4.0-4.5 HP	1250		Fixed	per unit
-Chemical Overhaul	Chemical overhaul	Ceiling Cassette | 5.0-6.0 HP	1250		Fixed	per unit
+Chemical Overhaul	Chemical overhaul	Ceiling Cassette | 5.0-6.0 HP	1300		Fixed	per unit
 New Installation	Standard installation	Wall Mounted | 1.0-1.5 HP	360		Fixed	per unit
 New Installation	Standard installation	Wall Mounted | 2.0-2.5 HP	420		Fixed	per unit
 New Installation	Standard installation	Wall Mounted | 3.0-3.5 HP	460		Fixed	per unit

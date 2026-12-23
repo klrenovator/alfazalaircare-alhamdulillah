@@ -87,12 +87,12 @@ const WALL = ["w15", "w25", "w35"];
 const CASSETTE = ["c15", "c25", "c35", "c40", "c50"];
 
 const APPROVED = {
-  servicing: { wall: [120, 140, 170], cassette: [160, 200, 230, 290, 290] },
-  chemicalWash: { wall: [160, 210, 250], cassette: [190, 230, 270, 320, 320] },
-  // Five bands on the sheet, five rows here: 4.0–4.5 and 5.0–6.0 carry the same
-  // published overhaul figure (RM 1,250) because the owner prices one row for
-  // both large cassettes.
-  chemicalOverhaul: { wall: [640, 780, 890], cassette: [780, 880, 1070, 1250, 1250] },
+  servicing: { wall: [120, 140, 170], cassette: [160, 200, 230, 290, 340] },
+  chemicalWash: { wall: [160, 210, 250], cassette: [190, 230, 270, 320, 370] },
+  // Five bands on the sheet, five rows here: the heavier 5.0–6.0 band sits
+  // RM 50 above 4.0–4.5 on the three visit prices (340 / 370 / 1,300 against
+  // 290 / 320 / 1,250).
+  chemicalOverhaul: { wall: [640, 780, 890], cassette: [780, 880, 1070, 1250, 1300] },
   installation: { wall: [360, 420, 460], cassette: [390, 450, 520, 580, 650] },
 };
 
@@ -166,10 +166,13 @@ for (const units of [1, 5, 20, 100, 1000]) {
 
 /* ── 4. The cassette 4.5 HP split ────────────────────────────────────────── */
 
-// 4.0–4.5 and 5.0–6.0 share one servicing band (RM 290) but have separate
-// installation rows (RM 580 and RM 650).
+// 4.0–4.5 and 5.0–6.0 are separate bands: the heavy one is RM 50 higher on the
+// visit prices and RM 70 higher to install (RM 580 and RM 650).
 check("cassette 4.0–4.5 servicing", baseRate("servicing", "cassette", "c40"), 290);
-check("cassette 5.0–6.0 servicing", baseRate("servicing", "cassette", "c50"), 290);
+check("cassette 5.0–6.0 servicing", baseRate("servicing", "cassette", "c50"), 340);
+check("cassette 4.0–4.5 wash", baseRate("chemicalWash", "cassette", "c40"), 320);
+check("cassette 5.0–6.0 wash", baseRate("chemicalWash", "cassette", "c50"), 370);
+check("cassette 5.0–6.0 overhaul", baseRate("chemicalOverhaul", "cassette", "c50"), 1300);
 check("cassette 4.0–4.5 installation", baseRate("installation", "cassette", "c40"), 580);
 check("cassette 5.0–6.0 installation", baseRate("installation", "cassette", "c50"), 650);
 check("cassette 4.0–4.5 label", estimatorBands.cassette.find((b) => b.id === "c40").label, "4.0–4.5 HP");
