@@ -258,6 +258,28 @@ footer, sitemap and the quote form) and a non-blocking consent strip for
   for a subset). The key file lives in `public/`; `POST /api/indexnow` does the
   same from inside the deployment when `INDEXNOW_SECRET` is set. See
   [docs/seo/aeo-indexnow.md](docs/seo/aeo-indexnow.md).
+- **Area × service (Wave 1)**: 91 published areas × 3 anchor services = 273
+  topics at `/service-areas/<area>/chemical-wash` (localised leaf per language).
+  Each page is assembled from that area's own intro, local faults and access
+  rules plus the service's approved price rows — not a template with the town
+  name swapped. `lib/content/area-services.ts`; see
+  [docs/seo/wave-1-area-service.md](docs/seo/wave-1-area-service.md).
+- **Brand × error codes (Wave 1)**: 4 brands × 3 languages at
+  `/brands/<brand>/error-codes` (`/ms/jenama/<brand>/kod-ralat`). Each page is the
+  code list that brand's own documentation publishes, with what the list says and
+  the first thing to check — plus a visible disclaimer that a code says where
+  diagnosis starts, not which part failed. Acson publishes two generations, so
+  it gets two labelled tables rather than one blended one.
+  `lib/content/brand-error-codes.ts`; source ledger and verification status in
+  [docs/seo/brand-error-codes.md](docs/seo/brand-error-codes.md).
+- **Brand × service (Wave 1)**: 4 brands × 3 anchor services × 3 languages at
+  `/brands/<brand>/chemical-wash` (`/ms/jenama/<brand>/cuci-kimia`). The price is
+  the same for every badge, so each page is built from what actually differs: the
+  brand's own failure modes and parts reality, plus a paragraph written for that
+  brand × service pair (coil coating, drain-pump well, flare work). A brand gets
+  these pages only once all three notes exist — 18 tier-2/3 brands wait rather
+  than ship as shared text. `lib/content/brand-services.ts`; see
+  [docs/seo/brand-services.md](docs/seo/brand-services.md).
 
 ## Search and the aircon assistant
 

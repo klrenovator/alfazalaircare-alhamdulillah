@@ -2,6 +2,20 @@ import { problems, publishedAreas, services } from "@/lib/content";
 import { publishedBrands } from "@/lib/content/brands";
 import { areaFaqs } from "@/lib/content/areas";
 import { categories, posts } from "@/lib/content/blog";
+import {
+  areaServiceCopy,
+  areaServiceHref,
+  areaServicePairs,
+} from "@/lib/content/area-services";
+import {
+  brandErrorCodePages,
+  brandErrorCodesHref,
+} from "@/lib/content/brand-error-codes";
+import {
+  brandServiceCopy,
+  brandServiceHref,
+  brandServicePairs,
+} from "@/lib/content/brand-services";
 import { locales, type Locale } from "@/lib/i18n/config";
 import { blogCategoryHref, href } from "@/lib/i18n/routes";
 import { siteConfig, siteUrl } from "@/lib/site";
@@ -111,6 +125,86 @@ export function areaEntries(locale: Locale): AeoEntry[] {
       ],
       faqs: areaFaqs(area, locale),
     };
+  });
+}
+
+/* ── Area × service ───────────────────────────────────────────────────────── */
+
+/**
+ * The Wave 1 family, in the long file but not in the question bank.
+ *
+ * 273 pages × 3 languages would add ~3,000 near-identical questions to
+ * `aeo-faq.txt` and make the most useful file on the site unreadable. The
+ * questions are still there — they are on the pages, in schema, and summarised
+ * here with their URLs.
+ */
+export function areaServiceEntries(locale: Locale): AeoEntry[] {
+  return areaServicePairs().map(({ area, key }) => {
+    const copy = areaServiceCopy(area, key, locale);
+    const path = areaServiceHref(locale, area.slug, key);
+    return {
+      url: absolute(path),
+      path,
+      headline: copy.h1,
+      summary: copy.lead,
+      facts: [
+        ...copy.priceRows
+          .slice(0, 4)
+          .map((row) => `${row.label}: ${row.price}`),
+        `Quoted in writing before the visit.`,
+      ],
+      faqs: copy.faqs,
+    };
+  });
+}
+
+/* ── Brand × service ──────────────────────────────────────────────────────── */
+
+export function brandServiceEntries(locale: Locale): AeoEntry[] {
+  return brandServicePairs().map(({ brand, key }) => {
+    const copy = brandServiceCopy(brand, key, locale);
+    const path = brandServiceHref(locale, brand.slug, key);
+    return {
+      url: absolute(path),
+      path,
+      headline: copy.h1,
+      summary: copy.lead,
+      facts: copy.priceRows.slice(0, 4).map((row) => `${row.label}: ${row.price}`),
+      faqs: copy.faqs,
+    };
+  });
+}
+
+/* ── Brand × error codes ──────────────────────────────────────────────────── */
+
+/**
+ * Code tables, one entry per brand and language.
+ *
+ * These carry the FAQ block rather than the long file, because a code list is a
+ * lookup, not a question: the codes go in as facts so an assistant can answer
+ * "what does U4 mean on a Daikin" without reading a 2,000-page file.
+ */
+export function errorCodeEntries(locale: Locale): AeoEntry[] {
+  return brandErrorCodePages.flatMap((page) => {
+    const brand = publishedBrands.find((entry) => entry.slug === page.slug);
+    if (!brand) return [];
+    const path = brandErrorCodesHref(locale, page.slug);
+    const rows = page.schemes.flatMap((scheme) => scheme.rows.slice(0, 8));
+    return [
+      {
+        url: absolute(path),
+        path,
+        headline:
+          locale === "zh"
+            ? `${brand.name} 空调故障码对照表`
+            : locale === "ms"
+              ? `Kod ralat aircond ${brand.name}`
+              : `${brand.name} air-cond error codes`,
+        summary: page.intro[locale][0],
+        facts: rows.map((row) => `${row.code} — ${row.meaning[locale]}`),
+        faqs: page.faqs[locale],
+      },
+    ];
   });
 }
 

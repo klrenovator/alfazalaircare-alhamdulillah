@@ -8,42 +8,42 @@ Rubric: `lib/seo/quality-rubric.json` (v1.0). Publish threshold 85/100.
 
 | Measure | Value |
 | --- | --- |
-| Pages scored | 915 |
-| Average score | 97.6 / 100 |
+| Pages scored | 1782 |
+| Average score | 98.7 / 100 |
 | Median score | 100 |
-| At or above 85 | 915 (100%) |
+| At or above 85 | 1782 (100%) |
 | Blocked by a hard failure | 0 |
 
 ## By dimension
 
 | Dimension | Average | Max | Share |
 | --- | --- | --- | --- |
-| intent | 14.5 | 15 | 96% |
-| uniqueness | 19.0 | 20 | 95% |
+| intent | 14.7 | 15 | 98% |
+| uniqueness | 19.4 | 20 | 97% |
 | technical | 15.0 | 15 | 100% |
 | metadata | 9.9 | 10 | 99% |
-| internalLinks | 9.8 | 10 | 98% |
+| internalLinks | 9.9 | 10 | 99% |
 | language | 10.0 | 10 | 100% |
 | schema | 5.0 | 5 | 100% |
-| faqs | 4.9 | 5 | 98% |
-| cta | 4.7 | 5 | 95% |
-| accuracy | 4.9 | 5 | 97% |
+| faqs | 5.0 | 5 | 99% |
+| cta | 4.9 | 5 | 97% |
+| accuracy | 4.9 | 5 | 98% |
 
 ## By page family
 
 | Family | Pages | Average | Blocked |
 | --- | --- | --- | --- |
-| topic | 873 | 98.0 | 0 |
-| index | 31 | 91.4 | 0 |
+| topic | 1740 | 98.9 | 0 |
+| index | 31 | 91.7 | 0 |
 | legal | 8 | 90.4 | 0 |
-| home | 3 | 90.3 | 0 |
+| home | 3 | 92.0 | 0 |
 
 ## Score bands
 
 | Band | Pages |
 | --- | --- |
-| 90-100 | 859 |
-| 85-89 | 56 |
+| 90-100 | 1728 |
+| 85-89 | 54 |
 | 70-84 | 0 |
 | 50-69 | 0 |
 | 0-49 | 0 |
@@ -52,31 +52,31 @@ Rubric: `lib/seo/quality-rubric.json` (v1.0). Publish threshold 85/100.
 
 | Score | Page | Why |
 | --- | --- | --- |
-| 85 | `/aircond-bulk-installation` | 60% overlap with /wall-mounted-aircond-bulk-installation |
+| 85 | `/aircond-bulk-installation` | 59% overlap with /wall-mounted-aircond-bulk-installation |
 | 85 | `/ms/pemasangan-pukal-aircond` | 62% overlap with /ms/pemasangan-pukal-aircond-dinding |
 | 85 | `/zh/aircond-bulk-installation` | 62% overlap with /zh/wall-mounted-aircond-bulk-installation |
-| 85 | `/wall-mounted-aircond-bulk-installation` | 60% overlap with /aircond-bulk-installation |
+| 85 | `/wall-mounted-aircond-bulk-installation` | 59% overlap with /aircond-bulk-installation |
 | 85 | `/ms/pemasangan-pukal-aircond-dinding` | 62% overlap with /ms/pemasangan-pukal-aircond |
 | 85 | `/zh/wall-mounted-aircond-bulk-installation` | 62% overlap with /zh/aircond-bulk-installation |
 | 85 | `/ceiling-cassette-aircond-bulk-installation` | 59% overlap with /aircond-bulk-installation |
 | 85 | `/ms/pemasangan-pukal-aircond-cassette` | 60% overlap with /ms/pemasangan-pukal-aircond |
-| 85 | `/zh/ceiling-cassette-aircond-bulk-installation` | 62% overlap with /zh/aircond-bulk-installation |
-| 85 | `/zh/ceiling-cassette-aircond-servicing/1-0-1-5-hp` | 58% overlap with /zh/ceiling-cassette-aircond-servicing/1-5-hp |
+| 85 | `/zh/ceiling-cassette-aircond-bulk-installation` | 61% overlap with /zh/aircond-bulk-installation |
+| 85 | `/zh/ceiling-cassette-aircond-servicing/1-0-1-5-hp` | 57% overlap with /zh/ceiling-cassette-aircond-servicing/1-5-hp |
 | 85 | `/zh/ceiling-cassette-aircond-servicing/2-0-2-5-hp` | 59% overlap with /zh/ceiling-cassette-aircond-servicing/2-5-hp |
 | 85 | `/zh/ceiling-cassette-aircond-servicing/3-0-3-5-hp` | 57% overlap with /zh/ceiling-cassette-aircond-servicing/3-5-hp |
 | 85 | `/zh/ceiling-cassette-aircond-servicing/4-0-4-5-hp` | 56% overlap with /zh/ceiling-cassette-aircond-servicing/4-0-hp |
-| 85 | `/zh/ceiling-cassette-aircond-servicing/5-0-6-0-hp` | 59% overlap with /zh/ceiling-cassette-aircond-servicing/5-0-hp |
+| 85 | `/zh/ceiling-cassette-aircond-servicing/5-0-6-0-hp` | 58% overlap with /zh/ceiling-cassette-aircond-servicing/5-0-hp |
 | 85 | `/ms/servis/aircond-dinding/3-0-hp` | 59% overlap with /ms/servis/aircond-dinding/3-5-hp |
 | 85 | `/zh/wall-mounted-aircond-servicing/3-0-hp` | 60% overlap with /zh/wall-mounted-aircond-servicing/3-5-hp |
 | 85 | `/ms/servis/aircond-dinding/3-5-hp` | 59% overlap with /ms/servis/aircond-dinding/3-0-hp |
 | 85 | `/zh/wall-mounted-aircond-servicing/3-5-hp` | 60% overlap with /zh/wall-mounted-aircond-servicing/3-0-hp |
-| 85 | `/ms/servis/aircond-cassette/1-0-hp` | 59% overlap with /ms/servis/aircond-cassette/1-5-hp |
+| 85 | `/ms/servis/aircond-cassette/1-0-hp` | 58% overlap with /ms/servis/aircond-cassette/1-5-hp |
 | 85 | `/zh/ceiling-cassette-aircond-servicing/1-0-hp` | 61% overlap with /zh/ceiling-cassette-aircond-servicing/1-5-hp |
-| 85 | `/ms/servis/aircond-cassette/1-5-hp` | 59% overlap with /ms/servis/aircond-cassette/1-0-hp |
+| 85 | `/ms/servis/aircond-cassette/1-5-hp` | 58% overlap with /ms/servis/aircond-cassette/1-0-hp |
 | 85 | `/zh/ceiling-cassette-aircond-servicing/1-5-hp` | 61% overlap with /zh/ceiling-cassette-aircond-servicing/1-0-hp |
-| 85 | `/ms/servis/aircond-cassette/2-0-hp` | 59% overlap with /ms/servis/aircond-cassette/2-5-hp |
+| 85 | `/ms/servis/aircond-cassette/2-0-hp` | 58% overlap with /ms/servis/aircond-cassette/2-5-hp |
 | 85 | `/zh/ceiling-cassette-aircond-servicing/2-0-hp` | 62% overlap with /zh/ceiling-cassette-aircond-servicing/2-5-hp |
-| 85 | `/ms/servis/aircond-cassette/2-5-hp` | 59% overlap with /ms/servis/aircond-cassette/2-0-hp |
+| 85 | `/ms/servis/aircond-cassette/2-5-hp` | 58% overlap with /ms/servis/aircond-cassette/2-0-hp |
 
 ## How to read this
 

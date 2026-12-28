@@ -5,6 +5,9 @@ import {
   categoryEntries,
   entryCounts,
   guideEntries,
+  areaServiceEntries,
+  errorCodeEntries,
+  brandServiceEntries,
   problemEntries,
   serviceEntries,
   areaEntries,
@@ -115,6 +118,27 @@ export function GET() {
 
   lines.push("## Areas", "");
   lines.push(...areaEntries("en").flatMap(block));
+
+  lines.push("## Area by service", "");
+  lines.push(
+    "Every published area has a page for the three anchor services — chemical wash, servicing and installation — priced from the same table and written from that area's own buildings, faults and access rules.",
+    "",
+  );
+  lines.push(...areaServiceEntries("en").flatMap(block));
+
+  lines.push("## Services by brand", "");
+  lines.push(
+    "What changes when a service is done on a particular brand — the coil coating, the drain pump, the flare work — at the same published price for every badge.",
+    "",
+  );
+  lines.push(...brandServiceEntries("en").flatMap(block));
+
+  lines.push("## Error codes by brand", "");
+  lines.push(
+    "The codes a brand's own manuals publish, with the meaning the manufacturer gives and the first thing to check. A code says where diagnosis starts, not which part has failed.",
+    "",
+  );
+  lines.push(...errorCodeEntries("en").flatMap(block));
 
   lines.push("## Guides", "");
   lines.push(

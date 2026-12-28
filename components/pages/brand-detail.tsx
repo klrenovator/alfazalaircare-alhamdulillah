@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ArrowRight, CheckCircle2, Cog, Package, ShieldCheck } from "lucide-react";
+import { ArrowRight, CheckCircle2, Cog, ListChecks, Package, ShieldCheck } from "lucide-react";
 import { PageHeader } from "@/components/page-header";
 import { JsonLd } from "@/components/json-ld";
 import { FaqList } from "@/components/faq-list";
@@ -8,6 +8,13 @@ import { GuideBand } from "@/components/sections/guide-links";
 import { guidesForBrand } from "@/lib/content/guides";
 import { pricingHighlights } from "@/lib/content/pricing";
 import { brandAreaLinks, hubLinks } from "@/lib/seo/related";
+import { brandErrorCodePage, brandErrorCodesHref } from "@/lib/content/brand-error-codes";
+import {
+  brandServiceCopy,
+  brandServiceHref,
+  brandServiceKeys,
+  hasBrandServices,
+} from "@/lib/content/brand-services";
 import { SeeAlso } from "@/components/seo/see-also";
 import { dictionaries } from "@/lib/i18n/dictionary";
 import type { Locale } from "@/lib/i18n/config";
@@ -196,6 +203,57 @@ export function BrandDetailPage({
 
               <h2 className="mt-10 font-display text-xl font-bold text-ink-950">{c.faqTitle}</h2>
               <FaqList items={brand.faqs[locale]} />
+
+              {hasBrandServices(brand.slug) ? (
+                <>
+              <h2 className="mt-10 font-display text-xl font-bold text-ink-950">
+                {locale === "zh"
+                  ? "按服务看这个品牌"
+                  : locale === "ms"
+                    ? "Perkhidmatan mengikut jenama"
+                    : "This brand, service by service"}
+              </h2>
+              <ul className="mt-4 flex flex-wrap gap-2">
+                {brandServiceKeys.map((key) => (
+                  <li key={key}>
+                    <Link
+                      href={brandServiceHref(locale, brand.slug, key)}
+                      className="inline-flex rounded-lg border border-border bg-white px-3 py-1.5 text-[12.5px] font-medium text-ink-700 transition hover:border-brand-200 hover:text-brand-700"
+                    >
+                      {brandServiceCopy(brand, key, locale).h1}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+                </>
+              ) : null}
+
+              {brandErrorCodePage(brand.slug) ? (
+                <Link
+                  href={brandErrorCodesHref(locale, brand.slug)}
+                  className="mt-8 flex items-start gap-3 rounded-xl border border-brand-600/20 bg-brand-50/40 p-4 transition hover:border-brand-400"
+                >
+                  <span className="mt-0.5 inline-flex size-8 shrink-0 items-center justify-center rounded-lg bg-brand-700 text-white">
+                    <ListChecks aria-hidden className="size-4" />
+                  </span>
+                  <span>
+                    <span className="block font-display text-[14px] font-bold text-ink-950">
+                      {locale === "zh"
+                        ? `${brand.name} 故障码对照表`
+                        : locale === "ms"
+                          ? `Kod ralat ${brand.name}`
+                          : `${brand.name} error codes`}
+                    </span>
+                    <span className="mt-0.5 block text-[12.5px] leading-relaxed text-ink-600">
+                      {locale === "zh"
+                        ? "厂方列表里的每一个码，加一句先查什么。"
+                        : locale === "ms"
+                          ? "Setiap kod dalam senarai pengeluar, dengan apa yang perlu diperiksa dahulu."
+                          : "Every code in the manufacturer's list, with what to check first."}
+                    </span>
+                  </span>
+                </Link>
+              ) : null}
 
               <h2 className="mt-10 font-display text-xl font-bold text-ink-950">
                 {c.servicesTitle}

@@ -8,6 +8,9 @@ import { unitServiceKeys, unitServiceMeta } from "@/lib/content/unit-services";
 import type { UnitSystemKey } from "@/lib/content/unit-systems";
 import { siteUrl } from "@/lib/site";
 import { liveTools, toolsHubHref } from "@/lib/tools/registry";
+import { areaServiceKeys, areaServiceSlug } from "@/lib/content/area-services";
+import { errorCodePairs, errorCodeSlugs } from "@/lib/content/brand-error-codes";
+import { brandServicePairs } from "@/lib/content/brand-services";
 
 /**
  * Trilingual sitemap with `xhtml:link` alternates.
@@ -310,6 +313,74 @@ export default function sitemap(): MetadataRoute.Sitemap {
       const prefix = locale === "en" ? "" : `/${locale}`;
       entries.push({
         url: `${siteUrl}${prefix}/${routes.serviceAreas[locale]}/${area.slug}`,
+        lastModified: now,
+        changeFrequency: "monthly",
+        priority: 0.7,
+        alternates: { languages },
+      });
+    }
+  }
+
+  // Area × service — Wave 1, three anchor services under every area page.
+  for (const area of publishedAreas) {
+    for (const serviceKey of areaServiceKeys) {
+      const languages: Record<string, string> = {};
+      for (const locale of locales) {
+        const prefix = locale === "en" ? "" : `/${locale}`;
+        languages[localeMeta[locale].hreflang] =
+          `${siteUrl}${prefix}/${routes.serviceAreas[locale]}/${area.slug}/${areaServiceSlug(locale, serviceKey)}`;
+      }
+      languages["x-default"] = `${siteUrl}/${routes.serviceAreas.en}/${area.slug}/${areaServiceSlug("en", serviceKey)}`;
+
+      for (const locale of locales) {
+        const prefix = locale === "en" ? "" : `/${locale}`;
+        entries.push({
+          url: `${siteUrl}${prefix}/${routes.serviceAreas[locale]}/${area.slug}/${areaServiceSlug(locale, serviceKey)}`,
+          lastModified: now,
+          changeFrequency: "monthly",
+          priority: 0.65,
+          alternates: { languages },
+        });
+      }
+    }
+  }
+
+  // Brand × service — three anchor services under every published brand.
+  for (const { brand, key } of brandServicePairs()) {
+    const languages: Record<string, string> = {};
+    for (const locale of locales) {
+      const prefix = locale === "en" ? "" : `/${locale}`;
+      languages[localeMeta[locale].hreflang] =
+        `${siteUrl}${prefix}/${routes.brands[locale]}/${brand.slug}/${areaServiceSlug(locale, key)}`;
+    }
+    languages["x-default"] = `${siteUrl}/${routes.brands.en}/${brand.slug}/${areaServiceSlug("en", key)}`;
+
+    for (const locale of locales) {
+      const prefix = locale === "en" ? "" : `/${locale}`;
+      entries.push({
+        url: `${siteUrl}${prefix}/${routes.brands[locale]}/${brand.slug}/${areaServiceSlug(locale, key)}`,
+        lastModified: now,
+        changeFrequency: "monthly",
+        priority: 0.68,
+        alternates: { languages },
+      });
+    }
+  }
+
+  // Brand × error codes — one page per brand whose code list is published.
+  for (const brand of errorCodePairs()) {
+    const languages: Record<string, string> = {};
+    for (const locale of locales) {
+      const prefix = locale === "en" ? "" : `/${locale}`;
+      languages[localeMeta[locale].hreflang] =
+        `${siteUrl}${prefix}/${routes.brands[locale]}/${brand.slug}/${errorCodeSlugs[locale]}`;
+    }
+    languages["x-default"] = `${siteUrl}/${routes.brands.en}/${brand.slug}/${errorCodeSlugs.en}`;
+
+    for (const locale of locales) {
+      const prefix = locale === "en" ? "" : `/${locale}`;
+      entries.push({
+        url: `${siteUrl}${prefix}/${routes.brands[locale]}/${brand.slug}/${errorCodeSlugs[locale]}`,
         lastModified: now,
         changeFrequency: "monthly",
         priority: 0.7,

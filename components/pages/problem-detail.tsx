@@ -28,6 +28,7 @@ import { mailtoLink, publishedPhone, telLink, whatsappLink } from "@/lib/site";
 import { RelatedLinks } from "@/components/seo/related-links";
 import { SeeAlso } from "@/components/seo/see-also";
 import { hubLinks, problemServiceLinks } from "@/lib/seo/related";
+import { errorCodePairs, brandErrorCodesHref } from "@/lib/content/brand-error-codes";
 import {
   faqPageSchema,
   getBreadcrumbSchema,
@@ -92,6 +93,9 @@ export function ProblemDetailPage({
   // Guides that name this problem in their `related.problems` — the writing
   // that explains the fault at length, linked from the page that names it.
   const problemGuides = guidesForProblem(problem.route);
+  /* Only the fault pages where a code is the reason someone opens the page. */
+  const codeFaults = ["pcb", "not-turning-on", "tripping", "compressor", "freezing"];
+  const codeBrands = codeFaults.includes(problem.slug) ? errorCodePairs() : [];
   const guidesHeading =
     locale === "en"
       ? "Read this before you book a repair"
@@ -304,6 +308,28 @@ export function ProblemDetailPage({
               heading={u.moreServices}
               links={problemServiceLinks(problem.primaryService, problem.slug, locale).slice(1)}
             />
+
+            {/* A reader who arrived holding a code should land on the table. */}
+            {codeBrands.length ? (
+              <RelatedLinks
+                heading={
+                  locale === "zh"
+                    ? "机器在报码？先查它报的是哪个"
+                    : locale === "ms"
+                      ? "Unit tunjuk kod? Semak kod itu dahulu"
+                      : "Is the unit showing a code? Start with the table"
+                }
+                links={codeBrands.map((brand) => ({
+                  href: brandErrorCodesHref(locale, brand.slug),
+                  label:
+                    locale === "zh"
+                      ? `${brand.name} 故障码对照表`
+                      : locale === "ms"
+                        ? `Kod ralat ${brand.name}`
+                        : `${brand.name} error codes`,
+                }))}
+              />
+            ) : null}
 
             <SeeAlso locale={locale} links={hubLinks(locale, ["problems", "services", "faq", "pricing"])} />
 
