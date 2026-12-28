@@ -65,7 +65,11 @@ back to `/contact` — a dead end that asks the customer to fill the form twice.
 *Owner action:* send the real number. *Then:* one edit in `lib/site.ts` switches on call
 buttons, WhatsApp deep links and `telephone` in the schema, and the button tells the truth.
 
-**2. Quote-form leads go to a log file, and nowhere else.**
+**2. ~~Quote-form leads go to a log file, and nowhere else.~~
+RESOLVED 30 Nov 2026 — the owner set `RESEND_API_KEY`, `QUOTE_NOTIFY_EMAIL` and
+`QUOTE_FROM_EMAIL` in Vercel (Production + Preview) and re-deployed. The build-time
+"Leads are NOT being e-mailed" warning is gone, and the owner confirmed delivery
+with live test submissions on both the quote form and the bulk form. History below.**
 `/api/quote` accepts a submission, returns a reference, and writes
 `[quote] new lead {...}` to the function log. It emails only when `RESEND_API_KEY` and
 `QUOTE_NOTIFY_EMAIL` exist — and the Vercel project has **zero environment variables**
@@ -74,7 +78,13 @@ that arrives through the form is only visible if someone opens the Vercel dashbo
 *Owner action:* a Resend API key and the inbox that should receive leads (plus an optional
 from-address). *Then:* three env vars and the mail path turns on with no code change.
 
-**3. Confirm `hello@alfazalaircare.com` exists and has MX records.**
+**3. ~~Confirm `hello@alfazalaircare.com` exists and has MX records.~~
+RESOLVED (inbound) 30 Nov 2026 — the owner configured the Namecheap forwarding and
+confirmed mail to `hello@` reaches the destination inbox. There is still no mailbox
+for *sending* as `hello@` (no IMAP/SMTP host, no DKIM key), but nothing is blocked:
+lead notifications leave through Resend as `quotes@alfazalaircare.com` with
+`reply_to` set to the customer. Full DNS picture: `docs/contact-channels-2026-11-30.md`.**
+History below.**
 It is the only working contact channel on the site (two `mailto:` links, `email` in both
 JSON-LD blocks). The domain's DNS points at Vercel, which serves the website but not mail.
 If that mailbox was never created, every email enquiry bounces and nobody finds out.
