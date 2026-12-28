@@ -7,13 +7,15 @@ import {
   ChevronRight,
   ClipboardList,
   Info,
+  Mail,
   Sparkles,
   Wrench,
 } from "lucide-react";
 import { WhatsAppIcon } from "@/components/icons/whatsapp";
 import type { Locale } from "@/lib/i18n/config";
 import { href } from "@/lib/i18n/routes";
-import { publishedPhone, whatsappLink } from "@/lib/site";
+import { dictionaries } from "@/lib/i18n/dictionary";
+import { mailtoLink, publishedPhone, whatsappLink } from "@/lib/site";
 import {
   conceptLabels,
   kindLabels,
@@ -313,6 +315,16 @@ export function SearchResults({ locale, response }: { locale: Locale; response: 
             >
               <WhatsAppIcon className="size-4" />
               {ui.ctaWhatsApp}
+            </a>
+            <a
+              href={mailtoLink(
+                dictionaries[locale].email.general,
+                dictionaries[locale].email.body,
+              )}
+              className="inline-flex items-center justify-center gap-2 rounded-xl border border-ink-200 bg-white px-4 py-2.5 text-[13px] font-semibold text-ink-700 transition hover:border-ink-300"
+            >
+              <Mail aria-hidden className="size-4 text-brand-700" />
+              {dictionaries[locale].actions.email}
             </a>
             <Link
               href={primary.href}

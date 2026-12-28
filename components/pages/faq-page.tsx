@@ -1,4 +1,4 @@
-import { MessageCircleQuestion, Phone } from "lucide-react";
+import { Mail, MessageCircleQuestion, Phone } from "lucide-react";
 import { PageHeader } from "@/components/page-header";
 import { HomeCta } from "@/components/sections/home-cta";
 import { JsonLd } from "@/components/json-ld";
@@ -9,7 +9,7 @@ import { faqs } from "@/lib/content/faqs";
 import { dictionaries } from "@/lib/i18n/dictionary";
 import type { Locale } from "@/lib/i18n/config";
 import { href } from "@/lib/i18n/routes";
-import { publishedPhone, telLink, whatsappLink } from "@/lib/site";
+import { mailtoLink, publishedPhone, telLink, whatsappLink } from "@/lib/site";
 import { GuideBand } from "@/components/sections/guide-links";
 import { guideSet } from "@/lib/content/guides";
 import { graph, getFaqSchema, getBreadcrumbSchema } from "@/lib/structured-data";
@@ -145,6 +145,12 @@ export function FaqPage({ locale }: { locale: Locale }) {
                   <a href={telLink(locale)}>
                     <Phone aria-hidden />
                     {publishedPhone || t.nav.contact}
+                  </a>
+                </Button>
+                <Button asChild variant="ghost" size="sm" className="h-10">
+                  <a href={mailtoLink(t.email.general, t.email.body)}>
+                    <Mail aria-hidden />
+                    {t.actions.email}
                   </a>
                 </Button>
               </div>

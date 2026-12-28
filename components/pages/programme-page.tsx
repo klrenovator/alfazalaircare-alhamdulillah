@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ArrowLeft, ArrowRight, CheckCircle2, MapPin, Phone, ShieldCheck, X } from "lucide-react";
+import { ArrowLeft, ArrowRight, CheckCircle2, Mail, MapPin, Phone, ShieldCheck, X } from "lucide-react";
 import { PageHeader } from "@/components/page-header";
 import { SectionHeading } from "@/components/section-heading";
 import { FaqList } from "@/components/faq-list";
@@ -16,7 +16,7 @@ import { graph, getBreadcrumbSchema, getFaqSchema, getServiceSchema } from "@/li
 import { href } from "@/lib/i18n/routes";
 import { dictionaries } from "@/lib/i18n/dictionary";
 import type { Locale } from "@/lib/i18n/config";
-import { coverageGroups, whatsappLink } from "@/lib/site";
+import { coverageGroups, mailtoLink, whatsappLink } from "@/lib/site";
 
 const ui = {
   en: {
@@ -362,6 +362,12 @@ export function ProgrammePage({ locale, pageKey }: { locale: Locale; pageKey: Pr
                   <Phone className="size-4" />
                   {u.quotationCta}
                 </Link>
+              </Button>
+              <Button asChild variant="ghost">
+                <a href={mailtoLink(t.email.quote, t.email.body)}>
+                  <Mail aria-hidden className="size-4" />
+                  {t.actions.email}
+                </a>
               </Button>
             </div>
           </div>

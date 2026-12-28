@@ -99,12 +99,22 @@ public/
 Everything customer-facing that you will realistically change is in **`lib/site.ts`**:
 
 ```ts
-phoneDisplay: "+60 12-345 6789",   // what visitors see
-phone:        "+60123456789",      // tel: links + schema.org
-whatsapp:     "60123456789",       // wa.me deep links (digits only)
+phoneDisplay: "+60 11-6983 9470",  // what visitors see
+phone:        "+601169839470",     // tel: links + schema.org
+whatsapp:     "601169839470",      // wa.me deep links (digits only)
 email:        "hello@alfazalaircare.com",
 url:          "https://www.alfazalaircare.com",  // or set NEXT_PUBLIC_SITE_URL
 ```
+
+`lib/site.ts` also holds the channel helpers: `telLink()` / `callHref()` for the
+dialler, `whatsappLink(message, locale)` for pre-filled `wa.me` links, and
+`mailtoLink(subject, body)` for pre-filled e-mail. Keep those three values in
+sync — the scaffold placeholder is guarded, so a stale number does not publish.
+
+> **Mail note:** a `mailto:` link only opens the visitor's mail app. It does not
+> prove the inbox receives mail — that depends on the MX records and mailbox
+> hosting at the registrar, documented in
+> [`docs/contact-channels-2026-11-30.md`](docs/contact-channels-2026-11-30.md).
 
 Also worth updating:
 

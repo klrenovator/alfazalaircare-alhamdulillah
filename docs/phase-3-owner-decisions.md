@@ -9,13 +9,23 @@
 
 ---
 
-## 1. Contact details — **PENDING (owner will confirm later)**
+## 1. Contact details — **PHONE CONFIRMED (30 Nov 2026)**, mailbox still open
 
-| Field | Status | Current placeholder |
+| Field | Status | Value |
 | --- | --- | --- |
-| Phone / WhatsApp | **PENDING** | `+60 12-345 6789` (`60123456789`) |
-| Email | **DECIDED** | `hello@alfazalaircare.com` — published, mailbox still to be confirmed by the owner |
+| Phone / WhatsApp | **CONFIRMED** | `+60 11-6983 9470` → `tel:+601169839470`, `wa.me/601169839470` |
+| Email | **PUBLISHED** | `hello@alfazalaircare.com` — inbound forwarding only; no mailbox, see below |
 | Business address | **PENDING** | none published |
+
+**Mailbox status (DNS checked 30 Nov 2026, nothing changed):** MX points at
+Namecheap e-mail forwarding (`eforward1–5.registrar-servers.com`) and SPF is
+`v=spf1 include:spf.efwd.registrar-servers.com ~all`. That accepts and forwards
+mail only if a forwarder for `hello@` exists in the Namecheap dashboard, and it
+**cannot send** — there is no mailbox, no IMAP/SMTP host and no DKIM key. Outbound
+product mail goes through Resend (`resend._domainkey` and the `send.` subdomain
+MX/SPF are already in place). DMARC is `p=none` with no reporting address.
+Full findings and the remediation options are in
+[`docs/contact-channels-2026-11-30.md`](contact-channels-2026-11-30.md).
 
 **Owner's words:** *"Phone no, address, email mein bad mein confirm krun ga."*
 
@@ -29,8 +39,10 @@ the `HVACBusiness` schema and the footer.
 2. Add the address to the `HVACBusiness` JSON-LD `address` block (currently street-level
    fields are omitted on purpose rather than guessed).
 3. Add `sameAs` / Google Business Profile URL if the owner supplies one.
-4. Re-run the build; confirm the old number appears **zero** times in the output
-   (`grep -r "60123456789" .next` should return nothing after a clean build).
+4. Re-run the build; confirm the old number appears **zero** times in the rendered
+   pages (`grep -rl "60123456789" .next/server/app --include=*.html` returns nothing).
+   The literal still sits in one JS chunk as `PLACEHOLDER_PHONE_DIGITS`, which is the
+   guard itself — that is expected and is what keeps a placeholder from ever shipping again.
 
 ---
 

@@ -33,11 +33,11 @@ export const siteConfig = {
 
   // ── Contact details ──────────────────────────────────────────────────────
   /** How the number is displayed on the page. */
-  phoneDisplay: "+60 12-345 6789",
+  phoneDisplay: "+60 11-6983 9470",
   /** E.164 format, used for tel: links and schema.org. */
-  phone: "+60123456789",
+  phone: "+601169839470",
   /** Digits only, used for wa.me deep links. */
-  whatsapp: "60123456789",
+  whatsapp: "601169839470",
   email: "hello@alfazalaircare.com",
   /**
    * Where data-protection (PDPA) enquiries are routed. Safe to publish —
@@ -94,8 +94,12 @@ export const siteUrl = siteConfig.url;
  * send every "Call us" and "WhatsApp" tap to a stranger, so while the value in
  * `siteConfig.phone` is still the placeholder, every contact link and button
  * points at the enquiry form instead, the number is not printed anywhere, and
- * `telephone` is omitted from the structured data. Replace the number in
- * `siteConfig` and all of it turns back on with no other change.
+ * `telephone` is omitted from the structured data.
+ *
+ * The owner confirmed +60 11-6983 9470 on 30 November 2026, so the guard below
+ * is now open: every call, WhatsApp and schema.org field renders. The check is
+ * deliberately kept — if this config is ever re-scaffolded, a placeholder can
+ * never reach production by accident.
  */
 const PLACEHOLDER_PHONE_DIGITS = "60123456789";
 
@@ -120,6 +124,32 @@ export function contactHref(locale: Locale = "en"): string {
 /** Where a "call" button should go: the dialler, or the enquiry form. */
 export function callHref(locale: Locale = "en"): string {
   return phoneIsPlaceholder ? contactHref(locale) : `tel:${siteConfig.phone}`;
+}
+
+/**
+ * Default subject for a plain "Email us" click. Page-specific subjects come
+ * from the dictionary (`email.service`, `email.problem`, …) so the owner can
+ * triage the inbox without opening the mail.
+ */
+export const EMAIL_DEFAULT_SUBJECT = "Website enquiry — ALFAZAL AIR CARE";
+
+/**
+ * Build a `mailto:` link with a pre-filled subject (and optional body).
+ *
+ * `URLSearchParams` encodes spaces as `+`, which several mail clients show
+ * literally in a subject line, so they are re-encoded as `%20`. Line breaks in
+ * the body are already percent-encoded by the same call.
+ */
+export function mailtoLink(
+  subject: string = EMAIL_DEFAULT_SUBJECT,
+  body?: string,
+  email: string = siteConfig.email,
+): string {
+  const params = new URLSearchParams();
+  if (subject) params.set("subject", subject);
+  if (body) params.set("body", body);
+  const query = params.toString().replace(/\+/g, "%20");
+  return query ? `mailto:${email}?${query}` : `mailto:${email}`;
 }
 
 export const DEFAULT_WHATSAPP_MESSAGE =

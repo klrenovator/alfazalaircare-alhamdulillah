@@ -4,6 +4,7 @@ import {
   ArrowRight,
   Check,
   ClipboardList,
+  Mail,
   Phone,
   ShieldCheck,
   Stethoscope,
@@ -23,7 +24,7 @@ import { dictionaries } from "@/lib/i18n/dictionary";
 import type { Locale } from "@/lib/i18n/config";
 import { href } from "@/lib/i18n/routes";
 import type { ProblemContent } from "@/lib/content/types";
-import { publishedPhone, telLink, whatsappLink } from "@/lib/site";
+import { mailtoLink, publishedPhone, telLink, whatsappLink } from "@/lib/site";
 import {
   faqPageSchema,
   getBreadcrumbSchema,
@@ -127,7 +128,7 @@ export function ProblemDetailPage({
           { name: problem.name[locale] },
         ]}
       >
-        <div className="flex flex-col gap-2.5 sm:flex-row">
+        <div className="flex flex-col gap-2.5 sm:flex-row sm:flex-wrap sm:items-center">
           <Button asChild variant="light" size="lg">
             <a
               href={whatsappLink(`${t.whatsapp.problem} ${problem.name[locale]}`, locale)}
@@ -144,6 +145,13 @@ export function ProblemDetailPage({
               {publishedPhone || t.nav.contact}
             </a>
           </Button>
+          <a
+            href={mailtoLink(`${problem.name[locale]}: ${t.email.problem}`, t.email.body)}
+            className="inline-flex h-11 items-center gap-1.5 px-1 text-[13px] font-semibold text-white/80 underline decoration-white/30 underline-offset-4 transition hover:text-white hover:decoration-white"
+          >
+            <Mail aria-hidden className="size-4" />
+            {t.header.emailUs}
+          </a>
         </div>
       </PageHeader>
 
@@ -321,6 +329,14 @@ export function ProblemDetailPage({
                   <a href={telLink(locale)}>
                     <Phone aria-hidden />
                     {publishedPhone || t.nav.contact}
+                  </a>
+                </Button>
+                <Button asChild variant="ghost" size="lg" className="w-full">
+                  <a
+                    href={mailtoLink(`${problem.name[locale]}: ${t.email.problem}`, t.email.body)}
+                  >
+                    <Mail aria-hidden />
+                    {t.actions.email}
                   </a>
                 </Button>
               </div>

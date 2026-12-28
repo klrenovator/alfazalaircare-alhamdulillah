@@ -38,7 +38,7 @@ export function getOrganizationSchema() {
       height: 512,
     },
     email: siteConfig.email,
-    // Omitted while the number is unconfirmed; see lib/site.ts.
+    // Published once `siteConfig.phone` stops being the scaffold placeholder (lib/site.ts).
     ...(phoneIsPlaceholder ? {} : { telephone: siteConfig.phone }),
     sameAs: Object.values(siteConfig.socials).filter(Boolean),
   };

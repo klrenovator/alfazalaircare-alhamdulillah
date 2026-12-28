@@ -3,6 +3,7 @@ import {
   ArrowLeft,
   ArrowRight,
   CheckCircle2,
+  Mail,
   MapPin,
   Phone,
   ShieldCheck,
@@ -40,7 +41,7 @@ import {
 import { href } from "@/lib/i18n/routes";
 import { dictionaries } from "@/lib/i18n/dictionary";
 import type { Locale } from "@/lib/i18n/config";
-import { coverageGroups, whatsappLink } from "@/lib/site";
+import { coverageGroups, mailtoLink, whatsappLink } from "@/lib/site";
 
 type TierRow = {
   id: string;
@@ -513,6 +514,12 @@ export function BulkServicePage({
                   <Phone className="size-4" />
                   {u.quotationCta}
                 </Link>
+              </Button>
+              <Button asChild variant="ghost">
+                <a href={mailtoLink(t.email.quote, t.email.body)}>
+                  <Mail aria-hidden className="size-4" />
+                  {t.actions.email}
+                </a>
               </Button>
             </div>
           </div>

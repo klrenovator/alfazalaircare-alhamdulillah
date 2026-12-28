@@ -1,7 +1,7 @@
 "use client";
 
 import * as React from "react";
-import { CheckCircle2, Loader2, Send, ShieldCheck } from "lucide-react";
+import { CheckCircle2, Loader2, Mail, Send, ShieldCheck } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
@@ -17,8 +17,9 @@ import {
   type BulkQuoteApiResponse,
 } from "@/lib/bulk-quote-options";
 import { bulkFormCopy } from "@/lib/content/bulk-servicing";
+import { dictionaries } from "@/lib/i18n/dictionary";
 import type { Locale } from "@/lib/i18n/config";
-import { publishedPhone, whatsappLink } from "@/lib/site";
+import { mailtoLink, publishedPhone, whatsappLink } from "@/lib/site";
 import { track, type EventName } from "@/lib/analytics";
 import { readStoredConsent } from "@/lib/consent";
 
@@ -86,6 +87,7 @@ export function BulkQuoteForm({
   defaultAcType?: "wall" | "cassette";
 }) {
   const c = bulkFormCopy[locale];
+  const d = dictionaries[locale];
   const blank: FormValues = { ...initialValues, acType: defaultAcType };
   const [values, setValues] = React.useState<FormValues>(blank);
   const [errors, setErrors] = React.useState<Record<string, string>>({});
@@ -510,6 +512,12 @@ export function BulkQuoteForm({
           >
             <WhatsAppIcon className="size-4 text-[#1faa53]" />
             {c.whatsappFallback}
+          </a>
+        </Button>
+        <Button asChild variant="ghost" size="lg" className="w-full sm:w-auto">
+          <a href={mailtoLink(d.email.bulk, whatsappMessage(values, "", locale))}>
+            <Mail aria-hidden />
+            {c.emailFallback}
           </a>
         </Button>
       </div>

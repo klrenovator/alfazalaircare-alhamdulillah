@@ -1229,6 +1229,7 @@ export interface BulkFormCopy {
   successBody: string;
   successAgain: string;
   whatsappFallback: string;
+  emailFallback: string;
   errorBody: string;
   privacy: string;
   optional: string;
@@ -1277,6 +1278,7 @@ const enForm: BulkFormCopy = {
     "Your bulk quotation request is with our team. We reply during working hours (Mon–Sat 9am–7pm) with the next questions and a written quotation.",
   successAgain: "Submit another request",
   whatsappFallback: "Continue on WhatsApp",
+  emailFallback: "Continue by email",
   errorBody: "Something went wrong. Please try again, or WhatsApp us directly.",
   privacy: "Your details are used only to prepare this quotation and are never sold or shared.",
   optional: "optional",
@@ -1353,6 +1355,7 @@ const msForm: BulkFormCopy = {
     "Permintaan sebut harga pukal anda sudah sampai kepada pasukan kami. Kami membalas pada waktu bekerja (Isnin–Sabtu 9 pagi–7 malam) dengan soalan seterusnya dan sebut harga bertulis.",
   successAgain: "Hantar permintaan lain",
   whatsappFallback: "Teruskan di WhatsApp",
+  emailFallback: "Teruskan melalui e-mel",
   errorBody: "Ada masalah. Sila cuba lagi, atau WhatsApp kami terus.",
   privacy: "Maklumat anda digunakan hanya untuk menyediakan sebut harga ini dan tidak pernah dijual atau dikongsi.",
   optional: "pilihan",
@@ -1428,6 +1431,7 @@ const zhForm: BulkFormCopy = {
     "您的批量报价请求已交给我们的团队。我们会在工作时间（周一至周六 上午9点–晚上7点）回复，附上需要进一步确认的问题与书面报价。",
   successAgain: "再提交一次",
   whatsappFallback: "在 WhatsApp 继续",
+  emailFallback: "改用电子邮件继续",
   errorBody: "出了点问题。请再试一次，或直接用 WhatsApp 联络我们。",
   privacy: "您的资料只用于准备这份报价，绝不出售或外传。",
   optional: "选填",

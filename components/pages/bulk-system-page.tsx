@@ -5,6 +5,7 @@ import {
   Check,
   CheckCircle2,
   Info,
+  Mail,
   MapPin,
   Phone,
   ShieldCheck,
@@ -32,7 +33,7 @@ import { graph, getBreadcrumbSchema, getFaqSchema, getServiceSchema } from "@/li
 import { href } from "@/lib/i18n/routes";
 import { dictionaries } from "@/lib/i18n/dictionary";
 import type { Locale } from "@/lib/i18n/config";
-import { coverageGroups, whatsappLink } from "@/lib/site";
+import { coverageGroups, mailtoLink, whatsappLink } from "@/lib/site";
 
 /**
  * Bulk pricing for one equipment system.
@@ -496,6 +497,12 @@ export function BulkSystemPage({
                   <Phone className="size-4" />
                   {c.quoteCta}
                 </Link>
+              </Button>
+              <Button asChild variant="ghost">
+                <a href={mailtoLink(t.email.quote, t.email.body)}>
+                  <Mail aria-hidden className="size-4" />
+                  {t.actions.email}
+                </a>
               </Button>
             </div>
           </div>

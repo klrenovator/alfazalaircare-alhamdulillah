@@ -1,7 +1,7 @@
 "use client";
 
 import * as React from "react";
-import { CheckCircle2, Loader2, Send, ShieldCheck } from "lucide-react";
+import { CheckCircle2, Loader2, Mail, Send, ShieldCheck } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
@@ -21,7 +21,7 @@ import {
 import { dictionaries } from "@/lib/i18n/dictionary";
 import { track } from "@/lib/analytics";
 import type { Locale } from "@/lib/i18n/config";
-import { publishedPhone, whatsappLink } from "@/lib/site";
+import { mailtoLink, publishedPhone, whatsappLink } from "@/lib/site";
 import { cn } from "@/lib/utils";
 
 interface QuoteFormProps {
@@ -374,6 +374,12 @@ export function QuoteForm({
             </a>
           </Button>
         ) : null}
+        <Button asChild size="lg" variant="ghost" className="w-full sm:w-auto">
+          <a href={mailtoLink(t.email.quote, t.email.body)}>
+            <Mail aria-hidden />
+            {t.form.emailFallback}
+          </a>
+        </Button>
       </div>
 
       <p

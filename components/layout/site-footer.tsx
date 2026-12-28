@@ -9,7 +9,7 @@ import { services } from "@/lib/content";
 import { dictionaries } from "@/lib/i18n/dictionary";
 import type { Locale } from "@/lib/i18n/config";
 import { href, type RouteKey } from "@/lib/i18n/routes";
-import { publishedPhone, siteConfig, telLink, whatsappLink } from "@/lib/site";
+import { mailtoLink, publishedPhone, siteConfig, telLink, whatsappLink } from "@/lib/site";
 
 const year = new Date().getFullYear();
 
@@ -74,6 +74,17 @@ export function SiteFooter({ locale }: { locale: Locale }) {
                 {publishedPhone || t.nav.contact}
               </a>
             </Button>
+            <Button
+              asChild
+              size="lg"
+              variant="ghost"
+              className="text-white/85 hover:bg-white/10 hover:text-white"
+            >
+              <a href={mailtoLink(t.email.general, t.email.body)}>
+                <Mail aria-hidden />
+                {t.footer.ctaEmail}
+              </a>
+            </Button>
           </div>
         </div>
 
@@ -127,7 +138,7 @@ export function SiteFooter({ locale }: { locale: Locale }) {
               )}
               <li>
                 <a
-                  href={`mailto:${siteConfig.email}`}
+                  href={mailtoLink(t.email.general, t.email.body)}
                   className="group inline-flex items-center gap-3 break-all text-white/75 transition hover:text-white"
                 >
                   <span className="inline-flex size-8 shrink-0 items-center justify-center rounded-lg bg-white/8 ring-1 ring-white/10 transition group-hover:bg-white/15">

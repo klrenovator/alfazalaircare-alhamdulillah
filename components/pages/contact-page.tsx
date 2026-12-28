@@ -7,7 +7,7 @@ import { Button } from "@/components/ui/button";
 import { dictionaries } from "@/lib/i18n/dictionary";
 import type { Locale } from "@/lib/i18n/config";
 import { href } from "@/lib/i18n/routes";
-import { publishedPhone, siteConfig, telLink, whatsappLink } from "@/lib/site";
+import { mailtoLink, publishedPhone, siteConfig, telLink, whatsappLink } from "@/lib/site";
 
 const copy = {
   en: {
@@ -148,7 +148,7 @@ export function ContactPage({
             )}
 
             <a
-              href={`mailto:${siteConfig.email}`}
+              href={mailtoLink(t.email.general, t.email.body)}
               className="group flex items-start gap-3 rounded-2xl border border-border bg-white p-4 transition hover:border-brand-200 hover:shadow-soft"
             >
               <span className="inline-flex size-10 shrink-0 items-center justify-center rounded-xl bg-brand-50 text-brand-700 ring-1 ring-brand-100">
@@ -213,16 +213,24 @@ export function ContactPage({
               <MessageSquare aria-hidden className="size-3.5" />
               {c.formNote}
             </p>
-            <Button asChild variant="ghost" size="sm" className="mt-2 px-0">
-              <a
-                href={whatsappLink(t.whatsapp.general, locale)}
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                <WhatsAppIcon className="size-3.5 text-[#1faa53]" />
-                {t.actions.whatsapp}
-              </a>
-            </Button>
+            <div className="mt-2 flex flex-wrap items-center gap-x-4 gap-y-1">
+              <Button asChild variant="ghost" size="sm" className="px-0">
+                <a
+                  href={whatsappLink(t.whatsapp.general, locale)}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <WhatsAppIcon className="size-3.5 text-[#1faa53]" />
+                  {t.actions.whatsapp}
+                </a>
+              </Button>
+              <Button asChild variant="ghost" size="sm" className="px-0">
+                <a href={mailtoLink(t.email.general, t.email.body)}>
+                  <Mail aria-hidden className="size-3.5 text-brand-700" />
+                  {t.actions.email}
+                </a>
+              </Button>
+            </div>
           </div>
         </div>
       </section>
