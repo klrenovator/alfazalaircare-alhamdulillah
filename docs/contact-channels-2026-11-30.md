@@ -129,6 +129,11 @@ destination inbox you entered in Namecheap **and its spam folder**. If nothing
 arrives within a few minutes, the alias or the destination address is missing or
 wrong in the Namecheap dashboard — the site cannot fix that from code.
 
+**Confirmed 30 Nov 2026:** the owner tested a mail to `hello@` and it arrived, and
+the three Vercel variables (`RESEND_API_KEY`, `QUOTE_NOTIFY_EMAIL`,
+`QUOTE_FROM_EMAIL`) are set, so the site's own form notifications now leave through
+Resend. Both quote forms were tested end to end.
+
 So today:
 
 * **Inbound** — mail to `hello@` is accepted by the forwarder only if an alias for
