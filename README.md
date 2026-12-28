@@ -238,8 +238,14 @@ footer, sitemap and the quote form) and a non-blocking consent strip for
   anchor per target per language, and `components/seo/related-links.tsx` /
   `see-also.tsx` render them. `npm run qa:links` (needs `npm start` on :3310)
   fails if any sitemap URL has no inbound link, fewer than two contextual
-  inbound links, or a "click here" anchor. The reasoning and thresholds are in
-  [docs/seo/enterprise-seo-architecture-2026-11-30.md](docs/seo/enterprise-seo-architecture-2026-11-30.md).
+  inbound links, or a "click here" anchor. `npm run qa:quality` scores every
+  page out of 100 (`lib/seo/quality-rubric.json`) and fails on hard blockers —
+  noindex, duplicate titles, missing hreflang, English leaking into `/ms/`, a
+  price that is not on the owner's sheet — regardless of the score. The
+  reasoning and thresholds are in
+  [docs/seo/enterprise-seo-architecture-2026-11-30.md](docs/seo/enterprise-seo-architecture-2026-11-30.md),
+  [docs/seo/internal-linking-p0.md](docs/seo/internal-linking-p0.md) and
+  [docs/seo/quality-engine.md](docs/seo/quality-engine.md).
 
 ## Search and the aircon assistant
 
