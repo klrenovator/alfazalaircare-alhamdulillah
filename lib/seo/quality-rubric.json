@@ -1,0 +1,44 @@
+{
+  "version": "1.0",
+  "publishThreshold": 85,
+  "weights": {
+    "intent": 15,
+    "uniqueness": 20,
+    "technical": 15,
+    "metadata": 10,
+    "internalLinks": 10,
+    "language": 10,
+    "schema": 5,
+    "faqs": 5,
+    "cta": 5,
+    "accuracy": 5
+  },
+  "thresholds": {
+    "minWords": 300,
+    "minWordsHub": 120,
+    "maxSimilarity": 0.35,
+    "minInbound": 2,
+    "minOutbound": 5,
+    "minFaqs": 3,
+    "titleMin": 25,
+    "titleMax": 62,
+    "descriptionMin": 70,
+    "descriptionMax": 165,
+    "cjkRatio": 0.3,
+    "answerFirstWords": 300
+  },
+  "blockers": [
+    "not-200",
+    "canonical-mismatch",
+    "noindex",
+    "duplicate-title",
+    "duplicate-description",
+    "hreflang-incomplete",
+    "lang-mismatch",
+    "english-leak",
+    "unapproved-price",
+    "orphan",
+    "invalid-jsonld",
+    "contact-mismatch"
+  ]
+}
