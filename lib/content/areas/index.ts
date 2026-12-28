@@ -1,4 +1,5 @@
-import type { AreaContent } from "@/lib/content/types";
+import type { AreaContent, Faq } from "@/lib/content/types";
+import type { Locale } from "@/lib/i18n/config";
 
 import { bukitBintang, kualaLumpurCity } from "@/lib/content/areas/kl-core";
 import {
@@ -240,6 +241,72 @@ export function getArea(slug: string): AreaContent | undefined {
 
 /** Only confirmed areas are generated — see AreaContent.confirmed. */
 export const publishedAreas = areas.filter((area) => area.confirmed);
+
+/**
+ * Every area page has to answer at least three questions in FAQPage schema.
+ *
+ * The hand-written pairs are the local ones — the letter of the estate, which
+ * blocks take a ladder. Where a page carries fewer than three, these fill the
+ * gap from the area's own data: what the building needs before the van
+ * arrives, which fault is more common here, and which unit types dominate.
+ * Nothing below invents a fact the page does not already state.
+ */
+const accessQuestion: Record<Locale, (name: string) => string> = {
+  en: (name) => `What does the building need before you arrive in ${name}?`,
+  ms: (name) => `Apa yang perlu disediakan oleh bangunan sebelum kami tiba di ${name}?`,
+  zh: (name) => `${name}的楼宇在你们上门之前需要办哪些手续？`,
+};
+
+const faultQuestion: Record<Locale, (name: string) => string> = {
+  en: (name) => `Which faults come up more often in ${name}?`,
+  ms: (name) => `Kerosakan apa yang lebih kerap berlaku di ${name}?`,
+  zh: (name) => `${name}更常见的是哪些故障？`,
+};
+
+const unitQuestion: Record<Locale, (name: string) => string> = {
+  en: (name) => `Which unit types do you meet most in ${name}?`,
+  ms: (name) => `Jenis unit apa yang paling banyak kami temui di ${name}?`,
+  zh: (name) => `${name}最常见的机组类型有哪些？`,
+};
+
+export function areaFaqs(area: AreaContent, locale: Locale): Faq[] {
+  const written = area.faqs?.[locale] ?? [];
+  if (written.length >= 3) return written;
+
+  const end = locale === "zh" ? "。" : ".";
+  const connector = locale === "zh" ? "；" : "; ";
+  const list = locale === "zh" ? "、" : ", ";
+  const strip = (line: string) => line.trim().replace(/[.;。；]+$/, "");
+  const name = area.name[locale];
+
+  const pool: Faq[] = [];
+
+  const access = (area.access?.[locale] ?? []).slice(0, 2);
+  if (access.length) {
+    pool.push({
+      question: accessQuestion[locale](name),
+      answer: access.map(strip).join(connector) + end,
+    });
+  }
+
+  const issue = area.localIssues?.[locale]?.[0];
+  if (issue) {
+    pool.push({
+      question: faultQuestion[locale](name),
+      answer: `${strip(issue.title)}: ${strip(issue.body)}${end}`,
+    });
+  }
+
+  const buildings = (area.buildings?.[locale] ?? []).slice(0, 4);
+  if (buildings.length) {
+    pool.push({
+      question: unitQuestion[locale](name),
+      answer: buildings.map(strip).join(list) + end,
+    });
+  }
+
+  return [...written, ...pool.slice(0, 3 - written.length)];
+}
 
 /** Look up several slugs at once, skipping any that are not published. */
 export function getNearbyAreas(slugs: string[]): AreaContent[] {

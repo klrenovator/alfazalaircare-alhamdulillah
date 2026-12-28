@@ -7,7 +7,8 @@ import { HomeCta } from "@/components/sections/home-cta";
 import { JsonLd } from "@/components/json-ld";
 import { Button } from "@/components/ui/button";
 import { QuoteForm } from "@/components/quote-form";
-import { hpPageCopy, hpPageMeta, type HpPageKey } from "@/lib/content/hp-pages";
+import { hpPageCopy, hpPageMeta, hpSingleKeys, type HpPageKey } from "@/lib/content/hp-pages";
+import { hpSingleMeta, type HpSingleKey } from "@/lib/content/hp-single";
 import { unitSystems } from "@/lib/content/unit-systems";
 import { bandBulkTiers, bandById, rowsForBand } from "@/lib/pricing/hp-bands";
 import {
@@ -36,6 +37,8 @@ const ui = {
     bandFacts: "This band at a glance",
     servicing: "Normal servicing",
     wash: "Chemical wash",
+    compareWith: "The other size in this band",
+    bulkRates: "Bulk rates for this size",
   },
   ms: {
     parent: { wall: "Servis unit dinding", cassette: "Servis cassette siling" },
@@ -49,6 +52,8 @@ const ui = {
     bandFacts: "Kelas ini secara ringkas",
     servicing: "Servis biasa",
     wash: "Cuci kimia",
+    compareWith: "Saiz lain dalam kelas ini",
+    bulkRates: "Kadar pukal untuk saiz ini",
   },
   zh: {
     parent: { wall: "壁挂机保养", cassette: "天花卡式机保养" },
@@ -62,6 +67,8 @@ const ui = {
     bandFacts: "这一档一览",
     servicing: "常规保养",
     wash: "化学清洗",
+    compareWith: "同一档中的另一个型号",
+    bulkRates: "此型号的批量价格",
   },
 } as const;
 
@@ -71,6 +78,22 @@ export function HpPage({ locale, pageKey }: { locale: Locale; pageKey: HpPageKey
   if (!band) throw new Error(`Unknown HP band: ${meta.bandId}`);
   /** A single-HP page names that size; a band page names the band. */
   const bandLabel = meta.label ?? band.label;
+  /*
+   * A single-HP page is a capacity page, not a second copy of its band page.
+   * Before this flag the two pages inside a band were 70–73 % the same text:
+   * the band's "what this is sized for" essay, its servicing rhythm and its bulk
+   * ladder were repeated word for word on every size. They now live on the band
+   * page, which the size page links to; the size page keeps what is actually
+   * about that size — its own prices, timings, questions and links.
+   */
+  const isSingle = Boolean(meta.label);
+  const singleMeta = isSingle ? hpSingleMeta[pageKey as HpSingleKey] : null;
+  const sibling = singleMeta
+    ? (hpSingleKeys.find((key) => {
+        const other = hpSingleMeta[key];
+        return other.band === singleMeta.band && other.label !== singleMeta.label;
+      }) ?? null)
+    : null;
 
   const c = hpPageCopy[pageKey][locale];
   const t = dictionaries[locale];
@@ -245,7 +268,28 @@ export function HpPage({ locale, pageKey }: { locale: Locale; pageKey: HpPageKey
         </div>
       </section>
 
-      {tiers ? (
+      {isSingle ? (
+        <div className="container-page flex flex-wrap items-center gap-x-5 gap-y-2 border-b border-border pb-6 text-[13px]">
+          <Link
+            href={href(locale, meta.system === "cassette" ? "bulkCassette" : "bulkWall")}
+            className="inline-flex items-center gap-1.5 font-semibold text-brand-800 transition hover:text-brand-900"
+          >
+            {u.bulkRates}
+            <ArrowRight className="size-3.5" aria-hidden />
+          </Link>
+          {sibling ? (
+            <Link
+              href={href(locale, hpSingleMeta[sibling].route)}
+              className="inline-flex items-center gap-1.5 font-semibold text-ink-600 transition hover:text-brand-800"
+            >
+              {u.compareWith}: {hpSingleMeta[sibling].label}
+              <ArrowRight className="size-3" aria-hidden />
+            </Link>
+          ) : null}
+        </div>
+      ) : null}
+
+      {tiers && !isSingle ? (
         <section className="bg-white py-12 sm:py-14 lg:py-16">
           <div className="container-page">
             <SectionHeading title={c.bulkTitle} description={c.bulkBody} />
@@ -314,6 +358,7 @@ export function HpPage({ locale, pageKey }: { locale: Locale; pageKey: HpPageKey
         </section>
       ) : null}
 
+      {!isSingle ? (
       <section className="border-y border-border bg-muted/30 py-12 sm:py-14 lg:py-16">
         <div className="container-page">
           <SectionHeading title={c.useTitle} description={c.useIntro} />
@@ -328,6 +373,7 @@ export function HpPage({ locale, pageKey }: { locale: Locale; pageKey: HpPageKey
           </div>
         </div>
       </section>
+      ) : null}
 
       <section className="bg-white py-12 sm:py-14 lg:py-16">
         <div className="container-page grid gap-10 lg:grid-cols-2">
@@ -342,20 +388,22 @@ export function HpPage({ locale, pageKey }: { locale: Locale; pageKey: HpPageKey
               ))}
             </dl>
           </div>
-          <div>
-            <SectionHeading title={c.rhythmTitle} align="left" />
-            <div className="mt-6 space-y-4">
-              {c.rhythm.map((paragraph) => (
-                <p key={paragraph.slice(0, 40)} className="text-[13.5px] leading-relaxed text-ink-600">
-                  {paragraph}
+          {!isSingle ? (
+            <div>
+              <SectionHeading title={c.rhythmTitle} align="left" />
+              <div className="mt-6 space-y-4">
+                {c.rhythm.map((paragraph) => (
+                  <p key={paragraph.slice(0, 40)} className="text-[13.5px] leading-relaxed text-ink-600">
+                    {paragraph}
+                  </p>
+                ))}
+                <p className="flex items-start gap-2.5 rounded-xl border border-border bg-muted/20 p-4 text-[13px] leading-relaxed text-ink-600">
+                  <ShieldCheck aria-hidden className="mt-0.5 size-4 shrink-0 text-brand-700" />
+                  {c.warranty}
                 </p>
-              ))}
-              <p className="flex items-start gap-2.5 rounded-xl border border-border bg-muted/20 p-4 text-[13px] leading-relaxed text-ink-600">
-                <ShieldCheck aria-hidden className="mt-0.5 size-4 shrink-0 text-brand-700" />
-                {c.warranty}
-              </p>
+              </div>
             </div>
-          </div>
+          ) : null}
         </div>
       </section>
 

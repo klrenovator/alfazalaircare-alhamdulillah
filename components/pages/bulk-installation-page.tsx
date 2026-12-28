@@ -252,6 +252,21 @@ export function BulkInstallationPage({
         </div>
       </section>
 
+      {/* What this kind of installation actually involves — the part that is
+          not the same on the hub page and the two system pages. */}
+      <section className="bg-white py-12 sm:py-14 lg:py-16">
+        <div className="container-page max-w-3xl">
+          <SectionHeading title={c.angleTitle} align="left" />
+          <div className="mt-5 space-y-4">
+            {c.angle.map((paragraph) => (
+              <p key={paragraph.slice(0, 40)} className="text-[14.5px] leading-relaxed text-ink-600">
+                {paragraph}
+              </p>
+            ))}
+          </div>
+        </div>
+      </section>
+
       {/* Inclusions */}
       <section className="border-y border-border bg-muted/20 py-12 sm:py-14 lg:py-16">
         <div className="container-page grid gap-6 lg:grid-cols-2">
