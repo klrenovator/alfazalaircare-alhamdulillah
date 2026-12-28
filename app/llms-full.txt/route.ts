@@ -9,6 +9,7 @@ import {
   errorCodeEntries,
   brandServiceEntries,
   brandAreaEntries,
+  subLocationEntries,
   problemEntries,
   serviceEntries,
   areaEntries,
@@ -140,6 +141,13 @@ export function GET() {
     "",
   );
   lines.push(...brandAreaEntries("en").flatMap(block));
+
+  lines.push("## Sub-locations", "");
+  lines.push(
+    "The named places inside each area — the taman, the shop-lot row, the block cluster a customer actually names on the phone.",
+    "",
+  );
+  lines.push(...subLocationEntries("en").flatMap(block));
 
   lines.push("## Error codes by brand", "");
   lines.push(

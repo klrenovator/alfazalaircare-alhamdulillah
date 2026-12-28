@@ -26,6 +26,7 @@ import {
   areaServiceKeys,
   type AreaServiceKey,
 } from "@/lib/content/area-services";
+import { subLocationHref, subLocationsForArea } from "@/lib/content/sub-locations";
 
 const copy = {
   en: {
@@ -253,6 +254,30 @@ export function AreaServicePage({
                   </ul>
                 </div>
               </div>
+
+              {subLocationsForArea(area.slug).length ? (
+                <div className="mt-10">
+                  <h2 className="font-display text-xl font-bold text-ink-950">
+                    {locale === "zh"
+                      ? `这一带的具体地点`
+                      : locale === "ms"
+                        ? `Tempat dalam kawasan ini`
+                        : `Places we cover in this area`}
+                  </h2>
+                  <ul className="mt-4 flex flex-wrap gap-2">
+                    {subLocationsForArea(area.slug).map((place) => (
+                      <li key={place.slug}>
+                        <Link
+                          href={subLocationHref(locale, area.slug, place.slug)}
+                          className="inline-flex rounded-lg border border-border bg-white px-3 py-1.5 text-[12.5px] font-medium text-ink-700 transition hover:border-brand-200 hover:text-brand-700"
+                        >
+                          {place.name}
+                        </Link>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              ) : null}
 
               <h2 className="mt-10 font-display text-xl font-bold text-ink-950">{page.faqTitle}</h2>
               <FaqList items={page.faqs} />

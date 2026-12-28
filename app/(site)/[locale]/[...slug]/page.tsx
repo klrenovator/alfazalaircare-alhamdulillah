@@ -58,6 +58,12 @@ import { AreaServicePage } from "@/components/pages/area-service-page";
 import { BrandErrorCodesPage } from "@/components/pages/brand-error-codes-page";
 import { BrandServicePage } from "@/components/pages/brand-service-page";
 import { BrandAreaPage } from "@/components/pages/brand-area-page";
+import { SubLocationPage } from "@/components/pages/sub-location-page";
+import {
+  getSubLocation,
+  subLocationCopy,
+  subLocationPairs,
+} from "@/lib/content/sub-locations";
 import {
   brandAreaCopy,
   brandAreaPairs,
@@ -122,6 +128,7 @@ type PageKind =
   | { kind: "errorCodes"; slug: string }
   | { kind: "brandService"; slug: string; service: AreaServiceKey }
   | { kind: "brandArea"; area: string; slug: string }
+  | { kind: "subLocation"; area: string; slug: string }
   | { kind: "blog" }
   | { kind: "blogPage"; page: number }
   | { kind: "post"; slug: string }
@@ -289,6 +296,11 @@ function resolve(locale: Locale, slug: string[]): PageKind | null {
       if (nested?.confirmed && brandBySlug[sub]?.confirmed && hasBrandAreas(sub)) {
         return { kind: "brandArea", area: candidate, slug: sub };
       }
+      /* Sub-location: <areas-prefix>/<area>/<place-slug> — a place named in that
+         area's own content, so the last resort branch is also the narrowest. */
+      if (nested?.confirmed && getSubLocation(candidate, sub)) {
+        return { kind: "subLocation", area: candidate, slug: sub };
+      }
       return null;
     }
     const area = getArea(areaSlug);
@@ -372,6 +384,13 @@ export function generateStaticParams() {
 
     for (const area of publishedAreas) {
       params.push({ locale, slug: [routes.serviceAreas[locale], area.slug] });
+      for (const pair of subLocationPairs()) {
+        params.push({
+          locale,
+          slug: [routes.serviceAreas[locale], pair.area.slug, pair.place.slug],
+        });
+      }
+
       for (const pair of brandAreaPairs()) {
         params.push({
           locale,
@@ -405,6 +424,7 @@ const staticMeta: Record<
     | "errorCodes"
     | "brandService"
     | "brandArea"
+    | "subLocation"
     | "category"
     | "brand"
     | "unitSystem"
@@ -871,6 +891,32 @@ export async function generateMetadata({
         ]),
       });
     }
+    case "subLocation": {
+      const area = getArea(page.area);
+      const place = getSubLocation(page.area, page.slug);
+      if (!area || !place) return {};
+      const copy = subLocationCopy(area, place, locale);
+      return localizedMetadata({
+        locale,
+        key: "serviceAreas",
+        title: copy.h1,
+        description: serpDescription({
+          primary: copy.lead,
+          fallback: areaDescriptionFallback[locale],
+        }),
+        pathOverride: `${routes.serviceAreas[locale]}/${area.slug}/${place.slug}`,
+        languagesOverride: Object.fromEntries([
+          ...locales.map((entry) => [
+            localeMeta[entry].hreflang,
+            `${siteUrl}/${entry === "en" ? "" : `${entry}/`}${routes.serviceAreas[entry]}/${area.slug}/${place.slug}`,
+          ]),
+          [
+            "x-default",
+            `${siteUrl}/${routes.serviceAreas.en}/${area.slug}/${place.slug}`,
+          ],
+        ]),
+      });
+    }
     case "brandArea": {
       const area = getArea(page.area);
       const brand = brandBySlug[page.slug];
@@ -1099,6 +1145,12 @@ export default async function InnerPage({
       const brand = brandBySlug[page.slug];
       if (!brand) notFound();
       return <BrandErrorCodesPage locale={locale} brand={brand} />;
+    }
+    case "subLocation": {
+      const area = getArea(page.area);
+      const place = getSubLocation(page.area, page.slug);
+      if (!area || !place) notFound();
+      return <SubLocationPage locale={locale} area={area} place={place} />;
     }
     case "brandArea": {
       const area = getArea(page.area);

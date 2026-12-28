@@ -12,6 +12,7 @@ import { areaServiceKeys, areaServiceSlug } from "@/lib/content/area-services";
 import { errorCodePairs, errorCodeSlugs } from "@/lib/content/brand-error-codes";
 import { brandServicePairs } from "@/lib/content/brand-services";
 import { brandAreaPairs } from "@/lib/content/brand-areas";
+import { subLocationPairs } from "@/lib/content/sub-locations";
 
 /**
  * Trilingual sitemap with `xhtml:link` alternates.
@@ -363,6 +364,28 @@ export default function sitemap(): MetadataRoute.Sitemap {
         lastModified: now,
         changeFrequency: "monthly",
         priority: 0.68,
+        alternates: { languages },
+      });
+    }
+  }
+
+  // Sub-locations — the named places inside an area, under the area page.
+  for (const { area, place } of subLocationPairs()) {
+    const languages: Record<string, string> = {};
+    for (const locale of locales) {
+      const prefix = locale === "en" ? "" : `/${locale}`;
+      languages[localeMeta[locale].hreflang] =
+        `${siteUrl}${prefix}/${routes.serviceAreas[locale]}/${area.slug}/${place.slug}`;
+    }
+    languages["x-default"] = `${siteUrl}/${routes.serviceAreas.en}/${area.slug}/${place.slug}`;
+
+    for (const locale of locales) {
+      const prefix = locale === "en" ? "" : `/${locale}`;
+      entries.push({
+        url: `${siteUrl}${prefix}/${routes.serviceAreas[locale]}/${area.slug}/${place.slug}`,
+        lastModified: now,
+        changeFrequency: "monthly",
+        priority: 0.62,
         alternates: { languages },
       });
     }

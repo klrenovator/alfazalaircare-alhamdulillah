@@ -19,6 +19,7 @@ import { guidesForArea } from "@/lib/content/guides";
 import { areaFaqs, getNearbyAreas } from "@/lib/content/areas";
 import { areaServiceCopy, areaServiceHref, areaServiceKeys } from "@/lib/content/area-services";
 import { brandAreaHref, brandsForArea } from "@/lib/content/brand-areas";
+import { subLocationHref, subLocationsForArea } from "@/lib/content/sub-locations";
 import { anchorFor } from "@/lib/seo/anchors";
 import {
   premisesRowLabel,
@@ -323,6 +324,31 @@ export function AreaDetailPage({
                   ))}
                 </ul>
               </div>
+
+              {/* Wave 1: sub-locations named inside this area. */}
+              {subLocationsForArea(area.slug).length ? (
+                <div className="mt-6 rounded-2xl border border-border bg-muted/30 p-5">
+                  <h2 className="font-display text-[15px] font-bold text-ink-950">
+                    {locale === "zh"
+                      ? `${area.name[locale]}一带的具体地点`
+                      : locale === "ms"
+                        ? `Tempat dalam ${area.name[locale]}`
+                        : `Places inside ${area.name[locale]}`}
+                  </h2>
+                  <ul className="mt-3 flex flex-wrap gap-2">
+                    {subLocationsForArea(area.slug).map((place) => (
+                      <li key={place.slug}>
+                        <Link
+                          href={subLocationHref(locale, area.slug, place.slug)}
+                          className="inline-flex rounded-lg border border-border bg-white px-3 py-1.5 text-[12.5px] font-medium text-ink-700 transition hover:border-brand-200 hover:text-brand-700"
+                        >
+                          {place.name}
+                        </Link>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              ) : null}
 
               {/* Wave 1: brand × area pages live under this area. */}
               {brandsForArea(area.slug).length ? (
