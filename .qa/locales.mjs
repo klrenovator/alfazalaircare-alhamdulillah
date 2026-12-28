@@ -18,29 +18,13 @@
  *
  *   node .qa/locales.mjs
  */
+import { LEAKS, alternatesOf, localeOf, textOf } from "./lib/page-text.mjs";
+
 const BASE = "http://127.0.0.1:3310";
 const SITE = "https://www.alfazalaircare.com";
 
-/** English UI phrases that must never appear on an MS or ZH page. */
-const LEAKS = [
-  "Guides for this service",
-  "Read this before you book a repair",
-  "Guides for this kind of building",
-  "Before you book in this area",
-  "Guides worth reading first",
-  "Read before you choose",
-  "Guides for this system",
-  "Read before you book",
-  "Read the job before you book it",
-  "More guides",
-  "Related services and fixes",
-  "In the same cluster",
-  "Related problems",
-  "Common problems this fixes",
-  "What is included",
-  "Common questions",
-  "min read",
-];
+/* The phrase list lives in .qa/lib/page-text.mjs so the quality gate and this
+   gate cannot disagree about what an English leak is. */
 
 const problems = [];
 const seen = new Set();
@@ -50,12 +34,7 @@ const get = async (path) => {
   return { status: res.status, html: await res.text() };
 };
 
-const text = (html) =>
-  html
-    .replace(/<script[\s\S]*?<\/script>/g, " ")
-    .replace(/<style[\s\S]*?<\/style>/g, " ")
-    .replace(/<[^>]+>/g, " ")
-    .replace(/&[a-z]+;/g, " ");
+const text = textOf;
 
 const sitemap = await (await fetch(BASE + "/sitemap.xml")).text();
 const urls = (sitemap.match(/<loc>[^<]+<\/loc>/g) || [])
@@ -67,17 +46,9 @@ if (!urls.includes("/")) urls.unshift("/");
 
 const expectedLang = { en: "en-MY", ms: "ms-MY", zh: "zh-Hans-MY" };
 
-/** Locale of a path as the site defines it: prefix, not slug. */
-const localeOf = (url) => (url.startsWith("/ms") ? "ms" : url.startsWith("/zh") ? "zh" : "en");
 
-/** All hreflang alternates on a page, as { lang, href } pairs. */
-const alternates = (html) =>
-  [...html.matchAll(/<link[^>]*rel="alternate"[^>]*>/gi)]
-    .map((tag) => ({
-      lang: (tag[0].match(/hrefLang="([^"]+)"/i) || [])[1],
-      href: (tag[0].match(/href="([^"]+)"/i) || [])[1],
-    }))
-    .filter((entry) => entry.lang && entry.href);
+
+const alternates = alternatesOf;
 
 const attr = (html, name) => alternates(html).find((entry) => entry.lang === name)?.href;
 
