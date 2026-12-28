@@ -6,6 +6,8 @@ import type { Locale } from "@/lib/i18n/config";
 import { priceText, unitGroups, unitTypeLabels } from "@/lib/pricing";
 import { areaServiceMeta, areaServiceSlug, type AreaServiceKey } from "@/lib/content/area-services";
 import { errorCodeSlugs } from "@/lib/content/brand-error-codes";
+import { NOTES_A } from "@/lib/content/brand-service-notes-a";
+import { NOTES_B } from "@/lib/content/brand-service-notes-b";
 
 /**
  * Brand × service — the third Wave 1 family.
@@ -120,7 +122,7 @@ const lead = (brand: BrandContent, locale: Locale, key: BrandServiceKey, price: 
 };
 
 /** One paragraph per brand × service. This is the part that must not repeat. */
-const NOTES: Record<string, Record<BrandServiceKey, Record<Locale, string>>> = {
+const NOTES_CORE: Record<string, Record<BrandServiceKey, Record<Locale, string>>> = {
   daikin: {
     chemicalWash: {
       en: "Daikin's wall splits put the blower wheel behind a single screw and a coil that is coated to shed water, so the wash is fast — but that coating is what a harsh alkaline cleaner strips, and a stripped coil comes back dirtier in half the time. We use a foaming coil cleaner and rinse at low pressure, and the wheel comes out rather than being sprayed in place.",
@@ -189,6 +191,13 @@ const NOTES: Record<string, Record<BrandServiceKey, Record<Locale, string>>> = {
       zh: "装修里 Acson 通常是预算档，结果全压在安装上：挂架、走管、排水坡。唯一要盯死的是排水 —— 旧卡式机水盘浅，坡度靠目测，就是新机装好半年后店铺天花板泛黄的原因。",
     },
   },
+};
+
+/** Every brand with a written note for all three services. */
+const NOTES: Record<string, Record<BrandServiceKey, Record<Locale, string>>> = {
+  ...NOTES_CORE,
+  ...NOTES_A,
+  ...NOTES_B,
 };
 
 const MODULES: Record<BrandServiceKey, Record<Locale, ServiceModule>> = {
