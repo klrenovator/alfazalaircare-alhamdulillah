@@ -11,6 +11,7 @@ import { liveTools, toolsHubHref } from "@/lib/tools/registry";
 import { areaServiceKeys, areaServiceSlug } from "@/lib/content/area-services";
 import { errorCodePairs, errorCodeSlugs } from "@/lib/content/brand-error-codes";
 import { brandServicePairs } from "@/lib/content/brand-services";
+import { brandAreaPairs } from "@/lib/content/brand-areas";
 
 /**
  * Trilingual sitemap with `xhtml:link` alternates.
@@ -362,6 +363,28 @@ export default function sitemap(): MetadataRoute.Sitemap {
         lastModified: now,
         changeFrequency: "monthly",
         priority: 0.68,
+        alternates: { languages },
+      });
+    }
+  }
+
+  // Brand × area — the brands written for each area, under the area page.
+  for (const { area, brand } of brandAreaPairs()) {
+    const languages: Record<string, string> = {};
+    for (const locale of locales) {
+      const prefix = locale === "en" ? "" : `/${locale}`;
+      languages[localeMeta[locale].hreflang] =
+        `${siteUrl}${prefix}/${routes.serviceAreas[locale]}/${area.slug}/${brand.slug}`;
+    }
+    languages["x-default"] = `${siteUrl}/${routes.serviceAreas.en}/${area.slug}/${brand.slug}`;
+
+    for (const locale of locales) {
+      const prefix = locale === "en" ? "" : `/${locale}`;
+      entries.push({
+        url: `${siteUrl}${prefix}/${routes.serviceAreas[locale]}/${area.slug}/${brand.slug}`,
+        lastModified: now,
+        changeFrequency: "monthly",
+        priority: 0.66,
         alternates: { languages },
       });
     }

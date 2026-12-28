@@ -18,6 +18,7 @@ import { GuideBand } from "@/components/sections/guide-links";
 import { guidesForArea } from "@/lib/content/guides";
 import { areaFaqs, getNearbyAreas } from "@/lib/content/areas";
 import { areaServiceCopy, areaServiceHref, areaServiceKeys } from "@/lib/content/area-services";
+import { brandAreaHref, brandsForArea } from "@/lib/content/brand-areas";
 import { anchorFor } from "@/lib/seo/anchors";
 import {
   premisesRowLabel,
@@ -322,6 +323,31 @@ export function AreaDetailPage({
                   ))}
                 </ul>
               </div>
+
+              {/* Wave 1: brand × area pages live under this area. */}
+              {brandsForArea(area.slug).length ? (
+                <div className="mt-6 rounded-2xl border border-border bg-white p-5">
+                  <h2 className="font-display text-[15px] font-bold text-ink-950">
+                    {locale === "zh"
+                      ? `${area.name[locale]}的品牌`
+                      : locale === "ms"
+                        ? `Jenama di ${area.name[locale]}`
+                        : `Brands we work on in ${area.name[locale]}`}
+                  </h2>
+                  <ul className="mt-3 flex flex-wrap gap-2">
+                    {brandsForArea(area.slug).map((brand) => (
+                      <li key={brand.slug}>
+                        <Link
+                          href={brandAreaHref(locale, area.slug, brand.slug)}
+                          className="inline-flex rounded-lg border border-border bg-white px-3 py-1.5 text-[12.5px] font-medium text-ink-700 transition hover:border-brand-200 hover:text-brand-700"
+                        >
+                          {brand.name}
+                        </Link>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              ) : null}
 
               <p className="mt-5 text-[11.5px] font-semibold uppercase tracking-wide text-ink-500">
                 {premisesRowLabel[locale]}

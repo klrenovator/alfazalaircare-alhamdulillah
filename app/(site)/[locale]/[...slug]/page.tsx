@@ -57,6 +57,12 @@ import { BulkInstallationPage } from "@/components/pages/bulk-installation-page"
 import { AreaServicePage } from "@/components/pages/area-service-page";
 import { BrandErrorCodesPage } from "@/components/pages/brand-error-codes-page";
 import { BrandServicePage } from "@/components/pages/brand-service-page";
+import { BrandAreaPage } from "@/components/pages/brand-area-page";
+import {
+  brandAreaCopy,
+  brandAreaPairs,
+  hasBrandAreas,
+} from "@/lib/content/brand-areas";
 import {
   brandServiceCopy,
   brandServicePairs,
@@ -115,6 +121,7 @@ type PageKind =
   | { kind: "areaService"; area: string; service: AreaServiceKey }
   | { kind: "errorCodes"; slug: string }
   | { kind: "brandService"; slug: string; service: AreaServiceKey }
+  | { kind: "brandArea"; area: string; slug: string }
   | { kind: "blog" }
   | { kind: "blogPage"; page: number }
   | { kind: "post"; slug: string }
@@ -277,6 +284,11 @@ function resolve(locale: Locale, slug: string[]): PageKind | null {
       if (match && nested?.confirmed) {
         return { kind: "areaService", area: candidate, service: match };
       }
+      /* Brand × area: <areas-prefix>/<area>/<brand-slug>. A brand slug is never a
+         service leaf, so the two branches cannot shadow each other. */
+      if (nested?.confirmed && brandBySlug[sub]?.confirmed && hasBrandAreas(sub)) {
+        return { kind: "brandArea", area: candidate, slug: sub };
+      }
       return null;
     }
     const area = getArea(areaSlug);
@@ -360,6 +372,13 @@ export function generateStaticParams() {
 
     for (const area of publishedAreas) {
       params.push({ locale, slug: [routes.serviceAreas[locale], area.slug] });
+      for (const pair of brandAreaPairs()) {
+        params.push({
+          locale,
+          slug: [routes.serviceAreas[locale], pair.area.slug, pair.brand.slug],
+        });
+      }
+
       for (const serviceKey of areaServiceKeys) {
         params.push({
           locale,
@@ -385,6 +404,7 @@ const staticMeta: Record<
     | "areaService"
     | "errorCodes"
     | "brandService"
+    | "brandArea"
     | "category"
     | "brand"
     | "unitSystem"
@@ -851,6 +871,32 @@ export async function generateMetadata({
         ]),
       });
     }
+    case "brandArea": {
+      const area = getArea(page.area);
+      const brand = brandBySlug[page.slug];
+      if (!area || !brand) return {};
+      const copy = brandAreaCopy(area, brand, locale);
+      return localizedMetadata({
+        locale,
+        key: "serviceAreas",
+        title: copy.h1,
+        description: serpDescription({
+          primary: copy.lead,
+          fallback: areaDescriptionFallback[locale],
+        }),
+        pathOverride: `${routes.serviceAreas[locale]}/${area.slug}/${brand.slug}`,
+        languagesOverride: Object.fromEntries([
+          ...locales.map((entry) => [
+            localeMeta[entry].hreflang,
+            `${siteUrl}/${entry === "en" ? "" : `${entry}/`}${routes.serviceAreas[entry]}/${area.slug}/${brand.slug}`,
+          ]),
+          [
+            "x-default",
+            `${siteUrl}/${routes.serviceAreas.en}/${area.slug}/${brand.slug}`,
+          ],
+        ]),
+      });
+    }
     case "brandService": {
       const brand = brandBySlug[page.slug];
       if (!brand) return {};
@@ -1053,6 +1099,12 @@ export default async function InnerPage({
       const brand = brandBySlug[page.slug];
       if (!brand) notFound();
       return <BrandErrorCodesPage locale={locale} brand={brand} />;
+    }
+    case "brandArea": {
+      const area = getArea(page.area);
+      const brand = brandBySlug[page.slug];
+      if (!area || !brand) notFound();
+      return <BrandAreaPage locale={locale} area={area} brand={brand} />;
     }
     case "brandService": {
       const brand = brandBySlug[page.slug];

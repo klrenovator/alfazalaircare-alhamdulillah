@@ -8,6 +8,7 @@ import {
   areaServiceEntries,
   errorCodeEntries,
   brandServiceEntries,
+  brandAreaEntries,
   problemEntries,
   serviceEntries,
   areaEntries,
@@ -132,6 +133,13 @@ export function GET() {
     "",
   );
   lines.push(...brandServiceEntries("en").flatMap(block));
+
+  lines.push("## Brands by area", "");
+  lines.push(
+    "Which brands are written for which area, what that brand's population looks like there, and the same published price for every badge.",
+    "",
+  );
+  lines.push(...brandAreaEntries("en").flatMap(block));
 
   lines.push("## Error codes by brand", "");
   lines.push(

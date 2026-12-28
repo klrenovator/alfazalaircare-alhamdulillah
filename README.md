@@ -280,6 +280,13 @@ footer, sitemap and the quote form) and a non-blocking consent strip for
   these pages only once all three notes exist, so nothing ships as shared text.
   `lib/content/brand-services.ts` + `brand-service-notes-a/-b.ts`; see
   [docs/seo/brand-services.md](docs/seo/brand-services.md).
+- **Brand × area (Wave 1)**: 21 brands × 3–4 areas each = 67 topics at
+  `/service-areas/<area>/<brand>` (`/ms/kawasan/puchong/acson`). The mapping is
+  editorial — which brand's population actually lives in that area — not a
+  Cartesian product; each page carries a paragraph on that brand's stock in the
+  valley, the area's own faults and access rules, and the single approved price
+  table. `lib/content/brand-areas.ts`; see
+  [docs/seo/brand-area.md](docs/seo/brand-area.md).
 
 ## Search and the aircon assistant
 
