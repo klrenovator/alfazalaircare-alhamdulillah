@@ -15,6 +15,7 @@ import {
   brandServiceKeys,
   hasBrandServices,
 } from "@/lib/content/brand-services";
+import { areasForBrand, brandAreaHref } from "@/lib/content/brand-areas";
 import { SeeAlso } from "@/components/seo/see-also";
 import { dictionaries } from "@/lib/i18n/dictionary";
 import type { Locale } from "@/lib/i18n/config";
@@ -203,6 +204,30 @@ export function BrandDetailPage({
 
               <h2 className="mt-10 font-display text-xl font-bold text-ink-950">{c.faqTitle}</h2>
               <FaqList items={brand.faqs[locale]} />
+
+              {areasForBrand(brand.slug).length ? (
+                <>
+                  <h2 className="mt-10 font-display text-xl font-bold text-ink-950">
+                    {locale === "zh"
+                      ? "这个品牌在哪些区域"
+                      : locale === "ms"
+                        ? "Jenama ini di kawasan mana"
+                        : "Where this brand is fitted"}
+                  </h2>
+                  <ul className="mt-4 flex flex-wrap gap-2">
+                    {areasForBrand(brand.slug).map((area) => (
+                      <li key={area.slug}>
+                        <Link
+                          href={brandAreaHref(locale, area.slug, brand.slug)}
+                          className="inline-flex rounded-lg border border-border bg-white px-3 py-1.5 text-[12.5px] font-medium text-ink-700 transition hover:border-brand-200 hover:text-brand-700"
+                        >
+                          {area.name[locale]}
+                        </Link>
+                      </li>
+                    ))}
+                  </ul>
+                </>
+              ) : null}
 
               {hasBrandServices(brand.slug) ? (
                 <>

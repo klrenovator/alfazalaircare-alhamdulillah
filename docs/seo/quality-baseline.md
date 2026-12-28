@@ -8,32 +8,32 @@ Rubric: `lib/seo/quality-rubric.json` (v1.0). Publish threshold 85/100.
 
 | Measure | Value |
 | --- | --- |
-| Pages scored | 1935 |
-| Average score | 98.6 / 100 |
+| Pages scored | 2136 |
+| Average score | 98.3 / 100 |
 | Median score | 100 |
-| At or above 85 | 1935 (100%) |
+| At or above 85 | 2136 (100%) |
 | Blocked by a hard failure | 0 |
 
 ## By dimension
 
 | Dimension | Average | Max | Share |
 | --- | --- | --- | --- |
-| intent | 14.7 | 15 | 98% |
-| uniqueness | 19.2 | 20 | 96% |
+| intent | 14.8 | 15 | 98% |
+| uniqueness | 18.9 | 20 | 95% |
 | technical | 15.0 | 15 | 100% |
 | metadata | 9.9 | 10 | 99% |
 | internalLinks | 9.9 | 10 | 99% |
 | language | 10.0 | 10 | 100% |
 | schema | 5.0 | 5 | 100% |
 | faqs | 5.0 | 5 | 99% |
-| cta | 4.9 | 5 | 97% |
+| cta | 4.9 | 5 | 98% |
 | accuracy | 4.9 | 5 | 99% |
 
 ## By page family
 
 | Family | Pages | Average | Blocked |
 | --- | --- | --- | --- |
-| topic | 1893 | 98.7 | 0 |
+| topic | 2094 | 98.5 | 0 |
 | index | 31 | 91.7 | 0 |
 | legal | 8 | 90.4 | 0 |
 | home | 3 | 92.0 | 0 |
@@ -42,7 +42,7 @@ Rubric: `lib/seo/quality-rubric.json` (v1.0). Publish threshold 85/100.
 
 | Band | Pages |
 | --- | --- |
-| 90-100 | 1881 |
+| 90-100 | 2082 |
 | 85-89 | 54 |
 | 70-84 | 0 |
 | 50-69 | 0 |
