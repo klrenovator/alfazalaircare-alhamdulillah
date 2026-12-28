@@ -1,14 +1,14 @@
 # Brand × service — Wave 1, third family
 
-12 topics / **36 URLs** (4 brands × 3 anchor services × 3 languages):
+63 topics / **189 URLs** (21 brands × 3 anchor services × 3 languages):
 `/brands/<brand>/chemical-wash` · `/ms/jenama/<brand>/cuci-kimia` ·
 `/zh/brands/<brand>/service-…`, one leaf per service per language.
 
-Sitemap **1746 → 1782**.
+Sitemap **1746 → 1935** across the two increments (36 URLs, then 153).
 
 ```
-pages scored   1782      average 98.7      median 100
-at or above 85 1782 (100 %)      blocked 0
+pages scored   1935      average 98.6      median 100
+at or above 85 1935 (100 %)      blocked 0
 ```
 
 | Brand | Services | Notes |
@@ -21,22 +21,35 @@ at or above 85 1782 (100 %)      blocked 0
 Word counts: en 1,300–1,420 · ms 1,100+ · zh ~1,380 CJK characters. Comfortably
 above the family floor; the median page is 100/100 on the rubric.
 
-## Why only four brands
+## The rule: a page needs a written note, not a template
 
-There are 22 published brand pages. `brandServicePairs()` publishes a service
-page **only for a brand that has a written note for all three services**
-(`hasBrandServices`), because the alternative is a page where the brand-specific
-paragraph is empty and four sections are shared text — the exact thin page the
-§5.2 gate exists to stop.
+`brandServicePairs()` publishes a service page **only for a brand that has a
+written note for all three services** (`hasBrandServices`). The alternative is a
+page where the brand-specific paragraph is empty and every other section is
+shared text — the thin page the §5.2 gate exists to stop.
 
-The other 18 brands are the tier-2 and tier-3 pages (Midea, Haier, Hisense,
-York, …). Each needs one paragraph per service in `NOTES` before its service
-pages exist; that is the next increment of this family, and it is a writing job,
-not a templating job.
+## Increment 2 — the other 17 brands (153 URLs)
 
-`/brands/<brand>/<service-leaf>` returns 404 for those 18, and the brand page
-only shows the "service by service" chips where the pages exist — so no broken
-links, and nothing promised that is not published.
+`lib/content/brand-service-notes-a.ts` (9 brands) and `-b.ts` (8 brands) carry one
+paragraph per brand × service, in three languages, for:
+
+| Group | Brands | What the notes are about |
+| --- | --- | --- |
+| Chinese volume brands | Midea, Haier, Hisense, Gree, AUX, TCL | cheap and close parts, weak boards, availability as the real question |
+| Korean and Japanese | LG, Samsung, Sharp, Toshiba, Hitachi, Fujitsu General | fault codes, ion and WindFree hardware, capacitors and pans, pipe-length limits |
+| Commercial and local | York, Carrier, Dunham-Bush, Fujiaire, Isonic | pumps, pans and rust; contactors on machines that never stop; installation quality as the whole product |
+
+Every paragraph is drawn from that brand's own page — its failure list, its parts
+reality, what its installation has to get right — so no service page claims more
+than the brand page it points back to. Nothing here names a model number.
+
+Word counts on the new pages: en 1,300–1,420 · ms 1,100–1,290 · zh ~1,400 CJK
+characters. All above the family floor; the median page is still 100/100.
+
+There is no brand left on the site without these pages. A future brand needs its
+three notes before its service pages exist, and `/brands/<brand>/<service-leaf>`
+returns 404 until then — the brand page only shows the chips where the pages are
+live, so nothing is promised that is not published.
 
 ## What the page is assembled from
 
@@ -78,9 +91,9 @@ line* rather than guessing a total.
 ## Gates
 
 ```
-quality   1782 pages · avg 98.7 · median 100 · 100 % ≥85 · blocked 0
+quality   1935 pages · avg 98.6 · median 100 · 100 % ≥85 · blocked 0
 locales   PASS · crawl 0 broken / 0 orphans · internal-links 0 / 0
-aeo       PASS — six machine files, 1782 URLs, 103 approved price rows
+aeo       PASS — six machine files, 1935 URLs, 103 approved price rows
 schema · seo · a11y · titles · search · contrast · estimator · phases ·
 segment-audit · tool-words · mixed-pricing · installation-pricing · privacy ·
 analytics · post-links · guides — exit 0

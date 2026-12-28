@@ -272,13 +272,13 @@ footer, sitemap and the quote form) and a non-blocking consent strip for
   it gets two labelled tables rather than one blended one.
   `lib/content/brand-error-codes.ts`; source ledger and verification status in
   [docs/seo/brand-error-codes.md](docs/seo/brand-error-codes.md).
-- **Brand × service (Wave 1)**: 4 brands × 3 anchor services × 3 languages at
+- **Brand × service (Wave 1)**: 21 brands × 3 anchor services × 3 languages at
   `/brands/<brand>/chemical-wash` (`/ms/jenama/<brand>/cuci-kimia`). The price is
   the same for every badge, so each page is built from what actually differs: the
   brand's own failure modes and parts reality, plus a paragraph written for that
   brand × service pair (coil coating, drain-pump well, flare work). A brand gets
-  these pages only once all three notes exist — 18 tier-2/3 brands wait rather
-  than ship as shared text. `lib/content/brand-services.ts`; see
+  these pages only once all three notes exist, so nothing ships as shared text.
+  `lib/content/brand-services.ts` + `brand-service-notes-a/-b.ts`; see
   [docs/seo/brand-services.md](docs/seo/brand-services.md).
 
 ## Search and the aircon assistant
