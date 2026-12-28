@@ -7,6 +7,7 @@ import {
   guideEntries,
   areaServiceEntries,
   errorCodeEntries,
+  brandServiceEntries,
   problemEntries,
   serviceEntries,
   areaEntries,
@@ -124,6 +125,13 @@ export function GET() {
     "",
   );
   lines.push(...areaServiceEntries("en").flatMap(block));
+
+  lines.push("## Services by brand", "");
+  lines.push(
+    "What changes when a service is done on a particular brand — the coil coating, the drain pump, the flare work — at the same published price for every badge.",
+    "",
+  );
+  lines.push(...brandServiceEntries("en").flatMap(block));
 
   lines.push("## Error codes by brand", "");
   lines.push(

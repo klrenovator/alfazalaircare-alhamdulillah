@@ -9,6 +9,12 @@ import { guidesForBrand } from "@/lib/content/guides";
 import { pricingHighlights } from "@/lib/content/pricing";
 import { brandAreaLinks, hubLinks } from "@/lib/seo/related";
 import { brandErrorCodePage, brandErrorCodesHref } from "@/lib/content/brand-error-codes";
+import {
+  brandServiceCopy,
+  brandServiceHref,
+  brandServiceKeys,
+  hasBrandServices,
+} from "@/lib/content/brand-services";
 import { SeeAlso } from "@/components/seo/see-also";
 import { dictionaries } from "@/lib/i18n/dictionary";
 import type { Locale } from "@/lib/i18n/config";
@@ -197,6 +203,30 @@ export function BrandDetailPage({
 
               <h2 className="mt-10 font-display text-xl font-bold text-ink-950">{c.faqTitle}</h2>
               <FaqList items={brand.faqs[locale]} />
+
+              {hasBrandServices(brand.slug) ? (
+                <>
+              <h2 className="mt-10 font-display text-xl font-bold text-ink-950">
+                {locale === "zh"
+                  ? "按服务看这个品牌"
+                  : locale === "ms"
+                    ? "Perkhidmatan mengikut jenama"
+                    : "This brand, service by service"}
+              </h2>
+              <ul className="mt-4 flex flex-wrap gap-2">
+                {brandServiceKeys.map((key) => (
+                  <li key={key}>
+                    <Link
+                      href={brandServiceHref(locale, brand.slug, key)}
+                      className="inline-flex rounded-lg border border-border bg-white px-3 py-1.5 text-[12.5px] font-medium text-ink-700 transition hover:border-brand-200 hover:text-brand-700"
+                    >
+                      {brandServiceCopy(brand, key, locale).h1}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+                </>
+              ) : null}
 
               {brandErrorCodePage(brand.slug) ? (
                 <Link

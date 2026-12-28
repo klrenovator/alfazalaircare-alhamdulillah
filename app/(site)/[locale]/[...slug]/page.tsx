@@ -56,6 +56,13 @@ import { bulkInstallCopy, bulkInstallMeta } from "@/lib/content/bulk-installatio
 import { BulkInstallationPage } from "@/components/pages/bulk-installation-page";
 import { AreaServicePage } from "@/components/pages/area-service-page";
 import { BrandErrorCodesPage } from "@/components/pages/brand-error-codes-page";
+import { BrandServicePage } from "@/components/pages/brand-service-page";
+import {
+  brandServiceCopy,
+  brandServicePairs,
+  hasBrandServices,
+  matchBrandServiceSlug,
+} from "@/lib/content/brand-services";
 import {
   brandErrorCodePages,
   errorCodePairs,
@@ -107,6 +114,7 @@ type PageKind =
   | { kind: "area"; slug: string }
   | { kind: "areaService"; area: string; service: AreaServiceKey }
   | { kind: "errorCodes"; slug: string }
+  | { kind: "brandService"; slug: string; service: AreaServiceKey }
   | { kind: "blog" }
   | { kind: "blogPage"; page: number }
   | { kind: "post"; slug: string }
@@ -243,6 +251,11 @@ function resolve(locale: Locale, slug: string[]): PageKind | null {
       if (sub === errorCodeSlugs[locale] && hasErrorCodes(candidate)) {
         return { kind: "errorCodes", slug: candidate };
       }
+      /* Brand × service: <brands-prefix>/<brand>/<service-leaf>. */
+      const serviceKey = matchBrandServiceSlug(locale, sub);
+      if (serviceKey && brandBySlug[candidate]?.confirmed && hasBrandServices(candidate)) {
+        return { kind: "brandService", slug: candidate, service: serviceKey };
+      }
       return null;
     }
     const brand = brandBySlug[brandSlug];
@@ -334,6 +347,13 @@ export function generateStaticParams() {
       params.push({ locale, slug: [routes.brands[locale], brand.slug] });
     }
 
+    for (const pair of brandServicePairs()) {
+      params.push({
+        locale,
+        slug: [routes.brands[locale], pair.brand.slug, areaServiceSlug(locale, pair.key)],
+      });
+    }
+
     for (const pair of errorCodePairs()) {
       params.push({ locale, slug: [routes.brands[locale], pair.slug, errorCodeSlugs[locale]] });
     }
@@ -364,6 +384,7 @@ const staticMeta: Record<
     | "area"
     | "areaService"
     | "errorCodes"
+    | "brandService"
     | "category"
     | "brand"
     | "unitSystem"
@@ -830,6 +851,31 @@ export async function generateMetadata({
         ]),
       });
     }
+    case "brandService": {
+      const brand = brandBySlug[page.slug];
+      if (!brand) return {};
+      const copy = brandServiceCopy(brand, page.service, locale);
+      return localizedMetadata({
+        locale,
+        key: "brands",
+        title: copy.h1,
+        description: serpDescription({
+          primary: copy.lead,
+          fallback: areaDescriptionFallback[locale],
+        }),
+        pathOverride: `${routes.brands[locale]}/${brand.slug}/${areaServiceSlug(locale, page.service)}`,
+        languagesOverride: Object.fromEntries([
+          ...locales.map((entry) => [
+            localeMeta[entry].hreflang,
+            `${siteUrl}/${entry === "en" ? "" : `${entry}/`}${routes.brands[entry]}/${brand.slug}/${areaServiceSlug(entry, page.service)}`,
+          ]),
+          [
+            "x-default",
+            `${siteUrl}/${routes.brands.en}/${brand.slug}/${areaServiceSlug("en", page.service)}`,
+          ],
+        ]),
+      });
+    }
     case "errorCodes": {
       const brand = brandBySlug[page.slug];
       if (!brand) return {};
@@ -1007,6 +1053,11 @@ export default async function InnerPage({
       const brand = brandBySlug[page.slug];
       if (!brand) notFound();
       return <BrandErrorCodesPage locale={locale} brand={brand} />;
+    }
+    case "brandService": {
+      const brand = brandBySlug[page.slug];
+      if (!brand) notFound();
+      return <BrandServicePage locale={locale} brand={brand} serviceKey={page.service} />;
     }
     case "blog":
       return <BlogIndexPage locale={locale} />;

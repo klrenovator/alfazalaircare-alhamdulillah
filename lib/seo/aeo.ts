@@ -11,6 +11,11 @@ import {
   brandErrorCodePages,
   brandErrorCodesHref,
 } from "@/lib/content/brand-error-codes";
+import {
+  brandServiceCopy,
+  brandServiceHref,
+  brandServicePairs,
+} from "@/lib/content/brand-services";
 import { locales, type Locale } from "@/lib/i18n/config";
 import { blogCategoryHref, href } from "@/lib/i18n/routes";
 import { siteConfig, siteUrl } from "@/lib/site";
@@ -148,6 +153,23 @@ export function areaServiceEntries(locale: Locale): AeoEntry[] {
           .map((row) => `${row.label}: ${row.price}`),
         `Quoted in writing before the visit.`,
       ],
+      faqs: copy.faqs,
+    };
+  });
+}
+
+/* ── Brand × service ──────────────────────────────────────────────────────── */
+
+export function brandServiceEntries(locale: Locale): AeoEntry[] {
+  return brandServicePairs().map(({ brand, key }) => {
+    const copy = brandServiceCopy(brand, key, locale);
+    const path = brandServiceHref(locale, brand.slug, key);
+    return {
+      url: absolute(path),
+      path,
+      headline: copy.h1,
+      summary: copy.lead,
+      facts: copy.priceRows.slice(0, 4).map((row) => `${row.label}: ${row.price}`),
       faqs: copy.faqs,
     };
   });

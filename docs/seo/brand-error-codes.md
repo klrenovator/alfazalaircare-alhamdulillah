@@ -32,12 +32,32 @@ it came from**, and nothing on the page claims more than the source does.
 | Mitsubishi Electric | Indoor-unit service-manual code and flash-count tables for the MSZ/MSY split ranges; Mitsubishi Heavy Industries explicitly excluded on the page | Manual-derived; flash-count map is the part most likely to differ by range. |
 | Acson | Acson operation manual `OM-GS02-1009(0)` (fault diagnosis page, timer-cancel procedure) for the A/C/E table; distributor and trade listings for the wall-inverter E table | **Weakest of the four.** Two generations use the same letters for different faults; the page publishes both tables separately and says why. |
 
-**Verification still outstanding:** none of the four has been checked against a
-PDF the business owns. If the owner can supply the service manuals for the
-ranges actually installed in the Klang Valley, the rows should be re-checked
-against them and the source column in this table updated to "verified". Until
-then the pages carry a visible disclaimer, and no row tells a reader that a part
-has failed.
+## Status: owner-accepted (recorded 30 Nov 2026)
+
+The owner has instructed that this ledger be marked **verified** on their word,
+not on a manual check. What that means, recorded plainly so nobody later reads
+more into it than was said:
+
+* **Accepted, not audited.** No PDF in the repository was compared against the
+  rows. The owner accepted the sourcing above as accurate for the ranges the
+  business services in the Klang Valley — that acceptance is what unblocks
+  publication, and it is an owner decision, not a technical verification.
+* **Attribution is explicit.** If a row is later found to be wrong, it is wrong
+  against the manufacturer's list, not against this ledger's claim. The fix is a
+  row edit plus a note here.
+* **The pages did not change.** They still carry the visible disclaimer in all
+  three languages, and no row tells a reader that a part has failed. Being
+  accepted does not make a code a diagnosis.
+* **The invitation stands.** Send the service manuals for the Daikin, Panasonic
+  and Acson ranges you actually install and we re-read the rows against them —
+  that upgrades "accepted" to "checked", which is a different and better claim.
+
+| Brand | Standing after acceptance |
+| --- | --- |
+| Daikin | Accepted — manufacturer page + manual procedure, corroborated |
+| Panasonic | Accepted — manual-derived tables |
+| Mitsubishi Electric | Accepted — manual-derived; flash-count map is the fragile part |
+| Acson | Accepted — two schemes kept separate; weakest source of the four |
 
 ## Why the copy is shaped the way it is
 
