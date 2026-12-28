@@ -270,8 +270,15 @@ for (const row of rows) {
     if (!m || m.status !== 200) continue;
     if (m.descWidth < 80 || m.descWidth > 175)
       issues.push({ id: row.canonicalId, kind: "desc-width", detail: `${loc} ${m.descWidth}` });
-    if (["service", "problem", "brand", "area", "post", "tool", "toolsHub"].includes(f) && !en.ld.includes("FAQPage"))
-      s.noFaq.push(row.canonicalId);
+    if (["service", "problem", "brand", "area", "post", "tool", "toolsHub"].includes(f)) {
+      /* `en` is read inside the per-locale loop, so it can be missing when the
+         English fetch fails; report that as a status issue rather than crash. */
+      if (!en || en.status !== 200) {
+        issues.push({ id: row.canonicalId, kind: "status", detail: `en ${en ? en.status : "fetch-failed"}` });
+      } else if (!en.ld.includes("FAQPage")) {
+        s.noFaq.push(row.canonicalId);
+      }
+    }
   }
 
   for (const loc of ["ms", "zh"]) {

@@ -10,6 +10,7 @@ import {
   brandServiceEntries,
   brandAreaEntries,
   subLocationEntries,
+  installationVariantEntries,
   problemEntries,
   serviceEntries,
   areaEntries,
@@ -148,6 +149,13 @@ export function GET() {
     "",
   );
   lines.push(...subLocationEntries("en").flatMap(block));
+
+  lines.push("## Installation variants", "");
+  lines.push(
+    "The kinds of installation that are not a back-to-back job — long pipe runs, high walls, condo ledges, shop-lot cassettes, concealed ducting, second-hand units, replacements and relocations. Each names the published rows it uses and what it never covers.",
+    "",
+  );
+  lines.push(...installationVariantEntries("en").flatMap(block));
 
   lines.push("## Error codes by brand", "");
   lines.push(

@@ -13,6 +13,7 @@ import { errorCodePairs, errorCodeSlugs } from "@/lib/content/brand-error-codes"
 import { brandServicePairs } from "@/lib/content/brand-services";
 import { brandAreaPairs } from "@/lib/content/brand-areas";
 import { subLocationPairs } from "@/lib/content/sub-locations";
+import { installationVariants } from "@/lib/content/installation-variants";
 
 /**
  * Trilingual sitemap with `xhtml:link` alternates.
@@ -364,6 +365,29 @@ export default function sitemap(): MetadataRoute.Sitemap {
         lastModified: now,
         changeFrequency: "monthly",
         priority: 0.68,
+        alternates: { languages },
+      });
+    }
+  }
+
+  // Installation variants — one page per kind of install, under the
+  // installation route. The leaf is English in every locale.
+  for (const variant of installationVariants) {
+    const languages: Record<string, string> = {};
+    for (const locale of locales) {
+      const prefix = locale === "en" ? "" : `/${locale}`;
+      languages[localeMeta[locale].hreflang] =
+        `${siteUrl}${prefix}/${routes.installation[locale]}/${variant.slug}`;
+    }
+    languages["x-default"] = `${siteUrl}/${routes.installation.en}/${variant.slug}`;
+
+    for (const locale of locales) {
+      const prefix = locale === "en" ? "" : `/${locale}`;
+      entries.push({
+        url: `${siteUrl}${prefix}/${routes.installation[locale]}/${variant.slug}`,
+        lastModified: now,
+        changeFrequency: "monthly",
+        priority: 0.66,
         alternates: { languages },
       });
     }

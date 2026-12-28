@@ -294,6 +294,13 @@ footer, sitemap and the quote form) and a non-blocking consent strip for
   place and the area's own faults and access rules.
   `lib/content/sub-locations.ts` + `sub-locations-a/-b.ts`; see
   [docs/seo/sub-locations.md](docs/seo/sub-locations.md).
+- **Installation variants (Wave 2)**: 24 URLs at
+  `/<installation-route>/<variant-leaf>` — long pipe runs, high walls, condo
+  ledges, shop-lot cassettes, concealed ducting, second-hand units, replacements
+  and relocations. Each page uses only the approved rows it needs (or none, where
+  the rate card has no row) and says what it never covers.
+  `lib/content/installation-variants.ts`; see
+  [docs/seo/installation-variants.md](docs/seo/installation-variants.md).
 
 ## Search and the aircon assistant
 
