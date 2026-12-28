@@ -2,6 +2,11 @@ import { problems, publishedAreas, services } from "@/lib/content";
 import { publishedBrands } from "@/lib/content/brands";
 import { areaFaqs } from "@/lib/content/areas";
 import { categories, posts } from "@/lib/content/blog";
+import {
+  areaServiceCopy,
+  areaServiceHref,
+  areaServicePairs,
+} from "@/lib/content/area-services";
 import { locales, type Locale } from "@/lib/i18n/config";
 import { blogCategoryHref, href } from "@/lib/i18n/routes";
 import { siteConfig, siteUrl } from "@/lib/site";
@@ -110,6 +115,36 @@ export function areaEntries(locale: Locale): AeoEntry[] {
           : []),
       ],
       faqs: areaFaqs(area, locale),
+    };
+  });
+}
+
+/* ── Area × service ───────────────────────────────────────────────────────── */
+
+/**
+ * The Wave 1 family, in the long file but not in the question bank.
+ *
+ * 273 pages × 3 languages would add ~3,000 near-identical questions to
+ * `aeo-faq.txt` and make the most useful file on the site unreadable. The
+ * questions are still there — they are on the pages, in schema, and summarised
+ * here with their URLs.
+ */
+export function areaServiceEntries(locale: Locale): AeoEntry[] {
+  return areaServicePairs().map(({ area, key }) => {
+    const copy = areaServiceCopy(area, key, locale);
+    const path = areaServiceHref(locale, area.slug, key);
+    return {
+      url: absolute(path),
+      path,
+      headline: copy.h1,
+      summary: copy.lead,
+      facts: [
+        ...copy.priceRows
+          .slice(0, 4)
+          .map((row) => `${row.label}: ${row.price}`),
+        `Quoted in writing before the visit.`,
+      ],
+      faqs: copy.faqs,
     };
   });
 }

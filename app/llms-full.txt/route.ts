@@ -5,6 +5,7 @@ import {
   categoryEntries,
   entryCounts,
   guideEntries,
+  areaServiceEntries,
   problemEntries,
   serviceEntries,
   areaEntries,
@@ -115,6 +116,13 @@ export function GET() {
 
   lines.push("## Areas", "");
   lines.push(...areaEntries("en").flatMap(block));
+
+  lines.push("## Area by service", "");
+  lines.push(
+    "Every published area has a page for the three anchor services — chemical wash, servicing and installation — priced from the same table and written from that area's own buildings, faults and access rules.",
+    "",
+  );
+  lines.push(...areaServiceEntries("en").flatMap(block));
 
   lines.push("## Guides", "");
   lines.push(

@@ -7,7 +7,7 @@ import type { AreaContent } from "@/lib/content/types";
 export const seriKembangan: AreaContent = {
   slug: "seri-kembangan",
   kind: "town",
-  name: { en: "Seri Kembangan", ms: "Seri Kembangan", zh: "沙登" },
+  name: { en: "Seri Kembangan", ms: "Seri Kembangan", zh: "斯里肯邦安" },
   region: { en: "Selangor", ms: "Selangor", zh: "雪兰莪" },
   parent: { en: "Petaling", ms: "Petaling", zh: "八打灵" },
   headline: {

@@ -54,6 +54,13 @@ import { SegmentPage } from "@/components/pages/segment-page";
 import { bulkSystemCopy, bulkSystemMeta } from "@/lib/content/bulk-systems";
 import { bulkInstallCopy, bulkInstallMeta } from "@/lib/content/bulk-installation";
 import { BulkInstallationPage } from "@/components/pages/bulk-installation-page";
+import { AreaServicePage } from "@/components/pages/area-service-page";
+import {
+  areaServiceCopy,
+  areaServiceKeys,
+  areaServiceSlug,
+  type AreaServiceKey,
+} from "@/lib/content/area-services";
 
 /**
  * Single catch-all route for every inner page in every language.
@@ -91,6 +98,7 @@ type PageKind =
   | { kind: "brand"; slug: string }
   | { kind: "areas" }
   | { kind: "area"; slug: string }
+  | { kind: "areaService"; area: string; service: AreaServiceKey }
   | { kind: "blog" }
   | { kind: "blogPage"; page: number }
   | { kind: "post"; slug: string }
@@ -230,8 +238,20 @@ function resolve(locale: Locale, slug: string[]): PageKind | null {
   const areasPrefix = routes.serviceAreas[locale];
   if (areasPrefix && path.startsWith(`${areasPrefix}/`)) {
     const areaSlug = path.slice(areasPrefix.length + 1);
+    const [candidate, sub] = areaSlug.split("/");
+    /* Area × service: <areas-prefix>/<area>/<service-slug>. The service slug is
+       localised by `routes`, so the same page answers to /cuci-kimia and
+       /chemical-wash without a second table. */
+    if (sub) {
+      const match = areaServiceKeys.find((key) => areaServiceSlug(locale, key) === sub);
+      const nested = getArea(candidate);
+      if (match && nested?.confirmed) {
+        return { kind: "areaService", area: candidate, service: match };
+      }
+      return null;
+    }
     const area = getArea(areaSlug);
-    if (area?.confirmed && !areaSlug.includes("/")) return { kind: "area", slug: areaSlug };
+    if (area?.confirmed) return { kind: "area", slug: areaSlug };
   }
 
   // Blog categories: <category-prefix>/<key> — key is always English.
@@ -300,6 +320,12 @@ export function generateStaticParams() {
 
     for (const area of publishedAreas) {
       params.push({ locale, slug: [routes.serviceAreas[locale], area.slug] });
+      for (const serviceKey of areaServiceKeys) {
+        params.push({
+          locale,
+          slug: [routes.serviceAreas[locale], area.slug, areaServiceSlug(locale, serviceKey)],
+        });
+      }
     }
   }
 
@@ -316,6 +342,7 @@ const staticMeta: Record<
     | "post"
     | "legal"
     | "area"
+    | "areaService"
     | "category"
     | "brand"
     | "unitSystem"
@@ -753,6 +780,35 @@ export async function generateMetadata({
         slugOverride: area.slug,
       });
     }
+    case "areaService": {
+      const area = getArea(page.area);
+      if (!area) return {};
+      const copy = areaServiceCopy(area, page.service, locale);
+      return localizedMetadata({
+        locale,
+        key: "serviceAreas",
+        // The template appends the brand once; never add it here.
+        title: copy.h1,
+        description: serpDescription({
+          primary: copy.lead,
+          fallback: areaDescriptionFallback[locale],
+        }),
+        pathOverride: `${routes.serviceAreas[locale]}/${area.slug}/${areaServiceSlug(locale, page.service)}`,
+        /* Two dynamic segments, so the generic single-slug helper cannot build
+           the alternates: they are composed here from the localised area prefix
+           and the localised service leaf. */
+        languagesOverride: Object.fromEntries([
+          ...locales.map((entry) => [
+            localeMeta[entry].hreflang,
+            `${siteUrl}/${entry === "en" ? "" : `${entry}/`}${routes.serviceAreas[entry]}/${area.slug}/${areaServiceSlug(entry, page.service)}`,
+          ]),
+          [
+            "x-default",
+            `${siteUrl}/${routes.serviceAreas.en}/${area.slug}/${areaServiceSlug("en", page.service)}`,
+          ],
+        ]),
+      });
+    }
     case "legal": {
       const isTerms = page.doc === "terms";
       const title =
@@ -891,6 +947,11 @@ export default async function InnerPage({
       const area = getArea(page.slug);
       if (!area) notFound();
       return <AreaDetailPage locale={locale} area={area} />;
+    }
+    case "areaService": {
+      const area = getArea(page.area);
+      if (!area) notFound();
+      return <AreaServicePage locale={locale} area={area} serviceKey={page.service} />;
     }
     case "blog":
       return <BlogIndexPage locale={locale} />;

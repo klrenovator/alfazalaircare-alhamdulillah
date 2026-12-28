@@ -258,6 +258,12 @@ footer, sitemap and the quote form) and a non-blocking consent strip for
   for a subset). The key file lives in `public/`; `POST /api/indexnow` does the
   same from inside the deployment when `INDEXNOW_SECRET` is set. See
   [docs/seo/aeo-indexnow.md](docs/seo/aeo-indexnow.md).
+- **Area × service (Wave 1)**: 91 published areas × 3 anchor services = 273
+  topics at `/service-areas/<area>/chemical-wash` (localised leaf per language).
+  Each page is assembled from that area's own intro, local faults and access
+  rules plus the service's approved price rows — not a template with the town
+  name swapped. `lib/content/area-services.ts`; see
+  [docs/seo/wave-1-area-service.md](docs/seo/wave-1-area-service.md).
 
 ## Search and the aircon assistant
 
