@@ -11,9 +11,13 @@ import { PageHeader } from "@/components/page-header";
 import { JsonLd } from "@/components/json-ld";
 import { FaqList } from "@/components/faq-list";
 import { HomeCta } from "@/components/sections/home-cta";
+import { RelatedLinks } from "@/components/seo/related-links";
+import { SeeAlso } from "@/components/seo/see-also";
+import { hubLinks, moreAreasLinks } from "@/lib/seo/related";
 import { GuideBand } from "@/components/sections/guide-links";
 import { guidesForArea } from "@/lib/content/guides";
 import { getNearbyAreas } from "@/lib/content/areas";
+import { anchorFor } from "@/lib/seo/anchors";
 import {
   premisesRowLabel,
   segmentShortLabel,
@@ -44,6 +48,9 @@ const copy = {
     accessTitle: "Access, parking and building rules",
     servicesTitle: "Services available in this area",
     nearbyTitle: "Neighbouring areas we cover",
+    moreAreasTitle: "More areas we cover",
+    moreAreasBody:
+      "Kuala Lumpur, Selangor and Putrajaya — the same team, the same written quote.",
     postcodesTitle: "Postcodes served",
     ctaTitle: "Book a visit — tell us the building and the unit",
     ctaBody:
@@ -73,6 +80,9 @@ const copy = {
     accessTitle: "Akses, parkir dan peraturan bangunan",
     servicesTitle: "Perkhidmatan tersedia di kawasan ini",
     nearbyTitle: "Kawasan berdekatan yang kami liputi",
+    moreAreasTitle: "Kawasan lain yang kami liputi",
+    moreAreasBody:
+      "Kuala Lumpur, Selangor dan Putrajaya — pasukan yang sama, sebut harga bertulis yang sama.",
     postcodesTitle: "Poskod yang diliputi",
     ctaTitle: "Tempah lawatan — beritahu bangunan dan unit",
     ctaBody:
@@ -102,6 +112,8 @@ const copy = {
     accessTitle: "进出、停车与大楼规定",
     servicesTitle: "本区提供的服务",
     nearbyTitle: "邻近地区",
+    moreAreasTitle: "其他服务地区",
+    moreAreasBody: "吉隆坡、雪兰莪与布城 —— 同一支团队，同一份书面报价。",
     postcodesTitle: "服务邮区",
     ctaTitle: "预约上门 —— 告诉我们大楼与机组",
     ctaBody:
@@ -304,6 +316,19 @@ export function AreaDetailPage({
 
               {area.showPrices ? <AreaPriceBlock locale={locale} /> : null}
 
+              {/* Areas the neighbour list does not name — keeps rival coverage linked. */}
+              <RelatedLinks
+                heading={c.moreAreasTitle}
+                description={c.moreAreasBody}
+                links={moreAreasLinks(
+                  area.slug,
+                  locale,
+                  nearby.map((item) => item.slug),
+                )}
+              />
+
+              <SeeAlso locale={locale} links={hubLinks(locale, ["areas", "pricing", "faq"])} />
+
               {area.faqs?.[locale]?.length ? (
                 <>
                   <h2 className="mt-10 font-display text-xl font-bold text-ink-950">
@@ -371,13 +396,19 @@ export function AreaDetailPage({
                   {services[0] ? services[0].name[locale] : ""}
                 </h2>
                 <ul className="mt-3 flex flex-col gap-2">
-                  {services.slice(0, 4).map((service) => (
+                  {services.slice(0, 4).map((service, index) => (
                     <li key={service.slug}>
                       <Link
                         href={href(locale, service.route)}
                         className="text-[12.5px] font-medium text-ink-600 transition hover:text-brand-700"
                       >
-                        {service.name[locale]}
+                        {anchorFor(
+                          "service",
+                          `${area.slug}:${service.route}`,
+                          service.name[locale],
+                          locale,
+                          index,
+                        )}
                       </Link>
                     </li>
                   ))}

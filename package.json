@@ -22,6 +22,7 @@
     "qa:analytics": "node .qa/analytics.mjs",
     "qa:privacy": "node .qa/privacy.mjs",
     "qa:mixed": "node .qa/mixed-pricing.mjs",
+    "qa:links": "node .qa/internal-links.mjs",
     "audit:prices": "node scripts/audit-prices.mjs",
     "import:prices": "node scripts/import-master-price-list.mjs"
   },

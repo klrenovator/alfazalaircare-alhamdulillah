@@ -7,7 +7,8 @@ import { HomeCta } from "@/components/sections/home-cta";
 import { GuideBand } from "@/components/sections/guide-links";
 import { guidesForBrand } from "@/lib/content/guides";
 import { pricingHighlights } from "@/lib/content/pricing";
-import { publishedAreas } from "@/lib/content";
+import { brandAreaLinks, hubLinks } from "@/lib/seo/related";
+import { SeeAlso } from "@/components/seo/see-also";
 import { dictionaries } from "@/lib/i18n/dictionary";
 import type { Locale } from "@/lib/i18n/config";
 import { href } from "@/lib/i18n/routes";
@@ -214,13 +215,13 @@ export function BrandDetailPage({
 
               <h2 className="mt-10 font-display text-xl font-bold text-ink-950">{c.areasTitle}</h2>
               <ul className="mt-4 flex flex-wrap gap-1.5">
-                {publishedAreas.slice(0, 12).map((area) => (
-                  <li key={area.slug}>
+                {brandAreaLinks(brand.slug, locale, 12).map((link) => (
+                  <li key={link.href}>
                     <Link
-                      href={`${href(locale, "serviceAreas")}/${area.slug}`}
+                      href={link.href}
                       className="inline-flex rounded-md border border-border px-2 py-1 text-[11.5px] text-ink-600 transition hover:border-brand-200 hover:text-brand-700"
                     >
-                      {area.name[locale]}
+                      {link.label}
                     </Link>
                   </li>
                 ))}
@@ -234,6 +235,11 @@ export function BrandDetailPage({
                   </Link>
                 </li>
               </ul>
+
+              <SeeAlso
+                locale={locale}
+                links={hubLinks(locale, ["brands", "services", "faq", "pricing"])}
+              />
             </div>
 
             <aside className="flex flex-col gap-4">

@@ -25,6 +25,9 @@ import type { Locale } from "@/lib/i18n/config";
 import { href } from "@/lib/i18n/routes";
 import type { ProblemContent } from "@/lib/content/types";
 import { mailtoLink, publishedPhone, telLink, whatsappLink } from "@/lib/site";
+import { RelatedLinks } from "@/components/seo/related-links";
+import { SeeAlso } from "@/components/seo/see-also";
+import { hubLinks, problemServiceLinks } from "@/lib/seo/related";
 import {
   faqPageSchema,
   getBreadcrumbSchema,
@@ -40,6 +43,7 @@ const ui = {
     prevention: "How to stop it coming back",
     safety: "Safety first",
     fix: "The service that fixes this",
+    moreServices: "Often booked with this repair",
     fixCta: "See what is included",
     faq: "Common questions",
     other: "Other problems",
@@ -53,6 +57,7 @@ const ui = {
     prevention: "Cara menghalangnya berulang",
     safety: "Utamakan keselamatan",
     fix: "Perkhidmatan yang menyelesaikannya",
+    moreServices: "Biasa ditempah bersama pembaikan ini",
     fixCta: "Lihat apa yang termasuk",
     faq: "Soalan biasa",
     other: "Masalah lain",
@@ -66,6 +71,7 @@ const ui = {
     prevention: "如何避免再次发生",
     safety: "安全优先",
     fix: "能解决此问题的服务",
+    moreServices: "常与此维修一起预约",
     fixCta: "查看包含内容",
     faq: "常见问题",
     other: "其他故障",
@@ -292,6 +298,14 @@ export function ProblemDetailPage({
                 </Link>
               </div>
             ) : null}
+
+            {/* The primary fix is above; these are the two that usually follow it. */}
+            <RelatedLinks
+              heading={u.moreServices}
+              links={problemServiceLinks(problem.primaryService, problem.slug, locale).slice(1)}
+            />
+
+            <SeeAlso locale={locale} links={hubLinks(locale, ["problems", "services", "faq", "pricing"])} />
 
             <GuideLinks
               locale={locale}

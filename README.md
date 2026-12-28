@@ -232,6 +232,14 @@ footer, sitemap and the quote form) and a non-blocking consent strip for
   Radix accordion/sheet, and `prefers-reduced-motion` handling.
 - **SEO**: per-page canonical + OG/Twitter via `lib/seo.ts`, sitemap, robots,
   manifest, and schema.org graph injected server-side.
+- **Internal linking**: the link graph is generated, not written by hand.
+  `lib/seo/related.ts` derives service → area → brand → premises links from
+  content that already exists, `lib/seo/anchors.ts` picks a stable, natural
+  anchor per target per language, and `components/seo/related-links.tsx` /
+  `see-also.tsx` render them. `npm run qa:links` (needs `npm start` on :3310)
+  fails if any sitemap URL has no inbound link, fewer than two contextual
+  inbound links, or a "click here" anchor. The reasoning and thresholds are in
+  [docs/seo/enterprise-seo-architecture-2026-11-30.md](docs/seo/enterprise-seo-architecture-2026-11-30.md).
 
 ## Search and the aircon assistant
 

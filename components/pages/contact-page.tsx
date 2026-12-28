@@ -3,6 +3,8 @@ import { PageHeader } from "@/components/page-header";
 import { QuoteForm } from "@/components/quote-form";
 import { WhatsAppIcon } from "@/components/icons/whatsapp";
 import { SectionHeading } from "@/components/section-heading";
+import { SeeAlso } from "@/components/seo/see-also";
+import { hubLinks } from "@/lib/seo/related";
 import { Button } from "@/components/ui/button";
 import { dictionaries } from "@/lib/i18n/dictionary";
 import type { Locale } from "@/lib/i18n/config";
@@ -236,6 +238,13 @@ export function ContactPage({
                 </span>
               </div>
             </div>
+
+            {/* Who you are calling, before the form asks for a number. */}
+            <SeeAlso
+              locale={locale}
+              className="mt-6"
+              links={hubLinks(locale, ["about", "faq", "services", "areas"])}
+            />
           </div>
 
           {/* Form */}
