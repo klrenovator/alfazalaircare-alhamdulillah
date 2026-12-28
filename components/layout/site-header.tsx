@@ -3,7 +3,7 @@
 import * as React from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { Menu, Phone, Search, X, Clock, Star } from "lucide-react";
+import { Menu, Phone, Search, X, Clock, Star, Mail } from "lucide-react";
 import { Logo } from "@/components/brand/logo";
 import { LanguageSwitcher } from "@/components/layout/language-switcher";
 import { WhatsAppIcon } from "@/components/icons/whatsapp";
@@ -15,7 +15,7 @@ import {
   SheetTitle,
   SheetDescription,
 } from "@/components/ui/sheet";
-import { publishedPhone, telLink, whatsappLink } from "@/lib/site";
+import { mailtoLink, publishedPhone, siteConfig, telLink, whatsappLink } from "@/lib/site";
 import { dictionaries } from "@/lib/i18n/dictionary";
 import type { Locale } from "@/lib/i18n/config";
 import { href, type RouteKey } from "@/lib/i18n/routes";
@@ -72,6 +72,19 @@ export function SiteHeader({ locale }: { locale: Locale }) {
             </span>
           </div>
           <div className="flex items-center gap-5">
+            {/*
+              The address is the useful label once there is room for it, but at
+              1024px the bar already holds hours, the promise and the WhatsApp
+              number, so the short label carries the 1024–1279 band.
+            */}
+            <a
+              href={mailtoLink(t.email.general, t.email.body)}
+              className="inline-flex items-center gap-1.5 text-white/80 transition hover:text-white"
+            >
+              <Mail aria-hidden className="size-3.5" />
+              <span className="xl:hidden">{t.header.emailUs}</span>
+              <span className="hidden xl:inline">{siteConfig.email}</span>
+            </a>
             {publishedPhone && (
               <a
                 href={whatsappLink(t.whatsapp.floating, locale)}
@@ -290,6 +303,12 @@ export function SiteHeader({ locale }: { locale: Locale }) {
               <a href={telLink(locale)}>
                 <Phone aria-hidden />
                 {publishedPhone || t.nav.contact}
+              </a>
+            </Button>
+            <Button asChild variant="ghost" size="lg" className="w-full">
+              <a href={mailtoLink(t.email.general, t.email.body)}>
+                <Mail aria-hidden />
+                {t.header.emailUs}
               </a>
             </Button>
             <p className="pt-1 text-center text-xs text-ink-500">{t.header.hours}</p>

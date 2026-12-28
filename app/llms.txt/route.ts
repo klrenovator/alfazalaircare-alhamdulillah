@@ -1,4 +1,4 @@
-import { siteConfig, siteUrl } from "@/lib/site";
+import { addressLine, publishedPhone, siteConfig, siteUrl } from "@/lib/site";
 import {
   CONTACT_FOR_QUOTATION,
   installationInclusions,
@@ -335,6 +335,14 @@ export function GET() {
     "",
     "## Contact",
     "",
+    ...(publishedPhone
+      ? [
+          `Phone / WhatsApp: ${siteConfig.phoneDisplay} — https://wa.me/${siteConfig.whatsapp}`,
+          `Email: ${siteConfig.email} (mailto:${siteConfig.email})`,
+          "",
+        ]
+      : [`Email: ${siteConfig.email} (mailto:${siteConfig.email})`, ""]),
+    `Address: ${addressLine("en")} — service base; visits are booked ahead.`,
     `Service hours: ${siteConfig.openingHours[0].label}, ${siteConfig.openingHours[0].opens}–${siteConfig.openingHours[0].closes}, ${siteConfig.address.locality}.`,
     `Every price is confirmed in writing before work starts. Workmanship is covered by a ${siteConfig.warranties.workmanship}.`,
     "",

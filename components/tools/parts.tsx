@@ -1,6 +1,6 @@
 import * as React from "react";
 import Link from "next/link";
-import { ArrowRight, Info, RotateCcw, ShieldCheck } from "lucide-react";
+import { ArrowRight, Info, Mail, RotateCcw, ShieldCheck } from "lucide-react";
 import { WhatsAppIcon } from "@/components/icons/whatsapp";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
@@ -9,7 +9,8 @@ import { Select } from "@/components/ui/select";
 import type { Locale } from "@/lib/i18n/config";
 import { toolUi } from "@/lib/tools/i18n";
 import { cn } from "@/lib/utils";
-import { whatsappLink } from "@/lib/site";
+import { mailtoLink, whatsappLink } from "@/lib/site";
+import { dictionaries } from "@/lib/i18n/dictionary";
 import { href } from "@/lib/i18n/routes";
 
 /** The white card that holds a calculator's inputs and results. */
@@ -242,6 +243,12 @@ export function ToolActions({
           <ArrowRight aria-hidden />
           {t.requestQuote}
         </Link>
+      </Button>
+      <Button asChild variant="ghost" size="lg" className="w-full sm:w-auto">
+        <a href={mailtoLink(dictionaries[locale].email.tools, message)}>
+          <Mail aria-hidden />
+          {t.emailResults}
+        </a>
       </Button>
       <Button
         type="button"

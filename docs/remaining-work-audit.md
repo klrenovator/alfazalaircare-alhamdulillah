@@ -51,7 +51,11 @@ Two earlier "findings" are withdrawn — they were measurement artefacts, not de
 
 ### P0 — blocks money, not rankings
 
-**1. The phone number is still the placeholder, so the site cannot take a call or a chat.**
+**1. ~~The phone number is still the placeholder, so the site cannot take a call or a chat.~~
+RESOLVED 30 Nov 2026 — the owner confirmed +60 11-6983 9470; `lib/site.ts` now
+publishes it, so `tel:` links, `wa.me` deep links and `telephone` in the schema
+are live. History below.**
+
 `lib/site.ts` still holds `+60123456789`. Because of that, `publishedPhone` is empty and
 `whatsappLink()` returns `/contact`. Consequences, all confirmed on the live build:
 **0 `tel:` links and 0 `wa.me` links anywhere on 681 pages**; the contact page publishes

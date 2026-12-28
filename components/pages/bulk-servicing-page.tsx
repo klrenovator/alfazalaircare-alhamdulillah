@@ -4,11 +4,13 @@ import {
   Building2,
   Check,
   ClipboardCheck,
+  Mail,
   MapPin,
   Phone,
   ShieldCheck,
   X,
 } from "lucide-react";
+import { WhatsAppIcon } from "@/components/icons/whatsapp";
 import { PageHeader } from "@/components/page-header";
 import { SectionHeading } from "@/components/section-heading";
 import { FaqList } from "@/components/faq-list";
@@ -44,7 +46,7 @@ import {
 import { href } from "@/lib/i18n/routes";
 import { dictionaries } from "@/lib/i18n/dictionary";
 import type { Locale } from "@/lib/i18n/config";
-import { coverageGroups, publishedPhone, whatsappLink } from "@/lib/site";
+import { coverageGroups, mailtoLink, publishedPhone, siteConfig, whatsappLink } from "@/lib/site";
 import { cn } from "@/lib/utils";
 
 /**
@@ -209,8 +211,15 @@ export function BulkServicingPage({ locale }: { locale: Locale }) {
               : {})}
             className="inline-flex h-12 items-center justify-center gap-2 rounded-xl border border-white/25 px-6 text-[15px] font-semibold text-white transition hover:border-white/50 hover:bg-white/5"
           >
-            <Phone aria-hidden className="size-4" />
+            <WhatsAppIcon className="size-4" />
             {c.heroSecondary}
+          </a>
+          <a
+            href={mailtoLink(t.email.bulk, t.email.body)}
+            className="inline-flex h-12 items-center justify-center gap-2 rounded-xl border border-white/25 px-6 text-[15px] font-semibold text-white transition hover:border-white/50 hover:bg-white/5"
+          >
+            <Mail aria-hidden className="size-4" />
+            {t.actions.email}
           </a>
         </div>
 
@@ -879,6 +888,17 @@ export function BulkServicingPage({ locale }: { locale: Locale }) {
                   : locale === "ms"
                     ? "Hantar mesej kepada kami"
                     : "改为发讯息给我们"}
+              </a>
+              <a
+                href={mailtoLink(t.email.bulk, t.email.body)}
+                className="mt-2 flex items-center gap-1.5 text-[13px] font-semibold text-brand-700 underline-offset-4 hover:underline"
+              >
+                <Mail aria-hidden className="size-3.5" />
+                {locale === "en"
+                  ? `Email ${siteConfig.email}`
+                  : locale === "ms"
+                    ? `E-mel ${siteConfig.email}`
+                    : `电邮 ${siteConfig.email}`}
               </a>
             </div>
           </div>

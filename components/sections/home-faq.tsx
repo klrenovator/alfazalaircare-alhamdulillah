@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { MessageCircleQuestion, Phone } from "lucide-react";
+import { Mail, MessageCircleQuestion, Phone } from "lucide-react";
 import {
   Accordion,
   AccordionContent,
@@ -14,7 +14,7 @@ import { faqs } from "@/lib/content/faqs";
 import { dictionaries } from "@/lib/i18n/dictionary";
 import type { Locale } from "@/lib/i18n/config";
 import { href } from "@/lib/i18n/routes";
-import { publishedPhone, telLink, whatsappLink } from "@/lib/site";
+import { mailtoLink, publishedPhone, telLink, whatsappLink } from "@/lib/site";
 import { faqPageSchema } from "@/lib/structured-data";
 
 const heading = {
@@ -98,6 +98,12 @@ export function HomeFaq({ locale }: { locale: Locale }) {
                 <a href={telLink(locale)}>
                   <Phone aria-hidden />
                   {publishedPhone || t.nav.contact}
+                </a>
+              </Button>
+              <Button asChild variant="ghost" size="sm" className="h-10">
+                <a href={mailtoLink(t.email.general, t.email.body)}>
+                  <Mail aria-hidden />
+                  {t.actions.email}
                 </a>
               </Button>
             </div>

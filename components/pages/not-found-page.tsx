@@ -1,8 +1,8 @@
 import Link from "next/link";
-import { Home, Phone } from "lucide-react";
+import { Home, Mail, Phone } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { WhatsAppIcon } from "@/components/icons/whatsapp";
-import { publishedPhone, telLink, whatsappLink } from "@/lib/site";
+import { mailtoLink, publishedPhone, telLink, whatsappLink } from "@/lib/site";
 
 /**
  * Trilingual 404 body.
@@ -150,10 +150,28 @@ export function NotFoundPage() {
             </a>
           </Button>
           <Button asChild variant="outline-light" size="lg">
-            <Link href={publishedPhone ? telLink() : "/contact"}>
-              <Phone aria-hidden />
-              {publishedPhone || "Contact · Hubungi · 联络"}
-            </Link>
+            {publishedPhone ? (
+              <a href={telLink()}>
+                <Phone aria-hidden />
+                {publishedPhone}
+              </a>
+            ) : (
+              <Link href="/contact">
+                <Phone aria-hidden />
+                {"Contact · Hubungi · 联络"}
+              </Link>
+            )}
+          </Button>
+          <Button asChild variant="outline-light" size="lg">
+            <a
+              href={mailtoLink(
+                "Broken link — ALFAZAL AIR CARE",
+                "Hi ALFAZAL AIR CARE,\n\nI followed a link on your site that no longer works. The page I was looking for:\n\n",
+              )}
+            >
+              <Mail aria-hidden />
+              {"Email · E-mel · 电邮"}
+            </a>
           </Button>
         </div>
       </div>

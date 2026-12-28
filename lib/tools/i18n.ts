@@ -20,6 +20,7 @@ export interface ToolUi {
   calculate: string;
   sendResults: string;
   requestQuote: string;
+  emailResults: string;
   professionalAssessment: string;
   estimateOnly: string;
   estimateOnlyBody: string;
@@ -68,6 +69,7 @@ export const toolUi: Record<Locale, ToolUi> = {
     calculate: "Calculate",
     sendResults: "Send these results on WhatsApp",
     requestQuote: "Request a quotation",
+    emailResults: "Email these results",
     professionalAssessment: "Get a professional assessment",
     estimateOnly: "This is an estimate, not a quotation.",
     estimateOnlyBody:
@@ -117,6 +119,7 @@ export const toolUi: Record<Locale, ToolUi> = {
     calculate: "Kira",
     sendResults: "Hantar keputusan ini melalui WhatsApp",
     requestQuote: "Minta sebut harga",
+    emailResults: "E-mel keputusan ini",
     professionalAssessment: "Dapatkan penilaian profesional",
     estimateOnly: "Ini anggaran, bukan sebut harga.",
     estimateOnlyBody:
@@ -165,6 +168,7 @@ export const toolUi: Record<Locale, ToolUi> = {
     calculate: "计算",
     sendResults: "把这些结果发送到 WhatsApp",
     requestQuote: "索取报价",
+    emailResults: "电邮这些结果",
     professionalAssessment: "获取专业评估",
     estimateOnly: "这是估算，不是报价单。",
     estimateOnlyBody:

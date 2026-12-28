@@ -1,5 +1,11 @@
 import { services } from "@/lib/content";
-import { flatCoverageAreas, phoneIsPlaceholder, siteConfig, siteUrl } from "@/lib/site";
+import {
+  flatCoverageAreas,
+  mapsLink,
+  phoneIsPlaceholder,
+  siteConfig,
+  siteUrl,
+} from "@/lib/site";
 import type { Faq } from "@/lib/content/types";
 import { localeMeta, type Locale } from "@/lib/i18n/config";
 import { href } from "@/lib/i18n/routes";
@@ -38,8 +44,21 @@ export function getOrganizationSchema() {
       height: 512,
     },
     email: siteConfig.email,
-    // Omitted while the number is unconfirmed; see lib/site.ts.
+    // Published once `siteConfig.phone` stops being the scaffold placeholder (lib/site.ts).
     ...(phoneIsPlaceholder ? {} : { telephone: siteConfig.phone }),
+    /*
+     * One contact point covering the three channels the site actually offers.
+     * Google and the answer engines read this before they read the footer, and
+     * it is the only place in the markup that says we answer in three languages.
+     */
+    contactPoint: {
+      "@type": "ContactPoint",
+      contactType: "customer service",
+      ...(phoneIsPlaceholder ? {} : { telephone: siteConfig.phone }),
+      email: siteConfig.email,
+      availableLanguage: ["English", "Malay", "Chinese"],
+      areaServed: "MY",
+    },
     sameAs: Object.values(siteConfig.socials).filter(Boolean),
   };
 }
@@ -75,10 +94,12 @@ export function getLocalBusinessSchema(locale: Locale = "en") {
     paymentAccepted: "Cash, Bank Transfer, DuitNow QR",
     address: {
       "@type": "PostalAddress",
+      streetAddress: siteConfig.address.street,
       addressLocality: siteConfig.address.locality,
       addressRegion: siteConfig.address.region,
       addressCountry: siteConfig.address.country,
     },
+    hasMap: mapsLink(),
     geo: {
       "@type": "GeoCoordinates",
       latitude: siteConfig.mapCenter.latitude,

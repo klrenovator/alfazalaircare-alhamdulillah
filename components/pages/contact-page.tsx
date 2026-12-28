@@ -7,7 +7,15 @@ import { Button } from "@/components/ui/button";
 import { dictionaries } from "@/lib/i18n/dictionary";
 import type { Locale } from "@/lib/i18n/config";
 import { href } from "@/lib/i18n/routes";
-import { publishedPhone, siteConfig, telLink, whatsappLink } from "@/lib/site";
+import {
+  addressLine,
+  mailtoLink,
+  mapsLink,
+  publishedPhone,
+  siteConfig,
+  telLink,
+  whatsappLink,
+} from "@/lib/site";
 
 const copy = {
   en: {
@@ -21,6 +29,9 @@ const copy = {
     callBody: "Speak to us directly during opening hours.",
     emailTitle: "Email",
     emailBody: "For maintenance contracts, quotations and documentation.",
+    addressTitle: "Address",
+    addressNote: "Visits are booked ahead — message us before dropping by.",
+    addressCta: "Open in Google Maps",
     hoursTitle: "Hours",
     hoursBody: "Monday to Saturday, 9am – 7pm. Messages sent later are answered the next working morning.",
     areaTitle: "Coverage",
@@ -41,6 +52,9 @@ const copy = {
     callBody: "Bercakap dengan kami terus pada waktu operasi.",
     emailTitle: "E-mel",
     emailBody: "Untuk kontrak penyelenggaraan, sebut harga dan dokumentasi.",
+    addressTitle: "Alamat",
+    addressNote: "Lawatan ditempah lebih awal — hubungi kami sebelum datang.",
+    addressCta: "Buka dalam Google Maps",
     hoursTitle: "Waktu",
     hoursBody: "Isnin hingga Sabtu, 9 pagi – 7 malam. Mesej selepas itu dijawab pagi bekerja berikutnya.",
     areaTitle: "Liputan",
@@ -61,6 +75,9 @@ const copy = {
     callBody: "营业时间内可直接通话。",
     emailTitle: "电邮",
     emailBody: "适用于保养合约、报价与文件往来。",
+    addressTitle: "地址",
+    addressNote: "上门服务需提前预约 —— 到访前请先联络我们。",
+    addressCta: "在 Google 地图打开",
     hoursTitle: "营业时间",
     hoursBody: "周一至周六 上午9点 – 晚上7点。之后发来的信息，会在下一个工作日上午回复。",
     areaTitle: "服务范围",
@@ -148,7 +165,7 @@ export function ContactPage({
             )}
 
             <a
-              href={`mailto:${siteConfig.email}`}
+              href={mailtoLink(t.email.general, t.email.body)}
               className="group flex items-start gap-3 rounded-2xl border border-border bg-white p-4 transition hover:border-brand-200 hover:shadow-soft"
             >
               <span className="inline-flex size-10 shrink-0 items-center justify-center rounded-xl bg-brand-50 text-brand-700 ring-1 ring-brand-100">
@@ -168,6 +185,29 @@ export function ContactPage({
             </a>
 
             <div className="grid gap-2.5 sm:grid-cols-2 lg:grid-cols-1">
+              <a
+                href={mapsLink()}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="group flex items-start gap-3 rounded-2xl border border-border bg-muted/40 p-4 transition hover:border-brand-200 sm:col-span-2 lg:col-span-1"
+              >
+                <span className="inline-flex size-9 shrink-0 items-center justify-center rounded-xl bg-white text-ink-600 ring-1 ring-border">
+                  <MapPin aria-hidden className="size-4" />
+                </span>
+                <span>
+                  <span className="block text-[13px] font-bold text-ink-900">{c.addressTitle}</span>
+                  <span className="mt-0.5 block text-[13px] font-semibold leading-relaxed text-ink-900">
+                    {addressLine(locale)}
+                  </span>
+                  <span className="mt-0.5 block text-[12px] leading-relaxed text-ink-600">
+                    {c.addressNote}
+                  </span>
+                  <span className="mt-1 block text-[12px] font-semibold text-brand-700 group-hover:underline">
+                    {c.addressCta} →
+                  </span>
+                </span>
+              </a>
+
               <div className="flex items-start gap-3 rounded-2xl border border-border bg-muted/40 p-4">
                 <span className="inline-flex size-9 shrink-0 items-center justify-center rounded-xl bg-white text-ink-600 ring-1 ring-border">
                   <Clock aria-hidden className="size-4" />
@@ -213,16 +253,24 @@ export function ContactPage({
               <MessageSquare aria-hidden className="size-3.5" />
               {c.formNote}
             </p>
-            <Button asChild variant="ghost" size="sm" className="mt-2 px-0">
-              <a
-                href={whatsappLink(t.whatsapp.general, locale)}
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                <WhatsAppIcon className="size-3.5 text-[#1faa53]" />
-                {t.actions.whatsapp}
-              </a>
-            </Button>
+            <div className="mt-2 flex flex-wrap items-center gap-x-4 gap-y-1">
+              <Button asChild variant="ghost" size="sm" className="px-0">
+                <a
+                  href={whatsappLink(t.whatsapp.general, locale)}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <WhatsAppIcon className="size-3.5 text-[#1faa53]" />
+                  {t.actions.whatsapp}
+                </a>
+              </Button>
+              <Button asChild variant="ghost" size="sm" className="px-0">
+                <a href={mailtoLink(t.email.general, t.email.body)}>
+                  <Mail aria-hidden className="size-3.5 text-brand-700" />
+                  {t.actions.email}
+                </a>
+              </Button>
+            </div>
           </div>
         </div>
       </section>

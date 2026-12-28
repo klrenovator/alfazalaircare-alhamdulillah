@@ -1,8 +1,8 @@
-import { ArrowRight, Phone } from "lucide-react";
+import { ArrowRight, Mail, Phone } from "lucide-react";
 import { WhatsAppIcon } from "@/components/icons/whatsapp";
 import { dictionaries } from "@/lib/i18n/dictionary";
 import type { Locale } from "@/lib/i18n/config";
-import { publishedPhone, telLink, whatsappLink } from "@/lib/site";
+import { mailtoLink, publishedPhone, telLink, whatsappLink } from "@/lib/site";
 
 const copy = {
   en: {
@@ -11,6 +11,7 @@ const copy = {
     body: "Send a photo, tell us how many units and where you are. You will get availability and a starting price, with the final figure confirmed before work starts.",
     primary: "WhatsApp for a quote",
     secondary: "Call us",
+    email: "Email us",
     reassurance: "No obligation · Written quote before work · One month workmanship warranty",
   },
   ms: {
@@ -19,6 +20,7 @@ const copy = {
     body: "Hantar gambar, beritahu bilangan unit dan lokasi anda. Anda akan dapat ketersediaan dan harga permulaan, dengan angka akhir disahkan sebelum kerja bermula.",
     primary: "WhatsApp untuk sebut harga",
     secondary: "Hubungi kami",
+    email: "E-mel kami",
     reassurance: "Tiada kewajipan · Sebut harga bertulis sebelum kerja · Waranti kerja tangan satu bulan",
   },
   zh: {
@@ -27,6 +29,7 @@ const copy = {
     body: "传一张照片，说明数量与所在地区。您会拿到可预约时段与起价，最终金额会在动工前确认。",
     primary: "WhatsApp 索取报价",
     secondary: "致电我们",
+    email: "电邮我们",
     reassurance: "无义务 · 开工前书面报价 · 一个月工艺保修",
   },
 };
@@ -72,6 +75,13 @@ export function HomeCta({ locale }: { locale: Locale }) {
           >
             <Phone aria-hidden className="size-4" />
             {publishedPhone || t.nav.contact}
+          </a>
+          <a
+            href={mailtoLink(t.email.general, t.email.body)}
+            className="inline-flex h-12 items-center justify-center gap-2 rounded-xl border border-white/20 px-6 text-[15px] font-semibold text-white/90 transition hover:border-white/40 hover:text-white"
+          >
+            <Mail aria-hidden className="size-4" />
+            {c.email}
           </a>
         </div>
 

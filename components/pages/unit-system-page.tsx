@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ArrowRight, Check, Info, MapPin, Phone, ShieldCheck, X } from "lucide-react";
+import { ArrowRight, Check, Info, Mail, MapPin, Phone, ShieldCheck, X } from "lucide-react";
 import { PageHeader } from "@/components/page-header";
 import { SectionHeading } from "@/components/section-heading";
 import { FaqList } from "@/components/faq-list";
@@ -26,7 +26,7 @@ import { href, type RouteKey } from "@/lib/i18n/routes";
 import { hpBands } from "@/lib/pricing/hp-bands";
 import { dictionaries } from "@/lib/i18n/dictionary";
 import type { Locale } from "@/lib/i18n/config";
-import { coverageGroups, whatsappLink } from "@/lib/site";
+import { coverageGroups, mailtoLink, whatsappLink } from "@/lib/site";
 
 /**
  * Equipment-system hub: wall-mounted split units, or ceiling cassettes.
@@ -365,6 +365,12 @@ export function UnitSystemPage({
                   <Phone className="size-4" />
                   {c.quoteCta}
                 </Link>
+              </Button>
+              <Button asChild variant="ghost">
+                <a href={mailtoLink(t.email.quote, t.email.body)}>
+                  <Mail aria-hidden className="size-4" />
+                  {t.actions.email}
+                </a>
               </Button>
             </div>
           </div>
