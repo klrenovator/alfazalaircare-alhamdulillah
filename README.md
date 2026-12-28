@@ -246,6 +246,18 @@ footer, sitemap and the quote form) and a non-blocking consent strip for
   [docs/seo/enterprise-seo-architecture-2026-11-30.md](docs/seo/enterprise-seo-architecture-2026-11-30.md),
   [docs/seo/internal-linking-p0.md](docs/seo/internal-linking-p0.md) and
   [docs/seo/quality-engine.md](docs/seo/quality-engine.md).
+- **Answer surface (AEO)**: `/llms.txt` (prices), `/llms-full.txt` (the whole
+  English site in one file), `/aeo-faq.txt` (2,639 questions with the page that
+  answers each), `/site-summary.json` (identity and inventory as JSON),
+  `/openapi.json` + `/.well-known/ai-plugin.json` (the one public API, search,
+  described honestly). All generated from the same content registries the pages
+  render; `npm run qa:aeo` checks every cited URL against the sitemap and every
+  `RM` figure against the price dataset.
+- **IndexNow**: `npm run indexnow` pushes the sitemap to Bing, Yandex, Seznam
+  and Naver after a deploy, in 10,000-URL batches (`--dry`, `--limit`, `--only`
+  for a subset). The key file lives in `public/`; `POST /api/indexnow` does the
+  same from inside the deployment when `INDEXNOW_SECRET` is set. See
+  [docs/seo/aeo-indexnow.md](docs/seo/aeo-indexnow.md).
 
 ## Search and the aircon assistant
 
