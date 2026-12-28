@@ -18,6 +18,10 @@ const copy = {
     min: "min read",
     topics: "Browse by topic",
     pageOf: (page: number, total: number) => `Page ${page} of ${total}`,
+    /* Later pages get an h1 that names the listing and the page, because the
+       slogan above says nothing a searcher typed and matches no title. */
+    pagedTitle: (page: number, total: number) =>
+      `More air-cond guides — page ${page} of ${total}`,
     previous: "Newer guides",
     next: "Older guides",
     pagination: "More guides",
@@ -31,6 +35,8 @@ const copy = {
     min: "min baca",
     topics: "Telusur mengikut topik",
     pageOf: (page: number, total: number) => `Halaman ${page} daripada ${total}`,
+    pagedTitle: (page: number, total: number) =>
+      `Panduan aircond lagi — halaman ${page} daripada ${total}`,
     previous: "Panduan lebih baharu",
     next: "Panduan lebih lama",
     pagination: "Panduan lain",
@@ -44,6 +50,7 @@ const copy = {
     min: "分钟阅读",
     topics: "按分类浏览",
     pageOf: (page: number, total: number) => `第 ${page} 页，共 ${total} 页`,
+    pagedTitle: (page: number, total: number) => `更多空调指南 —— 第 ${page} 页，共 ${total} 页`,
     previous: "较新的指南",
     next: "较早的指南",
     pagination: "更多指南",
@@ -62,7 +69,7 @@ export function BlogIndexPage({ locale, page = 1 }: { locale: Locale; page?: num
     <>
       <PageHeader
         eyebrow={current === 1 ? c.eyebrow : c.pageOf(current, total)}
-        title={c.title}
+        title={current === 1 ? c.title : c.pagedTitle(current, total)}
         description={c.description}
         homeLabel={t.a11y.home}
         breadcrumbLabel={t.a11y.breadcrumb}

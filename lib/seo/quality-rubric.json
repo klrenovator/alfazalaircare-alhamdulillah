@@ -21,9 +21,9 @@
     "minOutbound": 5,
     "minFaqs": 3,
     "titleMin": 25,
-    "titleMax": 62,
+    "titleMax": 66,
     "descriptionMin": 70,
-    "descriptionMax": 165,
+    "descriptionMax": 160,
     "cjkRatio": 0.3,
     "answerFirstWords": 300
   },

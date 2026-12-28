@@ -16,7 +16,7 @@ import { SeeAlso } from "@/components/seo/see-also";
 import { hubLinks, moreAreasLinks } from "@/lib/seo/related";
 import { GuideBand } from "@/components/sections/guide-links";
 import { guidesForArea } from "@/lib/content/guides";
-import { getNearbyAreas } from "@/lib/content/areas";
+import { areaFaqs, getNearbyAreas } from "@/lib/content/areas";
 import { anchorFor } from "@/lib/seo/anchors";
 import {
   premisesRowLabel,
@@ -152,6 +152,7 @@ export function AreaDetailPage({
   const nearby = getNearbyAreas(area.nearby);
   const base = href(locale, "serviceAreas");
   const areaHref = base === "/" ? `/${area.slug}` : `${base}/${area.slug}`;
+  const faqs = areaFaqs(area, locale);
 
   return (
     <>
@@ -166,9 +167,7 @@ export function AreaDetailPage({
             serviceType: "Air-cond servicing and installation",
             areas: [area.name.en, area.region.en].filter(Boolean),
           }),
-          ...(area.faqs?.[locale]?.length
-            ? [getFaqSchema(area.faqs[locale], areaHref)]
-            : []),
+          ...(faqs.length ? [getFaqSchema(faqs, areaHref)] : []),
           getBreadcrumbSchema([
             { name: t.a11y.home, path: href(locale, "home") },
             { name: t.nav.areas, path: href(locale, "serviceAreas") },
@@ -329,12 +328,12 @@ export function AreaDetailPage({
 
               <SeeAlso locale={locale} links={hubLinks(locale, ["areas", "pricing", "faq"])} />
 
-              {area.faqs?.[locale]?.length ? (
+              {faqs.length ? (
                 <>
                   <h2 className="mt-10 font-display text-xl font-bold text-ink-950">
                     {c.faqTitle}
                   </h2>
-                  <FaqList items={area.faqs[locale]} />
+                  <FaqList items={faqs} />
                 </>
               ) : null}
             </div>

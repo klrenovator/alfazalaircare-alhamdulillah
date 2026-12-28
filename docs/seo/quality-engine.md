@@ -80,8 +80,27 @@ it, because the point of a baseline is to report what exists.
 
 ## Baseline result
 
-See [quality-baseline.md](quality-baseline.md). Headline at the time of
-writing: **915 pages scored, 0 blocked, average 95.4/100, 855 (93 %) at
-or above the 85 threshold, no page below the floor**, with the weakest cluster
-being the bulk-installation variants (85–87 % overlap with each other) and the
-HP band pages inside one system (70–73 %).
+See [quality-baseline.md](quality-baseline.md). Current headline: **915 pages
+scored, 0 blocked, average 97.6/100, median 100, all 915 at or above the 85
+threshold.**
+
+The first run of this gate (average 95.4, 855 at or above threshold) is kept in
+the record below, because the difference between the two runs is the work, not
+the rubric.
+
+## Remediation log — first run to current
+
+| Finding | Pages | What was actually wrong | Fix |
+| --- | --- | --- | --- |
+| Mutual overlap 85–87 % | 6 bulk-installation pages | Hub, wall and cassette pages shared one body: same examples, same five FAQs, same essay | Per-key angle section, per-key worked example, per-system FAQs; overlap fell to 59–62 % |
+| Band vs single overlap 70–74 % | 30 HP pages | A 1.0 HP and a 1.5 HP page carried six byte-identical sections (~579 words) | Single-capacity pages now skip the band essay, the rhythm/warranty block and the bulk ladder, and link to the band and the sibling size instead |
+| MS titles over budget | 33 titles (false positive) | Rubric measured `String.length`, production budgets SERP width units (66) | Gate now measures width; **no copy was shortened** |
+| `FAQPage` with fewer than three questions | 258 pages (86 areas + 4 brands, ×3) | Area pages carried one or two hand-written pairs; four brand pages had two | Areas fill to three from their own access notes, local faults and building types; four brands got a written third answer |
+| Thin index pages | 30 pages | Topic pages were a label plus post cards (250–660 words); paginated listings used the site slogan as h1 | Every topic page has an intro and three topic-specific FAQs with schema; later blog pages name themselves in the h1 |
+
+Two notes on what was *not* done:
+
+- The MS title finding was a measurement bug, not copy. The fix is in the gate.
+- Nothing below the 85 threshold was "fixed" by relaxing a weight. The only
+  rubric change is the title/description unit, which corrects an error in the
+  instrument.

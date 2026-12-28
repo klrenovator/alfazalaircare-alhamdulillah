@@ -87,6 +87,15 @@ const CTA_WORDS =
 const HUB_RE =
   /\/(services|servis|problems|masalah|brands|jenama|service-areas|kawasan|faq|soalan-lazim|pricing|harga|contact|hubungi|blog)$/;
 
+/**
+ * SERP width, not string length: a Chinese character is about twice as wide as
+ * a Latin one, so `"空调维修"` (4 characters) and `"aircond"` (7) occupy similar
+ * space. `lib/i18n/metadata.ts` budgets titles in these units; measuring in
+ * `String.length` made every Chinese description look too short.
+ */
+const CJK = /[\u3400-\u9FFF\uF900-\uFAFF]/;
+const serpWidth = (text) => [...text].reduce((sum, char) => sum + (CJK.test(char) ? 2 : 1), 0);
+
 const STOPWORDS = new Set([
   "the", "a", "an", "and", "or", "for", "of", "in", "on", "at", "to", "with", "your", "you",
   "our", "we", "is", "are", "be", "that", "this", "it", "as", "by", "from", "di", "dan", "untuk",
@@ -375,10 +384,12 @@ function scorePage(page) {
 
   /* metadata — 10 */
   let metadata = 0;
-  if (page.title.length >= T.titleMin && page.title.length <= T.titleMax) metadata += 3;
-  else notes.push(`title ${page.title.length} chars`);
-  if (page.description.length >= T.descriptionMin && page.description.length <= T.descriptionMax) metadata += 3;
-  else notes.push(`description ${page.description.length} chars`);
+  const titleWidth = serpWidth(page.title);
+  const descriptionWidth = serpWidth(page.description);
+  if (titleWidth >= T.titleMin && titleWidth <= T.titleMax) metadata += 3;
+  else notes.push(`title ${titleWidth} units`);
+  if (descriptionWidth >= T.descriptionMin && descriptionWidth <= T.descriptionMax) metadata += 3;
+  else notes.push(`description ${descriptionWidth} units`);
   if (!duplicateTitles.has(`${page.locale}|${page.title}`) && !duplicateDescriptions.has(`${page.locale}|${page.description}`)) {
     metadata += 2;
   } else notes.push("duplicate title or description");

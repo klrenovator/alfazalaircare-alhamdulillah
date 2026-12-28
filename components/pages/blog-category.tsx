@@ -4,6 +4,10 @@ import { ArrowLeft, ArrowRight, CalendarDays, Clock } from "lucide-react";
 import { PageHeader } from "@/components/page-header";
 import { HomeCta } from "@/components/sections/home-cta";
 import { categories, type BlogCategory } from "@/lib/content/blog";
+import { blogCategoryCopy } from "@/lib/content/blog-category-copy";
+import { FaqList } from "@/components/faq-list";
+import { JsonLd } from "@/components/json-ld";
+import { getBreadcrumbSchema, getFaqSchema, graph } from "@/lib/structured-data";
 import { dictionaries } from "@/lib/i18n/dictionary";
 import type { Locale } from "@/lib/i18n/config";
 import { blogCategoryHref, href } from "@/lib/i18n/routes";
@@ -16,6 +20,8 @@ const copy = {
     otherTopics: "Other topics",
     emptyTitle: "Nothing published under this topic yet",
     readArticle: "Read",
+    introTitle: "What this topic covers",
+    faqTitle: "Questions this topic answers most often",
     relatedTitle: "Every article links to the service it describes",
     relatedBody:
       "Each post names at least one service and one fault, because the reason people read these pages is to decide what to do next — not to finish an article.",
@@ -27,6 +33,8 @@ const copy = {
     otherTopics: "Topik lain",
     emptyTitle: "Belum ada apa-apa diterbitkan di bawah topik ini",
     readArticle: "Baca",
+    introTitle: "Apa yang diliputi topik ini",
+    faqTitle: "Soalan yang paling kerap dijawab topik ini",
     relatedTitle: "Setiap artikel memaut ke perkhidmatan yang diterangkannya",
     relatedBody:
       "Setiap pos menyebut sekurang-kurangnya satu perkhidmatan dan satu kerosakan, kerana sebab orang membaca halaman ini ialah untuk memutuskan apa yang perlu dibuat seterusnya — bukan untuk menghabiskan bacaan.",
@@ -38,6 +46,8 @@ const copy = {
     otherTopics: "其他分类",
     emptyTitle: "这个分类下还没有文章",
     readArticle: "阅读",
+    introTitle: "这个分类讲什么",
+    faqTitle: "这个分类最常回答的问题",
     relatedTitle: "每篇文章都链到它所讲的那项服务",
     relatedBody:
       "每一篇都至少提到一项服务和一种故障 —— 因为人们读这些页面的原因，是决定接下来该做什么，而不是把一篇文章读完。",
@@ -60,24 +70,53 @@ export function BlogCategoryPage({
   const c = copy[locale];
   const blogHref = href(locale, "blog");
   const others = categories.filter((entry) => entry.key !== category.key);
+  const extra = blogCategoryCopy[category.key];
+  const intro = extra?.intro[locale] ?? [];
+  const faqs = extra?.faqs[locale] ?? [];
+  const categoryHref = blogCategoryHref(locale, category.key);
 
   return (
     <>
+      {faqs.length ? (
+        <JsonLd
+          id="topic-faq-schema"
+          data={graph([
+            getFaqSchema(faqs, categoryHref),
+            getBreadcrumbSchema([
+              { name: t.a11y.home, path: href(locale, "home") },
+              { name: t.nav.blog, path: blogHref },
+              { name: category.seoTitle[locale], path: categoryHref },
+            ]),
+          ])}
+        />
+      ) : null}
       <PageHeader
         eyebrow={`${c.eyebrow} · ${category.posts.length}`}
-        title={category.label[locale]}
+        title={category.seoTitle[locale]}
         description={category.blurb[locale]}
         homeLabel={t.a11y.home}
         breadcrumbLabel={t.a11y.breadcrumb}
         breadcrumbs={[
           { name: t.a11y.home, href: href(locale, "home") },
           { name: t.nav.blog, href: blogHref },
-          { name: category.label[locale] },
+          { name: category.seoTitle[locale] },
         ]}
       />
 
       <section className="bg-white py-12 sm:py-14 lg:py-16">
         <div className="container-page">
+          {intro.length ? (
+            <div className="mb-8 max-w-3xl">
+              <h2 className="font-display text-lg font-bold text-ink-950">{c.introTitle}</h2>
+              <div className="mt-3 space-y-3">
+                {intro.map((paragraph) => (
+                  <p key={paragraph.slice(0, 40)} className="text-[14px] leading-relaxed text-ink-600">
+                    {paragraph}
+                  </p>
+                ))}
+              </div>
+            </div>
+          ) : null}
           <div className="flex flex-wrap items-center justify-between gap-3">
             <Link
               href={blogHref}
@@ -143,6 +182,13 @@ export function BlogCategoryPage({
               ))}
             </ul>
           )}
+
+          {faqs.length ? (
+            <div className="mt-10 max-w-3xl">
+              <h2 className="font-display text-lg font-bold text-ink-950">{c.faqTitle}</h2>
+              <FaqList items={faqs} />
+            </div>
+          ) : null}
 
           <div className="mt-10 rounded-2xl border border-border bg-muted/40 p-5">
             <h2 className="font-display text-[15px] font-bold text-ink-950">

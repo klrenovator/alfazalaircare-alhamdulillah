@@ -109,6 +109,11 @@ export const daikin: BrandContent = {
         answer:
           "Usually yes for a mechanical fault, because the parts are cheap and available. It becomes a real question when the compressor or the inverter board has failed, since that is half the price of a new unit. We give both numbers and let you decide rather than pushing the replacement.",
       },
+      {
+        question: "Are Daikin parts easy to find in Malaysia?",
+        answer:
+          "Usually yes. Daikin has the largest installed base of any brand here, so the common failures — a flare joint, a capacitor, a fan motor, a PCB — are typically sourced the same week rather than ordered from overseas. Older inverter boards are the exception, and we confirm availability before quoting a repair.",
+      },
     ],
     ms: [
       {
@@ -121,6 +126,11 @@ export const daikin: BrandContent = {
         answer:
           "Biasanya ya untuk kerosakan mekanikal, kerana alat gantinya murah dan mudah didapati. Ia menjadi persoalan sebenar apabila kompresor atau papan inverter gagal, kerana itu separuh harga unit baharu. Kami beri kedua-dua angka dan biarkan anda memutuskan dan bukan mendesak penggantian.",
       },
+      {
+        question: "Adakah alat ganti Daikin mudah didapati di Malaysia?",
+        answer:
+          "Biasanya ya. Daikin mempunyai pangkalan pemasangan terbesar antara semua jenama di sini, jadi kerosakan biasa — sambungan flare, kapasitor, motor kipas, PCB — biasanya diperoleh dalam minggu yang sama dan bukan ditempah dari luar negara. Papan inverter lama ialah pengecualian, dan kami sahkan ketersediaan sebelum menyebut harga pembaikan.",
+      },
     ],
     zh: [
       {
@@ -132,6 +142,11 @@ export const daikin: BrandContent = {
         question: "用了十年的大金还值得修吗？",
         answer:
           "机械类故障通常值得，因为零件便宜又好找。真正要算的时候，是压缩机或变频板坏了 —— 那差不多是新机一半的价。我们会把两个数字都给您，让您决定，而不是推着您换机。",
+      },
+      {
+        question: "大金的零件在马来西亚容易找吗？",
+        answer:
+          "通常容易。这里大金的存量是所有品牌里最大的，常见故障 —— 喇叭口、电容、风马达、电路板 —— 一般当周就能调到，不必等海外订货。旧的变频板是例外，报价前我们会先确认有没有货。",
       },
     ],
   },
@@ -236,6 +251,11 @@ export const panasonic: BrandContent = {
         answer:
           "Because a wash clears the coil but not always the pan outlet. Panasonic's pan is shallow with a narrow outlet, and if that outlet is not cleared the water backs up and overflows inside the unit. We clear it on every visit, and a repeat drip usually means the drain run itself has no fall.",
       },
+      {
+        question: "Is a Panasonic fault usually the remote or the board?",
+        answer:
+          "Often it is the remote or the receiver. Handsets, thermistors, fan motors and PCBs are stocked widely across the Klang Valley, so most electrical faults here are finished in a single visit; the boards for older inverter models are the part that sometimes has to be ordered, which is worth knowing before you decide whether to repair.",
+      },
     ],
     ms: [
       {
@@ -248,6 +268,11 @@ export const panasonic: BrandContent = {
         answer:
           "Kerana cucian membersihkan gegelung tetapi tidak semestinya alur keluar dulang. Dulang Panasonic cetek dengan alur keluar sempit, dan jika alur itu tidak dibersihkan, air bertakung dan melimpah di dalam unit. Kami membersihkannya setiap lawatan, dan titisan berulang biasanya bermakna laluan saliran sendiri tiada kecerunan.",
       },
+      {
+        question: "Adakah kerosakan Panasonic biasanya pada alat kawalan atau papan litar?",
+        answer:
+          "Selalunya alat kawalan atau penerima isyarat. Alat kawalan, termistor, motor kipas dan PCB banyak distok di sekitar Lembah Klang, jadi kebanyakan kerosakan elektrik di sini selesai dalam satu lawatan; papan untuk model inverter lama ialah bahagian yang kadang-kadang perlu ditempah, dan itu wajar diketahui sebelum anda memutuskan sama ada mahu membaiki.",
+      },
     ],
     zh: [
       {
@@ -259,6 +284,11 @@ export const panasonic: BrandContent = {
         question: "洗完还是往室内滴水，为什么？",
         answer:
           "因为清洗清了盘管，不一定清到接水盘出水口。松下的盘浅、出水口窄，那个口没通，水就倒灌在机内溢出。我们每趟都会清；如果还是滴，通常意味着排水管路本身没有坡度。",
+      },
+      {
+        question: "松下的故障通常是遥控器还是电路板？",
+        answer:
+          "往往是遥控器或接收板。遥控器、热敏电阻、风马达与电路板在巴生谷备货充足，所以这里大多数电气故障一次上门就能处理；较旧变频机型的电路板则有时需要订货，在决定修不修之前值得先知道。",
       },
     ],
   },
@@ -363,6 +393,11 @@ export const mitsubishi: BrandContent = {
         answer:
           "Because not every spare is stocked locally. Consumables are quick, but an inverter board or a fan motor may need ordering through a distributor. We check availability before quoting, so you get a realistic timeline rather than an optimistic one.",
       },
+      {
+        question: "Are Mitsubishi Electric parts available here, and how long does a repair take?",
+        answer:
+          "Consumables — filters, drain parts, capacitors — are easy. Inverter boards and some fan motors may need to be ordered through a distributor, so we confirm availability before quoting a repair and the timeline is honest from the start. This page covers Mitsubishi Electric units sold here simply as \"Mitsubishi\"; Heavy Industries is a different product line with different parts.",
+      },
     ],
     ms: [
       {
@@ -375,6 +410,11 @@ export const mitsubishi: BrandContent = {
         answer:
           "Kerana bukan setiap alat ganti distok tempatan. Bahan habis cepat, tetapi papan inverter atau motor kipas mungkin perlu ditempah melalui pengedar. Kami menyemak ketersediaan sebelum menyebut harga, jadi anda mendapat garis masa realistik dan bukan yang optimistik.",
       },
+      {
+        question: "Adakah alat ganti Mitsubishi Electric tersedia di sini, dan berapa lama pembaikan mengambil masa?",
+        answer:
+          "Barang habis — penapis, bahagian saliran, kapasitor — mudah. Papan inverter dan sesetengah motor kipas mungkin perlu ditempah melalui pengedar, jadi kami sahkan ketersediaan sebelum menyebut harga dan tempohnya jujur dari awal. Halaman ini untuk unit Mitsubishi Electric yang dijual di sini sebagai \"Mitsubishi\"; Heavy Industries ialah barisan produk berbeza dengan alat ganti berbeza.",
+      },
     ],
     zh: [
       {
@@ -386,6 +426,11 @@ export const mitsubishi: BrandContent = {
         question: "为什么我的三菱比其他机修得慢？",
         answer:
           "因为不是每样零件都在本地备货。耗材快，但变频板或风马达可能要经代理订。我们报价前先确认货期，您拿到的是现实的时间表，不是乐观的那个。",
+      },
+      {
+        question: "三菱电机的零件在这里有货吗？维修要多久？",
+        answer:
+          "耗材 —— 滤网、排水件、电容 —— 容易找。变频板与部分风马达可能要经代理商订货，所以报价前我们会先确认货期，一开始就把时间讲清楚。本页讲的是这里以「Mitsubishi」名义销售的 Mitsubishi Electric 机型；Heavy Industries 是另一条产品线，零件也不同。",
       },
     ],
   },
@@ -490,6 +535,11 @@ export const acson: BrandContent = {
         answer:
           "Only if there is an access panel and a filter grille. If a renovation sealed them, the honest answer is that one panel has to be opened once, properly, and made serviceable again. Working blind through a small hole damages more than it cleans.",
       },
+      {
+        question: "Can Acson parts be obtained quickly for a shop or office unit?",
+        answer:
+          "Yes. Acson parts are held locally, which is one of the reasons commercial operators like the brand: fan motors, drain pumps, capacitors and boards are usually available within days. Some panels and louvre parts for older cassette models have to be ordered, and we confirm that before quoting rather than after.",
+      },
     ],
     ms: [
       {
@@ -502,6 +552,11 @@ export const acson: BrandContent = {
         answer:
           "Hanya jika ada panel akses dan gril penapis. Jika renovasi telah memeterainya, jawapan jujurnya ialah satu panel perlu dibuka sekali, dengan betul, dan dijadikan boleh diservis semula. Bekerja membuta melalui lubang kecil merosakkan lebih daripada membersihkan.",
       },
+      {
+        question: "Bolehkah alat ganti Acson diperoleh cepat untuk unit kedai atau pejabat?",
+        answer:
+          "Boleh. Alat ganti Acson dipegang secara tempatan, dan itu salah satu sebab pengendali komersial menyukai jenama ini: motor kipas, pam saliran, kapasitor dan papan biasanya tersedia dalam beberapa hari. Sesetengah panel dan bahagian louvre untuk model cassette lama perlu ditempah, dan kami sahkan sebelum menyebut harga, bukan selepas.",
+      },
     ],
     zh: [
       {
@@ -513,6 +568,11 @@ export const acson: BrandContent = {
         question: "风管式 Acson 能不拆天花就保养吗？",
         answer:
           "只有在有检修口和滤网口的前提下。如果装修把它们封了，老实的答案是要认真开一次检修口，并把它做成以后修得到的。从一个小洞盲干，破坏的比清洗的多。",
+      },
+      {
+        question: "店铺或办公室用的 Acson 零件能很快拿到吗？",
+        answer:
+          "能。Acson 的零件本地备货，这也是商用客户喜欢这个牌子的原因之一：风马达、排水泵、电容与电路板通常几天内就有。旧款卡式机的部分面板与出风口件要订货，我们会在报价前先确认，而不是报价后才说。",
       },
     ],
   },
