@@ -6,6 +6,7 @@ import {
   entryCounts,
   guideEntries,
   areaServiceEntries,
+  errorCodeEntries,
   problemEntries,
   serviceEntries,
   areaEntries,
@@ -123,6 +124,13 @@ export function GET() {
     "",
   );
   lines.push(...areaServiceEntries("en").flatMap(block));
+
+  lines.push("## Error codes by brand", "");
+  lines.push(
+    "The codes a brand's own manuals publish, with the meaning the manufacturer gives and the first thing to check. A code says where diagnosis starts, not which part has failed.",
+    "",
+  );
+  lines.push(...errorCodeEntries("en").flatMap(block));
 
   lines.push("## Guides", "");
   lines.push(

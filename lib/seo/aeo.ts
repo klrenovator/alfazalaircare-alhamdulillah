@@ -7,6 +7,10 @@ import {
   areaServiceHref,
   areaServicePairs,
 } from "@/lib/content/area-services";
+import {
+  brandErrorCodePages,
+  brandErrorCodesHref,
+} from "@/lib/content/brand-error-codes";
 import { locales, type Locale } from "@/lib/i18n/config";
 import { blogCategoryHref, href } from "@/lib/i18n/routes";
 import { siteConfig, siteUrl } from "@/lib/site";
@@ -146,6 +150,39 @@ export function areaServiceEntries(locale: Locale): AeoEntry[] {
       ],
       faqs: copy.faqs,
     };
+  });
+}
+
+/* ── Brand × error codes ──────────────────────────────────────────────────── */
+
+/**
+ * Code tables, one entry per brand and language.
+ *
+ * These carry the FAQ block rather than the long file, because a code list is a
+ * lookup, not a question: the codes go in as facts so an assistant can answer
+ * "what does U4 mean on a Daikin" without reading a 2,000-page file.
+ */
+export function errorCodeEntries(locale: Locale): AeoEntry[] {
+  return brandErrorCodePages.flatMap((page) => {
+    const brand = publishedBrands.find((entry) => entry.slug === page.slug);
+    if (!brand) return [];
+    const path = brandErrorCodesHref(locale, page.slug);
+    const rows = page.schemes.flatMap((scheme) => scheme.rows.slice(0, 8));
+    return [
+      {
+        url: absolute(path),
+        path,
+        headline:
+          locale === "zh"
+            ? `${brand.name} 空调故障码对照表`
+            : locale === "ms"
+              ? `Kod ralat aircond ${brand.name}`
+              : `${brand.name} air-cond error codes`,
+        summary: page.intro[locale][0],
+        facts: rows.map((row) => `${row.code} — ${row.meaning[locale]}`),
+        faqs: page.faqs[locale],
+      },
+    ];
   });
 }
 

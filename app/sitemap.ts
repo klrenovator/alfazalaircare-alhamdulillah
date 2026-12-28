@@ -9,6 +9,7 @@ import type { UnitSystemKey } from "@/lib/content/unit-systems";
 import { siteUrl } from "@/lib/site";
 import { liveTools, toolsHubHref } from "@/lib/tools/registry";
 import { areaServiceKeys, areaServiceSlug } from "@/lib/content/area-services";
+import { errorCodePairs, errorCodeSlugs } from "@/lib/content/brand-error-codes";
 
 /**
  * Trilingual sitemap with `xhtml:link` alternates.
@@ -340,6 +341,28 @@ export default function sitemap(): MetadataRoute.Sitemap {
           alternates: { languages },
         });
       }
+    }
+  }
+
+  // Brand × error codes — one page per brand whose code list is published.
+  for (const brand of errorCodePairs()) {
+    const languages: Record<string, string> = {};
+    for (const locale of locales) {
+      const prefix = locale === "en" ? "" : `/${locale}`;
+      languages[localeMeta[locale].hreflang] =
+        `${siteUrl}${prefix}/${routes.brands[locale]}/${brand.slug}/${errorCodeSlugs[locale]}`;
+    }
+    languages["x-default"] = `${siteUrl}/${routes.brands.en}/${brand.slug}/${errorCodeSlugs.en}`;
+
+    for (const locale of locales) {
+      const prefix = locale === "en" ? "" : `/${locale}`;
+      entries.push({
+        url: `${siteUrl}${prefix}/${routes.brands[locale]}/${brand.slug}/${errorCodeSlugs[locale]}`,
+        lastModified: now,
+        changeFrequency: "monthly",
+        priority: 0.7,
+        alternates: { languages },
+      });
     }
   }
 

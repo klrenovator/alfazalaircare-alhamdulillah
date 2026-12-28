@@ -264,6 +264,14 @@ footer, sitemap and the quote form) and a non-blocking consent strip for
   rules plus the service's approved price rows — not a template with the town
   name swapped. `lib/content/area-services.ts`; see
   [docs/seo/wave-1-area-service.md](docs/seo/wave-1-area-service.md).
+- **Brand × error codes (Wave 1)**: 4 brands × 3 languages at
+  `/brands/<brand>/error-codes` (`/ms/jenama/<brand>/kod-ralat`). Each page is the
+  code list that brand's own documentation publishes, with what the list says and
+  the first thing to check — plus a visible disclaimer that a code says where
+  diagnosis starts, not which part failed. Acson publishes two generations, so
+  it gets two labelled tables rather than one blended one.
+  `lib/content/brand-error-codes.ts`; source ledger and verification status in
+  [docs/seo/brand-error-codes.md](docs/seo/brand-error-codes.md).
 
 ## Search and the aircon assistant
 

@@ -55,6 +55,13 @@ import { bulkSystemCopy, bulkSystemMeta } from "@/lib/content/bulk-systems";
 import { bulkInstallCopy, bulkInstallMeta } from "@/lib/content/bulk-installation";
 import { BulkInstallationPage } from "@/components/pages/bulk-installation-page";
 import { AreaServicePage } from "@/components/pages/area-service-page";
+import { BrandErrorCodesPage } from "@/components/pages/brand-error-codes-page";
+import {
+  brandErrorCodePages,
+  errorCodePairs,
+  errorCodeSlugs,
+  hasErrorCodes,
+} from "@/lib/content/brand-error-codes";
 import {
   areaServiceCopy,
   areaServiceKeys,
@@ -99,6 +106,7 @@ type PageKind =
   | { kind: "areas" }
   | { kind: "area"; slug: string }
   | { kind: "areaService"; area: string; service: AreaServiceKey }
+  | { kind: "errorCodes"; slug: string }
   | { kind: "blog" }
   | { kind: "blogPage"; page: number }
   | { kind: "post"; slug: string }
@@ -229,8 +237,16 @@ function resolve(locale: Locale, slug: string[]): PageKind | null {
   const brandsPrefix = routes.brands[locale];
   if (brandsPrefix && path.startsWith(`${brandsPrefix}/`)) {
     const brandSlug = path.slice(brandsPrefix.length + 1);
+    const [candidate, sub] = brandSlug.split("/");
+    /* Brand × error codes: <brands-prefix>/<brand>/<error-codes-leaf>. */
+    if (sub) {
+      if (sub === errorCodeSlugs[locale] && hasErrorCodes(candidate)) {
+        return { kind: "errorCodes", slug: candidate };
+      }
+      return null;
+    }
     const brand = brandBySlug[brandSlug];
-    if (brand?.confirmed && !brandSlug.includes("/")) return { kind: "brand", slug: brandSlug };
+    if (brand?.confirmed) return { kind: "brand", slug: brandSlug };
   }
 
   // Area detail pages: <areas-prefix>/<area-slug> — slug is a proper noun and
@@ -318,6 +334,10 @@ export function generateStaticParams() {
       params.push({ locale, slug: [routes.brands[locale], brand.slug] });
     }
 
+    for (const pair of errorCodePairs()) {
+      params.push({ locale, slug: [routes.brands[locale], pair.slug, errorCodeSlugs[locale]] });
+    }
+
     for (const area of publishedAreas) {
       params.push({ locale, slug: [routes.serviceAreas[locale], area.slug] });
       for (const serviceKey of areaServiceKeys) {
@@ -343,6 +363,7 @@ const staticMeta: Record<
     | "legal"
     | "area"
     | "areaService"
+    | "errorCodes"
     | "category"
     | "brand"
     | "unitSystem"
@@ -809,6 +830,35 @@ export async function generateMetadata({
         ]),
       });
     }
+    case "errorCodes": {
+      const brand = brandBySlug[page.slug];
+      if (!brand) return {};
+      const errorPage = brandErrorCodePages.find((entry) => entry.slug === page.slug);
+      if (!errorPage) return {};
+      const heading =
+        locale === "zh"
+          ? `${brand.name} 空调故障码对照表`
+          : locale === "ms"
+            ? `Kod ralat aircond ${brand.name}`
+            : `${brand.name} air-cond error codes`;
+      return localizedMetadata({
+        locale,
+        key: "brands",
+        title: heading,
+        description: serpDescription({
+          primary: errorPage.intro[locale][0],
+          fallback: areaDescriptionFallback[locale],
+        }),
+        pathOverride: `${routes.brands[locale]}/${brand.slug}/${errorCodeSlugs[locale]}`,
+        languagesOverride: Object.fromEntries([
+          ...locales.map((entry) => [
+            localeMeta[entry].hreflang,
+            `${siteUrl}/${entry === "en" ? "" : `${entry}/`}${routes.brands[entry]}/${brand.slug}/${errorCodeSlugs[entry]}`,
+          ]),
+          ["x-default", `${siteUrl}/${routes.brands.en}/${brand.slug}/${errorCodeSlugs.en}`],
+        ]),
+      });
+    }
     case "legal": {
       const isTerms = page.doc === "terms";
       const title =
@@ -952,6 +1002,11 @@ export default async function InnerPage({
       const area = getArea(page.area);
       if (!area) notFound();
       return <AreaServicePage locale={locale} area={area} serviceKey={page.service} />;
+    }
+    case "errorCodes": {
+      const brand = brandBySlug[page.slug];
+      if (!brand) notFound();
+      return <BrandErrorCodesPage locale={locale} brand={brand} />;
     }
     case "blog":
       return <BlogIndexPage locale={locale} />;
