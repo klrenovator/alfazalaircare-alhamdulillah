@@ -10,6 +10,7 @@ import { problemByRoute, serviceByRoute } from "@/lib/content";
 import { dictionaries } from "@/lib/i18n/dictionary";
 import type { Locale } from "@/lib/i18n/config";
 import { href, blogCategoryHref } from "@/lib/i18n/routes";
+import { hubLinks } from "@/lib/seo/related";
 import {
   capacityChips,
   guideLinkHeading,
@@ -453,6 +454,15 @@ export function BlogPostPage({ locale, post }: { locale: Locale; post: BlogPost 
                 className="mt-4 inline-flex items-center gap-1 text-[12.5px] font-semibold text-brand-700 hover:underline"
               >
                 {t.actions.getQuote}
+                <ArrowRight aria-hidden className="size-3" />
+              </Link>
+
+              {/* Who wrote this, and who would do the work. */}
+              <Link
+                href={href(locale, "about")}
+                className="mt-4 inline-flex items-center gap-1 border-t border-border pt-3 text-[12px] font-semibold text-ink-600 transition hover:text-brand-700"
+              >
+                {hubLinks(locale, ["about"])[0].label}
                 <ArrowRight aria-hidden className="size-3" />
               </Link>
             </div>

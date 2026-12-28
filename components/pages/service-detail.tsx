@@ -39,6 +39,9 @@ import type { Locale } from "@/lib/i18n/config";
 import { href } from "@/lib/i18n/routes";
 import type { ServiceContent } from "@/lib/content/types";
 import { mailtoLink, publishedPhone, telLink, whatsappLink } from "@/lib/site";
+import { RelatedLinks } from "@/components/seo/related-links";
+import { SeeAlso } from "@/components/seo/see-also";
+import { brandLinksForService, hubLinks, serviceAreaLinks } from "@/lib/seo/related";
 import {
   faqPageSchema,
   getBreadcrumbSchema,
@@ -141,6 +144,12 @@ const ui = {
     premisesIntro:
       "The same approved prices, written around how each kind of building actually uses its air-conditioning.",
     relatedTitle: "Common problems this fixes",
+    areasTitle: "Where we do this",
+    areasBody:
+      "The same team and the same written quote, whichever of these areas you are in.",
+    brandsTitle: "Brands we service",
+    brandsBody:
+      "Wall-mounted, cassette and ceiling units from the makes below, all on the same written price.",
     faq: "Questions about this service",
     book: "Book this service",
     call: "Call us",
@@ -162,6 +171,12 @@ const ui = {
     bestFor: "Sesuai untuk",
     interval: "Selang masa disyorkan",
     relatedTitle: "Masalah biasa yang diselesaikan",
+    areasTitle: "Di mana kami menyediakan perkhidmatan ini",
+    areasBody:
+      "Pasukan yang sama dan sebut harga bertulis yang sama, di mana-mana kawasan ini.",
+    brandsTitle: "Jenama yang kami servis",
+    brandsBody:
+      "Unit dinding, cassette dan siling daripada jenama di bawah, semuanya pada harga bertulis yang sama.",
     related: "Masalah berkaitan",
     premisesTitle: "Servis aircond mengikut jenis premis",
     premisesIntro:
@@ -191,6 +206,10 @@ const ui = {
     premisesIntro:
       "同一份已核准价格，按每种建筑实际使用空调的方式来写。",
     relatedTitle: "这项服务能解决哪些故障",
+    areasTitle: "我们提供此服务的地区",
+    areasBody: "无论在以上哪个地区，都是同一支团队，同样是先书面报价。",
+    brandsTitle: "我们服务的品牌",
+    brandsBody: "以下品牌的壁挂机、卡式机与天花机，都采用同一份书面价格。",
     faq: "关于本服务的问题",
     book: "预约此服务",
     call: "致电我们",
@@ -531,6 +550,22 @@ export function ServiceDetailPage({
                 </ul>
               </div>
             ) : null}
+
+            {/* Areas — the reverse of the link every area page already sends here. */}
+            <RelatedLinks
+              heading={u.areasTitle}
+              description={u.areasBody}
+              links={serviceAreaLinks(service.slug, locale)}
+            />
+
+            {/* Brands — the pages that answer "do you handle mine?". */}
+            <RelatedLinks
+              heading={u.brandsTitle}
+              description={u.brandsBody}
+              links={brandLinksForService(service.slug, locale)}
+            />
+
+            <SeeAlso locale={locale} links={hubLinks(locale, ["services", "brands", "faq", "pricing"])} />
 
             <GuideLinks
               locale={locale}

@@ -5,6 +5,9 @@ import { SectionHeading } from "@/components/section-heading";
 import { FaqList } from "@/components/faq-list";
 import { HomeCta } from "@/components/sections/home-cta";
 import { GuideLinks } from "@/components/sections/guide-links";
+import { RelatedLinks } from "@/components/seo/related-links";
+import { SeeAlso } from "@/components/seo/see-also";
+import { hubLinks, otherPremisesLinks } from "@/lib/seo/related";
 import { guidesForSegment } from "@/lib/content/guides";
 import { JsonLd } from "@/components/json-ld";
 import { Button } from "@/components/ui/button";
@@ -23,18 +26,26 @@ const ui = {
     coverage: "Service area",
     allAreas: "All service areas",
     figures: "Where the figures come from",
+    otherPremises: "Other premises we service",
+    otherPremisesBody:
+      "The same written scope, priced around how each kind of building actually runs.",
   },
   ms: {
     parent: "Servis komersial",
     coverage: "Kawasan servis",
     allAreas: "Semua kawasan servis",
     figures: "Dari mana angka ini datang",
+    otherPremises: "Premis lain yang kami servis",
+    otherPremisesBody:
+      "Skop bertulis yang sama, dihargakan mengikut cara setiap jenis bangunan beroperasi.",
   },
   zh: {
     parent: "商业服务",
     coverage: "服务范围",
     allAreas: "全部服务地区",
     figures: "数字从哪里来",
+    otherPremises: "我们服务的其他场所",
+    otherPremisesBody: "同样的书面工作范围，按每类建筑实际运作方式定价。",
   },
 } as const;
 
@@ -329,6 +340,14 @@ export function SegmentPage({ locale, pageKey }: { locale: Locale; pageKey: Segm
         </div>
 
         <div className="container-page">
+          <RelatedLinks
+            heading={u.otherPremises}
+            description={u.otherPremisesBody}
+            links={otherPremisesLinks(pageKey, locale)}
+          />
+
+          <SeeAlso locale={locale} links={hubLinks(locale, ["services", "pricing", "faq"])} />
+
           <GuideLinks
             locale={locale}
             posts={segmentGuides}
