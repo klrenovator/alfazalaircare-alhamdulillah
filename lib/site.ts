@@ -46,7 +46,13 @@ export const siteConfig = {
   privacyEmail: "privacy@alfazalaircare.com",
 
   // ── Location & hours ─────────────────────────────────────────────────────
+  /**
+   * Service base, exactly as the owner supplied it: neighbourhood, road, city,
+   * country. There is no street number, building name, unit or postcode — none
+   * is invented here, and `postalCode` is deliberately absent from the schema.
+   */
   address: {
+    street: "Mont Kiara, Jalan Kiara",
     locality: "Kuala Lumpur",
     region: "Kuala Lumpur",
     country: "MY",
@@ -119,6 +125,36 @@ export const publishedPhone = phoneIsPlaceholder ? "" : siteConfig.phoneDisplay;
  */
 export function contactHref(locale: Locale = "en"): string {
   return href(locale, "contact");
+}
+
+/** Country name in the reader's language — the only word in the address that translates. */
+const countryByLocale: Record<Locale, string> = {
+  en: "Malaysia",
+  ms: "Malaysia",
+  zh: "马来西亚",
+};
+
+/**
+ * The full address on one line — footer, contact page, FAQ, llms.txt.
+ *
+ * The street, neighbourhood and city stay in Latin script in every language;
+ * only the country is written in the reader's own words, matching how the rest
+ * of the site treats place names.
+ */
+export function addressLine(locale: Locale = "en"): string {
+  const { street, locality } = siteConfig.address;
+  return `${street}, ${locality}, ${countryByLocale[locale]}`;
+}
+
+/**
+ * Google Maps search for the address. No API key, no embed, no tracking pixel —
+ * the link simply opens whatever maps app the visitor already has.
+ */
+export function mapsLink(): string {
+  const { street, locality, countryName } = siteConfig.address;
+  return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(
+    `${street}, ${locality}, ${countryName}`,
+  )}`;
 }
 
 /** Where a "call" button should go: the dialler, or the enquiry form. */

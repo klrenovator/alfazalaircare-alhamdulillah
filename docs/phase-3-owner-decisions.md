@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | Phone / WhatsApp | **CONFIRMED** | `+60 11-6983 9470` → `tel:+601169839470`, `wa.me/601169839470` |
 | Email | **PUBLISHED** | `hello@alfazalaircare.com` — inbound forwarding only; no mailbox, see below |
-| Business address | **PENDING** | none published |
+| Business address | **CONFIRMED (30 Nov 2026)** | `Mont Kiara, Jalan Kiara, Kuala Lumpur, Malaysia` — no unit, building, street number or postcode supplied, so none published |
 
 **Mailbox status:** the owner configured the Namecheap forwarding settings on
 30 Nov 2026. DNS still shows forwarding MX only (`eforward1–5`), no DKIM and

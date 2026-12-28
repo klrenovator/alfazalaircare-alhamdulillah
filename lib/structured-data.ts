@@ -1,5 +1,11 @@
 import { services } from "@/lib/content";
-import { flatCoverageAreas, phoneIsPlaceholder, siteConfig, siteUrl } from "@/lib/site";
+import {
+  flatCoverageAreas,
+  mapsLink,
+  phoneIsPlaceholder,
+  siteConfig,
+  siteUrl,
+} from "@/lib/site";
 import type { Faq } from "@/lib/content/types";
 import { localeMeta, type Locale } from "@/lib/i18n/config";
 import { href } from "@/lib/i18n/routes";
@@ -88,10 +94,12 @@ export function getLocalBusinessSchema(locale: Locale = "en") {
     paymentAccepted: "Cash, Bank Transfer, DuitNow QR",
     address: {
       "@type": "PostalAddress",
+      streetAddress: siteConfig.address.street,
       addressLocality: siteConfig.address.locality,
       addressRegion: siteConfig.address.region,
       addressCountry: siteConfig.address.country,
     },
+    hasMap: mapsLink(),
     geo: {
       "@type": "GeoCoordinates",
       latitude: siteConfig.mapCenter.latitude,

@@ -25,6 +25,27 @@ back to the contact page and `telephone` is dropped from the JSON-LD.
 
 ---
 
+## 1b. Business address
+
+The owner supplied **Mont Kiara, Jalan Kiara, Kuala Lumpur, Malaysia** and nothing
+more. No street number, building name, unit or postcode was supplied, so none is
+invented anywhere — the JSON-LD deliberately omits `postalCode`, and the copy says
+"visits are booked ahead" rather than implying a walk-in office.
+
+| Where | How it appears |
+| --- | --- |
+| `lib/site.ts` | `siteConfig.address.street` + `addressLine(locale)` + `mapsLink()` |
+| Footer | the old "Klang Valley, Malaysia" line is replaced by the full address, linked to Google Maps |
+| Contact page | address card first in the info column, with a Maps link and the appointment note |
+| `HVACBusiness` JSON-LD | `streetAddress`, `addressLocality`, `addressRegion`, `addressCountry`, plus `hasMap` |
+| `/llms.txt` | `Address:` line in the Contact section |
+
+The street, neighbourhood and city stay in Latin script in all three languages;
+only the country word translates (`Malaysia` / `Malaysia` / `马来西亚`), matching
+how the site already treats place names. Phone, WhatsApp and e-mail are untouched.
+
+---
+
 ## 2. Where each channel appears
 
 | Surface | WhatsApp | Call | E-mail | Notes |

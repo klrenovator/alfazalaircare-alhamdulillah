@@ -9,7 +9,15 @@ import { services } from "@/lib/content";
 import { dictionaries } from "@/lib/i18n/dictionary";
 import type { Locale } from "@/lib/i18n/config";
 import { href, type RouteKey } from "@/lib/i18n/routes";
-import { mailtoLink, publishedPhone, siteConfig, telLink, whatsappLink } from "@/lib/site";
+import {
+  addressLine,
+  mailtoLink,
+  mapsLink,
+  publishedPhone,
+  siteConfig,
+  telLink,
+  whatsappLink,
+} from "@/lib/site";
 
 const year = new Date().getFullYear();
 
@@ -147,15 +155,18 @@ export function SiteFooter({ locale }: { locale: Locale }) {
                   {siteConfig.email}
                 </a>
               </li>
-              <li className="inline-flex items-center gap-3 text-white/60">
-                <span className="inline-flex size-8 items-center justify-center rounded-lg bg-white/8 ring-1 ring-white/10">
-                  <MapPin aria-hidden className="size-4" />
-                </span>
-                {locale === "en"
-                  ? "Klang Valley, Malaysia"
-                  : locale === "ms"
-                    ? "Lembah Klang, Malaysia"
-                    : "巴生谷，马来西亚"}
+              <li>
+                <a
+                  href={mapsLink()}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="group inline-flex items-start gap-3 text-white/75 transition hover:text-white"
+                >
+                  <span className="mt-0.5 inline-flex size-8 shrink-0 items-center justify-center rounded-lg bg-white/8 ring-1 ring-white/10 transition group-hover:bg-white/15">
+                    <MapPin aria-hidden className="size-4" />
+                  </span>
+                  <span className="max-w-[15rem] leading-relaxed">{addressLine(locale)}</span>
+                </a>
               </li>
               <li className="inline-flex items-center gap-3 text-white/60">
                 <span className="inline-flex size-8 items-center justify-center rounded-lg bg-white/8 ring-1 ring-white/10">

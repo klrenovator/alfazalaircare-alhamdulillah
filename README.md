@@ -104,6 +104,7 @@ phone:        "+601169839470",     // tel: links + schema.org
 whatsapp:     "601169839470",      // wa.me deep links (digits only)
 email:        "hello@alfazalaircare.com",
 url:          "https://www.alfazalaircare.com",  // or set NEXT_PUBLIC_SITE_URL
+address:      { street: "Mont Kiara, Jalan Kiara", locality: "Kuala Lumpur" },
 ```
 
 `lib/site.ts` also holds the channel helpers: `telLink()` / `callHref()` for the
