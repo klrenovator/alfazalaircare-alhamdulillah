@@ -3,7 +3,7 @@ import Link from "next/link";
 import { ArrowRight, CalendarDays, Clock } from "lucide-react";
 import { PageHeader } from "@/components/page-header";
 import { HomeCta } from "@/components/sections/home-cta";
-import { blogPageCount, categories, posts, postsForPage } from "@/lib/content/blog";
+import { blogPageCount, categories, postsForPage } from "@/lib/content/blog";
 import { dictionaries } from "@/lib/i18n/dictionary";
 import type { Locale } from "@/lib/i18n/config";
 import { blogCategoryHref, blogPageHref, href } from "@/lib/i18n/routes";

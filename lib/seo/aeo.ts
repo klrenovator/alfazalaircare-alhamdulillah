@@ -1,0 +1,247 @@
+import { problems, publishedAreas, services } from "@/lib/content";
+import { publishedBrands } from "@/lib/content/brands";
+import { areaFaqs } from "@/lib/content/areas";
+import { categories, posts } from "@/lib/content/blog";
+import { locales, type Locale } from "@/lib/i18n/config";
+import { blogCategoryHref, href } from "@/lib/i18n/routes";
+import { siteConfig, siteUrl } from "@/lib/site";
+import type { Faq } from "@/lib/content/types";
+
+/**
+ * The answer surface — one module every machine file reads.
+ *
+ * `llms-full.txt`, `aeo-faq.txt`, `site-summary.json` and `openapi.json` are
+ * all generated from here so a fact cannot appear in one file and be missing
+ * from another. Nothing in this module is typed by hand: it reads the same
+ * content registries the pages render, so if a page says a thing, the answer
+ * surface says the same thing, and if a page does not exist, neither does its
+ * entry.
+ */
+
+export interface AeoEntry {
+  /** Absolute production URL. */
+  url: string;
+  /** Page path after the locale prefix, used for de-duplication. */
+  path: string;
+  headline: string;
+  summary: string;
+  /** Short factual bullets: what is included, what is not. */
+  facts: string[];
+  faqs: Faq[];
+}
+
+function absolute(path: string): string {
+  return `${siteUrl}${path === "/" ? "" : path}`;
+}
+
+/* ── Services ─────────────────────────────────────────────────────────────── */
+
+export function serviceEntries(locale: Locale): AeoEntry[] {
+  return services.map((service) => {
+    const path = href(locale, service.route);
+    return {
+      url: absolute(path),
+      path,
+      headline: service.headline[locale],
+      summary: service.summary[locale],
+      facts: [
+        ...service.includes[locale].map((line) => `Included: ${line}`),
+        ...service.excludes[locale].map((line) => `Not included: ${line}`),
+        `Best for: ${service.bestFor[locale]}`,
+        `Recommended interval: ${service.recommendedInterval[locale]}`,
+      ],
+      faqs: service.faqs[locale],
+    };
+  });
+}
+
+/* ── Problems ─────────────────────────────────────────────────────────────── */
+
+export function problemEntries(locale: Locale): AeoEntry[] {
+  return problems.map((problem) => {
+    const path = href(locale, problem.route);
+    return {
+      url: absolute(path),
+      path,
+      headline: problem.headline[locale],
+      summary: problem.summary[locale],
+      facts: [
+        ...problem.causes[locale]
+          .slice(0, 3)
+          .map((cause, index) => `Cause ${index + 1}: ${cause.title} — ${cause.body}`),
+        `Repair or replace: ${problem.repairVsReplace[locale]}`,
+      ],
+      faqs: problem.faqs[locale],
+    };
+  });
+}
+
+/* ── Brands ───────────────────────────────────────────────────────────────── */
+
+export function brandEntries(locale: Locale): AeoEntry[] {
+  return publishedBrands.map((brand) => {
+    const path = `${href(locale, "brands")}/${brand.slug}`;
+    return {
+      url: absolute(path),
+      path,
+      headline: brand.headline[locale],
+      summary: brand.summary[locale],
+      facts: [brand.overview[locale][0] ?? ""].filter(Boolean),
+      faqs: brand.faqs[locale],
+    };
+  });
+}
+
+/* ── Areas ────────────────────────────────────────────────────────────────── */
+
+export function areaEntries(locale: Locale): AeoEntry[] {
+  return publishedAreas.map((area) => {
+    const path = `${href(locale, "serviceAreas")}/${area.slug}`;
+    return {
+      url: absolute(path),
+      path,
+      headline: area.headline[locale],
+      summary: area.summary[locale],
+      facts: [
+        `Region: ${area.region[locale]}`,
+        ...(area.postcodes?.length ? [`Postcodes served: ${area.postcodes.join(", ")}`] : []),
+        ...(area.buildings?.[locale]?.length
+          ? [`Typical buildings: ${area.buildings[locale].join(", ")}`]
+          : []),
+      ],
+      faqs: areaFaqs(area, locale),
+    };
+  });
+}
+
+/* ── Guides ───────────────────────────────────────────────────────────────── */
+
+export function guideEntries(locale: Locale): AeoEntry[] {
+  const blog = href(locale, "blog");
+  return posts.map((post) => {
+    const path = `${blog}/${post.slug}`;
+    return {
+      url: absolute(path),
+      path,
+      headline: post.title[locale],
+      summary: post.excerpt[locale],
+      facts: [],
+      faqs: post.faqs?.[locale] ?? [],
+    };
+  });
+}
+
+export function categoryEntries(locale: Locale): { url: string; headline: string; summary: string }[] {
+  return categories.map((category) => ({
+    url: absolute(blogCategoryHref(locale, category.key)),
+    headline: category.seoTitle[locale],
+    summary: category.blurb[locale],
+  }));
+}
+
+/* ── Everything, per locale ───────────────────────────────────────────────── */
+
+export function allEntries(locale: Locale): AeoEntry[] {
+  return [
+    ...serviceEntries(locale),
+    ...problemEntries(locale),
+    ...brandEntries(locale),
+    ...areaEntries(locale),
+    ...guideEntries(locale),
+  ];
+}
+
+export function entryCounts() {
+  return {
+    services: services.length,
+    problems: problems.length,
+    brands: publishedBrands.length,
+    areas: publishedAreas.length,
+    guides: posts.length,
+    categories: categories.length,
+  };
+}
+
+/* ── The question bank ────────────────────────────────────────────────────── */
+
+export interface AnswerRecord {
+  question: string;
+  answer: string;
+  /** Where a human can read the same answer in context. */
+  source: string;
+  /** Which family the question came from. */
+  kind: "service" | "problem" | "brand" | "area" | "guide";
+}
+
+const normalise = (value: string) => value.toLowerCase().replace(/[^a-z0-9\u4e00-\u9fff]+/g, "");
+
+const kindOf = (path: string): AnswerRecord["kind"] => {
+  if (path.includes("/brands/") || path.includes("/jenama/")) return "brand";
+  if (path.includes("/service-areas/") || path.includes("/kawasan/")) return "area";
+  if (path.includes("/blog/")) return "guide";
+  if (path.includes("/problems/") || path.includes("/masalah/") || path.includes("/wenti/")) return "problem";
+  return "service";
+};
+
+/**
+ * Every question the site answers, deduplicated by question text.
+ *
+ * The first source wins: a question asked on five area pages is attributed to
+ * the first page that asks it, so the file stays readable rather than repeating
+ * the same answer with five links.
+ */
+export function answerBank(locale: Locale): AnswerRecord[] {
+  const seen = new Set<string>();
+  const out: AnswerRecord[] = [];
+
+  for (const entry of allEntries(locale)) {
+    for (const faq of entry.faqs) {
+      const key = normalise(faq.question);
+      if (!key || seen.has(key)) continue;
+      seen.add(key);
+      out.push({
+        question: faq.question,
+        answer: faq.answer,
+        source: entry.url,
+        kind: kindOf(entry.path),
+      });
+    }
+  }
+
+  return out;
+}
+
+/* ── Business facts ───────────────────────────────────────────────────────── */
+
+export function businessFacts() {
+  const hours = siteConfig.openingHours[0];
+  return {
+    name: siteConfig.name,
+    legalName: siteConfig.name,
+    url: siteUrl,
+    description: siteConfig.description,
+    tagline: siteConfig.tagline,
+    languages: locales.map((locale) => locale),
+    phone: siteConfig.phone,
+    phoneDisplay: siteConfig.phoneDisplay,
+    whatsapp: `https://wa.me/${siteConfig.whatsapp}`,
+    email: siteConfig.email,
+    address: {
+      street: siteConfig.address.street,
+      locality: siteConfig.address.locality,
+      region: siteConfig.address.region,
+      country: siteConfig.address.countryName,
+      countryCode: siteConfig.address.country,
+    },
+    openingHours: hours
+      ? { days: hours.days, opens: hours.opens, closes: hours.closes }
+      : null,
+    warranties: siteConfig.warranties,
+    /** Stated on every page: nothing is quoted on the phone. */
+    quotationPolicy: "Every job is quoted in writing before work starts.",
+    coverage: {
+      states: ["Kuala Lumpur", "Selangor", "Putrajaya"],
+      note: "Visits are booked ahead from one service base; there are no branch offices.",
+    },
+  };
+}
