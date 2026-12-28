@@ -287,6 +287,13 @@ footer, sitemap and the quote form) and a non-blocking consent strip for
   valley, the area's own faults and access rules, and the single approved price
   table. `lib/content/brand-areas.ts`; see
   [docs/seo/brand-area.md](docs/seo/brand-area.md).
+- **Sub-locations (Wave 1)**: 54 named places inside 33 areas at
+  `/<areas-prefix>/<area>/<place-slug>` — Taman Connaught, Bandar Puteri, The
+  Waterfront. A place is published **only if our own area content names it**: the
+  page quotes that line as evidence, then adds the one paragraph written for the
+  place and the area's own faults and access rules.
+  `lib/content/sub-locations.ts` + `sub-locations-a/-b.ts`; see
+  [docs/seo/sub-locations.md](docs/seo/sub-locations.md).
 
 ## Search and the aircon assistant
 
