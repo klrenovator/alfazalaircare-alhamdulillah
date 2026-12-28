@@ -1,8 +1,9 @@
+import { Mail } from "lucide-react";
 import { PageHeader } from "@/components/page-header";
 import { dictionaries } from "@/lib/i18n/dictionary";
 import type { Locale } from "@/lib/i18n/config";
 import { href } from "@/lib/i18n/routes";
-import { siteConfig } from "@/lib/site";
+import { mailtoLink, siteConfig } from "@/lib/site";
 
 /**
  * GA4 is dormant unless the owner sets NEXT_PUBLIC_GA_ID, and the loader waits
@@ -11,6 +12,30 @@ import { siteConfig } from "@/lib/site";
  * `npm run build` after the env var changes rewrites these sentences with it.
  */
 const GA_ENABLED = Boolean(process.env.NEXT_PUBLIC_GA_ID);
+
+/**
+ * The legal pages say "email hello@…" in prose. Prose cannot be tapped on a
+ * phone, so the same address is repeated as a real mailto with the request
+ * type already in the subject line — PDPA requests reach the right place
+ * without the visitor retyping anything.
+ */
+const LEGAL_CONTACT: Record<Locale, { title: string; body: string; subject: string }> = {
+  en: {
+    title: "Questions about this notice",
+    body: "Ask for a copy, a correction or a deletion of the data we hold about you.",
+    subject: "PDPA request — ALFAZAL AIR CARE",
+  },
+  ms: {
+    title: "Soalan tentang notis ini",
+    body: "Minta salinan, pembetulan atau pemadaman data yang kami simpan tentang anda.",
+    subject: "Permintaan PDPA — ALFAZAL AIR CARE",
+  },
+  zh: {
+    title: "关于本通知的疑问",
+    body: "您可要求查阅、更正或删除我们所保存的您的资料。",
+    subject: "PDPA 请求 — ALFAZAL AIR CARE",
+  },
+};
 
 const GA_POLICY: Record<Locale, { privacy: string; cookie: string }> = GA_ENABLED
   ? {
@@ -494,6 +519,7 @@ const legalNav: { key: LegalKey; label: Record<Locale, string> }[] = [
 
 export function LegalPage({ locale, doc }: { locale: Locale; doc: LegalKey }) {
   const t = dictionaries[locale];
+  const lc = LEGAL_CONTACT[locale];
   const d = docs[doc][locale];
 
   return (
@@ -565,6 +591,18 @@ export function LegalPage({ locale, doc }: { locale: Locale; doc: LegalKey }) {
                   </li>
                 ))}
               </ul>
+            </div>
+
+            <div className="mt-3 rounded-2xl border border-border bg-white p-5">
+              <p className="text-[13px] font-semibold text-ink-900">{lc.title}</p>
+              <p className="mt-1 text-[12.5px] leading-relaxed text-ink-600">{lc.body}</p>
+              <a
+                href={mailtoLink(lc.subject)}
+                className="mt-2.5 inline-flex items-center gap-1.5 break-all text-[13px] font-semibold text-brand-700 hover:underline"
+              >
+                <Mail aria-hidden className="size-3.5 shrink-0" />
+                {siteConfig.email}
+              </a>
             </div>
           </aside>
         </div>

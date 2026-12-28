@@ -17,7 +17,13 @@
 | Email | **PUBLISHED** | `hello@alfazalaircare.com` — inbound forwarding only; no mailbox, see below |
 | Business address | **PENDING** | none published |
 
-**Mailbox status (DNS checked 30 Nov 2026, nothing changed):** MX points at
+**Mailbox status:** the owner configured the Namecheap forwarding settings on
+30 Nov 2026. DNS still shows forwarding MX only (`eforward1–5`), no DKIM and
+DMARC `p=none`, which is the correct shape for a forwarder — not a mailbox. Send
+a test mail from Gmail to `hello@` and check the destination inbox (and spam) to
+confirm the alias actually exists.
+
+**DNS detail (checked 30 Nov 2026, nothing changed):** MX points at
 Namecheap e-mail forwarding (`eforward1–5.registrar-servers.com`) and SPF is
 `v=spf1 include:spf.efwd.registrar-servers.com ~all`. That accepts and forwards
 mail only if a forwarder for `hello@` exists in the Namecheap dashboard, and it

@@ -96,6 +96,18 @@ on 30 November 2026:
 | `resend._domainkey` + `send.` MX/SPF | present | **outbound** product mail via Resend is domain-verified |
 | `www` CNAME | Vercel | website hosting, unrelated to mail |
 
+**Update — the owner configured the Namecheap forwarding settings.** DNS was
+re-read immediately afterwards and is unchanged in shape: the same `eforward*`
+MX, the same SPF include, still no DKIM, still DMARC `p=none`. That is exactly
+what a correctly configured *forwarder* looks like — it does not (and cannot)
+create a mailbox.
+
+**Two-minute inbound test (the only proof that matters):** send a mail from a
+personal Gmail/Outlook account to `hello@alfazalaircare.com`, then check the
+destination inbox you entered in Namecheap **and its spam folder**. If nothing
+arrives within a few minutes, the alias or the destination address is missing or
+wrong in the Namecheap dashboard — the site cannot fix that from code.
+
 So today:
 
 * **Inbound** — mail to `hello@` is accepted by the forwarder only if an alias for
@@ -132,7 +144,21 @@ untouched by this work.
 
 ---
 
-## 5. Files changed
+## 5. Second pass — polish (same day)
+
+After the first review round, six things that were "fine but not right" were
+tightened. None of them touch copy, URLs or layout budgets:
+
+| What | Why |
+| --- | --- |
+| `contactPoint` added to the Organization schema | Google and answer engines get phone + email + the three languages in one entity, instead of inferring them from the footer |
+| 404 page: `tel:` moved out of a Next `<Link>` | A dialler link is not an app route; it is a plain anchor now, and the button shows the real number |
+| Privacy / terms / cookies: a "questions about this notice" card | The statutory PDPA sentence now sits next to a real `mailto:` with `PDPA request` already in the subject — prose alone cannot be tapped |
+| Calculators: "Email these results" | The BTU / HP / running-cost tools already had a WhatsApp hand-off; the same figures now go by mail, so a landlord without WhatsApp is not stuck |
+| Bulk servicing hero | The WhatsApp button carried a phone icon — now the WhatsApp mark, matching every other WhatsApp link |
+| Mobile bar accessible names | "Call now" and "Email" now announce the number and the address to screen readers instead of a bare verb |
+
+## 6. Files changed
 
 | File | Change |
 | --- | --- |
@@ -152,6 +178,9 @@ untouched by this work.
 | `lib/content/bulk-servicing.ts` | `emailFallback` label in three languages |
 | `lib/structured-data.ts` | comment only — `telephone` now emits because the number is real |
 | `app/llms.txt/route.ts` | phone / WhatsApp / e-mail lines in the Contact section |
+| `components/tools/parts.tsx`, `lib/tools/i18n.ts` | "Email these results" on every calculator |
+| `components/pages/legal-page.tsx` | PDPA contact card with a pre-filled mailto |
+| `lib/structured-data.ts` | `contactPoint` (telephone, email, availableLanguage, areaServed) |
 | `README.md`, `docs/phase-3-owner-decisions.md`, `docs/remaining-work-audit.md` | config example and status brought up to date |
 
 No new dependency, script, tracker or image. The only added payload is inline
@@ -160,7 +189,7 @@ per route.
 
 ---
 
-## 6. Verification
+## 7. Verification
 
 See the change report in chat for the exact numbers: TypeScript, ESLint,
 `next build` page count, the `.qa` gate suite, and curl checks against a local
@@ -173,7 +202,7 @@ are examples for the visitor's own number, not our contact details, so the
 
 ---
 
-## 7. Deploy gate
+## 8. Deploy gate
 
 Nothing was pushed to production. Merge and deploy only after the owner has
 reviewed this report, clicked the three links on a phone and on desktop, and

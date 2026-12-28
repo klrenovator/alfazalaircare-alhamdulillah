@@ -40,6 +40,19 @@ export function getOrganizationSchema() {
     email: siteConfig.email,
     // Published once `siteConfig.phone` stops being the scaffold placeholder (lib/site.ts).
     ...(phoneIsPlaceholder ? {} : { telephone: siteConfig.phone }),
+    /*
+     * One contact point covering the three channels the site actually offers.
+     * Google and the answer engines read this before they read the footer, and
+     * it is the only place in the markup that says we answer in three languages.
+     */
+    contactPoint: {
+      "@type": "ContactPoint",
+      contactType: "customer service",
+      ...(phoneIsPlaceholder ? {} : { telephone: siteConfig.phone }),
+      email: siteConfig.email,
+      availableLanguage: ["English", "Malay", "Chinese"],
+      areaServed: "MY",
+    },
     sameAs: Object.values(siteConfig.socials).filter(Boolean),
   };
 }

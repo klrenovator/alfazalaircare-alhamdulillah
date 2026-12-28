@@ -22,6 +22,7 @@ export function MobileCallBar({ locale }: { locale: Locale }) {
       >
         <a
           href={telLink(locale)}
+          aria-label={publishedPhone ? `${t.actions.call} ${publishedPhone}` : t.nav.contact}
           className="inline-flex h-11 items-center justify-center gap-1.5 rounded-xl border border-border bg-white text-[12.5px] font-semibold text-ink-900 active:bg-muted"
         >
           <Phone aria-hidden className="size-4" />
@@ -40,6 +41,7 @@ export function MobileCallBar({ locale }: { locale: Locale }) {
         )}
         <a
           href={mailtoLink(t.email.general, t.email.body)}
+          aria-label={`${t.actions.email} ${siteConfig.email}`}
           className="inline-flex h-11 items-center justify-center gap-1.5 rounded-xl border border-border bg-white text-[12.5px] font-semibold text-ink-900 active:bg-muted"
         >
           <Mail aria-hidden className="size-4 text-brand-700" />

@@ -10,6 +10,7 @@ import {
   ShieldCheck,
   X,
 } from "lucide-react";
+import { WhatsAppIcon } from "@/components/icons/whatsapp";
 import { PageHeader } from "@/components/page-header";
 import { SectionHeading } from "@/components/section-heading";
 import { FaqList } from "@/components/faq-list";
@@ -210,7 +211,7 @@ export function BulkServicingPage({ locale }: { locale: Locale }) {
               : {})}
             className="inline-flex h-12 items-center justify-center gap-2 rounded-xl border border-white/25 px-6 text-[15px] font-semibold text-white transition hover:border-white/50 hover:bg-white/5"
           >
-            <Phone aria-hidden className="size-4" />
+            <WhatsAppIcon className="size-4" />
             {c.heroSecondary}
           </a>
           <a
