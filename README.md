@@ -307,6 +307,13 @@ footer, sitemap and the quote form) and a non-blocking consent strip for
   and its own "never covers" line. The unit × service pages deep-link into them.
   `lib/content/hp-service-anchors.ts`; see
   [docs/seo/hp-service-anchors.md](docs/seo/hp-service-anchors.md).
+- **Problems (Wave 3)**: 13 → **34 fault pages** — gas leaks, the outdoor unit
+  that will not run, a fan that will not spin, blinking codes, drain pumps,
+  mould, short cycling, wrong refrigerant and the rest — each with ranked
+  causes, safe self-checks, the measurements a technician takes, the
+  repair-versus-replace arithmetic and a safety block where the fault can hurt
+  someone. `lib/content/problems-d/-e/-f.ts`; see
+  [docs/seo/problems.md](docs/seo/problems.md).
 
 ## Search and the aircon assistant
 
