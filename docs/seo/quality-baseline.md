@@ -35,7 +35,7 @@ Rubric: `lib/seo/quality-rubric.json` (v1.0). Publish threshold 85/100.
 | --- | --- | --- | --- |
 | topic | 2382 | 98.1 | 0 |
 | index | 34 | 92.4 | 0 |
-| legal | 8 | 90.4 | 0 |
+| legal | 8 | 90.5 | 0 |
 | home | 3 | 92.0 | 0 |
 
 ## Score bands
