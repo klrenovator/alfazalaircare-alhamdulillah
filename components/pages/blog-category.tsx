@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowLeft, ArrowRight, CalendarDays, Clock } from "lucide-react";
+import { ArrowLeft, ArrowRight, CalendarDays, Check, Clock } from "lucide-react";
 import { PageHeader } from "@/components/page-header";
 import { HomeCta } from "@/components/sections/home-cta";
 import { categories, type BlogCategory } from "@/lib/content/blog";
@@ -73,6 +73,7 @@ export function BlogCategoryPage({
   const extra = blogCategoryCopy[category.key];
   const intro = extra?.intro[locale] ?? [];
   const faqs = extra?.faqs[locale] ?? [];
+  const scope = extra?.scope?.[locale];
   const categoryHref = blogCategoryHref(locale, category.key);
 
   return (
@@ -115,6 +116,19 @@ export function BlogCategoryPage({
                   </p>
                 ))}
               </div>
+            </div>
+          ) : null}
+          {scope ? (
+            <div className="mb-8 max-w-3xl">
+              <h2 className="font-display text-lg font-bold text-ink-950">{scope.title}</h2>
+              <ul className="mt-3 flex flex-col gap-2">
+                {scope.items.map((item) => (
+                  <li key={item.slice(0, 40)} className="flex items-start gap-2 text-[13.5px] leading-relaxed text-ink-600">
+                    <Check aria-hidden className="mt-0.5 size-4 shrink-0 text-brand-600" />
+                    {item}
+                  </li>
+                ))}
+              </ul>
             </div>
           ) : null}
           <div className="flex flex-wrap items-center justify-between gap-3">
