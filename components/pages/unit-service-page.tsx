@@ -67,7 +67,9 @@ export function UnitServicePage({
         }))
     : [];
 
-  const unitGuides = guidesForUnit(systemKey, serviceKey, 2);
+  /* Three links, not two: the third slot is what lets a system page carry the
+     comparison that decides the job as well as the two guides about it. */
+  const unitGuides = guidesForUnit(systemKey, serviceKey, 3);
   const capacityHeading: Record<Locale, string> = {
     en: "By capacity",
     ms: "Mengikut kapasiti",

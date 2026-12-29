@@ -29,6 +29,11 @@ const copy = {
     previous: "Newer guides",
     next: "Older guides",
     pagination: "More guides",
+    /* Rendered only on the final page of the archive, so the last page closes
+       with a way forward instead of stopping after the oldest card. */
+    endTitle: "That is the whole archive",
+    endBody:
+      "Every guide above is still checked against the current price list before it is republished, which is why a few of the older ones carry a date that is later than the month they were written. If you started at the bottom, the three links below are the shortest route back to something useful.",
   },
   ms: {
     eyebrow: "Panduan",
@@ -48,6 +53,9 @@ const copy = {
     previous: "Panduan lebih baharu",
     next: "Panduan lebih lama",
     pagination: "Panduan lain",
+    endTitle: "Itulah keseluruhan arkib",
+    endBody:
+      "Setiap panduan di atas masih disemak terhadap senarai harga semasa sebelum diterbitkan semula, sebab itu beberapa yang lebih lama membawa tarikh yang lebih lewat daripada bulan ia ditulis. Jika anda bermula dari bawah, tiga pautan di bawah ialah jalan terpendek kembali kepada sesuatu yang berguna.",
   },
   zh: {
     eyebrow: "指南",
@@ -66,6 +74,9 @@ const copy = {
     previous: "较新的指南",
     next: "较早的指南",
     pagination: "更多指南",
+    endTitle: "档案到此为止",
+    endBody:
+      "上面每一篇指南在重新发布之前都还会对着现行价目表复核一次，所以有几篇较早的文章，日期比它当初写的月份要晚。如果您是从最后一页看起，下面三个链接是回到有用内容最短的路。",
   },
 };
 
@@ -177,6 +188,38 @@ export function BlogIndexPage({ locale, page = 1 }: { locale: Locale; page?: num
             </article>
           ))}
         </div>
+
+        {total > 1 && current === total ? (
+          <section className="container-page mt-10 max-w-3xl rounded-2xl border border-border bg-muted/30 p-6">
+            <h2 className="font-display text-[16px] font-bold text-ink-950">{c.endTitle}</h2>
+            <p className="mt-2 text-[13px] leading-relaxed text-ink-600">{c.endBody}</p>
+            <ul className="mt-4 flex flex-wrap gap-2">
+              {(
+                [
+                  { key: "pricing" as const, label: t.nav.pricing },
+                  { key: "problems" as const, label: t.nav.problems },
+                ] as const
+              ).map((item) => (
+                <li key={item.key}>
+                  <Link
+                    href={href(locale, item.key)}
+                    className="inline-flex items-center gap-1.5 rounded-lg border border-border bg-white px-3 py-1.5 text-[12.5px] font-medium text-ink-700 transition hover:border-brand-200 hover:text-brand-700"
+                  >
+                    {item.label}
+                  </Link>
+                </li>
+              ))}
+              <li>
+                <Link
+                  href={locale === "en" ? "/aircon-calculators" : `/${locale}/aircon-calculators`}
+                  className="inline-flex items-center gap-1.5 rounded-lg border border-border bg-white px-3 py-1.5 text-[12.5px] font-medium text-ink-700 transition hover:border-brand-200 hover:text-brand-700"
+                >
+                  {locale === "en" ? "Cost calculators" : locale === "ms" ? "Kalkulator kos" : "费用计算器"}
+                </Link>
+              </li>
+            </ul>
+          </section>
+        ) : null}
 
         {total > 1 ? (
           <nav aria-label={c.pagination} className="container-page mt-10">

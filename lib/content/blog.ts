@@ -169,7 +169,25 @@ export const postsNewestFirst: BlogPost[] = [...posts].sort((a, b) =>
 
 export const blogPageCount = Math.max(1, Math.ceil(posts.length / POSTS_PER_PAGE));
 
+/**
+ * Posts on each page, spread evenly rather than always 24.
+ *
+ * With a fixed 24 the last page is whatever is left over — and every time the
+ * archive grows past a multiple of 24 it becomes a page of two or three cards,
+ * which is a thin page by any measure. `.qa/phases.mjs` caught exactly that:
+ * `/blog/page/5` came in at 297 words after the comparison wave.
+ *
+ * Spreading the same posts across the same number of pages removes the sparse
+ * tail without changing the URL count, so no indexed page disappears. The last
+ * page gets a short closing block so it still reads as a page rather than a
+ * leftover list.
+ */
+export function postsPerPage(): number {
+  return Math.ceil(posts.length / blogPageCount);
+}
+
 export function postsForPage(page: number): BlogPost[] {
   const index = Math.min(Math.max(page, 1), blogPageCount) - 1;
-  return postsNewestFirst.slice(index * POSTS_PER_PAGE, index * POSTS_PER_PAGE + POSTS_PER_PAGE);
+  const per = postsPerPage();
+  return postsNewestFirst.slice(index * per, index * per + per);
 }

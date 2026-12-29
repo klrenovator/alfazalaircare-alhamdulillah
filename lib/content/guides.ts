@@ -270,9 +270,9 @@ const unitGuideSlugs: Record<string, Record<string, string[]>> = {
   },
   cassette: {
     default: ["ceiling-cassette-1-way-2-way-4-way", "ceiling-cassette-servicing"],
-    install: ["ceiling-cassette-vs-ducted", "shoplot-office-aircond-installation"],
+    install: ["ceiling-cassette-vs-ducted", "drain-pump-vs-gravity-drain"],
     overhaul: ["signs-aircond-needs-overhaul", "cassette-aircond-rattling-after-service"],
-    wash: ["diy-cleaning-vs-chemical-wash", "cassette-aircond-drain-pump-failure"],
+    wash: ["diy-cleaning-vs-chemical-wash", "cassette-aircond-drain-pump-failure", "drain-pump-vs-gravity-drain"],
     basic: ["cassette-aircond-drain-pump-failure", "office-aircond-filter-duty"],
   },
 };

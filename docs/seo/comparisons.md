@@ -7,7 +7,7 @@ columns, end with "both are good, call us". Every page in this wave exists
 because it answers a question that the two columns actually give different
 answers to.
 
-Target: **30 comparison posts** (10 existed before the wave). Status: **21 live**
+Target: **30 comparison posts** (10 existed before the wave). Status: **25 live**
 as of `2026-11-30`.
 
 ## The rule each post has to pass
@@ -54,6 +54,10 @@ Added in this wave:
 | `1-0-hp-vs-1-5-hp-bedroom` | guides | The two bands are RM 20 apart to service and RM 60 apart to install; the real difference is a machine that never switches off. 120 sq ft shaded mid-floor is 9,000 BTU; 140 sq ft with a west-facing wall is not. |
 | `shophouse-inverter-vs-non-inverter` | commercial | A twelve-hour day makes the inverter's part-load saving real, and grease makes the coil dirty faster than the saving can accrue. On the other side of the ledger: a board at RM 650–1,500 against a capacitor at RM 180–230. |
 | `one-big-unit-vs-two-small-units` | guides | Total capacity can match and the far corner stays warm, because the thermostat sits in the indoor unit. Two units cost RM 240 a visit against RM 140 — and let you cool the half you are sitting in. |
+| `cassette-wash-vs-overhaul` | guides | A cassette is not a wall unit: the wash reaches the coil face, but the pan underside and the pump intake only come clean with the unit out of the grid (RM 190–370 against RM 780–1,300). |
+| `drain-pump-vs-gravity-drain` | guides | A cassette pan sits centimetres above the ceiling board, so the water is usually lifted. Pump installation RM 400, replacement RM 350–550 — and it is the part that stains ceilings. |
+| `capacitor-vs-compressor-failure` | troubleshooting | A RM 180–230 capacitor stops the compressor and looks exactly like a dead compressor. The order the two are checked in decides the invoice; compressor repair starts at RM 450. |
+| `pcb-repair-vs-replace` | troubleshooting | A board has four prices, not one: minor repair RM 250–450, major RM 450–650, universal board RM 350–550, OEM RM 550–1,000, inverter RM 650–1,500 — chosen by where the fault sits, not by the model. |
 | `r22-keep-retrofit-or-replace` | technical | Keep it while it holds pressure (RM 120–170 a service), repair an accessible copper leak (RM 180–300), and only retrofit when the system is otherwise sound. A retrofit is a workshop job with an oil change and a weighed charge, not a top-up. |
 
 ## What the posts changed outside themselves
@@ -74,7 +78,7 @@ Added in this wave:
   problems-g.ts cannot silently break the check. Valid keys went 12 → 33
   (the registry's real size).
 
-## Next nine (angles reserved, none written yet)
+## Next five (angles reserved, none written yet)
 
 Ordered by how often the question comes up on the phone, not by keyword volume:
 
@@ -85,15 +89,20 @@ Note: a shoplot AMC-versus-per-visit post was drafted on the plan and then
 dropped — `/aircond-maintenance-contract` already answers that arithmetic, and a
 second page would take links from it rather than add a decision.
 
-1. chemical wash vs overhaul in a cassette (the pan, not the coil)
-2. ducted vs VRF for a small office floor
-3. service before handover vs after (tenancy deposit cases)
-4. premium brand basic model vs value brand top model
-5. installing with existing piping versus new piping
-6. ceiling cassette 1-way vs 4-way (corner mounting and airflow)
-7. portable/standing unit vs a properly installed split
-8. brand warranty vs installer warranty (who pays in year two)
-9. compressor repair vs a new unit (where the repair stops making sense)
+1. ducted vs VRF for a small office floor
+2. service before handover vs after (tenancy deposit cases)
+3. premium brand basic model vs value brand top model
+4. portable/standing unit vs a properly installed split
+5. compressor repair vs a new unit (where the repair stops making sense)
+
+Dropped after a second read, rather than written: **outdoor unit placement**
+(`aircond-outdoor-unit-placement` already covers bracket, ledge and stand with
+the clearance check), **cassette 1-way vs 4-way**
+(`ceiling-cassette-1-way-2-way-4-way` is the same argument), **reusing existing
+piping** (answered inside `new-install-vs-relocation`) and **brand warranty vs
+installer warranty** (`aircond-warranty-guide`). Four ideas that would have made
+30 look like 30, and would have taken links from the pages that already answer
+them.
 
 Each one needs its own differentiator before it is written. If two of these
 collapse into the same argument, the wave ships fewer and says so.

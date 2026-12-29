@@ -55,8 +55,10 @@ import bulkAircondDismantlingRelocation from "./bulk-aircond-dismantling-relocat
 import bulkAircondInstallationMalaysia from "./bulk-aircond-installation-malaysia";
 import bulkAircondServicingBuildingPlan from "./bulk-aircond-servicing-building-plan";
 import bulkAircondServicingMalaysia from "./bulk-aircond-servicing-malaysia";
+import capacitorVsCompressorFailure from "./capacitor-vs-compressor-failure";
 import cassetteAircondDrainPumpFailure from "./cassette-aircond-drain-pump-failure";
 import cassetteAircondRattlingAfterService from "./cassette-aircond-rattling-after-service";
+import cassetteWashVsOverhaul from "./cassette-wash-vs-overhaul";
 import ceilingCassette1Way2Way4Way from "./ceiling-cassette-1-way-2-way-4-way";
 import ceilingCassetteServicing from "./ceiling-cassette-servicing";
 import ceilingCassetteVsDucted from "./ceiling-cassette-vs-ducted";
@@ -69,6 +71,7 @@ import commercialVsResidentialAircondService from "./commercial-vs-residential-a
 import condoAircondInstallationRules from "./condo-aircond-installation-rules";
 import daikinVsPanasonic from "./daikin-vs-panasonic";
 import diyCleaningVsChemicalWash from "./diy-cleaning-vs-chemical-wash";
+import drainPumpVsGravityDrain from "./drain-pump-vs-gravity-drain";
 import emergencyAircondRepair from "./emergency-aircond-repair";
 import highPressureChemicalWash from "./high-pressure-chemical-wash";
 import howOftenToServiceAircond from "./how-often-to-service-aircond";
@@ -81,6 +84,7 @@ import officeAircondFilterDuty from "./office-aircond-filter-duty";
 import officeAircondServiceKl from "./office-aircond-service-kl";
 import oneBigUnitVsTwoSmallUnits from "./one-big-unit-vs-two-small-units";
 import panasonicVsMidea from "./panasonic-vs-midea";
+import pcbRepairVsReplace from "./pcb-repair-vs-replace";
 import postHazeAircondCleaning from "./post-haze-aircond-cleaning";
 import r22KeepRetrofitOrReplace from "./r22-keep-retrofit-or-replace";
 import r32VsR410a from "./r32-vs-r410a";
@@ -151,8 +155,10 @@ export const posts: BlogPost[] = [
   bulkAircondInstallationMalaysia, // bulk-aircond-installation-malaysia
   bulkAircondServicingBuildingPlan, // bulk-aircond-servicing-building-plan
   bulkAircondServicingMalaysia, // bulk-aircond-servicing-malaysia
+  capacitorVsCompressorFailure, // capacitor-vs-compressor-failure
   cassetteAircondDrainPumpFailure, // cassette-aircond-drain-pump-failure
   cassetteAircondRattlingAfterService, // cassette-aircond-rattling-after-service
+  cassetteWashVsOverhaul, // cassette-wash-vs-overhaul
   ceilingCassette1Way2Way4Way, // ceiling-cassette-1-way-2-way-4-way
   ceilingCassetteServicing, // ceiling-cassette-servicing
   ceilingCassetteVsDucted, // ceiling-cassette-vs-ducted
@@ -165,6 +171,7 @@ export const posts: BlogPost[] = [
   condoAircondInstallationRules, // condo-aircond-installation-rules
   daikinVsPanasonic, // daikin-vs-panasonic
   diyCleaningVsChemicalWash, // diy-cleaning-vs-chemical-wash
+  drainPumpVsGravityDrain, // drain-pump-vs-gravity-drain
   emergencyAircondRepair, // emergency-aircond-repair
   highPressureChemicalWash, // high-pressure-chemical-wash
   howOftenToServiceAircond, // how-often-to-service-aircond
@@ -177,6 +184,7 @@ export const posts: BlogPost[] = [
   officeAircondServiceKl, // office-aircond-service-kl
   oneBigUnitVsTwoSmallUnits, // one-big-unit-vs-two-small-units
   panasonicVsMidea, // panasonic-vs-midea
+  pcbRepairVsReplace, // pcb-repair-vs-replace
   postHazeAircondCleaning, // post-haze-aircond-cleaning
   r22KeepRetrofitOrReplace, // r22-keep-retrofit-or-replace
   r32VsR410a, // r32-vs-r410a
