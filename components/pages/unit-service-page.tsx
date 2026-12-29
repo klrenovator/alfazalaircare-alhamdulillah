@@ -11,6 +11,8 @@ import { WhatsAppIcon } from "@/components/icons/whatsapp";
 import { Button } from "@/components/ui/button";
 import { type UnitSystemKey, unitSystemCopy, unitSystems } from "@/lib/content/unit-systems";
 import { type UnitServiceKey, unitServiceMeta } from "@/lib/content/unit-services";
+import { hpBandKeys, hpPageMeta } from "@/lib/content/hp-pages";
+import { anchorIdForService } from "@/lib/content/hp-service-anchors";
 import { unitServiceCopyTable } from "@/lib/content/unit-services-index";
 import {
   categoryLabels,
@@ -52,7 +54,25 @@ export function UnitServicePage({
   const hubPath = href(locale, system.route);
   const hubCopy = unitSystemCopy[systemKey][locale].eyebrow;
 
+  /* Deep links into the capacity pages: the HP × service intent lives on an
+     anchor inside the band page (S4-09), so the service page points at the
+     anchor rather than at a page of its own. */
+  const anchorId = anchorIdForService(serviceKey);
+  const capacityAnchors = anchorId
+    ? hpBandKeys
+        .filter((key) => hpPageMeta[key].system === systemKey)
+        .map((key) => ({
+          label: hpPageMeta[key].bandId.replace(/-hp$/, " HP"),
+          href: `${href(locale, hpPageMeta[key].route)}#${anchorId}`,
+        }))
+    : [];
+
   const unitGuides = guidesForUnit(systemKey, serviceKey, 2);
+  const capacityHeading: Record<Locale, string> = {
+    en: "By capacity",
+    ms: "Mengikut kapasiti",
+    zh: "按匹数",
+  };
   const guidesHeading = locale === "en" ? "Guides for this system" : locale === "ms" ? "Panduan untuk sistem ini" : "适合这个机型的指南";
   const guidesIntro = locale === "en" ? "How this equipment is actually serviced, and the faults that turn up on it most often." : locale === "ms" ? "Bagaimana peralatan ini benar-benar diservis, dan kerosakan yang paling kerap berlaku padanya." : "这类设备实际怎么保养，以及最常出现的故障。";
 
@@ -334,6 +354,26 @@ export function UnitServicePage({
                 </li>
               ))}
             </ul>
+            {capacityAnchors.length ? (
+              <div className="mt-5">
+                <h3 className="text-[12.5px] font-semibold uppercase tracking-[0.12em] text-ink-500">
+                  {capacityHeading[locale]}
+                </h3>
+                <ul className="mt-2.5 flex flex-wrap gap-2">
+                  {capacityAnchors.map((link) => (
+                    <li key={link.href}>
+                      <Link
+                        href={link.href}
+                        className="inline-flex items-center gap-1 rounded-full border border-border bg-white px-3 py-1.5 text-[12.5px] font-semibold text-ink-700 transition hover:border-brand-300 hover:text-brand-800"
+                      >
+                        {link.label}
+                        <ArrowRight className="size-3" aria-hidden />
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ) : null}
             <div className="mt-5 flex items-start gap-2 rounded-xl border border-border bg-white p-4 text-[12.5px] leading-relaxed text-ink-600">
               <ShieldCheck className="mt-0.5 size-4 shrink-0 text-brand-700" aria-hidden />
               {copy.warranty}

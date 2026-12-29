@@ -301,6 +301,12 @@ footer, sitemap and the quote form) and a non-blocking consent strip for
   the rate card has no row) and says what it never covers.
   `lib/content/installation-variants.ts`; see
   [docs/seo/installation-variants.md](docs/seo/installation-variants.md).
+- **HP × service (Wave 2, consolidated)**: instead of 18 competing URLs, every
+  capacity page carries three anchored job sections — `#chemical-wash`,
+  `#chemical-overhaul`, `#installation` — each with that band's own approved row
+  and its own "never covers" line. The unit × service pages deep-link into them.
+  `lib/content/hp-service-anchors.ts`; see
+  [docs/seo/hp-service-anchors.md](docs/seo/hp-service-anchors.md).
 
 ## Search and the aircon assistant
 

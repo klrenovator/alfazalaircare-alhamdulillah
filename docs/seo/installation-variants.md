@@ -135,5 +135,6 @@ Two gate fixes came out of this family and are worth knowing:
 
 ## Next increment for this family
 
-HP × service is the next slice of this wave: six topics today, 18 after, one page
-per band × service where the approved table actually has a row to show.
+HP × service shipped in the same wave as **anchors on the capacity pages**, not as
+18 competing URLs — the matrix (row S4-09) says *do not build* the split URLs. See
+[docs/seo/hp-service-anchors.md](hp-service-anchors.md).
