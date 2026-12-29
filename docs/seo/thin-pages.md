@@ -32,6 +32,26 @@ Measured on the built site before the work started:
 | contact (`/contact`) | 3 | 268 EN, 248 MS, 438 CJK |
 | blog pagination (`/blog/page/4`) | 2 | 602 EN, 509 MS |
 
+## The archive pagination tail — found and closed in the comparison wave
+
+Blog pagination was fixed at 24 posts a page, so whenever the archive grew past
+a multiple of 24 the last page held whatever was left. Adding the comparison
+posts took it to 106 articles, and `.qa/phases.mjs` reported:
+
+| URL | words | floor |
+| --- | ----- | ----- |
+| `/blog/page/5` | 297 | 700 |
+| `/ms/blog/page/5` | 266 | 600 |
+| `/zh/blog/page/5` | 453 CJK | 900 |
+
+The fix is structural, not padding. `lib/content/blog.ts` now spreads the same
+posts evenly across the same number of pages (`postsPerPage()` =
+`ceil(posts / pageCount)`), so no page is a leftover, and the page count — and
+therefore the indexed URL count — stays the same. The final page closes with a
+short "that is the whole archive" block linking the price list, the problem
+index and the calculators, so the last page ends with a way forward rather than
+a half-empty grid. Measured after: `P7-blog` thin **0** across 306 URLs.
+
 ## What changed
 
 ### HP single pages — `lib/content/hp-single.ts`

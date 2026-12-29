@@ -448,24 +448,24 @@ export const acson: BrandContent = {
     zh: "Acson 空调保养与安装",
   },
   summary: {
-    en: "A Malaysian brand with a strong commercial presence — cassettes and ducted units in shops and offices, and splits in homes that need cheap, repairable cooling.",
-    ms: "Jenama Malaysia dengan kehadiran komersial yang kukuh — kaset dan unit ducted di kedai serta pejabat, dan split di rumah yang memerlukan penyejukan murah serta boleh dibaiki.",
-    zh: "马来西亚品牌，商业场合能见度高 —— 店里和办公室的嵌入式与风管机，住家里则是便宜、好修的分体机。",
+    en: "A Malaysian brand with a strong commercial presence — cassettes in shops and offices, and splits in homes that need cheap, repairable cooling.",
+    ms: "Jenama Malaysia dengan kehadiran komersial yang kukuh — kaset di kedai serta pejabat, dan split di rumah yang memerlukan penyejukan murah serta boleh dibaiki.",
+    zh: "马来西亚品牌，商业场合能见度高 —— 店里和办公室的天花机，住家里则是便宜、好修的分体机。",
   },
   overview: {
     en: [
-      "Acson is the brand we meet most often in commercial premises: shop-lots, small offices, clinics and restaurants, usually as a ceiling cassette or a ducted unit rather than a wall split. It is priced for volume work, parts are held locally, and most repairs are finished in a single visit rather than split across two.",
-      "The jobs are different from a bedroom split. A cassette in a shop has to be serviced with the ceiling void opened, the drain pan cleaned properly and the four-way louvres checked, and that takes longer than most customers expect. A ducted unit brings its own issues: filter access, duct leaks and a drain that runs across a ceiling.",
+      "Acson is the brand we meet most often in commercial premises: shop-lots, small offices, clinics and restaurants, usually as a ceiling cassette rather than a wall split. It is priced for volume work, parts are held locally, and most repairs are finished in a single visit rather than split across two.",
+      "The jobs are different from a bedroom split. A cassette in a shop has to be serviced with the ceiling void opened, the drain pan cleaned properly and the four-way louvres checked, and that takes longer than most customers expect. Ducted and concealed systems sit outside what we do, so every commercial Acson job we take is a cassette or a wall unit.",
       "In homes, Acson splits are usually bought on price and installed on price, which is where the trouble starts. We see more short cuts on cheap installs than on any brand-specific fault: no vacuum, no pressure test, a drain with no fall. The machine is usually fine; the installation is what fails.",
     ],
     ms: [
-      "Acson ialah jenama yang paling kerap kami temui di premis komersial: lot kedai, pejabat kecil, klinik dan restoran, biasanya sebagai kaset siling atau unit ducted dan bukan split dinding. Harganya untuk kerja volum, alat gantinya dipegang tempatan, dan juruteknik biasanya boleh menghidupkannya semula pada hari yang sama.",
-      "Kerjanya berbeza daripada split bilik tidur. Kaset di kedai mesti diservis dengan ruang siling dibuka, dulang takungan dibersihkan dengan betul dan louvers empat arah diperiksa, dan itu mengambil masa lebih lama daripada jangkaan kebanyakan pelanggan. Unit ducted membawa isunya sendiri: akses penapis, kebocoran duct dan saliran yang melintasi siling.",
+      "Acson ialah jenama yang paling kerap kami temui di premis komersial: lot kedai, pejabat kecil, klinik dan restoran, biasanya sebagai kaset siling dan bukan split dinding. Harganya untuk kerja volum, alat gantinya dipegang tempatan, dan juruteknik biasanya boleh menghidupkannya semula pada hari yang sama.",
+      "Kerjanya berbeza daripada split bilik tidur. Kaset di kedai mesti diservis dengan ruang siling dibuka, dulang takungan dibersihkan dengan betul dan louvers empat arah diperiksa, dan itu mengambil masa lebih lama daripada jangkaan kebanyakan pelanggan. Sistem ducted dan tersorok di luar bidang kami, jadi setiap kerja Acson komersial yang kami ambil ialah cassette atau unit dinding.",
       "Di rumah, split Acson biasanya dibeli atas harga dan dipasang atas harga, dan di situlah masalah bermula. Kami melihat lebih banyak jalan pintas pada pemasangan murah daripada kerosakan khusus jenama: tiada vakum, tiada ujian tekanan, saliran tanpa kecerunan. Mesinnya biasanya baik; pemasangannya yang gagal.",
     ],
     zh: [
-      "Acson 是我们在商业场所最常遇到的牌子：店屋、小办公室、诊所、餐厅，多是嵌入式或风管机，而不是壁挂分体机。定价走量、零件本地有货，师傅通常当天就能让它重新跑起来。",
-      "这活跟卧室分体机不一样。店里那台嵌入式，要打开天花夹层、认真清洗接水盘、检查四面导风板，比多数客人预期更久。风管机有它自己的问题：滤网够不够得着、风管漏不漏、排水横穿天花。",
+      "Acson 是我们在商业场所最常遇到的牌子：店屋、小办公室、诊所、餐厅，多是天花机，而不是壁挂分体机。定价走量、零件本地有货，师傅通常当天就能让它重新跑起来。",
+      "这活跟卧室分体机不一样。店里那台嵌入式，要打开天花夹层、认真清洗接水盘、检查四面导风板，比多数客人预期更久。风管机与隐藏式系统不在我们范围内，所以我们接的商用 Acson 只有天花机和壁挂机。",
       "住家里，Acson 分体机通常是按价格买、按价格装，麻烦就从这里开始。在便宜的安装上，我们看到的偷工比品牌本身的毛病更多：没抽真空、没打压、排水没坡度。机器通常没问题，出问题的是安装。",
     ],
   },
@@ -476,8 +476,8 @@ export const acson: BrandContent = {
         body: "In shop and restaurant installations the pan collects cooking vapour and dust into a sludge that blocks the outlet. The unit then drips onto the counter below. Clearing the pan and the outlet is a bigger job than on a wall unit and has to be done every visit.",
       },
       {
-        title: "Ducted units with no filter access",
-        body: "Plenty of ducted Acson installations have no proper return-air filter grille, or one that was sealed during a renovation. The coil then fouls from the inside out and airflow drops for years without anyone noticing where it went.",
+        title: "Cassettes installed with no filter access",
+        body: "Plenty of cassette installations have their return grille and access panel sealed over during a renovation. The coil then fouls from the inside out and airflow drops for years without anyone noticing where it went.",
       },
       {
         title: "Cheap installs with no vacuum",
@@ -490,8 +490,8 @@ export const acson: BrandContent = {
         body: "Dalam pemasangan kedai dan restoran, dulang mengumpul wap masakan dan habuk menjadi enapcemar yang menyumbat alur keluar. Unit kemudian menitis ke kaunter di bawah. Membersihkan dulang dan alur keluar ialah kerja lebih besar daripada pada unit dinding dan mesti dibuat setiap lawatan.",
       },
       {
-        title: "Unit ducted tanpa akses penapis",
-        body: "Banyak pemasangan Acson ducted tiada gril penapis udara balik yang betul, atau ada satu yang dimeterai semasa renovasi. Gegelung kemudian kotor dari dalam ke luar dan aliran udara menurun bertahun-tahun tanpa sesiapa perasan ke mana ia pergi.",
+        title: "Kaset dipasang tanpa akses penapis",
+        body: "Banyak pemasangan kaset mempunyai gril pemulangan dan panel akses yang dimeterai semasa renovasi. Gegelung kemudian kotor dari dalam ke luar dan aliran udara menurun bertahun-tahun tanpa sesiapa perasan ke mana ia pergi.",
       },
       {
         title: "Pemasangan murah tanpa vakum",
@@ -504,8 +504,8 @@ export const acson: BrandContent = {
         body: "在店面和餐厅的安装里，盘会把油烟和灰尘收成一坨泥，堵住出水口。机器随后滴到下面的柜台上。清盘和清出水口比壁挂机费事得多，而且每次上门都得做。",
       },
       {
-        title: "够不着滤网的风管机",
-        body: "很多 Acson 风管安装没有像样的回风滤网口，或者那口在装修时被封掉了。盘管于是从里往外脏，风量逐年下降，还没人知道风去哪了。",
+        title: "够不着滤网的天花机",
+        body: "很多 Acson 天花机没有像样的回风格栅，或者那格栅在装修时被封掉了。盘管于是从里往外脏，风量逐年下降，还没人知道风去哪了。",
       },
       {
         title: "不抽真空的便宜安装",
@@ -519,9 +519,9 @@ export const acson: BrandContent = {
     zh: "Acson 零件本地有货，这也是商业客户喜欢它的原因之一：风马达、排水泵、电容、板，通常几天内到手。老款嵌入式有些面板和导风件要订，我们在报价前就确认，而不是之后。",
   },
   installation: {
-    en: "Cassette and ducted installation is where the money is saved and where the problems are created. A cassette needs a ceiling void deep enough for the body plus the drain fall, and a ducted unit needs a serviceable filter grille and ducts that are actually sealed. We check the void and the access before quoting, because a cassette that does not fit is an expensive mistake to discover later.",
-    ms: "Pemasangan kaset dan ducted di situlah wang dijimatkan dan di situlah masalah dicipta. Kaset memerlukan ruang siling cukup dalam untuk badan serta kecerunan saliran, dan unit ducted memerlukan gril penapis yang boleh diservis dan duct yang benar-benar dimeterai. Kami memeriksa ruang dan akses sebelum menyebut harga, kerana kaset yang tidak muat ialah kesilapan mahal untuk ditemui kemudian.",
-    zh: "省钱的、也是造问题的地方，都在嵌入式和风管安装上。嵌入式要天花夹层放得下机身加排水坡度；风管机要一个修得到的滤网口，还有真正封好的风管。报价前我们先看夹层和检修位 —— 装不进去的嵌入式，是发现得越晚越贵的错误。",
+    en: "Cassette installation is where the money is saved and where the problems are created. A cassette needs a ceiling void deep enough for the body plus the drain fall, and a return grille you can actually reach. We check the void and the access before quoting, because a cassette that does not fit is an expensive mistake to discover later. Ducted and concealed systems are not installation work we take.",
+    ms: "Pemasangan kaset di situlah wang dijimatkan dan di situlah masalah dicipta. Kaset memerlukan ruang siling cukup dalam untuk badan serta kecerunan saliran, dan gril pemulangan yang benar-benar boleh dicapai. Kami memeriksa ruang dan akses sebelum menyebut harga, kerana kaset yang tidak muat ialah kesilapan mahal untuk ditemui kemudian. Sistem ducted dan tersorok bukan kerja pemasangan yang kami ambil.",
+    zh: "省钱的、也是造问题的地方，都在天花机安装上。天花机要夹层放得下机身加排水坡度，还要一个真够得着的回风口。报价前我们先看夹层和检修位 —— 装不进去的天花机，是发现得越晚越贵的错误。风管机与隐藏式系统不是我们接的安装工程。",
   },
   faqs: {
     en: [
@@ -531,9 +531,9 @@ export const acson: BrandContent = {
           "Usually the pan, not the machine. In a shop or restaurant the pan collects grease and dust into a sludge that blocks the outlet, and the water then overflows inside the unit. Clearing the pan and outlet is part of every cassette service and cannot be skipped.",
       },
       {
-        question: "Can a ducted Acson be serviced without cutting the ceiling?",
+        question: "Do you service ducted or concealed Acson systems?",
         answer:
-          "Only if there is an access panel and a filter grille. If a renovation sealed them, the honest answer is that one panel has to be opened once, properly, and made serviceable again. Working blind through a small hole damages more than it cleans.",
+          "No. Ducted and concealed systems, VRV and VRF are outside what we do, and we say so before anyone books a visit. Our commercial Acson work is cassettes — including opening a sealed access panel once, properly, so the unit can be serviced from then on.",
       },
       {
         question: "Can Acson parts be obtained quickly for a shop or office unit?",
@@ -548,9 +548,9 @@ export const acson: BrandContent = {
           "Biasanya dulang, bukan mesin. Di kedai atau restoran, dulang mengumpul minyak dan habuk menjadi enapcemar yang menyumbat alur keluar, dan air kemudian melimpah di dalam unit. Membersihkan dulang dan alur keluar ialah sebahagian daripada setiap servis kaset dan tidak boleh dilangkau.",
       },
       {
-        question: "Bolehkah Acson ducted diservis tanpa memotong siling?",
+        question: "Adakah anda menservis sistem Acson ducted atau tersorok?",
         answer:
-          "Hanya jika ada panel akses dan gril penapis. Jika renovasi telah memeterainya, jawapan jujurnya ialah satu panel perlu dibuka sekali, dengan betul, dan dijadikan boleh diservis semula. Bekerja membuta melalui lubang kecil merosakkan lebih daripada membersihkan.",
+          "Tidak. Sistem ducted dan tersorok, VRV dan VRF di luar bidang kami, dan kami beritahu begitu sebelum sesiapa menempah lawatan. Kerja komersial Acson kami ialah cassette — termasuk membuka panel akses yang dimeterai sekali, dengan betul, supaya unit itu boleh diservis selepas itu.",
       },
       {
         question: "Bolehkah alat ganti Acson diperoleh cepat untuk unit kedai atau pejabat?",
@@ -565,9 +565,9 @@ export const acson: BrandContent = {
           "通常是盘，不是机器。店里或餐厅的盘把油和灰收成泥，堵住出水口，水就在机内溢出。清盘和清出水口是每次嵌入式保养的一部分，跳不得。",
       },
       {
-        question: "风管式 Acson 能不拆天花就保养吗？",
+        question: "风管式或隐藏式 Acson 你们保养吗？",
         answer:
-          "只有在有检修口和滤网口的前提下。如果装修把它们封了，老实的答案是要认真开一次检修口，并把它做成以后修得到的。从一个小洞盲干，破坏的比清洗的多。",
+          "不做。风管机与隐藏式系统、VRV 与 VRF 都不在我们的范围内，我们在任何人预约之前就说清楚。我们做的商用 Acson 是天花机 —— 包括把被封住的检修口认真开一次，让它以后修得到。",
       },
       {
         question: "店铺或办公室用的 Acson 零件能很快拿到吗？",

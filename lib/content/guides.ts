@@ -270,9 +270,9 @@ const unitGuideSlugs: Record<string, Record<string, string[]>> = {
   },
   cassette: {
     default: ["ceiling-cassette-1-way-2-way-4-way", "ceiling-cassette-servicing"],
-    install: ["ceiling-cassette-vs-ducted", "shoplot-office-aircond-installation"],
+    install: ["drain-pump-vs-gravity-drain", "single-split-vs-multi-split"],
     overhaul: ["signs-aircond-needs-overhaul", "cassette-aircond-rattling-after-service"],
-    wash: ["diy-cleaning-vs-chemical-wash", "cassette-aircond-drain-pump-failure"],
+    wash: ["diy-cleaning-vs-chemical-wash", "cassette-aircond-drain-pump-failure", "drain-pump-vs-gravity-drain"],
     basic: ["cassette-aircond-drain-pump-failure", "office-aircond-filter-duty"],
   },
 };
@@ -287,8 +287,8 @@ const brandGuideSlugs: Record<string, string[]> = {
   daikin: ["daikin-vs-panasonic", "mitsubishi-electric-vs-daikin"],
   panasonic: ["daikin-vs-panasonic", "panasonic-vs-midea"],
   mitsubishi: ["mitsubishi-electric-vs-daikin", "daikin-vs-panasonic"],
-  acson: ["acson-vs-york", "ceiling-cassette-vs-ducted"],
-  york: ["acson-vs-york", "ceiling-cassette-vs-ducted"],
+  acson: ["acson-vs-york", "cassette-wash-vs-overhaul"],
+  york: ["acson-vs-york", "cassette-wash-vs-overhaul"],
   midea: ["panasonic-vs-midea", "daikin-vs-panasonic"],
   haier: ["panasonic-vs-midea", "best-aircond-brands-malaysia-2026"],
 };
@@ -312,7 +312,9 @@ export const guideSets = {
   faq: ["single-split-vs-multi-split", "aircond-installation-checklist", "how-often-to-service-aircond"],
   areas: ["aircond-service-near-me-guide", "aircond-service-price-malaysia-2026"],
   bulk: ["bulk-aircond-servicing-malaysia", "aircond-scope-of-work-tender"],
-  tools: ["aircond-hp-room-size-guide", "aircond-electricity-cost-per-hour"],
+  /* The calculators hub is where someone is choosing a size, so the band opens
+     with the two bedroom bands and how to tell them apart. */
+  tools: ["1-0-hp-vs-1-5-hp-bedroom", "aircond-hp-room-size-guide", "aircond-electricity-cost-per-hour"],
   /** The three a first-time visitor should read before anything else. */
   featured: [
     "wall-mounted-aircond-monthly-check",

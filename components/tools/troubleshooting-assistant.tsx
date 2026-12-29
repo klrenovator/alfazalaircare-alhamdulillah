@@ -671,7 +671,7 @@ const data: Record<Locale, { questions: string; checks: string; causes: string; 
             label: "什么时候最明显？",
             options: [
               { value: "start", label: "开机头几分钟", cause: "机内积存湿气与霉菌", score: 1 },
-              { value: "always", label: "运行全程", cause: "盘管、排水或风管污染", score: 1 },
+              { value: "always", label: "运行全程", cause: "盘管、排水或回风口积灰", score: 1 },
               { value: "rain", label: "下雨之后", cause: "房间湿度上升，不是机器", score: 0 },
             ],
           },

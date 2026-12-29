@@ -49,7 +49,7 @@ export const kualaLumpurCity: AreaContent = {
   buildings: {
     en: [
       "Serviced residences and SOHO suites with concealed fan-coil units",
-      "Grade-A office towers with ceiling-cassette and ducted split systems",
+      "Grade-A office towers with ceiling-cassette systems in the tenancies",
       "Heritage shophouses converted into offices along Jalan Tun H.S. Lee",
       "Hotel and short-stay apartments with high-turnover maintenance needs",
       "Older walk-up flats around Chow Kit and Kampung Baru",
@@ -63,7 +63,7 @@ export const kualaLumpurCity: AreaContent = {
     ],
     zh: [
       "服务式住宅与 SOHO 套房，配备隐藏式风机盘管",
-      "甲级办公大楼，使用天花卡式与风管分体系统",
+      "甲级办公大楼，租户使用天花机",
       "Jalan Tun H.S. Lee 一带改建为办公室的传统店屋",
       "酒店与短租公寓，保养周转频繁",
       "Chow Kit 与 Kampung Baru 周边的旧式无电梯组屋",
@@ -220,7 +220,7 @@ export const bukitBintang: AreaContent = {
   },
   buildings: {
     en: [
-      "Mall tenancies with concealed ducted units above the shopfront",
+      "Mall tenancies with ceiling cassettes above the shopfront",
       "Street-front F&B lots with ceiling cassettes and kitchen make-up air units",
       "Boutique hotels and short-stay suites with individual fan coils",
       "Upper-floor beauty, clinic and salon units with strict humidity needs",
@@ -234,7 +234,7 @@ export const bukitBintang: AreaContent = {
       "Suite pejabat dalam menara bercampur sepanjang Jalan Pudu dan Jalan Imbi",
     ],
     zh: [
-      "商场租户，店面天花上方设有隐藏式风管机组",
+      "商场租户，店面天花上方是天花机",
       "临街餐饮单位，配天花卡式机与厨房补风机组",
       "精品酒店与短租套房，配置独立风机盘管",
       "楼上的美容、诊所与发廊单位，对湿度要求严格",

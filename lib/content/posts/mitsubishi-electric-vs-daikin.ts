@@ -22,9 +22,9 @@ const post: BlogPost = {
     zh: "两个都是高端、都耐用。真正的差别在天花板上：排水泵、电板价格，以及第八年时，您楼里的技师能养得起哪一台。",
   },
   differentiator: {
-    en: "The Daikin-versus-Panasonic guide weighs two brands sold mainly as wall splits; this one is about the two brands that dominate cassette and ducted interiors, where the drain pump and the ceiling void decide more than the compressor does.",
-    ms: "Panduan Daikin-lawan-Panasonic menimbang dua jenama yang dijual terutamanya sebagai split dinding; yang ini tentang dua jenama yang menguasai bahagian dalam cassette dan ducted, di mana pam saliran dan ruang siling menentukan lebih daripada kompresor.",
-    zh: "大金对松下那篇比的是以壁挂为主的两种机器；这一篇比的是在卡式机与风管机空间里占主导的两个牌子 —— 在那里，决定成败的是排水泵和天花空间，不是压缩机。",
+    en: "The Daikin-versus-Panasonic guide weighs two brands sold mainly as wall splits; this one is about the two brands that dominate cassette interiors, where the drain pump and the ceiling void decide more than the compressor does.",
+    ms: "Panduan Daikin-lawan-Panasonic menimbang dua jenama yang dijual terutamanya sebagai split dinding; yang ini tentang dua jenama yang menguasai bahagian dalam cassette, di mana pam saliran dan ruang siling menentukan lebih daripada kompresor.",
+    zh: "大金对松下那篇比的是以壁挂为主的两种机器；这一篇比的是在卡式机空间里占主导的两个牌子 —— 在那里，决定成败的是排水泵和天花空间，不是压缩机。",
   },
   date: "2026-11-30",
   pricesChecked: "2026-11-30",
@@ -382,7 +382,7 @@ const post: BlogPost = {
   related: {
     services: ["servicing", "chemicalWash", "repair"],
     problems: ["waterLeaking", "drainPump"],
-    posts: ["daikin-vs-panasonic", "acson-vs-york", "ceiling-cassette-vs-ducted"],
+    posts: ["daikin-vs-panasonic", "acson-vs-york", "single-split-vs-multi-split"],
   },
 };
 

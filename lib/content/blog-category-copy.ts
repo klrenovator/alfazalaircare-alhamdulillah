@@ -302,7 +302,7 @@ export const blogCategoryCopy: Record<string, BlogCategoryCopy> = {
         {
           question: "Can you price a job from a photo?",
           answer:
-            "For a normal service or a chemical wash on a wall-mounted unit, yes — the price depends on capacity and unit type, and both are visible on the indoor unit's label. For a cassette in a finished ceiling, a ducted system, or anything already dripping or tripping, a photo cannot show the access or the fault, so the visit is quoted after a look and the diagnosis is written down before work starts.",
+            "For a normal service or a chemical wash on a wall-mounted unit, yes — the price depends on capacity and unit type, and both are visible on the indoor unit's label. For a cassette in a finished ceiling, or anything already dripping or tripping, a photo cannot show the access or the fault, so the visit is quoted after a look and the diagnosis is written down before work starts.",
         },
       ],
       ms: [
@@ -324,7 +324,7 @@ export const blogCategoryCopy: Record<string, BlogCategoryCopy> = {
         {
           question: "Bolehkah anda menetapkan harga kerja daripada foto?",
           answer:
-            "Untuk servis biasa atau cucian kimia pada unit dinding, boleh — harga bergantung pada kapasiti dan jenis unit, dan kedua-duanya kelihatan pada label unit dalam. Untuk cassette dalam siling yang sudah siap, sistem ducted, atau apa-apa yang sudah menitis atau trip, foto tidak dapat menunjukkan akses atau kerosakan, jadi lawatan disebut harga selepas ditinjau dan diagnosis ditulis sebelum kerja bermula.",
+            "Untuk servis biasa atau cucian kimia pada unit dinding, boleh — harga bergantung pada kapasiti dan jenis unit, dan kedua-duanya kelihatan pada label unit dalam. Untuk cassette dalam siling yang sudah siap, atau apa-apa yang sudah menitis atau trip, foto tidak dapat menunjukkan akses atau kerosakan, jadi lawatan disebut harga selepas ditinjau dan diagnosis ditulis sebelum kerja bermula.",
         },
       ],
       zh: [
@@ -346,7 +346,7 @@ export const blogCategoryCopy: Record<string, BlogCategoryCopy> = {
         {
           question: "只看照片能报价吗？",
           answer:
-            "壁挂机的普通保养或化学清洗可以 —— 价格看冷量和机型，两个都在室内机标签上。已经做好的天花里的卡式机、风管系统、或者已经在滴水跳电的，照片看不出进出条件，也看不出故障，所以先看现场再报，而且诊断要在开工前写下来。",
+            "壁挂机的普通保养或化学清洗可以 —— 价格看冷量和机型，两个都在室内机标签上。已经做好的天花里的天花机、或者已经在滴水跳电的，照片看不出进出条件，也看不出故障，所以先看现场再报，而且诊断要在开工前写下来。",
         },
       ],
     },
@@ -601,16 +601,16 @@ export const blogCategoryCopy: Record<string, BlogCategoryCopy> = {
   commercial: {
     intro: {
       en: [
-        "In a shop or an office, an air-cond that stops is a closed counter, not an inconvenience. The machines are cassettes and ducted units, the ceilings are plaster, and the work has to fit around opening hours rather than the other way round.",
-        "These pages cover cassettes, ducted systems, maintenance contracts and the pricing that goes with running a fleet of units across more than one site.",
+        "In a shop or an office, an air-cond that stops is a closed counter, not an inconvenience. The machines are cassettes and high walls, the ceilings are plaster, and the work has to fit around opening hours rather than the other way round.",
+        "These pages cover cassettes, maintenance contracts and the pricing that goes with running a fleet of units across more than one site. Ducted and concealed systems, VRV and VRF are outside what we do.",
       ],
       ms: [
-        "Di kedai atau pejabat, aircond yang berhenti bermakna kaunter tertutup, bukan sekadar kesulitan. Mesinnya cassette dan unit ducted, silingnya plaster, dan kerja mesti disesuaikan dengan waktu operasi dan bukan sebaliknya.",
-        "Halaman ini merangkumi cassette, sistem ducted, kontrak penyelenggaraan dan harga untuk mengendalikan sekumpulan unit di lebih daripada satu tapak.",
+        "Di kedai atau pejabat, aircond yang berhenti bermakna kaunter tertutup, bukan sekadar kesulitan. Mesinnya cassette dan dinding tinggi, silingnya plaster, dan kerja mesti disesuaikan dengan waktu operasi dan bukan sebaliknya.",
+        "Halaman ini merangkumi cassette, kontrak penyelenggaraan dan harga untuk mengendalikan sekumpulan unit di lebih daripada satu tapak. Sistem ducted dan tersorok, VRV dan VRF di luar bidang kami.",
       ],
       zh: [
-        "在店铺或办公室，空调一停就是柜台关了，不只是不方便。用的是卡式机与风管机，天花是石膏的，工程要配合营业时间，而不是反过来。",
-        "这几页讲卡式机、风管系统、保养合约，以及一个场地以上的整批机器怎么算钱。",
+        "在店铺或办公室，空调一停就是柜台关了，不只是不方便。用的是天花机与壁挂机，天花是石膏的，工程要配合营业时间，而不是反过来。",
+        "这几页讲天花机、保养合约，以及一个场地以上的整批机器怎么算钱。风管机与隐藏式系统、VRV 与 VRF 不在我们范围内。",
       ],
     },
     faqs: {

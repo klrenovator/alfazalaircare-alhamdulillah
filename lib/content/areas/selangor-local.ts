@@ -903,7 +903,7 @@ export const portKlang: AreaContent = {
       },
       {
         question: "Do you cover godowns and canteens, or only homes?",
-        answer: "Godowns, canteens, offices and workshops — ceiling cassettes and ducted units included. Pricing is per unit by capacity, and we schedule around shift changes so a crew is not cooling a room nobody is in.",
+        answer: "Godowns, canteens, offices and workshops — wall-mounted units and ceiling cassettes, priced per unit by capacity. Ducted and concealed systems are not work we take. Pricing is per unit by capacity, and we schedule around shift changes so a crew is not cooling a room nobody is in.",
       },
     ],
     ms: [
@@ -913,7 +913,7 @@ export const portKlang: AreaContent = {
       },
       {
         question: "Adakah anda meliputi gudang dan kantin, atau rumah sahaja?",
-        answer: "Gudang, kantin, pejabat dan bengkel — termasuk cassette siling dan unit ducted. Harga seunit mengikut kapasiti, dan kami jadualkan mengikut pertukaran syif supaya krew tidak menyejukkan bilik yang tiada orang.",
+        answer: "Gudang, kantin, pejabat dan bengkel — unit dinding dan cassette siling, dihargakan seunit mengikut kapasiti. Sistem ducted dan tersorok bukan kerja yang kami ambil. Harga seunit mengikut kapasiti, dan kami jadualkan mengikut pertukaran syif supaya krew tidak menyejukkan bilik yang tiada orang.",
       },
     ],
     zh: [
@@ -923,7 +923,7 @@ export const portKlang: AreaContent = {
       },
       {
         question: "你们做货仓和食堂，还是只做住家？",
-        answer: "货仓、食堂、办公室和工场都做，包括天花机和风管机。按匹数单台报价，并配合换班时间安排，避免为一间没人的房间开着冷气施工。",
+        answer: "货仓、食堂、办公室和工场都做 —— 壁挂机和天花机，按匹数单台报价。风管机与隐藏式系统不是我们接的活。我们配合换班时间安排，避免为一间没人的房间开着冷气施工。",
       },
     ],
   },

@@ -244,7 +244,7 @@ const post: BlogPost = {
         answer: "Photograph it the same day and send it that evening. Most crews are back in the area within days, and a photograph taken on the day is a much easier conversation than one taken three weeks later when the plaster has dried over the problem.",
       },
       {
-        question: "Does the checklist change for a cassette or a ducted unit?",
+        question: "Does the checklist change for a cassette or a ceiling-suspended unit?",
         answer: "The visible signs are similar, but the handover is longer: you should see the drain pump tested, the ceiling tiles put back the same way, and a note of which remote or wall controller serves which zone.",
       },
       {
@@ -268,7 +268,7 @@ const post: BlogPost = {
         answer: "Gambar hari yang sama dan hantar pada malam itu. Kebanyakan krew kembali ke kawasan itu dalam beberapa hari, dan gambar yang diambil pada hari itu ialah perbualan yang jauh lebih mudah daripada yang diambil tiga minggu kemudian apabila lepa sudah mengering menutup masalah.",
       },
       {
-        question: "Adakah senarai semak berubah untuk unit kaset atau bersalur?",
+        question: "Adakah senarai semak berubah untuk unit kaset atau gantung siling?",
         answer: "Tanda yang kelihatan serupa, tetapi serah terima lebih panjang: anda patut melihat pam saliran diuji, jubin siling dipasang semula seperti asal, dan catatan remote atau pengawal dinding mana menyajikan zon mana.",
       },
       {
@@ -292,7 +292,7 @@ const post: BlogPost = {
         answer: "当天拍照，当晚就发过去。多数班组几天内还会回到那一区；当天拍的照片，比三周后补拍、墙皮已经干在问题上面，要好谈得多。",
       },
       {
-        question: "卡式机或风管机的清单不一样吗？",
+        question: "天花机或吊顶机的清单不一样吗？",
         answer: "看得见的标志类似，但交机更长：您应该看到排水泵被测试、天花板块按原样装回，以及一张写明哪个遥控或墙控管哪个区的记录。",
       },
       {

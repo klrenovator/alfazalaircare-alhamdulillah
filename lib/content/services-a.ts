@@ -335,7 +335,7 @@ export const servicing: ServiceContent = {
       {
         question: "How long does a routine service take?",
         answer:
-          "A wall-mounted unit takes about 45 to 60 minutes: filter, blower, coil face, drain flush and a gas check. Cassette and ducted units take longer because the panels and filters come off first. We tell you the number of units we can realistically finish in the visit rather than rushing the last one.",
+          "A wall-mounted unit takes about 45 to 60 minutes: filter, blower, coil face, drain flush and a gas check. Cassette and ceiling-suspended units take longer because the panels and filters come off first. We tell you the number of units we can realistically finish in the visit rather than rushing the last one.",
       },
       {
         question: "Do you clean the outdoor unit as well?",
@@ -362,7 +362,7 @@ export const servicing: ServiceContent = {
       {
         question: "Berapa lama servis rutin mengambil masa?",
         answer:
-          "Unit dinding mengambil masa kira-kira 45 hingga 60 minit: penapis, blower, permukaan gegelung, bilas saliran dan semakan gas. Unit cassette dan bersalur lebih lama kerana panel dan penapis perlu dibuka dahulu. Kami beritahu bilangan unit yang benar-benar boleh disiapkan dalam lawatan itu dan bukan mengejar unit terakhir.",
+          "Unit dinding mengambil masa kira-kira 45 hingga 60 minit: penapis, blower, permukaan gegelung, bilas saliran dan semakan gas. Unit cassette dan gantung siling lebih lama kerana panel dan penapis perlu dibuka dahulu. Kami beritahu bilangan unit yang benar-benar boleh disiapkan dalam lawatan itu dan bukan mengejar unit terakhir.",
       },
       {
         question: "Adakah anda mencuci unit luaran juga?",
@@ -389,7 +389,7 @@ export const servicing: ServiceContent = {
       {
         question: "常规保养要多久？",
         answer:
-          "壁挂机大约 45 到 60 分钟：滤网、风轮、盘管表面、排水疏通、冷媒检查。嵌入式和风管机更久，因为要先拆面板和滤网。我们会告诉你这一次上门实际能做完几台，而不是拼命赶最后一台。",
+          "壁挂机大约 45 到 60 分钟：滤网、风轮、盘管表面、排水疏通、冷媒检查。天花机和吊顶机更久，因为要先拆面板和滤网。我们会告诉你这一次上门实际能做完几台，而不是拼命赶最后一台。",
       },
       {
         question: "室外机也洗吗？",

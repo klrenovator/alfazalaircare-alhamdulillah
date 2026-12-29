@@ -114,8 +114,9 @@ function quantitySection(): string[] {
   lines.push(
     "",
     "From 100 units upward every capacity band is quoted in writing — no published figure.",
-    "Rates are per unit, per visit, for standard wall-mounted units. Floor-standing and ducted units",
-    "are priced from their own rows above and are never averaged into a bulk rate.",
+    "Rates are per unit, per visit, for standard wall-mounted units. Floor-standing units are",
+    "priced from their own rows above and are never averaged into a bulk rate.",
+    "Ducted and concealed systems, VRV and VRF are outside our scope and are not quoted at all.",
     `Bulk pricing starts at ${bulkMeta.bulkStartsAt} units. From 100 units the job is quoted in writing after a site check.`,
     "",
     "### Ceiling cassette bulk rates (separate ladder)",

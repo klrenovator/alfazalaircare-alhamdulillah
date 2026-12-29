@@ -69,7 +69,7 @@ export const capacityToolContent: Record<string, ToolContent> = {
       en: [
         "Sizing is not the same as efficiency. A correctly sized 2-star unit uses less than an oversized 5-star one in the same room.",
         "If the result sits exactly on a capacity boundary, take the larger unit — a hot afternoon, four guests and a west-facing wall all push the load upward.",
-        "The calculation is an estimate. Ceiling cavities, uninsulated extensions, glass walls and ducted systems need a measured cooling-load survey before equipment is ordered.",
+        "The calculation is an estimate. Ceiling cavities, uninsulated extensions and glass walls need a measured cooling-load survey before equipment is ordered. Ducted systems are not work we take, so no sizing is offered for them.",
       ],
       ms: [
         "Saiz bukan sama dengan kecekapan. Unit 2 bintang yang bersaiz betul menggunakan kurang daripada unit 5 bintang yang terlalu besar dalam bilik yang sama.",
@@ -79,7 +79,7 @@ export const capacityToolContent: Record<string, ToolContent> = {
       zh: [
         "容量不等于能效。同样房间里，容量合适的 2 星机比容量过大的 5 星机更省电。",
         "如果结果正好落在容量分界线上，选大一号 —— 炎热午后、四位访客和西晒墙都会把负荷推高。",
-        "这是估算。天花夹层、无隔热扩建、玻璃幕墙与风管系统，在下单前都需要实测冷负荷。",
+        "这是估算。天花夹层、无隔热扩建与玻璃幕墙，在下单前都需要实测冷负荷。风管机不在我们承接的范围内，所以也不给这类机型配冷量。",
       ],
     },
     faqs: {

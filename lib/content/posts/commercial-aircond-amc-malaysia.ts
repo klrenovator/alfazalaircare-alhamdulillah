@@ -47,7 +47,7 @@ const post: BlogPost = {
       {
         heading: "Clause two: a defined visit scope per unit type",
         paragraphs: [
-          "'General servicing' means nothing contractually. The schedule should state what happens to a wall unit, what happens to a cassette, what happens to a ducted unit, and how many of each are covered.",
+          "'General servicing' means nothing contractually. The schedule should state what happens to a wall unit, what happens to a cassette, what happens to a ceiling-suspended unit, and how many of each are covered. Ducted and concealed systems are outside what we take, so they should not appear in the schedule at all.",
           "It should also state the exclusions explicitly: refrigerant is not included as a routine item, chemical washes are condition-based and quoted separately, and parts are extra. A contract that claims to include everything is either overpriced or will not be honoured.",
           "The clearest version we have seen lists the twelve service items from our maintenance checklist against each unit type and ticks them off per visit.",
         ],
@@ -127,7 +127,7 @@ const post: BlogPost = {
       {
         heading: "Klausa dua: skop lawatan yang ditentukan bagi setiap jenis unit",
         paragraphs: [
-          "'Servis am' tidak bermaksud apa-apa dari segi kontrak. Jadual wajar menyatakan apa yang berlaku pada unit dinding, apa yang berlaku pada cassette, apa yang berlaku pada unit berdukting, dan berapa banyak setiap satu diliputi.",
+          "'Servis am' tidak bermaksud apa-apa dari segi kontrak. Jadual wajar menyatakan apa yang berlaku pada unit dinding, apa yang berlaku pada cassette, apa yang berlaku pada unit gantung siling, dan berapa banyak setiap satu diliputi. Sistem bersalur dan tersorok di luar bidang kami, jadi ia tidak sepatutnya muncul dalam jadual langsung.",
           "Ia juga wajar menyatakan pengecualian secara jelas: refrigeran tidak termasuk sebagai item rutin, cucian kimia berdasarkan keadaan dan disebut harga berasingan, dan alat ganti adalah tambahan. Kontrak yang mendakwa meliputi segala-galanya sama ada terlebih harga atau tidak akan ditunaikan.",
           "Versi paling jelas yang kami lihat menyenaraikan dua belas item servis daripada senarai semak penyelenggaraan kami terhadap setiap jenis unit dan menandakannya setiap lawatan.",
         ],
@@ -207,7 +207,7 @@ const post: BlogPost = {
       {
         heading: "第二条：按机组类型写清每次上门做什么",
         paragraphs: [
-          "「常规保养」在合同上什么都不是。排期该写明：壁挂机做什么、嵌入式做什么、风管机做什么，各有多少台被覆盖。",
+          "「常规保养」在合同上什么都不是。排期该写明：壁挂机做什么、天花机做什么、吊顶机做什么，各有多少台被覆盖。风管机与隐藏式系统不在我们范围内，所以根本不该出现在排期里。",
           "也该明写排除项：冷媒不作为常规项、化学清洗按状况触发并另行报价、零件另计。声称「什么都包」的合同，要么贵了，要么做不到。",
           "我们见过最清楚的一版，是把我们那份 12 项保养清单按机组类型逐条列出，每次上门逐项打勾。",
         ],

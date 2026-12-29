@@ -15,9 +15,9 @@ export const NOTES_B: PairNotes = {
       zh: "开利的商用卡式机，泵和水盘远比盘管先坏，所以这个品牌的清洗包含泵槽、浮子，以及确认排水能从检修口通条。",
     },
     servicing: {
-      en: "The Carrier service is a small electrical inspection: contactor chatter, capacitor decline, pump float, and on ducted units the filter and the duct's insulation. These are the failures that stop a shop-lot working on a Monday.",
-      ms: "Servis Carrier ialah pemeriksaan elektrik yang kecil: kontaktor berdesir, kapasitor menurun, pelampung pam, dan pada unit bersalur penapis serta penebat salurannya. Inilah kerosakan yang menghentikan kedai pada hari Isnin.",
-      zh: "开利的保养是一份小型电气检查单：接触器抖响、电容衰减、泵浮子；风管机还要看滤网和保温。这些就是让店铺周一开不了门的故障。",
+      en: "The Carrier service is a small electrical inspection: contactor chatter, capacitor decline, pump float, and the pan's slope. These are the failures that stop a shop-lot working on a Monday.",
+      ms: "Servis Carrier ialah pemeriksaan elektrik yang kecil: kontaktor berdesir, kapasitor menurun, pelampung pam, dan kecondongan dulang. Inilah kerosakan yang menghentikan kedai pada hari Isnin.",
+      zh: "开利的保养是一份小型电气检查单：接触器抖响、电容衰减、泵浮子和水盘坡度。这些就是让店铺周一开不了门的故障。",
     },
     installation: {
       en: "Commercial work is a design job before it is a fitting job — the cassette is sized against people, lighting and west-facing glass, because an undersized Carrier runs flat out and leaks from a pan that never dries.",

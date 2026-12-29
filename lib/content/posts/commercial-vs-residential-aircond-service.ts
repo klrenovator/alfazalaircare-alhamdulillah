@@ -31,8 +31,8 @@ const post: BlogPost = {
       {
         heading: "The equipment is different before the work even starts",
         paragraphs: [
-          "A home is mostly wall-mounted split units. Commercial premises are usually ceiling cassettes, floor-standers, or a multi-split and VRV system feeding several rooms from one outdoor unit.",
-          "Cassettes need a ladder or a platform, four-sided access and usually two people. VRV systems add a controller, a network of branch pipes and, often, a building management interface. None of that is a wall unit with a bigger price tag.",
+          "A home is mostly wall-mounted split units. Commercial premises are usually ceiling cassettes, ceiling-suspended units or floor-standers, sometimes on a small multi-split outdoor unit feeding several rooms.",
+          "Cassettes need a ladder or a platform, four-sided access and usually two people. Ceiling-suspended units add a drain tray you can only see from underneath and a blower that hides the dust until output drops. None of that is a wall unit with a bigger price tag, and central VRV, VRF and ducted systems are not work we take.",
         ],
       },
       {
@@ -116,8 +116,8 @@ const post: BlogPost = {
       {
         heading: "Peralatannya berbeza sebelum kerja bermula",
         paragraphs: [
-          "Rumah kebanyakannya unit split dinding. Premis komersial biasanya cassette siling, unit berdiri, atau sistem multi-split dan VRV yang menyuap beberapa bilik dari satu unit luaran.",
-          "Cassette memerlukan tangga atau platform, akses empat sisi dan selalunya dua orang. Sistem VRV menambah pengawal, rangkaian paip cawangan dan, selalunya, antara muka pengurusan bangunan. Tiada satu pun daripada itu unit dinding dengan harga lebih tinggi.",
+          "Rumah kebanyakannya unit split dinding. Premis komersial biasanya cassette siling, unit gantung siling atau berdiri lantai, kadang-kadang pada unit luar multi-split kecil yang menyuap beberapa bilik.",
+          "Cassette memerlukan tangga atau platform, akses empat sisi dan selalunya dua orang. Unit gantung siling menambah dulang saliran yang hanya kelihatan dari bawah dan blower yang menyembunyikan habuk sehingga aliran turun. Tiada satu pun daripada itu unit dinding dengan harga lebih tinggi, dan sistem pusat VRV, VRF serta bersalur bukan kerja yang kami ambil.",
         ],
       },
       {
@@ -201,8 +201,8 @@ const post: BlogPost = {
       {
         heading: "工作还没开始，设备就不一样",
         paragraphs: [
-          "住家多是壁挂分体机。商业场所通常是天花卡式、座地机，或者用一台室外机带几个房间的多联机、VRV 系统。",
-          "卡式机要梯子或平台、四面都要够得着、通常两个人。VRV 还多一个控制器、一套分支管路，往往还要对接楼宇管理。这些都不是「贵一点的壁挂机」。",
+          "住家多是壁挂分体机。商业场所通常是天花机、吊顶机或座地机，有时是一台小型多联机带几个房间。",
+          "天花机要梯子或平台、四面都要够得着、通常两个人。吊顶机还多了一个只能从下面看到的接水盘，和一个把灰尘藏到风量下降才被发现的风轮。这些都不是「贵一点的壁挂机」；中央 VRV、VRF 与风管系统不是我们接的活。",
         ],
       },
       {

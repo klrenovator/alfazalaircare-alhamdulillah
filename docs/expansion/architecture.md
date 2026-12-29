@@ -55,12 +55,12 @@ Genuinely distinct, and we can support all of them:
 - Wall-mounted (already covered inside installation — do not duplicate)
 - Ceiling cassette installation and servicing
 - Ceiling exposed installation
-- Ceiling concealed / ducted servicing
 - Multi-split installation
 - Portable unit servicing (repair only; no installation)
 
-**Excluded:** VRF and VRV, per the owner's instruction. No page, no section, no
-mention anywhere on the site.
+**Excluded:** VRF, VRV, ducted and concealed systems, per the owner's
+instruction — the business does not take that work and publishes no rows for it.
+No page, no section, no offer, no price. The site mentions them only to say so.
 
 ### 3. Capacity (HP) pages
 

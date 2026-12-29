@@ -621,22 +621,22 @@ export const klSentral: AreaContent = {
     en: [
       "KL Sentral is not really a neighbourhood; it is a machine that moves a hundred thousand people a day, and the buildings around it are built to keep that machine running. Cooling here is not comfort, it is continuity. A failed split unit in an office is an afternoon's inconvenience; a failed unit in a station-linked retail unit is a shutdown with a queue outside.",
       "That changes the shape of the work. Almost everything is scheduled outside operating hours — after ten at night, before six in the morning — and almost everything needs a permit, a nominated technician, an induction and often a spotter. Loading and unloading happens in a service bay with a booking slot, not at the front door.",
-      "The buildings also mix systems in ways that matter. A single address can have a central chiller serving the common areas, floor-by-floor ducted splits in the office tenancies, and wall units in the small back-of-house rooms — and the maintenance contract may cover only one of those three. We are explicit at quoting about which system we are touching, because 'the air-cond is not cold' means three different jobs depending on which one failed.",
+      "The buildings also mix systems in ways that matter. A single address can have a central chiller serving the common areas and wall or cassette units in the tenancies — and the maintenance contract may cover only part of it. We are explicit at quoting about which system we are touching: chillers, ducted and concealed systems, VRV and VRF are outside what we take, so 'the air-cond is not cold' is answered by saying which machine we are actually there for.",
     ],
     ms: [
       "KL Sentral bukan benar-benar kejiranan; ia mesin yang menggerakkan seratus ribu orang sehari, dan bangunan di sekelilingnya dibina untuk memastikan mesin itu terus berjalan. Penyejukan di sini bukan keselesaan, ia kesinambungan. Unit split yang gagal di pejabat ialah kesulitan satu petang; unit yang gagal di premis runcit berpaut stesen ialah penutupan operasi dengan barisan menunggu di luar.",
       "Itu mengubah bentuk kerja. Hampir semuanya dijadualkan di luar waktu operasi — selepas pukul sepuluh malam, sebelum pukul enam pagi — dan hampir semuanya memerlukan permit, juruteknik yang dicalonkan, induksi dan selalunya pemantau. Memuat dan memunggah berlaku di ruang servis dengan slot tempahan, bukan di pintu hadapan.",
-      "Bangunan itu juga mencampurkan sistem dengan cara yang penting. Satu alamat boleh mempunyai pendingin pusat yang melayani kawasan umum, split berdukting tingkat demi tingkat dalam penyewaan pejabat, dan unit dinding di bilik belakang rumah yang kecil — dan kontrak penyelenggaraan mungkin meliputi hanya satu daripada tiga itu. Kami jelas semasa menyebut harga tentang sistem mana yang kami sentuh, kerana 'aircond tak sejuk' bermakna tiga kerja berbeza bergantung pada yang mana gagal.",
+      "Bangunan itu juga mencampurkan sistem dengan cara yang penting. Satu alamat boleh mempunyai pendingin pusat yang melayani kawasan umum serta unit dinding atau cassette dalam penyewaan — dan kontrak penyelenggaraan mungkin meliputi sebahagiannya sahaja. Kami jelas semasa menyebut harga tentang sistem mana yang kami sentuh: pendingin pusat, sistem bersalur dan tersorok, VRV dan VRF di luar bidang kami, jadi 'aircond tak sejuk' dijawab dengan menyatakan mesin mana yang kami datang untuk servis.",
     ],
     zh: [
       "吉隆坡中环其实不是一个街区，它是一台每天运送十万人的机器，而周围的建筑是为让这台机器不停转而盖的。这里的制冷不是舒适，是连续性。写字楼里一台分体机坏了是一个下午的麻烦；连通车站的商铺里一台坏了，是拉闸停业，门口还排着队。",
       "这决定了工作的形态。几乎所有工程都排在营业时间之外 —— 晚上十点以后、早上六点以前 —— 而且几乎都要许可证、指定技师、安全培训，往往还要一名监护人。装卸在服务货梯口按预约时段进行，不在大门口。",
-      "这些楼还把不同的系统混在一起，这一点很要命。同一个地址里，公共区可能是中央冷水机组，写字楼租户是逐层的风管式分体机，后场小房间又是壁挂机 —— 而保养合同可能只覆盖其中一种。我们报价时会写清楚动的是哪一套系统，因为「空调不冷」这三个字，取决于坏的是哪一套，会变成三种完全不同的活。",
+      "这些楼还把不同的系统混在一起，这一点很要命。同一个地址里，公共区可能是中央冷水机组，租户里是壁挂机或天花机 —— 而保养合同可能只覆盖其中一部分。我们报价时会写清楚动的是哪一套系统：中央冷水机组、风管机与隐藏式系统、VRV 与 VRF 都不在我们范围内，所以「空调不冷」这句话，我们会先说明是为哪台机器上门。",
     ],
   },
   buildings: {
     en: [
-      "Grade-A office towers with floor-by-floor ducted split tenancies",
+      "Grade-A office towers with cassette units in each tenancy",
       "Station-linked retail and F&B units with packaged or cassette units",
       "Serviced apartments and hotels running cooling around the clock",
       "Back-of-house rooms, server closets and security offices with dedicated units",
@@ -650,7 +650,7 @@ export const klSentral: AreaContent = {
       "Premis bawah tanah di mana kondensat perlu dipam, bukan disalirkan",
     ],
     zh: [
-      "甲级写字楼，租户用逐层风管式分体机",
+      "甲级写字楼，每层租户用天花机",
       "连通车站的零售与餐饮铺位，多为柜式机或嵌入式机",
       "24 小时制冷的服务式公寓与酒店",
       "后场房间、机房与保安室，配专用机组",

@@ -140,15 +140,15 @@ const priceUi: Record<Locale, {
 const variantUi: Record<Locale, { title: string; body: string }> = {
   en: {
     title: "The installations that are not a back-to-back job",
-    body: "Long pipe runs, high walls, condo ledges, shop-lot cassettes, concealed ducting, second-hand units, replacements and relocations — each one priced from the same approved rows, with what it never covers said plainly.",
+    body: "Long pipe runs, high walls, condo ledges, shop-lot cassettes, second-hand units, replacements and relocations — each one priced from the same approved rows, with what it never covers said plainly. Concealed and ducted systems are not installations we take.",
   },
   ms: {
     title: "Pemasangan yang bukan kerja belakang-ke-belakang",
-    body: "Larian paip panjang, dinding tinggi, birai kondo, kaset kedai, ducting tersembunyi, unit terpakai, penggantian dan pindah — semuanya dinilai daripada baris yang sama, dan apa yang tidak termasuk disebut terus.",
+    body: "Larian paip panjang, dinding tinggi, birai kondo, kaset kedai, unit terpakai, penggantian dan pindah — semuanya dinilai daripada baris yang sama, dan apa yang tidak termasuk disebut terus. Sistem tersorok dan bersalur bukan pemasangan yang kami ambil.",
   },
   zh: {
     title: "不是背靠背装机的那些安装",
-    body: "长管路、高楼外墙、公寓机位、店铺天花机、隐藏风管、二手机组、换机和移机 —— 全部按同一份核准价目表计价，不包含的部分也直说。",
+    body: "长管路、高楼外墙、公寓机位、店铺天花机、二手机组、换机和移机 —— 全部按同一份核准价目表计价，不包含的部分也直说。隐藏式与风管系统不是我们接的安装工程。",
   },
 };
 
