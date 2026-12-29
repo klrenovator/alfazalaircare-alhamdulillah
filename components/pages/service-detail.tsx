@@ -40,6 +40,10 @@ import { href } from "@/lib/i18n/routes";
 import type { ServiceContent } from "@/lib/content/types";
 import { mailtoLink, publishedPhone, telLink, whatsappLink } from "@/lib/site";
 import { RelatedLinks } from "@/components/seo/related-links";
+import {
+  installationVariantHref,
+  installationVariants,
+} from "@/lib/content/installation-variants";
 import { SeeAlso } from "@/components/seo/see-also";
 import { brandLinksForService, hubLinks, serviceAreaLinks } from "@/lib/seo/related";
 import {
@@ -129,6 +133,22 @@ const priceUi: Record<Locale, {
     moveTransport: "运输",
     moveInstall: "安装",
     moveTotal: "合计",
+  },
+};
+
+/** The eight kinds of installation that are not a back-to-back job. */
+const variantUi: Record<Locale, { title: string; body: string }> = {
+  en: {
+    title: "The installations that are not a back-to-back job",
+    body: "Long pipe runs, high walls, condo ledges, shop-lot cassettes, concealed ducting, second-hand units, replacements and relocations — each one priced from the same approved rows, with what it never covers said plainly.",
+  },
+  ms: {
+    title: "Pemasangan yang bukan kerja belakang-ke-belakang",
+    body: "Larian paip panjang, dinding tinggi, birai kondo, kaset kedai, ducting tersembunyi, unit terpakai, penggantian dan pindah — semuanya dinilai daripada baris yang sama, dan apa yang tidak termasuk disebut terus.",
+  },
+  zh: {
+    title: "不是背靠背装机的那些安装",
+    body: "长管路、高楼外墙、公寓机位、店铺天花机、隐藏风管、二手机组、换机和移机 —— 全部按同一份核准价目表计价，不包含的部分也直说。",
   },
 };
 
@@ -549,6 +569,18 @@ export function ServiceDetailPage({
                   ))}
                 </ul>
               </div>
+            ) : null}
+
+            {/* Installation variants — the long tail under this one page. */}
+            {service.route === "installation" ? (
+              <RelatedLinks
+                heading={variantUi[locale].title}
+                description={variantUi[locale].body}
+                links={installationVariants.map((variant) => ({
+                  href: installationVariantHref(locale, variant.slug),
+                  label: variant.name[locale],
+                }))}
+              />
             ) : null}
 
             {/* Areas — the reverse of the link every area page already sends here. */}

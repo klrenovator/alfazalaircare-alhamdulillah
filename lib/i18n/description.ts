@@ -21,8 +21,15 @@ export function widthOf(text: string): number {
   return width;
 }
 
-/** Trim to a maximum width, cutting on a sentence or word boundary. */
-function trimTo(text: string, max: number): string {
+/**
+ * Trim to a maximum width, cutting on a sentence or word boundary.
+ *
+ * `floor` is the width a sentence-boundary cut must still reach: without it a
+ * page whose first sentence lands just under the line can be trimmed all the
+ * way back to that sentence, shipping a description shorter than the minimum
+ * the helper promises to meet.
+ */
+function trimTo(text: string, max: number, floor = 0): string {
   if (widthOf(text) <= max) return text;
 
   let out = "";
@@ -38,7 +45,10 @@ function trimTo(text: string, max: number): string {
 
   // Prefer to end on a full sentence if one is close to the cut.
   const sentenceEnd = Math.max(out.lastIndexOf(". "), out.lastIndexOf("。"), out.lastIndexOf("！"));
-  if (sentenceEnd > out.length * 0.6) return out.slice(0, sentenceEnd + 1).trim();
+  if (sentenceEnd > out.length * 0.6) {
+    const sentence = out.slice(0, sentenceEnd + 1).trim();
+    if (widthOf(sentence) >= floor) return sentence;
+  }
 
   return `${out.trim().replace(/[,;:—–-]$/, "")}…`;
 }
@@ -72,7 +82,7 @@ export function serpDescription({
     text = `${base.replace(/[.。]$/, "")}${stop}${joiner}${fallback}`.trim();
   }
 
-  return trimTo(text, max);
+  return trimTo(text, max, Math.min(min, widthOf(text)));
 }
 
 /** Width in SERP units — exported so the audit script can assert against it. */

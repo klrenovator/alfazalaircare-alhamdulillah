@@ -8,10 +8,10 @@ Rubric: `lib/seo/quality-rubric.json` (v1.0). Publish threshold 85/100.
 
 | Measure | Value |
 | --- | --- |
-| Pages scored | 2136 |
-| Average score | 98.3 / 100 |
+| Pages scored | 2322 |
+| Average score | 98.4 / 100 |
 | Median score | 100 |
-| At or above 85 | 2136 (100%) |
+| At or above 85 | 2322 (100%) |
 | Blocked by a hard failure | 0 |
 
 ## By dimension
@@ -33,7 +33,7 @@ Rubric: `lib/seo/quality-rubric.json` (v1.0). Publish threshold 85/100.
 
 | Family | Pages | Average | Blocked |
 | --- | --- | --- | --- |
-| topic | 2094 | 98.5 | 0 |
+| topic | 2280 | 98.5 | 0 |
 | index | 31 | 91.7 | 0 |
 | legal | 8 | 90.4 | 0 |
 | home | 3 | 92.0 | 0 |
@@ -42,7 +42,7 @@ Rubric: `lib/seo/quality-rubric.json` (v1.0). Publish threshold 85/100.
 
 | Band | Pages |
 | --- | --- |
-| 90-100 | 2082 |
+| 90-100 | 2268 |
 | 85-89 | 54 |
 | 70-84 | 0 |
 | 50-69 | 0 |
@@ -53,12 +53,12 @@ Rubric: `lib/seo/quality-rubric.json` (v1.0). Publish threshold 85/100.
 | Score | Page | Why |
 | --- | --- | --- |
 | 85 | `/aircond-bulk-installation` | 59% overlap with /wall-mounted-aircond-bulk-installation |
-| 85 | `/ms/pemasangan-pukal-aircond` | 62% overlap with /ms/pemasangan-pukal-aircond-dinding |
+| 85 | `/ms/pemasangan-pukal-aircond` | 61% overlap with /ms/pemasangan-pukal-aircond-dinding |
 | 85 | `/zh/aircond-bulk-installation` | 62% overlap with /zh/wall-mounted-aircond-bulk-installation |
 | 85 | `/wall-mounted-aircond-bulk-installation` | 59% overlap with /aircond-bulk-installation |
-| 85 | `/ms/pemasangan-pukal-aircond-dinding` | 62% overlap with /ms/pemasangan-pukal-aircond |
+| 85 | `/ms/pemasangan-pukal-aircond-dinding` | 61% overlap with /ms/pemasangan-pukal-aircond |
 | 85 | `/zh/wall-mounted-aircond-bulk-installation` | 62% overlap with /zh/aircond-bulk-installation |
-| 85 | `/ceiling-cassette-aircond-bulk-installation` | 59% overlap with /aircond-bulk-installation |
+| 85 | `/ceiling-cassette-aircond-bulk-installation` | 58% overlap with /aircond-bulk-installation |
 | 85 | `/ms/pemasangan-pukal-aircond-cassette` | 60% overlap with /ms/pemasangan-pukal-aircond |
 | 85 | `/zh/ceiling-cassette-aircond-bulk-installation` | 61% overlap with /zh/aircond-bulk-installation |
 | 85 | `/zh/ceiling-cassette-aircond-servicing/1-0-1-5-hp` | 57% overlap with /zh/ceiling-cassette-aircond-servicing/1-5-hp |

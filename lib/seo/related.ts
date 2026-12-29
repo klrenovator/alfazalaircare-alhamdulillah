@@ -270,7 +270,8 @@ export type HubKey =
   | "about"
   | "pricing"
   | "contact"
-  | "guides";
+  | "guides"
+  | "installation";
 
 const HUB_LABELS: Record<HubKey, Record<Locale, string>> = {
   services: { en: "All air-cond services", ms: "Semua servis aircond", zh: "全部空调服务" },
@@ -286,6 +287,7 @@ const HUB_LABELS: Record<HubKey, Record<Locale, string>> = {
   pricing: { en: "Price list", ms: "Senarai harga", zh: "价目表" },
   contact: { en: "Contact us", ms: "Hubungi kami", zh: "联系我们" },
   guides: { en: "Air-cond guides", ms: "Panduan aircond", zh: "空调指南" },
+  installation: { en: "Installation", ms: "Pemasangan", zh: "安装" },
 };
 
 /** One hub link, labelled in the reader's language. */

@@ -287,6 +287,26 @@ footer, sitemap and the quote form) and a non-blocking consent strip for
   valley, the area's own faults and access rules, and the single approved price
   table. `lib/content/brand-areas.ts`; see
   [docs/seo/brand-area.md](docs/seo/brand-area.md).
+- **Sub-locations (Wave 1)**: 54 named places inside 33 areas at
+  `/<areas-prefix>/<area>/<place-slug>` — Taman Connaught, Bandar Puteri, The
+  Waterfront. A place is published **only if our own area content names it**: the
+  page quotes that line as evidence, then adds the one paragraph written for the
+  place and the area's own faults and access rules.
+  `lib/content/sub-locations.ts` + `sub-locations-a/-b.ts`; see
+  [docs/seo/sub-locations.md](docs/seo/sub-locations.md).
+- **Installation variants (Wave 2)**: 24 URLs at
+  `/<installation-route>/<variant-leaf>` — long pipe runs, high walls, condo
+  ledges, shop-lot cassettes, concealed ducting, second-hand units, replacements
+  and relocations. Each page uses only the approved rows it needs (or none, where
+  the rate card has no row) and says what it never covers.
+  `lib/content/installation-variants.ts`; see
+  [docs/seo/installation-variants.md](docs/seo/installation-variants.md).
+- **HP × service (Wave 2, consolidated)**: instead of 18 competing URLs, every
+  capacity page carries three anchored job sections — `#chemical-wash`,
+  `#chemical-overhaul`, `#installation` — each with that band's own approved row
+  and its own "never covers" line. The unit × service pages deep-link into them.
+  `lib/content/hp-service-anchors.ts`; see
+  [docs/seo/hp-service-anchors.md](docs/seo/hp-service-anchors.md).
 
 ## Search and the aircon assistant
 

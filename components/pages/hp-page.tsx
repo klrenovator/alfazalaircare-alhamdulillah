@@ -7,7 +7,17 @@ import { HomeCta } from "@/components/sections/home-cta";
 import { JsonLd } from "@/components/json-ld";
 import { Button } from "@/components/ui/button";
 import { QuoteForm } from "@/components/quote-form";
-import { hpPageCopy, hpPageMeta, hpSingleKeys, type HpPageKey } from "@/lib/content/hp-pages";
+import {
+  hpPageCopy,
+  hpPageMeta,
+  hpSingleKeys,
+  type HpBandKey,
+  type HpPageKey,
+} from "@/lib/content/hp-pages";
+import {
+  hpServiceAnchors,
+  hpServiceAnchorUi,
+} from "@/lib/content/hp-service-anchors";
 import { hpSingleMeta, type HpSingleKey } from "@/lib/content/hp-single";
 import { unitSystems } from "@/lib/content/unit-systems";
 import { bandBulkTiers, bandById, rowsForBand } from "@/lib/pricing/hp-bands";
@@ -116,6 +126,11 @@ export function HpPage({ locale, pageKey }: { locale: Locale; pageKey: HpPageKey
   const servicingRow = rows.find((row) => row.category === "Normal Servicing");
   const washRow = rows.find((row) => row.category === "Chemical Wash");
 
+  /* S4-09: the HP × service long tail is served by anchors on this page, not by
+     separate URLs that would compete with it. */
+  const anchors = isSingle ? [] : hpServiceAnchors(pageKey as HpBandKey, locale);
+  const anchorUi = hpServiceAnchorUi(locale);
+
   return (
     <>
       <JsonLd
@@ -164,6 +179,20 @@ export function HpPage({ locale, pageKey }: { locale: Locale; pageKey: HpPageKey
             <Link href={href(locale, "pricing")}>{c.quoteCta}</Link>
           </Button>
         </div>
+        {anchors.length ? (
+          <p className="mt-4 flex flex-wrap items-center gap-x-3 gap-y-1.5 text-[12.5px] text-ink-500">
+            <span className="font-semibold uppercase tracking-[0.12em]">{anchorUi.jump}</span>
+            {anchors.map((anchor) => (
+              <Link
+                key={anchor.id}
+                href={`#${anchor.id}`}
+                className="font-semibold text-brand-800 underline-offset-2 hover:underline"
+              >
+                {anchor.heading}
+              </Link>
+            ))}
+          </p>
+        ) : null}
       </PageHeader>
 
       <section className="bg-white py-12 sm:py-14 lg:py-16">
@@ -267,6 +296,49 @@ export function HpPage({ locale, pageKey }: { locale: Locale; pageKey: HpPageKey
           ) : null}
         </div>
       </section>
+
+      {anchors.length ? (
+        <section className="bg-white py-12 sm:py-14 lg:py-16">
+          <div className="container-page">
+            <SectionHeading title={anchorUi.title} description={anchorUi.intro} />
+            <div className="mt-8 grid gap-5 lg:grid-cols-3">
+              {anchors.map((anchor) => (
+                <article
+                  key={anchor.id}
+                  id={anchor.id}
+                  className="scroll-mt-28 rounded-2xl border border-border bg-muted/20 p-5"
+                >
+                  <h3 className="font-display text-[15px] font-bold text-ink-950">{anchor.heading}</h3>
+                  <p className="mt-2 text-[13px] leading-relaxed text-ink-600">{anchor.body}</p>
+                  <ul className="mt-3 space-y-1.5">
+                    {anchor.points.map((point) => (
+                      <li key={point} className="flex items-start gap-2 text-[12.5px] leading-relaxed text-ink-600">
+                        <CheckCircle2 aria-hidden className="mt-0.5 size-3.5 shrink-0 text-brand-700" />
+                        {point}
+                      </li>
+                    ))}
+                  </ul>
+                  <p className="mt-3 flex items-baseline justify-between gap-3 border-t border-border pt-3 text-[12.5px]">
+                    <span className="text-ink-500">{anchor.priceLabel}</span>
+                    <span className="font-display font-bold tabular-nums text-ink-950">{anchor.price}</span>
+                  </p>
+                  <p className="mt-2 text-[12px] leading-relaxed text-ink-500">
+                    <span className="font-semibold text-ink-600">{anchorUi.never}: </span>
+                    {anchor.never}
+                  </p>
+                  <Link
+                    href={anchor.link.href}
+                    className="mt-3 inline-flex items-center gap-1.5 text-[12.5px] font-semibold text-brand-800 transition hover:text-brand-900"
+                  >
+                    {anchor.link.label}
+                    <ArrowRight className="size-3" aria-hidden />
+                  </Link>
+                </article>
+              ))}
+            </div>
+          </div>
+        </section>
+      ) : null}
 
       {isSingle ? (
         <div className="container-page flex flex-wrap items-center gap-x-5 gap-y-2 border-b border-border pb-6 text-[13px]">

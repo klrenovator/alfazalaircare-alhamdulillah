@@ -17,6 +17,16 @@ import {
   brandServicePairs,
 } from "@/lib/content/brand-services";
 import { brandAreaCopy, brandAreaHref, brandAreaPairs } from "@/lib/content/brand-areas";
+import {
+  subLocationCopy,
+  subLocationHref,
+  subLocationPairs,
+} from "@/lib/content/sub-locations";
+import {
+  installationVariantCopy,
+  installationVariantHref,
+  installationVariants,
+} from "@/lib/content/installation-variants";
 import { locales, type Locale } from "@/lib/i18n/config";
 import { blogCategoryHref, href } from "@/lib/i18n/routes";
 import { siteConfig, siteUrl } from "@/lib/site";
@@ -188,6 +198,42 @@ export function brandAreaEntries(locale: Locale): AeoEntry[] {
       headline: copy.h1,
       summary: copy.lead,
       facts: copy.priceRows.slice(0, 3).map((row) => `${row.label}: ${row.price}`),
+      faqs: copy.faqs,
+    };
+  });
+}
+
+/* ── Sub-locations ────────────────────────────────────────────────────────── */
+
+export function subLocationEntries(locale: Locale): AeoEntry[] {
+  return subLocationPairs().map(({ area, place }) => {
+    const copy = subLocationCopy(area, place, locale);
+    const path = subLocationHref(locale, area.slug, place.slug);
+    return {
+      url: absolute(path),
+      path,
+      headline: copy.h1,
+      summary: copy.lead,
+      facts: copy.priceRows.slice(0, 3).map((row) => `${row.label}: ${row.price}`),
+      faqs: copy.faqs,
+    };
+  });
+}
+
+/* ── Installation variants ────────────────────────────────────────────────── */
+
+export function installationVariantEntries(locale: Locale): AeoEntry[] {
+  return installationVariants.map((variant) => {
+    const copy = installationVariantCopy(variant, locale);
+    const path = installationVariantHref(locale, variant.slug);
+    return {
+      url: absolute(path),
+      path,
+      headline: copy.h1,
+      summary: copy.lead,
+      facts: (copy.installRows.length ? copy.installRows : copy.extras).slice(0, 3).map(
+        (row) => `${row.label}: ${row.price}`,
+      ),
       faqs: copy.faqs,
     };
   });

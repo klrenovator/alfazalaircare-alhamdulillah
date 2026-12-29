@@ -58,6 +58,18 @@ import { AreaServicePage } from "@/components/pages/area-service-page";
 import { BrandErrorCodesPage } from "@/components/pages/brand-error-codes-page";
 import { BrandServicePage } from "@/components/pages/brand-service-page";
 import { BrandAreaPage } from "@/components/pages/brand-area-page";
+import { SubLocationPage } from "@/components/pages/sub-location-page";
+import { InstallationVariantPage } from "@/components/pages/installation-variant-page";
+import {
+  installationVariantByLeaf,
+  installationVariantCopy,
+  installationVariants,
+} from "@/lib/content/installation-variants";
+import {
+  getSubLocation,
+  subLocationCopy,
+  subLocationPairs,
+} from "@/lib/content/sub-locations";
 import {
   brandAreaCopy,
   brandAreaPairs,
@@ -122,6 +134,8 @@ type PageKind =
   | { kind: "errorCodes"; slug: string }
   | { kind: "brandService"; slug: string; service: AreaServiceKey }
   | { kind: "brandArea"; area: string; slug: string }
+  | { kind: "subLocation"; area: string; slug: string }
+  | { kind: "installationVariant"; slug: string }
   | { kind: "blog" }
   | { kind: "blogPage"; page: number }
   | { kind: "post"; slug: string }
@@ -247,6 +261,20 @@ function resolve(locale: Locale, slug: string[]): PageKind | null {
     }
   }
 
+  /* Installation variants: <installation-route>/<variant-leaf>. The leaf is
+     English in every locale (it names a technique, not a place), and the
+     parent route itself is handled by the `key` switch above, so only the
+     two-segment shape arrives here. */
+  const installPrefix = routes.installation[locale];
+  if (installPrefix && path.startsWith(`${installPrefix}/`)) {
+    const leaf = path.slice(installPrefix.length + 1);
+    if (!leaf.includes("/")) {
+      const variant = installationVariantByLeaf(leaf);
+      if (variant) return { kind: "installationVariant", slug: variant.slug };
+    }
+    return null;
+  }
+
   // Brand pages: <brands-prefix>/<brand-slug> — the slug is the brand name in
   // Latin script in every locale.
   const brandsPrefix = routes.brands[locale];
@@ -288,6 +316,11 @@ function resolve(locale: Locale, slug: string[]): PageKind | null {
          service leaf, so the two branches cannot shadow each other. */
       if (nested?.confirmed && brandBySlug[sub]?.confirmed && hasBrandAreas(sub)) {
         return { kind: "brandArea", area: candidate, slug: sub };
+      }
+      /* Sub-location: <areas-prefix>/<area>/<place-slug> — a place named in that
+         area's own content, so the last resort branch is also the narrowest. */
+      if (nested?.confirmed && getSubLocation(candidate, sub)) {
+        return { kind: "subLocation", area: candidate, slug: sub };
       }
       return null;
     }
@@ -370,8 +403,25 @@ export function generateStaticParams() {
       params.push({ locale, slug: [routes.brands[locale], pair.slug, errorCodeSlugs[locale]] });
     }
 
+    for (const variant of installationVariants) {
+      /* The installation route is two segments ("services/installation"), so
+         the prefix is split — a slash inside one param value becomes %2F in the
+         build output and the page never resolves. */
+      params.push({
+        locale,
+        slug: [...routes.installation[locale].split("/"), variant.slug],
+      });
+    }
+
     for (const area of publishedAreas) {
       params.push({ locale, slug: [routes.serviceAreas[locale], area.slug] });
+      for (const pair of subLocationPairs()) {
+        params.push({
+          locale,
+          slug: [routes.serviceAreas[locale], pair.area.slug, pair.place.slug],
+        });
+      }
+
       for (const pair of brandAreaPairs()) {
         params.push({
           locale,
@@ -405,6 +455,8 @@ const staticMeta: Record<
     | "errorCodes"
     | "brandService"
     | "brandArea"
+    | "subLocation"
+    | "installationVariant"
     | "category"
     | "brand"
     | "unitSystem"
@@ -871,6 +923,54 @@ export async function generateMetadata({
         ]),
       });
     }
+    case "subLocation": {
+      const area = getArea(page.area);
+      const place = getSubLocation(page.area, page.slug);
+      if (!area || !place) return {};
+      const copy = subLocationCopy(area, place, locale);
+      return localizedMetadata({
+        locale,
+        key: "serviceAreas",
+        title: copy.h1,
+        description: serpDescription({
+          primary: copy.lead,
+          fallback: areaDescriptionFallback[locale],
+        }),
+        pathOverride: `${routes.serviceAreas[locale]}/${area.slug}/${place.slug}`,
+        languagesOverride: Object.fromEntries([
+          ...locales.map((entry) => [
+            localeMeta[entry].hreflang,
+            `${siteUrl}/${entry === "en" ? "" : `${entry}/`}${routes.serviceAreas[entry]}/${area.slug}/${place.slug}`,
+          ]),
+          [
+            "x-default",
+            `${siteUrl}/${routes.serviceAreas.en}/${area.slug}/${place.slug}`,
+          ],
+        ]),
+      });
+    }
+    case "installationVariant": {
+      const variant = installationVariantByLeaf(page.slug);
+      if (!variant) return {};
+      const variantCopy = installationVariantCopy(variant, locale);
+      return localizedMetadata({
+        locale,
+        key: "installation",
+        title: variantCopy.h1,
+        description: serpDescription({
+          primary: variantCopy.lead,
+          fallback: serviceDescriptionFallback[locale],
+        }),
+        pathOverride: `${routes.installation[locale]}/${variant.slug}`,
+        languagesOverride: Object.fromEntries([
+          ...locales.map((entry) => [
+            localeMeta[entry].hreflang,
+            `${siteUrl}/${entry === "en" ? "" : `${entry}/`}${routes.installation[entry]}/${variant.slug}`,
+          ]),
+          ["x-default", `${siteUrl}/${routes.installation.en}/${variant.slug}`],
+        ]),
+      });
+    }
     case "brandArea": {
       const area = getArea(page.area);
       const brand = brandBySlug[page.slug];
@@ -1099,6 +1199,17 @@ export default async function InnerPage({
       const brand = brandBySlug[page.slug];
       if (!brand) notFound();
       return <BrandErrorCodesPage locale={locale} brand={brand} />;
+    }
+    case "subLocation": {
+      const area = getArea(page.area);
+      const place = getSubLocation(page.area, page.slug);
+      if (!area || !place) notFound();
+      return <SubLocationPage locale={locale} area={area} place={place} />;
+    }
+    case "installationVariant": {
+      const variant = installationVariantByLeaf(page.slug);
+      if (!variant) notFound();
+      return <InstallationVariantPage locale={locale} variant={variant} />;
     }
     case "brandArea": {
       const area = getArea(page.area);
