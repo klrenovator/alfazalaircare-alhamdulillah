@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ArrowLeft, ArrowRight, Info, Quote } from "lucide-react";
+import { ArrowLeft, ArrowRight, Check, Info, Quote } from "lucide-react";
 import { PageHeader } from "@/components/page-header";
 import { JsonLd } from "@/components/json-ld";
 import { FaqList } from "@/components/faq-list";
@@ -92,9 +92,11 @@ export function SubLocationPage({
               ) : null}
               <p className="mt-4 text-[14.5px] leading-relaxed text-ink-600">{page.note}</p>
 
-              {page.contextParagraph ? (
-                <p className="mt-4 text-[14.5px] leading-relaxed text-ink-600">{page.contextParagraph}</p>
-              ) : null}
+              {page.contextParagraphs.map((paragraph) => (
+                <p key={paragraph.slice(0, 40)} className="mt-4 text-[14.5px] leading-relaxed text-ink-600">
+                  {paragraph}
+                </p>
+              ))}
 
               {page.issues.length ? (
                 <>
@@ -128,6 +130,16 @@ export function SubLocationPage({
                   </ul>
                 </>
               ) : null}
+
+              <h2 className="mt-10 font-display text-xl font-bold text-ink-950">{page.includesTitle}</h2>
+              <ul className="mt-4 flex flex-col gap-2.5">
+                {page.includes.map((item) => (
+                  <li key={item.slice(0, 40)} className="flex items-start gap-2 text-[13.5px] leading-relaxed text-ink-600">
+                    <Check aria-hidden className="mt-0.5 size-4 shrink-0 text-brand-600" />
+                    {item}
+                  </li>
+                ))}
+              </ul>
 
               <h2 className="mt-10 font-display text-xl font-bold text-ink-950">{page.priceTitle}</h2>
               <div className="mt-4 overflow-x-auto rounded-2xl border border-border">

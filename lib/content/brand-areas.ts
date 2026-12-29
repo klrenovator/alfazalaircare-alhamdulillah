@@ -181,6 +181,8 @@ const COPY = {
     quoteNote:
       "The figure on the invoice is the figure agreed in writing. Nothing is added on the day without a quotation first.",
     servicesTitle: "Services for this brand",
+    faultsTitle: "What fails first on this brand",
+    partsTitle: "How parts for this brand reach a job here",
   },
   ms: {
     crumb: "Jenama",
@@ -202,6 +204,8 @@ const COPY = {
     quoteNote:
       "Angka pada invois ialah angka yang dipersetujui secara bertulis. Tiada tambahan pada hari itu tanpa sebut harga dahulu.",
     servicesTitle: "Perkhidmatan untuk jenama ini",
+    faultsTitle: "Apa yang rosak dahulu pada jenama ini",
+    partsTitle: "Bagaimana alat ganti jenama ini sampai ke lokasi",
   },
   zh: {
     crumb: "品牌",
@@ -220,6 +224,8 @@ const COPY = {
     quote: "索取报价",
     quoteNote: "发票上的数字，就是书面谈定的数字。当天不加价，任何追加都先给报价。",
     servicesTitle: "这个品牌的服务",
+    faultsTitle: "这个品牌先坏的是什么",
+    partsTitle: "这个品牌的零件怎么到现场",
   },
 } as const;
 
@@ -272,6 +278,10 @@ export interface BrandAreaCopy {
   issues: { title: string; body: string }[];
   accessTitle: string;
   access: string[];
+  faultsTitle: string;
+  faults: { title: string; body: string }[];
+  partsTitle: string;
+  parts: string;
   priceTitle: string;
   priceRows: { label: string; price: string }[];
   priceNote: string;
@@ -379,9 +389,13 @@ export function brandAreaCopy(area: AreaContent, brand: BrandContent, locale: Lo
     areaTitle: area.kind === "commercial" ? c.areaTitle() : c.areaTitleFallback,
     areaParagraphs: chosen,
     issuesTitle: c.issuesTitle,
-    issues: (area.localIssues?.[locale] ?? []).slice(0, 2),
+    issues: (area.localIssues?.[locale] ?? []).slice(0, 3),
     accessTitle: c.accessTitle,
-    access: (area.access?.[locale] ?? []).slice(0, 3),
+    access: area.access?.[locale] ?? [],
+    faultsTitle: c.faultsTitle,
+    faults: (brand.faults?.[locale] ?? []).slice(0, 3),
+    partsTitle: c.partsTitle,
+    parts: brand.parts?.[locale] ?? "",
     priceTitle: c.priceTitle,
     priceRows,
     priceNote: c.priceNote,

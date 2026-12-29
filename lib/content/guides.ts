@@ -263,23 +263,34 @@ const segmentGuideSlugs: Record<string, string[]> = {
 const unitGuideSlugs: Record<string, Record<string, string[]>> = {
   wall: {
     default: ["wall-mounted-aircond-service-walkthrough", "wall-mounted-aircond-monthly-check"],
-    install: ["aircond-installation-checklist", "aircond-installation-mistakes"],
+    install: ["single-split-vs-multi-split", "aircond-installation-checklist"],
     overhaul: ["signs-aircond-needs-overhaul", "what-kills-a-wall-mounted-aircond"],
     wash: ["diy-cleaning-vs-chemical-wash", "wall-mounted-aircond-service-walkthrough"],
     basic: ["wall-mounted-aircond-monthly-check", "wall-mounted-aircond-water-dripping"],
   },
   cassette: {
     default: ["ceiling-cassette-1-way-2-way-4-way", "ceiling-cassette-servicing"],
-    install: ["aircond-installation-checklist", "shoplot-office-aircond-installation"],
+    install: ["ceiling-cassette-vs-ducted", "shoplot-office-aircond-installation"],
     overhaul: ["signs-aircond-needs-overhaul", "cassette-aircond-rattling-after-service"],
     wash: ["diy-cleaning-vs-chemical-wash", "cassette-aircond-drain-pump-failure"],
     basic: ["cassette-aircond-drain-pump-failure", "office-aircond-filter-duty"],
   },
 };
 
+/*
+ * Brand pages carry the comparison that names that brand. Two slots each, and
+ * the pair on a brand page always includes the comparison page it appears in,
+ * so a reader who lands on a brand can see it argued against its nearest rival
+ * instead of being told it is the best.
+ */
 const brandGuideSlugs: Record<string, string[]> = {
-  daikin: ["daikin-vs-panasonic", "best-aircond-brands-malaysia-2026"],
-  panasonic: ["daikin-vs-panasonic", "best-aircond-brands-malaysia-2026"],
+  daikin: ["daikin-vs-panasonic", "mitsubishi-electric-vs-daikin"],
+  panasonic: ["daikin-vs-panasonic", "panasonic-vs-midea"],
+  mitsubishi: ["mitsubishi-electric-vs-daikin", "daikin-vs-panasonic"],
+  acson: ["acson-vs-york", "ceiling-cassette-vs-ducted"],
+  york: ["acson-vs-york", "ceiling-cassette-vs-ducted"],
+  midea: ["panasonic-vs-midea", "daikin-vs-panasonic"],
+  haier: ["panasonic-vs-midea", "best-aircond-brands-malaysia-2026"],
 };
 
 const fallbackBrandGuideSlugs = ["best-aircond-brands-malaysia-2026", "aircond-warranty-guide"];
@@ -292,10 +303,13 @@ export const guideSets = {
   pricing: [
     "aircond-service-price-malaysia-2026",
     "aircond-gas-price-malaysia-2026",
+    "r32-vs-r410a",
     "aircond-repair-or-replace",
     "cheap-aircond-service-vouchers-and-ads",
   ],
-  faq: ["aircond-installation-checklist", "how-often-to-service-aircond", "aircond-service-price-malaysia-2026"],
+  /* The FAQ page answers questions, so the band opens with the question people
+     most often ask before booking anything: one outdoor unit or three. */
+  faq: ["single-split-vs-multi-split", "aircond-installation-checklist", "how-often-to-service-aircond"],
   areas: ["aircond-service-near-me-guide", "aircond-service-price-malaysia-2026"],
   bulk: ["bulk-aircond-servicing-malaysia", "aircond-scope-of-work-tender"],
   tools: ["aircond-hp-room-size-guide", "aircond-electricity-cost-per-hour"],

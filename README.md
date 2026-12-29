@@ -307,6 +307,26 @@ footer, sitemap and the quote form) and a non-blocking consent strip for
   and its own "never covers" line. The unit × service pages deep-link into them.
   `lib/content/hp-service-anchors.ts`; see
   [docs/seo/hp-service-anchors.md](docs/seo/hp-service-anchors.md).
+- **Problems (Wave 3)**: 13 → **34 fault pages** — gas leaks, the outdoor unit
+  that will not run, a fan that will not spin, blinking codes, drain pumps,
+  mould, short cycling, wrong refrigerant and the rest — each with ranked
+  causes, safe self-checks, the measurements a technician takes, the
+  repair-versus-replace arithmetic and a safety block where the fault can hurt
+  someone. `lib/content/problems-d/-e/-f.ts`; see
+  [docs/seo/problems.md](docs/seo/problems.md).
+- **Comparisons (Wave 4)**: 10 → **17 of 30** two-option posts, each with a
+  named differentiator the reader can check themselves (the nameplate, the
+  ceiling type, the tenancy), a decision table, published price rows only and
+  five FAQs. Brand pages now link the comparison that names them, so the posts
+  are reachable from the selling pages instead of only from `/blog`.
+  `docs/seo/comparisons.md` records the rule, the seventeen live pairs and the
+  next thirteen angles.
+- **Thin-page sweep**: every content family now clears the locale word floor
+  (EN 700 / MS 600 / ZH 900 CJK) — HP single pages, sub-locations, brand × area,
+  the area hub, the blog topic hubs, about, contact and the paged archive. The
+  nine legal URLs that stay short are a documented exception, not a hidden one.
+  Before-and-after measurements and the template-level causes are in
+  [docs/seo/thin-pages.md](docs/seo/thin-pages.md).
 
 ## Search and the aircon assistant
 

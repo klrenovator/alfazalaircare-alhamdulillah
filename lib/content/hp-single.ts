@@ -323,6 +323,7 @@ export const hpSingleOverrides: Record<
       intro: [
         "Split 2.0 HP ialah 18,000 BTU/j. Pada beban bilik tidur 600 BTU/j setiap meter persegi, itu 30 m², tetapi saiz ini jarang dipasang di bilik tidur: ia masuk ke ruang tamu dan ruang terbuka, di mana beban 650 BTU/j setiap meter persegi dan pintu yang terbuka ke koridor atau dapur cepat memakan margin.",
         "Itu penting untuk servis. Unit ruang tamu berjalan lebih lama setiap hari, menarik habuk dapur dan koridor, dan gegelungnya tersumbat dahulu di bahagian pulangan. Unit 2.0 HP yang kehilangan sepertiga aliran udara masih menyejukkan tengah bilik sementara sudut jauh kekal hangat.",
+        "18,000 BTU/j untuk kira-kira 30 m² meletakkan unit ini di ruang tamu, bukan bilik tidur. Pada saiz ini beban bilik lebih penting daripada keluasan: kaca barat tanpa teduhan, siling tanpa penebat atau pintu yang selalu terbuka boleh menjadikan unit yang betul-betul bersaiz sebagai tidak cukup, dan menyelesaikannya dengan unit lebih besar selalunya lebih murah daripada tiga lawatan servis tambahan.",
       ],
       priceNote:
         "2.0 HP diluluskan pada baris 2.0–2.5 HP: RM 140 untuk servis biasa dan RM 210 untuk cuci kimia. Overhaul kimia RM 780 dan pemasangan dinding standard RM 420.",
@@ -418,6 +419,7 @@ export const hpSingleOverrides: Record<
       intro: [
         "Gelaran 2.5 HP ialah konvensyen pasaran, bukan pembahagian. Unit 24,000 BTU/j membahagi kepada 2.67 HP pada 9,000 BTU/j setiap HP, dan membundarkannya ke atas akan memanggilnya 3.0 HP — melebihkan peralatan yang bilik perlukan.",
         "Dalam praktiknya ini saiz untuk ruang tamu besar, ruang bawah terbuka, atau hadapan kedai kira-kira 40 m². Ia berjalan pada beban tinggi untuk tempoh panjang, jadi bahagian yang haus ialah yang dilindungi servis: gegelung yang kekal basah, saliran yang membawa lebih banyak kondensat, dan blower yang mengumpul lapisan habuk.",
+        "2.5 HP dijual sebagai 24,000 BTU/j, iaitu 2.67 HP mengikut kiraan mentah dan 2.5 pada label pasaran. Yang penting untuk pemilik: helaian meletakkannya bersama 2.0 HP, jadi lawatan dan cuci kimianya sama harga, tetapi kapasitinya lebih tinggi — pilih 2.5 HP bila ruang tamu melebihi 30 m² atau bila dinding barat tanpa teduhan menambah beban yang 2.0 HP tidak dapat tahan pada petang.",
       ],
       priceNote:
         "2.5 HP dan 2.0 HP berkongsi satu baris: RM 140 untuk servis biasa dan RM 210 untuk cuci kimia. Overhaul kimia RM 780; pemasangan dinding standard RM 420.",
@@ -513,6 +515,7 @@ export const hpSingleOverrides: Record<
       intro: [
         "Split 3.0 HP ialah 27,000 BTU/j — kira-kira 45 m² pada model bilik tidur. Pada saiz ini unit dalaman lebih besar, muka gegelung lebih luas, dan lebih banyak kondensat perlu dialirkan, sebab itu lawatannya lebih panjang dan kadarnya RM 170.",
         "Ini juga saiz di mana pilihan antara unit dinding dan cassette mula penting. Unit dinding 3.0 HP meniup udara sepanjang satu dinding; bilik 45 m² dengan orang bertaburan selalunya berakhir dengan cassette.",
+        "Pada 24,000 BTU/j lebih untuk ruang terbuka, unit dinding 3.0 HP menggerakkan hampir dua kali udara unit 2.0 HP. Itu bermakna dinding di belakangnya mesti pejal dan pendakapnya bukan yang ringan — unit dalam seberat ini pada pendakap ringan ialah punca paling biasa kami dipanggil balik. Ia juga lebih senang berjalan pada litar khusus, bukan cawangan yang dikongsi dengan dapur, dan kedudukan kondensernya perlu ruang hadapan sekurang-kurangnya setengah meter.",
       ],
       priceNote:
         "3.0 HP berada pada baris 3.0–3.5 HP: RM 170 untuk servis biasa dan RM 250 untuk cuci kimia. Overhaul kimia RM 890, tanggal unit RM 180, pemasangan dinding standard RM 460.",
@@ -544,6 +547,7 @@ export const hpSingleOverrides: Record<
       intro: [
         "3.0 匹分体机为 27,000 BTU/小时，按卧室模型约 45 平方米。这个匹数的室内机更大、蒸发器面积更大、冷凝水更多，所以上门时间更长，核准价也升到 RM 170。",
         "也是在这一档，壁挂机与天花卡式机的选择开始重要。3.0 匹壁挂机沿一面墙送风；45 平方米、人分散坐的房间，通常最后选卡式机。",
+        "3.0 匹壁挂机比 2.0 匹多出将近一倍的风量，所以它背后的墙必须是实墙，支架也不能用轻型的那种 —— 这个重量的室内机挂在轻支架上，是我们最常被叫回去的原因。电路也更适合走专线，而不是跟厨房共用一个分路；室外机前方至少要留半米，否则吹出去的热风会被自己吸回来。",
       ],
       priceNote:
         "3.0 匹属于 3.0–3.5 匹这一行：常规保养 RM 170，化学清洗 RM 250。化学大修 RM 890，拆机 RM 180，标准壁挂安装 RM 460。",
@@ -575,6 +579,7 @@ export const hpSingleOverrides: Record<
       intro: [
         "A 3.5 HP split is 36,000 BTU/hr — roughly 60 m² on this site's bedroom load model, and the largest wall-mounted machine on the approved sheet. Above this, the sheet moves to ceiling cassettes, which is a different installation, a different labour job and a different price row.",
         "At 3.5 HP the unit is heavy, the coil face is wide, and the outdoor unit is the part that decides how long the visit takes. Everything that applies to a 3.0 HP unit applies here: the same approved row (RM 170 service, RM 250 wash), the same longer visit, and the same rule that a cassette is never quoted at a wall rate or the other way round.",
+        "At 36,000 BTU/hr and about 60 m² this is the largest wall-mounted split on the approved sheet, and it is almost never bought for a bedroom. It belongs on a solid wall with the heavy-duty bracket, a dedicated circuit rather than a shared spur, and an outdoor position with real clearance — a condenser this size discharged into a closed service yard breathes its own heat back and loses a large part of its capacity by mid-afternoon. If the room is open to a corridor or a staircase, the better answer is often two smaller units rather than one of these.",
       ],
       priceNote:
         "3.5 HP shares the 3.0–3.5 HP row: RM 170 for a normal service and RM 250 for a chemical wash. A chemical overhaul is RM 890, dismantling RM 180 and a standard wall-mounted installation RM 460.",
@@ -606,6 +611,7 @@ export const hpSingleOverrides: Record<
       intro: [
         "Split 3.5 HP ialah 36,000 BTU/j — kira-kira 60 m² pada model bilik tidur laman ini, dan mesin dinding terbesar pada helaian yang diluluskan. Melebihi ini, helaian beralih kepada cassette siling.",
         "Pada 3.5 HP unitnya berat, muka gegelung luas, dan unit luaran ialah bahagian yang menentukan tempoh lawatan. Semua yang terpakai pada 3.0 HP terpakai di sini: baris yang sama (RM 170 servis, RM 250 cucian), lawatan yang sama panjang.",
+        "Pada 36,000 BTU/j dan kira-kira 60 m², ini split dinding terbesar pada helaian yang diluluskan, dan hampir tidak pernah dibeli untuk bilik tidur. Ia wajar pada dinding pejal dengan pendakap tugas berat, litar khusus dan bukan cawangan kongsi, serta kedudukan luar dengan ruang sebenar — kondenser sebesar ini yang dilepaskan ke dalam laman servis tertutup menghirup semula habanya sendiri dan kehilangan sebahagian besar kapasitinya menjelang petang. Jika ruang terbuka ke koridor atau tangga, jawapan yang lebih baik selalunya dua unit lebih kecil, bukan satu unit sebesar ini.",
       ],
       priceNote:
         "3.5 HP berkongsi baris 3.0–3.5 HP: RM 170 untuk servis biasa dan RM 250 untuk cuci kimia. Overhaul kimia RM 890, tanggal unit RM 180, pemasangan dinding standard RM 460.",
@@ -699,6 +705,7 @@ export const hpSingleOverrides: Record<
       intro: [
         "Cassette 1.0 HP ialah 9,000 BTU/j, kapasiti yang sama dengan unit dinding 1.0 HP tetapi dalam badan siling empat arah. Ia dipasang di tempat unit dinding tidak boleh: bilik mesyuarat berkaca dua sisi, kabin pejabat tanpa dinding kosong, bilik klinik.",
         "Kosnya ialah akses. Semua kerja berlaku melalui panel dan di atas siling — penapis, gegelung, dulang saliran dan pam kondensat yang menaikkan air ke paip terdekat. Pam itulah bahagian yang unit dinding tiada, dan sebabnya servis cassette RM 160.",
+        "9,000 BTU/j ialah kaset terkecil yang dijual di sini, biasanya di atas bilik mesyuarat kecil atau kabin pejabat. Kecil bukan bermakna ringan: panel masih perlu dibuka, gegelung masih perlu dicuci di tempat, dan pam masih perlu diuji dengan air. Yang berbeza ialah masa — kira-kira satu jam — dan hakikat bahawa ruang siling yang cetek sering menyukarkan akses lebih daripada kerja itu sendiri.",
       ],
       priceNote:
         "1.0 HP berada pada baris cassette 1.0–1.5 HP: RM 160 untuk servis biasa dan RM 190 untuk cuci kimia. Overhaul kimia RM 780 dan pemasangan cassette standard RM 390.",
@@ -764,6 +771,7 @@ export const hpSingleOverrides: Record<
       intro: [
         "A 1.5 HP cassette delivers 12,000 BTU/hr — about 20 m² on the bedroom load model, and rather less in a meeting room with a projector, ten people and a glass wall. It is the size fitted where the ceiling is the only free surface and the room has to look tidy.",
         "Cassettes are serviced through the panel, and the panel is also where the dirt lands: filters sit directly behind the return grille, so a room that is used every day shows a grey film on the filters within weeks. Cleaning them between visits is the cheapest maintenance in the building.",
+        "1.5 HP is the smallest cassette that still makes sense in a ceiling: 12,000 BTU/hr over about 20 m², usually a meeting room or an office cabin. The reason to choose it over a 1.0 HP unit is rarely the room — it is the ceiling. A deeper void and a longer drain run need a pump with margin, and on a cassette this size the pump, not the coil, is what fails first, which is why a stain on the ceiling board gets our attention before a complaint about cooling does.",
       ],
       priceNote:
         "1.5 HP shares the cassette 1.0–1.5 HP row: RM 160 for a normal service and RM 190 for a chemical wash. A chemical overhaul is RM 780 and a standard cassette installation is RM 390.",
@@ -795,6 +803,7 @@ export const hpSingleOverrides: Record<
       intro: [
         "Cassette 1.5 HP memberi 12,000 BTU/j — kira-kira 20 m² pada model bilik tidur, dan lebih kecil di bilik mesyuarat dengan projektor, sepuluh orang dan dinding kaca.",
         "Cassette diservis melalui panel, dan panel juga tempat habuk mendarat: penapis terletak terus di belakang gril pulangan, jadi bilik yang digunakan setiap hari menunjukkan lapisan kelabu dalam beberapa minggu.",
+        "1.5 HP ialah kaset terkecil yang masih masuk akal di siling: 12,000 BTU/j untuk kira-kira 20 m², biasanya bilik mesyuarat atau kabin pejabat. Sebab memilihnya berbanding unit 1.0 HP jarang tentang bilik — ia tentang siling. Ruang yang lebih dalam dan laluan saliran lebih panjang memerlukan pam dengan lebihan, dan pada kaset sebesar ini pam, bukan gegelung, yang gagal dahulu; itulah sebabnya kesan air pada papan siling kami beri perhatian sebelum aduan panas sampai.",
       ],
       priceNote:
         "1.5 HP berkongsi baris cassette 1.0–1.5 HP: RM 160 untuk servis biasa dan RM 190 untuk cuci kimia. Overhaul kimia RM 780 dan pemasangan cassette standard RM 390.",
@@ -857,6 +866,7 @@ export const hpSingleOverrides: Record<
       intro: [
         "A 2.0 HP cassette is 18,000 BTU/hr. In a meeting room or a clinic that is about 30 m²; in a retail floor with a glass frontage it is less, because the glass and the door traffic add load the floor area does not show.",
         "Two things make this size different to service. The coil is large enough that a chemical wash is a real job rather than a rinse, and the condensate pump is working harder because the lift is longer. Both are why the approved rate steps to RM 200 and why a wash is quoted separately at RM 230.",
+        "2.0 HP sits between the two sizes people actually argue about. Against 1.5 HP it buys about 6,000 BTU/hr and a coil large enough that a chemical wash is a proper job; against 2.5 HP it saves nothing on the visit, because the approved sheet prices both on the 2.0–2.5 HP row. Choose it when the room is genuinely about 30 m² and the ceiling can be opened for access; choose wall units when the ceiling is low, the room is divided, or the frontage is glass from floor to ceiling.",
       ],
       priceNote:
         "2.0 HP is on the cassette 2.0–2.5 HP row: RM 200 for a normal service and RM 230 for a chemical wash. A chemical overhaul is RM 880 and a standard cassette installation is RM 450.",
@@ -888,6 +898,7 @@ export const hpSingleOverrides: Record<
       intro: [
         "Cassette 2.0 HP ialah 18,000 BTU/j. Di bilik mesyuarat atau klinik itu kira-kira 30 m²; di ruang runcit bermuka kaca lebih kecil, kerana kaca dan lalu lintas pintu menambah beban.",
         "Dua perkara membezakan servis saiz ini: gegelung cukup besar sehingga cuci kimia ialah kerja sebenar, dan pam kondensat bekerja lebih kuat kerana angkatan lebih panjang.",
+        "2.0 HP terletak antara dua saiz yang orang sebenarnya pertikaikan. Berbanding 1.5 HP ia memberi kira-kira 6,000 BTU/j lebih dan gegelung cukup besar untuk cuci kimia menjadi kerja sebenar; berbanding 2.5 HP ia tidak menjimatkan apa-apa pada lawatan, kerana helaian meluluskan kedua-duanya pada baris 2.0–2.5 HP. Pilih ia bila bilik benar-benar kira-kira 30 m² dan siling boleh dibuka untuk akses; pilih unit dinding bila siling rendah, bilik bersekat, atau muka depannya kaca dari lantai ke siling.",
       ],
       priceNote:
         "2.0 HP berada pada baris cassette 2.0–2.5 HP: RM 200 untuk servis biasa dan RM 230 untuk cuci kimia. Overhaul kimia RM 880 dan pemasangan cassette standard RM 450.",
@@ -951,6 +962,7 @@ export const hpSingleOverrides: Record<
       intro: [
         "A 2.5 HP cassette is 24,000 BTU/hr — the same market convention as the wall unit of the same badge, where the division says 2.67 HP and the sheet says 2.5. It is the standard choice for an office floor, a restaurant's dining area or a retail unit of about 40 m².",
         "At this size the unit runs long hours and moves a lot of air, so the filters load quickly and the coil holds a film even when the filters are changed. That is what the chemical wash is for, and why a wash at this size is quoted as its own line rather than folded into the service.",
+        "2.5 HP is where a cassette stops being a small-room machine. At 24,000 BTU/hr over about 40 m² it runs office hours rather than evenings, and that duty changes the maintenance rhythm: the same six weeks of dirt a bedroom collects in four months, and a drain pan that starts to smell before the coil looks dirty at all. It is also the size where the approved sheet stops charging more for the extra capacity — 2.0 HP and 2.5 HP sit on one row, so the honest question is not the price but whether the room really carries 40 m² of load.",
       ],
       priceNote:
         "2.5 HP shares the cassette 2.0–2.5 HP row: RM 200 for a normal service and RM 230 for a chemical wash. A chemical overhaul is RM 880 and a standard cassette installation is RM 450.",
@@ -982,6 +994,7 @@ export const hpSingleOverrides: Record<
       intro: [
         "Cassette 2.5 HP ialah 24,000 BTU/j — konvensyen pasaran yang sama seperti unit dinding, di mana pembahagian memberi 2.67 tetapi helaian menulis 2.5. Ia pilihan standard untuk satu tingkat pejabat, ruang makan restoran atau unit runcit kira-kira 40 m².",
         "Pada saiz ini unit berjalan berjam-jam dan menggerakkan banyak udara, jadi penapis cepat kotor dan gegelung menyimpan lapisan walaupun penapis ditukar.",
+        "2.5 HP ialah titik kaset berhenti menjadi mesin bilik kecil. Pada 24,000 BTU/j untuk kira-kira 40 m² ia berjalan mengikut waktu pejabat, bukan waktu malam, dan beban itu mengubah irama penyelenggaraan: kotoran enam minggu di sini sama dengan empat bulan di bilik tidur, dan dulang saliran mula berbau sebelum gegelung kelihatan kotor. Ia juga saiz di mana helaian berhenti mengenakan bayaran lebih untuk kapasiti tambahan — 2.0 HP dan 2.5 HP pada satu baris, jadi soalannya bukan harga tetapi sama ada ruang itu benar-benar membawa beban 40 m².",
       ],
       priceNote:
         "2.5 HP berkongsi baris cassette 2.0–2.5 HP: RM 200 untuk servis biasa dan RM 230 untuk cuci kimia. Overhaul kimia RM 880 dan pemasangan cassette standard RM 450.",
@@ -1013,6 +1026,7 @@ export const hpSingleOverrides: Record<
       intro: [
         "2.5 匹卡式机为 24,000 BTU/小时 —— 与同标签壁挂机一样是市场惯例：除下来是 2.67，价目表写 2.5。它是一整层办公室、餐厅用餐区或约 40 平方米店铺的标准选择。",
         "这个匹数长时间运转、风量大，滤网很快积灰；即使换滤网，蒸发器仍会留一层膜 —— 这正是化学清洗存在的原因。",
+        "2.5 匹是天花机不再只服务小房间的分界：24,000 BTU/小时放在约 40 平方米的办公室或餐厅，它按营业时间跑，而不是只在晚上跑。这种工况会改变保养节奏 —— 卧室机四个月积的灰，这里六周就积到，而且先有味道的往往是接水盘，不是看起来脏的盘管。这也是价目表不再为多出的冷量加价的一档：2.0 匹与 2.5 匹同一行，所以真正要问的不是价钱，而是这个空间是否真的带得动 40 平方米。",
       ],
       priceNote:
         "2.5 匹与 2.0 匹同属卡式机 2.0–2.5 匹这一行：常规保养 RM 200，化学清洗 RM 230。化学大修 RM 880，标准安装 RM 450。",
@@ -1076,6 +1090,7 @@ export const hpSingleOverrides: Record<
       intro: [
         "Cassette 3.0 HP ialah 27,000 BTU/j — kira-kira 45 m² ruang biasa, dan lebih kecil di bilik mesyuarat dengan projektor atau bilik pameran berkaca. Ini saiz yang dipilih pejabat kecil apabila satu cassette perlu meliputi ruang yang dua unit dinding tidak dapat ratakan.",
         "Kerjanya berubah pada saiz ini. Muka gegelung cukup luas sehingga cucian perlu dijadualkan, dulang membawa lebih banyak kondensat, dan unit dalaman cukup berat sehingga tiada seorang pun menurunkannya sendiri.",
+        "27,000 BTU/j untuk kira-kira 45 m² meletakkan kaset ini dalam kategori bilik mesyuarat besar, bilik pameran kecil atau lantai klinik. Di situ ia berjalan mengikut waktu operasi, jadi dua perkara berubah: penapis dicuci setiap dua minggu dan bukan sebulan sekali, dan dulang saliran dibilas pada setiap lawatan kerana lapisan lendir di situlah yang mula berbau sebelum gegelung kelihatan kotor. Ia juga saiz pertama yang kerap berkongsi satu ruang dengan dua atau tiga unit lain.",
       ],
       priceNote:
         "3.0 HP berada pada baris cassette 3.0–3.5 HP: RM 230 untuk servis biasa dan RM 270 untuk cuci kimia. Overhaul kimia RM 1,070 dan pemasangan cassette standard RM 520.",
@@ -1139,6 +1154,7 @@ export const hpSingleOverrides: Record<
       intro: [
         "A 3.5 HP cassette is 36,000 BTU/hr — roughly 60 m² of ordinary room, and the largest machine on the 3.0–3.5 HP row. Above it the cassette range continues into 4.0–4.5 and 5.0–6.0 HP, two bands with their own installation prices and their own labour.",
         "At 3.5 HP the question is usually one unit or two. One cassette over a 60 m² hall will cool the middle and leave the corners slower; two smaller units cost more to install and less to run when the hall is half full. Either way the per-unit price is the same row, so the choice is about air and money, not about a discount.",
+        "A 36,000 BTU/hr cassette is the point where the machine stops being furniture and becomes plant: in a 60 m² hall it runs from opening to closing, so its coil sees more air in a week than a bedroom unit sees in a season. Two things follow. The filter wants washing fortnightly rather than monthly, and the condensate pump is lifting from a ceiling void deep enough that a failing pump shows up as a ceiling stain before it ever shows up as a drip. When we quote a hall this size we ask for the ceiling access panel first, because a cassette whose pump cannot be reached is a cassette that gets serviced less often than it should.",
       ],
       priceNote:
         "3.5 HP shares the cassette 3.0–3.5 HP row: RM 230 for a normal service and RM 270 for a chemical wash. A chemical overhaul is RM 1,070 and a standard cassette installation is RM 520.",
@@ -1170,6 +1186,7 @@ export const hpSingleOverrides: Record<
       intro: [
         "Cassette 3.5 HP ialah 36,000 BTU/j — kira-kira 60 m² ruang biasa, dan mesin terbesar pada baris 3.0–3.5 HP. Melebihi itu julat cassette beralih ke 4.0–4.5 dan 5.0–6.0 HP, baris berbeza dengan harga pemasangan berbeza.",
         "Pada 3.5 HP soalannya biasanya satu unit atau dua. Satu cassette di dewan 60 m² menyejukkan tengah dan membiarkan sudut lebih perlahan; dua unit lebih mahal dipasang tetapi lebih murah digunakan apabila dewan separuh penuh.",
+        "36,000 BTU/j ialah titik di mana kaset berhenti menjadi perabot dan menjadi loji: di dewan 60 m² ia berjalan dari buka hingga tutup, jadi gegelungnya menelan udara seminggu lebih banyak daripada unit bilik tidur sepanjang musim. Dua perkara menyusul. Penapis perlu dicuci setiap dua minggu, bukan sebulan, dan pam saliran mengangkat air dari ruang siling yang cukup dalam sehingga pam yang mula rosak menunjukkan kesan pada siling sebelum titisan air kelihatan. Bila kami menilai dewan sebesar ini, panel akses siling ditanya dahulu.",
       ],
       priceNote:
         "3.5 HP berkongsi baris cassette 3.0–3.5 HP: RM 230 untuk servis biasa dan RM 270 untuk cuci kimia. Overhaul kimia RM 1,070 dan pemasangan cassette standard RM 520.",
@@ -1201,6 +1218,7 @@ export const hpSingleOverrides: Record<
       intro: [
         "3.5 匹卡式机为 36,000 BTU/小时，约 60 平方米普通房间，是 3.0–3.5 匹这一行最大的机器。再往上就进入 4.0–4.5、5.0–6.0 匹，属于另一行价格、另一种安装工时。",
         "3.5 匹通常要决定一台还是两台。一台装在 60 平方米礼堂会冷中间、慢角落；两台安装更贵、半场使用时更省电。",
+        "36,000 BTU/小时、约 60 平方米，这台天花机已经从「家具」变成「设备」：在大厅里它从开门跑到打烊，一周吸入的空气比卧室机一个季度还多。于是两件事跟着变 —— 滤网要两周洗一次而不是一个月，排水泵要从更深的吊顶里提水，泵开始坏的时候，先出现的是天花板水渍，不是滴水。接这种大厅的活，我们先问检修口在哪里，因为泵够不着的机器，保养一定跟不上。",
       ],
       priceNote:
         "3.5 匹与 3.0 匹同属卡式机 3.0–3.5 匹这一行：常规保养 RM 230，化学清洗 RM 270。化学大修 RM 1,070，标准安装 RM 520。",
@@ -1357,6 +1375,7 @@ export const hpSingleOverrides: Record<
       intro: [
         "Cassette 5.0 HP ialah 48,000 BTU/j — sekitar 80 m² ruang biasa, dan pada saiz ini satu cassette biasanya meliputi dewan atau unit pusat beli-belah. Di sinilah baris pemasangan berubah: RM 650 dan bukan RM 580.",
         "Servis kekal pada kadar kelas yang sama, kerana lawatannya kerja yang sama sama ada 4.0 HP atau 6.0 HP.",
+        "48,000 BTU/j untuk kira-kira 80 m² ialah saiz dewan, unit pusat beli-belah atau lantai kilang kecil. Pada saiz ini satu unit jarang berdiri sendiri: ia sebahagian daripada beberapa unit yang berkongsi satu ruang, dan kerja servisnya dirancang bergilir supaya ruang tidak kehilangan semua pendinginan serentak. Pam saliran pada ketinggian siling begini perlu diuji di bawah beban, bukan sekadar didengar, kerana tray yang dalam mengambil masa lebih lama untuk menunjukkan tanda.",
       ],
       priceNote:
         "5.0 HP diservis pada kadar kelas 5.0–6.0 HP — RM 340 servis, RM 370 cucian — manakala pemasangan menggunakan baris lebih berat RM 650, dan tanggal unit RM 350.",
@@ -1388,6 +1407,7 @@ export const hpSingleOverrides: Record<
       intro: [
         "5.0 匹卡式机为 48,000 BTU/小时，约 80 平方米普通空间；这个匹数通常是一台机器覆盖礼堂或商场单元。安装行也在这里变化：RM 650 而不是 RM 580。",
         "保养仍按同一档价格，因为 4.0 匹到 6.0 匹的上门工作是相同的。",
+        "48,000 BTU/小时、约 80 平方米，这是大厅、商场单位或小厂房的地板。到这一档，机器很少单独存在：它往往和另外两三台共享同一个空间，所以保养要排班，不能一次全停。吊顶这么高，接水盘也更深，排水泵要在有水的负载下试，光听声音听不出来。",
       ],
       priceNote:
         "5.0 匹按 5.0–6.0 匹区间计价 —— 保养 RM 340、清洗 RM 370；安装则用更重的一行 RM 650，拆机 RM 350。",
@@ -1450,6 +1470,7 @@ export const hpSingleOverrides: Record<
       intro: [
         "Cassette 6.0 HP ialah unit terbesar pada helaian yang diluluskan — sekitar 54,000 BTU/j. Ia mesin bilik pameran, dewan atau ruang runcit besar.",
         "Kelas menentukan kos lawatan: RM 340 untuk servis dan RM 370 untuk cucian bagi 5.0–6.0 HP, RM 50 di atas kelas 4.0–4.5 HP. Pengendalian pula pada barisnya sendiri: pemasangan RM 650, tanggal unit RM 350, dan overhaul RM 1,300 ialah hari yang ditempah dengan dua juruteknik.",
+        "Sekitar 54,000 BTU/j, kaset 6.0 HP ialah puncak julat dan hampir selalu salah satu daripada sepasang di dewan atau bilik pameran besar. Bila satu mula lemah, yang satu lagi sudah dekat. Kami mencuci set itu, bukan hanya unit yang diadukan, dan merekod aliran udara setiap satu supaya pengurus dapat melihat penurunan sebelum pelanggan mengadu panas.",
       ],
       priceNote:
         "6.0 HP diservis pada kadar kelas: RM 340 servis dan RM 370 cucian. Pemasangan RM 650 pada baris 5.0–6.0 HP, tanggal unit RM 350 dan overhaul kimia RM 1,300.",

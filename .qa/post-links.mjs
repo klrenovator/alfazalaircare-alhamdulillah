@@ -33,16 +33,36 @@ function serviceRoutes() {
   return routes;
 }
 
-/** Route keys that the problem registry actually exports. */
+/**
+ * Route keys that the problem registry actually exports.
+ *
+ * Read the namespace imports in `lib/content/index.ts` (`import * as problemsX
+ * from "./problems-y"`), then pull every `route: "..."` out of the file each
+ * namespace points at. Two reasons it is written this way rather than against a
+ * fixed list of files: the registry grew to problems-d/-e/-f and a fixed list
+ * silently reported the new keys as unknown, and a glob without the namespace
+ * map would not know which export each key came from.
+ */
 function problemRoutes() {
   const index = read("lib/content/index.ts");
-  const sources = [...index.matchAll(/problems[ABC]\.(\w+)/g)].map((m) => m[1]);
+  const files = new Map();
+  for (const match of index.matchAll(/import \* as (\w+) from "@\/lib\/content\/(problems-[a-z]+)"/g)) {
+    files.set(match[1], `lib/content/${match[2]}.ts`);
+  }
   const routes = new Set();
-  for (const name of sources) {
-    for (const file of ["lib/content/problems-a.ts", "lib/content/problems-b.ts", "lib/content/problems-c.ts"]) {
+  for (const match of index.matchAll(/(\w+)\.(\w+)/g)) {
+    const file = files.get(match[1]);
+    if (!file) continue;
+    const body = read(file);
+    const found = body.match(new RegExp(`export const ${match[2]}\\b[\\s\\S]*?route:\\s*"([^"]+)"`));
+    if (found) routes.add(found[1]);
+  }
+  /* Anything imported by name too — keeps the old `problems[ABC].x` shape working. */
+  for (const match of index.matchAll(/problems[ABC]\.(\w+)/g)) {
+    for (const file of files.values()) {
       const body = read(file);
-      const match = body.match(new RegExp(`export const ${name}\\b[\\s\\S]*?route:\\s*"([^"]+)"`));
-      if (match) routes.add(match[1]);
+      const found = body.match(new RegExp(`export const ${match[1]}\\b[\\s\\S]*?route:\\s*"([^"]+)"`));
+      if (found) routes.add(found[1]);
     }
   }
   return routes;

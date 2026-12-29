@@ -110,7 +110,14 @@ export function ProblemDetailPage({
         : "同一个故障的详细说明：成因、技师会测什么，以及合理的维修价格。";
   const path = href(locale, problem.route);
   const service = serviceByRoute[problem.primaryService];
-  const others = problems.filter((item) => item.slug !== problem.slug).slice(0, 6);
+  /* A rotating window of six siblings, starting just after this problem, so
+     every page is linked from six others as the family grows past a dozen.
+     A fixed first-six list left the newer problems reachable only from the
+     index and their service page. */
+  const order = problems.findIndex((item) => item.slug === problem.slug);
+  const others = Array.from({ length: Math.min(6, problems.length - 1) }, (_, step) =>
+    problems[(order + 1 + step) % problems.length],
+  ).filter((item) => item.slug !== problem.slug);
 
   return (
     <>

@@ -14,6 +14,8 @@ import type { Locale } from "@/lib/i18n/config";
 export interface BlogCategoryCopy {
   intro: Record<Locale, string[]>;
   faqs: Record<Locale, Faq[]>;
+  /** Optional: what the reader will actually find in this topic, six lines. */
+  scope?: Record<Locale, { title: string; items: string[] }>;
 }
 
 export const blogCategoryCopy: Record<string, BlogCategoryCopy> = {
@@ -232,15 +234,53 @@ export const blogCategoryCopy: Record<string, BlogCategoryCopy> = {
       en: [
         "Every figure on this site comes from one price list: per unit, per capacity, agreed before the work starts. That is why a 1.5 HP chemical wash costs the same in Mont Kiara as it does in Klang, and why the number on the quotation is the number on the invoice.",
         "These pages explain the published rates, the allowances built into each one, and which extras are charged at a published price rather than invented on site.",
+        "One thing this topic refuses to do is quote a range. A range is what a contractor writes when the price depends on how the visit goes, and it is why two neighbours with the same 1.5 HP unit can be charged differently for the same job. Every figure here is a single number attached to a capacity band and a job type, and the extras that could move it are listed with their own published price before anyone picks up a spanner.",
       ],
       ms: [
         "Setiap angka di laman ini datang daripada satu senarai harga: setiap unit, setiap kapasiti, dipersetujui sebelum kerja bermula. Sebab itu cucian kimia 1.5 HP berharga sama di Mont Kiara dan di Klang, dan sebab itu angka pada sebut harga ialah angka pada invois.",
         "Halaman ini menerangkan kadar diterbitkan, elaun yang terbina dalam setiap satu, dan lebihan mana yang dicaj pada harga diterbitkan dan bukan dicipta di tapak.",
+        "Satu perkara yang topik ini enggan lakukan ialah menyebut julat harga. Julat ialah apa yang ditulis kontraktor bila harga bergantung pada bagaimana lawatan berjalan, dan sebab itu dua jiran dengan unit 1.5 HP yang sama boleh dicaj berbeza untuk kerja yang sama. Setiap angka di sini ialah satu nombor yang terikat pada kelas kapasiti dan jenis kerja, dan lebihan yang boleh mengubahnya disenaraikan dengan harga diterbitkannya sendiri sebelum sesiapa mengangkat sepana.",
       ],
       zh: [
         "本站每一个数字都来自同一份价目表：按台、按匹数，开工前讲定。所以 1.5 匹化学清洗在满家乐和在巴生是同一个价钱，所以报价单上的数字就是发票上的数字。",
         "这几页讲公布的价格、每一项里已经包含的配额，以及哪些超出部分是按公布价收、而不是现场随口开价。",
+        "这个专题坚持不给区间价。区间价是承包方在「看现场再说」时写的，也是为什么同样一台 1.5 匹，隔壁两家能被收出两个价。这里的每个数字都钉在一个冷量档和一种工程上；会动到数字的超出部分，在有人动手之前就按公布价一条条列清楚。",
       ],
+    },
+    scope: {
+      en: {
+        title: "What a reader gets from these pricing guides",
+        items: [
+          "The published rate for every capacity band, wall-mounted and cassette, in one table with no asterisks",
+          "Which extras are charged at a published figure and which are simply not done",
+          "How the bulk tiers are applied — 5% at five units, up to 25% at a hundred",
+          "Why an address and a brand never change the figure, and what actually does",
+          "What a quotation states before work starts, so the invoice cannot surprise you",
+          "The difference between a service, a chemical wash and an overhaul, priced as three separate jobs",
+        ],
+      },
+      ms: {
+        title: "Apa yang pembaca dapat daripada panduan harga ini",
+        items: [
+          "Kadar diterbitkan bagi setiap kelas kapasiti, dinding dan cassette, dalam satu jadual tanpa nota kaki",
+          "Lebihan mana yang dicaj pada angka diterbitkan dan mana yang langsung tidak dibuat",
+          "Bagaimana lapisan pukal dikenakan — 5% pada lima unit, sehingga 25% pada seratus",
+          "Mengapa alamat dan jenama tidak pernah mengubah angka, dan apa yang sebenarnya mengubahnya",
+          "Apa yang dinyatakan dalam sebut harga sebelum kerja bermula, supaya invois tidak mengejutkan",
+          "Perbezaan antara servis, cuci kimia dan overhaul, yang disebut sebagai tiga kerja berasingan",
+        ],
+      },
+      zh: {
+        title: "这些价格文章能读到什么",
+        items: [
+          "每个冷量档、壁挂与卡式的公布价，一张表看完，不带星号",
+          "哪些超出部分按公布价收，哪些我们根本不做",
+          "批量档位怎么套 —— 五台 5%，一百台到 25%",
+          "为什么地址和牌子改不了数字，真正改数字的是什么",
+          "开工前报价单上会写清什么，发票才不会变脸",
+          "普通保养、化学清洗与翻修的区别，按三件不同的工程各报各的价",
+        ],
+      },
     },
     faqs: {
       en: [
@@ -259,6 +299,11 @@ export const blogCategoryCopy: Record<string, BlogCategoryCopy> = {
           answer:
             "Copper, drain pipe and brackets beyond the allowance in each job, and any part that has to be replaced. Each is quoted from the published rate and agreed before anything is added to the bill.",
         },
+        {
+          question: "Can you price a job from a photo?",
+          answer:
+            "For a normal service or a chemical wash on a wall-mounted unit, yes — the price depends on capacity and unit type, and both are visible on the indoor unit's label. For a cassette in a finished ceiling, a ducted system, or anything already dripping or tripping, a photo cannot show the access or the fault, so the visit is quoted after a look and the diagnosis is written down before work starts.",
+        },
       ],
       ms: [
         {
@@ -275,6 +320,11 @@ export const blogCategoryCopy: Record<string, BlogCategoryCopy> = {
           question: "Apa yang tidak pernah termasuk dalam harga?",
           answer:
             "Tembaga, paip saliran dan braket melebihi elaun setiap kerja, serta mana-mana alat ganti yang perlu diganti. Setiap satu disebut harga pada kadar diterbitkan dan dipersetujui sebelum ia ditambah ke bil.",
+        },
+        {
+          question: "Bolehkah anda menetapkan harga kerja daripada foto?",
+          answer:
+            "Untuk servis biasa atau cucian kimia pada unit dinding, boleh — harga bergantung pada kapasiti dan jenis unit, dan kedua-duanya kelihatan pada label unit dalam. Untuk cassette dalam siling yang sudah siap, sistem ducted, atau apa-apa yang sudah menitis atau trip, foto tidak dapat menunjukkan akses atau kerosakan, jadi lawatan disebut harga selepas ditinjau dan diagnosis ditulis sebelum kerja bermula.",
         },
       ],
       zh: [
@@ -293,6 +343,11 @@ export const blogCategoryCopy: Record<string, BlogCategoryCopy> = {
           answer:
             "每项工作配额以外的铜管、排水管与挂架，以及任何需要更换的零件。每一笔都按公布价另报，加进账单之前先谈定。",
         },
+        {
+          question: "只看照片能报价吗？",
+          answer:
+            "壁挂机的普通保养或化学清洗可以 —— 价格看冷量和机型，两个都在室内机标签上。已经做好的天花里的卡式机、风管系统、或者已经在滴水跳电的，照片看不出进出条件，也看不出故障，所以先看现场再报，而且诊断要在开工前写下来。",
+        },
       ],
     },
   },
@@ -302,15 +357,53 @@ export const blogCategoryCopy: Record<string, BlogCategoryCopy> = {
       en: [
         "A 1.0 HP inverter unit in Kuala Lumpur runs on a few sen an hour. The same unit with a fouled coil, a blocked filter and a setpoint of 22°C can cost several times that, and the bill is blamed on the tariff rather than the machine.",
         "These pages separate the changes that actually move the bill from the ones that only feel as though they should.",
+        "The numbers in these guides come from nameplate ratings, published tariffs and measurements taken on site, in that order — not from a manufacturer's marketing claim about saving up to some percentage. Where a figure depends on how a room is used, the guide says so and gives both cases, because a bedroom that runs eight hours and a shop-lot that runs twelve have almost nothing in common once the compressor starts cycling.",
       ],
       ms: [
         "Unit inverter 1.0 HP di Kuala Lumpur berjalan dengan beberapa sen sejam. Unit yang sama dengan gegelung kotor, penapis tersumbat dan suhu 22°C boleh menelan beberapa kali ganda, dan bil itu disalahkan pada tarif dan bukan pada mesin.",
         "Halaman ini memisahkan perubahan yang benar-benar mengubah bil daripada yang hanya terasa sepatutnya.",
+        "Angka dalam panduan ini datang daripada plat nama, tarif diterbitkan dan ukuran di tapak, mengikut urutan itu — bukan daripada dakwaan pemasaran pengeluar tentang penjimatan sehingga sesuatu peratus. Di mana angka bergantung pada cara bilik digunakan, panduan menyatakannya dan memberi kedua-dua kes, kerana bilik tidur yang berjalan lapan jam dan kedai yang berjalan dua belas jam hampir tiada persamaan sebaik kompresor mula berbasikal.",
       ],
       zh: [
         "吉隆坡一台 1.0 匹变频机一小时只花几分钱。同一台机器，盘管脏了、滤网堵了、温度设在 22°C，可以贵上好几倍 —— 而账单往往被怪到电价头上，不是机器。",
         "这几页把真正能改变电费的做法，和只是感觉应该有用的做法分开。",
+        "这些文章里的数字，来源顺序是：铭牌、公布电价、现场实测 —— 不是厂家「最高可省多少百分比」的广告话。凡是要看房间怎么用的数字，文章会把两种情况都写出来：卧室开八小时，店铺开十二小时，压缩机一开始循环，两台机器就几乎没有共同点。",
       ],
+    },
+    scope: {
+      en: {
+        title: "What these energy guides measure",
+        items: [
+          "What a single split actually draws per hour at each capacity band, from the nameplate rather than a guess",
+          "Why an inverter saves money in a bedroom and much less in a hall that runs all day",
+          "The set-point that costs the most — and why 16°C cools no faster than 24°C",
+          "How a fouled coil quietly adds to the bill before anyone notices the room is warm",
+          "What a dirty outdoor coil does to consumption in a service yard with no airflow",
+          "Which habits change a bill more than a new unit does, ranked in ringgit",
+        ],
+      },
+      ms: {
+        title: "Apa yang diukur oleh panduan tenaga ini",
+        items: [
+          "Berapa yang ditarik oleh satu split setiap jam pada setiap kelas kapasiti, daripada plat nama dan bukan tekaan",
+          "Mengapa inverter menjimatkan di bilik tidur dan jauh kurang di dewan yang berjalan sepanjang hari",
+          "Tetapan suhu yang paling mahal — dan mengapa 16°C tidak menyejukkan lebih cepat daripada 24°C",
+          "Bagaimana gegelung kotor menambah bil secara senyap sebelum sesiapa perasan bilik sudah panas",
+          "Apa yang dilakukan gegelung luar yang kotor terhadap penggunaan di laman servis tanpa aliran udara",
+          "Tabiat mana yang mengubah bil lebih daripada unit baharu, disusun mengikut ringgit",
+        ],
+      },
+      zh: {
+        title: "这些省电文章量的是什么",
+        items: [
+          "每个冷量档的壁挂机每小时实际耗电，看铭牌，不靠估",
+          "为什么变频在卧室省钱，在大厅整天开着就没那么省",
+          "最贵的那个设定温度 —— 以及为什么 16°C 并不比 24°C 凉得快",
+          "盘管脏了，账单是先悄悄涨上去的，等有人觉得热已经晚了",
+          "室外盘管脏、维修天井又没有风，耗电会变成什么样",
+          "哪些习惯比换新机更能改账单，按马币排给你看",
+        ],
+      },
     },
     faqs: {
       en: [
@@ -329,6 +422,11 @@ export const blogCategoryCopy: Record<string, BlogCategoryCopy> = {
           answer:
             "In a room cooled for hours at a stretch, yes. For twenty minutes a day the saving is small enough that the purchase price and the correct capacity matter more than the efficiency label.",
         },
+        {
+          question: "Will a new inverter unit pay for itself?",
+          answer:
+            "Only if the old unit is genuinely inefficient and the room is used for long hours. A 1.0 HP non-inverter in a bedroom that runs eight hours a night can be cheaper to keep than to replace, particularly once installation, bracket and piping are counted. The guides in this topic show the arithmetic for both cases rather than assuming the newer machine always wins.",
+        },
       ],
       ms: [
         {
@@ -345,6 +443,11 @@ export const blogCategoryCopy: Record<string, BlogCategoryCopy> = {
           question: "Adakah unit inverter lebih murah digunakan?",
           answer:
             "Di ruang yang disejukkan berjam-jam, ya. Untuk dua puluh minit sehari penjimatannya cukup kecil sehingga harga belian dan kapasiti yang betul lebih penting daripada label kecekapan.",
+        },
+        {
+          question: "Adakah unit inverter baharu akan membayar balik kosnya?",
+          answer:
+            "Hanya jika unit lama benar-benar tidak cekap dan bilik digunakan untuk jam yang panjang. Unit bukan inverter 1.0 HP di bilik tidur yang berjalan lapan jam semalam boleh lebih murah dikekalkan daripada diganti, terutamanya apabila pemasangan, braket dan paip dikira. Panduan dalam topik ini menunjukkan kiraannya untuk kedua-dua kes, bukan menganggap mesin baharu sentiasa menang.",
         },
       ],
       zh: [
@@ -363,6 +466,11 @@ export const blogCategoryCopy: Record<string, BlogCategoryCopy> = {
           answer:
             "一次开好几个小时的空间，是。一天只开二十分钟，省下的钱小到不如先看购机价和匹数选对没选对。",
         },
+        {
+          question: "换新变频机，省下的电费够回本吗？",
+          answer:
+            "只有当旧机真的效率低、而且房间每天开很久的时候才够。卧室里一台 1.0 匹定频机，每晚开八小时，留着往往比换掉便宜 —— 尤其把安装、挂架、铜管都算进去。这个专题的文章把两种情况都算给你看，不假定新机一定赢。",
+        },
       ],
     },
   },
@@ -372,15 +480,53 @@ export const blogCategoryCopy: Record<string, BlogCategoryCopy> = {
       en: [
         "R32, R410A, superheat, suction pressure — the vocabulary of the trade, explained for the person paying for it. None of it is secret; most of it is on the nameplate of the outdoor unit.",
         "These pages are for readers who want to know what the technician is looking at, why the reading matters, and when a number is being used to sell something rather than diagnose it.",
+        "Nothing here is written to make a repair sound difficult enough to need us, and nothing is written to make it sound easy enough to try at home. A guide that names a part also says how it was proved faulty, which instrument proved it and what a false reading looks like — because the expensive mistakes on split systems are usually made by replacing the part that was suspected rather than the one that was measured.",
       ],
       ms: [
         "R32, R410A, superheat, tekanan sedutan — istilah dalam bidang ini, diterangkan untuk orang yang membayarnya. Tiada satu pun rahsia; kebanyakannya tertulis pada plat nama unit luar.",
         "Halaman ini untuk pembaca yang ingin tahu apa yang dilihat oleh juruteknik, mengapa bacaan itu penting, dan bila sesuatu angka digunakan untuk menjual dan bukan untuk mendiagnosis.",
+        "Tiada apa di sini ditulis untuk menjadikan pembaikan kelihatan cukup sukar sehingga perlu kami, dan tiada apa ditulis supaya kelihatan cukup mudah untuk dicuba di rumah. Panduan yang menamakan alat ganti juga menyatakan bagaimana ia dibuktikan rosak, alat mana yang membuktikannya dan bagaimana bacaan palsu kelihatan — kerana kesilapan mahal pada sistem split biasanya berlaku dengan menukar alat yang disyaki, bukan yang diukur.",
       ],
       zh: [
         "R32、R410A、过热度、回气压力 —— 行内话，讲给付钱的人听。这些都不是秘密，大部分就写在室外机的铭牌上。",
         "这几篇写给想知道师傅在看什么、那个读数为什么重要，以及什么时候一个数字是用来卖东西而不是用来查故障的读者。",
+        "这里没有一段是为了把维修写得难到非找我们不可，也没有一段是为了写得简单到可以自己在家试。凡是点名某个零件的文章，都会说清它怎么被证明坏了、用哪件仪器证明、读数假的时候长什么样 —— 分体机最贵的错误，通常是换掉了「怀疑的」那个零件，而不是「量出来的」那个。",
       ],
+    },
+    scope: {
+      en: {
+        title: "What these technical guides cover",
+        items: [
+          "How a split circuit actually works, from the outdoor board to the indoor fan, in plain language",
+          "What each pressure reading means and which ones a technician should refuse to guess at",
+          "Why a gas top-up without a leak test is money spent twice",
+          "How to read flashing and blinking codes as a starting point rather than a verdict",
+          "The measurements that separate a weak compressor from a blocked capillary",
+          "Which faults a homeowner can safely check, and the three that must not be touched",
+        ],
+      },
+      ms: {
+        title: "Apa yang diliputi panduan teknikal ini",
+        items: [
+          "Bagaimana litar split berfungsi, dari papan luar ke kipas dalam, dalam bahasa biasa",
+          "Apa maksud setiap bacaan tekanan dan bacaan mana yang juruteknik tidak patut teka",
+          "Mengapa tambah gas tanpa ujian kebocoran ialah wang dibelanjakan dua kali",
+          "Cara membaca kod berkelip sebagai titik mula, bukan keputusan",
+          "Ukuran yang memisahkan kompresor lemah daripada kapilari tersumbat",
+          "Kerosakan mana yang boleh diperiksa sendiri oleh pemilik, dan tiga yang tidak boleh disentuh",
+        ],
+      },
+      zh: {
+        title: "这些技术文章讲什么",
+        items: [
+          "分体机电路怎么走，从室外板到室内风机，用白话讲",
+          "每个压力读数代表什么，哪些读数是技师不该猜的",
+          "为什么不做查漏就补雪种，是同一笔钱花两次",
+          "闪灯代码怎么当一个起点来读，而不是当判决",
+          "哪些测量能把「压缩机弱」和「毛细管堵」分开",
+          "哪些故障屋主可以安全自检，哪三种绝对不能碰",
+        ],
+      },
     },
     faqs: {
       en: [
@@ -399,6 +545,11 @@ export const blogCategoryCopy: Record<string, BlogCategoryCopy> = {
           answer:
             "You can, but it will leak again at the same rate. A top-up without a leak test buys a few weeks, and the second visit costs exactly what the first one did.",
         },
+        {
+          question: "Can I use these guides to diagnose my own unit?",
+          answer:
+            "Up to a point, and the guides say where that point is. Filter, airflow, drain and set-point checks are safe and often enough. Anything involving the outdoor board, refrigerant, capacitors or mains wiring is not a homeowner job in Malaysia, and a guide that pretended otherwise would be doing the reader damage — so those sections describe what the technician is looking for, not how to do it yourself.",
+        },
       ],
       ms: [
         {
@@ -416,6 +567,11 @@ export const blogCategoryCopy: Record<string, BlogCategoryCopy> = {
           answer:
             "Boleh, tetapi ia akan bocor semula pada kadar yang sama. Penambahan tanpa ujian kebocoran membeli beberapa minggu, dan lawatan kedua menelan kos yang sama seperti yang pertama.",
         },
+        {
+          question: "Bolehkah saya guna panduan ini untuk mendiagnosis unit saya sendiri?",
+          answer:
+            "Sehingga satu tahap, dan panduan menyatakan di mana tahap itu. Semakan penapis, aliran udara, saliran dan tetapan suhu selamat dan selalunya memadai. Apa-apa yang melibatkan papan luar, gas, kapasitor atau pendawaian utama bukan kerja pemilik rumah di Malaysia, dan panduan yang berpura-pura sebaliknya akan memudaratkan pembaca — jadi bahagian itu menerangkan apa yang juruteknik cari, bukan cara melakukannya sendiri.",
+        },
       ],
       zh: [
         {
@@ -432,6 +588,11 @@ export const blogCategoryCopy: Record<string, BlogCategoryCopy> = {
           question: "找不到漏点可以先加雪种吗？",
           answer:
             "可以，但它会按同样的速度再漏。不找漏点就加，只买到几个星期，第二次上门还是同样的钱。",
+        },
+        {
+          question: "这些文章能用来自己判断故障吗？",
+          answer:
+            "到某一步为止可以，文章也写清那一步在哪里。滤网、风量、排水、设定温度这几项自检是安全的，往往也够用。涉及室外板、雪种、电容或市电接线的，在马来西亚不是屋主该做的活；假装可以的文章是在害读者 —— 所以那几段写的是技师在看什么，不是教你自己动手。",
         },
       ],
     },

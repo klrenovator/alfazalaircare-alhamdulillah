@@ -7,6 +7,9 @@ import * as servicesC from "@/lib/content/services-c";
 import * as problemsA from "@/lib/content/problems-a";
 import * as problemsB from "@/lib/content/problems-b";
 import * as problemsC from "@/lib/content/problems-c";
+import * as problemsD from "@/lib/content/problems-d";
+import * as problemsE from "@/lib/content/problems-e";
+import * as problemsF from "@/lib/content/problems-f";
 
 /* ── Services ─────────────────────────────────────────────────────────────── */
 
@@ -45,6 +48,27 @@ export const problems: ProblemContent[] = [
   problemsC.remote,
   problemsC.switchingOff,
   problemsC.tripping,
+  problemsD.gasLeak,
+  problemsD.outdoorNotRunning,
+  problemsD.fanNotSpinning,
+  problemsD.blinkingLight,
+  problemsD.drainPump,
+  problemsD.mouldInUnit,
+  problemsD.shortCycling,
+  problemsE.coolsThenWarm,
+  problemsE.burningSmell,
+  problemsE.wontTurnOff,
+  problemsE.swingFlap,
+  problemsE.fanSpeedStuck,
+  problemsE.noisyOutdoor,
+  problemsE.oneRoomNotCooling,
+  problemsF.dustFromVents,
+  problemsF.clickingNoise,
+  problemsF.ceilingStain,
+  problemsF.highBill,
+  problemsF.undersizedUnit,
+  problemsF.frequentGasTopUp,
+  problemsF.wrongGas,
 ];
 
 export const problemByRoute = Object.fromEntries(
