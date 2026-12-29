@@ -314,6 +314,12 @@ footer, sitemap and the quote form) and a non-blocking consent strip for
   repair-versus-replace arithmetic and a safety block where the fault can hurt
   someone. `lib/content/problems-d/-e/-f.ts`; see
   [docs/seo/problems.md](docs/seo/problems.md).
+- **Thin-page sweep**: every content family now clears the locale word floor
+  (EN 700 / MS 600 / ZH 900 CJK) — HP single pages, sub-locations, brand × area,
+  the area hub, the blog topic hubs, about, contact and the paged archive. The
+  nine legal URLs that stay short are a documented exception, not a hidden one.
+  Before-and-after measurements and the template-level causes are in
+  [docs/seo/thin-pages.md](docs/seo/thin-pages.md).
 
 ## Search and the aircon assistant
 
