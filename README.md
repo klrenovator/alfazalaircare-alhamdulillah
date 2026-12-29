@@ -314,6 +314,13 @@ footer, sitemap and the quote form) and a non-blocking consent strip for
   repair-versus-replace arithmetic and a safety block where the fault can hurt
   someone. `lib/content/problems-d/-e/-f.ts`; see
   [docs/seo/problems.md](docs/seo/problems.md).
+- **Comparisons (Wave 4)**: 10 → **15 of 30** two-option posts, each with a
+  named differentiator the reader can check themselves (the nameplate, the
+  ceiling type, the tenancy), a decision table, published price rows only and
+  five FAQs. Brand pages now link the comparison that names them, so the posts
+  are reachable from the selling pages instead of only from `/blog`.
+  `docs/seo/comparisons.md` records the rule, the fifteen live pairs and the
+  next fifteen angles.
 - **Thin-page sweep**: every content family now clears the locale word floor
   (EN 700 / MS 600 / ZH 900 CJK) — HP single pages, sub-locations, brand × area,
   the area hub, the blog topic hubs, about, contact and the paged archive. The

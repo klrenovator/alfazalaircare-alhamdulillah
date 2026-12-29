@@ -8,10 +8,10 @@ Rubric: `lib/seo/quality-rubric.json` (v1.0). Publish threshold 85/100.
 
 | Measure | Value |
 | --- | --- |
-| Pages scored | 2385 |
+| Pages scored | 2400 |
 | Average score | 98.0 / 100 |
 | Median score | 100 |
-| At or above 85 | 2385 (100%) |
+| At or above 85 | 2400 (100%) |
 | Blocked by a hard failure | 0 |
 
 ## By dimension
@@ -33,8 +33,8 @@ Rubric: `lib/seo/quality-rubric.json` (v1.0). Publish threshold 85/100.
 
 | Family | Pages | Average | Blocked |
 | --- | --- | --- | --- |
-| topic | 2343 | 98.1 | 0 |
-| index | 31 | 91.9 | 0 |
+| topic | 2358 | 98.1 | 0 |
+| index | 31 | 92.0 | 0 |
 | legal | 8 | 90.4 | 0 |
 | home | 3 | 92.0 | 0 |
 
@@ -42,7 +42,7 @@ Rubric: `lib/seo/quality-rubric.json` (v1.0). Publish threshold 85/100.
 
 | Band | Pages |
 | --- | --- |
-| 90-100 | 2344 |
+| 90-100 | 2359 |
 | 85-89 | 41 |
 | 70-84 | 0 |
 | 50-69 | 0 |
