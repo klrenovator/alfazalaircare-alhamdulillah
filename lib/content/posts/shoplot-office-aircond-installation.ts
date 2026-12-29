@@ -37,10 +37,10 @@ const post: BlogPost = {
         ],
       },
       {
-        heading: "Cassette, ceiling-suspended, ducted or plain split",
+        heading: "Cassette, ceiling-suspended or plain split",
         paragraphs: [
           "Ceiling cassette is the default for retail and offices: it sits in a 600×600 grid, distributes air in four directions, and looks intentional. It needs 250 to 300 mm of ceiling void, and it needs the void to be accessible for servicing.",
-          "Ceiling-suspended units suit long narrow spaces — a corridor, a workshop, a row of desks. Ducted systems suit rooms where you want no visible indoor unit at all, but they cost more, lose efficiency in the duct run, and hide problems where you cannot see them.",
+          "Ceiling-suspended units suit long narrow spaces — a corridor, a workshop, a row of desks — because they throw air along the length of the room from one body. Ducted and concealed systems are outside what we install, and so are window units: there is no approved row for either, and we would rather say that here than after a survey.",
           "Wall-mounted splits remain the cheapest and easiest to service, and plenty of offices use them along a perimeter wall. They are a legitimate commercial choice, not a downgrade.",
         ],
       },
@@ -118,10 +118,10 @@ const post: BlogPost = {
         ],
       },
       {
-        heading: "Kaset, gantung siling, saluran atau split biasa",
+        heading: "Kaset, gantung siling atau split biasa",
         paragraphs: [
           "Kaset siling ialah lalai untuk runcit dan pejabat: ia masuk dalam grid 600×600, mengedar udara ke empat arah, dan kelihatan disengajakan. Ia memerlukan 250 hingga 300 mm ruang siling, dan ruang itu mesti boleh diakses untuk servis.",
-          "Unit gantung siling sesuai untuk ruang panjang dan sempit — koridor, bengkel, deretan meja. Sistem bersalur sesuai untuk bilik yang anda mahu tiada unit dalaman kelihatan langsung, tetapi lebih mahal, kehilangan kecekapan dalam laluan saluran, dan menyembunyikan masalah di tempat yang tidak dapat dilihat.",
+          "Unit gantung siling sesuai untuk ruang panjang dan sempit — koridor, bengkel, deretan meja — kerana ia menghantar udara sepanjang ruang dari satu badan. Sistem bersalur dan tersorok di luar apa yang kami pasang, begitu juga unit tingkap: tiada baris yang diluluskan untuk kedua-duanya, dan kami lebih suka berkata begitu di sini daripada selepas tinjauan.",
           "Split dinding kekal paling murah dan paling mudah diservis, dan banyak pejabat menggunakannya di sepanjang dinding perimeter. Ia pilihan komersial yang sah, bukan pengurangan.",
         ],
       },
@@ -199,10 +199,10 @@ const post: BlogPost = {
         ],
       },
       {
-        heading: "卡式、吊顶机、风管机，还是普通挂机",
+        heading: "卡式、吊顶机，还是普通挂机",
         paragraphs: [
           "天花卡式是零售和办公室的默认选择：嵌进 600×600 的吊顶格，四面送风，看起来是设计过的。它要 250 到 300 mm 的吊顶空间，而且这块空间必须留检修口。",
-          "吊顶机适合长而窄的空间 —— 走廊、工场、一排座位。风管机适合完全不想看到室内机的房间，但更贵、风管段损耗效率，而且把问题藏在你看不见的地方。",
+          "吊顶机适合长而窄的空间 —— 走廊、工场、一排座位 —— 因为它用一个机身把风沿着房间长边送出去。风管机与隐藏式系统不在我们安装的范围内，窗口机也是：两者都没有核准价目行，我们宁愿在这里说清楚，而不是看过现场才说。",
           "挂机仍然最便宜、最好修，很多办公室沿外墙一排就是挂机。这是正当的商业选择，不是降级。",
         ],
       },

@@ -14,8 +14,9 @@ import { priceText, publicRows, unitGroups, unitTypeLabels } from "@/lib/pricing
  * approved rows that apply and nothing else.
  *
  * Price rule, unchanged: every figure below is an approved row rendered through
- * `priceText`. A variant that has no approved row (ducted work, which is quoted
- * after a survey) says so on the page instead of inventing one.
+ * `priceText`. Work the owner does not take — ducted and concealed systems,
+ * VRV and VRF — has no page here at all, because a page that explains how such
+ * a job would be quoted reads as an offer to do it.
  *
  * URL: `<installation-route>/<variant-leaf>` — `/services/installation/long-pipe-run`,
  * `/ms/servis/pemasangan/second-hand-unit`.
@@ -26,7 +27,6 @@ export type InstallationVariantKey =
   | "highWall"
   | "condoLedge"
   | "shoplotCassette"
-  | "ductedConcealed"
   | "secondHandUnit"
   | "replacementUpgrade"
   | "relocationReinstall";
@@ -465,111 +465,6 @@ export const installationVariants: InstallationVariant[] = [
           question: "旧天花网格你们会换掉吗？",
           answer:
             "我们只修复施工动到的部分，不多做；如果网格承不住机器或开口，我们会提前说。整片换天花属于装修，不是安装，那要另找人报价。",
-        },
-      ],
-    },
-  },
-  {
-    key: "ductedConcealed",
-    slug: "ducted-concealed",
-    installRows: "none",
-    extras: ["Extra insulation", "Metal trunking", "Extra electrical wire"],
-    name: {
-      en: "Ducted and concealed installation",
-      ms: "Pemasangan bersalur dan tersorok",
-      zh: "风管机与暗装",
-    },
-    lead: {
-      en: "Ducted and concealed work is surveyed and quoted per project — there is no approved per-unit row, and pretending otherwise would be the first number we had to correct.",
-      ms: "Kerja bersalur dan tersorok disurvei dan disebut mengikut projek — tiada baris setiap unit yang diluluskan, dan berpura-pura sebaliknya ialah angka pertama yang terpaksa kami betulkan.",
-      zh: "风管与暗装要做勘察、按项目报价 —— 价目表上没有按台的批准行，硬套一个数字，就是事后第一个要改的。",
-    },
-    paragraphs: {
-      en: [
-        "Concealed work is a design job: duct size and route, static pressure, return air path, access panels and the drain fall all have to be settled on paper before a ceiling is closed. We survey the void, measure the run, and quote against a drawing — which is why this page shows no per-unit figure and the other seven variants do.",
-        "What we will commit to in writing is the parts that are standard: the insulation, the trunking, the cable, and the labour rate for the days on site. What cannot be fixed until the survey is the number of days, because that is decided by how many corners the duct has to turn and whether the ceiling comes down or goes back.",
-        "A concealed system is designed rather than installed, which is why it is the one entry here with no published per-unit row. The void has to be deep enough for the unit and its drain, the return has to be large enough that the fan is not strangled, and the ducts have to be sized and routed before anyone cuts a hole — a duct that turns three times in a tight ceiling loses more pressure than a longer straight one. Access panels are part of the design, not an afterthought: every coil, drain trap and drain pump has to be reachable by hand, because the alternative is a ceiling that comes down for a routine chemical wash. On existing offices we usually find the void already full of cabling and sprinkler pipe, and then the honest conversation is about a partial ceiling removal and reinstatement, quoted as its own line.",
-        "We do not quote a concealed system from a photograph, and any contractor who does is guessing. The survey measures the void depth at three points, the return opening, the distance to the nearest external wall, and where the drain can legally reach; we also look for the sprinkler and cabling runs that decide whether the route is possible at all. It takes about an hour for a small office, and it is the reason the quotation can say what will be opened and what will be made good.",
-      ],
-      ms: [
-        "Kerja tersorok ialah kerja reka bentuk: saiz dan laluan salur, tekanan statik, laluan udara balik, panel akses dan kecerunan saliran semuanya mesti diselesaikan di atas kertas sebelum siling ditutup. Kami survei ruang, ukur laluan, dan menyebut berdasarkan lukisan — sebab itu halaman ini tidak menunjukkan angka setiap unit manakala tujuh varian lain menunjukkannya.",
-        "Apa yang kami komit secara bertulis ialah bahagian standard: penebat, trunking, kabel, dan kadar buruh untuk hari di tapak. Yang tidak boleh ditetapkan sebelum survei ialah bilangan hari, kerana ia ditentukan oleh berapa banyak selekoh yang perlu dilalui salur dan sama ada siling perlu diturunkan atau dikembalikan.",
-        "Sistem tersembunyi direka, bukan sekadar dipasang, dan itulah sebabnya ia satu-satunya di sini tanpa baris setiap unit yang diterbitkan. Ruang siling mesti cukup dalam untuk unit dan salirannya, laluan balik mesti cukup besar supaya kipas tidak tercekik, dan duct mesti bersaiz serta dihalakan sebelum sesiapa menebuk lubang — duct yang berbelok tiga kali dalam siling sempit lebih banyak kehilangan tekanan daripada duct lurus yang lebih panjang. Panel akses ialah sebahagian reka bentuk, bukan tambahan kemudian: setiap gegelung, perangkap saliran dan pam saliran mesti boleh dicapai dengan tangan, kerana alternatifnya ialah siling yang perlu dibuka untuk cuci kimia biasa. Di pejabat sedia ada kami biasanya dapati ruang itu sudah penuh kabel dan paip pemercik, dan perbualan jujurnya ialah tentang buka dan pulihkan sebahagian siling, disebut sebagai baris sendiri.",
-        "Kami tidak menyebut sistem tersembunyi daripada gambar, dan mana-mana kontraktor yang berbuat begitu sedang meneka. Tinjauan mengukur kedalaman ruang siling pada tiga titik, bukaan balik, jarak ke dinding luar terdekat, dan ke mana saliran boleh sampai secara sah; kami juga mencari laluan pemercik dan kabel yang menentukan sama ada laluan itu boleh dibuat. Ia mengambil lebih kurang sejam untuk pejabat kecil, dan itulah sebabnya sebut harga boleh menyatakan apa yang akan dibuka dan apa yang akan dipulihkan.",
-      ],
-      zh: [
-        "暗装是设计活：风管尺寸和走向、静压、回风路径、检修口、排水坡度，全都要在天花封上之前定在图纸上。我们会勘察空腔、量路线、照图报价 —— 这也是为什么这一页没有按台数字，而另外七个变体有。",
-        "我们能书面承诺的是标准部分：保温、线槽、电缆，以及现场每天的工费。勘察之前定不下来的是天数，因为那取决于风管要转几个弯、天花要拆还是要复原。",
-        "隐藏式系统是“设计”出来的，不是“装”出来的 —— 所以它是这里唯一没有按台公布价目的类型。吊顶要够深，容得下机组和排水；回风要够大，不然风机会被憋住；风管必须在开任何孔之前就定好尺寸和走向 —— 在狭窄吊顶里拐三次弯的风管，比一条更长但更直的风管损失还大。检修口属于设计的一部分，不是事后补的：每一个盘管、存水弯和排水泵都要伸手够得到，否则一次例行化学清洗就得把天花板拆下来。旧办公室里我们多半会发现吊顶已经被线管和消防管塞满，那时诚实的谈法就是局部拆顶再复原，并且单独列成一行报价。",
-      ],
-    },
-    drivers: {
-      en: [
-        "The survey, which decides the number of days rather than a per-unit rate",
-        "Duct length and the number of turns — static pressure is what the machine has to overcome",
-        "Access panels: where they go decides whether the next service is a morning or a ceiling removal",
-      ],
-      ms: [
-        "Survei, yang menentukan bilangan hari dan bukan kadar setiap unit",
-        "Panjang salur dan bilangan selekoh — tekanan statik itulah yang perlu diatasi mesin",
-        "Panel akses: tempatnya menentukan sama ada servis seterusnya satu pagi atau pembongkaran siling",
-      ],
-      zh: [
-        "勘察决定的是天数，不是每台的费率",
-        "风管长度和转弯数量 —— 机器要克服的正是静压",
-        "检修口位置决定下一次保养是一个上午，还是拆一次天花",
-      ],
-    },
-    faqs: {
-      en: [
-        {
-          question: "Why is there no price on this page?",
-          answer:
-            "Because ducted work is designed per site: two rooms with the same floor area can need different duct lengths, different static pressure and a different number of access panels. We quote after a survey, in writing, with the duct route drawn — a per-unit figure here would be a number we would have to change.",
-        },
-        {
-          question: "Can a concealed unit be serviced without opening the ceiling?",
-          answer:
-            "That is exactly what the access panels are for, and they are part of the design rather than an extra. A concealed installation without reachable panels is a ceiling that comes down every time the coil needs cleaning.",
-        },
-        {
-          question: "Do you install into an existing ceiling?",
-          answer:
-            "Yes, where the void has room and the route can be run without cutting structural members. On older offices that usually means a partial ceiling removal and reinstatement, which is priced as its own line rather than folded into the installation.",
-        },
-      ],
-      ms: [
-        {
-          question: "Kenapa tiada harga pada halaman ini?",
-          answer:
-            "Kerana kerja bersalur direka mengikut tapak: dua bilik dengan luas lantai sama boleh memerlukan panjang salur berbeza, tekanan statik berbeza dan bilangan panel akses berbeza. Kami menyebut selepas survei, secara bertulis, dengan laluan salur dilukis — angka setiap unit di sini ialah angka yang terpaksa kami ubah.",
-        },
-        {
-          question: "Bolehkah unit tersorok diservis tanpa membuka siling?",
-          answer:
-            "Itulah tujuan panel akses, dan ia sebahagian daripada reka bentuk, bukan tambahan. Pemasangan tersorok tanpa panel yang boleh dicapai bermakna siling diturunkan setiap kali gegelung perlu dicuci.",
-        },
-        {
-          question: "Adakah anda memasang ke siling sedia ada?",
-          answer:
-            "Ya, jika ruang mencukupi dan laluan boleh dijalankan tanpa memotong anggota struktur. Di pejabat lama, itu biasanya bermakna pembongkaran separa siling dan pemulihannya, yang disebut sebagai baris sendiri dan bukan dimasukkan ke dalam pemasangan.",
-        },
-      ],
-      zh: [
-        {
-          question: "这一页为什么没有价格？",
-          answer:
-            "因为风管活是按现场设计的：两间面积相同的房间，可能需要不同长度的风管、不同的静压、不同数量的检修口。我们勘察之后书面报价，附上风管走向图 —— 这里硬写一个按台的数字，事后就得改。",
-        },
-        {
-          question: "暗装机不拆天花能保养吗？",
-          answer:
-            "检修口就是为这个留的，它属于设计的一部分，不是附加项。暗装却没有够得到的检修口，等于每次洗盘管都要拆一次天花。",
-        },
-        {
-          question: "能装进现有的天花里吗？",
-          answer:
-            "空腔够、路线不切结构件的话可以。老办公室里通常意味着局部拆天花再复原，这部分单独列一行，不折进安装价里。",
         },
       ],
     },

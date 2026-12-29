@@ -94,10 +94,11 @@ PASS: the mixed-fleet numbers on the page are the ladders' own arithmetic, and n
 
 ## What is still quoted, not calculated
 
-Floor-standing and ducted units, and any job that needs access equipment
-(platform, gondola, lift). Those have no published ladder, so they stay on the
-quotation desk — the calculator's note says so instead of implying coverage it
-does not have.
+Floor-standing units, and any job that needs access equipment (platform,
+gondola, lift). Those have no published ladder, so they stay on the quotation
+desk — the calculator's note says so instead of implying coverage it does not
+have. Ducted, VRV and VRF systems are not on the calculator at all: they are not
+work the business takes, so there is no figure to place on the desk either.
 
 ## Analytics
 

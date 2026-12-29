@@ -51,9 +51,9 @@ const post: BlogPost = {
       {
         heading: "Acson: the pan fills before anything else fails",
         paragraphs: [
-          "Acson is the brand we meet most often in commercial premises, usually as a ceiling cassette or a ducted unit rather than a wall split. In shop and restaurant installations, the drain pan collects cooking vapour and dust into a sludge that blocks the outlet, and the unit then drips onto the counter below.",
+          "Acson is the brand we meet most often in commercial premises, usually as a ceiling cassette rather than a wall split. In shop and restaurant installations, the drain pan collects cooking vapour and dust into a sludge that blocks the outlet, and the unit then drips onto the counter below.",
           "That is not a manufacturing fault, and replacing the machine will not fix it. Clearing the pan and the outlet is a bigger job than on a wall unit — the four-way louvres and the panel come off, the pan is cleaned by hand, and the drain is flushed until it runs clear — and it has to be done on every visit, not once a year when someone remembers.",
-          "The other Acson pattern we see is on ducted installations with no proper return-air filter grille, or one that was sealed during a renovation. The coil then fouls from the inside out and airflow drops for years without anyone noticing where it went — the shop just gets warmer and the electricity bill climbs before anybody calls.",
+          "The other Acson pattern we see is a cassette whose return grille was sealed during a renovation. The coil then fouls from the inside out and airflow drops for years without anyone noticing where it went — the shop just gets warmer and the electricity bill climbs before anybody calls. Ducted and concealed systems we do not take, so a ducted Acson is not a job we would quote at all.",
         ],
       },
       {
@@ -81,7 +81,7 @@ const post: BlogPost = {
           "Restaurant or shop with cooking: pan and outlet cleared on every visit, and the drain flushed until it runs clear — not just the filter rinsed.",
           "Older shophouse: look at the pan, not the coil. A galvanised pan with pinholes is a ceiling stain waiting for a busy week.",
           "Any cassette that trips the breaker: change the contactor or capacitor, then measure the compressor current. A part swapped without that reading is a part that will fail again.",
-          "Ducted installation: find the return-air grille and confirm it is open. A sealed grille is the reason a coil fouls from the inside.",
+          "Cassette in a renovated ceiling: find the return grille and confirm it is open. A sealed grille is the reason a coil fouls from the inside.",
         ],
       },
       {
@@ -89,7 +89,7 @@ const post: BlogPost = {
         paragraphs: [
           "If the premises is a shop-lot, a clinic or a small office with a cassette in a finished ceiling and a manager who wants the same technician on the same schedule, Acson is the sensible default: local parts, single-visit repairs, and a machine whose failure mode you can plan for.",
           "If the building is older, the electrics are simple and the unit is a shophouse cassette that has been there a decade, York is often the cheaper machine to keep alive — provided the pan is dealt with properly rather than sealed, and nobody is surprised when a contactor is the answer.",
-          "Neither is the right machine for a ducted installation where the grille has been sealed or the duct route was never designed. In that case the brand is irrelevant and the ductwork is the problem, which is quoted per project after a survey rather than per unit.",
+          "Neither is the right machine for a ceiling where the return grille was sealed and never reopened. In that case the brand is irrelevant: the installation is the problem, and it is fixed by cutting a proper access panel rather than by choosing a different badge. Ducted work itself is outside what we take.",
         ],
       },
       {
@@ -100,10 +100,10 @@ const post: BlogPost = {
         table: {
           head: ["What matters", "Acson", "York"],
           rows: [
-            ["Where we meet it", "Shop-lots, clinics, small offices — cassette and ducted", "Older shophouses and small offices — cassette"],
+            ["Where we meet it", "Shop-lots, clinics, small offices — cassette", "Older shophouses and small offices — cassette"],
             ["First failure we see", "Grease sludge blocking the pan outlet", "Galvanised pan rusting through"],
             ["The repair that lasts", "Pan and outlet cleared every visit", "Pan replaced with stainless or plastic"],
-            ["Second pattern", "Ducted units with a sealed filter grille", "Pitted contactor, swollen capacitor"],
+            ["Second pattern", "Cassettes with a sealed return grille", "Pitted contactor, swollen capacitor"],
             ["Parts", "Held locally, usually one visit", "Ordinary electrics, cheap parts"],
             ["Service / wash price", "RM 160 / RM 190 at 1.0–1.5 HP", "RM 160 / RM 190 at 1.0–1.5 HP"],
           ],
@@ -119,7 +119,7 @@ const post: BlogPost = {
           "Chemical wash: RM 190, RM 230 and RM 270 on the same bands. In a kitchen ceiling this is the line that decides whether the coil lasts five years or twelve.",
           "One replaced pan, done properly: cheaper than three ceiling-board repairs and a repaint, and it ends the cycle.",
           "One contactor and capacitor with a current reading: an inexpensive repair that stops a repeat call in the same quarter.",
-          "A sealed filter grille on a ducted unit: the most expensive free decision in the building, because the coil pays for it for years.",
+          "A sealed return grille on a cassette: the most expensive free decision in the building, because the coil pays for it for years.",
         ],
       },
     ],
@@ -135,9 +135,9 @@ const post: BlogPost = {
       {
         heading: "Acson: dulang penuh sebelum apa-apa lagi rosak",
         paragraphs: [
-          "Acson ialah jenama yang paling kerap kami temui di premis komersial, biasanya sebagai cassette siling atau unit ducted dan bukan split dinding. Dalam pemasangan kedai dan restoran, dulang saliran mengumpul wap masakan dan habuk menjadi kelodak yang menyumbat alur keluar, dan unit itu kemudian menitis ke kaunter di bawahnya.",
+          "Acson ialah jenama yang paling kerap kami temui di premis komersial, biasanya sebagai cassette siling dan bukan split dinding. Dalam pemasangan kedai dan restoran, dulang saliran mengumpul wap masakan dan habuk menjadi kelodak yang menyumbat alur keluar, dan unit itu kemudian menitis ke kaunter di bawahnya.",
           "Itu bukan kerosakan pembuatan, dan mengganti mesin tidak akan membaikinya. Membersihkan dulang dan alur keluarnya ialah kerja yang lebih besar daripada pada unit dinding — louvre empat arah dan panel ditanggalkan, dulang dibersihkan dengan tangan, dan saliran dikumbah sampai jernih — dan ia mesti dilakukan pada setiap lawatan, bukan sekali setahun bila teringat.",
-          "Corak Acson yang kedua yang kami lihat ialah pada pemasangan ducted tanpa gril penapis udara balik yang betul, atau yang ditutup semasa renovasi. Gegelung kemudian kotor dari dalam ke luar dan aliran udara menurun bertahun-tahun tanpa sesiapa perasan ke mana perginya — kedai cuma beransur panas dan bil elektrik naik sebelum ada yang menelefon.",
+          "Corak Acson yang kedua yang kami lihat ialah cassette yang gril pemulangannya dimeterai semasa renovasi. Gegelung kemudian kotor dari dalam ke luar dan aliran udara menurun bertahun-tahun tanpa sesiapa perasan ke mana perginya — kedai cuma beransur panas dan bil elektrik naik sebelum ada yang menelefon. Sistem bersalur dan tersorok tidak kami ambil, jadi Acson bersalur bukan kerja yang kami sebut harga.",
         ],
       },
       {
@@ -165,7 +165,7 @@ const post: BlogPost = {
           "Restoran atau kedai bermasak: dulang dan alur keluar dibersihkan pada setiap lawatan, dan saliran dikumbah sampai jernih — bukan sekadar penapis dibilas.",
           "Rumah kedai lama: lihat dulang, bukan gegelung. Dulang bergalvani berlubang halus ialah kesan siling yang menunggu minggu sibuk.",
           "Mana-mana cassette yang memutuskan pemutus litar: tukar kontaktor atau kapasitor, kemudian ukur arus kompresor. Alat yang ditukar tanpa bacaan itu akan rosak lagi.",
-          "Pemasangan ducted: cari gril udara balik dan pastikan ia terbuka. Gril yang ditutup ialah sebab gegelung kotor dari dalam.",
+          "Cassette dalam siling yang diubah suai: cari gril pemulangan dan pastikan ia terbuka. Gril yang dimeterai ialah sebab gegelung kotor dari dalam.",
         ],
       },
       {
@@ -173,7 +173,7 @@ const post: BlogPost = {
         paragraphs: [
           "Jika premis itu kedai, klinik atau pejabat kecil dengan cassette dalam siling siap dan pengurus yang mahu juruteknik sama pada jadual yang sama, Acson ialah pilihan lalai yang wajar: alat ganti tempatan, pembaikan satu lawatan, dan mesin yang mod kegagalannya boleh dirancang.",
           "Jika bangunan itu lebih lama, elektriknya ringkas dan unitnya cassette rumah kedai yang sudah sedekad di situ, York selalunya mesin yang lebih murah dikekalkan hidup — dengan syarat dulangnya diurus dengan betul dan bukan dikedap, dan tiada siapa terkejut apabila kontaktor menjadi jawapannya.",
-          "Tiada satu pun mesin yang betul untuk pemasangan ducted yang grilnya ditutup atau laluan ductnya tidak pernah direka. Dalam kes itu jenama tidak relevan dan kerja duct itulah masalahnya, yang disebut harga setiap projek selepas tinjauan dan bukan setiap unit.",
+          "Tiada satu pun mesin yang betul untuk siling yang gril pemulangannya dimeterai dan tidak pernah dibuka semula. Dalam kes itu jenama tidak relevan: pemasangannya masalahnya, dan ia dibaiki dengan memotong panel akses yang betul, bukan dengan memilih jenama lain. Kerja bersalur sendiri di luar bidang kami.",
         ],
       },
       {
@@ -184,10 +184,10 @@ const post: BlogPost = {
         table: {
           head: ["Apa yang penting", "Acson", "York"],
           rows: [
-            ["Di mana kami temui", "Kedai, klinik, pejabat kecil — cassette dan ducted", "Rumah kedai lama dan pejabat kecil — cassette"],
+            ["Di mana kami temui", "Kedai, klinik, pejabat kecil — cassette", "Rumah kedai lama dan pejabat kecil — cassette"],
             ["Kerosakan pertama kami lihat", "Kelodak minyak menyumbat alur dulang", "Dulang bergalvani berkarat tembus"],
             ["Pembaikan yang kekal", "Dulang dan alur dibersihkan setiap lawatan", "Dulang diganti dengan keluli tahan karat atau plastik"],
-            ["Corak kedua", "Unit ducted dengan gril penapis ditutup", "Kontaktor berlubang, kapasitor bengkak"],
+            ["Corak kedua", "Cassette dengan gril pemulangan ditutup", "Kontaktor berlubang, kapasitor bengkak"],
             ["Alat ganti", "Dipegang tempatan, biasanya satu lawatan", "Elektrik biasa, alat murah"],
             ["Harga servis / cuci", "RM 160 / RM 190 pada 1.0–1.5 HP", "RM 160 / RM 190 pada 1.0–1.5 HP"],
           ],
@@ -203,7 +203,7 @@ const post: BlogPost = {
           "Cuci kimia: RM 190, RM 230 dan RM 270 pada kelas yang sama. Dalam siling dapur, inilah baris yang menentukan sama ada gegelung bertahan lima tahun atau dua belas.",
           "Satu dulang diganti, dibuat dengan betul: lebih murah daripada tiga pembaikan papan siling dan satu kerja cat, dan ia menamatkan kitaran.",
           "Satu kontaktor dan kapasitor dengan bacaan arus: pembaikan murah yang menghentikan panggilan ulang pada suku yang sama.",
-          "Gril penapis yang ditutup pada unit ducted: keputusan percuma paling mahal dalam bangunan, kerana gegelung membayarnya bertahun-tahun.",
+          "Gril pemulangan yang dimeterai pada cassette: keputusan percuma paling mahal dalam bangunan, kerana gegelung membayarnya bertahun-tahun.",
         ],
       },
     ],
@@ -219,9 +219,9 @@ const post: BlogPost = {
       {
         heading: "Acson：盘先满，别的才跟着坏",
         paragraphs: [
-          "在商业场所，我们见得最多的就是 Acson，通常是天花卡式机或风管机，而不是壁挂。店铺与餐厅的安装里，接水盘会把油烟和灰尘收成一团泥，堵住出水口，机器就往楼下的柜台滴。",
+          "在商业场所，我们见得最多的就是 Acson，通常是天花机，而不是壁挂。店铺与餐厅的安装里，接水盘会把油烟和灰尘收成一团泥，堵住出水口，机器就往楼下的柜台滴。",
           "这不是制造缺陷，换一台机器也治不好。清盘和清出水口比壁挂机麻烦 —— 四向导风板和面板都要拆，盘要用手刷，排水要冲到见清水为止 —— 而且每次上门都要做，不是想起来才一年做一次。",
-          "Acson 的第二种情况出现在风管机上：没有像样的回风滤网，或者装修时被封掉了。盘管就从里往外堵，风量一年一年掉，掉到哪里去了没人知道 —— 店里只是慢慢变热，电费先涨，人才打电话。",
+          "Acson 的第二种情况是装修时被顺手封掉回风口的天花机。盘管从里往外堵，风量一年一年掉，掉到哪里去了没人知道 —— 店里只是慢慢变热，电费先涨，人才打电话。风管机与隐藏式系统我们不接，所以风管式的 Acson 不在我们报价的范围里。",
         ],
       },
       {
@@ -249,7 +249,7 @@ const post: BlogPost = {
           "有煮食的餐厅或店铺：每次上门都清盘和出水口，排水冲到见清水 —— 不是只把滤网冲一下。",
           "旧店屋：先看盘，再看盘管。镀锌盘上出现针孔，就是一颗等着旺季爆的天花水渍。",
           "任何跳闸的卡式机：换接触器或电容，然后量压缩机电流。不量就换的零件，还会再坏一次。",
-          "风管机：把回风滤网找出来，确认它是通的。被封住的滤网，就是盘管从里面烂掉的原因。",
+          "翻新过的天花里的天花机：把回风口找出来，确认它是通的。被封住的回风口，就是盘管从里面烂掉的原因。",
         ],
       },
       {
@@ -257,7 +257,7 @@ const post: BlogPost = {
         paragraphs: [
           "如果那是店屋、诊所或小办公室，卡式机装在做好的天花里，管理者希望同一个技师按同一个时间表来，Acson 是合理的默认：本地零件、一趟修完、故障模式可以预先安排。",
           "如果楼比较老、电气简单、那台机器是十年前的店屋卡式机，York 往往是更便宜能养住的一台 —— 前提是盘认真处理而不是打胶封住，而且有人换接触器的时候您不会意外。",
-          "如果那是风管机、滤网被封了、或者管路当初根本没设计过，两个都不合适。那种情况下牌子无关，问题在风管，按项目勘测后报价，不按台。",
+          "如果回风口被装修封死、之后一直没人打开，两台都不合适。那种情况下牌子无关：问题在安装，修法是开一个像样的检修口，而不是换个牌子。风管工程本身不在我们范围内。",
         ],
       },
       {
@@ -268,10 +268,10 @@ const post: BlogPost = {
         table: {
           head: ["看重的点", "Acson", "York"],
           rows: [
-            ["我们在哪里见到", "店铺、诊所、小办公室 —— 卡式与风管", "旧店屋和小办公室 —— 卡式"],
+            ["我们在哪里见到", "店铺、诊所、小办公室 —— 天花机", "旧店屋和小办公室 —— 天花机"],
             ["最常见的第一个故障", "油泥堵住接水盘出水口", "镀锌盘锈穿"],
             ["能一直好的修法", "每次上门清盘清出水口", "换不锈钢或塑料盘"],
-            ["第二种情况", "风管机滤网被封", "接触器烧凹、电容鼓起"],
+            ["第二种情况", "天花机回风口被封", "接触器烧凹、电容鼓起"],
             ["零件", "本地有货，通常一趟", "电气普通，零件便宜"],
             ["保养 / 清洗价", "1.0–1.5 匹 RM 160 / RM 190", "1.0–1.5 匹 RM 160 / RM 190"],
           ],
@@ -287,7 +287,7 @@ const post: BlogPost = {
           "化学清洗：同一批档位 RM 190、RM 230、RM 270。在厨房天花里，这一行决定盘管活五年还是十二年。",
           "换一次盘、做对：比三次补天花板再加一次油漆便宜，而且循环就此结束。",
           "一次接触器加电容，附一次电流测量：便宜的维修，能让同一个季度不再回访。",
-          "风管机上被封住的滤网：整栋楼里最贵的免费决定，因为盘管要替它付好几年。",
+          "天花机被封住的回风口：整栋楼里最贵的免费决定，因为盘管要替它付好几年。",
         ],
       },
     ],
@@ -317,7 +317,7 @@ const post: BlogPost = {
       {
         question: "Do you handle ducted Acson units too?",
         answer:
-          "Yes, and ducted work is quoted per project after a survey rather than per unit — two rooms with the same floor area can need different duct lengths, different static pressure and a different number of access panels. On ducted jobs the first thing we check is the return-air grille, because a sealed one fouls the coil from the inside for years.",
+          "No. Ducted and concealed systems, VRV and VRF are outside what we do, and there is no published row for them because we do not quote that work. What we do take is the cassette — and on a cassette the first thing we check is the return grille, because a sealed one fouls the coil from the inside for years.",
       },
     ],
     ms: [
@@ -344,7 +344,7 @@ const post: BlogPost = {
       {
         question: "Adakah anda mengendalikan unit Acson ducted juga?",
         answer:
-          "Ya, dan kerja ducted disebut harga setiap projek selepas tinjauan dan bukan setiap unit — dua bilik dengan keluasan lantai sama boleh memerlukan panjang duct, tekanan statik dan bilangan panel akses yang berbeza. Pada kerja ducted, perkara pertama yang kami periksa ialah gril udara balik, kerana gril yang ditutup mengotorkan gegelung dari dalam bertahun-tahun.",
+          "Tidak. Sistem bersalur dan tersorok, VRV dan VRF di luar bidang kami, dan tiada baris diterbitkan kerana kami tidak menyebut harga kerja itu. Yang kami ambil ialah cassette — dan pada cassette perkara pertama yang kami periksa ialah gril pemulangan, kerana gril yang dimeterai mengotorkan gegelung dari dalam bertahun-tahun.",
       },
     ],
     zh: [
@@ -371,14 +371,14 @@ const post: BlogPost = {
       {
         question: "风管式 Acson 你们也做吗？",
         answer:
-          "做，而且风管工程按项目勘测后报价、不按台 —— 两个面积一样的房间，风管长度、静压和检修口数量都可能不同。风管工程我们第一件事就是查回风滤网，因为滤网被封住，盘管会从里面烂好几年。",
+          "不做。风管机与隐藏式系统、VRV 与 VRF 都不在我们范围内，也没有价目行，因为我们不报这类工作。我们做的是天花机 —— 而天花机第一件事就是查回风口，因为回风口被封住，盘管会从里面烂好几年。",
       },
     ],
   },
   related: {
     services: ["chemicalWash", "repair", "servicing"],
     problems: ["waterLeaking", "drainPump", "tripping"],
-    posts: ["mitsubishi-electric-vs-daikin", "ceiling-cassette-vs-ducted", "commercial-vs-residential-aircond-service"],
+    posts: ["mitsubishi-electric-vs-daikin", "cassette-wash-vs-overhaul", "commercial-vs-residential-aircond-service"],
   },
 };
 

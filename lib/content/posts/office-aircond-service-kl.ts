@@ -31,7 +31,7 @@ const post: BlogPost = {
       {
         heading: "What an office actually has",
         paragraphs: [
-          "Most KL office suites run ceiling cassettes or a ducted system, often on a multi-split or VRV outdoor unit shared across a floor. If you are in a stratified commercial building, the outdoor units may sit in a service yard you share with other tenants.",
+          "Most KL office suites we are called to run ceiling cassettes or wall units, often on a small multi-split outdoor unit shared across a floor. If you are in a stratified commercial building, the outdoor units may sit in a service yard you share with other tenants. Central ducted, VRV and VRF systems are outside what we take.",
           "Before booking anything, get the count right: how many indoor units, what type, how many outdoor units, and where the power and the drain go. A quote based on the wrong count is wrong in both directions.",
         ],
       },
@@ -79,7 +79,7 @@ const post: BlogPost = {
           head: ["Unit", "Where it is", "Fails first", "Interval"],
           rows: [
             ["Ceiling cassette", "Open-plan floors, meeting rooms", "Condensate pump, then the coil face", "4–6 months + pump check"],
-            ["Ducted split", "Whole-floor systems", "Filter bank and the return air grille", "3–4 months"],
+            ["Ceiling-suspended", "Long halls, whole-floor runs", "Blower and the drain tray under load", "4 months"],
             ["Wall split", "Server rooms, small offices", "Filters, because nobody opens them", "3 months"],
             ["Floor standing", "Reception, server rooms, halls", "Coil and drain, from constant running", "4 months"],
           ],
@@ -115,7 +115,7 @@ const post: BlogPost = {
       {
         heading: "Apa yang sebenarnya ada di pejabat",
         paragraphs: [
-          "Kebanyakan suite pejabat di KL menggunakan cassette siling atau sistem ducted, selalunya pada unit luar multi-split atau VRV yang dikongsi satu tingkat. Jika anda berada dalam bangunan komersial berstrata, unit luar mungkin terletak di ruang servis yang dikongsi dengan penyewa lain.",
+          "Kebanyakan suite pejabat di KL yang kami dipanggil menggunakan cassette siling atau unit dinding, selalunya pada unit luar multi-split kecil yang dikongsi satu tingkat. Jika anda berada dalam bangunan komersial berstrata, unit luar mungkin terletak di ruang servis yang dikongsi dengan penyewa lain. Sistem pusat bersalur, VRV dan VRF di luar bidang kami.",
           "Sebelum menempah apa-apa, betulkan kiraan: berapa unit dalaman, jenis apa, berapa unit luaran, dan ke mana kuasa serta salirannya. Sebut harga berdasarkan kiraan salah adalah salah pada kedua-dua arah.",
         ],
       },
@@ -163,7 +163,7 @@ const post: BlogPost = {
           head: ["Unit", "Di mana", "Rosak dahulu", "Selang"],
           rows: [
             ["Cassette siling", "Tingkat terbuka, bilik mesyuarat", "Pam kondensat, kemudian muka gegelung", "4–6 bulan + semakan pam"],
-            ["Split ducted", "Sistem seluruh tingkat", "Bank penapis dan gril udara balik", "3–4 bulan"],
+            ["Gantung siling", "Dewan panjang, seluruh tingkat", "Blower dan dulang saliran di bawah beban", "4 bulan"],
             ["Split dinding", "Bilik pelayan, pejabat kecil", "Penapis, kerana tiada siapa membukanya", "3 bulan"],
             ["Berdiri lantai", "Kaunter penyambut, bilik pelayan, dewan", "Gegelung dan saliran, kerana berjalan berterusan", "4 bulan"],
           ],
@@ -199,7 +199,7 @@ const post: BlogPost = {
       {
         heading: "办公室实际有什么",
         paragraphs: [
-          "吉隆坡多数办公室用的是天花卡式或风管系统，往往接在一层楼共用的多联机或 VRV 室外机上。如果您的楼是分层商业楼，室外机可能跟别的租户挤在同一个服务阳台。",
+          "我们上门服务的吉隆坡办公室，多用天花机或壁挂机，常常接在一层楼共用的小型多联机室外机上。如果您的楼是分层商业楼，室外机可能跟别的租户挤在同一个服务阳台。中央风管系统、VRV 与 VRF 不在我们范围内。",
           "订之前先把数量弄清楚：几台室内机、什么机型、几台室外机、电和排水往哪走。数量错一次的报价，两个方向都会错。",
         ],
       },
@@ -247,7 +247,7 @@ const post: BlogPost = {
           head: ["机型", "在哪", "先坏什么", "间隔"],
           rows: [
             ["天花机", "开放办公区、会议室", "冷凝水泵，然后是盘管正面", "4–6 个月 ＋ 泵检查"],
-            ["风管机", "整层系统", "滤网组与回风口", "3–4 个月"],
+            ["吊顶机", "长走廊、整层空间", "风轮与接水盘（带负荷时）", "4 个月"],
             ["壁挂机", "机房、小办公室", "滤网，因为没人打开", "3 个月"],
             ["座地机", "前台、机房、大厅", "盘管与排水，因为一直开", "4 个月"],
           ],

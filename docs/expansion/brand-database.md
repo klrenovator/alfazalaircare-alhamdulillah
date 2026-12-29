@@ -54,8 +54,10 @@ model number until it has been seen in a Malaysian catalogue.
 | 20  | Isonic              | Malaysia                | confirmed | Wall split                                                   | 1.0–2.0    | Local value brand seen in retail; confirm range                                                          |
 | 21  | Dunham-Bush         | Malaysia (Seremban)     | confirmed | Ducted, packaged, industrial                                 | 3.0+       | Seremban manufacturing; commercial projects only                                                         |
 
-> **Deliberately excluded:** any VRF/VRV content, per the owner's instruction.
-> No page, section, FAQ or internal link will mention VRF or VRV systems.
+> **Deliberately excluded:** VRF, VRV, ducted and concealed systems, per the
+> owner's instruction — the work is not taken and no prices exist for it. The
+> brand table's "types" column lists what the brand sells, not what we service;
+> the only place the site mentions these systems is to say they are out of scope.
 
 ## What we can say per brand without inventing anything
 

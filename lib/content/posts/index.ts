@@ -61,7 +61,6 @@ import cassetteAircondRattlingAfterService from "./cassette-aircond-rattling-aft
 import cassetteWashVsOverhaul from "./cassette-wash-vs-overhaul";
 import ceilingCassette1Way2Way4Way from "./ceiling-cassette-1-way-2-way-4-way";
 import ceilingCassetteServicing from "./ceiling-cassette-servicing";
-import ceilingCassetteVsDucted from "./ceiling-cassette-vs-ducted";
 import cheapAircondServiceVouchersAndAds from "./cheap-aircond-service-vouchers-and-ads";
 import chemicalWashVsBasicService from "./chemical-wash-vs-basic-service";
 import chemicalWashVsOverhaul from "./chemical-wash-vs-overhaul";
@@ -161,7 +160,6 @@ export const posts: BlogPost[] = [
   cassetteWashVsOverhaul, // cassette-wash-vs-overhaul
   ceilingCassette1Way2Way4Way, // ceiling-cassette-1-way-2-way-4-way
   ceilingCassetteServicing, // ceiling-cassette-servicing
-  ceilingCassetteVsDucted, // ceiling-cassette-vs-ducted
   cheapAircondServiceVouchersAndAds, // cheap-aircond-service-vouchers-and-ads
   chemicalWashVsBasicService, // chemical-wash-vs-basic-service
   chemicalWashVsOverhaul, // chemical-wash-vs-overhaul

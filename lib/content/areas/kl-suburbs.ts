@@ -255,22 +255,22 @@ export const bangsar: AreaContent = {
   buildings: {
     en: [
       "Single- and two-storey terrace houses with two to four split units",
-      "Bungalows in Bukit Bandaraya with multi-split and VRV systems",
-      "Bangsar South serviced residences with concealed fan coils",
+      "Bungalows in Bukit Bandaraya with small multi-split systems",
+      "Bangsar South serviced residences with cassette units",
       "Shophouse cafés along Jalan Telawi with ceiling cassettes",
       "Walk-up apartments around Jalan Maarof with window units",
     ],
     ms: [
       "Rumah teres satu dan dua tingkat dengan dua hingga empat unit split",
-      "Bungalow di Bukit Bandaraya dengan sistem multi-split dan VRV",
-      "Kediaman berkhidmat Bangsar South dengan fan coil tersembunyi",
+      "Bungalow di Bukit Bandaraya dengan sistem multi-split kecil",
+      "Kediaman berkhidmat Bangsar South dengan unit cassette",
       "Kafe rumah kedai sepanjang Jalan Telawi dengan cassette siling",
       "Apartmen berjalan kaki di sekitar Jalan Maarof dengan unit tingkap",
     ],
     zh: [
       "一至两层排屋，装有两到四台分体机",
-      "Bukit Bandaraya 的独立式洋房，使用多联机与 VRV 系统",
-      "Bangsar South 服务式住宅，配隐藏式风机盘管",
+      "Bukit Bandaraya 的独立式洋房，使用小型多联机",
+      "Bangsar South 服务式住宅，配天花机",
       "Jalan Telawi 一带店屋咖啡厅，使用天花卡式机",
       "Jalan Maarof 周边的无电梯公寓，使用窗式机",
     ],
@@ -376,7 +376,7 @@ export const bangsar: AreaContent = {
         question:
           "Our restaurant unit smells of cooking even after a wash. What is left to do?",
         answer:
-          "Usually the duct and the blower wheel, not the coil. Grease that has coated the fan blades gets thrown back into the air every time the unit runs, and a coil wash alone will not remove it. Tell us it is a kitchen unit at booking so the blower and casing get the attention, and so the drain is treated for grease rather than dust.",
+          "Usually the blower wheel and the casing, not the coil. Grease that has coated the fan blades gets thrown back into the air every time the unit runs, and a coil wash alone will not remove it. Tell us it is a kitchen unit at booking so the blower and casing get the attention, and so the drain is treated for grease rather than dust.",
       },
     ],
     ms: [
@@ -396,7 +396,7 @@ export const bangsar: AreaContent = {
         question:
           "Unit restoran kami masih berbau masakan walaupun selepas dicuci. Apa lagi yang boleh dibuat?",
         answer:
-          "Biasanya salur dan roda blower, bukan gegelung. Minyak yang menyaluti bilah kipas dilempar kembali ke udara setiap kali unit beroperasi, dan cucian gegelung sahaja tidak akan menghilangkannya. Beritahu kami ia unit dapur semasa tempahan supaya blower dan selongsong diberi perhatian, dan supaya saliran dirawat untuk minyak dan bukan habuk.",
+          "Biasanya roda blower dan selongsong, bukan gegelung. Minyak yang menyaluti bilah kipas dilempar kembali ke udara setiap kali unit beroperasi, dan cucian gegelung sahaja tidak akan menghilangkannya. Beritahu kami ia unit dapur semasa tempahan supaya blower dan selongsong diberi perhatian, dan supaya saliran dirawat untuk minyak dan bukan habuk.",
       },
     ],
     zh: [
@@ -413,7 +413,7 @@ export const bangsar: AreaContent = {
       {
         question: "餐厅的机器洗完还是有油烟味，还能做什么？",
         answer:
-          "通常是风管和风轮，不是盘管。糊在风叶上的油，机器一开就被甩回空气里，只洗盘管去不掉。预约时说明是厨房机，风轮和外壳才会被认真处理，排水也按油污而不是灰尘来对待。",
+          "通常是风轮和机壳，不是盘管。糊在风叶上的油，机器一开就被甩回空气里，只洗盘管去不掉。预约时说明是厨房机，风轮和外壳才会被认真处理，排水也按油污而不是灰尘来对待。",
       },
     ],
   },

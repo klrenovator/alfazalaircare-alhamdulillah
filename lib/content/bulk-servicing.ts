@@ -220,7 +220,7 @@ const en: BulkPageCopy = {
   cardBulkTag: "Published bulk rate",
   cardCustomTag: "25% bulk rate",
   cardsFootnote:
-    "Cassette, ceiling-mounted, floor-standing and ducted units are priced from their own rows, because the work is longer. We never apply wall-mounted rates to a cassette job.",
+    "Cassette and floor-standing units are priced from their own rows, because the work is longer, and we never apply a wall-mounted rate to a cassette job. Ducted and concealed systems, VRV and VRF are not work we take — there is no published row for them because we do not quote them.",
   cardsBasis:
     "Standard wall-mounted unit, one visit, price per unit, shown for each approved capacity band. Normal service and chemical wash are priced separately.",
 
@@ -240,7 +240,7 @@ const en: BulkPageCopy = {
   calculatorCustomBody:
     "Above 99 units we quote in writing instead of publishing a figure. Send the details and we will come back with a written proposal.",
   calculatorNote:
-    "Approved wall-mounted bands only: 1.0–1.5 HP, 2.0–2.5 HP and 3.0–3.5 HP. Cassettes, floor-standing and ducted units are quoted from their own rates after we know the exact mix.",
+    "Approved wall-mounted bands only: 1.0–1.5 HP, 2.0–2.5 HP and 3.0–3.5 HP. Cassettes and floor-standing units are quoted from their own rows once we know the exact mix. Ducted, concealed, VRV and VRF systems are outside what we service.",
   calculatorCta: "Request this quotation",
 
   mixed: {
@@ -290,7 +290,7 @@ const en: BulkPageCopy = {
   ],
   scopeEligibleTitle: "Which units qualify for the published bulk rate",
   scopeEligibleBody:
-    "The 20–49 and 50–99 rates apply to every approved wall-mounted capacity band — 1.0–1.5 HP, 2.0–2.5 HP and 3.0–3.5 HP — each taking the same percentage off its own standard rate. Cassettes, ceiling-mounted, floor-standing and ducted systems are priced from their own published rows, and anything outside that is quoted after inspection. If a building mixes types, we price each type on its own line rather than averaging them.",
+    "The 20–49 and 50–99 rates apply to every approved wall-mounted capacity band — 1.0–1.5 HP, 2.0–2.5 HP and 3.0–3.5 HP — each taking the same percentage off its own standard rate. Cassette and floor-standing units are priced from their own published rows. Ducted and concealed systems, VRV and VRF are not on the list at all, because they are not work we take. If a building mixes types, we price each type on its own line rather than averaging them.",
 
   segmentsEyebrow: "Who we work with",
   segmentsTitle: "Built for buildings, not one-off bookings",
@@ -434,7 +434,7 @@ const ms: BulkPageCopy = {
   cardBulkTag: "Kadar pukal diterbitkan",
   cardCustomTag: "Kadar pukal 25%",
   cardsFootnote:
-    "Unit cassette, siling, berdiri lantai dan ducted dihargakan daripada barisnya sendiri, kerana kerjanya lebih lama. Kami tidak sekali-kali mengenakan kadar unit dinding pada kerja cassette.",
+    "Unit cassette dan berdiri lantai dihargakan daripada barisnya sendiri, kerana kerjanya lebih lama, dan kami tidak sekali-kali mengenakan kadar unit dinding pada kerja cassette. Sistem ducted dan tersorok, VRV dan VRF bukan kerja yang kami ambil — tiada baris diterbitkan kerana kami tidak menyebutnya.",
   cardsBasis:
     "Unit dinding standard, satu lawatan, harga seunit, dipaparkan bagi setiap jalur kapasiti yang diluluskan. Servis biasa dan cuci kimia dihargakan berasingan.",
 
@@ -454,7 +454,7 @@ const ms: BulkPageCopy = {
   calculatorCustomBody:
     "Melebihi 99 unit kami menyebut secara bertulis dan bukan menerbitkan angka. Hantar butiran dan kami akan kembali dengan cadangan bertulis.",
   calculatorNote:
-    "Jalur unit dinding yang diluluskan sahaja: 1.0–1.5 HP, 2.0–2.5 HP dan 3.0–3.5 HP. Cassette, berdiri lantai dan ducted disebut daripada kadar masing-masing selepas kami tahu campuran sebenar.",
+    "Jalur unit dinding yang diluluskan sahaja: 1.0–1.5 HP, 2.0–2.5 HP dan 3.0–3.5 HP. Cassette dan berdiri lantai disebut daripada barisnya sendiri selepas kami tahu campuran sebenar. Sistem ducted, tersorok, VRV dan VRF di luar perkhidmatan kami.",
   calculatorCta: "Minta sebut harga ini",
 
   mixed: {
@@ -504,7 +504,7 @@ const ms: BulkPageCopy = {
   ],
   scopeEligibleTitle: "Unit mana yang layak untuk kadar pukal yang diterbitkan",
   scopeEligibleBody:
-    "Kadar 20–49 dan 50–99 terpakai untuk setiap jalur kapasiti unit dinding yang diluluskan — 1.0–1.5 HP, 2.0–2.5 HP dan 3.0–3.5 HP — masing-masing mengambil peratusan yang sama daripada kadar standardnya sendiri. Unit cassette, siling, berdiri lantai dan sistem ducted dihargakan daripada baris masing-masing, dan apa-apa di luar itu disebut selepas pemeriksaan. Jika sesebuah bangunan mencampurkan jenis, kami menhargakan setiap jenis pada barisnya sendiri dan bukan mengambil purata.",
+    "Kadar 20–49 dan 50–99 terpakai untuk setiap jalur kapasiti unit dinding yang diluluskan — 1.0–1.5 HP, 2.0–2.5 HP dan 3.0–3.5 HP — masing-masing mengambil peratusan yang sama daripada kadar standardnya sendiri. Unit cassette dan berdiri lantai dihargakan daripada baris masing-masing, dan apa-apa di luar itu disebut selepas pemeriksaan. Sistem ducted dan tersorok, VRV dan VRF tidak ada dalam senarai, kerana ia bukan kerja yang kami ambil. Jika sesebuah bangunan mencampurkan jenis, kami menhargakan setiap jenis pada barisnya sendiri dan bukan mengambil purata.",
 
   segmentsEyebrow: "Siapa yang kami layani",
   segmentsTitle: "Dibina untuk bangunan, bukan tempahan sekali-sekala",
@@ -646,7 +646,7 @@ const zh: BulkPageCopy = {
   cardBulkTag: "已公布批量价",
   cardCustomTag: "25% 批量价",
   cardsFootnote:
-    "天花机、嵌入式、座地机与风管机按各自的价目行计算，因为工时更长。我们不会把壁挂机的价格套到天花机上。",
+    "天花机与座地机按各自的价目行计算，因为工时更长，我们不会把壁挂机的价格套到天花机上。风管机与隐藏式系统、VRV 与 VRF 不是我们接的工程 —— 没有价目行，因为我们不报这类工作。",
   cardsBasis: "标准壁挂机、单次上门、按台计价，并按每个已核准匹数区间分别列出。常规保养与化学清洗分别计价。",
 
   calculatorEyebrow: "预算规划",
@@ -665,7 +665,7 @@ const zh: BulkPageCopy = {
   calculatorCustomBody:
     "100 台起为 25% 折扣，最终金额以书面方案确认。把资料发给我们，我们会回一份书面方案。",
   calculatorNote:
-    "仅适用于已核准的壁挂机区间：1.0–1.5 匹、2.0–2.5 匹、3.0–3.5 匹。天花机、座地机与风管机，在知道实际组合后按各自价目报价。",
+    "仅适用于已核准的壁挂机区间：1.0–1.5 匹、2.0–2.5 匹、3.0–3.5 匹。天花机与座地机在知道实际组合后按各自价目行报价。风管机、隐藏式、VRV 与 VRF 系统不在我们的服务范围内。",
   calculatorCta: "索取这份报价",
 
   mixed: {
@@ -715,7 +715,7 @@ const zh: BulkPageCopy = {
   ],
   scopeEligibleTitle: "哪些机器适用公布的批量价",
   scopeEligibleBody:
-    "20–49 与 50–99 台的单价适用于每个已核准的壁挂机匹数区间 —— 1.0–1.5 匹、2.0–2.5 匹、3.0–3.5 匹 —— 各自按自身标准价扣相同的百分比。天花机、嵌入式、座地机与风管机按各自公布的行计价；超出范围的，看过现场后报价。一栋楼混合机型时，我们每种机型单独列价，不取平均。",
+    "20–49 与 50–99 台的单价适用于每个已核准的壁挂机匹数区间 —— 1.0–1.5 匹、2.0–2.5 匹、3.0–3.5 匹 —— 各自按自身标准价扣相同的百分比。天花机与座地机按各自公布的行计价；风管机与隐藏式系统、VRV 与 VRF 完全不在名单内，因为那不是我们接的工程。一栋楼混合机型时，我们每种机型单独列价，不取平均。",
 
   segmentsEyebrow: "服务对象",
   segmentsTitle: "为整栋物业设计，而不是为一次性预约",
@@ -849,7 +849,7 @@ const enFaqs: Faq[] = [
   {
     question: "Do you service commercial air-cond systems?",
     answer:
-      "We service wall-mounted and ceiling cassette units in commercial premises, including shops, offices, restaurants and clinics. Central plant, ducted and VRV systems are looked at case by case, and we will say plainly if a system is outside what we do.",
+      "We service wall-mounted, ceiling cassette and floor-standing units in commercial premises — shops, offices, restaurants and clinics. Ducted and concealed systems, central plant, VRV and VRF are outside what we do, and we will say so on the phone rather than after a site visit.",
   },
   {
     question: "Do you provide air-cond servicing for offices?",
@@ -977,7 +977,7 @@ const msFaqs: Faq[] = [
   {
     question: "Adakah anda menservis sistem aircond komersial?",
     answer:
-      "Kami menservis unit dinding dan cassette siling di premis komersial, termasuk kedai, pejabat, restoran dan klinik. Sistem pusat, ducted dan VRV dinilai satu per satu, dan kami akan beritahu terus jika sesuatu sistem di luar kemampuan kami.",
+      "Kami menservis unit dinding, cassette siling dan berdiri lantai di premis komersial — kedai, pejabat, restoran dan klinik. Sistem ducted dan tersorok, loji pusat, VRV dan VRF di luar bidang kami, dan kami akan berkata begitu di telefon dan bukan selepas lawatan tapak.",
   },
   {
     question: "Adakah anda menyediakan servis aircond untuk pejabat?",
@@ -1104,7 +1104,7 @@ const zhFaqs: Faq[] = [
   {
     question: "商业空调系统你们做吗？",
     answer:
-      "商业场所的壁挂机与天花机我们做，包括店铺、办公室、餐厅与诊所。中央冷源、风管机与 VRV 系统逐案评估；超出我们范围的系统，我们会直接说明。",
+      "商业场所的壁挂机、天花机与座地机我们做 —— 店铺、办公室、餐厅与诊所。风管机与隐藏式系统、中央冷源、VRV 与 VRF 不在我们范围内，我们会在电话里就说清楚，而不是看过现场才说。",
   },
   {
     question: "办公室空调保养你们提供吗？",

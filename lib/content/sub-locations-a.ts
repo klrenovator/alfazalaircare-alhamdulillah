@@ -69,9 +69,9 @@ export const SUB_LOCATIONS_A: SubLocationData[] = [
     name: "Bukit Bandaraya",
     kind: "bungalow",
     note: {
-      en: "Bungalows with multi-split and VRV systems, often installed when the house was rebuilt and rarely documented afterwards. On a first visit here we draw the pipe route before touching anything: a VRV branch controller is not somewhere to guess.",
-      ms: "Bungalow dengan sistem multi-split dan VRV, kerap dipasang semasa rumah dibina semula dan jarang didokumenkan selepasnya. Pada lawatan pertama di sini kami lakarkan laluan paip sebelum menyentuh apa-apa: pengawal cabang VRV bukan tempat untuk meneka.",
-      zh: "独立式配多联机和 VRV，多半是重建时装的，之后没人留下图纸。这里第一次上门，我们会先把管路画出来再动手 —— VRV 的分支控制器不是可以猜的地方。",
+      en: "Bungalows with small multi-split systems, often installed when the house was rebuilt and rarely documented afterwards. On a first visit here we draw the pipe route before touching anything: which outdoor unit feeds which room is not somewhere to guess. Whole-house VRV is not work we take.",
+      ms: "Bungalow dengan sistem multi-split kecil, kerap dipasang semasa rumah dibina semula dan jarang didokumenkan selepasnya. Pada lawatan pertama di sini kami lakarkan laluan paip sebelum menyentuh apa-apa: unit luar mana menyuap bilik mana bukan tempat untuk meneka. VRV seluruh rumah bukan kerja yang kami ambil.",
+      zh: "独立式配小型多联机，多半是重建时装的，之后没人留下图纸。这里第一次上门，我们会先把管路画出来再动手 —— 哪台室外机带哪个房间，不是可以猜的。整套 VRV 不是我们接的活。",
     },
   },
   {
@@ -212,9 +212,9 @@ export const SUB_LOCATIONS_A: SubLocationData[] = [
     name: "Ukay Heights",
     kind: "bungalow",
     note: {
-      en: "Bungalows on the slope with long runs down to the condenser and, on several plots, VRV. Elevation matters: a drain that was given fall by eye at the top of the slope is the reason a ceiling stains at the bottom of it.",
-      ms: "Bungalow di lereng dengan laluan panjang ke kondenser dan, pada beberapa plot, VRV. Ketinggian penting: saliran yang diberi kecerunan dengan mata di atas lereng itulah sebab siling berbekas di bawahnya.",
-      zh: "坡上的独立式，管路一路下到室外机，有几户还是 VRV。高差是关键：坡顶靠目测定的排水坡度，就是坡底天花板泛黄的原因。",
+      en: "Bungalows on the slope with long runs down to the condenser. Elevation matters: a drain that was given fall by eye at the top of the slope is the reason a ceiling stains at the bottom of it.",
+      ms: "Bungalow di lereng dengan laluan panjang ke kondenser. Ketinggian penting: saliran yang diberi kecerunan dengan mata di atas lereng itulah sebab siling berbekas di bawahnya.",
+      zh: "坡上的独立式，管路一路下到室外机。高差是关键：坡顶靠目测定的排水坡度，就是坡底天花板泛黄的原因。",
     },
   },
   {
@@ -311,9 +311,9 @@ export const SUB_LOCATIONS_A: SubLocationData[] = [
     name: "Jalan Burhanuddin Helmi",
     kind: "bungalow",
     note: {
-      en: "The other half of TTDI's bungalow streets: bigger plots, more units, and often a VRV with a single outdoor bank. On these the service is a checklist rather than a wash — every indoor head tested, every drain trap cleared, and the outdoor bank given room to breathe.",
-      ms: "Separuh lagi jalan bungalow TTDI: plot lebih besar, lebih banyak unit, dan kerap VRV dengan satu deretan luar. Pada unit begini servis ialah senarai semak dan bukan cucian — setiap kepala dalaman diuji, setiap perangkap saliran dibersihkan, dan deretan luar diberi ruang bernafas.",
-      zh: "TTDI 独立式街区的另一半：地块更大、机器更多，常常是一套 VRV 配一组外机。这类保养是清单活、不是洗刷活 —— 每台室内机都测、每个存水弯都通、外机那组留出散热空间。",
+      en: "The other half of TTDI's bungalow streets: bigger plots, more units, and often several splits on one outdoor bank. On these the service is a checklist rather than a wash — every indoor head tested, every drain trap cleared, and the outdoor bank given room to breathe.",
+      ms: "Separuh lagi jalan bungalow TTDI: plot lebih besar, lebih banyak unit, dan kerap beberapa split pada satu deretan luar. Pada unit begini servis ialah senarai semak dan bukan cucian — setiap kepala dalaman diuji, setiap perangkap saliran dibersihkan, dan deretan luar diberi ruang bernafas.",
+      zh: "TTDI 独立式街区的另一半：地块更大、机器更多，常常是几台分体机共用一组外机。这类保养是清单活、不是洗刷活 —— 每台室内机都测、每个存水弯都通、外机那组留出散热空间。",
     },
   },
 ];

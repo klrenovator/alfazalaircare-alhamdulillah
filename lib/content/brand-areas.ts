@@ -119,9 +119,9 @@ const BRAND_LOCAL: Record<string, Record<Locale, string>> = {
     zh: "约克是这里店铺和小办公室的老黄牛：结构简单、修得起，通常已经换过第二个水盘 —— 值不值得再撑一年，就看它。",
   },
   carrier: {
-    en: "Carrier here means commercial cassettes and ducted splits over shop floors and offices, where a failed drain pump stops trading rather than inconveniencing a bedroom.",
-    ms: "Carrier di sini bermaksud cassette komersial dan split bersalur di atas lantai kedai dan pejabat, di mana pam saliran yang rosak menghentikan perniagaan dan bukan sekadar menyusahkan bilik tidur.",
-    zh: "这里的开利是店铺和办公室上方的商用卡式机与风管机 —— 排水泵一坏，停的是生意，不是一间卧室。",
+    en: "Carrier here means commercial cassettes over shop floors and offices, where a failed drain pump stops trading rather than inconveniencing a bedroom.",
+    ms: "Carrier di sini bermaksud cassette komersial di atas lantai kedai dan pejabat, di mana pam saliran yang rosak menghentikan perniagaan dan bukan sekadar menyusahkan bilik tidur.",
+    zh: "这里的开利是店铺和办公室上方的商用天花机 —— 排水泵一坏，停的是生意，不是一间卧室。",
   },
   gree: {
     en: "Gree arrived here on price, and the population is young and light: the common failures are the outdoor board and a fan bearing, both cheap enough that repair usually wins over replacement.",

@@ -45,10 +45,10 @@ const post: BlogPost = {
         ],
       },
       {
-        heading: "Cassettes and ducted systems need different attention",
+        heading: "Cassettes and wall units need different attention",
         paragraphs: [
           "Ceiling cassettes have a condensate pump — a small device that lifts water to the drain instead of relying on gravity. When it fails, the water goes into the ceiling, not onto the floor, and you find out when the plaster stains.",
-          "Ducted systems hide the coil and the drain behind a ceiling, so a leak is invisible until it is expensive. That is an argument for scheduled drain testing rather than reactive calls, and for access panels being where they were promised.",
+          "A cassette hides the coil and the drain behind a ceiling panel, so a leak is invisible until it is expensive. That is an argument for scheduled drain testing rather than reactive calls, and for access panels being where they were promised. Ducted and concealed systems, VRV and VRF we do not take, so the commercial work here is cassettes, ceiling-suspended and wall units.",
         ],
       },
       {
@@ -125,10 +125,10 @@ const post: BlogPost = {
         ],
       },
       {
-        heading: "Cassette dan sistem ducted perlukan perhatian berbeza",
+        heading: "Cassette dan unit dinding perlukan perhatian berbeza",
         paragraphs: [
           "Cassette siling mempunyai pam kondensat — peranti kecil yang menaikkan air ke saliran dan bukan bergantung pada graviti. Apabila ia gagal, air masuk ke siling, bukan ke lantai, dan anda tahu apabila plaster berbekas.",
-          "Sistem ducted menyembunyikan gegelung dan saliran di sebalik siling, jadi kebocoran tidak kelihatan sehingga mahal. Itu hujah untuk ujian saliran berjadual dan bukan panggilan reaktif, serta panel akses yang benar-benar di tempat yang dijanjikan.",
+          "Cassette menyembunyikan gegelung dan saliran di sebalik panel siling, jadi kebocoran tidak kelihatan sehingga mahal. Itu hujah untuk ujian saliran berjadual dan bukan panggilan reaktif, serta panel akses yang benar-benar di tempat yang dijanjikan. Sistem bersalur dan tersorok, VRV dan VRF tidak kami ambil, jadi kerja komersial di sini ialah cassette, gantung siling dan unit dinding.",
         ],
       },
       {
@@ -205,10 +205,10 @@ const post: BlogPost = {
         ],
       },
       {
-        heading: "卡式机和风管机要另眼相看",
+        heading: "天花机和壁挂机要另眼相看",
         paragraphs: [
           "天花卡式机有一个冷凝水提升泵 —— 小东西，把水往上送到排水管，不靠重力。它一坏，水进的是天花板，不是地板，等您发现时是石膏板上的黄印。",
-          "风管机把盘管和排水藏在吊顶里，漏水在变贵之前看不见。这就是「按计划试排水」而不是「等它漏」的理由，也是「检修口要在当初答应的位置」的理由。",
+          "天花机把盘管和排水藏在吊顶面板后，漏水在变贵之前看不见。这就是「按计划试排水」而不是「等它漏」的理由，也是「检修口要在当初答应的位置」的理由。风管机与隐藏式系统、VRV 与 VRF 我们不接，所以这里的商用活是天花机、吊顶机和壁挂机。",
         ],
       },
       {

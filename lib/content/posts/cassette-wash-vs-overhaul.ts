@@ -305,7 +305,7 @@ const post: BlogPost = {
   related: {
     services: ["chemicalWash", "chemicalOverhaul", "commercial"],
     problems: ["ceilingStain", "waterLeaking", "drainPump"],
-    posts: ["chemical-wash-vs-overhaul", "ceiling-cassette-vs-ducted"],
+    posts: ["chemical-wash-vs-overhaul", "drain-pump-vs-gravity-drain"],
   },
 };
 

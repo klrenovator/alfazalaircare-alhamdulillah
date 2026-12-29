@@ -46,9 +46,9 @@ export const SUB_LOCATIONS_B: SubLocationData[] = [
     name: "Damansara Heights",
     kind: "bungalow",
     note: {
-      en: "Bungalows with multi-split and ducted systems and plant that was specified properly when the house was built. On these, records matter more than tools: we photograph the plant, note the pressures and keep them, so the next visit starts from data rather than from zero.",
-      ms: "Bungalow dengan sistem multi-split dan bersalur serta loji yang ditentukan dengan betul semasa rumah dibina. Pada unit begini, rekod lebih penting daripada alat: kami mengambil gambar loji, mencatat tekanan dan menyimpannya, supaya lawatan seterusnya bermula dengan data dan bukan dari kosong.",
-      zh: "独立式配多联机和风管机，建房时的设备规格就定得规矩。这类机器，记录比工具重要：拍设备、记压力、留档，下一次上门是从数据开始，不是从零开始。",
+      en: "Bungalows with small multi-split systems and plant that was specified properly when the house was built. On these, records matter more than tools: we photograph the plant, note the pressures and keep them, so the next visit starts from data rather than from zero.",
+      ms: "Bungalow dengan sistem multi-split kecil serta loji yang ditentukan dengan betul semasa rumah dibina. Pada unit begini, rekod lebih penting daripada alat: kami mengambil gambar loji, mencatat tekanan dan menyimpannya, supaya lawatan seterusnya bermula dengan data dan bukan dari kosong.",
+      zh: "独立式配小型多联机，建房时的设备规格就定得规矩。这类机器，记录比工具重要：拍设备、记压力、留档，下一次上门是从数据开始，不是从零开始。",
     },
   },
   {
@@ -189,9 +189,9 @@ export const SUB_LOCATIONS_B: SubLocationData[] = [
     name: "Dataran Sunway",
     kind: "shoplot",
     note: {
-      en: "Purpose-built office blocks over the shop row, let floor by floor. Cooling here is ducted or cassette over a ceiling that also holds the lighting load, so a unit that cannot keep up is often a ceiling-full-of-heat problem before it is a gas problem.",
-      ms: "Blok pejabat yang dibina khas di atas deretan kedai, disewa tingkat demi tingkat. Penyejukan di sini bersalur atau cassette di bawah siling yang juga menampung beban lampu, jadi unit yang tidak mampu mengejar selalunya masalah haba siling sebelum masalah gas.",
-      zh: "店铺上方专门建的办公楼层，一层一层租。这里的冷气是风管或卡式，吊顶里同时塞着灯的热量 —— 机器跟不上时，先是吊顶太热的问题，再才是雪种的问题。",
+      en: "Purpose-built office blocks over the shop row, let floor by floor. Cooling here is cassettes over a ceiling that also holds the lighting load, so a unit that cannot keep up is often a ceiling-full-of-heat problem before it is a gas problem.",
+      ms: "Blok pejabat yang dibina khas di atas deretan kedai, disewa tingkat demi tingkat. Penyejukan di sini cassette di bawah siling yang juga menampung beban lampu, jadi unit yang tidak mampu mengejar selalunya masalah haba siling sebelum masalah gas.",
+      zh: "店铺上方专门建的办公楼层，一层一层租。这里的冷气是天花机，吊顶里同时塞着灯的热量 —— 机器跟不上时，先是吊顶太热的问题，再才是雪种的问题。",
     },
   },
   {

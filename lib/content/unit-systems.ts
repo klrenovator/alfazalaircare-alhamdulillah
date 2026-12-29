@@ -189,7 +189,7 @@ export const unitSystemCopy: Record<UnitSystemKey, Record<Locale, UnitSystemCopy
         {
           question: "Do you service wall-mounted units in 4 HP or 5 HP?",
           answer:
-            "No. Wall-mounted split units are not manufactured above 3.5 HP, so a wall-mounted 4 HP or 5 HP unit does not exist. If you need servicing above that capacity, the equipment is a ceiling cassette, floor-standing or ducted system, and we quote those from their own rows.",
+            "No. Wall-mounted split units are not manufactured above 3.5 HP, so a wall-mounted 4 HP or 5 HP unit does not exist. If you need servicing above that capacity, the equipment is a ceiling cassette or a floor-standing unit, and we quote those from their own rows. Ducted and concealed systems are outside what we take.",
         },
         {
           question: "How often should a wall unit be chemically washed?",
@@ -312,7 +312,7 @@ export const unitSystemCopy: Record<UnitSystemKey, Record<Locale, UnitSystemCopy
         {
           question: "Adakah anda menyervis unit dinding 4 HP atau 5 HP?",
           answer:
-            "Tidak. Unit pisah dinding tidak dikilangkan melebihi 3.5 HP, jadi unit dinding 4 HP atau 5 HP tidak wujud. Jika kapasiti lebih besar diperlukan, peralatan itu ialah cassette siling, berdiri lantai atau bersalur, dan kami sebut harga daripada barisnya sendiri.",
+            "Tidak. Unit pisah dinding tidak dikilangkan melebihi 3.5 HP, jadi unit dinding 4 HP atau 5 HP tidak wujud. Jika kapasiti lebih besar diperlukan, peralatan itu ialah cassette siling atau berdiri lantai, dan kami sebut harga daripada barisnya sendiri. Sistem bersalur dan tersorok di luar bidang kami.",
         },
         {
           question: "Berapa kerap cuci kimia perlu dilakukan?",
@@ -383,7 +383,7 @@ export const unitSystemCopy: Record<UnitSystemKey, Record<Locale, UnitSystemCopy
         "零件：电容、风扇电机、电路板或压缩机，先报价并获你确认后才订购。",
         "标准安装额度以外的铜管、电缆、线槽或打墙。",
         "移机：等于拆机 + 安装 + 每次 RM 50 运输费。",
-        "天花板、风管或任何建筑装修工程。",
+        "天花板工程、风管或任何建筑装修工程。风管本身不是我们安装的。",
       ],
       flowTitle: "一次上门怎么进行",
       flow: [
@@ -404,7 +404,7 @@ export const unitSystemCopy: Record<UnitSystemKey, Record<Locale, UnitSystemCopy
       faqTitle: "壁挂机保养常见问题",
       faqs: [
         { question: "壁挂机保养多少钱？", answer: "常规保养：1.0–1.5 HP RM 120、2.0–2.5 HP RM 140、3.0–3.5 HP RM 170。化学清洗依次为 RM 160、RM 210、RM 250。以上为每台、每次上门，动工前书面确认。" },
-        { question: "你们保养 4 HP 或 5 HP 的壁挂机吗？", answer: "不。壁挂式分体机没有 3.5 HP 以上的机型，所以 4 HP、5 HP 壁挂机并不存在。需要更大匹数的设备通常是天花卡式、立式或风管机，我们按各自的价目行报价。" },
+        { question: "你们保养 4 HP 或 5 HP 的壁挂机吗？", answer: "不。壁挂式分体机没有 3.5 HP 以上的机型，所以 4 HP、5 HP 壁挂机并不存在。需要更大匹数的设备通常是天花机或座地机，我们按各自的价目行报价。风管机与隐藏式系统不在我们范围内。" },
         { question: "多久要做一次化学清洗？", answer: "卧室每六到十二个月；厨房、刚装修的空间或连续运转的机器每六个月。如果洗过仍不冷，正确做法是化学大修，而不是再洗一次。" },
         { question: "常规保养和化学清洗有什么不同？", answer: "常规保养清洗够得到的地方：滤网、风轮、排水盘，并冲洗两侧盘管。化学清洗用药剂处理盘管、把污垢随水排出，并彻底清理风轮与水盘。清洗去除已附着的污垢，保养维持本来就不太脏的机器。" },
         { question: "办公室或店铺的壁挂机也做吗？", answer: "做。住家、办公室、店铺、诊所、小型仓库都在我们的服务范围。不能在营业时间断冷的场所，我们安排在开店前或打烊后。" },
@@ -485,7 +485,7 @@ export const unitSystemCopy: Record<UnitSystemKey, Record<Locale, UnitSystemCopy
         "Refrigerant — leak-checked first, then charged per PSI actually used.",
         "Parts — PCB, fan motor, valve or compressor, quoted before ordering.",
         "Ceiling works — cutting, patching, re-painting or re-hanging tiles.",
-        "Ducted, VRV or central plant servicing — quoted separately after a site survey.",
+        "Ducted, VRV or central plant servicing — not work we take, so there is nothing to quote.",
       ],
       flowTitle: "How a cassette visit runs",
       flow: [
@@ -596,7 +596,7 @@ export const unitSystemCopy: Record<UnitSystemKey, Record<Locale, UnitSystemCopy
         "Gas penyejuk — diperiksa kebocoran dahulu, kemudian dicaj mengikut PSI yang digunakan.",
         "Alat ganti — PCB, motor kipas, injap atau kompresor, disebut harga sebelum dipesan.",
         "Kerja siling — memotong, menampal, mengecat semula atau menggantung panel.",
-        "Servis bersalur, VRV atau loji pusat — disebut harga berasingan selepas tinjauan tapak.",
+        "Servis bersalur, VRV atau loji pusat — bukan kerja yang kami ambil, jadi tiada apa untuk disebut.",
       ],
       flowTitle: "Cara lawatan cassette berjalan",
       flow: [
@@ -671,7 +671,7 @@ export const unitSystemCopy: Record<UnitSystemKey, Record<Locale, UnitSystemCopy
         "冷媒：先查漏，再按实际使用的 PSI 计费。",
         "零件：电路板、风机电机、阀门或压缩机，订购前报价。",
         "天花板工程：开孔、补板、重新油漆或重挂天花板。",
-        "风管机、VRV 或中央系统：现场勘查后单独报价。",
+        "风管机、VRV 或中央系统：不是我们接的工程，也就没有价可报。",
       ],
       flowTitle: "卡式机上门怎么进行",
       flow: [

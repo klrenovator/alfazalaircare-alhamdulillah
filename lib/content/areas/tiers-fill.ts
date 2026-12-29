@@ -840,7 +840,7 @@ export const kampungAttap: AreaContent = {
       },
       {
         title: "Ceilings that cannot hide a cassette",
-        body: "Original timber joists mean a recessed unit has nowhere to go without structural work. The usual solution is a high-wall unit or a ducted unit run above the joists, and each has a different cost that is worth quoting before anyone cuts.",
+        body: "Original timber joists mean a recessed unit has nowhere to go without structural work. The practical answer is a high-wall unit, priced from the approved wall-mounted rows. Running ductwork above the joists is someone else's job — ducted work is outside what we take — and the cost difference is worth knowing before anyone cuts.",
       },
       {
         title: "Single-phase supply at its limit",
@@ -854,7 +854,7 @@ export const kampungAttap: AreaContent = {
       },
       {
         title: "Siling yang tidak boleh menyembunyikan cassette",
-        body: "Gelegar kayu asal bermakna unit tenggelam tiada tempat tanpa kerja struktur. Penyelesaian biasa ialah unit dinding tinggi atau unit berdukting di atas gelegar, dan setiap satu mempunyai kos berbeza yang wajar disebut sebelum sesiapa memotong.",
+        body: "Gelegar kayu asal bermakna unit tenggelam tiada tempat tanpa kerja struktur. Jawapan praktikalnya ialah unit dinding tinggi, dihargakan daripada baris unit dinding yang diluluskan. Menjalankan salur di atas gelegar ialah kerja pihak lain — kerja bersalur di luar bidang kami — dan perbezaan kos itu wajar diketahui sebelum sesiapa memotong.",
       },
       {
         title: "Bekalan fasa tunggal pada hadnya",
@@ -868,7 +868,7 @@ export const kampungAttap: AreaContent = {
       },
       {
         title: "藏不下嵌入式机的天花板",
-        body: "原木搁栅意味着想装嵌入式机就得动结构。通常的解法是高墙机、或者在搁栅上方走风管机 —— 两者价钱不同，值得在任何人开始锯之前先报清楚。",
+        body: "原木搁栅意味着想装嵌入式机就得动结构。实际的做法是高墙机，按已核准的壁挂机价目行报。在搁栅上方走风管是别人接的活 —— 风管工程不在我们范围内 —— 但这个差价值得在任何人开始锯之前先弄清楚。",
       },
       {
         title: "贴着上限的单相进线",

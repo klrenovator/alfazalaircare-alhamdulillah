@@ -153,7 +153,7 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
       excludedTitle: "What this page does not cover",
       excluded: [
         "Kitchen exhaust hoods and ductwork — a different trade, and not something we clean.",
-        "Ducted, VRV and central chilled-water systems — these are quoted after a site survey rather than at a published rate.",
+        "Ducted, VRV and central chilled-water systems — not work we take, so there is no rate and no survey; we say no on the phone.",
         "Electrical rewiring, DB upgrades and ceiling structural work — reported when found, not carried out by us.",
       ],
       priceTitle: "Where the figures come from",
@@ -287,7 +287,7 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
       excludedTitle: "Apa yang tidak diliputi halaman ini",
       excluded: [
         "Hood dan saluran ekzos dapur — kerja tukang lain, dan bukan sesuatu yang kami cuci.",
-        "Sistem ducted, VRV dan air sejuk berpusat — ini disebut harga selepas tinjauan tapak, bukan pada kadar yang diterbitkan.",
+        "Sistem ducted, VRV dan air sejuk berpusat — bukan kerja yang kami ambil, jadi tiada kadar dan tiada tinjauan; kami berkata tidak di telefon.",
         "Pendawaian elektrik, naik taraf DB dan kerja struktur siling — dilaporkan apabila ditemui, tidak dilakukan oleh kami.",
       ],
       priceTitle: "Dari mana angka ini datang",
@@ -421,7 +421,7 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
       excludedTitle: "这一页不包含什么",
       excluded: [
         "厨房抽油烟罩与风管 —— 属于另一个工种，我们不做。",
-        "风管机、VRV 与中央冷冻水系统 —— 这些在实地勘查后报价，不按公布单价计。",
+        "风管机、VRV 与中央冷冻水系统 —— 不是我们接的工程，所以既没有单价，也不做勘查；电话里就直接说不做。",
         "电气重新布线、配电箱升级、吊顶结构工程 —— 发现后记录报告，不由我们施工。",
       ],
       priceTitle: "这些数字出自哪里",
@@ -552,7 +552,7 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
       ],
       excludedTitle: "Outside this page",
       excluded: [
-        "Chilled-water systems, cooling towers, VRV and ducted plants — quoted after a survey, not at a published rate.",
+        "Chilled-water systems, cooling towers, VRV and ducted plant — not work we take, so there is no published rate to quote from.",
         "Lift, fire and electrical services — reported when we see something, never touched by us.",
         "Structural work, ceiling replacement and re-grouting around a leak that turns out to be building fabric.",
       ],
@@ -686,7 +686,7 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
       ],
       excludedTitle: "Di luar halaman ini",
       excluded: [
-        "Sistem air sejuk, menara penyejuk, VRV dan loji ducted — disebut harga selepas tinjauan, bukan pada kadar yang diterbitkan.",
+        "Sistem air sejuk, menara penyejuk, VRV dan loji ducted — bukan kerja yang kami ambil, jadi tiada kadar diterbitkan untuk disebut.",
         "Perkhidmatan lif, kebakaran dan elektrik — dilaporkan apabila kami nampak, tidak pernah disentuh oleh kami.",
         "Kerja struktur, penggantian siling dan penggilingan semula di sekeliling kebocoran yang ternyata masalah fabrik bangunan.",
       ],
@@ -819,7 +819,7 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
       ],
       excludedTitle: "本页不涉及",
       excluded: [
-        "冷冻水系统、冷却塔、VRV 与风管机组 —— 勘查后报价，不按公布单价。",
+        "冷冻水系统、冷却塔、VRV 与风管机组 —— 不是我们接的工程，所以没有可报的公布单价。",
         "电梯、消防与电气服务 —— 看到了会记录，但绝不由我们动手。",
         "结构工程、更换吊顶，以及查出来其实是建筑本体问题的漏水修补。",
       ],
@@ -953,7 +953,7 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
       excluded: [
         "Drilling, bracket changes and relocation — approved separately, and often restricted by the block's by-laws.",
         "Ceiling or wall repairs after a leak that turns out to be building fabric rather than the drain line.",
-        "Ducted and VRV systems in newer high-end blocks — quoted after a survey.",
+        "Ducted and VRV systems in newer high-end blocks — outside what we take, and quoted by nobody here.",
       ],
       priceTitle: "Where a block's figures come from",
       priceBody:
@@ -1084,7 +1084,7 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
       excluded: [
         "Menebuk, menukar braket dan memindahkan unit — diluluskan berasingan, dan sering dihadkan oleh undang-undang kecil blok.",
         "Pembaikan siling atau dinding selepas kebocoran yang ternyata fabrik bangunan dan bukan saluran air.",
-        "Sistem ducted dan VRV di blok mewah baharu — disebut harga selepas tinjauan.",
+        "Sistem ducted dan VRV di blok mewah baharu — di luar apa yang kami ambil, dan tiada sesiapa di sini menyebutnya.",
       ],
       priceTitle: "Dari mana angka sesebuah blok datang",
       priceBody:
@@ -1215,7 +1215,7 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
       excluded: [
         "钻孔、换支架与移机 —— 另行核准，且常受大楼规约限制。",
         "查出来是建筑本体而非排水管造成的漏水，其后的天花板或墙面修补。",
-        "新式高端公寓的风管机与 VRV —— 勘查后报价。",
+        "新式高端公寓的风管机与 VRV —— 不在我们承接的范围内，这里没有人报这类价。",
       ],
       priceTitle: "一栋楼的数字从哪里来",
       priceBody:
@@ -1312,7 +1312,7 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
         },
         {
           title: "The plant we do not touch",
-          body: "Larger hotels run chilled water, ducted or VRV systems. Those are quoted after a survey and are not part of a published per-unit rate — better said at the start than discovered at the invoice.",
+          body: "Larger hotels run chilled water, ducted or VRV systems. Those are outside what we take: no per-unit rate, no survey, and better said at the start than discovered at the invoice.",
         },
       ],
       workTitle: "How the work fits the rooms",
@@ -1345,7 +1345,7 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
       ],
       excludedTitle: "Outside a standard visit",
       excluded: [
-        "Chilled-water fan coil units, ducted systems and VRV — survey and quotation, not a published rate.",
+        "Chilled-water fan coil units, ducted systems and VRV — outside what we take, not a published rate.",
         "Kitchen exhaust and grease duct cleaning — a different trade entirely.",
         "Electrical faults inside the wall, DB work and ceiling repairs after a leak.",
       ],
@@ -1394,7 +1394,7 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
         {
           question: "Do you handle ducted or VRV systems?",
           answer:
-            "We quote them after a survey rather than at a published rate, and we will say plainly if the work is outside what we do well. A hotel is better served by an honest no than a cheap first visit.",
+            "No. Ducted, VRV and central chilled-water systems are outside what we do, and there is no published rate because we do not quote that work. A hotel is better served by an honest no than a cheap first visit.",
         },
         {
           question: "What paperwork does a hotel get?",
@@ -1443,7 +1443,7 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
         },
         {
           title: "Loji yang tidak kami sentuh",
-          body: "Hotel lebih besar menggunakan sistem air sejuk, ducted atau VRV. Itu disebut harga selepas tinjauan dan bukan sebahagian daripada kadar seunit yang diterbitkan — lebih baik dinyatakan di awal daripada ditemui pada invois.",
+          body: "Hotel lebih besar menggunakan sistem air sejuk, ducted atau VRV. Itu di luar apa yang kami ambil: tiada kadar seunit, tiada tinjauan, dan lebih baik dinyatakan di awal daripada ditemui pada invois.",
         },
       ],
       workTitle: "Bagaimana kerja dimuatkan ke dalam bilik",
@@ -1476,7 +1476,7 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
       ],
       excludedTitle: "Di luar lawatan standard",
       excluded: [
-        "Unit gegelung kipas air sejuk, sistem ducted dan VRV — tinjauan dan sebut harga, bukan kadar yang diterbitkan.",
+        "Unit gegelung kipas air sejuk, sistem ducted dan VRV — di luar apa yang kami ambil, bukan kadar yang diterbitkan.",
         "Pembersihan ekzos dapur dan saluran gris — kerja tukang lain sepenuhnya.",
         "Kerosakan elektrik di dalam dinding, kerja DB dan pembaikan siling selepas kebocoran.",
       ],
@@ -1525,7 +1525,7 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
         {
           question: "Adakah sistem ducted atau VRV diambil?",
           answer:
-            "Kami menyebut harga selepas tinjauan dan bukan pada kadar yang diterbitkan, dan kami akan berkata terus jika kerja itu di luar kemampuan kami. Hotel lebih baik diberi 'tidak' yang jujur daripada lawatan pertama yang murah.",
+            "Tidak. Sistem ducted, VRV dan air sejuk berpusat di luar bidang kami, dan tiada kadar diterbitkan kerana kami tidak menyebut kerja itu. Hotel lebih baik diberi 'tidak' yang jujur daripada lawatan pertama yang murah.",
         },
         {
           question: "Dokumen apa yang diterima hotel?",
@@ -1573,7 +1573,7 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
         },
         {
           title: "我们不碰的机房",
-          body: "较大的酒店跑冷冻水、风管或 VRV。这些勘查后报价，不在公布的单台价里 —— 一开始就说清楚，总比在发票上才发现好。",
+          body: "较大的酒店跑冷冻水、风管或 VRV。这些不在我们承接的范围内：没有单台价，也不做勘查 —— 一开始就说清楚，总比在发票上才发现好。",
         },
       ],
       workTitle: "工作怎么塞进房间窗口",
@@ -1605,7 +1605,7 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
       ],
       excludedTitle: "标准上门之外",
       excluded: [
-        "冷冻水风机盘管、风管系统与 VRV —— 勘查报价，不按公布单价。",
+        "冷冻水风机盘管、风管系统与 VRV —— 不在我们承接的范围内，也没有公布单价。",
         "厨房排烟罩与油污风管清洗 —— 完全是另一个工种。",
         "墙内电气故障、配电箱作业，以及漏水之后的天花板修补。",
       ],
@@ -1654,7 +1654,7 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
         {
           question: "风管机或 VRV 你们做吗？",
           answer:
-            "这类我们勘查后报价，不在公布单价里；如果确实超出我们擅长的范围，我们会直接说。对酒店来说，诚实的「不做」比一次便宜的初访更有价值。",
+            "不做。风管机、VRV 与中央冷冻水系统不在我们范围内，也没有公布单价，因为我们不报这类工作。对酒店来说，诚实的「不做」比一次便宜的初访更有价值。",
         },
         {
           question: "酒店会拿到什么文件？",
@@ -1738,7 +1738,7 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
       excludedTitle: "Outside this page",
       excluded: [
         "Kitchen exhaust hoods, grease filters and duct cleaning — a different trade, and a fire-safety one.",
-        "Ducted and VRV systems over a large dining floor — survey and quotation.",
+        "Ducted and VRV systems over a large dining floor — not work we take.",
         "Repairs to ceiling boards or paint after a drain leak that has already stained them.",
       ],
       priceTitle: "Where a restaurant's figures come from",
@@ -1870,7 +1870,7 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
       excludedTitle: "Di luar halaman ini",
       excluded: [
         "Hood ekzos dapur, penapis gris dan pembersihan saluran — bidang lain, dan berkaitan keselamatan kebakaran.",
-        "Sistem ducted dan VRV di ruang makan besar — tinjauan dan sebut harga.",
+        "Sistem ducted dan VRV di ruang makan besar — bukan kerja yang kami ambil.",
         "Pembaikan papan siling atau cat selepas kebocoran saliran yang sudah membekas.",
       ],
       priceTitle: "Dari mana angka restoran datang",
@@ -2001,7 +2001,7 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
       excludedTitle: "本页不涉及",
       excluded: [
         "厨房烟罩、隔油网与风管清洗 —— 另一个工种，而且涉及防火。",
-        "大面积餐区的风管机与 VRV —— 勘查后报价。",
+        "大面积餐区的风管机与 VRV —— 不是我们接的工程。",
         "排水漏过之后已经留下水渍的天花板或油漆修补。",
       ],
       priceTitle: "餐厅的数字从哪里来",
@@ -2098,8 +2098,8 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
           body: "Shops run wall splits and small cassettes, often one or two per lot. Those are priced per unit like any other unit — the tenancy decides who pays, not what it costs.",
         },
         {
-          title: "The plant we quote, not rate",
-          body: "Chilled water, ducted distribution and VRV are common in malls and are surveyed and quoted, never quoted at a published per-unit rate. Where a mall's plant is central, this page is about the split units around it.",
+          title: "The plant we hand back",
+          body: "Chilled water, ducted distribution and VRV are common in malls — and they are not work we take. There is no published rate and no survey: we say no, and if a mall's cooling is central, this page is about the split units and cassettes around it.",
         },
       ],
       workTitle: "How mall works are coordinated",
@@ -2132,7 +2132,7 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
       ],
       excludedTitle: "Outside this page",
       excluded: [
-        "Chilled-water plant, cooling towers, ducted distribution and VRV — surveyed and quoted separately.",
+        "Chilled-water plant, cooling towers, ducted distribution and VRV — not our work, and not quoted at all.",
         "Escalators, lifts, fire systems and electrical infrastructure — not our trades.",
         "Shopfront joinery, ceiling tiles and repairs to the lot itself, which stay with the tenant's fit-out contractor.",
       ],
@@ -2181,7 +2181,7 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
         {
           question: "What about the central plant?",
           answer:
-            "Chilled water, ducted and VRV systems are surveyed and quoted rather than priced per unit. If a mall's cooling is central, we say so and quote the split units around it.",
+            "Chilled water, ducted and VRV systems are outside what we take, so there is no per-unit price and no survey. If a mall's cooling is central, we say so and quote only the split units around it.",
         },
         {
           question: "What documents do you provide for permits?",
@@ -2232,8 +2232,8 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
           body: "Kedai menggunakan unit dinding dan cassette kecil, selalunya satu atau dua setiap lot. Itu dinilai seunit seperti unit lain — perjanjian sewa menentukan siapa membayar, bukan berapa kosnya.",
         },
         {
-          title: "Loji yang kami sebut harga, bukan kadar",
-          body: "Air sejuk, pengagihan ducted dan VRV lazim di pusat beli-belah dan ditinjau serta disebut harga, tidak pernah pada kadar seunit yang diterbitkan. Jika loji pusat berpusat, halaman ini tentang unit pisah di sekelilingnya.",
+          title: "Loji yang kami pulangkan kepada orang lain",
+          body: "Air sejuk, pengagihan ducted dan VRV lazim di pusat beli-belah — dan ia bukan kerja yang kami ambil. Tiada kadar diterbitkan dan tiada tinjauan: kami berkata tidak, dan jika penyejukan pusat berpusat, halaman ini tentang unit pisah serta cassette di sekelilingnya.",
         },
       ],
       workTitle: "Bagaimana kerja pusat diselaraskan",
@@ -2266,7 +2266,7 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
       ],
       excludedTitle: "Di luar halaman ini",
       excluded: [
-        "Loji air sejuk, menara penyejuk, pengagihan ducted dan VRV — ditinjau dan disebut harga secara berasingan.",
+        "Loji air sejuk, menara penyejuk, pengagihan ducted dan VRV — bukan kerja kami, dan tidak disebut langsung.",
         "Eskalator, lif, sistem kebakaran dan infrastruktur elektrik — bukan bidang kami.",
         "Pertukangan hadapan kedai, jubin siling dan pembaikan lot itu sendiri, yang kekal dengan kontraktor fit-out penyewa.",
       ],
@@ -2316,7 +2316,7 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
         {
           question: "Bagaimana dengan loji pusat?",
           answer:
-            "Sistem air sejuk, ducted dan VRV ditinjau dan disebut harga dan bukan dinilai seunit. Jika penyejukan pusat berpusat, kami nyatakan dan sebut harga untuk unit pisah di sekelilingnya.",
+            "Sistem air sejuk, ducted dan VRV di luar apa yang kami ambil, jadi tiada harga seunit dan tiada tinjauan. Jika penyejukan pusat berpusat, kami nyatakan dan sebut harga hanya untuk unit pisah di sekelilingnya.",
         },
         {
           question: "Dokumen apa yang disediakan untuk permit?",
@@ -2366,8 +2366,8 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
           body: "店铺用壁挂机与小卡式机，大多一户一两台。按台计价，和其他机器一样 —— 租约决定谁付钱，不决定多少钱。",
         },
         {
-          title: "只勘查报价、不按单价的机房",
-          body: "冷冻水、风管送风与 VRV 在商场很常见，我们勘查后报价，绝不套用公布的单台价。如果商场的冷源是集中式的，这一页讲的是它周围的那些分体机。",
+          title: "交给别人做的机房",
+          body: "冷冻水、风管送风与 VRV 在商场很常见 —— 而这些不是我们接的工程。没有公布单价，也不做勘查：我们直接说不；如果商场的冷源是集中式的，这一页讲的是它周围的分体机与天花机。",
         },
       ],
       workTitle: "商场作业怎么协调",
@@ -2398,7 +2398,7 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
       ],
       excludedTitle: "本页不涉及",
       excluded: [
-        "冷冻水机房、冷却塔、风管送风与 VRV —— 单独勘查报价。",
+        "冷冻水机房、冷却塔、风管送风与 VRV —— 不是我们的活，完全不报价。",
         "扶梯、电梯、消防与电气基础设施 —— 不是我们的工种。",
         "店面木作、吊顶板与店铺本身的修补，仍归租户的装修承包商。",
       ],
@@ -2447,7 +2447,7 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
         {
           question: "中央机房怎么算？",
           answer:
-            "冷冻水、风管与 VRV 系统勘查后报价，不按台计。如果商场是集中冷源，我们会说明，并只报周围分体机的价。",
+            "冷冻水、风管与 VRV 系统不在我们承接的范围内，所以既没有单台价，也不做勘查。如果商场是集中冷源，我们会说明，并只报周围分体机的价。",
         },
         {
           question: "办证需要什么文件？",
@@ -2531,7 +2531,7 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
       ],
       excludedTitle: "Outside a standard visit",
       excluded: [
-        "Ducted and VRV systems in newer mall lots — survey and quotation.",
+        "Ducted and VRV systems in newer mall lots — not work we take.",
         "Electrical work, wiring and DB upgrades — reported, not carried out by us.",
         "Ceiling repairs after a drain leak, which usually belong to the landlord's contractor.",
       ],
@@ -2662,7 +2662,7 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
       ],
       excludedTitle: "Di luar lawatan standard",
       excluded: [
-        "Sistem ducted dan VRV di lot pusat beli-belah baharu — tinjauan dan sebut harga.",
+        "Sistem ducted dan VRV di lot pusat beli-belah baharu — bukan kerja yang kami ambil.",
         "Kerja elektrik, pendawaian dan naik taraf DB — dilaporkan, tidak dilakukan oleh kami.",
         "Pembaikan siling selepas kebocoran saliran, yang biasanya milik kontraktor tuan tanah.",
       ],
@@ -2793,7 +2793,7 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
       ],
       excludedTitle: "标准上门之外",
       excluded: [
-        "较新商场铺位的风管机与 VRV —— 勘查后报价。",
+        "较新商场铺位的风管机与 VRV —— 不是我们接的工程。",
         "电气作业、布线、配电箱升级 —— 记录报告，不由我们施工。",
         "排水漏过后的吊顶修补，通常归业主的承包商。",
       ],
@@ -2871,12 +2871,12 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
     en: {
       title: "Factory Aircond Maintenance",
       description:
-        "Factory air-cond maintenance where the load is heat and the constraint is a shutdown window: office blocks and control rooms, with ducted plant quoted, not priced.",
+        "Factory air-cond maintenance where the load is heat and the constraint is a shutdown window: office blocks and control rooms priced per unit, while ducted plant stays outside what we take.",
       eyebrow: "Segment · factories and workshops",
       h1: "Factory air-cond maintenance, planned around production",
       lead: "In a factory the air-cond is rarely cooling people who are sitting still. It is cooling an office block above the floor, a control room, a QC lab or a rest area — and the machine that matters is the one that stops production when it fails.",
       intro: [
-        "Factory work splits in two. The offices, the guardhouse, the canteen and the meeting rooms run ordinary wall splits and cassettes at the published rates. The production floor is usually a different animal: ducted units, evaporative cooling, spot coolers or nothing at all, and much of it is surveyed and quoted rather than priced per unit.",
+        "Factory work splits in two. The offices, the guardhouse, the canteen and the meeting rooms run ordinary wall splits and cassettes at the published rates. The production floor is usually a different animal: ducted units, air handling units, spot coolers or nothing at all, and that half is not work we take — no rate, no survey.",
         "This page is honest about that split, because a factory is where an over-promising contractor does the most damage. It also covers the practical part nobody enjoys: safety induction, permits, and a shutdown window that exists whether the schedule likes it or not.",
       ],
       stockTitle: "What a factory usually runs",
@@ -2893,7 +2893,7 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
         },
         {
           title: "The production floor itself",
-          body: "Ducted units, evaporative coolers, ceiling-mounted industrial fans, sometimes nothing. These are surveyed and quoted: the scope depends on the plant, the height and the process, and no per-unit rate can honestly describe it.",
+          body: "Ducted units, air handling units, ceiling-mounted industrial fans, sometimes nothing. Those are outside what we take, and saying so is more useful than a survey fee that ends in the same answer.",
         },
       ],
       workTitle: "How factory work is planned",
@@ -2926,7 +2926,7 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
       ],
       excludedTitle: "Surveyed and quoted separately",
       excluded: [
-        "Ducted systems, air handling units and evaporative cooling on the production floor.",
+        "Ducted systems, air handling units and production-floor plant — not our work.",
         "Chillers, process cooling and anything tied to a machine rather than a room.",
         "Electrical infrastructure, DB work, and structural steel or roof penetrations.",
       ],
@@ -2965,7 +2965,7 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
         {
           question: "Do you service ducted units on the production floor?",
           answer:
-            "We survey and quote them rather than price them per unit. The scope depends on the plant, the ductwork and the height, and an honest figure needs a look at the site.",
+            "No. Ducted systems, air handling units and plant of that kind are outside what we take, and there is no survey fee to find that out — we say it on the phone. Wall units and cassettes on the production floor and in the offices we do service, at the published rates.",
         },
         {
           question: "Can your crew work inside a plant with permits?",
@@ -3005,12 +3005,12 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
     ms: {
       title: "Penyelenggaraan Aircond Kilang",
       description:
-        "Penyelenggaraan aircond kilang di mana bebannya haba dan kekangannya tetingkap henti operasi: blok pejabat dan bilik kawalan, dengan loji ducted disebut harga.",
+        "Penyelenggaraan aircond kilang di mana bebannya haba dan kekangannya tetingkap henti operasi: blok pejabat dan bilik kawalan dinilai seunit, manakala loji ducted kekal di luar apa yang kami ambil.",
       eyebrow: "Segmen · kilang dan bengkel",
       h1: "Penyelenggaraan aircond kilang, dirancang mengikut pengeluaran",
       lead: "Di kilang, aircond jarang menyejukkan orang yang duduk diam. Ia menyejukkan blok pejabat di atas lantai pengeluaran, bilik kawalan, makmal QC atau ruang rehat — dan mesin yang penting ialah yang menghentikan pengeluaran apabila ia rosak.",
       intro: [
-        "Kerja kilang terbahagi dua. Pejabat, pondok pengawal, kantin dan bilik mesyuarat menggunakan unit dinding dan cassette biasa pada kadar yang diterbitkan. Lantai pengeluaran biasanya lain: unit ducted, penyejukan sejatan, penyejuk setempat atau tiada langsung, dan sebahagian besarnya ditinjau serta disebut harga dan bukan dinilai seunit.",
+        "Kerja kilang terbahagi dua. Pejabat, pondok pengawal, kantin dan bilik mesyuarat menggunakan unit dinding dan cassette biasa pada kadar yang diterbitkan. Lantai pengeluaran biasanya lain: unit ducted, unit pengendalian udara, penyejuk setempat atau tiada langsung, dan separuh itu bukan kerja yang kami ambil — tiada kadar, tiada tinjauan.",
         "Halaman ini jujur tentang pembahagian itu, kerana kilang ialah tempat kontraktor yang terlalu berjanji paling banyak merosakkan. Ia juga merangkumi bahagian praktikal yang tiada siapa suka: induksi keselamatan, permit, dan tetingkap henti operasi yang wujud sama ada jadual suka atau tidak.",
       ],
       stockTitle: "Apa yang biasanya ada di kilang",
@@ -3027,7 +3027,7 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
         },
         {
           title: "Lantai pengeluaran itu sendiri",
-          body: "Unit ducted, penyejuk sejatan, kipas industri siling, kadang-kadang tiada. Ini ditinjau dan disebut harga: skop bergantung pada loji, ketinggian dan proses, dan tiada kadar seunit boleh menggambarkannya dengan jujur.",
+          body: "Unit ducted, unit pengendalian udara, kipas industri siling, kadang-kadang tiada. Itu di luar apa yang kami ambil, dan berkata begitu lebih berguna daripada bayaran tinjauan yang berakhir dengan jawapan yang sama.",
         },
       ],
       workTitle: "Bagaimana kerja kilang dirancang",
@@ -3060,7 +3060,7 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
       ],
       excludedTitle: "Ditinjau dan disebut harga berasingan",
       excluded: [
-        "Sistem ducted, unit pengendalian udara dan penyejukan sejatan di lantai pengeluaran.",
+        "Sistem ducted, unit pengendalian udara dan loji lantai pengeluaran — bukan kerja kami.",
         "Chiller, penyejukan proses dan apa-apa yang terikat pada mesin dan bukan pada bilik.",
         "Infrastruktur elektrik, kerja DB, dan keluli struktur atau penembusan bumbung.",
       ],
@@ -3099,7 +3099,7 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
         {
           question: "Adakah unit ducted di lantai pengeluaran diservis?",
           answer:
-            "Kami meninjau dan menyebut harga, bukan menilai seunit. Skop bergantung pada loji, saluran dan ketinggian, dan angka yang jujur memerlukan tinjauan tapak.",
+            "Tidak. Sistem ducted, unit pengendalian udara dan loji seumpamanya di luar apa yang kami ambil, dan tiada bayaran tinjauan untuk mengetahui perkara itu — kami berkata begitu di telefon. Unit dinding dan cassette di lantai pengeluaran serta pejabat kami servis, pada kadar yang diterbitkan.",
         },
         {
           question: "Boleh kru bekerja di dalam loji dengan permit?",
@@ -3139,12 +3139,12 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
     zh: {
       title: "工厂空调保养服务",
       description:
-        "工厂空调保养：负荷来自热量、限制来自停机窗口 —— 办公区与控制室按单价计价，风管机组只勘查报价。",
+        "工厂空调保养：负荷来自热量、限制来自停机窗口 —— 办公区与控制室按单价计价，风管机组则不在我们承接的范围内。",
       eyebrow: "场景 · 工厂与车间",
       h1: "工厂空调保养，按生产节奏安排",
       lead: "在工厂里，空调很少是在吹坐着不动的人。它吹的是生产线楼上的办公区、控制室、QC 实验室或休息区 —— 而真正要紧的是那台一坏就让生产停下来的机器。",
       intro: [
-        "工厂的活儿分两种。办公区、保安亭、食堂和会议室用普通的壁挂机与卡式机，按已公布单价计价。生产车间是另一回事：风管机组、蒸发式降温、局部冷风机，或者干脆没有 —— 这一部分多数要勘查后报价，不按台计。",
+        "工厂的活儿分两种。办公区、保安亭、食堂和会议室用普通的壁挂机与天花机，按已公布单价计价。生产车间是另一回事：风管机组、空调箱、局部冷风机，或者干脆没有 —— 这一半不是我们接的活：没有单价，也不做勘查。",
         "这一页把这个分界讲清楚，因为工厂正是「什么都能接」的承包商最容易出事的地方。它也讲那些没人爱听的实际部分：安全培训、作业许可，以及一个不管排期乐不乐意的停机窗口。",
       ],
       stockTitle: "工厂通常装的是什么",
@@ -3160,7 +3160,7 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
         },
         {
           title: "生产车间本身",
-          body: "风管机组、蒸发式冷风机、工业吊扇，有时什么都没有。这些要勘查报价：范围取决于设备、层高与工艺，没有任何单台价能诚实地描述它。",
+          body: "风管机组、空调箱、工业吊扇，有时什么都没有。这些不在我们承接的范围内，直说比收一笔勘查费、最后给同一个答案更有用。",
         },
       ],
       workTitle: "工厂的活儿怎么排",
@@ -3192,7 +3192,7 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
       ],
       excludedTitle: "单独勘查报价",
       excluded: [
-        "生产车间的风管系统、空调箱与蒸发式降温设备。",
+        "生产车间的风管系统、空调箱与车间设备 —— 不是我们的活。",
         "冷水机组、工艺冷却，以及一切跟着机器而不是跟着房间走的设备。",
         "电气基础设施、配电箱作业，以及钢结构或屋面开孔。",
       ],
@@ -3231,7 +3231,7 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
         {
           question: "生产车间的风管机你们做吗？",
           answer:
-            "我们勘查后报价，不按台计。范围取决于设备、风管和层高，诚实的数字得看过现场。",
+            "不做。风管系统、空调箱这类设备不在我们承接的范围内，也不必付勘查费才知道 —— 电话里就说。生产车间和办公区里的壁挂机、天花机我们做，按公布单价。",
         },
         {
           question: "班组能按厂区规定带证作业吗？",
@@ -3270,13 +3270,13 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
     en: {
       title: "Warehouse Aircond Maintenance",
       description:
-        "Warehouse air-cond maintenance told honestly: high ceilings, spot cooling reality, office and mezzanine units priced per unit, ducted and VRV quoted.",
+        "Warehouse air-cond maintenance told honestly: high ceilings, spot cooling reality, office and mezzanine units priced per unit, ducted and VRV outside what we take.",
       eyebrow: "Segment · warehouses and logistics",
       h1: "Warehouse air-cond maintenance, and what cooling a warehouse actually means",
       lead: "Most warehouses are not air-conditioned, and the ones that are usually cool a small part of the floor: an office pod, a mezzanine, a dispatch desk. This page is about that reality rather than about selling cooling to a 12-metre ceiling.",
       intro: [
         "A 10,000 square metre warehouse loses more cooling through the roof and the loading doors than any split unit can replace. What people actually buy is spot cooling: a cassette over the packing bench, wall splits in the office and the mezzanine, and a unit in the security room that must not fail.",
-        "So the honest list is short. Those units are serviced at the published rates. Ducted systems, evaporative cooling and VRV are surveyed and quoted. And if a warehouse operator is being told a split unit will cool the racking, this page is the argument against it.",
+        "So the honest list is short. Those units are serviced at the published rates. Ducted systems, air handling units and VRV are outside what we take — we decline them rather than survey them. And if a warehouse operator is being told a split unit will cool the racking, this page is the argument against it.",
       ],
       stockTitle: "What a warehouse actually runs",
       stockIntro:
@@ -3326,7 +3326,7 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
       excludedTitle: "Not offered, and said plainly",
       excluded: [
         "Whole-warehouse cooling — a split unit cannot do it, and we will not pretend otherwise.",
-        "Ducted, evaporative and VRV systems on the main floor — surveyed and quoted, or declined.",
+        "Ducted, air handling and VRV systems on the main floor — declined, not quoted.",
         "Cold rooms, freezer panels and process refrigeration — a specialist trade, not ours.",
       ],
       priceTitle: "Where a warehouse's figures come from",
@@ -3401,13 +3401,13 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
     ms: {
       title: "Penyelenggaraan Aircond Gudang",
       description:
-        "Penyelenggaraan aircond gudang secara jujur: siling tinggi, realiti penyejukan setempat, unit pejabat dan mezanin dinilai seunit, ducted dan VRV disebut harga.",
+        "Penyelenggaraan aircond gudang secara jujur: siling tinggi, realiti penyejukan setempat, unit pejabat dan mezanin dinilai seunit, ducted dan VRV di luar apa yang kami ambil.",
       eyebrow: "Segmen · gudang dan logistik",
       h1: "Penyelenggaraan aircond gudang, dan apa ertinya menyejukkan gudang",
       lead: "Kebanyakan gudang tidak berhawa dingin, dan yang berhawa dingin biasanya menyejukkan sebahagian kecil lantai: petak pejabat, mezanin, meja penghantaran. Halaman ini tentang realiti itu, bukan tentang menjual penyejukan untuk siling dua belas meter.",
       intro: [
         "Gudang 10,000 meter persegi kehilangan lebih banyak penyejukan melalui bumbung dan pintu punggah daripada yang boleh diganti oleh mana-mana unit pisah. Yang orang sebenarnya beli ialah penyejukan setempat: cassette di atas meja pembungkusan, unit dinding di pejabat dan mezanin, dan satu unit di bilik keselamatan yang tidak boleh rosak.",
-        "Jadi senarai jujurnya pendek. Unit itu diservis pada kadar yang diterbitkan. Sistem ducted, penyejukan sejatan dan VRV ditinjau serta disebut harga. Dan jika pengendali gudang diberitahu bahawa satu unit pisah akan menyejukkan rak, halaman ini ialah hujah menentangnya.",
+        "Jadi senarai jujurnya pendek. Unit itu diservis pada kadar yang diterbitkan. Sistem ducted, unit pengendalian udara dan VRV di luar apa yang kami ambil — kami menolaknya dan bukan meninjaunya. Dan jika pengendali gudang diberitahu bahawa satu unit pisah akan menyejukkan rak, halaman ini ialah hujah menentangnya.",
       ],
       stockTitle: "Apa yang sebenarnya ada di gudang",
       stockIntro: "Tiga corak, dan yang pertama paling penting bagi operasi.",
@@ -3456,7 +3456,7 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
       excludedTitle: "Tidak ditawarkan, dan dinyatakan terus",
       excluded: [
         "Penyejukan seluruh gudang — unit pisah tidak mampu, dan kami tidak akan berpura-pura sebaliknya.",
-        "Sistem ducted, sejatan dan VRV di lantai utama — ditinjau dan disebut harga, atau ditolak.",
+        "Sistem ducted, pengendalian udara dan VRV di lantai utama — ditolak, bukan disebut harga.",
         "Bilik sejuk, panel penyejuk beku dan penyejukan proses — bidang pakar, bukan kami.",
       ],
       priceTitle: "Dari mana angka gudang datang",
@@ -3532,13 +3532,13 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
     zh: {
       title: "仓库空调保养服务",
       description:
-        "实话实说的仓库空调保养：层高很高、局部降温才是现实，办公与夹层机器按台计价，风管机与 VRV 勘查后报价。",
+        "实话实说的仓库空调保养：层高很高、局部降温才是现实，办公与夹层机器按台计价，风管机与 VRV 不在我们承接的范围内。",
       eyebrow: "场景 · 仓库与物流",
       h1: "仓库空调保养，以及「给仓库降温」到底是什么意思",
       lead: "多数仓库根本没有空调；有空调的，通常也只管一小块地方：一个办公隔间、一层夹层、一张发货台。这一页讲的是这个现实，而不是把降温卖给十二米高的屋面。",
       intro: [
         "一万平方米的仓库，从屋面和卸货门跑掉的冷量，没有任何分体机补得回来。人们真正买的其实是局部降温：打包台上方一台卡式机、办公区和夹层几台壁挂机，还有保安室里那台绝不能坏的机器。",
-        "所以诚实的清单很短。这些机器按已公布单价保养。风管系统、蒸发式降温与 VRV 勘查后报价。如果有人告诉仓库经营者「一台分体机就能吹凉货架」，这一页就是反对它的理由。",
+        "所以诚实的清单很短。这些机器按已公布单价保养。风管系统、空调箱与 VRV 不在我们承接的范围内 —— 我们直接谢绝，不做勘查。如果有人告诉仓库经营者「一台分体机就能吹凉货架」，这一页就是反对它的理由。",
       ],
       stockTitle: "仓库里实际装的是什么",
       stockIntro: "三种情况，第一种对运营最重要。",
@@ -3585,7 +3585,7 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
       excludedTitle: "不做，就直说",
       excluded: [
         "整仓降温 —— 分体机做不到，我们不会顺着说可以。",
-        "主仓区的风管、蒸发式降温与 VRV —— 勘查后报价，或者直接谢绝。",
+        "主仓区的风管、空调箱与 VRV —— 直接谢绝，不报价。",
         "冷库、冻库板与工艺制冷 —— 专业制冷工种，不是我们。",
       ],
       priceTitle: "仓库的数字从哪里来",
@@ -3719,7 +3719,7 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
       excluded: [
         "Electrical work, wiring and DB upgrades — reported and quoted separately, and usually a separate budget line.",
         "Ceiling and roof repairs after a drain leak, which belong to the school's own contractor.",
-        "Ducted systems and hall air handling — surveyed and quoted.",
+        "Ducted systems and hall air handling — not work we take.",
       ],
       priceTitle: "Where a school's figures come from",
       priceBody:
@@ -3850,7 +3850,7 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
       excluded: [
         "Kerja elektrik, pendawaian dan naik taraf DB — dilaporkan dan disebut harga berasingan, biasanya baris bajet tersendiri.",
         "Pembaikan siling dan bumbung selepas kebocoran saliran, milik kontraktor sekolah sendiri.",
-        "Sistem ducted dan pengendalian udara dewan — ditinjau dan disebut harga.",
+        "Sistem ducted dan pengendalian udara dewan — bukan kerja yang kami ambil.",
       ],
       priceTitle: "Dari mana angka sekolah datang",
       priceBody:
@@ -3978,7 +3978,7 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
       excluded: [
         "电气作业、布线、配电箱升级 —— 单独记录与报价，通常也是单独一笔预算。",
         "排水漏过之后的吊顶与屋面修补，归学校自己的承包商。",
-        "风管系统与礼堂空调箱 —— 勘查后报价。",
+        "风管系统与礼堂空调箱 —— 不是我们接的工程。",
       ],
       priceTitle: "学校的数字从哪里来",
       priceBody:
@@ -4110,7 +4110,7 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
       excludedTitle: "Not a cleaning company, and not an air-quality certifier",
       excluded: [
         "Air-quality testing, mould remediation and certification — a different specialist, and we will say so rather than imply a wash covers it.",
-        "Ducted systems, HEPA filtration and theatre-grade air handling — surveyed and quoted separately.",
+        "Ducted systems, HEPA filtration and theatre-grade air handling — not work we take, and not quoted.",
         "Electrical work and ceiling repairs, reported rather than carried out.",
       ],
       priceTitle: "Where a clinic's figures come from",
@@ -4242,7 +4242,7 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
         "Bukan syarikat pencucian, bukan pemberi sijil kualiti udara",
       excluded: [
         "Ujian kualiti udara, pemulihan kulat dan pensijilan — pakar lain, dan kami akan berkata begitu daripada membayangkan cucian meliputinya.",
-        "Sistem ducted, penapisan HEPA dan pengendalian udara gred bilik bedah — ditinjau dan disebut harga berasingan.",
+        "Sistem ducted, penapisan HEPA dan pengendalian udara gred bilik bedah — bukan kerja yang kami ambil, dan tidak disebut harga.",
         "Kerja elektrik dan pembaikan siling, dilaporkan dan bukan dilaksanakan.",
       ],
       priceTitle: "Dari mana angka klinik datang",
@@ -4370,7 +4370,7 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
       excludedTitle: "不是清洁公司，也不是空气质量认证机构",
       excluded: [
         "空气质量检测、霉菌治理与认证 —— 属于另一类专家；我们会直说，而不是暗示洗一次就涵盖了。",
-        "风管系统、HEPA 过滤与手术室级空调箱 —— 单独勘查报价。",
+        "风管系统、HEPA 过滤与手术室级空调箱 —— 不是我们接的工程，也不报价。",
         "电气作业与吊顶修补 —— 只记录，不施工。",
       ],
       priceTitle: "诊所的数字从哪里来",
@@ -4502,7 +4502,7 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
       ],
       excludedTitle: "Outside the service",
       excluded: [
-        "Ducted, VRV and chilled-water plant in newer towers — surveyed and quoted.",
+        "Ducted, VRV and chilled-water plant in newer towers — outside what we take.",
         "Lifts, fire systems, electrical infrastructure and building fabric — not our trades.",
         "Collecting payment from individual owners — the agent bills, we invoice the agent.",
       ],
@@ -4640,7 +4640,7 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
       ],
       excludedTitle: "Di luar perkhidmatan",
       excluded: [
-        "Loji ducted, VRV dan air sejuk di menara baharu — ditinjau dan disebut harga.",
+        "Loji ducted, VRV dan air sejuk di menara baharu — di luar apa yang kami ambil.",
         "Lif, sistem kebakaran, infrastruktur elektrik dan fabrik bangunan — bukan bidang kami.",
         "Mengutip bayaran daripada pemilik individu — ejen membil, kami membil ejen.",
       ],
@@ -4776,7 +4776,7 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
       ],
       excludedTitle: "服务之外",
       excluded: [
-        "新塔楼的风管、VRV 与冷冻水机房 —— 勘查后报价。",
+        "新塔楼的风管、VRV 与冷冻水机房 —— 不在我们承接的范围内。",
         "电梯、消防、电气基础设施与建筑本体 —— 不是我们的工种。",
         "向个别业主收款 —— 管理公司开票，我们向管理公司开票。",
       ],
@@ -4908,7 +4908,7 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
       ],
       excludedTitle: "What stays outside the subcontract",
       excluded: [
-        "Ducted, VRV and chilled-water central plant — surveyed and quoted as projects, not carried as a PPM line.",
+        "Ducted, VRV and chilled-water central plant — outside what we take, so it is neither a project nor a PPM line for us.",
         "BMS and controls, electrical infrastructure, lifts and fire systems — other trades, and we say so instead of absorbing them.",
         "A standing twenty-four-hour promise. We work Monday to Saturday, 9am to 7pm; night and Sunday work is arranged in advance and priced for that visit. If your contract sells 24/7 cover, we will say plainly that we cannot be the whole answer.",
       ],
@@ -5052,7 +5052,7 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
       ],
       excludedTitle: "Apa yang kekal di luar subkontrak",
       excluded: [
-        "Loji pusat ducted, VRV dan air sejuk — ditinjau dan disebut harga sebagai projek, bukan dibawa sebagai baris PPM.",
+        "Loji pusat ducted, VRV dan air sejuk — di luar apa yang kami ambil, jadi ia bukan projek mahupun baris PPM untuk kami.",
         "BMS dan kawalan, infrastruktur elektrik, lif dan sistem kebakaran — bidang lain, dan kami nyatakan begitu daripada menyerapnya.",
         "Janji dua puluh empat jam yang tetap. Kami bekerja Isnin hingga Sabtu, 9 pagi hingga 7 malam; kerja malam dan Ahad diatur lebih awal dan dinilai untuk lawatan itu. Jika kontrak anda menjual perlindungan 24/7, kami akan katakan dengan jelas bahawa kami tidak boleh menjadi jawapan sepenuhnya.",
       ],
@@ -5195,7 +5195,7 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
       ],
       excludedTitle: "分包范围之外",
       excluded: [
-        "管道机、VRV 与冷冻水中央机组 —— 按工程勘查报价，不作为保养行项承接。",
+        "管道机、VRV 与冷冻水中央机组 —— 不在我们承接的范围内，既不是工程，也不是保养行项。",
         "楼宇自控、电气基础设施、电梯与消防 —— 属于别的工种，我们直说，而不是硬接下来。",
         "固定的二十四小时承诺。我们周一到周六、上午九点到晚上七点作业；夜间与周日需要提前安排并按那一次上门计价。如果你的合同卖的是 24/7，我们会坦白说我们不能成为全部答案。",
       ],

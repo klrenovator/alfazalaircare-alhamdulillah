@@ -50,6 +50,26 @@ const nextConfig: NextConfig = {
         destination: "/servis/aircond-cassette/4-0-4-5-hp",
         permanent: true,
       },
+      // Ducted work is outside what the business takes, so the ducted pages
+      // came down. Old links land on the nearest in-scope page rather than a
+      // bare 404.
+      ...[
+        ["/blog/ceiling-cassette-vs-ducted", "/blog/ceiling-cassette-servicing"],
+        ["/ms/blog/ceiling-cassette-vs-ducted", "/ms/blog/ceiling-cassette-servicing"],
+        ["/zh/blog/ceiling-cassette-vs-ducted", "/zh/blog/ceiling-cassette-servicing"],
+        [
+          "/services/installation/ducted-concealed",
+          "/services/installation",
+        ],
+        [
+          "/servis/pemasangan/ducted-concealed",
+          "/servis/pemasangan",
+        ],
+        [
+          "/zh/services/installation/ducted-concealed",
+          "/zh/services/installation",
+        ],
+      ].map(([source, destination]) => ({ source, destination, permanent: true })),
     ];
   },
   async headers() {

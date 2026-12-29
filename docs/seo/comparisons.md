@@ -7,8 +7,10 @@ columns, end with "both are good, call us". Every page in this wave exists
 because it answers a question that the two columns actually give different
 answers to.
 
-Target: **30 comparison posts** (10 existed before the wave). Status: **25 live**
-as of `2026-11-30`.
+Target: **30 comparison posts** (10 existed before the wave). Status: **24 live**
+as of `2026-11-30`. One of the 25 (`ceiling-cassette-vs-ducted`) was withdrawn
+on the owner's instruction: ducted, VRV and VRF work is not taken and has no
+published rows, so a post comparing against it read as an offer.
 
 ## The rule each post has to pass
 
@@ -44,9 +46,8 @@ Added in this wave:
 
 | slug | category | differentiator |
 | ---- | -------- | -------------- |
-| `mitsubishi-electric-vs-daikin` | guides | Both premium in cassette and ducted; the drain pump and the depth of the parts channel decide which one is cheaper to keep for ten years, not the badge. |
+| `mitsubishi-electric-vs-daikin` | guides | Both premium in cassette; the drain pump and the depth of the parts channel decide which one is cheaper to keep for ten years, not the badge. |
 | `acson-vs-york` | guides | Shophouse duty: a grease-loaded pan versus a rusting galvanised one, and contactor/capacitor failure that shows up as "not cold" mid-service. |
-| `ceiling-cassette-vs-ducted` | guides | Cassette has an approved per-unit row and can be quoted today; ducted is surveyed and quoted per project — and ceiling access panels decide the ten-year servicing cost. |
 | `panasonic-vs-midea` | guides | Rental versus owner-occupied: board availability and the "repair past half the price of a new unit" line, not efficiency claims. |
 | `r32-vs-r410a` | technical | The nameplate decides. They are never mixed; R410A is a blend charged as liquid; a top-up without a leak test is paying twice. |
 | `single-split-vs-multi-split` | guides | One outdoor unit means one compressor, board and fan for every room: it buys balcony space and concentrates the failure. Servicing is per indoor unit either way, so a multi split is not cheaper to maintain. |
@@ -65,7 +66,7 @@ Added in this wave:
 - **Reverse links.** `lib/content/guides.ts` now maps each brand page to the
   comparison that names it (`daikin`, `panasonic`, `mitsubishi`, `acson`,
   `york`, `midea`, `haier`), and the cassette installation block opens with
-  `ceiling-cassette-vs-ducted`. Before this, `.qa/guides.mjs` reported
+  `drain-pump-vs-gravity-drain`. Before this, `.qa/guides.mjs` reported
   `mitsubishi-electric-vs-daikin:0` inbound links outside `/blog`.
 - **Gas comparison on the pricing page.** `r32-vs-r410a` was added to
   `guideSets.pricing`, because a reader looking at gas prices needs to know
@@ -89,11 +90,10 @@ Note: a shoplot AMC-versus-per-visit post was drafted on the plan and then
 dropped — `/aircond-maintenance-contract` already answers that arithmetic, and a
 second page would take links from it rather than add a decision.
 
-1. ducted vs VRF for a small office floor
-2. service before handover vs after (tenancy deposit cases)
-3. premium brand basic model vs value brand top model
-4. portable/standing unit vs a properly installed split
-5. compressor repair vs a new unit (where the repair stops making sense)
+1. service before handover vs after (tenancy deposit cases)
+2. premium brand basic model vs value brand top model
+3. portable/standing unit vs a properly installed split
+4. compressor repair vs a new unit (where the repair stops making sense)
 
 Dropped after a second read, rather than written: **outdoor unit placement**
 (`aircond-outdoor-unit-placement` already covers bracket, ledge and stand with
@@ -106,3 +106,14 @@ them.
 
 Each one needs its own differentiator before it is written. If two of these
 collapse into the same argument, the wave ships fewer and says so.
+
+## Withdrawn, not deferred
+
+`ceiling-cassette-vs-ducted` was live for two days. It went because the business
+does not take ducted, VRV or VRF work and publishes no rows for any of them: a
+comparison page is an implicit offer, and the honest version of it is a single
+sentence in the FAQ — "not work we take". The article was replaced on the
+`install` guide set by `drain-pump-vs-gravity-drain`, and every post that linked
+to it now links to an in-scope post instead. Old URLs 301 to
+`/blog/ceiling-cassette-servicing` (and its two locale twins).
+The same rule retired `/services/installation/ducted-concealed`.

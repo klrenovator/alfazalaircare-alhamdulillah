@@ -16,25 +16,25 @@ export const carrier: BrandContent = {
     zh: "开利空调保养与安装",
   },
   summary: {
-    en: "Commercial cassette and ducted splits, with a local support network that makes repair the sensible choice on almost any unit under fifteen years old.",
-    ms: "Cassette komersial dan split bersalur, dengan rangkaian sokongan tempatan yang menjadikan pembaikan pilihan wajar pada hampir setiap unit di bawah lima belas tahun.",
-    zh: "商用嵌入式和风管分体机，本地支持网络齐全，十五年内几乎每一台都值得修，而不是换。",
+    en: "Commercial ceiling cassettes, with a local support network that makes repair the sensible choice on almost any unit under fifteen years old.",
+    ms: "Cassette komersial, dengan rangkaian sokongan tempatan yang menjadikan pembaikan pilihan wajar pada hampir setiap unit di bawah lima belas tahun.",
+    zh: "商用天花机，本地支持网络齐全，十五年内几乎每一台都值得修，而不是换。",
   },
   overview: {
     en: [
-      "Carrier's presence in Malaysia is mostly commercial: ceiling cassettes in offices, ducted splits in restaurants, and wall units in the older buildings where the developer specified the brand. The equipment is built for duty rather than for quiet, and that is the right trade-off for a room with twelve people in it.",
+      "Carrier's presence in Malaysia is mostly commercial: ceiling cassettes in offices and restaurants, and wall units in the older buildings where the developer specified the brand. The equipment is built for duty rather than for quiet, and that is the right trade-off for a room with twelve people in it.",
       "The service story is reassuring in a boring way. The electrics are conventional, the compressors are robust, and the parts network actually exists — Carrier has a Malaysian organisation behind it, so a fan motor or a contactor does not mean a two-week wait. Most of our Carrier work is maintenance and water rather than electronics.",
-      "Two things dominate. Drainage: cassette pans and pumps in a hot ceiling fail quietly and then ruin a ceiling tile. Airflow: a ducted split with a crushed flexible duct or a filter nobody has changed delivers half its rated air while looking perfectly normal from the room.",
+      "Two things dominate. Drainage: cassette pans and pumps in a hot ceiling fail quietly and then ruin a ceiling tile. Airflow: a cassette whose return grille was sealed during a fit-out delivers half its rated air while looking perfectly normal from the room. Ducted and concealed systems are not work we take, so the Carrier jobs here are cassettes and wall units.",
     ],
     ms: [
-      "Kehadiran Carrier di Malaysia kebanyakannya komersial: cassette siling di pejabat, split bersalur di restoran, dan unit dinding di bangunan lama tempat pemaju menetapkan jenama itu. Peralatannya dibina untuk tugas dan bukan untuk senyap, dan itu pertukaran yang betul untuk bilik yang menampung dua belas orang.",
+      "Kehadiran Carrier di Malaysia kebanyakannya komersial: cassette siling di pejabat dan restoran, dan unit dinding di bangunan lama tempat pemaju menetapkan jenama itu. Peralatannya dibina untuk tugas dan bukan untuk senyap, dan itu pertukaran yang betul untuk bilik yang menampung dua belas orang.",
       "Kisah servisnya meyakinkan dengan cara yang membosankan. Elektriknya lazim, kompresornya kukuh, dan rangkaian alat ganti benar-benar wujud — Carrier mempunyai organisasi Malaysia di belakangnya, jadi motor kipas atau kontaktor tidak bermakna menunggu dua minggu. Kebanyakan kerja Carrier kami ialah penyelenggaraan dan air, bukan elektronik.",
-      "Dua perkara mendominasi. Saliran: dulang dan pam cassette dalam siling panas gagal secara senyap dan kemudian merosakkan jubin siling. Aliran udara: split bersalur dengan salur fleksibel yang remuk atau penapis yang tidak pernah ditukar menyalurkan separuh udara kadarnya sambil kelihatan normal dari bilik.",
+      "Dua perkara mendominasi. Saliran: dulang dan pam cassette dalam siling panas gagal secara senyap dan kemudian merosakkan jubin siling. Aliran udara: cassette yang gril pemulangannya dimeterai semasa kerja ubah suai menyalurkan separuh udara kadarnya sambil kelihatan normal dari bilik. Sistem bersalur dan tersorok bukan kerja yang kami ambil, jadi kerja Carrier di sini ialah cassette dan unit dinding.",
     ],
     zh: [
-      "开利在马来西亚主要以商用为主：办公室的天花板嵌入式、餐厅的风管分体机，还有发展商当年指定品牌的旧楼里的壁挂机。设备是为耐用而造的，不是为安静而造——对于一个坐着十二个人的房间，这个取舍是对的。",
+      "开利在马来西亚主要以商用为主：办公室与餐厅的天花板嵌入式，还有发展商当年指定品牌的旧楼里的壁挂机。设备是为耐用而造的，不是为安静而造——对于一个坐着十二个人的房间，这个取舍是对的。",
       "维修这块的故事，让人放心得很无趣。电气常规、压缩机结实，零件网络真的存在——开利在马来西亚有完整的机构，一个风扇马达或接触器不至于要等两个星期。我们的开利活，多半是保养和漏水，而不是电子。",
-      "两件事占主导。排水：热天花板里的嵌入式水盘和水泵，总是悄无声息地坏，然后毁掉一块天花板。风量：风管分体机的软管被压扁、或者滤网从来没人换，出风只有额定的一半，而从房间里看一切正常。",
+      "两件事占主导。排水：热天花板里的嵌入式水盘和水泵，总是悄无声息地坏，然后毁掉一块天花板。风量：装修时回风口被封掉的天花机，出风只有额定的一半，而从房间里看一切正常。风管机与隐藏式系统不是我们接的工程，所以这里的开利活是天花机与壁挂机。",
     ],
   },
   faults: {
@@ -48,8 +48,8 @@ export const carrier: BrandContent = {
         body: "On a busy commercial unit the contactor works thousands of times a year and the contacts pit. You hear a chatter, or the compressor drops out under load. Replacing the contactor is cheap; not replacing it welds the contacts and takes the compressor with them eventually.",
       },
       {
-        title: "Restricted duct or filter on ducted splits",
-        body: "A ducted Carrier that 'does not cool like it used to' is often not short of gas at all. A crushed flexible duct, a disconnected collar, or a filter that has not been changed in a year will halve the airflow. We measure before we touch the refrigerant circuit — a gas top-up on a restricted system makes the problem worse, not better.",
+        title: "Sealed return grille on a cassette",
+        body: "A Carrier cassette that 'does not cool like it used to' is often not short of gas at all. A return grille sealed during a fit-out, a filter nobody has changed in a year, or a blower caked in dust will halve the airflow. We measure before we touch the refrigerant circuit — a gas top-up on a restricted system makes the problem worse, not better.",
       },
     ],
     ms: [
@@ -62,8 +62,8 @@ export const carrier: BrandContent = {
         body: "Pada unit komersial yang sibuk, kontaktor bekerja beribu kali setahun dan kontaknya berlubang. Anda mendengar getaran, atau kompresor terputus di bawah beban. Mengganti kontaktor murah; tidak menggantinya melekatkan kontak dan akhirnya membawa kompresor bersama.",
       },
       {
-        title: "Salur atau penapis tersekat pada split bersalur",
-        body: "Carrier bersalur yang 'tidak sejuk seperti dulu' selalunya bukan kekurangan gas. Salur fleksibel yang remuk, kolar yang tercabut, atau penapis yang tidak ditukar setahun akan memotong aliran udara separuh. Kami ukur sebelum menyentuh litar refrigeren — tambahan gas pada sistem tersekat memburukkan masalah, bukan membaikinya.",
+        title: "Gril pemulangan cassette yang dimeterai",
+        body: "Cassette Carrier yang 'tidak sejuk seperti dulu' selalunya bukan kekurangan gas. Gril pemulangan yang dimeterai semasa kerja ubah suai, penapis yang tidak ditukar setahun, atau blower yang tebal dengan habuk akan memotong aliran udara separuh. Kami ukur sebelum menyentuh litar refrigeren — tambahan gas pada sistem tersekat memburukkan masalah, bukan membaikinya.",
       },
     ],
     zh: [
@@ -76,27 +76,27 @@ export const carrier: BrandContent = {
         body: "繁忙的商用机，接触器一年动作几千次，触点就烧凹了。你会听到抖动声，或者压缩机在负载下掉出来。换接触器很便宜；不换，触点会粘死，最后把压缩机一起带走。",
       },
       {
-        title: "风管机风管或滤网受阻",
-        body: "「没以前那么冷」的开利风管机，很多时候根本不少气。压扁的软管、脱开的接口环、一年没换的滤网，都能把风量砍掉一半。碰冷媒回路之前我们先量——在受阻的系统上加气，问题会更糟，不会更好。",
+        title: "天花机回风口被封住",
+        body: "「没以前那么冷」的开利天花机，很多时候根本不少气。装修时封掉的回风口、一年没换的滤网、积满灰的风轮，都能把风量砍掉一半。碰冷媒回路之前我们先量 —— 在受阻的系统上加气，问题会更糟，不会更好。",
       },
     ],
   },
   parts: {
-    en: "Carrier's Malaysian organisation supplies parts for the commercial range, and standard electrical items are available through the same trade suppliers as the Japanese brands. Drain pumps and pans are stock items, which matters because they are what fails. Boards for older control systems can be slower, and on very old ducted units we sometimes have to work with a generic controller — we tell you that before starting, and we keep the original wiring diagram with the unit for the next person.",
-    ms: "Organisasi Carrier Malaysia membekalkan alat ganti untuk rangkaian komersial, dan barang elektrik standard ada melalui pembekal perdagangan yang sama seperti jenama Jepun. Pam dan dulang saliran ialah barang stok, yang penting kerana itulah yang rosak. Papan untuk sistem kawalan lama mungkin lebih perlahan, dan pada unit bersalur yang sangat lama kami kadang-kadang perlu bekerja dengan pengawal generik — kami beritahu sebelum mula, dan kami simpan gambar rajah pendawaian asal bersama unit untuk orang seterusnya.",
-    zh: "开利马来西亚的机构供应商用系列的零件，标准电气件在同几家行家那里也有，跟日本品牌同一个渠道。排水泵和水盘是常备库存——这很重要，因为坏的正是它们。老控制系统的板会慢一些；非常老的风管机，有时只能用通用控制器——开工前我们会说，并且把原厂接线图留在机器上，给下一个人。",
+    en: "Carrier's Malaysian organisation supplies parts for the commercial range, and standard electrical items are available through the same trade suppliers as the Japanese brands. Drain pumps and pans are stock items, which matters because they are what fails. Boards for older control systems can be slower, and on very old cassettes we sometimes have to work with a generic controller — we tell you that before starting, and we keep the original wiring diagram with the unit for the next person.",
+    ms: "Organisasi Carrier Malaysia membekalkan alat ganti untuk rangkaian komersial, dan barang elektrik standard ada melalui pembekal perdagangan yang sama seperti jenama Jepun. Pam dan dulang saliran ialah barang stok, yang penting kerana itulah yang rosak. Papan untuk sistem kawalan lama mungkin lebih perlahan, dan pada cassette yang sangat lama kami kadang-kadang perlu bekerja dengan pengawal generik — kami beritahu sebelum mula, dan kami simpan gambar rajah pendawaian asal bersama unit untuk orang seterusnya.",
+    zh: "开利马来西亚的机构供应商用系列的零件，标准电气件在同几家行家那里也有，跟日本品牌同一个渠道。排水泵和水盘是常备库存——这很重要，因为坏的正是它们。老控制系统的板会慢一些；非常老的天花机，有时只能用通用控制器——开工前我们会说，并且把原厂接线图留在机器上，给下一个人。",
   },
   installation: {
-    en: "Commercial installation is a design job before it is a fitting job. We size the cassette or ducted unit against the actual heat load, including people, lighting and west-facing glass, because an undersized Carrier will run flat out and leak from a pan that never dries. On ducted work we keep the flexible duct run short and supported, insulate the whole length, and leave access panels where the filter and the coil can actually be reached. A commercial system that cannot be maintained will not be maintained.",
-    ms: "Pemasangan komersial ialah kerja reka bentuk sebelum kerja memasang. Kami saizkan cassette atau unit bersalur mengikut beban haba sebenar, termasuk orang, lampu dan kaca menghadap barat, kerana Carrier yang kurang kapasiti akan berjalan habis-habisan dan bocor dari dulang yang tidak pernah kering. Pada kerja bersalur kami pastikan laluan salur fleksibel pendek dan disokong, melindungi seluruh panjangnya, dan meninggalkan panel akses di tempat penapis dan gegelung benar-benar boleh dicapai. Sistem komersial yang tidak boleh diselenggara tidak akan diselenggara.",
-    zh: "商用安装，先是设计，才是施工。嵌入式或风管机要按真实热负荷配——算上人数、灯光和朝西的玻璃，因为匹数不够的开利会一直满负荷跑，水盘永远干不了，最后就漏。风管活，软管走线要短、要有支撑，全长保温，检修口留在滤网和翅片真的够得到的位置。一套没法保养的商用系统，最后就是不会有人保养。",
+    en: "Commercial installation is a design job before it is a fitting job. We size the cassette against the actual heat load, including people, lighting and west-facing glass, because an undersized Carrier will run flat out and leak from a pan that never dries. The access panel and the return grille go where the filter and the coil can actually be reached, because a commercial system that cannot be maintained will not be maintained. Ducted and concealed systems are not installation work we take.",
+    ms: "Pemasangan komersial ialah kerja reka bentuk sebelum kerja memasang. Kami saizkan cassette mengikut beban haba sebenar, termasuk orang, lampu dan kaca menghadap barat, kerana Carrier yang kurang kapasiti akan berjalan habis-habisan dan bocor dari dulang yang tidak pernah kering. Panel akses dan gril pemulangan diletakkan di tempat penapis dan gegelung benar-benar boleh dicapai, kerana sistem komersial yang tidak boleh diselenggara tidak akan diselenggara. Sistem bersalur dan tersorok bukan kerja pemasangan yang kami ambil.",
+    zh: "商用安装，先是设计，才是施工。天花机要按真实热负荷配 —— 算上人数、灯光和朝西的玻璃，因为匹数不够的开利会一直满负荷跑，水盘永远干不了，最后就漏。检修口与回风口留在滤网和翅片真的够得到的位置，因为一套没法保养的商用系统，最后就是不会有人保养。风管机与隐藏式系统不是我们接的安装工程。",
   },
   faqs: {
     en: [
       {
         question: "Do you service Carrier ducted splits in restaurants?",
         answer:
-          "Yes, single-phase ducted splits including the filter, coil and drain. Restaurant grease is hard on coils, so those units need a wash more often than a home unit — usually every six months rather than yearly.",
+          "No — ducted and concealed systems are outside what we do. What we do take in restaurants is the ceiling cassette: filter, coil and drain, and a wash every six months rather than yearly, because cooking grease is hard on coils.",
       },
       {
         question: "My office cassette is dripping only in the afternoon. Why?",
@@ -106,14 +106,14 @@ export const carrier: BrandContent = {
       {
         question: "Can you repair a Carrier unit that another contractor installed badly?",
         answer:
-          "Often, yes. We will tell you what is wrong with the installation first, because some faults — undersized ducting, no access panel — cannot be fixed by servicing alone.",
+          "Often, yes. We will tell you what is wrong with the installation first, because some faults — a sealed access panel, a drain with no fall — cannot be fixed by servicing alone.",
       },
     ],
     ms: [
       {
         question: "Adakah anda menservis split bersalur Carrier di restoran?",
         answer:
-          "Ya, split bersalur fasa tunggal termasuk penapis, gegelung dan saliran. Gris restoran keras pada gegelung, jadi unit itu perlu dicuci lebih kerap daripada unit rumah — biasanya setiap enam bulan dan bukan setahun sekali.",
+          "Tidak — sistem bersalur dan tersorok di luar bidang kami. Yang kami ambil di restoran ialah cassette siling: penapis, gegelung dan saliran, dengan cucian setiap enam bulan dan bukan setahun sekali, kerana gris masakan keras pada gegelung.",
       },
       {
         question: "Cassette pejabat saya menitis hanya pada sebelah petang. Mengapa?",
@@ -123,14 +123,14 @@ export const carrier: BrandContent = {
       {
         question: "Bolehkah anda membaiki unit Carrier yang dipasang teruk oleh kontraktor lain?",
         answer:
-          "Kerap boleh. Kami akan beritahu dahulu apa yang salah dengan pemasangan, kerana sesetengah kerosakan — salur kurang saiz, tiada panel akses — tidak boleh dibaiki dengan servis semata-mata.",
+          "Kerap boleh. Kami akan beritahu dahulu apa yang salah dengan pemasangan, kerana sesetengah kerosakan — panel akses yang dimeterai, saliran tanpa kecerunan — tidak boleh dibaiki dengan servis semata-mata.",
       },
     ],
     zh: [
       {
         question: "餐厅的开利风管机你们做吗？",
         answer:
-          "做，单相风管机，包括滤网、翅片和排水。餐厅的油烟对翅片很凶，所以这类机器要比家用机洗得更勤——通常半年一次，而不是一年一次。",
+          "不做 —— 风管机与隐藏式系统不在我们范围内。餐厅里我们接的是天花机：滤网、翅片和排水，半年洗一次而不是一年一次，因为厨房油烟对翅片很凶。",
       },
       {
         question: "办公室嵌入式只在下午滴水，为什么？",
@@ -140,7 +140,7 @@ export const carrier: BrandContent = {
       {
         question: "别人装坏了的开利，你们能修吗？",
         answer:
-          "多数能。我们会先告诉你安装哪里错了，因为有些毛病——风管太小、没有检修口——光靠保养是修不好的。",
+          "多数能。我们会先告诉你安装哪里错了，因为有些毛病——检修口被封、排水没有坡度——光靠保养是修不好的。",
       },
     ],
   },

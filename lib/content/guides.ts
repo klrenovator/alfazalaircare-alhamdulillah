@@ -270,7 +270,7 @@ const unitGuideSlugs: Record<string, Record<string, string[]>> = {
   },
   cassette: {
     default: ["ceiling-cassette-1-way-2-way-4-way", "ceiling-cassette-servicing"],
-    install: ["ceiling-cassette-vs-ducted", "drain-pump-vs-gravity-drain"],
+    install: ["drain-pump-vs-gravity-drain", "single-split-vs-multi-split"],
     overhaul: ["signs-aircond-needs-overhaul", "cassette-aircond-rattling-after-service"],
     wash: ["diy-cleaning-vs-chemical-wash", "cassette-aircond-drain-pump-failure", "drain-pump-vs-gravity-drain"],
     basic: ["cassette-aircond-drain-pump-failure", "office-aircond-filter-duty"],
@@ -287,8 +287,8 @@ const brandGuideSlugs: Record<string, string[]> = {
   daikin: ["daikin-vs-panasonic", "mitsubishi-electric-vs-daikin"],
   panasonic: ["daikin-vs-panasonic", "panasonic-vs-midea"],
   mitsubishi: ["mitsubishi-electric-vs-daikin", "daikin-vs-panasonic"],
-  acson: ["acson-vs-york", "ceiling-cassette-vs-ducted"],
-  york: ["acson-vs-york", "ceiling-cassette-vs-ducted"],
+  acson: ["acson-vs-york", "cassette-wash-vs-overhaul"],
+  york: ["acson-vs-york", "cassette-wash-vs-overhaul"],
   midea: ["panasonic-vs-midea", "daikin-vs-panasonic"],
   haier: ["panasonic-vs-midea", "best-aircond-brands-malaysia-2026"],
 };

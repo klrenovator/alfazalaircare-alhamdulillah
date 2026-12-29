@@ -106,7 +106,7 @@ const post: BlogPost = {
           "Most price arguments start with a message that says only \"how much to service one aircond?\". The answer that comes back is a range, the customer hears the bottom of the range, and the technician arrives to find a cassette behind a wardrobe. Five details remove almost all of that.",
         ],
         bullets: [
-          "The unit type: wall-mounted, ceiling cassette, floor standing or ducted.",
+          "The unit type: wall-mounted, ceiling cassette, ceiling-suspended or floor standing.",
           "The horsepower, printed on the sticker on the side of the indoor unit or in the model number.",
           "How many units, and whether they are in the same building.",
           "The area or postcode, so travel and parking are known before the quote, not after.",
@@ -187,7 +187,7 @@ const post: BlogPost = {
           "Kebanyakan pertikaian harga bermula dengan mesej yang hanya bertanya \"berapa harga servis satu aircond?\". Jawapan yang kembali ialah julat, pelanggan mendengar hujung bawah julat itu, dan juruteknik sampai untuk menemui cassette di sebalik almari. Lima butiran menghapuskan hampir kesemuanya.",
         ],
         bullets: [
-          "Jenis unit: dinding, cassette siling, berdiri lantai, tingkap, atau ducted.",
+          "Jenis unit: dinding, cassette siling, gantung siling, atau berdiri lantai.",
           "Kuasa kuda, tercetak pada pelekat di sisi unit dalaman atau dalam nombor model.",
           "Berapa unit, dan sama ada semuanya dalam bangunan yang sama.",
           "Kawasan atau poskod, supaya perjalanan dan parkir diketahui sebelum sebut harga, bukan selepas.",
@@ -268,7 +268,7 @@ const post: BlogPost = {
           "大部分价格争议，都从一句「洗一台冷气多少钱？」开始。回过去的是区间，客人只听见区间的最低那头，师傅上门却看到衣柜后面的天花机。五个细节几乎可以消掉全部误会。",
         ],
         bullets: [
-          "机型：壁挂、天花机、座地机，还是风管机。",
+          "机型：壁挂、天花机、吊顶机，还是座地机。",
           "匹数：印在室内机侧面的标签上，也写在型号里。",
           "几台，以及是否在同一栋楼里。",
           "地区或邮区编号，让交通与停车在报价前就确定，而不是之后。",

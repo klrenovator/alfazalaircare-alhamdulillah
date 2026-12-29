@@ -118,16 +118,23 @@ export function BulkServicingPage({ locale }: { locale: Locale }) {
 
   const ladderRows: LadderRow[] = ladder.slice(0, 6);
 
+  // The open-ended top tier has no max, so the label reads "100+" rather than
+  // "100-null" in the Offer schema.
+  const tierLabel = (row: (typeof bulkTiers)[number]) =>
+    row.max === null || row.max === undefined
+      ? `${row.min}+ units`
+      : `${row.min}–${row.max} units`;
+
   const offers = bulkTiers.flatMap((row) =>
     row.byCapacity.flatMap((entry) =>
       entry.rates
         ? [
             {
-              name: `${row.min}–${row.max} units · ${entry.capacity.label}`,
+              name: `${tierLabel(row)} · ${entry.capacity.label}`,
               price: entry.rates.servicing,
             },
             {
-              name: `${row.min}–${row.max} units · ${entry.capacity.label} — chemical wash`,
+              name: `${tierLabel(row)} · ${entry.capacity.label} — chemical wash`,
               price: entry.rates.chemicalWash,
             },
           ]

@@ -1,11 +1,12 @@
 # Installation variants — Wave 2, first family
 
-8 topics / **24 URLs** on `/<installation-route>/<variant-leaf>`:
+7 topics / **21 URLs** on `/<installation-route>/<variant-leaf>` (8 / 24 until
+`ducted-concealed` was withdrawn — see the note at the end):
 
 ```
 /services/installation/long-pipe-run
 /ms/servis/pemasangan/second-hand-unit
-/zh/services/installation/ducted-concealed
+/zh/services/installation/condo-ledge
 ```
 
 Sitemap **2298 → 2322**.
@@ -31,7 +32,6 @@ back-to-back price is not the price a customer will see:
 | `high-wall` | Two or three storeys of blank wall, staging required |
 | `condo-ledge` | The building's own AC ledge, with its rules and its drain |
 | `shoplot-cassette` | Cassette above a trading shop lot |
-| `ducted-concealed` | Concealed ducted system, designed not just installed |
 | `second-hand-unit` | The machine was bought elsewhere and needs fitting |
 | `replacement-upgrade` | Old unit out, new unit in, on the same wall |
 | `relocation-reinstall` | Dismantle, move, reinstall at a second address |
@@ -51,9 +51,7 @@ rest of the site uses.
 3. **"What changes the figure"** — three drivers, each traceable to a published
    row or a site condition, never to a made-up number.
 4. **The approved rows**: the wall table where the leaf is a wall job, the
-   cassette table where it is a cassette job, or none at all — `ducted-concealed`
-   has no published per-unit row and says so in the body instead of inventing a
-   figure.
+   cassette table where it is a cassette job.
 5. **Extra materials** for the leaf, at the approved per-foot rate — copper,
    insulation, wire, drain pipe, casing, trunking, brackets.
 6. **The dismantling rows** where the job involves taking something out
@@ -61,7 +59,7 @@ rest of the site uses.
 7. **Included / never included**, shared with the installation page so the
    promise cannot drift between the two.
 8. **Three FAQs** per page, written for the leaf, not for the family.
-9. **The other seven leaves**, all of them, plus the price list and the quote
+9. **The other six leaves**, all of them, plus the price list and the quote
    block.
 
 ## Prices
@@ -77,10 +75,9 @@ Every figure comes from `lib/pricing/price-list.json` via `unitGroups()` and
   heavy-duty 85.
 * Dismantling and Relocation rows for both unit types.
 
-`ducted-concealed` shows no installation table because the rate card has no
-per-unit row for a designed system. It shows the materials it does have and asks
-for a survey. That is the same rule the rest of the site follows: publish the row
-that exists, request a quotation where it does not.
+Every leaf renders a table from an approved row. There is no leaf without one
+any more: the variant that had none (`ducted-concealed`) was withdrawn rather
+than given invented figures.
 
 ## URLs and the router
 
@@ -98,14 +95,14 @@ every page then 404s at runtime.
 
 ## Internal linking
 
-* Installation page → all eight leaves, in a block placed above the area and
+* Installation page → all seven leaves, in a block placed above the area and
   brand links.
-* Each leaf → the other seven, all of them; a five-link window left the last two
+* Each leaf → the other six, all of them; a five-link window left the last two
   reachable only from the parent, which the gate caught as under-2-inbound.
 * Each leaf → the installation page, the price list, the bulk installation page,
   the quote block, and the hub links.
 
-`internal-links`: 0 orphans, **0 under-2-inbound**, 8 inbound per new page.
+`internal-links`: 0 orphans, **0 under-2-inbound**, inbound ≥ 7 per page.
 
 ## Machine files
 
@@ -138,3 +135,13 @@ Two gate fixes came out of this family and are worth knowing:
 HP × service shipped in the same wave as **anchors on the capacity pages**, not as
 18 competing URLs — the matrix (row S4-09) says *do not build* the split URLs. See
 [docs/seo/hp-service-anchors.md](hp-service-anchors.md).
+
+## Withdrawn: `ducted-concealed`
+
+The leaf came down on the owner's instruction that ducted, VRV and VRF work is
+not taken and has no published rows. Keeping it would have meant a page that
+explains how a ducted job is scoped — which reads as an offer — with no approved
+figure behind it, so the rule "publish the row that exists" had no row to
+publish. The other seven leaves are unaffected. Old URLs 301 to the installation
+hub in each locale, and `docs/seo/comparisons.md` records the matching blog post
+withdrawal the same day.

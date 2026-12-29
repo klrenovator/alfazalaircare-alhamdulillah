@@ -115,7 +115,7 @@ const post: BlogPost = {
           "Six answers decide both the price and the schedule. Without them, any figure is a guess wearing a quotation's clothes — and a guess that gets corrected on site is the reason building jobs run over.",
         ],
         bullets: [
-          "Unit count by type and capacity: wall-mounted, cassette, floor-standing, ducted.",
+          "Unit count by type and capacity: wall-mounted, cassette, ceiling-suspended, floor-standing.",
           "Access hours, and whether any part of the job needs evenings or a weekend.",
           "Lift booking rules, parking, and where the van can stand without blocking a ramp.",
           "Ceiling access for cassettes: panel type, void height, and whether a platform is required.",
@@ -206,7 +206,7 @@ const post: BlogPost = {
           "Enam jawapan menentukan harga dan jadual. Tanpanya, mana-mana angka ialah tekaan yang memakai pakaian sebut harga — dan tekaan yang dibetulkan di lokasi ialah punca kerja bangunan melebihi jadual.",
         ],
         bullets: [
-          "Bilangan unit mengikut jenis dan kapasiti: dinding, cassette, berdiri lantai, ducted.",
+          "Bilangan unit mengikut jenis dan kapasiti: dinding, cassette, gantung siling, berdiri lantai.",
           "Waktu akses, dan sama ada mana-mana bahagian kerja memerlukan waktu petang atau hujung minggu.",
           "Peraturan tempahan lif, tempat letak kereta, dan di mana van boleh berhenti tanpa menyekat jalan.",
           "Akses siling untuk cassette: jenis panel, ketinggian ruang siling, dan sama ada platform diperlukan.",
@@ -297,7 +297,7 @@ const post: BlogPost = {
           "六个答案决定价格和排期。没有它们，任何数字都是穿着报价外衣的猜测 —— 而在现场被修正的猜测，正是大楼工程拖期的原因。",
         ],
         bullets: [
-          "按机型与匹数的台数：壁挂、天花、座地、风管。",
+          "按机型与匹数的台数：壁挂、天花、吊顶、座地。",
           "可施工时段，是否需要晚间或周末作业。",
           "电梯预约规定、停车位置，以及工程车能停在哪里而不挡道。",
           "天花机的天花检修条件：面板类型、夹层高度、是否需要平台。",

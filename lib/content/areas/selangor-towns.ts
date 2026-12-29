@@ -493,7 +493,7 @@ export const cyberjaya: AreaContent = {
         question:
           "Cyberjaya offices run long hours. Can servicing happen without taking the floor offline?",
         answer:
-          "Yes. We stage the work unit by unit so the open-plan floor keeps most of its cooling, and we schedule outside core hours where the building permits it. Ducted and cassette systems with concealed fan coils take longer because ceiling panels come out, so those blocks are booked separately rather than squeezed into a lunch break.",
+          "Yes. We stage the work unit by unit so the open-plan floor keeps most of its cooling, and we schedule outside core hours where the building permits it. Cassette units take longer because ceiling panels come out, so those blocks are booked separately rather than squeezed into a lunch break. Ducted and concealed systems are not work we take.",
       },
       {
         question:
@@ -507,7 +507,7 @@ export const cyberjaya: AreaContent = {
         question:
           "Pejabat di Cyberjaya beroperasi lama. Bolehkah servis dibuat tanpa menutup ruang kerja?",
         answer:
-          "Boleh. Kami buat kerja unit demi unit supaya ruang terbuka masih mendapat penyejukan, dan kami jadualkan di luar waktu puncak jika bangunan membenarkannya. Sistem ducted dan kaset dengan gegelung tersembunyi mengambil masa lebih lama kerana panel siling perlu dibuka, jadi blok itu ditempah berasingan.",
+          "Boleh. Kami buat kerja unit demi unit supaya ruang terbuka masih mendapat penyejukan, dan kami jadualkan di luar waktu puncak jika bangunan membenarkannya. Unit kaset mengambil masa lebih lama kerana panel siling perlu dibuka, jadi blok itu ditempah berasingan. Sistem bersalur dan tersorok bukan kerja yang kami ambil.",
       },
       {
         question: "Berapa kos servis apartmen atau bilik pejabat di Cyberjaya?",
@@ -519,7 +519,7 @@ export const cyberjaya: AreaContent = {
       {
         question: "赛城办公室工时长，清洗时能不占掉办公区吗？",
         answer:
-          "可以。我们逐台施工，开放式办公区大部分时间仍有冷气，建筑允许的话也会约在非高峰时段。风管式与嵌入式机组因为要拆天花板面板，耗时更长，会单独排期，不硬塞进午休时间。",
+          "可以。我们逐台施工，开放式办公区大部分时间仍有冷气，建筑允许的话也会约在非高峰时段。天花机因为要拆天花板面板，耗时更长，会单独排期，不硬塞进午休时间。风管机与隐藏式系统不是我们接的活。",
       },
       {
         question: "赛城的公寓或办公室套间清洗多少钱？",

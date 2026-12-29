@@ -304,7 +304,7 @@ const post: BlogPost = {
   related: {
     services: ["installation", "commercial", "chemicalWash"],
     problems: ["ceilingStain", "waterLeaking", "drainPump"],
-    posts: ["ceiling-cassette-vs-ducted", "cassette-wash-vs-overhaul"],
+    posts: ["cassette-wash-vs-overhaul", "single-split-vs-multi-split"],
   },
 };
 

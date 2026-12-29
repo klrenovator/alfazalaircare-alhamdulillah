@@ -21,9 +21,9 @@ const post: BlogPost = {
     zh: "三个房间共用一台室外机，省下阳台空间和支架工程，但也意味着压缩机一坏，三间同时没冷气。这是同一套账，用的还是我们自己的价目表。",
   },
   differentiator: {
-    en: "The cassette-versus-ducted post is about where the air leaves the ceiling. This one is about how many machines are outside: a multi-split concentrates every room behind one compressor, one board and one fan, and that concentration is what you are buying or avoiding.",
-    ms: "Tulisan cassette-lawan-ducted tentang di mana udara keluar dari siling. Yang ini tentang berapa banyak mesin di luar: multi split meletakkan semua bilik di belakang satu kompresor, satu papan litar dan satu kipas, dan penumpuan itulah yang anda beli atau elakkan.",
-    zh: "卡式对风管那篇讲的是冷气从天花板哪里出来。这一篇讲的是外面有几台机器：多联机把所有房间都挂在一台压缩机、一块板、一把风扇后面，您买的或想避开的，就是这个集中。",
+    en: "The cassette servicing guide is about what happens inside a ceiling once the unit is up. This one is about how many machines are outside: a multi-split concentrates every room behind one compressor, one board and one fan, and that concentration is what you are buying or avoiding.",
+    ms: "Panduan servis cassette tentang apa yang berlaku di dalam siling setelah unit dipasang. Yang ini tentang berapa banyak mesin di luar: multi split meletakkan semua bilik di belakang satu kompresor, satu papan litar dan satu kipas, dan penumpuan itulah yang anda beli atau elakkan.",
+    zh: "天花机保养那篇讲的是机器装好之后天花里面的事。这一篇讲的是外面有几台机器：多联机把所有房间都挂在一台压缩机、一块板、一把风扇后面，您买的或想避开的，就是这个集中。",
   },
   date: "2026-11-30",
   pricesChecked: "2026-11-30",
@@ -288,7 +288,7 @@ const post: BlogPost = {
   related: {
     services: ["installation", "servicing", "chemicalWash"],
     problems: ["notCooling", "oneRoomNotCooling", "compressor"],
-    posts: ["ceiling-cassette-vs-ducted", "daikin-vs-panasonic"],
+    posts: ["one-big-unit-vs-two-small-units", "daikin-vs-panasonic"],
   },
 };
 

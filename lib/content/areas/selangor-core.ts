@@ -52,21 +52,21 @@ export const petalingJaya: AreaContent = {
     en: [
       "1960s single-storey terraces in PJ Old Town and Section 5",
       "1980s double-storey terraces in SS2, SS3 and Section 17",
-      "Damansara Heights bungalows with multi-split and ducted systems",
+      "Damansara Heights bungalows with small multi-split systems",
       "Shop-lots along SS2 and Section 14 with café and clinic tenancies",
       "New high-rise condominiums along the LDP corridor",
     ],
     ms: [
       "Rumah teres satu tingkat 1960-an di PJ Old Town dan Seksyen 5",
       "Rumah teres dua tingkat 1980-an di SS2, SS3 dan Seksyen 17",
-      "Bungalow Damansara Heights dengan sistem multi-split dan berdukting",
+      "Bungalow Damansara Heights dengan sistem multi-split kecil",
       "Kedai sepanjang SS2 dan Seksyen 14 dengan penyewaan kafe dan klinik",
       "Kondominium bertingkat tinggi baharu di koridor LDP",
     ],
     zh: [
       "PJ Old Town 与第 5 区的 1960 年代单层排屋",
       "SS2、SS3 与第 17 区的 1980 年代双层排屋",
-      "Damansara Heights 洋房，使用多联机与风管系统",
+      "Damansara Heights 洋房，使用小型多联机",
       "SS2 与第 14 区沿线店屋，作咖啡馆与诊所出租",
       "LDP 走廊沿线的全新高层公寓",
     ],
@@ -453,7 +453,7 @@ export const subangJaya: AreaContent = {
       "USJ 1–11 terraces and townhouses with two to three units",
       "USJ high-rise apartments with central corridors and rear ledges",
       "Putra Heights linked houses with multi-split systems",
-      "Taipan business suites with ducted office systems",
+      "Taipan business suites with cassette units",
     ],
     ms: [
       "Kedai SS15 dengan kafe, klinik dan pusat tusyen",
@@ -467,7 +467,7 @@ export const subangJaya: AreaContent = {
       "USJ 1–11 排屋与联排住宅，装两到三台机组",
       "USJ 高层公寓，设有中央走廊与后窗台",
       "Putra Heights 相连房屋，使用多联机系统",
-      "Taipan 商业套房，配风管办公系统",
+      "Taipan 商业套房，配天花机",
     ],
   },
   localIssues: {

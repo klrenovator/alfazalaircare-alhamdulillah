@@ -323,7 +323,7 @@ const post: BlogPost = {
   related: {
     services: ["gasTopUp", "repair", "chemicalWash"],
     problems: ["gasLeak", "wrongGas", "frequentGasTopUp"],
-    posts: ["inverter-vs-non-inverter-aircond", "daikin-vs-panasonic", "ceiling-cassette-vs-ducted"],
+    posts: ["inverter-vs-non-inverter-aircond", "daikin-vs-panasonic", "capacitor-vs-compressor-failure"],
   },
 };
 
