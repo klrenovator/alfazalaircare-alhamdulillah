@@ -7,7 +7,7 @@ columns, end with "both are good, call us". Every page in this wave exists
 because it answers a question that the two columns actually give different
 answers to.
 
-Target: **30 comparison posts** (10 existed before the wave). Status: **17 live**
+Target: **30 comparison posts** (10 existed before the wave). Status: **21 live**
 as of `2026-11-30`.
 
 ## The rule each post has to pass
@@ -50,6 +50,10 @@ Added in this wave:
 | `panasonic-vs-midea` | guides | Rental versus owner-occupied: board availability and the "repair past half the price of a new unit" line, not efficiency claims. |
 | `r32-vs-r410a` | technical | The nameplate decides. They are never mixed; R410A is a blend charged as liquid; a top-up without a leak test is paying twice. |
 | `single-split-vs-multi-split` | guides | One outdoor unit means one compressor, board and fan for every room: it buys balcony space and concentrates the failure. Servicing is per indoor unit either way, so a multi split is not cheaper to maintain. |
+| `new-install-vs-relocation` | guides | Both end with a machine on a wall; only one has a dismantling line in front of it. Our list prices the pair: RM 530/620/690 wall, RM 640/700/850 cassette, against RM 360/420/460 to install one — and the old pipe and bracket are the hidden line in both. |
+| `1-0-hp-vs-1-5-hp-bedroom` | guides | The two bands are RM 20 apart to service and RM 60 apart to install; the real difference is a machine that never switches off. 120 sq ft shaded mid-floor is 9,000 BTU; 140 sq ft with a west-facing wall is not. |
+| `shophouse-inverter-vs-non-inverter` | commercial | A twelve-hour day makes the inverter's part-load saving real, and grease makes the coil dirty faster than the saving can accrue. On the other side of the ledger: a board at RM 650–1,500 against a capacitor at RM 180–230. |
+| `one-big-unit-vs-two-small-units` | guides | Total capacity can match and the far corner stays warm, because the thermostat sits in the indoor unit. Two units cost RM 240 a visit against RM 140 — and let you cool the half you are sitting in. |
 | `r22-keep-retrofit-or-replace` | technical | Keep it while it holds pressure (RM 120–170 a service), repair an accessible copper leak (RM 180–300), and only retrofit when the system is otherwise sound. A retrofit is a workshop job with an oil change and a weighed charge, not a top-up. |
 
 ## What the posts changed outside themselves
@@ -70,26 +74,26 @@ Added in this wave:
   problems-g.ts cannot silently break the check. Valid keys went 12 → 33
   (the registry's real size).
 
-## Next thirteen (angles reserved, none written yet)
+## Next nine (angles reserved, none written yet)
 
 Ordered by how often the question comes up on the phone, not by keyword volume:
 
 1. wall-mounted vs ceiling cassette (whole-home versus single room, and the
    ceiling cost nobody budgets for)
 2. window vs split (still the cheapest first install in a rented room)
-1. new unit install vs relocate an existing one
-2. chemical wash vs overhaul in a cassette (the pan, not the coil)
-3. 1.0 HP vs 1.5 HP for a standard KL bedroom
-4. inverter cassette vs non-inverter cassette in a shophouse
-5. AMC for a shoplot versus per-visit billing (the grease-duty case)
-6. ducted vs VRF for a small office floor
-7. service before handover vs after (tenancy deposit cases)
-8. premium brand basic model vs value brand top model
-9. installing with existing piping versus new piping
-10. ceiling cassette 1-way vs 4-way (corner mounting and airflow)
-11. portable/standing unit vs a properly installed split
-12. one big unit vs two small units for an open-plan living room
-13. brand warranty vs installer warranty (who pays in year two)
+Note: a shoplot AMC-versus-per-visit post was drafted on the plan and then
+dropped — `/aircond-maintenance-contract` already answers that arithmetic, and a
+second page would take links from it rather than add a decision.
+
+1. chemical wash vs overhaul in a cassette (the pan, not the coil)
+2. ducted vs VRF for a small office floor
+3. service before handover vs after (tenancy deposit cases)
+4. premium brand basic model vs value brand top model
+5. installing with existing piping versus new piping
+6. ceiling cassette 1-way vs 4-way (corner mounting and airflow)
+7. portable/standing unit vs a properly installed split
+8. brand warranty vs installer warranty (who pays in year two)
+9. compressor repair vs a new unit (where the repair stops making sense)
 
 Each one needs its own differentiator before it is written. If two of these
 collapse into the same argument, the wave ships fewer and says so.

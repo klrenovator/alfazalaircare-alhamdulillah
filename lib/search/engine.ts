@@ -220,7 +220,14 @@ function detectIntent(query: string, conceptIds: string[], brands: string[]): In
 
 const INTENT_BOOST: Record<Intent, Partial<Record<DocKind, number>>> = {
   price: { price: 12, service: 5, tool: 3 },
-  sizing: { tool: 22, faq: 4, post: 5 },
+  /*
+   * Sizing queries ("1.5HP aircon BTU", "1.5匹 多少 BTU") are calculation
+   * requests: the visitor wants a number, not an argument. Tools therefore lead
+   * by a wide margin and articles sit under them. Before this, a new bedroom
+   * comparison whose title carries "1.5 HP" could outrank the BTU calculator on
+   * a query the calculator answers exactly — relevance without usefulness.
+   */
+  sizing: { tool: 40, faq: 4, post: 3 },
   problem: { problem: 10, service: 4 },
   service: { service: 8, price: 3 },
   brand: { brand: 14, post: 2 },

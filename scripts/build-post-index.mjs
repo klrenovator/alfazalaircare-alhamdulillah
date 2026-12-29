@@ -19,7 +19,16 @@ const files = readdirSync(dir)
 
 const entries = files.map((file) => {
   const slug = file.replace(/\.ts$/, "");
-  const identifier = slug.replace(/-([a-z0-9])/g, (_, char) => char.toUpperCase());
+  /*
+   * Slugs are allowed to start with a digit — "1-0-hp-vs-1-5-hp-bedroom" is a
+   * real search phrase and a perfectly good URL — but the import identifier
+   * derived from them is not a valid JavaScript name. Prefix those with `post`
+   * so a numeric slug cannot produce `import 10HpVs15HpBedroom from ...`.
+   */
+  const camel = slug.replace(/-([a-z0-9])/g, (_, char) => char.toUpperCase());
+  const identifier = /^[A-Za-z_$]/.test(camel)
+    ? camel
+    : `post${camel.charAt(0).toUpperCase()}${camel.slice(1)}`;
   const title = readFileSync(path.join(dir, file), "utf8").match(
     /^\s*en:\s*"([^"]{10,})",?$/m,
   );

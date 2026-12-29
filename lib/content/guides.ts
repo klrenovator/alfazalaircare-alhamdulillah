@@ -312,7 +312,9 @@ export const guideSets = {
   faq: ["single-split-vs-multi-split", "aircond-installation-checklist", "how-often-to-service-aircond"],
   areas: ["aircond-service-near-me-guide", "aircond-service-price-malaysia-2026"],
   bulk: ["bulk-aircond-servicing-malaysia", "aircond-scope-of-work-tender"],
-  tools: ["aircond-hp-room-size-guide", "aircond-electricity-cost-per-hour"],
+  /* The calculators hub is where someone is choosing a size, so the band opens
+     with the two bedroom bands and how to tell them apart. */
+  tools: ["1-0-hp-vs-1-5-hp-bedroom", "aircond-hp-room-size-guide", "aircond-electricity-cost-per-hour"],
   /** The three a first-time visitor should read before anything else. */
   featured: [
     "wall-mounted-aircond-monthly-check",

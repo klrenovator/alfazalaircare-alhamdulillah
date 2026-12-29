@@ -143,7 +143,7 @@ export function ToolsHubPage({ locale }: { locale: Locale }) {
   const ui = toolUi[locale];
   const c = copy[locale];
 
-  const toolGuides = guideSet("tools", 2);
+  const toolGuides = guideSet("tools", 3);
   const guidesHeading = locale === "en" ? "The reasoning behind the numbers" : locale === "ms" ? "Sebab di sebalik angka" : "数字背后的道理";
   const guidesIntro = locale === "en" ? "The two guides these calculators follow, for when you want the working rather than the answer." : locale === "ms" ? "Dua panduan yang menjadi asas kalkulator ini, untuk bila anda mahu jalan kerjanya, bukan hanya jawapan." : "这些计算器依据的两篇指南 —— 想看清推算过程而不只是结果时读它们。";
 
