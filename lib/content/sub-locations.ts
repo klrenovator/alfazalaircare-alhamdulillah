@@ -5,6 +5,7 @@ import type { Locale } from "@/lib/i18n/config";
 import { priceText, unitGroups, unitTypeLabels } from "@/lib/pricing";
 import { SUB_LOCATIONS_A, type SubLocationData } from "@/lib/content/sub-locations-a";
 import { SUB_LOCATIONS_B } from "@/lib/content/sub-locations-b";
+import { chemicalWash } from "@/lib/content/services-a";
 
 /**
  * Sub-locations — the fifth Wave 1 family.
@@ -67,7 +68,9 @@ export interface SubLocationCopy {
   placeTitle: string;
   evidence: string | null;
   note: string;
-  contextParagraph: string;
+  contextParagraphs: string[];
+  includesTitle: string;
+  includes: string[];
   issuesTitle: string;
   issues: { title: string; body: string }[];
   accessTitle: string;
@@ -91,6 +94,7 @@ const COPY = {
     priceTitle: "Chemical wash price here",
     priceNote:
       "The same published rate as the rest of the area and the rest of the valley — capacity and unit type decide the figure, never the postcode.",
+    includesTitle: "What a chemical wash here covers",
     faqTitle: "This place — answered",
     siblingsTitle: "Other places in this area",
     servicesTitle: "Book by service in this area",
@@ -103,6 +107,7 @@ const COPY = {
     priceTitle: "Harga cuci kimia di sini",
     priceNote:
       "Kadar diterbitkan yang sama seperti seluruh kawasan dan seluruh lembah — kapasiti dan jenis unit menentukan angka, bukan poskod.",
+    includesTitle: "Apa yang diliputi cuci kimia di sini",
     faqTitle: "Tempat ini — dijawab",
     siblingsTitle: "Tempat lain di kawasan ini",
     servicesTitle: "Tempah mengikut perkhidmatan di kawasan ini",
@@ -114,6 +119,7 @@ const COPY = {
     accessTitle: "我们会预先算好的进场条件",
     priceTitle: "这里的化学清洗价格",
     priceNote: "跟整个区域、整个谷一样，按公布价目表 —— 决定数字的是冷量和机型，不是邮编。",
+    includesTitle: "这里的化学清洗包含什么",
     faqTitle: "这个地方 —— 答疑",
     siblingsTitle: "这一带的其他地方",
     servicesTitle: "按服务预约这个区域",
@@ -152,10 +158,15 @@ export function subLocationCopy(area: AreaContent, place: SubLocation, locale: L
     );
 
   const intro = area.intro?.[locale] ?? [];
-  const contextParagraph = intro.length ? intro[seed % intro.length] : "";
+  /* Two of the area's own paragraphs, never the same one twice. */
+  const contextParagraphs = intro.length
+    ? Array.from(new Set([intro[seed % intro.length], intro[(seed + 1) % intro.length]]))
+    : [];
   const firstPrice = priceRows[0]?.price ?? "";
   const issue = area.localIssues?.[locale]?.[0];
   const issue2 = area.localIssues?.[locale]?.[1];
+  const issue3 = area.localIssues?.[locale]?.[2];
+  const excludes = chemicalWash.excludes[locale];
 
   const lead =
     locale === "zh"
@@ -197,6 +208,10 @@ export function subLocationCopy(area: AreaContent, place: SubLocation, locale: L
               answer: `${place.note.ms.split(". ")[0]}. Berdasarkan itu, selang cucian di sini 6–12 bulan — bergantung pada sama ada penyembur berbau atau aliran udara menurun.`,
             },
             {
+              question: `Apa yang tidak termasuk dalam harga cuci di ${place.name}?`,
+              answer: `${excludes.join(" ")} Semua ini hanya ditambah selepas sebut harga bertulis, bukan pada hari lawatan.`,
+            },
+            {
               question: `Bagaimana harga di ${place.name} dikira?`,
               answer: `Setiap unit mengikut kapasiti, bukan alamat: unit dinding dari ${firstPrice}, cassette pada baris berasingan. Tembaga tambahan dan braket disebut pada kadar diterbitkan sebelum ditambah.`,
             },
@@ -211,6 +226,10 @@ export function subLocationCopy(area: AreaContent, place: SubLocation, locale: L
             {
               question: `How often does a unit in ${place.name} need washing?`,
               answer: `${place.note.en.split(". ")[0]}. On that basis the interval here is 6–12 months — set by whether the vent smells or the airflow has dropped, not by the calendar.`,
+            },
+            {
+              question: `What is not included in a wash at ${place.name}?`,
+              answer: `${excludes.join(" ")} None of these is added without a written quotation first — the wash itself stays at the published figure.`,
             },
             {
               question: `How is a ${place.name} job priced?`,
@@ -228,11 +247,13 @@ export function subLocationCopy(area: AreaContent, place: SubLocation, locale: L
     placeTitle: c.placeTitle,
     evidence,
     note: place.note[locale],
-    contextParagraph,
+    contextParagraphs,
+    includesTitle: `${c.includesTitle} — ${place.name}`,
+    includes: chemicalWash.includes[locale],
     issuesTitle: c.issuesTitle,
-    issues: [issue, issue2].filter((entry): entry is { title: string; body: string } => Boolean(entry)),
+    issues: [issue, issue2, issue3].filter((entry): entry is { title: string; body: string } => Boolean(entry)),
     accessTitle: c.accessTitle,
-    access: (area.access?.[locale] ?? []).slice(0, 2),
+    access: area.access?.[locale] ?? [],
     priceTitle: c.priceTitle,
     priceRows,
     priceNote,

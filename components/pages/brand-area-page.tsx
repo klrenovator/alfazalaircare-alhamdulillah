@@ -134,6 +134,32 @@ export function BrandAreaPage({
                 </>
               ) : null}
 
+              {page.faults.length ? (
+                <>
+                  <h2 className="mt-10 font-display text-xl font-bold text-ink-950">{page.faultsTitle}</h2>
+                  <div className="mt-4 flex flex-col gap-3">
+                    {page.faults.map((fault, index) => (
+                      <div key={fault.title} className="rounded-xl border border-border bg-white p-4">
+                        <h3 className="inline-flex items-start gap-2 font-display text-[15px] font-bold text-ink-950">
+                          <span className="mt-0.5 inline-flex size-5 shrink-0 items-center justify-center rounded-md bg-brand-50 text-[11px] font-bold text-brand-700">
+                            {index + 1}
+                          </span>
+                          {fault.title}
+                        </h3>
+                        <p className="mt-1.5 pl-7 text-[13.5px] leading-relaxed text-ink-600">{fault.body}</p>
+                      </div>
+                    ))}
+                  </div>
+                </>
+              ) : null}
+
+              {page.parts ? (
+                <>
+                  <h2 className="mt-10 font-display text-xl font-bold text-ink-950">{page.partsTitle}</h2>
+                  <p className="mt-4 text-[14.5px] leading-relaxed text-ink-600">{page.parts}</p>
+                </>
+              ) : null}
+
               <h2 className="mt-10 font-display text-xl font-bold text-ink-950">{page.priceTitle}</h2>
               <div className="mt-4 overflow-x-auto rounded-2xl border border-border">
                 <table className="w-full min-w-[22rem] border-collapse text-left text-[13.5px]">

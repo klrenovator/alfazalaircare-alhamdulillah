@@ -25,6 +25,12 @@ const copy = {
     cta: "Tell us your area",
     coverageTitle: "Coverage confirmed per booking",
     coverageBody: "Message us with your postcode before you book. We confirm availability, travel time and the technician assigned — in writing, in your language.",
+    planTitle: "How a day across the valley is actually planned",
+    plan: [
+      "Coverage here is a route, not a list. The technician who comes to your unit is the one whose day already runs through your district, which is why the same area is usually served on the same days of the week and why a morning booking can be moved to the afternoon without losing the slot.",
+      "Every area page on this site is written the same way, in the same order: the building stock we actually see there, the faults that repeat in that stock, then the access we need before we arrive — lift size, parking, the management office's working hours. Nothing on those pages is a sentence that could be swapped onto another area.",
+      "What we ask before a slot is confirmed: the postcode and the building name, how many units and what type, whether the job is a normal service, a chemical wash or an installation, and whether anything is already dripping or tripping. Those four answers decide the van, the ladder, the time on site and the figure you are quoted. If a unit sits somewhere we cannot reach or work on safely, we say so before the visit rather than after it, and we say what would need to change.",
+    ],
   },
   ms: {
     eyebrow: "Kawasan servis",
@@ -39,6 +45,12 @@ const copy = {
     cta: "Beritahu kawasan anda",
     coverageTitle: "Liputan disahkan mengikut tempahan",
     coverageBody: "Hubungi kami dengan poskod anda sebelum menempah. Kami sahkan ketersediaan, masa perjalanan dan juruteknik yang ditugaskan — secara bertulis, dalam bahasa anda.",
+    planTitle: "Bagaimana sehari di lembah ini sebenarnya dirancang",
+    plan: [
+      "Liputan di sini ialah laluan, bukan senarai. Juruteknik yang datang ke unit anda ialah yang harinya memang melalui daerah anda, sebab itu kawasan yang sama biasanya dilayan pada hari yang sama setiap minggu, dan tempahan pagi boleh beralih ke petang tanpa kehilangan slot.",
+      "Setiap halaman kawasan di laman ini ditulis dengan cara dan urutan yang sama: jenis bangunan yang benar-benar kami lihat di situ, kerosakan yang berulang pada bangunan itu, kemudian akses yang kami perlukan sebelum tiba — saiz lif, parkir, waktu pejabat pengurusan. Tiada satu ayat pun di halaman itu yang boleh dipindahkan ke kawasan lain.",
+      "Apa yang kami tanya sebelum slot disahkan: poskod dan nama bangunan, berapa unit dan jenisnya, sama ada kerja itu servis biasa, cuci kimia atau pemasangan, dan sama ada sudah ada yang menitis atau trip. Empat jawapan itu menentukan van, tangga, masa di lokasi dan angka yang disebut.",
+    ],
   },
   zh: {
     eyebrow: "服务地区",
@@ -53,6 +65,12 @@ const copy = {
     cta: "告诉我们您的地区",
     coverageTitle: "每次预约都再次确认覆盖",
     coverageBody: "预约前请把邮区编号传给我们。我们会书面确认可预约时段、车程与指派的技师 —— 用您的语言。",
+    planTitle: "谷里的一天，实际是怎么排的",
+    plan: [
+      "这里的覆盖是路线，不是名单。上门的那位技师，本来当天就走您这一区，所以同一个地区通常固定在一周里的某几天，上午的单也能挪到下午而不丢时段。",
+      "本站每个地区页面都按同一个顺序写：我们真正在当地看到的建筑类型、这类建筑里反复出现的故障，然后是到场前必须确认的进出条件 —— 电梯尺寸、停车、管理处办公时间。那些页面里没有一句是可以直接搬到另一个地区的。",
+      "确认时段之前，我们问四件事：邮区编号和楼名、台数与机型、这次是普通保养还是化学清洗或安装、现场有没有已经在滴水或跳电。这四个答案决定带哪台车、带什么梯子、留多少时间，以及报给您的数字。",
+    ],
   },
 };
 
@@ -179,6 +197,17 @@ export function ServiceAreasPage({ locale }: { locale: Locale }) {
                 <Clock aria-hidden className="mt-0.5 size-3.5 shrink-0 text-cyan-700" />
                 {c.travel}
               </p>
+            </div>
+          </div>
+
+          <div className="mt-10">
+            <h2 className="font-display text-lg font-bold text-ink-950">{c.planTitle}</h2>
+            <div className="mt-3 flex flex-col gap-2.5">
+              {c.plan.map((paragraph) => (
+                <p key={paragraph.slice(0, 40)} className="text-[13.5px] leading-relaxed text-ink-600">
+                  {paragraph}
+                </p>
+              ))}
             </div>
           </div>
 
