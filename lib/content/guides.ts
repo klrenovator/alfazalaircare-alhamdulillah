@@ -263,7 +263,7 @@ const segmentGuideSlugs: Record<string, string[]> = {
 const unitGuideSlugs: Record<string, Record<string, string[]>> = {
   wall: {
     default: ["wall-mounted-aircond-service-walkthrough", "wall-mounted-aircond-monthly-check"],
-    install: ["aircond-installation-checklist", "aircond-installation-mistakes"],
+    install: ["single-split-vs-multi-split", "aircond-installation-checklist"],
     overhaul: ["signs-aircond-needs-overhaul", "what-kills-a-wall-mounted-aircond"],
     wash: ["diy-cleaning-vs-chemical-wash", "wall-mounted-aircond-service-walkthrough"],
     basic: ["wall-mounted-aircond-monthly-check", "wall-mounted-aircond-water-dripping"],
@@ -307,7 +307,9 @@ export const guideSets = {
     "aircond-repair-or-replace",
     "cheap-aircond-service-vouchers-and-ads",
   ],
-  faq: ["aircond-installation-checklist", "how-often-to-service-aircond", "aircond-service-price-malaysia-2026"],
+  /* The FAQ page answers questions, so the band opens with the question people
+     most often ask before booking anything: one outdoor unit or three. */
+  faq: ["single-split-vs-multi-split", "aircond-installation-checklist", "how-often-to-service-aircond"],
   areas: ["aircond-service-near-me-guide", "aircond-service-price-malaysia-2026"],
   bulk: ["bulk-aircond-servicing-malaysia", "aircond-scope-of-work-tender"],
   tools: ["aircond-hp-room-size-guide", "aircond-electricity-cost-per-hour"],

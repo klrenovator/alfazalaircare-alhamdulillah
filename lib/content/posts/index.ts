@@ -79,11 +79,13 @@ import officeAircondFilterDuty from "./office-aircond-filter-duty";
 import officeAircondServiceKl from "./office-aircond-service-kl";
 import panasonicVsMidea from "./panasonic-vs-midea";
 import postHazeAircondCleaning from "./post-haze-aircond-cleaning";
+import r22KeepRetrofitOrReplace from "./r22-keep-retrofit-or-replace";
 import r32VsR410a from "./r32-vs-r410a";
 import reduceAircondElectricityBill from "./reduce-aircond-electricity-bill";
 import refrigerantR32R410aR22 from "./refrigerant-r32-r410a-r22";
 import shoplotOfficeAircondInstallation from "./shoplot-office-aircond-installation";
 import signsAircondNeedsOverhaul from "./signs-aircond-needs-overhaul";
+import singleSplitVsMultiSplit from "./single-split-vs-multi-split";
 import wallMountedAircondFreezingUp from "./wall-mounted-aircond-freezing-up";
 import wallMountedAircondMonthlyCheck from "./wall-mounted-aircond-monthly-check";
 import wallMountedAircondServiceWalkthrough from "./wall-mounted-aircond-service-walkthrough";
@@ -169,11 +171,13 @@ export const posts: BlogPost[] = [
   officeAircondServiceKl, // office-aircond-service-kl
   panasonicVsMidea, // panasonic-vs-midea
   postHazeAircondCleaning, // post-haze-aircond-cleaning
+  r22KeepRetrofitOrReplace, // r22-keep-retrofit-or-replace
   r32VsR410a, // r32-vs-r410a
   reduceAircondElectricityBill, // reduce-aircond-electricity-bill
   refrigerantR32R410aR22, // refrigerant-r32-r410a-r22
   shoplotOfficeAircondInstallation, // shoplot-office-aircond-installation
   signsAircondNeedsOverhaul, // signs-aircond-needs-overhaul
+  singleSplitVsMultiSplit, // single-split-vs-multi-split
   wallMountedAircondFreezingUp, // wall-mounted-aircond-freezing-up
   wallMountedAircondMonthlyCheck, // wall-mounted-aircond-monthly-check
   wallMountedAircondServiceWalkthrough, // wall-mounted-aircond-service-walkthrough

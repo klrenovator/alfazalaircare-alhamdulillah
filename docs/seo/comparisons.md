@@ -7,7 +7,7 @@ columns, end with "both are good, call us". Every page in this wave exists
 because it answers a question that the two columns actually give different
 answers to.
 
-Target: **30 comparison posts** (10 existed before the wave). Status: **15 live**
+Target: **30 comparison posts** (10 existed before the wave). Status: **17 live**
 as of `2026-11-30`.
 
 ## The rule each post has to pass
@@ -49,6 +49,8 @@ Added in this wave:
 | `ceiling-cassette-vs-ducted` | guides | Cassette has an approved per-unit row and can be quoted today; ducted is surveyed and quoted per project — and ceiling access panels decide the ten-year servicing cost. |
 | `panasonic-vs-midea` | guides | Rental versus owner-occupied: board availability and the "repair past half the price of a new unit" line, not efficiency claims. |
 | `r32-vs-r410a` | technical | The nameplate decides. They are never mixed; R410A is a blend charged as liquid; a top-up without a leak test is paying twice. |
+| `single-split-vs-multi-split` | guides | One outdoor unit means one compressor, board and fan for every room: it buys balcony space and concentrates the failure. Servicing is per indoor unit either way, so a multi split is not cheaper to maintain. |
+| `r22-keep-retrofit-or-replace` | technical | Keep it while it holds pressure (RM 120–170 a service), repair an accessible copper leak (RM 180–300), and only retrofit when the system is otherwise sound. A retrofit is a workshop job with an oil change and a weighed charge, not a top-up. |
 
 ## What the posts changed outside themselves
 
@@ -68,26 +70,26 @@ Added in this wave:
   problems-g.ts cannot silently break the check. Valid keys went 12 → 33
   (the registry's real size).
 
-## Next fifteen (angles reserved, none written yet)
+## Next thirteen (angles reserved, none written yet)
 
 Ordered by how often the question comes up on the phone, not by keyword volume:
 
 1. wall-mounted vs ceiling cassette (whole-home versus single room, and the
    ceiling cost nobody budgets for)
 2. window vs split (still the cheapest first install in a rented room)
-3. single split vs multi-split (one outdoor unit, one failure point)
-4. new unit install vs relocate an existing one
-5. chemical wash vs overhaul in a cassette (the pan, not the coil)
-6. R22 unit: keep, retrofit or replace
-7. 1.0 HP vs 1.5 HP for a standard KL bedroom
-8. inverter cassette vs non-inverter cassette in a shophouse
-9. AMC for a shoplot versus per-visit billing (the grease-duty case)
-10. ducted vs VRF for a small office floor
-11. service before handover vs after (tenancy deposit cases)
-12. premium brand basic model vs value brand top model
-13. installing with existing piping versus new piping
-14. ceiling cassette 1-way vs 4-way (corner mounting and airflow)
-15. portable/standing unit vs a properly installed split
+1. new unit install vs relocate an existing one
+2. chemical wash vs overhaul in a cassette (the pan, not the coil)
+3. 1.0 HP vs 1.5 HP for a standard KL bedroom
+4. inverter cassette vs non-inverter cassette in a shophouse
+5. AMC for a shoplot versus per-visit billing (the grease-duty case)
+6. ducted vs VRF for a small office floor
+7. service before handover vs after (tenancy deposit cases)
+8. premium brand basic model vs value brand top model
+9. installing with existing piping versus new piping
+10. ceiling cassette 1-way vs 4-way (corner mounting and airflow)
+11. portable/standing unit vs a properly installed split
+12. one big unit vs two small units for an open-plan living room
+13. brand warranty vs installer warranty (who pays in year two)
 
 Each one needs its own differentiator before it is written. If two of these
-collapse into the same argument, the wave ships 14 and says so.
+collapse into the same argument, the wave ships fewer and says so.
