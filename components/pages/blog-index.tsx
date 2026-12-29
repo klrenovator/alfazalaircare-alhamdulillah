@@ -17,6 +17,10 @@ const copy = {
     read: "Read the guide",
     min: "min read",
     topics: "Browse by topic",
+    archiveTitle: "Reading the archive in order",
+    archiveBody:
+      "The guides are listed newest first, and later pages reach back to the first pieces written for this site — the sizing tables, the pressure readings, the fault-by-fault write-ups that the newer articles now link to. Nothing here is rotation for its own sake: every page in this archive answers a question we were actually asked on a job, and the older ones have been re-read against the current price list rather than left as they were written.",
+    archiveHint: "If you are looking for something specific, the seven topic pages group the same articles by the decision they help you make — price, running cost, fault, or installation.",
     pageOf: (page: number, total: number) => `Page ${page} of ${total}`,
     /* Later pages get an h1 that names the listing and the page, because the
        slogan above says nothing a searcher typed and matches no title. */
@@ -34,6 +38,10 @@ const copy = {
     read: "Baca panduan",
     min: "min baca",
     topics: "Telusur mengikut topik",
+    archiveTitle: "Membaca arkib mengikut urutan",
+    archiveBody:
+      "Panduan disusun yang terbaharu dahulu, dan halaman seterusnya kembali kepada tulisan awal untuk laman ini — jadual saiz, bacaan tekanan, catatan kerosakan demi kerosakan yang kini dipaut oleh artikel baharu. Tiada apa di sini ditulis sekadar untuk mengisi: setiap halaman dalam arkib ini menjawab soalan yang benar-benar ditanya di tapak kerja, dan yang lama telah dibaca semula terhadap senarai harga semasa dan bukan dibiarkan seperti asalnya.",
+    archiveHint: "Jika anda mencari sesuatu yang khusus, tujuh halaman topik mengelompokkan artikel yang sama mengikut keputusan yang dibantu — harga, kos penggunaan, kerosakan, atau pemasangan.",
     pageOf: (page: number, total: number) => `Halaman ${page} daripada ${total}`,
     pagedTitle: (page: number, total: number) =>
       `Panduan aircond lagi — halaman ${page} daripada ${total}`,
@@ -49,6 +57,10 @@ const copy = {
     read: "阅读指南",
     min: "分钟阅读",
     topics: "按分类浏览",
+    archiveTitle: "按顺序读存档",
+    archiveBody:
+      "文章按最新在前排列，往后翻会回到本站最早写的那批 —— 冷量表、压力读数、一条故障一条故障写下来的记录，新的文章至今还在引用它们。这里没有一篇是为了凑数：存档里每一页都在回答工地上真的被问过的问题，旧的那批也按现行价目表重新读过，而不是保持原样。",
+    archiveHint: "如果您在找特定内容，七个分类页把同一批文章按它们帮你做的决定重新分组 —— 价格、电费、故障，或安装。",
     pageOf: (page: number, total: number) => `第 ${page} 页，共 ${total} 页`,
     pagedTitle: (page: number, total: number) => `更多空调指南 —— 第 ${page} 页，共 ${total} 页`,
     previous: "较新的指南",
@@ -83,6 +95,14 @@ export function BlogIndexPage({ locale, page = 1 }: { locale: Locale; page?: num
         <div className="container-page">
           {/* Topic chips. These are real pages with their own canonicals — the
               category key is English in every locale, only the prefix moves. */}
+          {current > 1 ? (
+            <div className="mb-7 max-w-3xl rounded-2xl border border-border bg-muted/30 p-5">
+              <h2 className="font-display text-[15px] font-bold text-ink-950">{c.archiveTitle}</h2>
+              <p className="mt-2 text-[13px] leading-relaxed text-ink-600">{c.archiveBody}</p>
+              <p className="mt-2 text-[13px] leading-relaxed text-ink-600">{c.archiveHint}</p>
+            </div>
+          ) : null}
+
           <div className="mb-7">
             <h2 className="text-[11px] font-bold uppercase tracking-[0.14em] text-ink-400">
               {c.topics}

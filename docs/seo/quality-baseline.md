@@ -34,7 +34,7 @@ Rubric: `lib/seo/quality-rubric.json` (v1.0). Publish threshold 85/100.
 | Family | Pages | Average | Blocked |
 | --- | --- | --- | --- |
 | topic | 2343 | 98.1 | 0 |
-| index | 31 | 91.7 | 0 |
+| index | 31 | 91.9 | 0 |
 | legal | 8 | 90.4 | 0 |
 | home | 3 | 92.0 | 0 |
 
@@ -42,8 +42,8 @@ Rubric: `lib/seo/quality-rubric.json` (v1.0). Publish threshold 85/100.
 
 | Band | Pages |
 | --- | --- |
-| 90-100 | 2342 |
-| 85-89 | 43 |
+| 90-100 | 2344 |
+| 85-89 | 41 |
 | 70-84 | 0 |
 | 50-69 | 0 |
 | 0-49 | 0 |

@@ -98,11 +98,13 @@ const urls = (sm.match(/<loc>[\s\S]*?<\/loc>/g) || []).map((t) =>
 );
 
 const groupOf = (p) => {
-  const locale = p.startsWith("/ms/")
-    ? "ms"
-    : p.startsWith("/zh/")
-      ? "zh"
-      : "en";
+  /* "/ms" and "/zh" are real paths (the home pages), not only prefixes. */
+  const locale =
+    p === "/ms" || p.startsWith("/ms/")
+      ? "ms"
+      : p === "/zh" || p.startsWith("/zh/")
+        ? "zh"
+        : "en";
   const rest = p.replace(/^\/(ms|zh)(?=\/)/, "") || "/";
   const areas = routes.serviceAreas[locale];
   if (rest.startsWith("/" + areas + "/")) return "P6-areas";
@@ -176,15 +178,11 @@ for (const g of Object.keys(by).sort()) {
         .sort()
         .join(",") !== "en-my,ms-my,x-default,zh-hans-my",
   );
-  const thin = rs.filter((r) =>
-    r.path.startsWith("/zh/")
-      ? r.cjk < 900
-      : r.path.startsWith("/ms/")
-        ? r.en < 600
-        : r.en < 700,
-  );
+  const isZh = (path) => path === "/zh" || path.startsWith("/zh/");
+  const isMs = (path) => path === "/ms" || path.startsWith("/ms/");
+  const thin = rs.filter((r) => (isZh(r.path) ? r.cjk < 900 : isMs(r.path) ? r.en < 600 : r.en < 700));
   const avg = Math.round(
-    rs.reduce((a, r) => a + (r.path.startsWith("/zh/") ? r.cjk : r.en), 0) /
+    rs.reduce((a, r) => a + (isZh(r.path) ? r.cjk : r.en), 0) /
       rs.length,
   );
   console.log(
