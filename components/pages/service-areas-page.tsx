@@ -10,6 +10,7 @@ import type { Locale } from "@/lib/i18n/config";
 import { href } from "@/lib/i18n/routes";
 import { GuideBand } from "@/components/sections/guide-links";
 import { guideSet } from "@/lib/content/guides";
+import { SeeAlso } from "@/components/seo/see-also";
 
 const copy = {
   en: {
@@ -228,6 +229,26 @@ export function ServiceAreasPage({ locale }: { locale: Locale }) {
               ))}
             </ul>
           </div>
+          {/* The coverage hub: the honest version of "do you come to me?". */}
+          <SeeAlso
+            locale={locale}
+            className="mt-8"
+            links={[
+              {
+                href: href(locale, "nearMe"),
+                label:
+                  locale === "zh"
+                    ? "附近空调维修：我们怎么排路线"
+                    : locale === "ms"
+                      ? "Servis aircond berdekatan: bagaimana laluan disusun"
+                      : "Air-cond service near me: how the route is planned",
+              },
+              {
+                href: href(locale, "pricing"),
+                label: locale === "zh" ? "完整价目表" : locale === "ms" ? "Senarai harga penuh" : "Full price list",
+              },
+            ]}
+          />
         </div>
       </section>
 

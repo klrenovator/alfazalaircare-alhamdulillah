@@ -597,7 +597,25 @@ export function ServiceDetailPage({
               links={brandLinksForService(service.slug, locale)}
             />
 
-            <SeeAlso locale={locale} links={hubLinks(locale, ["services", "brands", "faq", "pricing"])} />
+            <SeeAlso
+              locale={locale}
+              links={[
+                ...hubLinks(locale, ["services", "brands", "faq", "pricing"]),
+                ...(service.route === "installation"
+                  ? [
+                      {
+                        href: href(locale, "installByCapacity"),
+                        label:
+                          locale === "zh"
+                            ? "安装价格：按匹数逐个区间"
+                            : locale === "ms"
+                              ? "Harga pemasangan mengikut kapasiti"
+                              : "Installation price by capacity",
+                      },
+                    ]
+                  : []),
+              ]}
+            />
 
             <GuideLinks
               locale={locale}

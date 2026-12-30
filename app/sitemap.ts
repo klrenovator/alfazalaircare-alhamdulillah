@@ -149,6 +149,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
   push("cassetteServicing", "monthly");
   for (const key of unitServiceRoutes) push(key, "monthly");
   push("pricing", "monthly");
+  push("installByCapacity", "monthly");
+  push("nearMe", "monthly");
   push("bulkServicing", "monthly");
   push("bulkInstallation", "monthly");
   push("bulkInstallWall", "monthly");

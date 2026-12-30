@@ -313,7 +313,18 @@ export function ContactPage({
             <SeeAlso
               locale={locale}
               className="mt-6"
-              links={hubLinks(locale, ["about", "faq", "services", "areas"])}
+              links={[
+                ...hubLinks(locale, ["about", "faq", "services", "areas"]),
+                {
+                  href: href(locale, "nearMe"),
+                  label:
+                    locale === "zh"
+                      ? "我们在您附近吗？"
+                      : locale === "ms"
+                        ? "Adakah kami berdekatan anda?"
+                        : "Do we reach your area?",
+                },
+              ]}
             />
           </div>
 

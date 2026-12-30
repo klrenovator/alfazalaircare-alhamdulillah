@@ -3,6 +3,7 @@ import { ArrowRight, Check, Info, ShieldCheck } from "lucide-react";
 import { PageHeader } from "@/components/page-header";
 import { JsonLd } from "@/components/json-ld";
 import { HomeCta } from "@/components/sections/home-cta";
+import { SeeAlso } from "@/components/seo/see-also";
 import { GuideLinks } from "@/components/sections/guide-links";
 import { guideSet } from "@/lib/content/guides";
 import { services } from "@/lib/content";
@@ -797,6 +798,22 @@ export function PricingPage({ locale }: { locale: Locale }) {
             heading={guidesHeading}
             description={guidesIntro}
             className=""
+          />
+          {/* Installation priced by capacity, on its own page. */}
+          <SeeAlso
+            locale={locale}
+            className="mt-8"
+            links={[
+              {
+                href: href(locale, "installByCapacity"),
+                label:
+                  locale === "zh"
+                    ? "安装价格：按匹数逐个区间"
+                    : locale === "ms"
+                      ? "Harga pemasangan mengikut kapasiti"
+                      : "Installation price by capacity",
+              },
+            ]}
           />
         </div>
       </section>

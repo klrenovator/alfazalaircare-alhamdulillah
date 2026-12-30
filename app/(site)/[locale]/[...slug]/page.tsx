@@ -60,6 +60,8 @@ import { BrandServicePage } from "@/components/pages/brand-service-page";
 import { BrandAreaPage } from "@/components/pages/brand-area-page";
 import { SubLocationPage } from "@/components/pages/sub-location-page";
 import { InstallationVariantPage } from "@/components/pages/installation-variant-page";
+import { InstallCapacityPage } from "@/components/pages/install-capacity-page";
+import { NearMePage } from "@/components/pages/near-me-page";
 import {
   installationVariantByLeaf,
   installationVariantCopy,
@@ -113,6 +115,8 @@ type PageKind =
   | { kind: "contact" }
   | { kind: "faq" }
   | { kind: "pricing" }
+  | { kind: "installByCapacity" }
+  | { kind: "nearMe" }
   | { kind: "bulk" }
   | { kind: "bulkSystem"; system: "wall" | "cassette" }
   | { kind: "bulkInstall"; page: "both" | "wall" | "cassette" }
@@ -166,6 +170,10 @@ function resolve(locale: Locale, slug: string[]): PageKind | null {
         return { kind: "faq" };
       case "pricing":
         return { kind: "pricing" };
+      case "installByCapacity":
+        return { kind: "installByCapacity" };
+      case "nearMe":
+        return { kind: "nearMe" };
       case "bulkServicing":
         return { kind: "bulk" };
       case "services":
@@ -528,6 +536,46 @@ const staticMeta: Record<
         title: "常见问题 — 价格、保修与时间",
         description:
           "关于空调保养价格、保修条款、化学清洗与化学大修的差别、充填冷媒、适用品牌、商业与住家工程，以及技师上门当天完整流程的常见问题解答。",
+      },
+    },
+  },
+  installByCapacity: {
+    key: "installByCapacity",
+    copy: {
+      en: {
+        title: "Air-cond installation price by horsepower",
+        description:
+          "Installation prices by capacity: wall-mounted 1.0–1.5 HP RM 360 up to 3.0–3.5 HP RM 460; ceiling cassette RM 390 to RM 650. Every published band, one table.",
+      },
+      ms: {
+        title: "Harga pemasangan aircond mengikut kapasiti",
+        description:
+          "Harga pemasangan ikut kapasiti: dinding 1.0–1.5 HP RM 360 hingga 3.0–3.5 HP RM 460; cassette RM 390 hingga RM 650. Setiap jalur, satu jadual.",
+      },
+      zh: {
+        title: "空调安装价格：按匹数一览",
+        description:
+          "按匹数的安装价：壁挂 1.0–1.5 匹 RM 360 至 3.0–3.5 匹 RM 460；天花机 RM 390 至 RM 650。全部已公布区间，一张表。",
+      },
+    },
+  },
+  nearMe: {
+    key: "nearMe",
+    copy: {
+      en: {
+        title: "Air-cond service near me in the Klang Valley",
+        description:
+          "One crew based in Mont Kiara, covering Kuala Lumpur, Selangor and Putrajaya. Ninety-one published areas, what distance changes, and what to send when you book.",
+      },
+      ms: {
+        title: "Servis aircond berdekatan anda",
+        description:
+          "Satu pasukan berpangkalan di Mont Kiara, meliputi Kuala Lumpur, Selangor dan Putrajaya. Sembilan puluh satu kawasan, apa yang jarak ubah, dan apa yang perlu dihantar.",
+      },
+      zh: {
+        title: "附近空调维修服务范围",
+        description:
+          "一支队伍，基地在 Mont Kiara，覆盖吉隆坡、雪兰莪与布城。91 个区域、距离改变了什么，以及预约时需要准备什么。",
       },
     },
   },
@@ -1134,6 +1182,10 @@ export default async function InnerPage({
       return <FaqPage locale={locale} />;
     case "pricing":
       return <PricingPage locale={locale} />;
+    case "installByCapacity":
+      return <InstallCapacityPage locale={locale} />;
+    case "nearMe":
+      return <NearMePage locale={locale} />;
     case "bulk":
       return <BulkServicingPage locale={locale} />;
     case "services":

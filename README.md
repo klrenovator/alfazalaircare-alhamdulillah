@@ -220,6 +220,15 @@ nobody reads is how `/blog/topic/repair` shipped a 404 in three languages.
 request, after `npm run typecheck`, `npm run lint` and `npm run build`. A green
 run in CI and a green run on a laptop now mean the same thing.
 
+### Capacity and coverage hubs
+
+`/aircond-installation-price` lists every published installation band and links
+into the eight capacity pages that price each band in full; `/aircond-service-near-me`
+is the coverage hub, grouping all 91 area pages by state. Both are three-locale
+pages under the `[...slug]` router, with copy in `lib/content/install-capacity.ts`
+and `lib/content/near-me.ts`. Prices come from `publicRows`; the area list comes
+from `groupedAreas()`, so neither can drift from its source.
+
 ### `GET /api/ready`
 
 The deployment's own answer to "are the keys set here?". `200` when
