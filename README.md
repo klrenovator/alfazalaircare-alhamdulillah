@@ -344,10 +344,13 @@ footer, sitemap and the quote form) and a non-blocking consent strip for
   where the negatives are written down — no travel surcharge, no admin fee, no
   seasonal premium.
   [docs/seo/pricing-depth.md](docs/seo/pricing-depth.md) records the three
-  shapes the owner chose between, the two that were rejected and why, the six
-  live guides with the rows each one uses, the four wave-2 candidates dropped as
-  duplicates of arguments the site already makes, and the boundary drawn against
-  the eight pricing posts that already existed.
+  shapes the owner chose between, the two that were rejected and why, the seven
+  live guides with the rows each one uses, the six candidates dropped as
+  duplicates of arguments the site already makes or as work we do not take, and
+  the boundary drawn against the eight pricing posts that already existed. The
+  last of the seven is the cabinet: RM 350 to service and RM 400 to wash for a
+  3.0–5.0 HP floor-stander, and why the type and not the horsepower is the
+  reason.
 - **Evergreen guides (Wave 7)**: 117 → **150 posts**, which is the target the
   architecture calls for. The four that opened it are the first pages on the
   site about **the mechanism and the installation** rather than a symptom: how

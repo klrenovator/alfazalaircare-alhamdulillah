@@ -102,6 +102,7 @@ import drainPumpVsGravityDrain from "./drain-pump-vs-gravity-drain";
 import dryModeAircondHumidity from "./dry-mode-aircond-humidity";
 import elderlyAndHeat from "./elderly-and-heat";
 import emergencyAircondRepair from "./emergency-aircond-repair";
+import floorStandingAircondGuide from "./floor-standing-aircond-guide";
 import furnitureBlockingAirflow from "./furniture-blocking-airflow";
 import hariRayaAircondBeforeYouBalikKampung from "./hari-raya-aircond-before-you-balik-kampung";
 import hazeSeasonAircondFilterCadence from "./haze-season-aircond-filter-cadence";
@@ -254,6 +255,7 @@ export const posts: BlogPost[] = [
   dryModeAircondHumidity, // dry-mode-aircond-humidity
   elderlyAndHeat, // elderly-and-heat
   emergencyAircondRepair, // emergency-aircond-repair
+  floorStandingAircondGuide, // floor-standing-aircond-guide
   furnitureBlockingAirflow, // furniture-blocking-airflow
   hariRayaAircondBeforeYouBalikKampung, // hari-raya-aircond-before-you-balik-kampung
   hazeSeasonAircondFilterCadence, // haze-season-aircond-filter-cadence

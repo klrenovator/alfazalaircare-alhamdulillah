@@ -163,7 +163,13 @@ mechanism lives inside it and inside `hot-dry-weeks` rather than as its own page
 
 ## Status — the programme is complete
 
-**150 posts. 2,592 sitemap URLs. Programme closed.**
+**150 posts, which was the target. Programme closed.**
+
+The site has since gone to **151 posts and 2,595 sitemap URLs**, because the
+pricing programme's last wave added `floor-standing-aircond-guide` — a pricing
+page for the one in-scope machine type that had a published row and no page
+explaining it. That post is not part of this programme's count and does not
+reopen it.
 
 Batches 1–4b: thirty-three posts, ninety-nine URLs, **117 → 150 posts**,
 23/23 QA gates exit 0, quality 98.0 average / 100 median / 0 blocked, 0 duplicate

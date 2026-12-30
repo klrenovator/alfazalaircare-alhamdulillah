@@ -122,15 +122,40 @@ the list.
   market has no published rows, and `aircond-used-home-checklist` covers how to
   inspect one. Pricing it would mean inventing a market rate.
 
+## Wave 3 — one guide, and the programme closed
+
+Three candidates. One survived the overlap test, and the other two failed it for
+different reasons — one because the site already makes the argument, one because
+it is work we do not take.
+
+| Candidate | Verdict | Why |
+| --- | --- | --- |
+| Floor-standing rows: service RM 350, wash RM 400 | **Written**: `floor-standing-aircond-guide` | The last published row on the price list with no page explaining it, and the only in-scope machine type with no page of its own |
+| A second indoor unit on the same outdoor position | Dropped | `single-split-vs-multi-split` already makes the argument that the outdoor unit is the whole decision; a second page would price the same comparison twice |
+| The price of bringing an out-of-scope machine back into scope | Dropped | Standing scope rule. Window units, ducted and concealed systems, VRV and VRF are not work we take; there is no published row, and writing a page about pricing them would contradict every other page on the site |
+
+`floor-standing-aircond-guide` is a pricing page, not a guide-programme page, so
+it takes the blog to **151 posts** without disturbing the 150 target that
+programme closed on. It covers the one thing the existing price table cannot: why
+a 3.0–5.0 HP cabinet is RM 350 and RM 400 while a 3.0–3.5 HP wall unit is RM 170
+and RM 250 — the panel count, the height, the deep drain pan and the containment
+of water in a room with no floor drain — plus the filter that sits at floor level
+where the dust, the stock and the floor mat are.
+
+It also states the boundary that the price row implies: an overhaul has no fixed
+row because the difference between a coil clean and a full strip-down is hours,
+and that is quoted after inspection rather than guessed at.
+
 ## Status
 
-Waves 1–2: six guides, eighteen URLs, 117 posts, 2,487 sitemap URLs. `tsc`
-clean, build clean, 23/23 QA gates exit 0, quality 98.0 average / 100 median /
-0 blocked, 0 duplicate titles or descriptions, 0 orphans. Heroes are 1200×630
-with translated alt text on each locale.
+Waves 1–3: seven guides, twenty-one URLs. The site now carries **151 posts and
+2,595 sitemap URLs**; the guide programme closed at 150 on its own target, and
+this page is the last piece of the pricing backlog. `tsc` clean, build clean,
+23/23 QA gates exit 0, quality 98.0 average / 100 median / 0 blocked, 0 duplicate
+titles or descriptions, 0 orphans, 151 posts with every `related` link resolving.
 
-Remaining candidates for wave 3, each still to clear the overlap test: what a
-second unit on the same outdoor position costs against a separate unit, the
-price of bringing an out-of-scope machine back into scope, and whether the
-floor-standing rows (service RM 350, wash RM 400) deserve a guide of their own
-given how few of them the site describes. None is written.
+**The pricing programme is closed.** There is no wave 4 specified, and the honest
+reason is that the remaining pricing questions are answered by pages that already
+exist — the service price guide, the cassette price guide, the parts guide, the
+invoice extras guide and now the cabinet guide between them carry every published
+row on the list.
