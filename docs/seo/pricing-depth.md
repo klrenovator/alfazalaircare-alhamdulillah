@@ -84,17 +84,53 @@ The wave only ships a guide where the angle survives an overlap check against
   the "why is this more than the quote" question the vouchers post raises from
   the other side.
 
+## Wave 2 — two guides, and four candidates dropped
+
+Wave 2 began with five candidate angles. Two survived the overlap test and are
+live; four collapsed into arguments the site already makes, so they were not
+written. That is the standing rule on this wave: if two planned angles are one
+argument, ship fewer and say so.
+
+| Post | The decision it answers | Rows used |
+| --- | --- | --- |
+| `aircond-three-quotes-compared` | Three quotes for one job — which difference actually matters? | normal service RM 120/140/170 wall, RM 160–340 cassette, RM 350 floor-standing; wash RM 160–250 / RM 190–370; overhaul RM 640–890 / RM 780–1,300; gas RM 3 per PSI; diagnostics RM 120–180 |
+| `aircond-deferred-service-cost` | What does skipping the wash cost, in ringgit? | wash RM 160–250 against overhaul RM 640–890 (wall) and RM 190–370 against RM 780–1,300 (cassette); drain cleared in a service RM 120–170; capacitor RM 180–230 against compressor RM 450–800; pump RM 350–550 |
+
+The three-quotes guide compares four things in order — the row, the band, the
+definition of the job, and the exclusions — and its table names, for each kind of
+quotation wording, what it can hide and which published row it should have
+matched. It refuses to price-match: a row is the work, and discounting it would
+be inventing a number.
+
+The deferral guide is the only place the site states the five-year arithmetic
+out loud: three annual washes at RM 160 is RM 480, against an overhaul at RM 640
+plus the wash that should have happened anyway at RM 160 — RM 800 — and the path
+that can end at a corroded coil, which is not a service and is therefore not on
+the list.
+
+**Dropped, with the reason:**
+
+- *Compressor replacement end to end* — `compressor-repair-vs-new-unit` already
+  carries a section on what the repair costs and what it excludes, and
+  `aircond-repair-or-replace` owns the arithmetic. A third page would restate
+  both.
+- *Annual cost of ownership / what an AMC absorbs* — `aircond-amc-vs-one-time-service`
+  already runs that year with the contract rows (RM 399 / 599 / 999 / 1,499).
+- *Landlord-paid servicing* — `landlord-or-tenant-aircond-repairs` already splits
+  who pays and why; a priced version would re-argue the same split.
+- *Second-hand unit versus new on the same wall* — we do not sell units, the used
+  market has no published rows, and `aircond-used-home-checklist` covers how to
+  inspect one. Pricing it would mean inventing a market rate.
+
 ## Status
 
-Wave 1: four guides, twelve URLs, 115 posts, 2,481 sitemap URLs. `tsc` clean,
-build clean, 23/23 QA gates exit 0, quality 98.0 average / 100 median / 0
-blocked, 0 duplicate titles or descriptions, 0 orphans. Heroes are 1200×630
+Waves 1–2: six guides, eighteen URLs, 117 posts, 2,487 sitemap URLs. `tsc`
+clean, build clean, 23/23 QA gates exit 0, quality 98.0 average / 100 median /
+0 blocked, 0 duplicate titles or descriptions, 0 orphans. Heroes are 1200×630
 with translated alt text on each locale.
 
-Wave 2 candidates, each still to pass the overlap test before being written:
-the annual cost of ownership by capacity band, what a compressor replacement
-really involves (warranty, refrigerant, labour), the price of a second-hand
-unit versus a new one on the same wall, service pricing for a rented property
-where the landlord pays, and what an AMC actually absorbs across a year of
-faults. None of these is written yet; the eight existing posts above are the
-test each one has to clear.
+Remaining candidates for wave 3, each still to clear the overlap test: what a
+second unit on the same outdoor position costs against a separate unit, the
+price of bringing an out-of-scope machine back into scope, and whether the
+floor-standing rows (service RM 350, wash RM 400) deserve a guide of their own
+given how few of them the site describes. None is written.

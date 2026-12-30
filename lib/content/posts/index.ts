@@ -10,6 +10,7 @@ import aircondBlinkingLightErrorCodes from "./aircond-blinking-light-error-codes
 import aircondBookingOptionsGuide from "./aircond-booking-options-guide";
 import aircondBookingPlatformVsDirect from "./aircond-booking-platform-vs-direct";
 import aircondBrandsMalaysiaWhatMatters from "./aircond-brands-malaysia-what-matters";
+import aircondDeferredServiceCost from "./aircond-deferred-service-cost";
 import aircondDismantleAndRelocate from "./aircond-dismantle-and-relocate";
 import aircondElectricalRequirements from "./aircond-electrical-requirements";
 import aircondElectricityCostMalaysia from "./aircond-electricity-cost-malaysia";
@@ -47,6 +48,7 @@ import aircondServiceBeforeHandoverVsAfter from "./aircond-service-before-handov
 import aircondServiceNearMeGuide from "./aircond-service-near-me-guide";
 import aircondServicePriceMalaysia2026 from "./aircond-service-price-malaysia-2026";
 import aircondSmellyCauses from "./aircond-smelly-causes";
+import aircondThreeQuotesCompared from "./aircond-three-quotes-compared";
 import aircondTrippingBreaker from "./aircond-tripping-breaker";
 import aircondTroubleshootingGuide from "./aircond-troubleshooting-guide";
 import aircondUsedHomeChecklist from "./aircond-used-home-checklist";
@@ -127,6 +129,7 @@ export const posts: BlogPost[] = [
   aircondBookingOptionsGuide, // aircond-booking-options-guide
   aircondBookingPlatformVsDirect, // aircond-booking-platform-vs-direct
   aircondBrandsMalaysiaWhatMatters, // aircond-brands-malaysia-what-matters
+  aircondDeferredServiceCost, // aircond-deferred-service-cost
   aircondDismantleAndRelocate, // aircond-dismantle-and-relocate
   aircondElectricalRequirements, // aircond-electrical-requirements
   aircondElectricityCostMalaysia, // aircond-electricity-cost-malaysia
@@ -164,6 +167,7 @@ export const posts: BlogPost[] = [
   aircondServiceNearMeGuide, // aircond-service-near-me-guide
   aircondServicePriceMalaysia2026, // aircond-service-price-malaysia-2026
   aircondSmellyCauses, // aircond-smelly-causes
+  aircondThreeQuotesCompared, // aircond-three-quotes-compared
   aircondTrippingBreaker, // aircond-tripping-breaker
   aircondTroubleshootingGuide, // aircond-troubleshooting-guide
   aircondUsedHomeChecklist, // aircond-used-home-checklist
