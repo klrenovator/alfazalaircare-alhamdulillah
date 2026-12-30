@@ -1,0 +1,59 @@
+name: QA
+
+# Every gate in `.qa/` was an npm script run by hand, and the only thing between
+# a broken link and production was somebody remembering to run it. It did not
+# happen: `/blog/topic/repair` shipped a 404 in three locales, and the gate that
+# would have caught it was not wired to anything and did not fail when it did.
+#
+# This runs the whole suite on every push and pull request against a real
+# production build. It is deliberately the same command a human runs locally
+# (`npm run qa:all`), so a green run here means a green run on a laptop and the
+# other way round.
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: qa-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  gates:
+    name: Build and run 23 gates
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install
+        run: npm ci
+
+      - name: Typecheck
+        run: npm run typecheck
+
+      - name: Lint
+        run: npm run lint
+
+      - name: Build
+        run: npm run build
+        env:
+          # Canonical host only; no secrets are needed to build.
+          NEXT_PUBLIC_SITE_URL: https://www.alfazalaircare.com
+
+      # Starts `next start` on :3310 itself, runs all 23 gates, and fails the job
+      # if any of them exits non-zero.
+      - name: Gates
+        run: npm run qa:all
+
+      # Readiness, not correctness: reports which owner-side keys are missing
+      # rather than failing the build for them. The summary is in the job log.
+      - name: Preflight (advisory)
+        run: npm run preflight || true

@@ -271,6 +271,7 @@ const post: BlogPost = {
   related: {
     services: ["servicing", "repair"],
     problems: ["notCooling", "waterLeaking"],
+    posts: ["aircond-booking-options-guide", "aircond-service-price-malaysia-2026", "aircond-booking-platform-vs-direct"],
   },
   faqs: {
     en: [

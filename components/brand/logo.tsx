@@ -10,7 +10,7 @@ import { siteConfig } from "@/lib/site";
  * wordmark and the `COOLER HOME. HEALTHIER LIFE.` pill — is what customers
  * recognise, so the site shows that artwork rather than an approximation built
  * from type. `scripts/build-brand-assets.mjs` derives two web-sized versions
- * from the transparent master in `public/brand/logo.png`:
+ * from the transparent master in `assets/brand/logo.png`:
  *
  *   · `logo-lockup.webp` — transparent, 1000 px wide, for light surfaces
  *     (the header, the mobile menu, anywhere the page background is light);

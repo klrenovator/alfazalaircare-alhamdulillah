@@ -16,6 +16,23 @@ export const routes = {
   contact: { en: "contact", ms: "hubungi", zh: "contact" },
   faq: { en: "faq", ms: "soalan-lazim", zh: "faq" },
   pricing: { en: "pricing", ms: "harga", zh: "pricing" },
+  /**
+   * Installation price by capacity — one page listing every published band,
+   * pointing at the eight capacity pages that price each band in full. Kept as
+   * its own URL because "how much to install a 1.5 HP unit" is a different
+   * question from "what does this band cost for everything".
+   */
+  installByCapacity: {
+    en: "aircond-installation-price",
+    ms: "harga-pemasangan-aircond",
+    zh: "aircond-installation-price",
+  },
+  /**
+   * Coverage hub. Same path shape in all three languages because "near me" is
+   * searched in English even by Malay and Chinese speakers; the page itself is
+   * fully translated.
+   */
+  nearMe: { en: "aircond-service-near-me", ms: "servis-aircond-berdekatan", zh: "aircond-service-near-me" },
 
   // ── Services ──────────────────────────────────────────────────────────────
   services: { en: "services", ms: "servis", zh: "services" },

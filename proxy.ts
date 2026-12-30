@@ -104,6 +104,21 @@ export function proxy(request: NextRequest) {
     return NextResponse.next();
   }
 
+  /*
+   * Case is not a synonym for a different page.
+   *
+   * `/Services` and `/Pricing` are what people type when they share a link from
+   * a phone keyboard that autocapitalises, or when a print piece sets the URL in
+   * a headline. Next resolves paths case-sensitively, so both returned a 404 —
+   * a dead end on a URL that clearly means something. Every page slug on this
+   * site is lowercase by construction, so collapsing the whole path is safe;
+   * the query string is preserved and the redirect is permanent.
+   */
+  if (pathname !== pathname.toLowerCase()) {
+    const lower = pathname.toLowerCase();
+    return NextResponse.redirect(new URL(`${lower}${search}`, request.url), 308);
+  }
+
   // A bare category prefix (`/blog/topic`) is a prefix, not a page. Send it to
   // the blog index rather than letting it 404 — a truncated URL is a real thing
   // people do, and a permanent redirect is the honest answer.

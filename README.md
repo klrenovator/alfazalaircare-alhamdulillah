@@ -208,6 +208,36 @@ footer, sitemap and the quote form) and a non-blocking consent strip for
 > Note: `/api/quote` uses a best-effort in-memory rate limit suited to
 > serverless; the honeypot is the primary bot defence.
 
+### `npm run qa:all`
+
+One command for the whole suite: it builds nothing, starts `next start` on
+:3310, waits for the server, runs the 23 gates cheapest-first, prints a table and
+kills the server it started. It exits non-zero on the first failure — the gates
+that could not fail (`crawl`, `seo`) were changed to do so, because a report
+nobody reads is how `/blog/topic/repair` shipped a 404 in three languages.
+
+`.github/workflows/qa.yml` runs the identical command on every push and pull
+request, after `npm run typecheck`, `npm run lint` and `npm run build`. A green
+run in CI and a green run on a laptop now mean the same thing.
+
+### Capacity and coverage hubs
+
+`/aircond-installation-price` lists every published installation band and links
+into the eight capacity pages that price each band in full; `/aircond-service-near-me`
+is the coverage hub, grouping all 91 area pages by state. Both are three-locale
+pages under the `[...slug]` router, with copy in `lib/content/install-capacity.ts`
+and `lib/content/near-me.ts`. Prices come from `publicRows`; the area list comes
+from `groupedAreas()`, so neither can drift from its source.
+
+### `GET /api/ready`
+
+The deployment's own answer to "are the keys set here?". `200` when
+`RESEND_API_KEY` and `QUOTE_NOTIFY_EMAIL` are both present, `503` otherwise, with
+booleans for `emailDelivery`, `verifiedSender`, `analytics` and `indexNow`, the
+canonical host and the deployed commit. No value is echoed, and `/api/*` is
+already `no-store` + `noindex`. Open it after setting variables in Vercel and
+after every deploy that changes them.
+
 ### `npm run preflight`
 
 The 23 `.qa/*.mjs` gates answer *is the site correct?*. `npm run preflight` answers

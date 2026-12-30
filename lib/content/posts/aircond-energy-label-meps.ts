@@ -283,6 +283,7 @@ const post: BlogPost = {
   related: {
     services: ["installation", "servicing"],
     problems: ["notCooling", "compressor"],
+    posts: ["aircond-electricity-cost-malaysia", "inverter-vs-non-inverter-aircond", "smart-plug-and-aircond-timer"],
   },
   faqs: {
     en: [

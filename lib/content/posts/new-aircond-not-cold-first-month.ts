@@ -292,6 +292,7 @@ const post: BlogPost = {
   related: {
     services: ["installation", "repair"],
     problems: ["notCooling", "weakAirflow"],
+    posts: ["aircond-installation-mistakes", "aircond-not-cold-causes", "aircond-installation-checklist"],
   },
   faqs: {
     en: [

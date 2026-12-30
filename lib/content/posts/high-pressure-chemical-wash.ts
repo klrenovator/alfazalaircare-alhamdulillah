@@ -286,6 +286,7 @@ const post: BlogPost = {
   related: {
     services: ["chemicalWash", "repair"],
     problems: ["waterLeaking", "freezing"],
+    posts: ["chemical-wash-vs-basic-service", "cassette-wash-vs-overhaul", "aircond-not-cold-after-service"],
   },
   faqs: {
     en: [

@@ -9,8 +9,8 @@ import type { BlogPost } from "@/lib/content/types";
  */
 const post: BlogPost = {
   slug: "hot-dry-weeks-aircond-under-strain",
-  categoryKey: "repair",
-  category: { en: "Repair", ms: "Pembaikan", zh: "维修" },
+  categoryKey: "troubleshooting",
+  category: { en: "Troubleshooting", ms: "Mengatasi masalah", zh: "故障排查" },
   title: {
     en: "In a hot spell, a healthy air-cond also cannot hold 20°C — here is how to tell the difference",
     ms: "Dalam cuaca panas, aircond yang sihat juga tidak dapat kekal 20°C — begini cara bezakannya",

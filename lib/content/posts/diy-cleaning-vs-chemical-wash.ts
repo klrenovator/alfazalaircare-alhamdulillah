@@ -289,6 +289,7 @@ const post: BlogPost = {
   related: {
     services: ["servicing", "chemicalWash"],
     problems: ["weakAirflow", "badSmell"],
+    posts: ["chemical-wash-vs-basic-service", "chemical-wash-vs-overhaul", "wall-mounted-aircond-monthly-check"],
   },
   faqs: {
     en: [

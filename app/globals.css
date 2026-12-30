@@ -29,7 +29,7 @@
   /* ---------------------------------------------------------------------
      Brand palette — sampled from the logo, not invented.
 
-     A k-means pass over public/brand/logo.png returns the artwork's own
+     A k-means pass over assets/brand/logo.png returns the artwork's own
      colours: #010c39 → #02174d → #07296b → #073d93 → #055aba → #077ee5 →
      #05a2f6 → #23cbf9 → #68e4fa, plus a chrome grey (#ccdae8 / #7d91ad).
      That is one continuous azure→cyan sweep on a very dark navy-indigo, so

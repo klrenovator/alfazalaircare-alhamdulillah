@@ -1,5 +1,11 @@
 # Remaining-work audit — everything except pricing
 
+> **SUPERSEDED (30 December 2026).** This audit describes build `7185c04`, when the
+> site had 681 URLs. It is kept for history: the P0 items below were resolved
+> (phone, Resend delivery, `hello@` forwarding) and the P1 items were fixed. The
+> current state and the current open list are in
+> [audit-2026-12-30.md](audit-2026-12-30.md).
+>
 > **Build audited:** `7185c04` (merge of PR #24) — the commit currently promoted to
 > production (`www.alfazalaircare.com`).
 > **Method:** clean `npm install` + `npm run build`, `next start` on `127.0.0.1:3310`,

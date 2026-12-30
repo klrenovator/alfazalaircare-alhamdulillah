@@ -5,7 +5,7 @@ import { PageHeader } from "@/components/page-header";
 import { HomeCta } from "@/components/sections/home-cta";
 import { JsonLd } from "@/components/json-ld";
 import { FaqList } from "@/components/faq-list";
-import { posts } from "@/lib/content/blog";
+import { getCategory, posts } from "@/lib/content/blog";
 import { problemByRoute, serviceByRoute } from "@/lib/content";
 import { dictionaries } from "@/lib/i18n/dictionary";
 import type { Locale } from "@/lib/i18n/config";
@@ -59,9 +59,24 @@ export function BlogPostPage({ locale, post }: { locale: Locale; post: BlogPost 
   // Explicit cluster siblings (Phase 7's four clusters). The generic strip
   // above picks by category; this is the editorial edge between articles that
   // were written as a set.
-  const clusterPosts = (post.related.posts ?? [])
+  //
+  // The edge is treated as undirected. 216 of the 242 written edges were
+  // one-way: post A listed B, B did not list A, so the article that was named
+  // as a sibling never showed the module at all — 56 posts were never a target.
+  // A cluster is a set, not a tree, so both ends render each other; a post's own
+  // list keeps its order and the reverse edges follow, newest first.
+  const namedBy = posts
+    .filter((item) => item.slug !== post.slug && (item.related.posts ?? []).includes(post.slug))
+    .sort((a, b) =>
+      a.date === b.date ? a.slug.localeCompare(b.slug) : a.date < b.date ? 1 : -1,
+    );
+  const clusterSlugs = [
+    ...(post.related.posts ?? []),
+    ...namedBy.map((item) => item.slug),
+  ].filter((slug, index, all) => all.indexOf(slug) === index && slug !== post.slug);
+  const clusterPosts = clusterSlugs
     .map((slug) => posts.find((item) => item.slug === slug))
-    .filter((item): item is BlogPost => Boolean(item) && item!.slug !== post.slug)
+    .filter((item): item is BlogPost => Boolean(item))
     .slice(0, 3);
 
   const readingLabel =
@@ -367,15 +382,25 @@ export function BlogPostPage({ locale, post }: { locale: Locale; post: BlogPost 
                   already points there, but a crumb is not an internal link a
                   crawler weighs; this makes every guide contribute to its hub.
                 */}
-                <li>
-                  <Link
-                    href={blogCategoryHref(locale, post.categoryKey)}
-                    className="inline-flex items-start gap-2 text-[14px] font-semibold text-ink-800 transition hover:text-brand-700"
-                  >
-                    <ArrowRight aria-hidden className="mt-1 size-3.5 shrink-0 text-brand-600" />
-                    {hubLabel}
-                  </Link>
-                </li>
+                {/*
+                  Guarded: a post whose categoryKey has no hub in
+                  `categoryOrder` would otherwise render a 404 chip. That is
+                  how `/blog/topic/repair` shipped — the key existed on the
+                  post and nowhere else. `.qa/post-links.mjs` now fails the
+                  build for it, and this keeps the page whole if one slips
+                  through.
+                */}
+                {getCategory(post.categoryKey) ? (
+                  <li>
+                    <Link
+                      href={blogCategoryHref(locale, post.categoryKey)}
+                      className="inline-flex items-start gap-2 text-[14px] font-semibold text-ink-800 transition hover:text-brand-700"
+                    >
+                      <ArrowRight aria-hidden className="mt-1 size-3.5 shrink-0 text-brand-600" />
+                      {hubLabel}
+                    </Link>
+                  </li>
+                ) : null}
                 {post.related.services.map((key) => {
                   const service = serviceByRoute[key];
                   if (!service) return null;

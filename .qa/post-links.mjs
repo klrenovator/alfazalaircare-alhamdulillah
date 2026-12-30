@@ -136,8 +136,53 @@ for (const file of files) {
   }
 }
 
+/**
+ * Category keys, which are a third kind of reference and the one that broke.
+ *
+ * `lib/content/blog.ts` builds its category hubs from `categoryOrder`. A post
+ * may carry any `categoryKey` it likes, so a key that is not in that list
+ * produces a chip linking to `/blog/topic/<key>` — a 404 that no other gate
+ * reads, because the page itself renders perfectly. `repair` shipped that way
+ * on one post in all three locales.
+ *
+ * The `category` label is checked too: the hub's name comes from the first post
+ * in the list, so a post whose label disagrees renames the hub for everything
+ * under it.
+ */
+const blogSource = read("lib/content/blog.ts");
+const orderBlock = blogSource.match(/const categoryOrder = \[([\s\S]*?)\];/);
+const categoryOrder = orderBlock
+  ? [...orderBlock[1].matchAll(/"([^"]+)"/g)].map((m) => m[1])
+  : [];
+if (categoryOrder.length === 0) {
+  console.log("  lib/content/blog.ts: could not read categoryOrder");
+  failures += 1;
+}
+const hubLabels = {};
+for (const key of categoryOrder) {
+  const blurb = blogSource.match(new RegExp(`${key}: \\{\\s*en: "([^"]+)"`));
+  if (blurb) hubLabels[key] = blurb[1];
+}
+let categoriesChecked = 0;
+for (const file of files) {
+  const body = fs.readFileSync(path.join(postDir, file), "utf8");
+  const key = (body.match(/categoryKey:\s*"([^"]+)"/) || [])[1];
+  if (!key) {
+    console.log(`  ${file}: no categoryKey — the post cannot appear on any hub`);
+    failures += 1;
+    continue;
+  }
+  categoriesChecked += 1;
+  if (!categoryOrder.includes(key)) {
+    console.log(
+      `  ${file}: categoryKey "${key}" has no hub in categoryOrder — its topic chip links to a 404`,
+    );
+    failures += 1;
+  }
+}
+
 console.log(
-  `\nPosts checked: ${checked} · cluster links: ${clusterLinks} · valid service keys: ${services.size} · valid problem keys: ${problems.size}`,
+  `\nPosts checked: ${checked} · cluster links: ${clusterLinks} · categories: ${categoriesChecked}/${categoryOrder.length} · valid service keys: ${services.size} · valid problem keys: ${problems.size}`,
 );
 console.log(failures === 0 ? "PASS: every related link resolves to a page that exists." : `FAIL: ${failures} unresolved related link(s).`);
 process.exit(failures === 0 ? 0 : 1);

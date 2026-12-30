@@ -1,6 +1,12 @@
 # Area coverage
 
-Generated from `lib/content/areas/*.ts`. 48 published areas × 3 locales = 144 area pages.
+> **Note (30 December 2026):** the table below documents the first 48 areas. The
+> site now publishes **91 areas**, which is 92 area URLs and 394 area × service
+> URLs per locale — 1,458 URLs in all. `/site-summary.json` is the authority for
+> counts; this file is the design rationale for the pages themselves.
+
+Generated from `lib/content/areas/*.ts`. 48 published areas at the time of
+writing × 3 locales = 144 area pages.
 
 | Tier | Count | Areas |
 | --- | --- | --- |

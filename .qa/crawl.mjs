@@ -91,3 +91,18 @@ for (const b of broken) console.log(`  ${b.status}  ${b.target}\n      linked fr
 const orphans = seeds.filter((s) => s !== "/" && !linkTargets.has(s));
 console.log(`\nORPHANS (in sitemap, no inbound internal link): ${orphans.length}`);
 for (const o of orphans.slice(0, 20)) console.log("  " + o);
+
+/*
+ * This gate used to print its findings and exit 0, which made it a report
+ * rather than a gate: three 404s (`/blog/topic/repair` in three locales) sat in
+ * its output for a whole release because nothing read the exit code. Broken
+ * links are hard failures, so they fail the run.
+ */
+if (broken.length > 0 || httpErrors.length > 0 || orphans.length > 0) {
+  console.log(
+    `\nFAIL: ${broken.length} broken link(s), ${httpErrors.length} crawl error(s), ${orphans.length} orphan(s).`,
+  );
+  process.exit(1);
+}
+console.log("\nPASS: 0 broken links, 0 crawl errors, 0 orphans.");
+process.exit(0);

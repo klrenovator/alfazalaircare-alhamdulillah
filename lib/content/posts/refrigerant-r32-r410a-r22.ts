@@ -259,6 +259,7 @@ const post: BlogPost = {
   related: {
     services: ["gasTopUp", "repair"],
     problems: ["notCooling"],
+    posts: ["r22-keep-retrofit-or-replace", "aircond-gas-leak-check", "aircond-gas-topup-myths"],
   },
 faqs: {
   en: [
