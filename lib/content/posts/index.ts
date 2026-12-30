@@ -84,7 +84,9 @@ import decemberAircondBillHighestOfTheYear from "./december-aircond-bill-highest
 import deepavaliAircondServiceBeforeTheRains from "./deepavali-aircond-service-before-the-rains";
 import diyCleaningVsChemicalWash from "./diy-cleaning-vs-chemical-wash";
 import drainPumpVsGravityDrain from "./drain-pump-vs-gravity-drain";
+import dryModeAircondHumidity from "./dry-mode-aircond-humidity";
 import emergencyAircondRepair from "./emergency-aircond-repair";
+import furnitureBlockingAirflow from "./furniture-blocking-airflow";
 import hariRayaAircondBeforeYouBalikKampung from "./hari-raya-aircond-before-you-balik-kampung";
 import hazeSeasonAircondFilterCadence from "./haze-season-aircond-filter-cadence";
 import highPressureChemicalWash from "./high-pressure-chemical-wash";
@@ -92,6 +94,7 @@ import hotDryWeeksAircondUnderStrain from "./hot-dry-weeks-aircond-under-strain"
 import howAnAircondWorks from "./how-an-aircond-works";
 import howOftenToServiceAircond from "./how-often-to-service-aircond";
 import inverterVsNonInverterAircond from "./inverter-vs-non-inverter-aircond";
+import kitchenAircondGrease from "./kitchen-aircond-grease";
 import landlordOrTenantAircondRepairs from "./landlord-or-tenant-aircond-repairs";
 import mitsubishiElectricVsDaikin from "./mitsubishi-electric-vs-daikin";
 import monsoonAircondPreparationMalaysia from "./monsoon-aircond-preparation-malaysia";
@@ -103,6 +106,7 @@ import oneBigUnitVsTwoSmallUnits from "./one-big-unit-vs-two-small-units";
 import paidDiagnosticVsFreeQuotation from "./paid-diagnostic-vs-free-quotation";
 import panasonicVsMidea from "./panasonic-vs-midea";
 import pcbRepairVsReplace from "./pcb-repair-vs-replace";
+import pipeInsulationSweating from "./pipe-insulation-sweating";
 import portableAircondVsInstalledSplit from "./portable-aircond-vs-installed-split";
 import postHazeAircondCleaning from "./post-haze-aircond-cleaning";
 import premiumBasicModelVsValueTopModel from "./premium-basic-model-vs-value-top-model";
@@ -207,7 +211,9 @@ export const posts: BlogPost[] = [
   deepavaliAircondServiceBeforeTheRains, // deepavali-aircond-service-before-the-rains
   diyCleaningVsChemicalWash, // diy-cleaning-vs-chemical-wash
   drainPumpVsGravityDrain, // drain-pump-vs-gravity-drain
+  dryModeAircondHumidity, // dry-mode-aircond-humidity
   emergencyAircondRepair, // emergency-aircond-repair
+  furnitureBlockingAirflow, // furniture-blocking-airflow
   hariRayaAircondBeforeYouBalikKampung, // hari-raya-aircond-before-you-balik-kampung
   hazeSeasonAircondFilterCadence, // haze-season-aircond-filter-cadence
   highPressureChemicalWash, // high-pressure-chemical-wash
@@ -215,6 +221,7 @@ export const posts: BlogPost[] = [
   howAnAircondWorks, // how-an-aircond-works
   howOftenToServiceAircond, // how-often-to-service-aircond
   inverterVsNonInverterAircond, // inverter-vs-non-inverter-aircond
+  kitchenAircondGrease, // kitchen-aircond-grease
   landlordOrTenantAircondRepairs, // landlord-or-tenant-aircond-repairs
   mitsubishiElectricVsDaikin, // mitsubishi-electric-vs-daikin
   monsoonAircondPreparationMalaysia, // monsoon-aircond-preparation-malaysia
@@ -226,6 +233,7 @@ export const posts: BlogPost[] = [
   paidDiagnosticVsFreeQuotation, // paid-diagnostic-vs-free-quotation
   panasonicVsMidea, // panasonic-vs-midea
   pcbRepairVsReplace, // pcb-repair-vs-replace
+  pipeInsulationSweating, // pipe-insulation-sweating
   portableAircondVsInstalledSplit, // portable-aircond-vs-installed-split
   postHazeAircondCleaning, // post-haze-aircond-cleaning
   premiumBasicModelVsValueTopModel, // premium-basic-model-vs-value-top-model

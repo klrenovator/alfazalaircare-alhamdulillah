@@ -40,27 +40,45 @@ what to do, and this one explains the loop they are all sitting on. The other
 three are the first technical guides on the site that are about **the building
 and the installation** rather than the machine's symptoms.
 
-## Batch 2 — the next eight, already specified
+## Batch 2a — four live
 
-Each is checked against the 121 live posts before writing; if two collapse into
-one argument, one ships and the other is recorded here as dropped.
+The eight planned for batch 2 were checked against the 121 live posts; four
+survived as written, and the other four move to batch 2b unchanged.
+
+| Post | The question | The check it teaches |
+| --- | --- | --- |
+| `kitchen-aircond-grease` | Why does a kitchen unit clog twice as fast? | Grease cures rather than sits; the cadence follows the cooking — 6 months for frying, 6–9 for daily stir-fry, annually for boiling and steaming |
+| `dry-mode-aircond-humidity` | What does the water-drop button do? | Whether the remote allows a setpoint in dry mode — if not, treat it as a timer; and why 26 in dry can beat 24 in cool |
+| `furniture-blocking-airflow` | Why is the room cold at the ceiling and warm at the bed? | The tissue test on the return grille, plus two temperature readings that separate heat gain from distribution |
+| `pipe-insulation-sweating` | Why is water on the pipe and not in the drain? | Water in a line is the pipe, water in a pool is the drain; and why a top-up would be the wrong answer |
+
+Two editorial points worth keeping:
+
+- The kitchen guide is the first page on the site that argues a **cadence**, not
+  a row: the same unit legitimately needs a wash every six months in one home
+  and annually in another, and an annual contract sold to a kitchen is selling
+  visits rather than cleanliness.
+- The furniture guide is free to act on, which is deliberate. It exists so that
+  the two failures that feel identical from the bed — a blocked return and a
+  matted coil — are separated before anybody books a wash they do not need.
+
+## Batch 2b — the four that stayed in the queue
 
 | Planned post | The question | Notes |
 | --- | --- | --- |
-| `kitchen-aircond-grease` | Why does a kitchen unit clog twice as fast? | Grease is not dust; a wash cadence that follows cooking, not the calendar |
-| `dry-mode-in-malaysian-humidity` | What does the water-drop button actually do? | Latent load; why dry mode is slower and sometimes the right answer |
 | `sleep-mode-and-timer` | Do sleep mode and the timer save anything real? | Setpoint ramps, and what they do to a bedroom at 3am |
-| `furniture-blocking-airflow` | Why is the room cold at the ceiling and warm at the bed? | Return path, not just supply; louvre direction and a wardrobe in the way |
-| `pipe-insulation-sweating` | Why is the pipe dripping in the wall chase? | Insulation RM 9/ft, casing RM 15/ft, and the difference between a drip and a leak |
-| `surge-protection-aircond` | What does a lightning strike do to an air-cond? | Board rows RM 350–1,500; why the isolator is not surge protection |
-| `attic-heat-and-upstairs-rooms` | Why is the upstairs room always the hottest? | Roof heat gain, insulation as building work, and what capacity cannot fix |
+| `surge-protection-aircond` | What does a lightning strike do to an air-cond? | Board rows RM 350–1,500; why an isolator is not surge protection |
+| `attic-heat-and-upstairs-rooms` | Why is the upstairs room always the hottest? | Roof heat gain; insulation is building work, and capacity cannot fix it |
 | `aircond-in-a-sealed-room` | Is it safe to sleep with the door and windows shut? | Recirculation, CO₂, and the one crack that matters |
 
 ## Status
 
-Batch 1: four posts, twelve URLs, **121 posts, 2,502 sitemap URLs**, 23/23 QA
-gates exit 0, quality 98.0 average / 100 median / 0 blocked, 0 duplicate titles
-or descriptions, 0 orphans. Heroes inspected at 1200×630.
+Batches 1–2a: eight posts, twenty-four URLs, **125 posts, 2,514 sitemap URLs**,
+23/23 QA gates exit 0, quality 98.0 average / 100 median / 0 blocked, 0
+duplicate titles or descriptions, 0 orphans. Heroes inspected at 1200×630 — one
+was regenerated because the model returned a window unit, which this site
+explicitly does not service.
 
-Remaining to the 150 target: **29 posts**, in batches of four to eight, each
-recorded here with what shipped and what was dropped.
+Remaining to the 150 target: **25 posts** — batch 2b (four, specified above),
+then batches of four to eight, each recorded here with what shipped and what was
+dropped.
