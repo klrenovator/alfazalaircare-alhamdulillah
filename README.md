@@ -314,13 +314,14 @@ footer, sitemap and the quote form) and a non-blocking consent strip for
   repair-versus-replace arithmetic and a safety block where the fault can hurt
   someone. `lib/content/problems-d/-e/-f.ts`; see
   [docs/seo/problems.md](docs/seo/problems.md).
-- **Comparisons (Wave 4)**: 10 → **24 of 30** two-option posts, each with a
+- **Comparisons (Wave 4)**: 10 → **30 two-option posts**, each with a
   named differentiator the reader can check themselves (the nameplate, the
   ceiling type, the tenancy), a decision table, published price rows only and
   five FAQs. Brand pages now link the comparison that names them, so the posts
   are reachable from the selling pages instead of only from `/blog`.
-  `docs/seo/comparisons.md` records the rule, the twenty-four live pairs, the four angles still
-  reserved, the four ideas dropped as duplicates, and the ducted comparison that was withdrawn.
+  `docs/seo/comparisons.md` records the rule, the thirty live pairs, the six that
+  closed the wave, the window-unit comparison that was refused on scope, the five
+  ideas dropped as duplicates and the ducted comparison that was withdrawn.
 - **Seasonal cluster (Wave 5)**: 0 → **8 seasonal guides, 24 URLs** — the monsoon
   (Nov–Mar), Chinese New Year, Hari Raya, Deepavali, December's bill, the hot dry
   weeks, the school term and haze season. Each answers one window's question with

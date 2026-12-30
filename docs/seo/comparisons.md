@@ -7,8 +7,8 @@ columns, end with "both are good, call us". Every page in this wave exists
 because it answers a question that the two columns actually give different
 answers to.
 
-Target: **30 comparison posts** (10 existed before the wave). Status: **24 live**
-as of `2026-11-30`. One of the 25 (`ceiling-cassette-vs-ducted`) was withdrawn
+Target: **30 comparison posts** (10 existed before the wave). Status: **30 live**
+as of `2026-11-30` — the wave is complete. One of the 25 (`ceiling-cassette-vs-ducted`) was withdrawn
 on the owner's instruction: ducted, VRV and VRF work is not taken and has no
 published rows, so a post comparing against it read as an offer.
 
@@ -60,6 +60,12 @@ Added in this wave:
 | `capacitor-vs-compressor-failure` | troubleshooting | A RM 180–230 capacitor stops the compressor and looks exactly like a dead compressor. The order the two are checked in decides the invoice; compressor repair starts at RM 450. |
 | `pcb-repair-vs-replace` | troubleshooting | A board has four prices, not one: minor repair RM 250–450, major RM 450–650, universal board RM 350–550, OEM RM 550–1,000, inverter RM 650–1,500 — chosen by where the fault sits, not by the model. |
 | `r22-keep-retrofit-or-replace` | technical | Keep it while it holds pressure (RM 120–170 a service), repair an accessible copper leak (RM 180–300), and only retrofit when the system is otherwise sound. A retrofit is a workshop job with an oil change and a weighed charge, not a top-up. |
+| `wall-mounted-vs-ceiling-cassette-aircond` | guides | A cassette needs 25–30 cm of ceiling void and a lift for its condensate; that decides it, not the specification. RM 390–520 to install against RM 360–460, RM 160 against RM 120 to service, and RM 400 for the pump plus RM 350–550 to replace it when the ceiling stain appears. |
+| `aircond-service-before-handover-vs-after` | guides | The unit does not care when it is washed; the tenancy does. A dated wash before the joint inspection settles who owns the mould and the stain, and the RM 120 diagnostic is what makes either case provable. |
+| `premium-basic-model-vs-value-top-model` | guides | Same price, different bet: an entry model buys a parts channel (OEM board RM 550–1,000 in year eight), a top model buys features (display, wifi, swing motor at RM 150–250) that are the first to fail. Decided by how long the machine stays in the room. |
+| `portable-aircond-vs-installed-split` | guides | Not capacity — the exhaust. A portable unit pushes hot air out of a duct and pulls the same volume back through the same gap, and it is not work we install or service. The real question is whether the room may be drilled at all. |
+| `compressor-repair-vs-new-unit` | troubleshooting | "The compressor is gone" is three faults: capacitor RM 180–230, contactor RM 150–250, board RM 250–1,500, and only then the compressor at RM 450–800. The order the parts are checked in decides the invoice. |
+| `paid-diagnostic-vs-free-quotation` | pricing | A quotation prices work already defined; a diagnostic defines it. Published rows make the first free for a wash — and useless for a fault, which is what the RM 120 buys, absorbed into a same-visit repair. |
 
 ## What the posts changed outside themselves
 
@@ -79,33 +85,38 @@ Added in this wave:
   problems-g.ts cannot silently break the check. Valid keys went 12 → 33
   (the registry's real size).
 
-## Next five (angles reserved, none written yet)
+## Closing the wave: six written, one refused
 
-Ordered by how often the question comes up on the phone, not by keyword volume:
+The last six angles were written to the same rule, in this order:
 
-1. wall-mounted vs ceiling cassette (whole-home versus single room, and the
-   ceiling cost nobody budgets for)
-2. window vs split (still the cheapest first install in a rented room)
-Note: a shoplot AMC-versus-per-visit post was drafted on the plan and then
-dropped — `/aircond-maintenance-contract` already answers that arithmetic, and a
-second page would take links from it rather than add a decision.
+1. **wall-mounted vs ceiling cassette** — the ceiling and the drain decide, and
+   the ceiling is what nobody budgets for.
+2. **service before handover vs after** — same job, same rows; the timing decides
+   who owns the mould and the stain.
+3. **premium basic model vs value top model** — the badge is not the argument, the
+   parts channel is, and the board rows are where it shows.
+4. **portable unit vs installed split** — the exhaust, not the capacity; and the
+   honest boundary that we neither install nor service portable units.
+5. **compressor repair vs a new unit** — three faults share one sentence, and the
+   cheapest of them is RM 180.
+6. **paid diagnostic vs free quotation** — two documents answering two questions,
+   and the one that cannot be free when the question is "why is it tripping".
 
-1. service before handover vs after (tenancy deposit cases)
-2. premium brand basic model vs value brand top model
-3. portable/standing unit vs a properly installed split
-4. compressor repair vs a new unit (where the repair stops making sense)
+**Refused, not deferred: window unit vs split.** The plan carried it as the
+cheapest first install for a rented room, and it would have been a doorway in the
+same way `ceiling-cassette-vs-ducted` was: window units are outside what we
+install or service and have no rows in the price list, so a comparison would have
+read as an offer. The rented-room question it was meant to answer is answered
+inside `portable-aircond-vs-installed-split`, which compares against something a
+customer actually has a choice about, and states the scope boundary in the FAQ.
 
-Dropped after a second read, rather than written: **outdoor unit placement**
-(`aircond-outdoor-unit-placement` already covers bracket, ledge and stand with
-the clearance check), **cassette 1-way vs 4-way**
+Also dropped after a second read, rather than written: **outdoor unit placement**
+(`aircond-outdoor-unit-placement` already covers bracket, ledge and stand with the
+clearance check), **cassette 1-way vs 4-way**
 (`ceiling-cassette-1-way-2-way-4-way` is the same argument), **reusing existing
-piping** (answered inside `new-install-vs-relocation`) and **brand warranty vs
-installer warranty** (`aircond-warranty-guide`). Four ideas that would have made
-30 look like 30, and would have taken links from the pages that already answer
-them.
-
-Each one needs its own differentiator before it is written. If two of these
-collapse into the same argument, the wave ships fewer and says so.
+piping** (answered inside `new-install-vs-relocation`), **brand warranty vs
+installer warranty** (`aircond-warranty-guide`) and a **shoplot AMC versus
+per-visit** post (`/aircond-maintenance-contract` already does that arithmetic).
 
 ## Withdrawn, not deferred
 

@@ -41,6 +41,7 @@ import aircondRemoteGuide from "./aircond-remote-guide";
 import aircondRentalAirbnbServicing from "./aircond-rental-airbnb-servicing";
 import aircondRepairOrReplace from "./aircond-repair-or-replace";
 import aircondScopeOfWorkTender from "./aircond-scope-of-work-tender";
+import aircondServiceBeforeHandoverVsAfter from "./aircond-service-before-handover-vs-after";
 import aircondServiceNearMeGuide from "./aircond-service-near-me-guide";
 import aircondServicePriceMalaysia2026 from "./aircond-service-price-malaysia-2026";
 import aircondSmellyCauses from "./aircond-smelly-causes";
@@ -68,6 +69,7 @@ import chineseNewYearAircondServiceDeadline from "./chinese-new-year-aircond-ser
 import commercialAircondAmcMalaysia from "./commercial-aircond-amc-malaysia";
 import commercialHvacMaintenance from "./commercial-hvac-maintenance";
 import commercialVsResidentialAircondService from "./commercial-vs-residential-aircond-service";
+import compressorRepairVsNewUnit from "./compressor-repair-vs-new-unit";
 import condoAircondInstallationRules from "./condo-aircond-installation-rules";
 import daikinVsPanasonic from "./daikin-vs-panasonic";
 import decemberAircondBillHighestOfTheYear from "./december-aircond-bill-highest-of-the-year";
@@ -89,9 +91,12 @@ import newInstallVsRelocation from "./new-install-vs-relocation";
 import officeAircondFilterDuty from "./office-aircond-filter-duty";
 import officeAircondServiceKl from "./office-aircond-service-kl";
 import oneBigUnitVsTwoSmallUnits from "./one-big-unit-vs-two-small-units";
+import paidDiagnosticVsFreeQuotation from "./paid-diagnostic-vs-free-quotation";
 import panasonicVsMidea from "./panasonic-vs-midea";
 import pcbRepairVsReplace from "./pcb-repair-vs-replace";
+import portableAircondVsInstalledSplit from "./portable-aircond-vs-installed-split";
 import postHazeAircondCleaning from "./post-haze-aircond-cleaning";
+import premiumBasicModelVsValueTopModel from "./premium-basic-model-vs-value-top-model";
 import r22KeepRetrofitOrReplace from "./r22-keep-retrofit-or-replace";
 import r32VsR410a from "./r32-vs-r410a";
 import reduceAircondElectricityBill from "./reduce-aircond-electricity-bill";
@@ -105,6 +110,7 @@ import wallMountedAircondFreezingUp from "./wall-mounted-aircond-freezing-up";
 import wallMountedAircondMonthlyCheck from "./wall-mounted-aircond-monthly-check";
 import wallMountedAircondServiceWalkthrough from "./wall-mounted-aircond-service-walkthrough";
 import wallMountedAircondWaterDripping from "./wall-mounted-aircond-water-dripping";
+import wallMountedVsCeilingCassetteAircond from "./wall-mounted-vs-ceiling-cassette-aircond";
 import whatKillsAWallMountedAircond from "./what-kills-a-wall-mounted-aircond";
 
 export const posts: BlogPost[] = [
@@ -148,6 +154,7 @@ export const posts: BlogPost[] = [
   aircondRentalAirbnbServicing, // aircond-rental-airbnb-servicing
   aircondRepairOrReplace, // aircond-repair-or-replace
   aircondScopeOfWorkTender, // aircond-scope-of-work-tender
+  aircondServiceBeforeHandoverVsAfter, // aircond-service-before-handover-vs-after
   aircondServiceNearMeGuide, // aircond-service-near-me-guide
   aircondServicePriceMalaysia2026, // aircond-service-price-malaysia-2026
   aircondSmellyCauses, // aircond-smelly-causes
@@ -175,6 +182,7 @@ export const posts: BlogPost[] = [
   commercialAircondAmcMalaysia, // commercial-aircond-amc-malaysia
   commercialHvacMaintenance, // commercial-hvac-maintenance
   commercialVsResidentialAircondService, // commercial-vs-residential-aircond-service
+  compressorRepairVsNewUnit, // compressor-repair-vs-new-unit
   condoAircondInstallationRules, // condo-aircond-installation-rules
   daikinVsPanasonic, // daikin-vs-panasonic
   decemberAircondBillHighestOfTheYear, // december-aircond-bill-highest-of-the-year
@@ -196,9 +204,12 @@ export const posts: BlogPost[] = [
   officeAircondFilterDuty, // office-aircond-filter-duty
   officeAircondServiceKl, // office-aircond-service-kl
   oneBigUnitVsTwoSmallUnits, // one-big-unit-vs-two-small-units
+  paidDiagnosticVsFreeQuotation, // paid-diagnostic-vs-free-quotation
   panasonicVsMidea, // panasonic-vs-midea
   pcbRepairVsReplace, // pcb-repair-vs-replace
+  portableAircondVsInstalledSplit, // portable-aircond-vs-installed-split
   postHazeAircondCleaning, // post-haze-aircond-cleaning
+  premiumBasicModelVsValueTopModel, // premium-basic-model-vs-value-top-model
   r22KeepRetrofitOrReplace, // r22-keep-retrofit-or-replace
   r32VsR410a, // r32-vs-r410a
   reduceAircondElectricityBill, // reduce-aircond-electricity-bill
@@ -212,5 +223,6 @@ export const posts: BlogPost[] = [
   wallMountedAircondMonthlyCheck, // wall-mounted-aircond-monthly-check
   wallMountedAircondServiceWalkthrough, // wall-mounted-aircond-service-walkthrough
   wallMountedAircondWaterDripping, // wall-mounted-aircond-water-dripping
+  wallMountedVsCeilingCassetteAircond, // wall-mounted-vs-ceiling-cassette-aircond
   whatKillsAWallMountedAircond, // what-kills-a-wall-mounted-aircond
 ];
