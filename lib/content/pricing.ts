@@ -70,9 +70,9 @@ export const pricingHighlights: PricingHighlight[] = [
     service: { en: "Standard installation", ms: "Pemasangan standard", zh: "标准安装" },
     unit: { en: "Wall mounted · 1.0–1.5 HP", ms: "Dinding · 1.0–1.5 HP", zh: "壁挂 · 1.0–1.5 匹" },
     includes: {
-      en: "Bracket, power switch, 7 ft copper, 7 ft wiring, 10 ft drain and insulation",
-      ms: "Braket, suis kuasa, tembaga 7 kaki, pendawaian 7 kaki, saliran dan penebat 10 kaki",
-      zh: "挂架、电源开关、7 英尺铜管、7 英尺电线、10 英尺排水管与保温",
+      en: "Bracket, power switch, 7 ft copper with casing, 7 ft wiring with casing, 10 ft bare drain pipe",
+      ms: "Braket, suis kuasa, tembaga 7 kaki dengan sarung, pendawaian 7 kaki dengan sarung, paip saliran kosong 10 kaki",
+      zh: "挂架、电源开关、7 英尺铜管含线槽、7 英尺电线含线槽、10 英尺光排水管",
     },
     price: amount(publicRows.find((row) => row.category === "New Installation" && row.unitType === "wall" && row.hp === "1.0–1.5") ?? null),
   },

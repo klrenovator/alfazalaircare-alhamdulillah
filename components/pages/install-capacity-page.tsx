@@ -10,6 +10,7 @@ import type { Locale } from "@/lib/i18n/config";
 import { publicRows, priceText, type UnitType } from "@/lib/pricing";
 import { installCapacityCopy } from "@/lib/content/install-capacity";
 import { getBreadcrumbSchema, getFaqSchema, getServiceSchema, graph } from "@/lib/structured-data";
+import { toolHref } from "@/lib/tools/registry";
 
 /**
  * The eight capacity pages, in price order, so the table and the cards below
@@ -189,6 +190,39 @@ export function InstallCapacityPage({ locale }: { locale: Locale }) {
                   className="inline-flex items-center gap-1.5 text-[13px] font-semibold text-brand-800 hover:underline"
                 >
                   {c.pricingLink}
+                  <ArrowRight aria-hidden className="size-3.5" />
+                </Link>
+                <Link
+                  href={`${locale === "en" ? "" : `/${locale}`}/blog/aircond-installation-whats-included`}
+                  className="inline-flex items-center gap-1.5 text-[13px] font-semibold text-brand-800 hover:underline"
+                >
+                  {locale === "zh"
+                    ? "安装包含什么，逐项说明"
+                    : locale === "ms"
+                      ? "Apa yang termasuk dalam pemasangan, item demi item"
+                      : "What the installation includes, item by item"}
+                  <ArrowRight aria-hidden className="size-3.5" />
+                </Link>
+                <Link
+                  href={toolHref(locale, "multi-room-aircon-planner")}
+                  className="inline-flex items-center gap-1.5 text-[13px] font-semibold text-brand-800 hover:underline"
+                >
+                  {locale === "zh"
+                    ? "多房间安装费用估算"
+                    : locale === "ms"
+                      ? "Anggar pemasangan berbilang bilik"
+                      : "Estimate a whole-house installation"}
+                  <ArrowRight aria-hidden className="size-3.5" />
+                </Link>
+                <Link
+                  href={href(locale, "whatsIncluded")}
+                  className="inline-flex items-center gap-1.5 text-[13px] font-semibold text-brand-800 hover:underline"
+                >
+                  {locale === "zh"
+                    ? "价格包含什么"
+                    : locale === "ms"
+                      ? "Apa yang termasuk dalam harga"
+                      : "What the price includes"}
                   <ArrowRight aria-hidden className="size-3.5" />
                 </Link>
                 <Link

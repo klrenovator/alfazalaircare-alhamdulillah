@@ -14,6 +14,8 @@ import { PageHeader } from "@/components/page-header";
 import { FaqList } from "@/components/faq-list";
 import { Illustration, serviceImageAlt, serviceImages } from "@/components/media/illustration";
 import { HomeCta } from "@/components/sections/home-cta";
+import { SameDayBlock } from "@/components/sections/same-day-block";
+import { toolHref } from "@/lib/tools/registry";
 import { segmentCopy, segmentKeys, segments } from "@/lib/content/segments";
 import { guidesForService } from "@/lib/content/guides";
 import { GuideLinks } from "@/components/sections/guide-links";
@@ -601,8 +603,30 @@ export function ServiceDetailPage({
               locale={locale}
               links={[
                 ...hubLinks(locale, ["services", "brands", "faq", "pricing"]),
+                ...(service.route === "gasTopUp"
+                  ? [
+                      {
+                        href: toolHref(locale, "aircon-gas-top-up-estimator"),
+                        label:
+                          locale === "zh"
+                            ? "先算加冷媒要多少钱"
+                            : locale === "ms"
+                              ? "Kira kos tambah gas dahulu"
+                              : "Estimate the gas top-up first",
+                      },
+                    ]
+                  : []),
                 ...(service.route === "installation"
                   ? [
+                      {
+                        href: toolHref(locale, "multi-room-aircon-planner"),
+                        label:
+                          locale === "zh"
+                            ? "多房间安装规划器"
+                            : locale === "ms"
+                              ? "Perancang pemasangan berbilang bilik"
+                              : "Plan a multi-room installation",
+                      },
                       {
                         href: href(locale, "installByCapacity"),
                         label:
@@ -748,6 +772,8 @@ export function ServiceDetailPage({
           </div>
         </section>
       ) : null}
+
+      {service.route === "installation" ? <SameDayBlock locale={locale} /> : null}
 
       <HomeCta locale={locale} />
     </>

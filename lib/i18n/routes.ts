@@ -33,6 +33,17 @@ export const routes = {
    * fully translated.
    */
   nearMe: { en: "aircond-service-near-me", ms: "servis-aircond-berdekatan", zh: "aircond-service-near-me" },
+  /**
+   * What the published price actually covers: the free lengths of copper, wire
+   * and casing, the bare 10 ft of drain pipe, the extras that are charged per
+   * foot, and the same-day rule. Built to answer the objection "why is your price higher than
+   * the RM 199 advert", with figures rather than adjectives.
+   */
+  whatsIncluded: {
+    en: "aircond-price-included",
+    ms: "harga-aircond-termasuk-apa",
+    zh: "aircond-price-included",
+  },
 
   // ── Services ──────────────────────────────────────────────────────────────
   services: { en: "services", ms: "servis", zh: "services" },

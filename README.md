@@ -220,6 +220,15 @@ nobody reads is how `/blog/topic/repair` shipped a 404 in three languages.
 request, after `npm run typecheck`, `npm run lint` and `npm run build`. A green
 run in CI and a green run on a laptop now mean the same thing.
 
+### Calculators
+
+Ten live tools, each in three languages, each built from `lib/pricing` so no
+figure is typed in a component: BTU, HP, electricity cost, inverter savings,
+installation estimator, servicing estimator, repair-vs-replacement,
+troubleshooting assistant, gas top-up estimator and the multi-room planner. The
+registry is `lib/tools/registry.ts`; adding a tool is an entry, a component and
+a copy block, and the directory, sitemap, breadcrumbs and hreflang follow.
+
 ### Capacity and coverage hubs
 
 `/aircond-installation-price` lists every published installation band and links

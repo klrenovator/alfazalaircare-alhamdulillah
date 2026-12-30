@@ -151,6 +151,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   push("pricing", "monthly");
   push("installByCapacity", "monthly");
   push("nearMe", "monthly");
+  push("whatsIncluded", "monthly");
   push("bulkServicing", "monthly");
   push("bulkInstallation", "monthly");
   push("bulkInstallWall", "monthly");

@@ -569,7 +569,7 @@ export function bulkInstallCopy(
     wall: {
       en: "Wall-mounted installation from RM 360 a unit, less 5–25% by quantity. What the charge covers, where the allowances stop and what extra copper actually costs.",
       ms: "Pemasangan unit dinding dari RM 360 seunit, kurang 5–25% mengikut kuantiti. Apa yang diliputi, di mana elaun berhenti dan berapa kos tembaga tambahan.",
-      zh: "壁挂机安装每台 RM 360 起，按数量再减 5–25%。这一页写清费用包含什么、每台 7 尺铜管与电线、10 尺排水管与保温从哪里算起，超出后每尺加收多少，以及哪些项目永远不在安装费之内。",
+      zh: "壁挂机安装每台 RM 360 起，按数量再减 5–25%。这一页写清费用包含什么、每台 7 尺铜管与电线、10 尺光排水管从哪里算起，超出后每尺加收多少，以及哪些项目永远不在安装费之内。",
     },
     cassette: {
       en: "Ceiling cassette installation RM 390 to RM 650 a unit, less 5–25% by quantity. Panel work, drain and commissioning included; everything else at published rates.",

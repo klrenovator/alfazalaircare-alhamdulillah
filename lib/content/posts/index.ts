@@ -31,6 +31,7 @@ import aircondInstallationCostGuide from "./aircond-installation-cost-guide";
 import aircondInstallationMistakes from "./aircond-installation-mistakes";
 import aircondInstallationOccupiedBuilding from "./aircond-installation-occupied-building";
 import aircondInstallationTimeline from "./aircond-installation-timeline";
+import aircondInstallationWhatsIncluded from "./aircond-installation-whats-included";
 import aircondInvoiceExtrasExplained from "./aircond-invoice-extras-explained";
 import aircondLifespanMalaysia from "./aircond-lifespan-malaysia";
 import aircondLongVacancy from "./aircond-long-vacancy";
@@ -55,6 +56,7 @@ import aircondServiceBeforeHandoverVsAfter from "./aircond-service-before-handov
 import aircondServiceHistoryRecord from "./aircond-service-history-record";
 import aircondServiceNearMeGuide from "./aircond-service-near-me-guide";
 import aircondServicePriceMalaysia2026 from "./aircond-service-price-malaysia-2026";
+import aircondServiceSameDayKl from "./aircond-service-same-day-kl";
 import aircondSmellyCauses from "./aircond-smelly-causes";
 import aircondThermostatAndSensor from "./aircond-thermostat-and-sensor";
 import aircondThreeQuotesCompared from "./aircond-three-quotes-compared";
@@ -152,6 +154,7 @@ import wallMountedAircondWaterDripping from "./wall-mounted-aircond-water-drippi
 import wallMountedVsCeilingCassetteAircond from "./wall-mounted-vs-ceiling-cassette-aircond";
 import westFacingRoomAircond from "./west-facing-room-aircond";
 import whatKillsAWallMountedAircond from "./what-kills-a-wall-mounted-aircond";
+import whyCheapAircondQuoteCostsMore from "./why-cheap-aircond-quote-costs-more";
 
 export const posts: BlogPost[] = [
   post10HpVs15HpBedroom, // 1-0-hp-vs-1-5-hp-bedroom
@@ -184,6 +187,7 @@ export const posts: BlogPost[] = [
   aircondInstallationMistakes, // aircond-installation-mistakes
   aircondInstallationOccupiedBuilding, // aircond-installation-occupied-building
   aircondInstallationTimeline, // aircond-installation-timeline
+  aircondInstallationWhatsIncluded, // aircond-installation-whats-included
   aircondInvoiceExtrasExplained, // aircond-invoice-extras-explained
   aircondLifespanMalaysia, // aircond-lifespan-malaysia
   aircondLongVacancy, // aircond-long-vacancy
@@ -208,6 +212,7 @@ export const posts: BlogPost[] = [
   aircondServiceHistoryRecord, // aircond-service-history-record
   aircondServiceNearMeGuide, // aircond-service-near-me-guide
   aircondServicePriceMalaysia2026, // aircond-service-price-malaysia-2026
+  aircondServiceSameDayKl, // aircond-service-same-day-kl
   aircondSmellyCauses, // aircond-smelly-causes
   aircondThermostatAndSensor, // aircond-thermostat-and-sensor
   aircondThreeQuotesCompared, // aircond-three-quotes-compared
@@ -305,4 +310,5 @@ export const posts: BlogPost[] = [
   wallMountedVsCeilingCassetteAircond, // wall-mounted-vs-ceiling-cassette-aircond
   westFacingRoomAircond, // west-facing-room-aircond
   whatKillsAWallMountedAircond, // what-kills-a-wall-mounted-aircond
+  whyCheapAircondQuoteCostsMore, // why-cheap-aircond-quote-costs-more
 ];

@@ -86,7 +86,7 @@ export const installationVariants: InstallationVariant[] = [
     drivers: {
       en: [
         "Metres of copper beyond the standard run, at the approved per-foot rate for the unit's capacity",
-        "Insulation, drain pipe and casing for the same distance — quoted separately, not bundled",
+        "Insulation, drain pipe and both casings for the same distance — quoted separately, not bundled",
         "Whether the pipe can be dropped straight down a service shaft or has to climb a wall",
       ],
       ms: [
