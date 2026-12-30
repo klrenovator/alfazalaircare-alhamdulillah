@@ -67,7 +67,7 @@ const post: BlogPost = {
       {
         heading: "What the RM 360 row already contains",
         paragraphs: [
-          "Our wall-mounted 1.0–1.5 HP installation is RM 360, and it includes the 7 ft of copper, 7 ft of wiring, 7 ft of casing, 10 ft of drain with insulation and casing, the standard outdoor bracket and one power switch — plus the pressure test, the vacuum and the recorded temperature split. The same corridor job above, at 15 ft, adds 8 ft of copper at RM 23 and 8 ft of casing at RM 7: RM 240 on top, for RM 600 total, with the bracket and switch already inside the price.",
+          "Our wall-mounted 1.0–1.5 HP installation is RM 360, and it includes the 7 ft of copper, 7 ft of wiring with its PVC casing, 7 ft of copper casing over the copper and insulation, 10 ft of drain with its insulation, the standard outdoor bracket and one power switch — plus the pressure test, the vacuum and the recorded temperature split. The same corridor job above, at 15 ft, adds 8 ft of copper at RM 23 and 8 ft of casing at RM 7: RM 240 on top, for RM 600 total, with the bracket and switch already inside the price.",
           "So the honest comparison on that job is RM 639 against RM 600 — and the RM 600 one was known before the crew arrived. On a shorter run, under 7 ft, the gap widens: RM 199 plus a bracket and a plug point is already RM 399 before any pipe is mentioned, against a fixed RM 360.",
         ],
       },
@@ -119,7 +119,7 @@ const post: BlogPost = {
       {
         heading: "Apa yang baris RM 360 sudah mengandungi",
         paragraphs: [
-          "Pemasangan dinding 1.0–1.5 HP kami ialah RM 360, dan ia termasuk 7 kaki tembaga, 7 kaki pendawaian, 7 kaki sarung, 10 kaki saliran dengan penebat dan sarung, braket luar standard dan satu suis kuasa — serta ujian tekanan, vakum dan perbezaan suhu direkod. Kerja koridor yang sama di atas, pada 15 kaki, menambah 8 kaki tembaga pada RM 23 dan 8 kaki sarung pada RM 7: RM 240 tambahan, menjadikan RM 600, dengan braket dan suis sudah di dalam harga.",
+          "Pemasangan dinding 1.0–1.5 HP kami ialah RM 360, dan ia termasuk 7 kaki tembaga, 7 kaki pendawaian dengan sarung PVC, 7 kaki sarung tembaga menutup tembaga dan penebat, 10 kaki saliran dengan penebatnya, braket luar standard dan satu suis kuasa — serta ujian tekanan, vakum dan perbezaan suhu direkod. Kerja koridor yang sama di atas, pada 15 kaki, menambah 8 kaki tembaga pada RM 23 dan 8 kaki sarung pada RM 7: RM 240 tambahan, menjadikan RM 600, dengan braket dan suis sudah di dalam harga.",
           "Jadi perbandingan jujur pada kerja itu ialah RM 639 berbanding RM 600 — dan yang RM 600 sudah diketahui sebelum kru tiba. Pada larian lebih pendek, di bawah 7 kaki, jurangnya melebar: RM 199 campur braket dan titik palam sudah RM 399 sebelum paip disebut, berbanding RM 360 tetap.",
         ],
       },
@@ -171,7 +171,7 @@ const post: BlogPost = {
       {
         heading: "RM 360 那一行已经包含什么",
         paragraphs: [
-          "我们的壁挂 1.0–1.5 匹安装是 RM 360，包含铜管 7 尺、电线 7 尺、线槽 7 尺、排水 10 尺（含保温与线槽）、标准室外挂架与一个电源开关，还包括打压、抽真空与记录温差。上面同一个走廊活，15 尺，加 8 尺铜管 RM 23 与 8 尺线槽 RM 7：多 RM 240，合计 RM 600，挂架和开关本来就在价里。",
+          "我们的壁挂 1.0–1.5 匹安装是 RM 360，包含铜管 7 尺、电线 7 尺并含 PVC 线槽、包覆铜管与保温的铜管线槽 7 尺、排水 10 尺（含保温，不加线槽）、标准室外挂架与一个电源开关，还包括打压、抽真空与记录温差。上面同一个走廊活，15 尺，加 8 尺铜管 RM 23 与 8 尺线槽 RM 7：多 RM 240，合计 RM 600，挂架和开关本来就在价里。",
           "所以那个活的诚实比较是 RM 639 对 RM 600 —— 而 RM 600 在师傅上门前就已经知道了。走线更短、不到 7 尺时，差距更大：RM 199 加一个挂架和一个插座点就已经 RM 399，还没提管子，而我们是固定的 RM 360。",
         ],
       },
@@ -211,7 +211,7 @@ const post: BlogPost = {
       {
         question: "Why is casing charged at two different rates?",
         answer:
-          "Small PVC casing is RM 7 per foot and copper casing is RM 15 per foot, because they are different products. 7 ft of the small casing is included at no charge, and the drain run carries 10 ft of casing inside the price.",
+          "Small PVC casing is RM 7 per foot and copper casing is RM 15 per foot, because they are different products: the small one hides the cable to the switch, the larger one covers the copper, wire and insulation out to the outdoor unit. Both are included for the first 7 ft, and the drain pipe takes no casing at all.",
       },
     ],
     ms: [
@@ -228,7 +228,7 @@ const post: BlogPost = {
       {
         question: "Mengapa sarung dicaj pada dua kadar berbeza?",
         answer:
-          "Sarung PVC kecil RM 7 sekaki dan sarung tembaga RM 15 sekaki, kerana ia produk berbeza. 7 kaki sarung kecil termasuk tanpa caj, dan laluan saliran membawa 10 kaki sarung di dalam harga.",
+          "Sarung PVC kecil RM 7 sekaki dan sarung tembaga RM 15 sekaki, kerana ia produk berbeza: yang kecil menutup wayar ke suis, yang besar menutup tembaga, wayar dan penebat ke unit luar. Kedua-duanya termasuk 7 kaki pertama, dan paip saliran tidak bersarung langsung.",
       },
     ],
     zh: [
@@ -245,7 +245,7 @@ const post: BlogPost = {
       {
         question: "为什么线槽有两种费率？",
         answer:
-          "小 PVC 线槽每尺 RM 7，铜管线槽每尺 RM 15，是两种不同的产品。7 尺小线槽免费包含，排水走线另有 10 尺线槽在价格内。",
+          "小 PVC 线槽每尺 RM 7，铜管线槽每尺 RM 15，是两种不同的产品：小的包电线到开关，大的包铜管、电线与保温到室外机。两者各免费 7 英尺，排水管完全不加线槽。",
       },
     ],
   },

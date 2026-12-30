@@ -39,15 +39,15 @@ export const costToolContent: Record<string, ToolContent> = {
     },
     method: {
       en: [
-        "The labour figure is read directly from the published per-unit price table: wall-mounted 1.0–1.5 HP at RM 360, 2.0–2.5 HP at RM 420 and 3.0–3.5 HP at RM 460; ceiling cassette 1.0–1.5 HP at RM 390, 2.0–2.5 HP at RM 450 and 3.0–3.5 HP at RM 520. That price includes up to seven feet of copper pipe, drain hose and interconnection cable, bracket fixing onto a standard wall, vacuum and commissioning.",
+        "The labour figure is read directly from the published per-unit price table: wall-mounted 1.0–1.5 HP at RM 360, 2.0–2.5 HP at RM 420 and 3.0–3.5 HP at RM 460; ceiling cassette 1.0–1.5 HP at RM 390, 2.0–2.5 HP at RM 450 and 3.0–3.5 HP at RM 520. That price includes up to seven feet of copper pipe, up to seven feet of wiring with its PVC casing, up to seven feet of copper casing over the copper and insulation, up to ten feet of drain hose and insulation, the standard outdoor bracket, one power switch, vacuum and commissioning.",
         "Everything beyond that is site-dependent. Copper is charged per foot beyond seven, wall hacking and trunking depend on the wall, and a new electrical point depends on the consumer unit. The estimator lists those items so nothing is a surprise, but it does not put a ringgit figure on them, because a figure invented here would be a figure the technician has to argue with at the door.",
       ],
       ms: [
-        "Angka buruh dibaca terus daripada jadual harga seunit yang diterbitkan: dinding 1.0–1.5 HP pada RM 360, 2.0–2.5 HP pada RM 420 dan 3.0–3.5 HP pada RM 460; cassette siling 1.0–1.5 HP pada RM 390, 2.0–2.5 HP pada RM 450 dan 3.0–3.5 HP pada RM 520. Harga itu termasuk sehingga tujuh kaki paip tembaga, hos saliran dan kabel sambungan, pemasangan braket pada dinding standard, vakum dan pentauliahan.",
+        "Angka buruh dibaca terus daripada jadual harga seunit yang diterbitkan: dinding 1.0–1.5 HP pada RM 360, 2.0–2.5 HP pada RM 420 dan 3.0–3.5 HP pada RM 460; cassette siling 1.0–1.5 HP pada RM 390, 2.0–2.5 HP pada RM 450 dan 3.0–3.5 HP pada RM 520. Harga itu termasuk sehingga tujuh kaki paip tembaga, sehingga tujuh kaki pendawaian dengan sarung PVC, sehingga tujuh kaki sarung tembaga menutup tembaga dan penebat, sehingga sepuluh kaki hos saliran dan penebatnya, braket luar standard, satu suis kuasa, vakum dan pentauliahan.",
         "Selain itu bergantung pada tapak. Tembaga dicaj setiap kaki melebihi tujuh, pemecahan dinding dan trunking bergantung pada dinding, dan titik elektrik baharu bergantung pada papan agihan. Penganggar menyenaraikan item itu supaya tiada kejutan, tetapi tidak meletakkan angka ringgit kerana angka yang direka di sini akan menjadi angka yang perlu dipertikaikan juruteknik di pintu.",
       ],
       zh: [
-        "工费直接取自公开的单台价目表：壁挂 1.0–1.5 匹 RM 360、2.0–2.5 匹 RM 420、3.0–3.5 匹 RM 460；天花机 1.0–1.5 匹 RM 390、2.0–2.5 匹 RM 450、3.0–3.5 匹 RM 520。该价格包含最多七英尺铜管、排水管与连接线、标准墙面的挂架安装、抽真空与调试。",
+        "工费直接取自公开的单台价目表：壁挂 1.0–1.5 匹 RM 360、2.0–2.5 匹 RM 420、3.0–3.5 匹 RM 460；天花机 1.0–1.5 匹 RM 390、2.0–2.5 匹 RM 450、3.0–3.5 匹 RM 520。该价格包含最多七英尺铜管、七英尺电线连同 PVC 线槽、七英尺包覆铜管与保温的铜管线槽、十英尺排水管及保温、标准室外挂架、一个电源开关、抽真空与调试。",
         "超出部分取决于现场：铜管按超出七英尺的部分按尺计费，打墙与线槽看墙体，新增电源点看配电箱。估算器把这些项目列清楚，免得到现场才发现，但不会给出金额 —— 这里编出来的数字，最后会在门口变成争执。",
       ],
     },

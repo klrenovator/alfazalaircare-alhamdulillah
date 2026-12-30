@@ -49,8 +49,8 @@ const copy = {
       "This room needs more than a wall-mounted unit can carry on the published table (wall-mounted stops at 3.5 HP). A ceiling cassette or two smaller units is the usual answer, and both are priced after the ceiling void or the second position is seen.",
     includedTitle: "Included per unit",
     included: [
-      "Up to 7 ft copper, wiring and PVC casing",
-      "Up to 10 ft drain pipe, insulation and casing",
+      "Up to 7 ft copper and wiring, each with its casing",
+      "Up to 10 ft drain pipe and insulation — no casing on the drain",
       "Standard outdoor bracket and one power switch",
       "Vacuum, pressure test and a recorded temperature split",
     ],
@@ -93,8 +93,8 @@ const copy = {
       "Bilik ini memerlukan lebih daripada yang unit dinding boleh tampung pada jadual rasmi (dinding berhenti pada 3.5 HP). Cassette siling atau dua unit lebih kecil biasanya jawapannya, dan kedua-duanya dihargakan selepas ruang siling atau kedudukan kedua dilihat.",
     includedTitle: "Termasuk setiap unit",
     included: [
-      "Tembaga, pendawaian dan sarung PVC sehingga 7 kaki",
-      "Paip saliran, penebat dan sarung sehingga 10 kaki",
+      "Tembaga dan pendawaian sehingga 7 kaki, masing-masing dengan sarungnya",
+      "Paip saliran dan penebat sehingga 10 kaki — tiada sarung pada saliran",
       "Braket luar standard dan satu suis kuasa",
       "Vakum, ujian tekanan dan bacaan suhu direkod",
     ],
@@ -137,8 +137,8 @@ const copy = {
       "这间房所需的容量超过公开表上壁挂机可承载的上限（壁挂止于 3.5 匹）。通常改用天花机或两台较小的机器，两者都要在看天花板空间或第二个机位后定价。",
     includedTitle: "每台包含",
     included: [
-      "铜管、电线与线槽最多 7 英尺",
-      "排水管、保温与线槽最多 10 英尺",
+      "铜管与电线各 7 英尺，各含线槽",
+      "排水管与保温最多 10 英尺 —— 排水管不加线槽",
       "标准室外挂架与一个电源开关",
       "抽真空、压力测试并记录进出风温差",
     ],
