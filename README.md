@@ -220,6 +220,15 @@ nobody reads is how `/blog/topic/repair` shipped a 404 in three languages.
 request, after `npm run typecheck`, `npm run lint` and `npm run build`. A green
 run in CI and a green run on a laptop now mean the same thing.
 
+### `GET /api/ready`
+
+The deployment's own answer to "are the keys set here?". `200` when
+`RESEND_API_KEY` and `QUOTE_NOTIFY_EMAIL` are both present, `503` otherwise, with
+booleans for `emailDelivery`, `verifiedSender`, `analytics` and `indexNow`, the
+canonical host and the deployed commit. No value is echoed, and `/api/*` is
+already `no-store` + `noindex`. Open it after setting variables in Vercel and
+after every deploy that changes them.
+
 ### `npm run preflight`
 
 The 23 `.qa/*.mjs` gates answer *is the site correct?*. `npm run preflight` answers

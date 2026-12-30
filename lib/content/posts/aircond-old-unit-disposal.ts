@@ -233,6 +233,7 @@ const post: BlogPost = {
   related: {
     services: ["installation", "repair"],
     problems: ["notCooling", "compressor"],
+    posts: ["aircond-lifespan-malaysia", "buying-a-used-aircond", "aircond-repair-or-replace"],
   },
   faqs: {
     en: [

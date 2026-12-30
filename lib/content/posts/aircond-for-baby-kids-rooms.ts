@@ -268,6 +268,7 @@ const post: BlogPost = {
   related: {
     services: ["chemicalWash", "servicing"],
     problems: ["badSmell", "notCooling"],
+    posts: ["aircond-hp-room-size-guide", "elderly-and-heat", "west-facing-room-aircond"],
   },
   faqs: {
     en: [

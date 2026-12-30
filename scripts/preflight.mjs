@@ -138,7 +138,6 @@ const wired = new Set(
   Object.values(pkg.scripts ?? {})
     .flatMap((cmd) => [...String(cmd).matchAll(/\.qa\/([\w-]+\.mjs)/g)].map((m) => m[1])),
 );
-const unwired = gateFiles.filter((f) => !wired.has(f));
 /*
  * `scripts/qa-all.mjs` runs every gate in one command and CI calls it, so a
  * gate without its own npm script is covered — it just cannot be run alone.

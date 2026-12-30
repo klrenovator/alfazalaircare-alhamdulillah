@@ -256,6 +256,7 @@ const post: BlogPost = {
   related: {
     services: ["repair", "servicing"],
     problems: ["waterLeaking", "tripping"],
+    posts: ["aircond-tripping-breaker", "aircond-blinking-light-error-codes", "pcb-repair-vs-replace"],
   },
   faqs: {
     en: [

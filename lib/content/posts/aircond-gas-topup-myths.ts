@@ -256,6 +256,7 @@ const post: BlogPost = {
   related: {
     services: ["gasTopUp", "repair"],
     problems: ["notCooling"],
+    posts: ["aircond-gas-leak-check", "aircond-gas-price-malaysia-2026", "aircond-not-cold-after-service"],
   },
 faqs: {
   en: [

@@ -4,7 +4,7 @@
  *
  *   node scripts/build-brand-assets.mjs
  *
- * Master: `public/brand/logo.png` — the owner's artwork. There is no fallback on
+ * Master: `assets/brand/logo.png` — the owner's artwork. There is no fallback on
  * purpose; a missing master should stop the build, not quietly regenerate the
  * site from an older logo.
  *
@@ -30,6 +30,11 @@ import sharp from "sharp";
 
 const root = process.cwd();
 const brandDir = path.join(root, "public/brand");
+/**
+ * The master lives outside `public/`, so a 1.4 MB source image is not part of
+ * the deployment. It is a build input, not an asset anyone should download.
+ */
+const masterDir = path.join(root, "assets/brand");
 mkdirSync(brandDir, { recursive: true });
 
 /**
@@ -61,10 +66,10 @@ const OG_TEXT = "#4a5f7a";
 const OG_TEXT_MUTED = "#8195b6";
 
 function pickMaster() {
-  const master = path.join(brandDir, "logo.png");
+  const master = path.join(masterDir, "logo.png");
   if (!existsSync(master)) {
     console.error(
-      "No master found. Expected public/brand/logo.png (the owner's artwork).",
+      "No master found. Expected assets/brand/logo.png (the owner's artwork).",
     );
     process.exit(1);
   }

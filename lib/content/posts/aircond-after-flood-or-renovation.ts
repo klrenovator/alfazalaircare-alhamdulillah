@@ -253,6 +253,7 @@ const post: BlogPost = {
   related: {
     services: ["chemicalWash", "chemicalOverhaul"],
     problems: ["waterLeaking", "badSmell"],
+    posts: ["aircond-mould-prevention", "aircond-long-vacancy", "aircond-smelly-causes"],
   },
 faqs: {
   en: [

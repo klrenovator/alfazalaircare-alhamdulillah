@@ -271,6 +271,7 @@ const post: BlogPost = {
   related: {
     services: ["repair", "maintenance"],
     problems: ["notCooling", "compressor"],
+    posts: ["aircond-warranty-guide", "aircond-brands-malaysia-what-matters", "best-aircond-brands-malaysia-2026"],
   },
   faqs: {
     en: [
