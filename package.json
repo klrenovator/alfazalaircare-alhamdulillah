@@ -24,6 +24,7 @@
     "qa:mixed": "node .qa/mixed-pricing.mjs",
     "qa:links": "node .qa/internal-links.mjs",
     "qa:quality": "node .qa/quality.mjs",
+    "preflight": "node scripts/preflight.mjs",
     "audit:prices": "node scripts/audit-prices.mjs",
     "import:prices": "node scripts/import-master-price-list.mjs",
     "indexnow": "node scripts/indexnow.mjs",

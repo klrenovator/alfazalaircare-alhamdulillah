@@ -3,6 +3,7 @@
 import type { BlogPost } from "@/lib/content/types";
 import post10HpVs15HpBedroom from "./1-0-hp-vs-1-5-hp-bedroom";
 import acsonVsYork from "./acson-vs-york";
+import afterHoursAircondScheduling from "./after-hours-aircond-scheduling";
 import aircond3MinuteRule from "./aircond-3-minute-rule";
 import aircondAfterFloodOrRenovation from "./aircond-after-flood-or-renovation";
 import aircondAmcVsOneTimeService from "./aircond-amc-vs-one-time-service";
@@ -10,7 +11,9 @@ import aircondBlinkingLightErrorCodes from "./aircond-blinking-light-error-codes
 import aircondBookingOptionsGuide from "./aircond-booking-options-guide";
 import aircondBookingPlatformVsDirect from "./aircond-booking-platform-vs-direct";
 import aircondBrandsMalaysiaWhatMatters from "./aircond-brands-malaysia-what-matters";
+import aircondDeferredServiceCost from "./aircond-deferred-service-cost";
 import aircondDismantleAndRelocate from "./aircond-dismantle-and-relocate";
+import aircondDrainSlopeAndTrap from "./aircond-drain-slope-and-trap";
 import aircondElectricalRequirements from "./aircond-electrical-requirements";
 import aircondElectricityCostMalaysia from "./aircond-electricity-cost-malaysia";
 import aircondElectricityCostPerHour from "./aircond-electricity-cost-per-hour";
@@ -22,86 +25,138 @@ import aircondGasTopupMyths from "./aircond-gas-topup-myths";
 import aircondHandoverDefectsDlp from "./aircond-handover-defects-dlp";
 import aircondHpBtuSizing from "./aircond-hp-btu-sizing";
 import aircondHpRoomSizeGuide from "./aircond-hp-room-size-guide";
+import aircondInASealedRoom from "./aircond-in-a-sealed-room";
 import aircondInstallationChecklist from "./aircond-installation-checklist";
 import aircondInstallationCostGuide from "./aircond-installation-cost-guide";
 import aircondInstallationMistakes from "./aircond-installation-mistakes";
 import aircondInstallationOccupiedBuilding from "./aircond-installation-occupied-building";
 import aircondInstallationTimeline from "./aircond-installation-timeline";
+import aircondInvoiceExtrasExplained from "./aircond-invoice-extras-explained";
 import aircondLifespanMalaysia from "./aircond-lifespan-malaysia";
+import aircondLongVacancy from "./aircond-long-vacancy";
 import aircondMaintenanceBudgetPerBuilding from "./aircond-maintenance-budget-per-building";
 import aircondMaintenanceChecklist from "./aircond-maintenance-checklist";
 import aircondMouldPrevention from "./aircond-mould-prevention";
+import aircondNameplateReading from "./aircond-nameplate-reading";
 import aircondNoiseCauses from "./aircond-noise-causes";
 import aircondNotColdAfterService from "./aircond-not-cold-after-service";
 import aircondNotColdCauses from "./aircond-not-cold-causes";
 import aircondOldUnitDisposal from "./aircond-old-unit-disposal";
 import aircondOutdoorUnitPlacement from "./aircond-outdoor-unit-placement";
+import aircondPartsRepairPriceGuide from "./aircond-parts-repair-price-guide";
 import aircondPipingConcealedVsExposed from "./aircond-piping-concealed-vs-exposed";
 import aircondRemoteGuide from "./aircond-remote-guide";
+import aircondRemoteNotWorking from "./aircond-remote-not-working";
 import aircondRentalAirbnbServicing from "./aircond-rental-airbnb-servicing";
 import aircondRepairOrReplace from "./aircond-repair-or-replace";
+import aircondRunningContinuously from "./aircond-running-continuously";
 import aircondScopeOfWorkTender from "./aircond-scope-of-work-tender";
+import aircondServiceBeforeHandoverVsAfter from "./aircond-service-before-handover-vs-after";
+import aircondServiceHistoryRecord from "./aircond-service-history-record";
 import aircondServiceNearMeGuide from "./aircond-service-near-me-guide";
 import aircondServicePriceMalaysia2026 from "./aircond-service-price-malaysia-2026";
 import aircondSmellyCauses from "./aircond-smelly-causes";
+import aircondThermostatAndSensor from "./aircond-thermostat-and-sensor";
+import aircondThreeQuotesCompared from "./aircond-three-quotes-compared";
 import aircondTrippingBreaker from "./aircond-tripping-breaker";
 import aircondTroubleshootingGuide from "./aircond-troubleshooting-guide";
 import aircondUsedHomeChecklist from "./aircond-used-home-checklist";
+import aircondVacuumAndNitrogen from "./aircond-vacuum-and-nitrogen";
 import aircondWarrantyGuide from "./aircond-warranty-guide";
+import aircondWaterLeakRepairCost from "./aircond-water-leak-repair-cost";
 import aircondWaterLeakingCauses from "./aircond-water-leaking-causes";
+import atticHeatAndUpstairsRooms from "./attic-heat-and-upstairs-rooms";
 import authorisedServiceCentreVsIndependent from "./authorised-service-centre-vs-independent";
 import bestAircondBrandsMalaysia2026 from "./best-aircond-brands-malaysia-2026";
 import bulkAircondDismantlingRelocation from "./bulk-aircond-dismantling-relocation";
 import bulkAircondInstallationMalaysia from "./bulk-aircond-installation-malaysia";
 import bulkAircondServicingBuildingPlan from "./bulk-aircond-servicing-building-plan";
 import bulkAircondServicingMalaysia from "./bulk-aircond-servicing-malaysia";
+import buyingAUsedAircond from "./buying-a-used-aircond";
 import capacitorVsCompressorFailure from "./capacitor-vs-compressor-failure";
+import cassetteAccessHatch from "./cassette-access-hatch";
 import cassetteAircondDrainPumpFailure from "./cassette-aircond-drain-pump-failure";
 import cassetteAircondRattlingAfterService from "./cassette-aircond-rattling-after-service";
 import cassetteWashVsOverhaul from "./cassette-wash-vs-overhaul";
 import ceilingCassette1Way2Way4Way from "./ceiling-cassette-1-way-2-way-4-way";
+import ceilingCassetteAircondPriceGuide from "./ceiling-cassette-aircond-price-guide";
 import ceilingCassetteServicing from "./ceiling-cassette-servicing";
+import ceilingFanVsAircondCost from "./ceiling-fan-vs-aircond-cost";
 import cheapAircondServiceVouchersAndAds from "./cheap-aircond-service-vouchers-and-ads";
 import chemicalWashVsBasicService from "./chemical-wash-vs-basic-service";
 import chemicalWashVsOverhaul from "./chemical-wash-vs-overhaul";
+import chineseNewYearAircondServiceDeadline from "./chinese-new-year-aircond-service-deadline";
+import coastalAircondCorrosion from "./coastal-aircond-corrosion";
 import commercialAircondAmcMalaysia from "./commercial-aircond-amc-malaysia";
 import commercialHvacMaintenance from "./commercial-hvac-maintenance";
 import commercialVsResidentialAircondService from "./commercial-vs-residential-aircond-service";
+import compressorRepairVsNewUnit from "./compressor-repair-vs-new-unit";
+import compressorShortCycling from "./compressor-short-cycling";
 import condoAircondInstallationRules from "./condo-aircond-installation-rules";
 import daikinVsPanasonic from "./daikin-vs-panasonic";
+import decemberAircondBillHighestOfTheYear from "./december-aircond-bill-highest-of-the-year";
+import deepavaliAircondServiceBeforeTheRains from "./deepavali-aircond-service-before-the-rains";
 import diyCleaningVsChemicalWash from "./diy-cleaning-vs-chemical-wash";
+import doorAndWindowGaps from "./door-and-window-gaps";
 import drainPumpVsGravityDrain from "./drain-pump-vs-gravity-drain";
+import dryModeAircondHumidity from "./dry-mode-aircond-humidity";
+import elderlyAndHeat from "./elderly-and-heat";
 import emergencyAircondRepair from "./emergency-aircond-repair";
+import floorStandingAircondGuide from "./floor-standing-aircond-guide";
+import furnitureBlockingAirflow from "./furniture-blocking-airflow";
+import hariRayaAircondBeforeYouBalikKampung from "./hari-raya-aircond-before-you-balik-kampung";
+import hazeSeasonAircondFilterCadence from "./haze-season-aircond-filter-cadence";
 import highPressureChemicalWash from "./high-pressure-chemical-wash";
+import hotDryWeeksAircondUnderStrain from "./hot-dry-weeks-aircond-under-strain";
+import howAnAircondWorks from "./how-an-aircond-works";
 import howOftenToServiceAircond from "./how-often-to-service-aircond";
+import indoorUnitPlacement from "./indoor-unit-placement";
+import inverterAtLowLoad from "./inverter-at-low-load";
 import inverterVsNonInverterAircond from "./inverter-vs-non-inverter-aircond";
+import kitchenAircondGrease from "./kitchen-aircond-grease";
 import landlordOrTenantAircondRepairs from "./landlord-or-tenant-aircond-repairs";
 import mitsubishiElectricVsDaikin from "./mitsubishi-electric-vs-daikin";
+import monsoonAircondPreparationMalaysia from "./monsoon-aircond-preparation-malaysia";
 import newAircondNotColdFirstMonth from "./new-aircond-not-cold-first-month";
 import newInstallVsRelocation from "./new-install-vs-relocation";
 import officeAircondFilterDuty from "./office-aircond-filter-duty";
 import officeAircondServiceKl from "./office-aircond-service-kl";
 import oneBigUnitVsTwoSmallUnits from "./one-big-unit-vs-two-small-units";
+import openFrontShopAircond from "./open-front-shop-aircond";
+import paidDiagnosticVsFreeQuotation from "./paid-diagnostic-vs-free-quotation";
 import panasonicVsMidea from "./panasonic-vs-midea";
+import partitionedRoomAircond from "./partitioned-room-aircond";
 import pcbRepairVsReplace from "./pcb-repair-vs-replace";
+import petsAndAircondFilters from "./pets-and-aircond-filters";
+import pipeInsulationSweating from "./pipe-insulation-sweating";
+import portableAircondVsInstalledSplit from "./portable-aircond-vs-installed-split";
 import postHazeAircondCleaning from "./post-haze-aircond-cleaning";
+import premiumBasicModelVsValueTopModel from "./premium-basic-model-vs-value-top-model";
+import prepareForServiceVisit from "./prepare-for-service-visit";
 import r22KeepRetrofitOrReplace from "./r22-keep-retrofit-or-replace";
 import r32VsR410a from "./r32-vs-r410a";
 import reduceAircondElectricityBill from "./reduce-aircond-electricity-bill";
 import refrigerantR32R410aR22 from "./refrigerant-r32-r410a-r22";
+import schoolReopensAircondInTheStudyRoom from "./school-reopens-aircond-in-the-study-room";
 import shophouseInverterVsNonInverter from "./shophouse-inverter-vs-non-inverter";
 import shoplotOfficeAircondInstallation from "./shoplot-office-aircond-installation";
 import signsAircondNeedsOverhaul from "./signs-aircond-needs-overhaul";
 import singleSplitVsMultiSplit from "./single-split-vs-multi-split";
+import sleepModeAndTimer from "./sleep-mode-and-timer";
+import smartPlugAndAircondTimer from "./smart-plug-and-aircond-timer";
+import surgeProtectionAircond from "./surge-protection-aircond";
 import wallMountedAircondFreezingUp from "./wall-mounted-aircond-freezing-up";
 import wallMountedAircondMonthlyCheck from "./wall-mounted-aircond-monthly-check";
 import wallMountedAircondServiceWalkthrough from "./wall-mounted-aircond-service-walkthrough";
 import wallMountedAircondWaterDripping from "./wall-mounted-aircond-water-dripping";
+import wallMountedVsCeilingCassetteAircond from "./wall-mounted-vs-ceiling-cassette-aircond";
+import westFacingRoomAircond from "./west-facing-room-aircond";
 import whatKillsAWallMountedAircond from "./what-kills-a-wall-mounted-aircond";
 
 export const posts: BlogPost[] = [
   post10HpVs15HpBedroom, // 1-0-hp-vs-1-5-hp-bedroom
   acsonVsYork, // acson-vs-york
+  afterHoursAircondScheduling, // after-hours-aircond-scheduling
   aircond3MinuteRule, // aircond-3-minute-rule
   aircondAfterFloodOrRenovation, // aircond-after-flood-or-renovation
   aircondAmcVsOneTimeService, // aircond-amc-vs-one-time-service
@@ -109,7 +164,9 @@ export const posts: BlogPost[] = [
   aircondBookingOptionsGuide, // aircond-booking-options-guide
   aircondBookingPlatformVsDirect, // aircond-booking-platform-vs-direct
   aircondBrandsMalaysiaWhatMatters, // aircond-brands-malaysia-what-matters
+  aircondDeferredServiceCost, // aircond-deferred-service-cost
   aircondDismantleAndRelocate, // aircond-dismantle-and-relocate
+  aircondDrainSlopeAndTrap, // aircond-drain-slope-and-trap
   aircondElectricalRequirements, // aircond-electrical-requirements
   aircondElectricityCostMalaysia, // aircond-electricity-cost-malaysia
   aircondElectricityCostPerHour, // aircond-electricity-cost-per-hour
@@ -121,80 +178,131 @@ export const posts: BlogPost[] = [
   aircondHandoverDefectsDlp, // aircond-handover-defects-dlp
   aircondHpBtuSizing, // aircond-hp-btu-sizing
   aircondHpRoomSizeGuide, // aircond-hp-room-size-guide
+  aircondInASealedRoom, // aircond-in-a-sealed-room
   aircondInstallationChecklist, // aircond-installation-checklist
   aircondInstallationCostGuide, // aircond-installation-cost-guide
   aircondInstallationMistakes, // aircond-installation-mistakes
   aircondInstallationOccupiedBuilding, // aircond-installation-occupied-building
   aircondInstallationTimeline, // aircond-installation-timeline
+  aircondInvoiceExtrasExplained, // aircond-invoice-extras-explained
   aircondLifespanMalaysia, // aircond-lifespan-malaysia
+  aircondLongVacancy, // aircond-long-vacancy
   aircondMaintenanceBudgetPerBuilding, // aircond-maintenance-budget-per-building
   aircondMaintenanceChecklist, // aircond-maintenance-checklist
   aircondMouldPrevention, // aircond-mould-prevention
+  aircondNameplateReading, // aircond-nameplate-reading
   aircondNoiseCauses, // aircond-noise-causes
   aircondNotColdAfterService, // aircond-not-cold-after-service
   aircondNotColdCauses, // aircond-not-cold-causes
   aircondOldUnitDisposal, // aircond-old-unit-disposal
   aircondOutdoorUnitPlacement, // aircond-outdoor-unit-placement
+  aircondPartsRepairPriceGuide, // aircond-parts-repair-price-guide
   aircondPipingConcealedVsExposed, // aircond-piping-concealed-vs-exposed
   aircondRemoteGuide, // aircond-remote-guide
+  aircondRemoteNotWorking, // aircond-remote-not-working
   aircondRentalAirbnbServicing, // aircond-rental-airbnb-servicing
   aircondRepairOrReplace, // aircond-repair-or-replace
+  aircondRunningContinuously, // aircond-running-continuously
   aircondScopeOfWorkTender, // aircond-scope-of-work-tender
+  aircondServiceBeforeHandoverVsAfter, // aircond-service-before-handover-vs-after
+  aircondServiceHistoryRecord, // aircond-service-history-record
   aircondServiceNearMeGuide, // aircond-service-near-me-guide
   aircondServicePriceMalaysia2026, // aircond-service-price-malaysia-2026
   aircondSmellyCauses, // aircond-smelly-causes
+  aircondThermostatAndSensor, // aircond-thermostat-and-sensor
+  aircondThreeQuotesCompared, // aircond-three-quotes-compared
   aircondTrippingBreaker, // aircond-tripping-breaker
   aircondTroubleshootingGuide, // aircond-troubleshooting-guide
   aircondUsedHomeChecklist, // aircond-used-home-checklist
+  aircondVacuumAndNitrogen, // aircond-vacuum-and-nitrogen
   aircondWarrantyGuide, // aircond-warranty-guide
+  aircondWaterLeakRepairCost, // aircond-water-leak-repair-cost
   aircondWaterLeakingCauses, // aircond-water-leaking-causes
+  atticHeatAndUpstairsRooms, // attic-heat-and-upstairs-rooms
   authorisedServiceCentreVsIndependent, // authorised-service-centre-vs-independent
   bestAircondBrandsMalaysia2026, // best-aircond-brands-malaysia-2026
   bulkAircondDismantlingRelocation, // bulk-aircond-dismantling-relocation
   bulkAircondInstallationMalaysia, // bulk-aircond-installation-malaysia
   bulkAircondServicingBuildingPlan, // bulk-aircond-servicing-building-plan
   bulkAircondServicingMalaysia, // bulk-aircond-servicing-malaysia
+  buyingAUsedAircond, // buying-a-used-aircond
   capacitorVsCompressorFailure, // capacitor-vs-compressor-failure
+  cassetteAccessHatch, // cassette-access-hatch
   cassetteAircondDrainPumpFailure, // cassette-aircond-drain-pump-failure
   cassetteAircondRattlingAfterService, // cassette-aircond-rattling-after-service
   cassetteWashVsOverhaul, // cassette-wash-vs-overhaul
   ceilingCassette1Way2Way4Way, // ceiling-cassette-1-way-2-way-4-way
+  ceilingCassetteAircondPriceGuide, // ceiling-cassette-aircond-price-guide
   ceilingCassetteServicing, // ceiling-cassette-servicing
+  ceilingFanVsAircondCost, // ceiling-fan-vs-aircond-cost
   cheapAircondServiceVouchersAndAds, // cheap-aircond-service-vouchers-and-ads
   chemicalWashVsBasicService, // chemical-wash-vs-basic-service
   chemicalWashVsOverhaul, // chemical-wash-vs-overhaul
+  chineseNewYearAircondServiceDeadline, // chinese-new-year-aircond-service-deadline
+  coastalAircondCorrosion, // coastal-aircond-corrosion
   commercialAircondAmcMalaysia, // commercial-aircond-amc-malaysia
   commercialHvacMaintenance, // commercial-hvac-maintenance
   commercialVsResidentialAircondService, // commercial-vs-residential-aircond-service
+  compressorRepairVsNewUnit, // compressor-repair-vs-new-unit
+  compressorShortCycling, // compressor-short-cycling
   condoAircondInstallationRules, // condo-aircond-installation-rules
   daikinVsPanasonic, // daikin-vs-panasonic
+  decemberAircondBillHighestOfTheYear, // december-aircond-bill-highest-of-the-year
+  deepavaliAircondServiceBeforeTheRains, // deepavali-aircond-service-before-the-rains
   diyCleaningVsChemicalWash, // diy-cleaning-vs-chemical-wash
+  doorAndWindowGaps, // door-and-window-gaps
   drainPumpVsGravityDrain, // drain-pump-vs-gravity-drain
+  dryModeAircondHumidity, // dry-mode-aircond-humidity
+  elderlyAndHeat, // elderly-and-heat
   emergencyAircondRepair, // emergency-aircond-repair
+  floorStandingAircondGuide, // floor-standing-aircond-guide
+  furnitureBlockingAirflow, // furniture-blocking-airflow
+  hariRayaAircondBeforeYouBalikKampung, // hari-raya-aircond-before-you-balik-kampung
+  hazeSeasonAircondFilterCadence, // haze-season-aircond-filter-cadence
   highPressureChemicalWash, // high-pressure-chemical-wash
+  hotDryWeeksAircondUnderStrain, // hot-dry-weeks-aircond-under-strain
+  howAnAircondWorks, // how-an-aircond-works
   howOftenToServiceAircond, // how-often-to-service-aircond
+  indoorUnitPlacement, // indoor-unit-placement
+  inverterAtLowLoad, // inverter-at-low-load
   inverterVsNonInverterAircond, // inverter-vs-non-inverter-aircond
+  kitchenAircondGrease, // kitchen-aircond-grease
   landlordOrTenantAircondRepairs, // landlord-or-tenant-aircond-repairs
   mitsubishiElectricVsDaikin, // mitsubishi-electric-vs-daikin
+  monsoonAircondPreparationMalaysia, // monsoon-aircond-preparation-malaysia
   newAircondNotColdFirstMonth, // new-aircond-not-cold-first-month
   newInstallVsRelocation, // new-install-vs-relocation
   officeAircondFilterDuty, // office-aircond-filter-duty
   officeAircondServiceKl, // office-aircond-service-kl
   oneBigUnitVsTwoSmallUnits, // one-big-unit-vs-two-small-units
+  openFrontShopAircond, // open-front-shop-aircond
+  paidDiagnosticVsFreeQuotation, // paid-diagnostic-vs-free-quotation
   panasonicVsMidea, // panasonic-vs-midea
+  partitionedRoomAircond, // partitioned-room-aircond
   pcbRepairVsReplace, // pcb-repair-vs-replace
+  petsAndAircondFilters, // pets-and-aircond-filters
+  pipeInsulationSweating, // pipe-insulation-sweating
+  portableAircondVsInstalledSplit, // portable-aircond-vs-installed-split
   postHazeAircondCleaning, // post-haze-aircond-cleaning
+  premiumBasicModelVsValueTopModel, // premium-basic-model-vs-value-top-model
+  prepareForServiceVisit, // prepare-for-service-visit
   r22KeepRetrofitOrReplace, // r22-keep-retrofit-or-replace
   r32VsR410a, // r32-vs-r410a
   reduceAircondElectricityBill, // reduce-aircond-electricity-bill
   refrigerantR32R410aR22, // refrigerant-r32-r410a-r22
+  schoolReopensAircondInTheStudyRoom, // school-reopens-aircond-in-the-study-room
   shophouseInverterVsNonInverter, // shophouse-inverter-vs-non-inverter
   shoplotOfficeAircondInstallation, // shoplot-office-aircond-installation
   signsAircondNeedsOverhaul, // signs-aircond-needs-overhaul
   singleSplitVsMultiSplit, // single-split-vs-multi-split
+  sleepModeAndTimer, // sleep-mode-and-timer
+  smartPlugAndAircondTimer, // smart-plug-and-aircond-timer
+  surgeProtectionAircond, // surge-protection-aircond
   wallMountedAircondFreezingUp, // wall-mounted-aircond-freezing-up
   wallMountedAircondMonthlyCheck, // wall-mounted-aircond-monthly-check
   wallMountedAircondServiceWalkthrough, // wall-mounted-aircond-service-walkthrough
   wallMountedAircondWaterDripping, // wall-mounted-aircond-water-dripping
+  wallMountedVsCeilingCassetteAircond, // wall-mounted-vs-ceiling-cassette-aircond
+  westFacingRoomAircond, // west-facing-room-aircond
   whatKillsAWallMountedAircond, // what-kills-a-wall-mounted-aircond
 ];

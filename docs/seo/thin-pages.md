@@ -123,27 +123,53 @@ by the thin filter and the average-words calculation.
 
 ## Where it stands
 
-`phases.mjs`, all 2,385 sitemap URLs:
+`phases.mjs`, all 2,595 sitemap URLs:
 
 ```
 P2-systems  thin:0   P3-bulk  thin:0   P4-hp  thin:0   P5-segments  thin:0
 P6-areas    thin:0   P6-hub   thin:0   P7-blog thin:0  P7-hub       thin:0
-blog-topic  thin:0   other    thin:9
+blog-topic  thin:0   other    thin:0
 ```
 
-The nine remaining are **legal documents** and are intentionally not padded:
+**Zero thin pages, every family.** The last nine — the legal documents — were
+the only documented exception, and they no longer need to be one.
 
-```
-/privacy 491 · /ms/dasar-privasi 432 · /zh/privacy 685 CJK
-/terms   328 · /ms/terma          300 · /zh/terms   489 CJK
-/cookies 221 · /ms/kuki           207 · /zh/cookies 299 CJK
-```
+### The legal pages, written rather than padded
 
-A privacy notice, a set of terms and a cookie notice are as long as the notice
-requires and no longer. Adding 400 words of prose to `/cookies` to satisfy a
-content floor would be the definition of padding, and the pages already pass the
-quality rubric (legal minimum score 87). The floor stays where it is; these nine
-are a documented exception rather than a hidden one.
+The earlier version of this file argued that the three legal documents were as
+long as they needed to be and refused to pad them. That was half right: the
+documents did not need *filler*, but they did need *content*, because the short
+versions left real questions unanswered — what happens to a WhatsApp message,
+how long a job record is kept, whether the RM 120 diagnosis is deducted, who
+gets the old compressor.
+
+The copy moved out of `components/pages/legal-page.tsx` into
+`lib/content/legal.ts`, and each document now describes what the site and the
+business actually do:
+
+| page | before | after |
+| --- | --- | --- |
+| `/privacy` | 491 w | 1,440 w |
+| `/ms/dasar-privasi` | 432 w | 1,262 w |
+| `/zh/privacy` | 685 CJK | 2,034 CJK |
+| `/terms` | 328 w | 1,539 w |
+| `/ms/terma` | 300 w | 1,382 w |
+| `/zh/terms` | 489 CJK | 2,106 CJK |
+| `/cookies` | 221 w | 758 w |
+| `/ms/kuki` | 207 w | 674 w |
+| `/zh/cookies` | 299 CJK | 1,061 CJK |
+
+Every added sentence is a fact about this business, not a paragraph about
+privacy in general: the two consent keys are named (`afc-analytics-consent`,
+`alfazal:search-history`), the retention periods are stated (12 months for an
+enquiry that does not become a job, 7 years for records), the cross-border
+transfer to Vercel and Resend is explained, and the terms state the RM 120
+diagnosis, the one-month workmanship warranty, the 24-hour rescheduling notice
+and the ducted/VRV/VRF exclusion that the rest of the site now repeats.
+
+Two claims were deliberately *not* invented: no quotation-validity period
+(`the period printed on it`), and no liability cap. Both would have been easy
+padding and both would have been made up.
 
 ## Re-running the measurement
 

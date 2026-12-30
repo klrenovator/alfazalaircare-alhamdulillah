@@ -208,6 +208,27 @@ footer, sitemap and the quote form) and a non-blocking consent strip for
 > Note: `/api/quote` uses a best-effort in-memory rate limit suited to
 > serverless; the honeypot is the primary bot defence.
 
+### `npm run preflight`
+
+The 23 `.qa/*.mjs` gates answer *is the site correct?*. `npm run preflight` answers
+a different question — *is this deployment ready to go live?* — and reads nothing
+but the filesystem and the environment, so it runs before a build:
+
+| Area | What it catches |
+| --- | --- |
+| Lead capture | `RESEND_API_KEY` / `QUOTE_NOTIFY_EMAIL` missing: the quote form returns a reference and the request goes nowhere |
+| Search engines | Unset verification tags and `INDEXNOW_SECRET` |
+| Measurement | No `NEXT_PUBLIC_GA_ID`, so quote volume cannot be attributed to a page |
+| Canonical URL | Non-`https`, a trailing slash, or a `*.vercel.app` host in `NEXT_PUBLIC_SITE_URL` |
+| Price list | Row count disagreeing with `meta.importedRows`, or a `retrieved` date older than 180 days |
+| Post index | A post file on disk that `lib/content/posts/index.ts` does not import — the exact drift `npm run posts` exists to prevent |
+| Hero images | A post referencing `/blog/…jpg` that is not in `public/`, or one over 400 KB |
+| QA gates | Counts wired gates, and lists the ad-hoc audits that are run by hand |
+
+`FAIL` exits 1 (a working page that quietly does nothing); `WARN` items are
+decisions for the owner and do not fail the script. Nothing is written and no
+request is made.
+
 ---
 
 ## Design & architecture notes
@@ -314,17 +335,76 @@ footer, sitemap and the quote form) and a non-blocking consent strip for
   repair-versus-replace arithmetic and a safety block where the fault can hurt
   someone. `lib/content/problems-d/-e/-f.ts`; see
   [docs/seo/problems.md](docs/seo/problems.md).
-- **Comparisons (Wave 4)**: 10 → **25 of 30** two-option posts, each with a
+- **Comparisons (Wave 4)**: 10 → **30 two-option posts**, each with a
   named differentiator the reader can check themselves (the nameplate, the
   ceiling type, the tenancy), a decision table, published price rows only and
   five FAQs. Brand pages now link the comparison that names them, so the posts
   are reachable from the selling pages instead of only from `/blog`.
-  `docs/seo/comparisons.md` records the rule, the twenty-five live pairs, the five angles still
-  reserved, and the four ideas dropped as duplicates.
-- **Thin-page sweep**: every content family now clears the locale word floor
+  `docs/seo/comparisons.md` records the rule, the thirty live pairs, the six that
+  closed the wave, the window-unit comparison that was refused on scope, the five
+  ideas dropped as duplicates and the ducted comparison that was withdrawn.
+- **Seasonal cluster (Wave 5)**: 0 → **8 seasonal guides, 24 URLs** — the monsoon
+  (Nov–Mar), Chinese New Year, Hari Raya, Deepavali, December's bill, the hot dry
+  weeks, the school term and haze season. Each answers one window's question with
+  its own symptom table, five FAQs per locale and published price rows only, and
+  says plainly what it will not do to hit a date. Dates are verified, not
+  assumed: CNY 2027 on 6–7 February with the replacement holiday on the 8th
+  (Johor on the 9th), Hari Raya expected on 10 March after the sighting on the
+  8th, Deepavali on 28 October.
+  [docs/seo/seasonal-cluster.md](docs/seo/seasonal-cluster.md) records the eight
+  windows, the date sources, the prices used and the internal-linking changes.
+- **Price guides (Wave 6)**: six pricing posts → **eighteen URLs**, each starting
+  from a decision the reader is already trying to make — the cassette tray, the
+  cause of a full drain tray, the failing part, the extras on an invoice, three
+  competing quotations, or a service being put off — and answering it with rows
+  that are already published before handing over to the selling page. No new
+  numbers, no second canonical and no competing
+  `/pricing/*` family: a page whose only content is a rate card competes with
+  `/services/*` for the same query, and the area price block stays at ten areas
+  because the same table behind 91 headings is filler. The extras guide is also
+  where the negatives are written down — no travel surcharge, no admin fee, no
+  seasonal premium.
+  [docs/seo/pricing-depth.md](docs/seo/pricing-depth.md) records the three
+  shapes the owner chose between, the two that were rejected and why, the seven
+  live guides with the rows each one uses, the six candidates dropped as
+  duplicates of arguments the site already makes or as work we do not take, and
+  the boundary drawn against the eight pricing posts that already existed. The
+  last of the seven is the cabinet: RM 350 to service and RM 400 to wash for a
+  3.0–5.0 HP floor-stander, and why the type and not the horsepower is the
+  reason.
+- **Evergreen guides (Wave 7)**: 117 → **150 posts**, which is the target the
+  architecture calls for. The four that opened it are the first pages on the
+  site about **the mechanism and the installation** rather than a symptom: how
+  the loop works and why the outdoor half is half the machine, the nitrogen and
+  vacuum steps nobody photographs on installation day, why a west-facing room
+  never cools at 3pm, and what salt air does to an outdoor unit on the Klang
+  coast. Each teaches a check the reader can run — the 8–10 °C drop, a gauge
+  that holds, two readings in one day, white powder on a fin. Then the room
+  itself: grease in a kitchen unit, dry mode against Malaysian humidity, a
+  wardrobe blocking the return, and water on the pipe rather than in the drain.
+  Then the controls and the building: sleep mode against the timer, what a
+  lightning strike kills, roof heat in an upstairs room, and a bedroom sealed
+  with a towel under the door. Then the cadences and the instrument: a unit
+  left in an empty flat, a home with animals, the plate on the side of the
+  machine, the ceiling fan against the machine, the thermometer on the wall
+  in a house with an older parent, the fall in the drain, the gap under the
+  door, and the three different things people mean by "it never stops". Then
+  the machine's own instruments: what the sensor is measuring when the room is
+  still warm, how often it should be allowed to cycle, where the head belongs,
+  whether the remote is even speaking, what a smart plug can and cannot do,
+  what to have ready before a visit, and what to check before paying for a
+  secondhand unit. Then the last six: what a split can hold against an open
+  shopfront, who switches the office air-cond off, what an inverter is doing at
+  3am, the one-page record that makes every repair cheaper, the wall somebody
+  built through the room, and the hatch above a cassette.
+  [docs/seo/guide-programme.md](docs/seo/guide-programme.md) records the target,
+  the five rules every guide obeys, and every batch with the check each one
+  teaches. The programme is complete: **150 posts**, 2,592 URLs.
+- **Thin-page sweep**: every content family clears the locale word floor
   (EN 700 / MS 600 / ZH 900 CJK) — HP single pages, sub-locations, brand × area,
-  the area hub, the blog topic hubs, about, contact and the paged archive. The
-  nine legal URLs that stay short are a documented exception, not a hidden one.
+  the area hub, the blog topic hubs, about, contact, the paged archive and, since
+  the privacy notice, terms and cookie policy were rewritten from
+  `lib/content/legal.ts`, the nine legal URLs too. **Zero thin pages remain.**
   Before-and-after measurements and the template-level causes are in
   [docs/seo/thin-pages.md](docs/seo/thin-pages.md).
 
