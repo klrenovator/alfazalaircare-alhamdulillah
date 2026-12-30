@@ -62,6 +62,7 @@ import { SubLocationPage } from "@/components/pages/sub-location-page";
 import { InstallationVariantPage } from "@/components/pages/installation-variant-page";
 import { InstallCapacityPage } from "@/components/pages/install-capacity-page";
 import { NearMePage } from "@/components/pages/near-me-page";
+import { WhatsIncludedPage } from "@/components/pages/whats-included-page";
 import {
   installationVariantByLeaf,
   installationVariantCopy,
@@ -117,6 +118,7 @@ type PageKind =
   | { kind: "pricing" }
   | { kind: "installByCapacity" }
   | { kind: "nearMe" }
+  | { kind: "whatsIncluded" }
   | { kind: "bulk" }
   | { kind: "bulkSystem"; system: "wall" | "cassette" }
   | { kind: "bulkInstall"; page: "both" | "wall" | "cassette" }
@@ -174,6 +176,8 @@ function resolve(locale: Locale, slug: string[]): PageKind | null {
         return { kind: "installByCapacity" };
       case "nearMe":
         return { kind: "nearMe" };
+      case "whatsIncluded":
+        return { kind: "whatsIncluded" };
       case "bulkServicing":
         return { kind: "bulk" };
       case "services":
@@ -576,6 +580,26 @@ const staticMeta: Record<
         title: "附近空调维修服务范围",
         description:
           "一支队伍，基地在 Mont Kiara，覆盖吉隆坡、雪兰莪与布城。91 个区域、距离改变了什么，以及预约时需要准备什么。",
+      },
+    },
+  },
+  whatsIncluded: {
+    key: "whatsIncluded",
+    copy: {
+      en: {
+        title: "What is included in an air-cond price",
+        description:
+          "Exactly what the published price covers: 7 ft copper, wiring and PVC casing, 10 ft drain and insulation, bracket and switch — plus the per-foot rates beyond, and the same-day rule.",
+      },
+      ms: {
+        title: "Apa yang termasuk dalam harga aircond",
+        description:
+          "Apa sebenarnya diliputi harga rasmi: 7 kaki tembaga, pendawaian dan sarung PVC, 10 kaki saliran dan penebat, braket dan suis — serta kadar setiap kaki selepas itu.",
+      },
+      zh: {
+        title: "空调价格包含什么",
+        description:
+          "公开价格到底包含什么：铜管、电线与 PVC 线槽各 7 英尺，排水管与保温各 10 英尺，挂架与开关；并列出超出的每尺费率与当天上门规则。",
       },
     },
   },
@@ -1186,6 +1210,8 @@ export default async function InnerPage({
       return <InstallCapacityPage locale={locale} />;
     case "nearMe":
       return <NearMePage locale={locale} />;
+    case "whatsIncluded":
+      return <WhatsIncludedPage locale={locale} />;
     case "bulk":
       return <BulkServicingPage locale={locale} />;
     case "services":

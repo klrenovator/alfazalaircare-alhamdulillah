@@ -253,35 +253,41 @@ export const headline = {
  */
 export const installationInclusions: Record<"en" | "ms" | "zh", string[]> = {
   en: [
-    "Standard outdoor bracket",
-    "Power switch",
-    "Up to 7 ft copper piping",
-    "Up to 7 ft electrical wiring",
-    "Up to 10 ft drain pipe",
-    "Up to 10 ft insulation",
+    "Standard outdoor bracket, fixed to a standard wall",
+    "Power switch / plug point for the indoor unit",
+    "Up to 7 ft copper piping, insulated",
+    "Up to 7 ft electrical wiring, isolator to unit",
+    "Up to 7 ft PVC casing on the copper and wire run",
+    "Up to 10 ft drain pipe, with fall",
+    "Up to 10 ft drain insulation",
+    "Up to 10 ft PVC casing on the drain run",
   ],
   ms: [
-    "Braket luar standard",
-    "Suis kuasa",
-    "Paip tembaga sehingga 7 kaki",
-    "Pendawaian elektrik sehingga 7 kaki",
-    "Paip saliran sehingga 10 kaki",
-    "Penebat sehingga 10 kaki",
+    "Braket luar standard, dipasang pada dinding standard",
+    "Suis kuasa / titik plag untuk unit dalam",
+    "Paip tembaga sehingga 7 kaki, bertebat",
+    "Pendawaian elektrik sehingga 7 kaki, isolator ke unit",
+    "Sarung PVC sehingga 7 kaki pada laluan tembaga dan wayar",
+    "Paip saliran sehingga 10 kaki, dengan cerun",
+    "Penebat saliran sehingga 10 kaki",
+    "Sarung PVC sehingga 10 kaki pada laluan saliran",
   ],
   zh: [
-    "标准室外挂架",
-    "电源开关",
-    "铜管最多 7 英尺",
-    "电线最多 7 英尺",
-    "排水管最多 10 英尺",
-    "保温管最多 10 英尺",
+    "标准室外挂架，固定在标准墙面",
+    "室内机电源开关 / 插座",
+    "铜管最多 7 英尺，含保温",
+    "电线最多 7 英尺（隔离开关至机身）",
+    "铜管与电线线槽最多 7 英尺",
+    "排水管最多 10 英尺，含坡度",
+    "排水管保温最多 10 英尺",
+    "排水管线槽最多 10 英尺",
   ],
 };
 
 export const installationExtrasNote: Record<"en" | "ms" | "zh", string> = {
-  en: "Anything beyond that — extra copper, extra cable, trunking, wall hacking, lifting equipment — is quoted per foot or per job before work starts. No open-ended promise, no surprise bill.",
-  ms: "Sebarang lebihan — tembaga tambahan, kabel tambahan, trunking, pemecahan dinding, peralatan angkat — disebut harga setiap kaki atau setiap kerja sebelum kerja bermula. Tiada janji terbuka, tiada bil mengejut.",
-  zh: "超出部分 —— 额外铜管、电线、线槽、打墙、吊装设备 —— 会在动工前按尺或按项报价。没有无限承诺，也不会出现意外账单。",
+  en: "The casing is not an upsell: the free length of casing matches the free length of the pipe and cable it covers. Work beyond those lengths — extra copper, extra cable, extra casing or trunking, wall hacking, a second bracket, lifting equipment — is quoted per foot or per job, on the approved rows, before work starts. No open-ended promise, no surprise bill.",
+  ms: "Sarung PVC bukan caj tambahan: panjang percuma sarung adalah sama dengan panjang percuma paip dan kabel yang disarungnya. Kerja melebihi panjang itu — tembaga tambahan, kabel tambahan, sarung atau trunking tambahan, pemecahan dinding, braket kedua, peralatan angkat — disebut harga setiap kaki atau setiap kerja, mengikut baris yang diluluskan, sebelum kerja bermula. Tiada janji terbuka, tiada bil mengejut.",
+  zh: "线槽不是追加销售：线槽的免费长度，等于它所包覆的铜管与电线的免费长度。超出该长度的工程 —— 额外铜管、额外电线、额外线槽或桥架、打墙、第二个挂架、吊装设备 —— 会在动工前按尺或按项、依照核准价目报价。没有无限承诺，也不会出现意外账单。",
 };
 
 /* ── Calculated packages ──────────────────────────────────────────────────── */

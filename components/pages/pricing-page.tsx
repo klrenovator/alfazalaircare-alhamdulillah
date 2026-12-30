@@ -805,6 +805,15 @@ export function PricingPage({ locale }: { locale: Locale }) {
             className="mt-8"
             links={[
               {
+                href: href(locale, "whatsIncluded"),
+                label:
+                  locale === "zh"
+                    ? "价格包含什么：逐项说明"
+                    : locale === "ms"
+                      ? "Apa yang termasuk dalam harga"
+                      : "What the price includes, item by item",
+              },
+              {
                 href: href(locale, "installByCapacity"),
                 label:
                   locale === "zh"

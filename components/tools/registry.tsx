@@ -8,6 +8,8 @@ import { InstallationCostEstimator } from "@/components/tools/installation-cost-
 import { ServicingCostEstimator } from "@/components/tools/servicing-cost-estimator";
 import { RepairVsReplacement } from "@/components/tools/repair-vs-replacement";
 import { TroubleshootingAssistant } from "@/components/tools/troubleshooting-assistant";
+import { GasTopUpEstimator } from "@/components/tools/gas-top-up-estimator";
+import { MultiRoomPlanner } from "@/components/tools/multi-room-planner";
 
 /**
  * Slug → calculator component.
@@ -24,4 +26,6 @@ export const toolComponents: Record<string, React.ComponentType<{ locale: Locale
   "aircon-servicing-cost-estimator": ServicingCostEstimator,
   "aircon-repair-vs-replacement": RepairVsReplacement,
   "aircon-troubleshooting-assistant": TroubleshootingAssistant,
+  "aircon-gas-top-up-estimator": GasTopUpEstimator,
+  "multi-room-aircon-planner": MultiRoomPlanner,
 };

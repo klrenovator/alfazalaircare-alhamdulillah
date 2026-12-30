@@ -385,3 +385,84 @@ export function repairVsReplace(input: RepairInput): RepairResult {
     fiveYearReplace: round(newUnitCost + running * (1 - efficiency / 100) * 5),
   };
 }
+
+/* ── Gas top-up ───────────────────────────────────────────────────────────── */
+
+export interface GasTopUpInput {
+  /** Approved rate per PSI for the refrigerant gas. */
+  perPsi: number;
+  psi: number;
+  units: number;
+}
+
+export interface GasTopUpResult {
+  perUnit: number;
+  total: number;
+  psi: number;
+  units: number;
+}
+
+/**
+ * Top-up cost from the approved per-PSI rows.
+ *
+ * The sheet prices a top-up by pressure added, not by unit size, so the figure
+ * is pressure × rate × units. It is returned as a starting figure: on R22 the
+ * row itself is a "From" price, and on every gas the final charge depends on how
+ * much pressure the system actually takes once the leak test is done.
+ */
+export function gasTopUp(input: GasTopUpInput): GasTopUpResult {
+  const psi = clamp(input.psi, 0, 60);
+  const units = clamp(input.units, 1, 10);
+  const perUnit = round(input.perPsi * psi, 0.5);
+  return { perUnit, total: round(perUnit * units, 0.5), psi, units };
+}
+
+/* ── Multi-room planning ──────────────────────────────────────────────────── */
+
+export interface RoomPlanInput {
+  areaSqm: number;
+  roomType: RoomType;
+  sunExposure: SunExposure;
+  insulation: Insulation;
+  occupants: number;
+}
+
+export interface RoomPlanResult {
+  areaSqm: number;
+  totalBtu: number;
+  recommendedBtu: number;
+  hp: number;
+}
+
+/**
+ * Cooling load for a room described by floor area alone.
+ *
+ * Square feet are the unit contractors quote in and the unit this site's BTU
+ * calculator uses, so the area is expanded into a square footprint and handed to
+ * the same load model. Nothing new is assumed here — the factors all live in
+ * `lib/tools/config.ts`.
+ */
+export function planRoomByArea(input: RoomPlanInput, factors: LoadFactors): RoomPlanResult {
+  const side = Math.sqrt(Math.max(input.areaSqm, 1));
+  const result = estimateBtu(
+    {
+      length: side,
+      width: side,
+      unit: "m",
+      ceilingHeight: factors.referenceHeight,
+      occupants: input.occupants,
+      windows: 1,
+      sunExposure: input.sunExposure,
+      roomType: input.roomType,
+      equipment: "few",
+      insulation: input.insulation,
+    },
+    factors,
+  );
+  return {
+    areaSqm: result.areaSqm,
+    totalBtu: result.totalBtu,
+    recommendedBtu: result.recommendedBtu,
+    hp: pickHp(result.recommendedBtu),
+  };
+}

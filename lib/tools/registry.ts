@@ -161,7 +161,7 @@ export const tools: ToolDef[] = [
       ms: "Kalkulator BTU percuma untuk bilik di Malaysia: masukkan panjang, lebar, pendedahan matahari dan penghuni untuk beban penyejukan, BTU/jam dan kuasa kuda.",
       zh: "免费 BTU 计算器：输入房间长宽、净高、日照方向与人数，得出制冷负荷、建议 BTU/小时与对应匹数，并附安装提示。",
     },
-    related: ["aircon-hp-calculator", "aircon-electricity-cost-calculator", "aircon-installation-cost-estimator"],
+    related: ["aircon-hp-calculator", "aircon-electricity-cost-calculator", "aircon-installation-cost-estimator", "multi-room-aircon-planner"],
     services: ["installation", "servicing"],
   },
   {
@@ -194,7 +194,7 @@ export const tools: ToolDef[] = [
       ms: "Kira kuasa kuda aircond yang diperlukan untuk bilik di Malaysia. Masukkan saiz bilik dan keadaan untuk HP disyorkan serta kapasiti BTU.",
       zh: "免费匹数计算器：输入房间面积、净高与使用条件，得出马来西亚常用的空调匹数、对应 BTU 容量与安装建议。",
     },
-    related: ["aircon-btu-calculator", "aircon-electricity-cost-calculator", "aircon-installation-cost-estimator"],
+    related: ["aircon-btu-calculator", "aircon-electricity-cost-calculator", "aircon-installation-cost-estimator", "multi-room-aircon-planner"],
     services: ["installation", "residential"],
   },
   {
@@ -326,7 +326,7 @@ export const tools: ToolDef[] = [
       ms: "Kira kos servis, cuci kimia dan overhaul aircond di Malaysia mengikut jenis unit, kuasa kuda dan kuantiti, menggunakan jadual harga seunit yang diterbitkan.",
       zh: "按机型、匹数与数量估算马来西亚的空调保养、化学清洗与化学大修费用，价格全部取自公开的每台价目表。",
     },
-    related: ["aircon-installation-cost-estimator", "aircon-repair-vs-replacement", "aircon-electricity-cost-calculator"],
+    related: ["aircon-installation-cost-estimator", "aircon-repair-vs-replacement", "aircon-electricity-cost-calculator", "multi-room-aircon-planner"],
     services: ["servicing", "chemicalWash", "chemicalOverhaul"],
   },
   {
@@ -359,7 +359,7 @@ export const tools: ToolDef[] = [
       ms: "Tentukan sama ada membaiki atau mengganti unit aircond di Malaysia: bandingkan kos baiki setahun hayat baki dengan harga unit baharu dan penjimatan kos operasi.",
       zh: "判断马来西亚的空调该修还是该换：把维修费按剩余年限摊分，再与新机安装价、每月节省的电费一起对比。",
     },
-    related: ["aircon-servicing-cost-estimator", "aircon-troubleshooting-assistant", "inverter-savings-calculator"],
+    related: ["aircon-servicing-cost-estimator", "aircon-troubleshooting-assistant", "inverter-savings-calculator", "aircon-gas-top-up-estimator"],
     services: ["repair", "installation"],
   },
   {
@@ -392,8 +392,42 @@ export const tools: ToolDef[] = [
       ms: "Penyelesaian masalah aircond interaktif: tidak sejuk, bocor, bising, berbau atau tidak hidup — punca, semakan selamat dan bila perlu panggil juruteknik.",
       zh: "面向马来西亚家庭的空调自查：不冷、漏水、噪音、异味或无法开机 —— 可能原因、安全自检与何时该叫技师。",
     },
-    related: ["aircon-repair-vs-replacement", "aircon-servicing-cost-estimator", "aircon-hp-calculator"],
+    related: ["aircon-repair-vs-replacement", "aircon-servicing-cost-estimator", "aircon-hp-calculator", "aircon-gas-top-up-estimator"],
     services: ["repair", "servicing"],
+  },
+
+  {
+    slug: "aircon-gas-top-up-estimator",
+    category: "diagnostics",
+    status: "live",
+    icon: "gauge",
+    title: {
+      en: "Aircon Gas Top-Up Estimator",
+      ms: "Penganggar Tambah Gas Aircond",
+      zh: "空调加冷媒费用估算",
+    },
+    short: {
+      en: "Priced by PSI of pressure added, for R22, R32 and R410A, at the published per-PSI rate.",
+      ms: "Dihargakan mengikut PSI tekanan yang ditambah, bagi R22, R32 dan R410A, pada kadar rasmi setiap PSI.",
+      zh: "按补充的 PSI 计价，涵盖 R22、R32 与 R410A，采用公开的每 PSI 费率。",
+    },
+    benefit: {
+      en: "Stops the two failures that cost people twice: gas added without a leak test, and a quote that never says how many PSI are being paid for.",
+      ms: "Elak dua kegagalan yang membuat orang membayar dua kali: gas ditambah tanpa ujian kebocoran, dan sebut harga yang tidak menyatakan berapa PSI dibayar.",
+      zh: "避免两个让人花两次钱的坑：不测漏就加冷媒，以及报价里从不说清付的是多少 PSI。",
+    },
+    metaTitle: {
+      en: "Aircon Gas Top-Up Cost Calculator (R22, R32, R410A)",
+      ms: "Kalkulator Kos Tambah Gas Aircond (R22, R32, R410A)",
+      zh: "空调加冷媒费用计算器（R22 / R32 / R410A）",
+    },
+    metaDescription: {
+      en: "Work out what an aircon gas top-up costs in Malaysia: choose R22, R32 or R410A, set the PSI added and the number of units, and see the published per-PSI rate. Why a top-up without a leak test is money spent twice.",
+      ms: "Kira kos tambah gas aircond di Malaysia: pilih R22, R32 atau R410A, tetapkan PSI yang ditambah dan bilangan unit, dan lihat kadar rasmi setiap PSI. Mengapa tambah gas tanpa ujian kebocoran ialah wang dibelanjakan dua kali.",
+      zh: "计算马来西亚空调加冷媒的费用：选 R22、R32 或 R410A，填入补充的 PSI 与台数，查看公开的每 PSI 费率，并说明为何不测漏就加冷媒等于花两次钱。",
+    },
+    related: ["aircon-troubleshooting-assistant", "aircon-repair-vs-replacement", "aircon-servicing-cost-estimator"],
+    services: ["repair", "troubleshooting"],
   },
 
   /* ── Planned (documented, not rendered) ───────────────────────────────── */
@@ -419,7 +453,7 @@ export const tools: ToolDef[] = [
       ms: "Tukar BTU/jam aircond kepada kuasa kuda dan sebaliknya menggunakan tangga kapasiti Malaysia.",
       zh: "依马来西亚容量阶梯，在 BTU/小时与匹数之间互相换算，涵盖 1.0、1.5、2.0 与 2.5 匹常见机型。",
     },
-    related: ["aircon-btu-calculator", "aircon-hp-calculator"],
+    related: ["aircon-btu-calculator", "aircon-hp-calculator", "aircon-gas-top-up-estimator"],
     services: ["installation"],
   },
   {
@@ -450,7 +484,7 @@ export const tools: ToolDef[] = [
   {
     slug: "multi-room-aircon-planner",
     category: "planning",
-    status: "planned",
+    status: "live",
     icon: "layers",
     title: { en: "Multi-Room Aircon Planner", ms: "Perancang Aircond Berbilang Bilik", zh: "多房间空调规划器" },
     short: {

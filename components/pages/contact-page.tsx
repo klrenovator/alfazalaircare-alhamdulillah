@@ -7,6 +7,7 @@ import { getFaqSchema } from "@/lib/structured-data";
 import { WhatsAppIcon } from "@/components/icons/whatsapp";
 import { SectionHeading } from "@/components/section-heading";
 import { SeeAlso } from "@/components/seo/see-also";
+import { SameDayBlock } from "@/components/sections/same-day-block";
 import { hubLinks } from "@/lib/seo/related";
 import { Button } from "@/components/ui/button";
 import { dictionaries } from "@/lib/i18n/dictionary";
@@ -398,6 +399,8 @@ export function ContactPage({
           <FaqList items={c.faqs} />
         </div>
       </section>
+
+      <SameDayBlock locale={locale} />
     </>
   );
 }

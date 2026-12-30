@@ -14,7 +14,7 @@
  */
 
 import type { Locale } from "@/lib/i18n/config";
-import { calculatorTable, priceOf } from "@/lib/pricing";
+import { calculatorTable, priceOf, publicRows } from "@/lib/pricing";
 
 /** Malaysian domestic tariff assumptions. Editable, and disclosed on-page. */
 export const energyDefaults = {
@@ -145,3 +145,49 @@ export const unitTypeLabels: Record<(typeof servicePrices.unitTypes)[number], Re
   floor: { en: "Floor standing", ms: "Berdiri lantai", zh: "座地式" },
   window: { en: "Window unit", ms: "Unit tingkap", zh: "窗式" },
 };
+
+/**
+ * Gas top-up rates, per PSI, read from the approved rows.
+ *
+ * The sheet prices a top-up by pressure, not by unit: R22 at RM 2.50/PSI, R32
+ * and R410A at RM 3.00/PSI, all as starting figures. Nothing is typed here, so
+ * a change on the sheet reaches the calculator at the next build.
+ */
+export const gasTopUpRates = publicRows
+  .filter((row) => row.service.endsWith("gas top-up"))
+  .map((row) => ({
+    gas: row.service.replace(" gas top-up", ""),
+    perPsi: row.priceFrom,
+    priceType: row.priceType,
+  }))
+  .sort((a, b) => a.gas.localeCompare(b.gas, "en"));
+
+export type GasType = (typeof gasTopUpRates)[number]["gas"];
+
+/** True when the row behind a gas rate only promises a starting figure. */
+export function isFromRate(gas: string): boolean {
+  return gasTopUpRates.find((rate) => rate.gas === gas)?.priceType === "From";
+}
+
+/**
+ * The published installation bracket that contains `hp` for a unit shape, read
+ * from the price table itself rather than a hand-written map — so the planner
+ * can never recommend a band the price list does not sell.
+ */
+export function installBracketFor(unitType: "wall" | "cassette", hp: number): string | null {
+  const table = servicePrices.table.installation?.[unitType];
+  if (!table) return null;
+  for (const bracket of Object.keys(table)) {
+    const [low, high] = bracket.split("–").map((part) => Number(part.trim()));
+    if (Number.isFinite(low) && Number.isFinite(high) && hp >= low && hp <= high) return bracket;
+  }
+  return null;
+}
+
+/** Approved installation price for a unit shape at a horsepower, or null. */
+export function installPriceFor(unitType: "wall" | "cassette", hp: number): number | null {
+  const bracket = installBracketFor(unitType, hp);
+  if (!bracket) return null;
+  const price = servicePrices.table.installation?.[unitType]?.[bracket];
+  return typeof price === "number" ? price : null;
+}
