@@ -52,6 +52,7 @@ import aircondThreeQuotesCompared from "./aircond-three-quotes-compared";
 import aircondTrippingBreaker from "./aircond-tripping-breaker";
 import aircondTroubleshootingGuide from "./aircond-troubleshooting-guide";
 import aircondUsedHomeChecklist from "./aircond-used-home-checklist";
+import aircondVacuumAndNitrogen from "./aircond-vacuum-and-nitrogen";
 import aircondWarrantyGuide from "./aircond-warranty-guide";
 import aircondWaterLeakRepairCost from "./aircond-water-leak-repair-cost";
 import aircondWaterLeakingCauses from "./aircond-water-leaking-causes";
@@ -72,6 +73,7 @@ import cheapAircondServiceVouchersAndAds from "./cheap-aircond-service-vouchers-
 import chemicalWashVsBasicService from "./chemical-wash-vs-basic-service";
 import chemicalWashVsOverhaul from "./chemical-wash-vs-overhaul";
 import chineseNewYearAircondServiceDeadline from "./chinese-new-year-aircond-service-deadline";
+import coastalAircondCorrosion from "./coastal-aircond-corrosion";
 import commercialAircondAmcMalaysia from "./commercial-aircond-amc-malaysia";
 import commercialHvacMaintenance from "./commercial-hvac-maintenance";
 import commercialVsResidentialAircondService from "./commercial-vs-residential-aircond-service";
@@ -87,6 +89,7 @@ import hariRayaAircondBeforeYouBalikKampung from "./hari-raya-aircond-before-you
 import hazeSeasonAircondFilterCadence from "./haze-season-aircond-filter-cadence";
 import highPressureChemicalWash from "./high-pressure-chemical-wash";
 import hotDryWeeksAircondUnderStrain from "./hot-dry-weeks-aircond-under-strain";
+import howAnAircondWorks from "./how-an-aircond-works";
 import howOftenToServiceAircond from "./how-often-to-service-aircond";
 import inverterVsNonInverterAircond from "./inverter-vs-non-inverter-aircond";
 import landlordOrTenantAircondRepairs from "./landlord-or-tenant-aircond-repairs";
@@ -117,6 +120,7 @@ import wallMountedAircondMonthlyCheck from "./wall-mounted-aircond-monthly-check
 import wallMountedAircondServiceWalkthrough from "./wall-mounted-aircond-service-walkthrough";
 import wallMountedAircondWaterDripping from "./wall-mounted-aircond-water-dripping";
 import wallMountedVsCeilingCassetteAircond from "./wall-mounted-vs-ceiling-cassette-aircond";
+import westFacingRoomAircond from "./west-facing-room-aircond";
 import whatKillsAWallMountedAircond from "./what-kills-a-wall-mounted-aircond";
 
 export const posts: BlogPost[] = [
@@ -171,6 +175,7 @@ export const posts: BlogPost[] = [
   aircondTrippingBreaker, // aircond-tripping-breaker
   aircondTroubleshootingGuide, // aircond-troubleshooting-guide
   aircondUsedHomeChecklist, // aircond-used-home-checklist
+  aircondVacuumAndNitrogen, // aircond-vacuum-and-nitrogen
   aircondWarrantyGuide, // aircond-warranty-guide
   aircondWaterLeakRepairCost, // aircond-water-leak-repair-cost
   aircondWaterLeakingCauses, // aircond-water-leaking-causes
@@ -191,6 +196,7 @@ export const posts: BlogPost[] = [
   chemicalWashVsBasicService, // chemical-wash-vs-basic-service
   chemicalWashVsOverhaul, // chemical-wash-vs-overhaul
   chineseNewYearAircondServiceDeadline, // chinese-new-year-aircond-service-deadline
+  coastalAircondCorrosion, // coastal-aircond-corrosion
   commercialAircondAmcMalaysia, // commercial-aircond-amc-malaysia
   commercialHvacMaintenance, // commercial-hvac-maintenance
   commercialVsResidentialAircondService, // commercial-vs-residential-aircond-service
@@ -206,6 +212,7 @@ export const posts: BlogPost[] = [
   hazeSeasonAircondFilterCadence, // haze-season-aircond-filter-cadence
   highPressureChemicalWash, // high-pressure-chemical-wash
   hotDryWeeksAircondUnderStrain, // hot-dry-weeks-aircond-under-strain
+  howAnAircondWorks, // how-an-aircond-works
   howOftenToServiceAircond, // how-often-to-service-aircond
   inverterVsNonInverterAircond, // inverter-vs-non-inverter-aircond
   landlordOrTenantAircondRepairs, // landlord-or-tenant-aircond-repairs
@@ -236,5 +243,6 @@ export const posts: BlogPost[] = [
   wallMountedAircondServiceWalkthrough, // wall-mounted-aircond-service-walkthrough
   wallMountedAircondWaterDripping, // wall-mounted-aircond-water-dripping
   wallMountedVsCeilingCassetteAircond, // wall-mounted-vs-ceiling-cassette-aircond
+  westFacingRoomAircond, // west-facing-room-aircond
   whatKillsAWallMountedAircond, // what-kills-a-wall-mounted-aircond
 ];
