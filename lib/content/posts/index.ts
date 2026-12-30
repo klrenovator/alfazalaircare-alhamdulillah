@@ -23,6 +23,7 @@ import aircondGasTopupMyths from "./aircond-gas-topup-myths";
 import aircondHandoverDefectsDlp from "./aircond-handover-defects-dlp";
 import aircondHpBtuSizing from "./aircond-hp-btu-sizing";
 import aircondHpRoomSizeGuide from "./aircond-hp-room-size-guide";
+import aircondInASealedRoom from "./aircond-in-a-sealed-room";
 import aircondInstallationChecklist from "./aircond-installation-checklist";
 import aircondInstallationCostGuide from "./aircond-installation-cost-guide";
 import aircondInstallationMistakes from "./aircond-installation-mistakes";
@@ -56,6 +57,7 @@ import aircondVacuumAndNitrogen from "./aircond-vacuum-and-nitrogen";
 import aircondWarrantyGuide from "./aircond-warranty-guide";
 import aircondWaterLeakRepairCost from "./aircond-water-leak-repair-cost";
 import aircondWaterLeakingCauses from "./aircond-water-leaking-causes";
+import atticHeatAndUpstairsRooms from "./attic-heat-and-upstairs-rooms";
 import authorisedServiceCentreVsIndependent from "./authorised-service-centre-vs-independent";
 import bestAircondBrandsMalaysia2026 from "./best-aircond-brands-malaysia-2026";
 import bulkAircondDismantlingRelocation from "./bulk-aircond-dismantling-relocation";
@@ -119,6 +121,8 @@ import shophouseInverterVsNonInverter from "./shophouse-inverter-vs-non-inverter
 import shoplotOfficeAircondInstallation from "./shoplot-office-aircond-installation";
 import signsAircondNeedsOverhaul from "./signs-aircond-needs-overhaul";
 import singleSplitVsMultiSplit from "./single-split-vs-multi-split";
+import sleepModeAndTimer from "./sleep-mode-and-timer";
+import surgeProtectionAircond from "./surge-protection-aircond";
 import wallMountedAircondFreezingUp from "./wall-mounted-aircond-freezing-up";
 import wallMountedAircondMonthlyCheck from "./wall-mounted-aircond-monthly-check";
 import wallMountedAircondServiceWalkthrough from "./wall-mounted-aircond-service-walkthrough";
@@ -150,6 +154,7 @@ export const posts: BlogPost[] = [
   aircondHandoverDefectsDlp, // aircond-handover-defects-dlp
   aircondHpBtuSizing, // aircond-hp-btu-sizing
   aircondHpRoomSizeGuide, // aircond-hp-room-size-guide
+  aircondInASealedRoom, // aircond-in-a-sealed-room
   aircondInstallationChecklist, // aircond-installation-checklist
   aircondInstallationCostGuide, // aircond-installation-cost-guide
   aircondInstallationMistakes, // aircond-installation-mistakes
@@ -183,6 +188,7 @@ export const posts: BlogPost[] = [
   aircondWarrantyGuide, // aircond-warranty-guide
   aircondWaterLeakRepairCost, // aircond-water-leak-repair-cost
   aircondWaterLeakingCauses, // aircond-water-leaking-causes
+  atticHeatAndUpstairsRooms, // attic-heat-and-upstairs-rooms
   authorisedServiceCentreVsIndependent, // authorised-service-centre-vs-independent
   bestAircondBrandsMalaysia2026, // best-aircond-brands-malaysia-2026
   bulkAircondDismantlingRelocation, // bulk-aircond-dismantling-relocation
@@ -246,6 +252,8 @@ export const posts: BlogPost[] = [
   shoplotOfficeAircondInstallation, // shoplot-office-aircond-installation
   signsAircondNeedsOverhaul, // signs-aircond-needs-overhaul
   singleSplitVsMultiSplit, // single-split-vs-multi-split
+  sleepModeAndTimer, // sleep-mode-and-timer
+  surgeProtectionAircond, // surge-protection-aircond
   wallMountedAircondFreezingUp, // wall-mounted-aircond-freezing-up
   wallMountedAircondMonthlyCheck, // wall-mounted-aircond-monthly-check
   wallMountedAircondServiceWalkthrough, // wall-mounted-aircond-service-walkthrough

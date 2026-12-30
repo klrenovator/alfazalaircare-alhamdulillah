@@ -348,7 +348,7 @@ footer, sitemap and the quote form) and a non-blocking consent strip for
   live guides with the rows each one uses, the four wave-2 candidates dropped as
   duplicates of arguments the site already makes, and the boundary drawn against
   the eight pricing posts that already existed.
-- **Evergreen guides (Wave 7)**: 117 → **125 posts** on the way to the 150 the
+- **Evergreen guides (Wave 7)**: 117 → **129 posts** on the way to the 150 the
   architecture calls for. The four that opened it are the first pages on the
   site about **the mechanism and the installation** rather than a symptom: how
   the loop works and why the outdoor half is half the machine, the nitrogen and
@@ -358,9 +358,12 @@ footer, sitemap and the quote form) and a non-blocking consent strip for
   that holds, two readings in one day, white powder on a fin. Then the room
   itself: grease in a kitchen unit, dry mode against Malaysian humidity, a
   wardrobe blocking the return, and water on the pipe rather than in the drain.
+  Then the controls and the building: sleep mode against the timer, what a
+  lightning strike kills, roof heat in an upstairs room, and a bedroom sealed
+  with a towel under the door.
   [docs/seo/guide-programme.md](docs/seo/guide-programme.md) records the target,
-  the five rules every guide obeys, both batches with the check each one
-  teaches, and the four still queued for batch 2b.
+  the five rules every guide obeys, every batch with the check each one
+  teaches, and the eight specified for batch 3.
 - **Thin-page sweep**: every content family clears the locale word floor
   (EN 700 / MS 600 / ZH 900 CJK) — HP single pages, sub-locations, brand × area,
   the area hub, the blog topic hubs, about, contact, the paged archive and, since

@@ -62,23 +62,42 @@ Two editorial points worth keeping:
   the two failures that feel identical from the bed — a blocked return and a
   matted coil — are separated before anybody books a wash they do not need.
 
-## Batch 2b — the four that stayed in the queue
+## Batch 2b — four live
 
-| Planned post | The question | Notes |
+| Post | The question | The check it teaches |
 | --- | --- | --- |
-| `sleep-mode-and-timer` | Do sleep mode and the timer save anything real? | Setpoint ramps, and what they do to a bedroom at 3am |
-| `surge-protection-aircond` | What does a lightning strike do to an air-cond? | Board rows RM 350–1,500; why an isolator is not surge protection |
-| `attic-heat-and-upstairs-rooms` | Why is the upstairs room always the hottest? | Roof heat gain; insulation is building work, and capacity cannot fix it |
-| `aircond-in-a-sealed-room` | Is it safe to sleep with the door and windows shut? | Recirculation, CO₂, and the one crack that matters |
+| `sleep-mode-and-timer` | Do the two bedtime buttons save anything real? | Watch the remote for two hours: a number that climbs is the useful version of sleep mode; a timer that ends before you wake is too short |
+| `surge-protection-aircond` | What does a lightning strike do? | Which of your protections is not one — the isolator, the plug fuse and the warranty all fail against a microsecond spike |
+| `attic-heat-and-upstairs-rooms` | Why is upstairs always hottest, and still hot at 10pm? | Hand on the ceiling at 9pm, and room temperature at 6pm against 10pm with the unit off |
+| `aircond-in-a-sealed-room` | Is it safe to sleep with everything shut? | Leave the door ajar for three nights: if the mornings change, the room was the problem, not the machine |
+
+The sealed-room guide is deliberately not a health page — it says plainly that
+persistent headaches are a doctor's question, because a wash is an easy thing to
+sell to somebody who needs a window open.
+
+## Batch 3 — specified
+
+| Planned post | The question |
+| --- | --- |
+| `aircond-long-vacancy` | What do you do with a unit in a flat nobody is living in? |
+| `pets-and-aircond-filters` | Hair, dander and a cadence that is not annual |
+| `nameplate-reading` | How to read the plate on the indoor unit: capacity, refrigerant, current |
+| `fan-vs-aircond-cost` | When a ceiling fan is enough, in ringgit |
+| `elderly-and-heat` | Cooling a room for somebody who does not feel the heat |
+| `drain-slope-and-trap` | Why the drain must fall, and what gurgling means |
+| `door-and-window-gaps` | Why the room will not hold its temperature |
+| `aircond-running-continuously` | Is it fine to run a unit 24 hours, as shops do? |
 
 ## Status
 
-Batches 1–2a: eight posts, twenty-four URLs, **125 posts, 2,514 sitemap URLs**,
+Batches 1–2b: twelve posts, thirty-six URLs, **129 posts, 2,526 sitemap URLs**,
 23/23 QA gates exit 0, quality 98.0 average / 100 median / 0 blocked, 0
-duplicate titles or descriptions, 0 orphans. Heroes inspected at 1200×630 — one
-was regenerated because the model returned a window unit, which this site
-explicitly does not service.
+duplicate titles or descriptions, 0 orphans.
 
-Remaining to the 150 target: **25 posts** — batch 2b (four, specified above),
-then batches of four to eight, each recorded here with what shipped and what was
-dropped.
+Two gates caught things worth recording: `post-links.mjs` failed on two posts
+that declared only one `related` service, so each gained a second real one
+(sleep mode → maintenance, sealed room → chemical wash). And two heroes were
+regenerated on inspection — one had returned a window unit, which this site
+does not service, and one had a badge moulded into the casing.
+
+Remaining to the 150 target: **21 posts**, starting with the eight in batch 3.
