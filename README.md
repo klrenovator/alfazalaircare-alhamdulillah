@@ -208,6 +208,27 @@ footer, sitemap and the quote form) and a non-blocking consent strip for
 > Note: `/api/quote` uses a best-effort in-memory rate limit suited to
 > serverless; the honeypot is the primary bot defence.
 
+### `npm run preflight`
+
+The 23 `.qa/*.mjs` gates answer *is the site correct?*. `npm run preflight` answers
+a different question — *is this deployment ready to go live?* — and reads nothing
+but the filesystem and the environment, so it runs before a build:
+
+| Area | What it catches |
+| --- | --- |
+| Lead capture | `RESEND_API_KEY` / `QUOTE_NOTIFY_EMAIL` missing: the quote form returns a reference and the request goes nowhere |
+| Search engines | Unset verification tags and `INDEXNOW_SECRET` |
+| Measurement | No `NEXT_PUBLIC_GA_ID`, so quote volume cannot be attributed to a page |
+| Canonical URL | Non-`https`, a trailing slash, or a `*.vercel.app` host in `NEXT_PUBLIC_SITE_URL` |
+| Price list | Row count disagreeing with `meta.importedRows`, or a `retrieved` date older than 180 days |
+| Post index | A post file on disk that `lib/content/posts/index.ts` does not import — the exact drift `npm run posts` exists to prevent |
+| Hero images | A post referencing `/blog/…jpg` that is not in `public/`, or one over 400 KB |
+| QA gates | Counts wired gates, and lists the ad-hoc audits that are run by hand |
+
+`FAIL` exits 1 (a working page that quietly does nothing); `WARN` items are
+decisions for the owner and do not fail the script. Nothing is written and no
+request is made.
+
 ---
 
 ## Design & architecture notes
