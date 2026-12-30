@@ -139,13 +139,28 @@ const wired = new Set(
     .flatMap((cmd) => [...String(cmd).matchAll(/\.qa\/([\w-]+\.mjs)/g)].map((m) => m[1])),
 );
 const unwired = gateFiles.filter((f) => !wired.has(f));
-if (unwired.length === 0) {
-  record(PASS, GATES, `${gateFiles.length} gate scripts, all wired to npm scripts`);
-} else {
+/*
+ * `scripts/qa-all.mjs` runs every gate in one command and CI calls it, so a
+ * gate without its own npm script is covered — it just cannot be run alone.
+ * Before that runner existed this line listed ten gates nobody ran.
+ */
+const runner = fs.readFileSync(path.join(root, "scripts/qa-all.mjs"), "utf8");
+const covered = new Set(
+  [...runner.matchAll(/\["[^"]+",\s*"([\w-]+)"\]/g)].map((m) => `${m[1]}.mjs`),
+);
+const uncovered = gateFiles.filter((f) => !wired.has(f) && !covered.has(f));
+if (uncovered.length === 0) {
   record(
     PASS,
     GATES,
-    `${wired.size} gates wired to npm scripts; ${unwired.length} ad-hoc audits run by hand against the preview server: ${unwired.map((f) => f.replace(/\.mjs$/, "")).join(", ")}`,
+    `${gateFiles.length} gates: ${wired.size} have their own npm script, ${gateFiles.length - wired.size} run through \`npm run qa:all\``,
+  );
+} else {
+  record(
+    FAIL,
+    GATES,
+    `no npm script and not in \`npm run qa:all\`: ${uncovered.map((f) => f.replace(/\.mjs$/, "")).join(", ")} — nobody runs these`,
+    "Add them to scripts/qa-all.mjs or delete them.",
   );
 }
 

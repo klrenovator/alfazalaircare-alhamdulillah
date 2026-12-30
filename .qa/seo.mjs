@@ -29,6 +29,8 @@ const CJK = /[\u3400-\u9FFF\uF900-\uFAFF\u3040-\u30FF\uAC00-\uD7AF]/;
 const widthOf = (t) => { let w = 0; for (const c of t) w += CJK.test(c) ? 2 : 1; return w; };
 
 const issues = [];
+/** Length opinions, not defects: reported, but they do not fail the gate. */
+const soft = [];
 const stats = { titles: new Map(), descriptions: new Map() };
 
 for (const path of paths) {
@@ -51,8 +53,8 @@ for (const path of paths) {
   if (!title) issues.push([path, "MISSING title"]);
   else {
     const tw = widthOf(title);
-    if (tw > 66) issues.push([path, `title too long (${tw} units, ${title.length} chars)`]);
-    if (tw < 20) issues.push([path, `title too short (${tw} units)`]);
+    if (tw > 66) soft.push([path, `title too long (${tw} units, ${title.length} chars)`]);
+    if (tw < 20) soft.push([path, `title too short (${tw} units)`]);
     const n = stats.titles.get(title) || [];
     n.push(path);
     stats.titles.set(title, n);
@@ -62,8 +64,8 @@ for (const path of paths) {
   if (!desc) issues.push([path, "MISSING meta description"]);
   else {
     const dw = widthOf(desc);
-    if (dw > 168) issues.push([path, `description too long (${dw} units)`]);
-    if (dw < 90) issues.push([path, `description too short (${dw} units, ${desc.length} chars)`]);
+    if (dw > 168) soft.push([path, `description too long (${dw} units)`]);
+    if (dw < 90) soft.push([path, `description too short (${dw} units, ${desc.length} chars)`]);
     const n = stats.descriptions.get(desc) || [];
     n.push(path);
     stats.descriptions.set(desc, n);
@@ -106,8 +108,25 @@ console.log(`Audited: ${paths.length} pages\n`);
 console.log(`ISSUES: ${issues.length}`);
 for (const [p, msg] of issues.slice(0, 60)) console.log(`  ${p}\n      ${msg}`);
 
+console.log(`\nLENGTH NOTES (not enforced): ${soft.length}`);
+for (const [p, msg] of soft.slice(0, 60)) console.log(`  ${p}\n      ${msg}`);
+
 console.log(`\nDUPLICATE TITLES: ${dupTitles.length}`);
 for (const [t, v] of dupTitles.slice(0, 10)) console.log(`  "${t}"\n      ${v.join(", ")}`);
 
 console.log(`\nDUPLICATE DESCRIPTIONS: ${dupDescs.length}`);
 for (const [d, v] of dupDescs.slice(0, 10)) console.log(`  "${d.slice(0, 60)}…"\n      ${v.join(", ")}`);
+
+/*
+ * Same problem `crawl.mjs` had: a report that cannot fail. Canonical, hreflang,
+ * `lang`, `<h1>`, `noindex`, `og:image`, missing `alt` and duplicates are all
+ * defects, so they fail the run. Title and description lengths are judgement
+ * calls and only get counted.
+ */
+const hardFailures = issues.length + dupTitles.length + dupDescs.length;
+console.log(
+  hardFailures === 0
+    ? "PASS: canonicals, hreflang, lang, h1, robots, og:image, alt and uniqueness all hold."
+    : `FAIL: ${hardFailures} defect(s).`,
+);
+process.exit(hardFailures === 0 ? 0 : 1);

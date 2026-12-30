@@ -17,7 +17,7 @@ const post: BlogPost = {
     zh: "年老的父母、闷热的公寓，和墙上的那个温度计",
   },
   excerpt: {
-    en: "Older bodies notice heat later than younger ones, so \"I'm fine\" is not a measurement. The useful number is the room temperature — and the useful setting is a range, not a habit.",
+    en: "Older bodies notice heat later than younger ones, so \"I'm fine\" is not a measurement. What to measure instead — and the setting that helps most.",
     ms: "Tubuh yang lebih tua menyedari haba lebih lewat daripada yang lebih muda, jadi \"saya okay\" bukan ukuran. Angka berguna ialah suhu bilik — dan tetapan berguna ialah julat, bukan kebiasaan.",
     zh: "年纪大的身体对热的察觉来得更晚，所以「我没事」不是一个测量值。有用的数字是室内温度 —— 有用的设定是一个范围，不是一个习惯。",
   },

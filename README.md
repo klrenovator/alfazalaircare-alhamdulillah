@@ -208,6 +208,18 @@ footer, sitemap and the quote form) and a non-blocking consent strip for
 > Note: `/api/quote` uses a best-effort in-memory rate limit suited to
 > serverless; the honeypot is the primary bot defence.
 
+### `npm run qa:all`
+
+One command for the whole suite: it builds nothing, starts `next start` on
+:3310, waits for the server, runs the 23 gates cheapest-first, prints a table and
+kills the server it started. It exits non-zero on the first failure — the gates
+that could not fail (`crawl`, `seo`) were changed to do so, because a report
+nobody reads is how `/blog/topic/repair` shipped a 404 in three languages.
+
+`.github/workflows/qa.yml` runs the identical command on every push and pull
+request, after `npm run typecheck`, `npm run lint` and `npm run build`. A green
+run in CI and a green run on a laptop now mean the same thing.
+
 ### `npm run preflight`
 
 The 23 `.qa/*.mjs` gates answer *is the site correct?*. `npm run preflight` answers
