@@ -177,6 +177,44 @@ export function WhatsIncludedPage({ locale }: { locale: Locale }) {
             </div>
           </div>
 
+          <div className="mx-auto mt-12 max-w-3xl rounded-2xl border border-border bg-muted/30 p-5">
+            <p className="text-[11px] font-bold uppercase tracking-[0.12em] text-ink-500">
+              {locale === "zh" ? "延伸阅读" : locale === "ms" ? "Bacaan lanjut" : "Read more"}
+            </p>
+            <ul className="mt-3 space-y-2">
+              {[
+                {
+                  slug: "aircond-installation-whats-included",
+                  label:
+                    locale === "zh"
+                      ? "安装包含什么 —— 一直到线槽、挂架与开关"
+                      : locale === "ms"
+                        ? "Apa yang termasuk dalam pemasangan — hingga ke sarung, braket dan suis"
+                        : "What is included in an installation — down to casing, bracket and switch",
+                },
+                {
+                  slug: "why-cheap-aircond-quote-costs-more",
+                  label:
+                    locale === "zh"
+                      ? "为什么 RM 199 的安装，最后常比 RM 360 还贵"
+                      : locale === "ms"
+                        ? "Mengapa pemasangan RM 199 sering berakhir lebih mahal daripada RM 360"
+                        : "Why the RM 199 installation often ends up costing more than RM 360",
+                },
+              ].map((guide) => (
+                <li key={guide.slug}>
+                  <Link
+                    href={`${locale === "en" ? "" : `/${locale}`}/blog/${guide.slug}`}
+                    className="inline-flex items-start gap-1.5 text-[13.5px] font-medium leading-snug text-ink-700 hover:text-brand-800"
+                  >
+                    <ArrowRight aria-hidden className="mt-1 size-3.5 shrink-0 text-brand-600" />
+                    {guide.label}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+
           <div className="mx-auto mt-14 max-w-3xl">
             <h2 className="font-display text-xl font-bold text-ink-950">{c.faqs.length ? c.eyebrow : c.h1}</h2>
             <FaqList items={c.faqs} />

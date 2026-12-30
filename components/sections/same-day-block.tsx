@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { Clock } from "lucide-react";
 import type { Locale } from "@/lib/i18n/config";
 import { whatsIncludedCopy } from "@/lib/content/whats-included";
@@ -34,6 +35,16 @@ export function SameDayBlock({ locale, className = "" }: { locale: Locale; class
             ))}
           </ul>
           <p className="mt-3 text-[12px] leading-relaxed text-ink-500">{c.sameDayExceptions}</p>
+          <Link
+            href={`${locale === "en" ? "" : `/${locale}`}/blog/aircond-service-same-day-kl`}
+            className="mt-3 inline-flex text-[12.5px] font-semibold text-brand-800 hover:underline"
+          >
+            {locale === "zh"
+              ? "看当天上门的完整规则 →"
+              : locale === "ms"
+                ? "Baca peraturan penuh hari sama →"
+                : "Read how the same-day rule works →"}
+          </Link>
         </div>
       </div>
     </section>

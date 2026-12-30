@@ -193,6 +193,17 @@ export function InstallCapacityPage({ locale }: { locale: Locale }) {
                   <ArrowRight aria-hidden className="size-3.5" />
                 </Link>
                 <Link
+                  href={`${locale === "en" ? "" : `/${locale}`}/blog/aircond-installation-whats-included`}
+                  className="inline-flex items-center gap-1.5 text-[13px] font-semibold text-brand-800 hover:underline"
+                >
+                  {locale === "zh"
+                    ? "安装包含什么，逐项说明"
+                    : locale === "ms"
+                      ? "Apa yang termasuk dalam pemasangan, item demi item"
+                      : "What the installation includes, item by item"}
+                  <ArrowRight aria-hidden className="size-3.5" />
+                </Link>
+                <Link
                   href={toolHref(locale, "multi-room-aircon-planner")}
                   className="inline-flex items-center gap-1.5 text-[13px] font-semibold text-brand-800 hover:underline"
                 >
