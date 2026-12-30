@@ -3,7 +3,8 @@
 `docs/seo/enterprise-seo-architecture-2026-11-30.md` sets the target for this
 family at **150 posts** ("Guides / blog | 84 | 150 | +66 evergreen technical
 guides"). The 84 was the count when that document was written; the site stood at
-**117 posts** when this programme opened, so the remaining work is **+33**.
+**117 posts** when this programme opened, so the work was **+33**. All thirty-three
+are live: the target was reached, and this document is now the record of how.
 
 These are not more symptom pages. Symptoms are covered by the 34 problem pages
 and the troubleshooting cluster; comparisons are closed at 30 pairs; pricing has
@@ -137,20 +138,46 @@ Three editorial points worth keeping:
   must never be used for — cycling a live compressor and feeding an
   isolator-wired unit through an extension lead.
 
-## Status
+## Batch 4b — six live, and the target reached
 
-Batches 1–4a: twenty-seven posts, eighty-one URLs, **144 posts, 2,571 sitemap
-URLs**, 23/23 QA gates exit 0, quality 98.0 average / 100 median / 0 blocked, 0
-duplicate titles or descriptions, 0 orphans, 288 inbound non-blog links (median
-1, max 18).
+The last six. Two commercial pages the site had been avoiding because they end in
+"a machine cannot do that", two pages about the parts of a system a customer
+actually owns, one about a renovation that quietly breaks a working unit, and one
+about the hole in the ceiling nobody budgets for.
 
-Gates caught four things worth recording: `post-links.mjs` failed on six posts
-across the batches that declared a single `related` service; `tsc` rejected a
-service key (`relocation`) and a problem key (`noise`) that do not exist as
-RouteKeys, which is the cheap version of the same mistake; and three heroes were
-regenerated on inspection — a window unit, a moulded badge, and a drain
-photographed running level, which is the exact fault its article describes.
+| Post | The question | The check it teaches |
+| --- | --- | --- |
+| `open-front-shop-aircond` | Can a split cool a shop with no front door? | What a recirculating machine can hold against an open front — a few degrees, and a comfortable counter — and why a bigger unit only doubles the loss |
+| `after-hours-aircond-scheduling` | Who switches the office air-cond off? | Set-back before switch-off, one named owner per floor, units numbered to a floor plan, and the timer rule that damages compressors |
+| `inverter-at-low-load` | What is an inverter doing at 3am? | Why the saving lives at part load, the rooms where it never gets there, and the 5–7 °C drop that is not a fault |
+| `aircond-service-history-record` | What is worth writing down? | Six fields, and the one line that matters most — gas added twice with no leak found twice is the same leak paid for twice |
+| `partitioned-room-aircond` | What happens when you build a wall through the room? | Two effects at once — half the volume, no airflow across it — and the three honest options, with the drain route deciding the price |
+| `cassette-access-hatch` | Where does the hatch go? | Which corner, how big, and why the pump makes it the cheapest addition to a ceiling |
 
-Remaining to the 150 target: **six posts** — the commercial pair (open-front
-shop, after-hours scheduling), the inverter-at-low-load page, capacity derating
-on a hot day, a service history record, and a partitioned room.
+**One candidate was dropped.** `capacity-derating-hot-day` was specified for this
+batch and did not survive the overlap check: `hot-dry-weeks-aircond-under-strain`
+already makes the argument that a healthy unit cannot hold 20 °C in a hot spell,
+and a second page about output falling above 35 °C would have been two pages
+competing for one query. `cassette-access-hatch` takes its place, and the derating
+mechanism lives inside it and inside `hot-dry-weeks` rather than as its own page.
+
+## Status — the programme is complete
+
+**150 posts. 2,592 sitemap URLs. Programme closed.**
+
+Batches 1–4b: thirty-three posts, ninety-nine URLs, **117 → 150 posts**,
+23/23 QA gates exit 0, quality 98.0 average / 100 median / 0 blocked, 0 duplicate
+titles or descriptions, 0 orphans, 293 inbound non-blog links (median 1, max 18).
+The blog is now 46 guides, 26 maintenance, 20 troubleshooting, 19 commercial,
+15 technical, 14 pricing, 9 energy and 1 repair.
+
+Every gate in the harness has now run against all 150 posts at least three times
+across the batches, and the ones that earned their keep were the cheap ones:
+`tsc` rejecting invented RouteKeys, `post-links.mjs` rejecting a single `related`
+service, and `phases.mjs` catching a duplicate title before it reached a sitemap.
+The heroic-sounding failures — the ones that would have mattered — were all
+heroes: a window unit, a moulded badge, and a drain photographed running level.
+
+What is left in the wider backlog is the optional pricing wave 3, and it stays
+optional: the site now answers more questions than the 150 target required, and
+the next useful work is probably not more posts.

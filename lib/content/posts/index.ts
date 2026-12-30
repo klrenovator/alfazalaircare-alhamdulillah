@@ -3,6 +3,7 @@
 import type { BlogPost } from "@/lib/content/types";
 import post10HpVs15HpBedroom from "./1-0-hp-vs-1-5-hp-bedroom";
 import acsonVsYork from "./acson-vs-york";
+import afterHoursAircondScheduling from "./after-hours-aircond-scheduling";
 import aircond3MinuteRule from "./aircond-3-minute-rule";
 import aircondAfterFloodOrRenovation from "./aircond-after-flood-or-renovation";
 import aircondAmcVsOneTimeService from "./aircond-amc-vs-one-time-service";
@@ -51,6 +52,7 @@ import aircondRepairOrReplace from "./aircond-repair-or-replace";
 import aircondRunningContinuously from "./aircond-running-continuously";
 import aircondScopeOfWorkTender from "./aircond-scope-of-work-tender";
 import aircondServiceBeforeHandoverVsAfter from "./aircond-service-before-handover-vs-after";
+import aircondServiceHistoryRecord from "./aircond-service-history-record";
 import aircondServiceNearMeGuide from "./aircond-service-near-me-guide";
 import aircondServicePriceMalaysia2026 from "./aircond-service-price-malaysia-2026";
 import aircondSmellyCauses from "./aircond-smelly-causes";
@@ -72,6 +74,7 @@ import bulkAircondServicingBuildingPlan from "./bulk-aircond-servicing-building-
 import bulkAircondServicingMalaysia from "./bulk-aircond-servicing-malaysia";
 import buyingAUsedAircond from "./buying-a-used-aircond";
 import capacitorVsCompressorFailure from "./capacitor-vs-compressor-failure";
+import cassetteAccessHatch from "./cassette-access-hatch";
 import cassetteAircondDrainPumpFailure from "./cassette-aircond-drain-pump-failure";
 import cassetteAircondRattlingAfterService from "./cassette-aircond-rattling-after-service";
 import cassetteWashVsOverhaul from "./cassette-wash-vs-overhaul";
@@ -107,6 +110,7 @@ import hotDryWeeksAircondUnderStrain from "./hot-dry-weeks-aircond-under-strain"
 import howAnAircondWorks from "./how-an-aircond-works";
 import howOftenToServiceAircond from "./how-often-to-service-aircond";
 import indoorUnitPlacement from "./indoor-unit-placement";
+import inverterAtLowLoad from "./inverter-at-low-load";
 import inverterVsNonInverterAircond from "./inverter-vs-non-inverter-aircond";
 import kitchenAircondGrease from "./kitchen-aircond-grease";
 import landlordOrTenantAircondRepairs from "./landlord-or-tenant-aircond-repairs";
@@ -117,8 +121,10 @@ import newInstallVsRelocation from "./new-install-vs-relocation";
 import officeAircondFilterDuty from "./office-aircond-filter-duty";
 import officeAircondServiceKl from "./office-aircond-service-kl";
 import oneBigUnitVsTwoSmallUnits from "./one-big-unit-vs-two-small-units";
+import openFrontShopAircond from "./open-front-shop-aircond";
 import paidDiagnosticVsFreeQuotation from "./paid-diagnostic-vs-free-quotation";
 import panasonicVsMidea from "./panasonic-vs-midea";
+import partitionedRoomAircond from "./partitioned-room-aircond";
 import pcbRepairVsReplace from "./pcb-repair-vs-replace";
 import petsAndAircondFilters from "./pets-and-aircond-filters";
 import pipeInsulationSweating from "./pipe-insulation-sweating";
@@ -149,6 +155,7 @@ import whatKillsAWallMountedAircond from "./what-kills-a-wall-mounted-aircond";
 export const posts: BlogPost[] = [
   post10HpVs15HpBedroom, // 1-0-hp-vs-1-5-hp-bedroom
   acsonVsYork, // acson-vs-york
+  afterHoursAircondScheduling, // after-hours-aircond-scheduling
   aircond3MinuteRule, // aircond-3-minute-rule
   aircondAfterFloodOrRenovation, // aircond-after-flood-or-renovation
   aircondAmcVsOneTimeService, // aircond-amc-vs-one-time-service
@@ -197,6 +204,7 @@ export const posts: BlogPost[] = [
   aircondRunningContinuously, // aircond-running-continuously
   aircondScopeOfWorkTender, // aircond-scope-of-work-tender
   aircondServiceBeforeHandoverVsAfter, // aircond-service-before-handover-vs-after
+  aircondServiceHistoryRecord, // aircond-service-history-record
   aircondServiceNearMeGuide, // aircond-service-near-me-guide
   aircondServicePriceMalaysia2026, // aircond-service-price-malaysia-2026
   aircondSmellyCauses, // aircond-smelly-causes
@@ -218,6 +226,7 @@ export const posts: BlogPost[] = [
   bulkAircondServicingMalaysia, // bulk-aircond-servicing-malaysia
   buyingAUsedAircond, // buying-a-used-aircond
   capacitorVsCompressorFailure, // capacitor-vs-compressor-failure
+  cassetteAccessHatch, // cassette-access-hatch
   cassetteAircondDrainPumpFailure, // cassette-aircond-drain-pump-failure
   cassetteAircondRattlingAfterService, // cassette-aircond-rattling-after-service
   cassetteWashVsOverhaul, // cassette-wash-vs-overhaul
@@ -253,6 +262,7 @@ export const posts: BlogPost[] = [
   howAnAircondWorks, // how-an-aircond-works
   howOftenToServiceAircond, // how-often-to-service-aircond
   indoorUnitPlacement, // indoor-unit-placement
+  inverterAtLowLoad, // inverter-at-low-load
   inverterVsNonInverterAircond, // inverter-vs-non-inverter-aircond
   kitchenAircondGrease, // kitchen-aircond-grease
   landlordOrTenantAircondRepairs, // landlord-or-tenant-aircond-repairs
@@ -263,8 +273,10 @@ export const posts: BlogPost[] = [
   officeAircondFilterDuty, // office-aircond-filter-duty
   officeAircondServiceKl, // office-aircond-service-kl
   oneBigUnitVsTwoSmallUnits, // one-big-unit-vs-two-small-units
+  openFrontShopAircond, // open-front-shop-aircond
   paidDiagnosticVsFreeQuotation, // paid-diagnostic-vs-free-quotation
   panasonicVsMidea, // panasonic-vs-midea
+  partitionedRoomAircond, // partitioned-room-aircond
   pcbRepairVsReplace, // pcb-repair-vs-replace
   petsAndAircondFilters, // pets-and-aircond-filters
   pipeInsulationSweating, // pipe-insulation-sweating

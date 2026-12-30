@@ -348,7 +348,7 @@ footer, sitemap and the quote form) and a non-blocking consent strip for
   live guides with the rows each one uses, the four wave-2 candidates dropped as
   duplicates of arguments the site already makes, and the boundary drawn against
   the eight pricing posts that already existed.
-- **Evergreen guides (Wave 7)**: 117 → **144 posts** on the way to the 150 the
+- **Evergreen guides (Wave 7)**: 117 → **150 posts**, which is the target the
   architecture calls for. The four that opened it are the first pages on the
   site about **the mechanism and the installation** rather than a symptom: how
   the loop works and why the outdoor half is half the machine, the nitrogen and
@@ -369,10 +369,13 @@ footer, sitemap and the quote form) and a non-blocking consent strip for
   still warm, how often it should be allowed to cycle, where the head belongs,
   whether the remote is even speaking, what a smart plug can and cannot do,
   what to have ready before a visit, and what to check before paying for a
-  secondhand unit.
+  secondhand unit. Then the last six: what a split can hold against an open
+  shopfront, who switches the office air-cond off, what an inverter is doing at
+  3am, the one-page record that makes every repair cheaper, the wall somebody
+  built through the room, and the hatch above a cassette.
   [docs/seo/guide-programme.md](docs/seo/guide-programme.md) records the target,
   the five rules every guide obeys, and every batch with the check each one
-  teaches. Six posts remain to the 150.
+  teaches. The programme is complete: **150 posts**, 2,592 URLs.
 - **Thin-page sweep**: every content family clears the locale word floor
   (EN 700 / MS 600 / ZH 900 CJK) — HP single pages, sub-locations, brand × area,
   the area hub, the blog topic hubs, about, contact, the paged archive and, since
