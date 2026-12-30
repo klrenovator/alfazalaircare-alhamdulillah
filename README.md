@@ -332,6 +332,20 @@ footer, sitemap and the quote form) and a non-blocking consent strip for
   8th, Deepavali on 28 October.
   [docs/seo/seasonal-cluster.md](docs/seo/seasonal-cluster.md) records the eight
   windows, the date sources, the prices used and the internal-linking changes.
+- **Price guides (Wave 6)**: four pricing post → **twelve URLs**, each starting
+  from a decision the reader is already trying to make — the cassette tray, the
+  cause of a full drain tray, the failing part, the extras on an invoice — and
+  answering it with rows that are already published before handing over to the
+  selling page. No new numbers, no second canonical and no competing
+  `/pricing/*` family: a page whose only content is a rate card competes with
+  `/services/*` for the same query, and the area price block stays at ten areas
+  because the same table behind 91 headings is filler. The extras guide is also
+  where the negatives are written down — no travel surcharge, no admin fee, no
+  seasonal premium.
+  [docs/seo/pricing-depth.md](docs/seo/pricing-depth.md) records the three
+  shapes the owner chose between, the two that were rejected and why, the four
+  live guides with the rows each one uses, and the boundary drawn against the
+  eight pricing posts that already existed.
 - **Thin-page sweep**: every content family clears the locale word floor
   (EN 700 / MS 600 / ZH 900 CJK) — HP single pages, sub-locations, brand × area,
   the area hub, the blog topic hubs, about, contact, the paged archive and, since

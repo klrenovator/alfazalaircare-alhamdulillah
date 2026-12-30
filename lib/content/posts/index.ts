@@ -27,6 +27,7 @@ import aircondInstallationCostGuide from "./aircond-installation-cost-guide";
 import aircondInstallationMistakes from "./aircond-installation-mistakes";
 import aircondInstallationOccupiedBuilding from "./aircond-installation-occupied-building";
 import aircondInstallationTimeline from "./aircond-installation-timeline";
+import aircondInvoiceExtrasExplained from "./aircond-invoice-extras-explained";
 import aircondLifespanMalaysia from "./aircond-lifespan-malaysia";
 import aircondMaintenanceBudgetPerBuilding from "./aircond-maintenance-budget-per-building";
 import aircondMaintenanceChecklist from "./aircond-maintenance-checklist";
@@ -36,6 +37,7 @@ import aircondNotColdAfterService from "./aircond-not-cold-after-service";
 import aircondNotColdCauses from "./aircond-not-cold-causes";
 import aircondOldUnitDisposal from "./aircond-old-unit-disposal";
 import aircondOutdoorUnitPlacement from "./aircond-outdoor-unit-placement";
+import aircondPartsRepairPriceGuide from "./aircond-parts-repair-price-guide";
 import aircondPipingConcealedVsExposed from "./aircond-piping-concealed-vs-exposed";
 import aircondRemoteGuide from "./aircond-remote-guide";
 import aircondRentalAirbnbServicing from "./aircond-rental-airbnb-servicing";
@@ -49,6 +51,7 @@ import aircondTrippingBreaker from "./aircond-tripping-breaker";
 import aircondTroubleshootingGuide from "./aircond-troubleshooting-guide";
 import aircondUsedHomeChecklist from "./aircond-used-home-checklist";
 import aircondWarrantyGuide from "./aircond-warranty-guide";
+import aircondWaterLeakRepairCost from "./aircond-water-leak-repair-cost";
 import aircondWaterLeakingCauses from "./aircond-water-leaking-causes";
 import authorisedServiceCentreVsIndependent from "./authorised-service-centre-vs-independent";
 import bestAircondBrandsMalaysia2026 from "./best-aircond-brands-malaysia-2026";
@@ -61,6 +64,7 @@ import cassetteAircondDrainPumpFailure from "./cassette-aircond-drain-pump-failu
 import cassetteAircondRattlingAfterService from "./cassette-aircond-rattling-after-service";
 import cassetteWashVsOverhaul from "./cassette-wash-vs-overhaul";
 import ceilingCassette1Way2Way4Way from "./ceiling-cassette-1-way-2-way-4-way";
+import ceilingCassetteAircondPriceGuide from "./ceiling-cassette-aircond-price-guide";
 import ceilingCassetteServicing from "./ceiling-cassette-servicing";
 import cheapAircondServiceVouchersAndAds from "./cheap-aircond-service-vouchers-and-ads";
 import chemicalWashVsBasicService from "./chemical-wash-vs-basic-service";
@@ -140,6 +144,7 @@ export const posts: BlogPost[] = [
   aircondInstallationMistakes, // aircond-installation-mistakes
   aircondInstallationOccupiedBuilding, // aircond-installation-occupied-building
   aircondInstallationTimeline, // aircond-installation-timeline
+  aircondInvoiceExtrasExplained, // aircond-invoice-extras-explained
   aircondLifespanMalaysia, // aircond-lifespan-malaysia
   aircondMaintenanceBudgetPerBuilding, // aircond-maintenance-budget-per-building
   aircondMaintenanceChecklist, // aircond-maintenance-checklist
@@ -149,6 +154,7 @@ export const posts: BlogPost[] = [
   aircondNotColdCauses, // aircond-not-cold-causes
   aircondOldUnitDisposal, // aircond-old-unit-disposal
   aircondOutdoorUnitPlacement, // aircond-outdoor-unit-placement
+  aircondPartsRepairPriceGuide, // aircond-parts-repair-price-guide
   aircondPipingConcealedVsExposed, // aircond-piping-concealed-vs-exposed
   aircondRemoteGuide, // aircond-remote-guide
   aircondRentalAirbnbServicing, // aircond-rental-airbnb-servicing
@@ -162,6 +168,7 @@ export const posts: BlogPost[] = [
   aircondTroubleshootingGuide, // aircond-troubleshooting-guide
   aircondUsedHomeChecklist, // aircond-used-home-checklist
   aircondWarrantyGuide, // aircond-warranty-guide
+  aircondWaterLeakRepairCost, // aircond-water-leak-repair-cost
   aircondWaterLeakingCauses, // aircond-water-leaking-causes
   authorisedServiceCentreVsIndependent, // authorised-service-centre-vs-independent
   bestAircondBrandsMalaysia2026, // best-aircond-brands-malaysia-2026
@@ -174,6 +181,7 @@ export const posts: BlogPost[] = [
   cassetteAircondRattlingAfterService, // cassette-aircond-rattling-after-service
   cassetteWashVsOverhaul, // cassette-wash-vs-overhaul
   ceilingCassette1Way2Way4Way, // ceiling-cassette-1-way-2-way-4-way
+  ceilingCassetteAircondPriceGuide, // ceiling-cassette-aircond-price-guide
   ceilingCassetteServicing, // ceiling-cassette-servicing
   cheapAircondServiceVouchersAndAds, // cheap-aircond-service-vouchers-and-ads
   chemicalWashVsBasicService, // chemical-wash-vs-basic-service
