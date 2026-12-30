@@ -75,29 +75,47 @@ The sealed-room guide is deliberately not a health page — it says plainly that
 persistent headaches are a doctor's question, because a wash is an easy thing to
 sell to somebody who needs a window open.
 
-## Batch 3 — specified
+## Batch 3 — eight live
 
-| Planned post | The question |
-| --- | --- |
-| `aircond-long-vacancy` | What do you do with a unit in a flat nobody is living in? |
-| `pets-and-aircond-filters` | Hair, dander and a cadence that is not annual |
-| `nameplate-reading` | How to read the plate on the indoor unit: capacity, refrigerant, current |
-| `fan-vs-aircond-cost` | When a ceiling fan is enough, in ringgit |
-| `elderly-and-heat` | Cooling a room for somebody who does not feel the heat |
-| `drain-slope-and-trap` | Why the drain must fall, and what gurgling means |
-| `door-and-window-gaps` | Why the room will not hold its temperature |
-| `aircond-running-continuously` | Is it fine to run a unit 24 hours, as shops do? |
+The batch that took the site from 129 to **137 posts**. Three of the eight were
+renamed from the spec so the slug carries the category word a reader would
+search with (`aircond-nameplate-reading`, `ceiling-fan-vs-aircond-cost`,
+`aircond-drain-slope-and-trap`).
+
+| Post | The question | The check it teaches |
+| --- | --- | --- |
+| `aircond-long-vacancy` | What do you do with a unit in a flat nobody is living in? | Idle is not safe — no self-dry cycle, so residual moisture is a growth medium; the pre-departure fan-only thirty minutes, and the return ritual of a torch on the coil and a look at the outdoor grille for nests |
+| `pets-and-aircond-filters` | Why does a home with animals need a different cadence? | Two-weekly rinses and a wash every six months; the felt on the coil face and the blower wheel, which a filter cannot catch |
+| `aircond-nameplate-reading` | What does the plate on the side of the machine say? | Four lines — capacity in the HP band, refrigerant, rated current, model code — and why a photo of the plate turns an estimate into a quotation |
+| `ceiling-fan-vs-aircond-cost` | When is a fan enough? | A fan moves air and removes neither heat nor water; 25 °C plus a fan on low beats 22 °C with no fan on both comfort and running cost |
+| `elderly-and-heat` | How do you cool a room for somebody who does not feel the heat? | A thermometer at sitting height read at 3pm, 8pm and 2am — the person is the wrong instrument, and the overnight reading is the ignored one |
+| `aircond-drain-slope-and-trap` | Why must the drain fall, and what does gurgling mean? | One centimetre per metre, continuously; the cup-of-water test; a level section is worse than a shallow one |
+| `door-and-window-gaps` | Why will the room not hold its temperature? | A torch at the door and window edges on a still day; the gap under a bedroom door is often the largest uncontrolled opening in the room |
+| `aircond-running-continuously` | "It never stops" — which of the three is it? | The air-out temperature drop separates them: 8–10 °C is a healthy machine that the room is beating, 3–4 °C is a machine that needs a fault-find |
+
+Three editorial points worth keeping:
+
+- **The batch deliberately contains two pages that end in "not our work".**
+  Door and window seals are a hardware-shop purchase, and the elderly page
+  stops where medicine starts. Both say so in the body, not in a footnote.
+- **`aircond-running-continuously` reframes the complaint rather than the
+  machine.** Three different things are said with one sentence, and two of the
+  three are normal; the page's whole value is the separation.
+- **`ceiling-fan-vs-aircond-cost` carries no tariff figure.** The electricity
+  guides already do the arithmetic; this page is about which machine runs at
+  all, so the two do not compete for the same query.
 
 ## Status
 
-Batches 1–2b: twelve posts, thirty-six URLs, **129 posts, 2,526 sitemap URLs**,
-23/23 QA gates exit 0, quality 98.0 average / 100 median / 0 blocked, 0
-duplicate titles or descriptions, 0 orphans.
+Batches 1–3: twenty posts, sixty URLs, **137 posts, 2,550 sitemap URLs**, 23/23
+QA gates exit 0, quality 98.0 average / 100 median / 0 blocked, 0 duplicate
+titles or descriptions, 0 orphans, 283 inbound non-blog links (median 1, max 19).
 
-Two gates caught things worth recording: `post-links.mjs` failed on two posts
-that declared only one `related` service, so each gained a second real one
-(sleep mode → maintenance, sealed room → chemical wash). And two heroes were
-regenerated on inspection — one had returned a window unit, which this site
-does not service, and one had a badge moulded into the casing.
+Gates caught three things worth recording across the four batches:
+`post-links.mjs` failed on four posts that declared only one `related` service,
+so each gained a second real one; a `related.posts` key was written to a slug
+that did not exist twice, which the link gate found; and three heroes were
+regenerated on inspection — one window unit, one moulded badge, and one drain
+photographed running *level*, which is the exact fault the article describes.
 
-Remaining to the 150 target: **21 posts**, starting with the eight in batch 3.
+Remaining to the 150 target: **13 posts**, batch 4 not yet specified.
