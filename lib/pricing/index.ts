@@ -259,8 +259,7 @@ export const installationInclusions: Record<"en" | "ms" | "zh", string[]> = {
     "Up to 7 ft electrical wiring, indoor unit to the power switch",
     "Up to 7 ft PVC casing on the wire run, indoor unit to switch",
     "Up to 7 ft copper casing on the copper, wire and insulation run, indoor unit to outdoor unit",
-    "Up to 10 ft drain pipe, with fall",
-    "Up to 10 ft drain pipe insulation",
+    "Up to 10 ft drain pipe, with fall — the drain is bare pipe, no insulation and no casing",
   ],
   ms: [
     "Braket luar standard, dipasang pada dinding standard",
@@ -269,8 +268,7 @@ export const installationInclusions: Record<"en" | "ms" | "zh", string[]> = {
     "Pendawaian elektrik sehingga 7 kaki, unit dalam ke suis kuasa",
     "Sarung PVC sehingga 7 kaki pada laluan wayar, unit dalam ke suis",
     "Sarung tembaga sehingga 7 kaki pada laluan tembaga, wayar dan penebat, unit dalam ke unit luar",
-    "Paip saliran sehingga 10 kaki, dengan cerun",
-    "Penebat paip saliran sehingga 10 kaki",
+    "Paip saliran sehingga 10 kaki, dengan cerun — paip kosong, tanpa penebat dan tanpa sarung",
   ],
   zh: [
     "标准室外挂架，固定在标准墙面",
@@ -279,15 +277,14 @@ export const installationInclusions: Record<"en" | "ms" | "zh", string[]> = {
     "电线最多 7 英尺（室内机至电源开关）",
     "电线线槽最多 7 英尺（室内机至开关）",
     "铜管线槽最多 7 英尺，包覆铜管、电线与保温（室内机至室外机）",
-    "排水管最多 10 英尺，含坡度",
-    "排水管保温最多 10 英尺",
+    "排水管最多 10 英尺，含坡度 —— 光管一条，不包保温、不加线槽",
   ],
 };
 
 export const installationExtrasNote: Record<"en" | "ms" | "zh", string> = {
-  en: "The casing is not an upsell: the wire casing and the copper casing are each free up to the same 7 ft as the cable and pipe they cover. The drain pipe carries no casing on either side — it is clipped or run beside the copper, and its 10 ft of pipe and insulation is what the price covers. Work beyond those lengths — extra copper, extra cable, extra casing or trunking, wall hacking, a second bracket, lifting equipment — is quoted per foot or per job, on the approved rows, before work starts. No open-ended promise, no surprise bill.",
-  ms: "Sarung bukan caj tambahan: sarung wayar dan sarung tembaga masing-masing percuma sehingga 7 kaki yang sama dengan kabel dan paip yang disarungnya. Paip saliran tidak bersarung di kedua-dua sisi — ia diklip atau dilalukan di sisi tembaga, dan yang diliputi harga ialah 10 kaki paip serta penebatnya. Kerja melebihi panjang itu — tembaga tambahan, kabel tambahan, sarung atau trunking tambahan, pemecahan dinding, braket kedua, peralatan angkat — disebut harga setiap kaki atau setiap kerja, mengikut baris yang diluluskan, sebelum kerja bermula. Tiada janji terbuka, tiada bil mengejut.",
-  zh: "线槽不是追加销售：电线线槽与铜管线槽，各自免费到与所包覆电缆、铜管相同的 7 英尺。排水管两侧都不加线槽 —— 它靠管夹固定或与铜管并排走，价格覆盖的是 10 英尺管身与保温。超出这些长度的工程 —— 额外铜管、额外电线、线槽或桥架、打墙、第二个挂架、吊装设备 —— 会在动工前按尺或按项、依照核准价目报价。没有无限承诺，也不会出现意外账单。",
+  en: "The casing is not an upsell: the wire casing and the copper casing are each free up to the same 7 ft as the cable and pipe they cover. The drain pipe is bare pipe: no insulation and no casing on either side. It is clipped or run beside the copper, and all the price covers is its 10 ft. Work beyond those lengths — extra copper, extra cable, extra casing or trunking, wall hacking, a second bracket, lifting equipment — is quoted per foot or per job, on the approved rows, before work starts. No open-ended promise, no surprise bill.",
+  ms: "Sarung bukan caj tambahan: sarung wayar dan sarung tembaga masing-masing percuma sehingga 7 kaki yang sama dengan kabel dan paip yang disarungnya. Paip saliran ialah paip kosong: tiada penebat dan tiada sarung di kedua-dua sisi. Ia diklip atau dilalukan di sisi tembaga, dan yang diliputi harga hanyalah 10 kaki paipnya. Kerja melebihi panjang itu — tembaga tambahan, kabel tambahan, sarung atau trunking tambahan, pemecahan dinding, braket kedua, peralatan angkat — disebut harga setiap kaki atau setiap kerja, mengikut baris yang diluluskan, sebelum kerja bermula. Tiada janji terbuka, tiada bil mengejut.",
+  zh: "线槽不是追加销售：电线线槽与铜管线槽，各自免费到与所包覆电缆、铜管相同的 7 英尺。排水管就是一条光管：两侧都不包保温、不加线槽。它靠管夹固定或与铜管并排走，价格覆盖的只是这 10 英尺管身。超出这些长度的工程 —— 额外铜管、额外电线、线槽或桥架、打墙、第二个挂架、吊装设备 —— 会在动工前按尺或按项、依照核准价目报价。没有无限承诺，也不会出现意外账单。",
 };
 
 /* ── Calculated packages ──────────────────────────────────────────────────── */

@@ -43,7 +43,7 @@ export const whatsIncludedCopy: Record<Locale, WhatsIncludedCopy> = {
     lead: "Every installation and service price on this site is a row from the owner's approved list. This page shows what each row covers in a standard job: the free lengths, the bracket, the switch, the casing, and the per-foot rate for anything beyond them — so two quotes can be compared line by line instead of by the first number.",
     paragraphs: [
       "A low headline is easy to print. RM 199 for a standard installation is a real number on some adverts, and it is almost always a price for the labour alone, with the copper, casing, bracket and switch arriving on the final bill as extras. Nothing about that is illegal — it is simply a different scope, and it is impossible to see from the advert.",
-      "Our approach is to publish the scope first and the number second. A wall-mounted 1.0–1.5 HP installation is RM 360, and that RM 360 covers the list below: up to 7 ft of copper, up to 7 ft of wiring with its PVC casing, up to 7 ft of copper casing over the copper and insulation, up to 10 ft of drain pipe and insulation, the outdoor bracket, the power switch, vacuum, pressure test and commissioning. What is beyond those lengths has a published rate per foot, quoted before drilling starts.",
+      "Our approach is to publish the scope first and the number second. A wall-mounted 1.0–1.5 HP installation is RM 360, and that RM 360 covers the list below: up to 7 ft of copper, up to 7 ft of wiring with its PVC casing, up to 7 ft of copper casing over the copper and insulation, up to 10 ft of drain pipe (bare — the drain is not insulated or cased), the outdoor bracket, the power switch, vacuum, pressure test and commissioning. What is beyond those lengths has a published rate per foot, quoted before drilling starts.",
       "That is also why we do not price a service as an average. A chemical wash is RM 160 for a 1.0–1.5 HP wall unit because that is the approved row, not because it is the number that wins a comparison — and the same row is what appears on the invoice.",
     ],
     tableHeading: "The standard run, item by item",
@@ -100,7 +100,7 @@ export const whatsIncludedCopy: Record<Locale, WhatsIncludedCopy> = {
       {
         question: "Why is your installation RM 360 when another advert says RM 199?",
         answer:
-          "Because the two prices cover different scopes. Our RM 360 includes up to 7 ft of copper, wiring and PVC casing, up to 10 ft of drain and insulation, the outdoor bracket, the power switch, vacuum, pressure test and commissioning. A RM 199 advert usually covers the mounting and the vacuum alone, with copper, casing, bracket and switch added on site. Compare the free lengths and the per-foot rates, not the headline.",
+          "Because the two prices cover different scopes. Our RM 360 includes up to 7 ft of copper, wiring and PVC casing, up to 10 ft of bare drain pipe, the outdoor bracket, the power switch, vacuum, pressure test and commissioning. A RM 199 advert usually covers the mounting and the vacuum alone, with copper, casing, bracket and switch added on site. Compare the free lengths and the per-foot rates, not the headline.",
       },
       {
         question: "What is the per-foot rate for copper beyond the free 7 ft?",
@@ -110,7 +110,7 @@ export const whatsIncludedCopy: Record<Locale, WhatsIncludedCopy> = {
       {
         question: "Is the casing really included, or is it an upsell?",
         answer:
-          "Included, in two separate lengths: 7 ft of PVC casing on the wire run from the indoor unit to the switch, and 7 ft of copper casing over the copper, wire and insulation from the indoor unit to the outdoor unit. The drain pipe carries no casing — it is clipped or run alongside — so its 10 ft is pipe and insulation only. Beyond 7 ft, the wire casing is RM 7 per foot and the copper casing is RM 15 per foot.",
+          "Included, in two separate lengths: 7 ft of PVC casing on the wire run from the indoor unit to the switch, and 7 ft of copper casing over the copper, wire and insulation from the indoor unit to the outdoor unit. The drain pipe is bare pipe — no insulation and no casing, clipped or run alongside — so its 10 ft is pipe and nothing else. Beyond 7 ft, the wire casing is RM 7 per foot and the copper casing is RM 15 per foot.",
       },
       {
         question: "Will the price change on the day of the visit?",
@@ -133,7 +133,7 @@ export const whatsIncludedCopy: Record<Locale, WhatsIncludedCopy> = {
     lead: "Setiap harga pemasangan dan servis di laman ini ialah baris daripada senarai lulusan pemilik. Halaman ini menunjukkan apa yang setiap baris liputi dalam kerja standard: panjang percuma, braket, suis, sarung, dan kadar setiap kaki untuk apa-apa melebihinya — supaya dua sebut harga boleh dibandingkan baris demi baris, bukan angka pertama.",
     paragraphs: [
       "Harga tajuk yang rendah mudah dicetak. RM 199 untuk pemasangan standard ialah angka sebenar pada sesetengah iklan, dan hampir selalu ia harga buruh sahaja, dengan tembaga, sarung, braket dan suis muncul sebagai caj tambahan pada bil akhir. Tiada apa-apa yang haram tentang itu — ia cuma skop yang berbeza, dan mustahil dilihat daripada iklan.",
-      "Pendekatan kami ialah terbitkan skop dahulu, angka kemudian. Pemasangan dinding 1.0–1.5 HP ialah RM 360, dan RM 360 itu meliputi senarai di bawah: sehingga 7 kaki tembaga, sehingga 7 kaki pendawaian dengan sarung PVC, sehingga 7 kaki sarung tembaga yang menutup tembaga dan penebat, sehingga 10 kaki paip saliran dan penebat, braket luar, suis kuasa, vakum, ujian tekanan dan pentauliahan. Yang melebihi panjang itu mempunyai kadar rasmi setiap kaki, disebut sebelum penggerudian bermula.",
+      "Pendekatan kami ialah terbitkan skop dahulu, angka kemudian. Pemasangan dinding 1.0–1.5 HP ialah RM 360, dan RM 360 itu meliputi senarai di bawah: sehingga 7 kaki tembaga, sehingga 7 kaki pendawaian dengan sarung PVC, sehingga 7 kaki sarung tembaga yang menutup tembaga dan penebat, sehingga 10 kaki paip saliran (kosong — saliran tidak bertebat dan tidak bersarung), braket luar, suis kuasa, vakum, ujian tekanan dan pentauliahan. Yang melebihi panjang itu mempunyai kadar rasmi setiap kaki, disebut sebelum penggerudian bermula.",
       "Sebab itu juga kami tidak meletakkan harga servis sebagai purata. Cuci kimia ialah RM 160 untuk unit dinding 1.0–1.5 HP kerana itulah baris yang diluluskan, bukan kerana ia angka yang menang perbandingan — dan baris yang sama itulah yang muncul pada invois.",
     ],
     tableHeading: "Larian standard, item demi item",
@@ -190,7 +190,7 @@ export const whatsIncludedCopy: Record<Locale, WhatsIncludedCopy> = {
       {
         question: "Mengapa pemasangan kami RM 360 sedangkan iklan lain RM 199?",
         answer:
-          "Kerana dua harga itu meliputi skop berbeza. RM 360 kami termasuk sehingga 7 kaki tembaga, sehingga 7 kaki pendawaian dengan sarung PVC, sehingga 7 kaki sarung tembaga yang menutup tembaga dan penebat, sehingga 10 kaki paip saliran dan penebat, braket luar, suis kuasa, vakum, ujian tekanan dan pentauliahan. Iklan RM 199 lazimnya meliputi pemasangan dan vakum sahaja, dengan tembaga, sarung, braket dan suis ditambah di tapak. Bandingkan panjang percuma dan kadar setiap kaki, bukan harga tajuk.",
+          "Kerana dua harga itu meliputi skop berbeza. RM 360 kami termasuk sehingga 7 kaki tembaga, sehingga 7 kaki pendawaian dengan sarung PVC, sehingga 7 kaki sarung tembaga yang menutup tembaga dan penebat, sehingga 10 kaki paip saliran (kosong — saliran tidak bertebat dan tidak bersarung), braket luar, suis kuasa, vakum, ujian tekanan dan pentauliahan. Iklan RM 199 lazimnya meliputi pemasangan dan vakum sahaja, dengan tembaga, sarung, braket dan suis ditambah di tapak. Bandingkan panjang percuma dan kadar setiap kaki, bukan harga tajuk.",
       },
       {
         question: "Berapa kadar setiap kaki untuk tembaga melebihi 7 kaki percuma?",
@@ -200,7 +200,7 @@ export const whatsIncludedCopy: Record<Locale, WhatsIncludedCopy> = {
       {
         question: "Adakah sarung benar-benar termasuk, atau ia jualan tambahan?",
         answer:
-          "Termasuk, dalam dua panjang berasingan: 7 kaki sarung PVC pada laluan wayar dari unit dalam ke suis, dan 7 kaki sarung tembaga yang menutup tembaga, wayar dan penebat dari unit dalam ke unit luar. Paip saliran tidak bersarung — ia diklip atau dilalukan di sisinya — jadi 10 kaki itu ialah paip dan penebat sahaja. Melebihi 7 kaki, sarung wayar RM 7 sekaki dan sarung tembaga RM 15 sekaki.",
+          "Termasuk, dalam dua panjang berasingan: 7 kaki sarung PVC pada laluan wayar dari unit dalam ke suis, dan 7 kaki sarung tembaga yang menutup tembaga, wayar dan penebat dari unit dalam ke unit luar. Paip saliran ialah paip kosong — tiada penebat, tiada sarung, diklip atau dilalukan di sisinya — jadi 10 kaki itu hanyalah paip. Melebihi 7 kaki, sarung wayar RM 7 sekaki dan sarung tembaga RM 15 sekaki.",
       },
       {
         question: "Adakah harga berubah pada hari lawatan?",
@@ -223,7 +223,7 @@ export const whatsIncludedCopy: Record<Locale, WhatsIncludedCopy> = {
     lead: "本站每一个安装与服务价格，都是业主核准价目表上的一行。这一页说明每一行在标准作业里到底包含什么：免费长度、挂架、开关、线槽，以及超出部分的每尺费率 —— 让两份报价能逐项对比，而不是只比第一个数字。",
     paragraphs: [
       "低价标题很好印。RM 199 的“标准安装”在某些广告上是真数字，但它几乎总是只算工钱，铜管、线槽、挂架和开关会在最后账单上作为追加出现。这不违法 —— 只是范围不同，而广告上根本看不出来。",
-      "我们的做法是先把范围写清楚，再报数字。壁挂 1.0–1.5 匹安装 RM 360，这 RM 360 覆盖下面的清单：铜管 7 英尺、电线连同 PVC 线槽 7 英尺、包覆铜管与保温的铜管线槽 7 英尺，排水管与保温各 10 英尺，室外挂架、电源开关、抽真空、压力测试与调试。超出这些长度的部分有公开的每尺费率，动工打孔前先报。",
+      "我们的做法是先把范围写清楚，再报数字。壁挂 1.0–1.5 匹安装 RM 360，这 RM 360 覆盖下面的清单：铜管 7 英尺、电线连同 PVC 线槽 7 英尺、包覆铜管与保温的铜管线槽 7 英尺，排水管 10 英尺（光管 —— 排水既不包保温也不加线槽），室外挂架、电源开关、抽真空、压力测试与调试。超出这些长度的部分有公开的每尺费率，动工打孔前先报。",
       "这也是我们不用“平均价”报服务的原因。1.0–1.5 匹壁挂机的化学清洗是 RM 160，因为那是核准的一行，不是因为它比较容易赢得比较 —— 而最终出现在发票上的，也是同一行。",
     ],
     tableHeading: "标准走法，逐项列出",
@@ -277,7 +277,7 @@ export const whatsIncludedCopy: Record<Locale, WhatsIncludedCopy> = {
       {
         question: "为什么你们安装要 RM 360，别的广告写 RM 199？",
         answer:
-          "因为两个价格覆盖的范围不同。我们的 RM 360 包含铜管 7 英尺、电线连同 PVC 线槽 7 英尺、包覆铜管与保温的铜管线槽 7 英尺，排水管与保温各 10 英尺，室外挂架、电源开关、抽真空、压力测试与调试。RM 199 的广告通常只含挂机与抽真空，铜管、线槽、挂架与开关到现场再加。要比的是免费长度和每尺费率，不是标题价。",
+          "因为两个价格覆盖的范围不同。我们的 RM 360 包含铜管 7 英尺、电线连同 PVC 线槽 7 英尺、包覆铜管与保温的铜管线槽 7 英尺，排水管 10 英尺（光管 —— 排水既不包保温也不加线槽），室外挂架、电源开关、抽真空、压力测试与调试。RM 199 的广告通常只含挂机与抽真空，铜管、线槽、挂架与开关到现场再加。要比的是免费长度和每尺费率，不是标题价。",
       },
       {
         question: "超出免费 7 英尺的铜管，每尺多少钱？",
@@ -287,7 +287,7 @@ export const whatsIncludedCopy: Record<Locale, WhatsIncludedCopy> = {
       {
         question: "线槽真的包含，还是又一项追加？",
         answer:
-          "包含，分两段：从室内机到开关的电线线槽 7 英尺，以及包覆铜管、电线与保温、从室内机到室外机的铜管线槽 7 英尺。排水管不加线槽 —— 它用管夹固定或与铜管并排走 —— 所以那 10 英尺只有管身与保温。超过 7 英尺后，电线线槽每尺 RM 7，铜管线槽每尺 RM 15。",
+          "包含，分两段：从室内机到开关的电线线槽 7 英尺，以及包覆铜管、电线与保温、从室内机到室外机的铜管线槽 7 英尺。排水管就是一条光管 —— 不包保温、不加线槽，用管夹固定或与铜管并排走 —— 所以那 10 英尺只有管身。超过 7 英尺后，电线线槽每尺 RM 7，铜管线槽每尺 RM 15。",
       },
       {
         question: "上门当天价格会变吗？",

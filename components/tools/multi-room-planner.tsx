@@ -50,7 +50,7 @@ const copy = {
     includedTitle: "Included per unit",
     included: [
       "Up to 7 ft copper and wiring, each with its casing",
-      "Up to 10 ft drain pipe and insulation — no casing on the drain",
+      "Up to 10 ft drain pipe — bare, no insulation and no casing",
       "Standard outdoor bracket and one power switch",
       "Vacuum, pressure test and a recorded temperature split",
     ],
@@ -94,7 +94,7 @@ const copy = {
     includedTitle: "Termasuk setiap unit",
     included: [
       "Tembaga dan pendawaian sehingga 7 kaki, masing-masing dengan sarungnya",
-      "Paip saliran dan penebat sehingga 10 kaki — tiada sarung pada saliran",
+      "Paip saliran sehingga 10 kaki — kosong, tanpa penebat dan tanpa sarung",
       "Braket luar standard dan satu suis kuasa",
       "Vakum, ujian tekanan dan bacaan suhu direkod",
     ],
@@ -138,7 +138,7 @@ const copy = {
     includedTitle: "每台包含",
     included: [
       "铜管与电线各 7 英尺，各含线槽",
-      "排水管与保温最多 10 英尺 —— 排水管不加线槽",
+      "排水管最多 10 英尺 —— 光管，不包保温、不加线槽",
       "标准室外挂架与一个电源开关",
       "抽真空、压力测试并记录进出风温差",
     ],
