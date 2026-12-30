@@ -17,6 +17,21 @@ const BASE = "http://127.0.0.1:3310";
 
 const SITE = "https://www.alfazalaircare.com";
 
+/**
+ * Every URL the site publishes, fetched once.
+ *
+ * The fault list and the brand list below are derived from this rather than
+ * typed out. They were samples before — the twelve most common faults and two
+ * brands — and when two guides were placed only on pages outside the sample
+ * this gate called them unreachable. They were reachable; the sample was the
+ * thing that was wrong. All 33 fault pages and all 21 brand pages carry a guide
+ * block, so all of them are now checked, and the lists cannot drift again.
+ */
+const sitemapXml = await (await fetch(`${BASE}/sitemap.xml`)).text();
+const sitemapPaths = (sitemapXml.match(/<loc>[^<]+<\/loc>/g) || []).map((loc) =>
+  loc.replace(/<\/?loc>/g, "").replace(SITE, ""),
+);
+
 const servicePaths = [
   "/services/installation",
   "/services/servicing",
@@ -29,20 +44,7 @@ const servicePaths = [
   "/services/commercial",
 ];
 
-const problemPaths = [
-  "/problems/not-cooling",
-  "/problems/water-leaking",
-  "/problems/not-turning-on",
-  "/problems/noisy",
-  "/problems/bad-smell",
-  "/problems/freezing",
-  "/problems/weak-airflow",
-  "/problems/compressor",
-  "/problems/pcb",
-  "/problems/remote",
-  "/problems/switching-off",
-  "/problems/tripping",
-];
+const problemPaths = sitemapPaths.filter((url) => /^\/problems\/[a-z0-9-]+$/.test(url));
 
 const judgementPaths = [
   ["pricing", "/pricing"],
@@ -63,6 +65,11 @@ const judgementPaths = [
   ["unit", "/wall-mounted-aircond-servicing/basic-servicing"],
   ["unit", "/ceiling-cassette-aircond-servicing/chemical-wash"],
 ];
+
+// Every brand page, on top of the two named above.
+for (const url of sitemapPaths.filter((path) => /^\/brands\/[a-z0-9-]+$/.test(path))) {
+  if (!judgementPaths.some(([, path]) => path === url)) judgementPaths.push(["brand", url]);
+}
 
 /** Phase 7 articles — the twelve that must be reachable from selling pages. */
 const phase7 = [
@@ -124,8 +131,7 @@ for (const path of problemPaths) await check("problem", path, 2);
 for (const [kind, path] of judgementPaths) await check(kind, path, kind === "home" ? 3 : 2);
 
 // The blog index and the twelve topic hubs are allowed to be blog pages.
-const sitemap = await (await fetch(BASE + "/sitemap.xml")).text();
-for (const loc of sitemap.match(/<loc>[^<]+<\/loc>/g) || []) {
+for (const loc of sitemapXml.match(/<loc>[^<]+<\/loc>/g) || []) {
   const url = loc.replace(/<\/?loc>/g, "").replace(SITE, "");
   if (/^\/(?:ms\/|zh\/)?blog\//.test(url)) blogPaths.add(url.replace(/^\/(ms|zh)\//, "/"));
 }

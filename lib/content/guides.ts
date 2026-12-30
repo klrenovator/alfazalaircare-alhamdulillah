@@ -177,22 +177,57 @@ function allocate() {
   // Guarantee: every guide reachable from a selling page, the Phase 7 twelve
   // from two, even if a page runs a few links longer.
   const boost = new Set<string>(PHASE_7);
-  for (const post of posts) {
+  const serviceSlots = slots.filter((slot) => slot.id.startsWith("service:"));
+
+  /** How closely a slot's own list ranks this post — lower is a better fit. */
+  const fit = (slot: (typeof slots)[number], post: BlogPost) =>
+    slot.entries.find((entry) => entry.post === post)?.weight ?? Number.MAX_SAFE_INTEGER;
+
+  /**
+   * Three passes, widening each time.
+   *
+   *   roomy   — inside the overflow cap, emptiest page first (the original rule);
+   *   service — service pages only, ignoring the cap, emptiest then closest;
+   *   closest — any page, the one the post belongs to most closely.
+   *
+   * The archive outgrew what twenty-one pages can absorb inside the overflow
+   * allowance: two guides ended up with no non-blog inbound link at all, and a
+   * flat "closest page, no cap" fallback parked them on a low-traffic fault page
+   * instead of a selling page. `.qa/guides.mjs` caught both on the seasonal
+   * wave. A guide nobody links to is unreachable, and one extra link on a
+   * relevant service page is the cheaper of the two problems.
+   */
+  function place(
+    post: BlogPost,
+    pool: typeof slots,
+    mode: "roomy" | "service" | "closest",
+  ) {
     const target = boost.has(post.slug) ? 2 : 1;
     while ((placements.get(post.slug) ?? 0) < target) {
-      const home = slots
-        .filter(
-          (slot) =>
-            allocations.get(slot.id)!.length < slot.cap + OVERFLOW &&
-            !allocations.get(slot.id)!.includes(post) &&
-            slot.entries.some((entry) => entry.post === post),
-        )
-        .sort((a, b) => allocations.get(a.id)!.length - allocations.get(b.id)!.length)[0];
-      if (!home) break;
-      allocations.get(home.id)!.push(post);
+      const homes = pool.filter(
+        (slot) =>
+          !allocations.get(slot.id)!.includes(post) &&
+          slot.entries.some((entry) => entry.post === post) &&
+          (mode !== "roomy" || allocations.get(slot.id)!.length < slot.cap + OVERFLOW),
+      );
+      if (homes.length === 0) return;
+      homes.sort((a, b) => {
+        if (mode === "closest") return fit(a, post) - fit(b, post);
+        if (mode === "service")
+          return (
+            allocations.get(a.id)!.length - allocations.get(b.id)!.length ||
+            fit(a, post) - fit(b, post)
+          );
+        return allocations.get(a.id)!.length - allocations.get(b.id)!.length;
+      });
+      allocations.get(homes[0].id)!.push(post);
       bump(post);
     }
   }
+
+  for (const post of posts) place(post, slots, "roomy");
+  for (const post of posts) place(post, serviceSlots, "service");
+  for (const post of posts) place(post, slots, "closest");
 }
 
 allocate();

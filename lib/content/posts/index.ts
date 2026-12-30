@@ -64,19 +64,26 @@ import ceilingCassetteServicing from "./ceiling-cassette-servicing";
 import cheapAircondServiceVouchersAndAds from "./cheap-aircond-service-vouchers-and-ads";
 import chemicalWashVsBasicService from "./chemical-wash-vs-basic-service";
 import chemicalWashVsOverhaul from "./chemical-wash-vs-overhaul";
+import chineseNewYearAircondServiceDeadline from "./chinese-new-year-aircond-service-deadline";
 import commercialAircondAmcMalaysia from "./commercial-aircond-amc-malaysia";
 import commercialHvacMaintenance from "./commercial-hvac-maintenance";
 import commercialVsResidentialAircondService from "./commercial-vs-residential-aircond-service";
 import condoAircondInstallationRules from "./condo-aircond-installation-rules";
 import daikinVsPanasonic from "./daikin-vs-panasonic";
+import decemberAircondBillHighestOfTheYear from "./december-aircond-bill-highest-of-the-year";
+import deepavaliAircondServiceBeforeTheRains from "./deepavali-aircond-service-before-the-rains";
 import diyCleaningVsChemicalWash from "./diy-cleaning-vs-chemical-wash";
 import drainPumpVsGravityDrain from "./drain-pump-vs-gravity-drain";
 import emergencyAircondRepair from "./emergency-aircond-repair";
+import hariRayaAircondBeforeYouBalikKampung from "./hari-raya-aircond-before-you-balik-kampung";
+import hazeSeasonAircondFilterCadence from "./haze-season-aircond-filter-cadence";
 import highPressureChemicalWash from "./high-pressure-chemical-wash";
+import hotDryWeeksAircondUnderStrain from "./hot-dry-weeks-aircond-under-strain";
 import howOftenToServiceAircond from "./how-often-to-service-aircond";
 import inverterVsNonInverterAircond from "./inverter-vs-non-inverter-aircond";
 import landlordOrTenantAircondRepairs from "./landlord-or-tenant-aircond-repairs";
 import mitsubishiElectricVsDaikin from "./mitsubishi-electric-vs-daikin";
+import monsoonAircondPreparationMalaysia from "./monsoon-aircond-preparation-malaysia";
 import newAircondNotColdFirstMonth from "./new-aircond-not-cold-first-month";
 import newInstallVsRelocation from "./new-install-vs-relocation";
 import officeAircondFilterDuty from "./office-aircond-filter-duty";
@@ -89,6 +96,7 @@ import r22KeepRetrofitOrReplace from "./r22-keep-retrofit-or-replace";
 import r32VsR410a from "./r32-vs-r410a";
 import reduceAircondElectricityBill from "./reduce-aircond-electricity-bill";
 import refrigerantR32R410aR22 from "./refrigerant-r32-r410a-r22";
+import schoolReopensAircondInTheStudyRoom from "./school-reopens-aircond-in-the-study-room";
 import shophouseInverterVsNonInverter from "./shophouse-inverter-vs-non-inverter";
 import shoplotOfficeAircondInstallation from "./shoplot-office-aircond-installation";
 import signsAircondNeedsOverhaul from "./signs-aircond-needs-overhaul";
@@ -163,19 +171,26 @@ export const posts: BlogPost[] = [
   cheapAircondServiceVouchersAndAds, // cheap-aircond-service-vouchers-and-ads
   chemicalWashVsBasicService, // chemical-wash-vs-basic-service
   chemicalWashVsOverhaul, // chemical-wash-vs-overhaul
+  chineseNewYearAircondServiceDeadline, // chinese-new-year-aircond-service-deadline
   commercialAircondAmcMalaysia, // commercial-aircond-amc-malaysia
   commercialHvacMaintenance, // commercial-hvac-maintenance
   commercialVsResidentialAircondService, // commercial-vs-residential-aircond-service
   condoAircondInstallationRules, // condo-aircond-installation-rules
   daikinVsPanasonic, // daikin-vs-panasonic
+  decemberAircondBillHighestOfTheYear, // december-aircond-bill-highest-of-the-year
+  deepavaliAircondServiceBeforeTheRains, // deepavali-aircond-service-before-the-rains
   diyCleaningVsChemicalWash, // diy-cleaning-vs-chemical-wash
   drainPumpVsGravityDrain, // drain-pump-vs-gravity-drain
   emergencyAircondRepair, // emergency-aircond-repair
+  hariRayaAircondBeforeYouBalikKampung, // hari-raya-aircond-before-you-balik-kampung
+  hazeSeasonAircondFilterCadence, // haze-season-aircond-filter-cadence
   highPressureChemicalWash, // high-pressure-chemical-wash
+  hotDryWeeksAircondUnderStrain, // hot-dry-weeks-aircond-under-strain
   howOftenToServiceAircond, // how-often-to-service-aircond
   inverterVsNonInverterAircond, // inverter-vs-non-inverter-aircond
   landlordOrTenantAircondRepairs, // landlord-or-tenant-aircond-repairs
   mitsubishiElectricVsDaikin, // mitsubishi-electric-vs-daikin
+  monsoonAircondPreparationMalaysia, // monsoon-aircond-preparation-malaysia
   newAircondNotColdFirstMonth, // new-aircond-not-cold-first-month
   newInstallVsRelocation, // new-install-vs-relocation
   officeAircondFilterDuty, // office-aircond-filter-duty
@@ -188,6 +203,7 @@ export const posts: BlogPost[] = [
   r32VsR410a, // r32-vs-r410a
   reduceAircondElectricityBill, // reduce-aircond-electricity-bill
   refrigerantR32R410aR22, // refrigerant-r32-r410a-r22
+  schoolReopensAircondInTheStudyRoom, // school-reopens-aircond-in-the-study-room
   shophouseInverterVsNonInverter, // shophouse-inverter-vs-non-inverter
   shoplotOfficeAircondInstallation, // shoplot-office-aircond-installation
   signsAircondNeedsOverhaul, // signs-aircond-needs-overhaul

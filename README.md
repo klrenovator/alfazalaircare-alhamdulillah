@@ -321,6 +321,16 @@ footer, sitemap and the quote form) and a non-blocking consent strip for
   are reachable from the selling pages instead of only from `/blog`.
   `docs/seo/comparisons.md` records the rule, the twenty-four live pairs, the four angles still
   reserved, the four ideas dropped as duplicates, and the ducted comparison that was withdrawn.
+- **Seasonal cluster (Wave 5)**: 0 → **8 seasonal guides, 24 URLs** — the monsoon
+  (Nov–Mar), Chinese New Year, Hari Raya, Deepavali, December's bill, the hot dry
+  weeks, the school term and haze season. Each answers one window's question with
+  its own symptom table, five FAQs per locale and published price rows only, and
+  says plainly what it will not do to hit a date. Dates are verified, not
+  assumed: CNY 2027 on 6–7 February with the replacement holiday on the 8th
+  (Johor on the 9th), Hari Raya expected on 10 March after the sighting on the
+  8th, Deepavali on 28 October.
+  [docs/seo/seasonal-cluster.md](docs/seo/seasonal-cluster.md) records the eight
+  windows, the date sources, the prices used and the internal-linking changes.
 - **Thin-page sweep**: every content family clears the locale word floor
   (EN 700 / MS 600 / ZH 900 CJK) — HP single pages, sub-locations, brand × area,
   the area hub, the blog topic hubs, about, contact, the paged archive and, since
