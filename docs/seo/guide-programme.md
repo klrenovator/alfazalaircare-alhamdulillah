@@ -105,17 +105,52 @@ Three editorial points worth keeping:
   guides already do the arithmetic; this page is about which machine runs at
   all, so the two do not compete for the same query.
 
+## Batch 4a — seven live
+
+The first half of the run to 150, chosen as the seven questions the existing 137
+posts could not answer: what the machine is measuring, how often it should be
+allowed to cycle, where it should be hung, whether the remote is even speaking,
+what a plug can and cannot do, what to do before a visit, and what to check
+before paying for a secondhand unit.
+
+| Post | The question | The check it teaches |
+| --- | --- | --- |
+| `aircond-thermostat-and-sensor` | Why does the unit stop at 25 when the room is 28? | The display reads the return air near the ceiling, not the air at the bed; set two degrees lower and mix with a fan before ordering a part |
+| `compressor-short-cycling` | How often should a unit start and stop? | Fifteen to twenty minutes is normal; two to three is a fault, and the outdoor unit has four ordinary causes and one expensive one |
+| `indoor-unit-placement` | Where should the head go? | 15 cm above the return, throw across the room, a wall where the drain can fall — and the two placements we decline |
+| `aircond-remote-not-working` | Is it the remote or the unit? | The phone-camera test: an infrared emitter that flashes on camera is a working remote, and the fault is at the receiving end |
+| `smart-plug-and-aircond-timer` | Can a RM 40 plug cut the bill? | What a relay can do (on, off) against what a remote can do (setpoint, mode, timer) — and why cycling power can restart a compressor against pressure |
+| `prepare-for-service-visit` | What makes a visit worth more? | Access, a tap within hose distance, the isolator, the remote, and a written note of what the unit does at which hour |
+| `buying-a-used-aircond` | What do I check before paying? | That it cools while you watch, the plate's refrigerant, and the coil condition — plus the dismantle and install that turn a cheap unit into a normal one |
+
+Three editorial points worth keeping:
+
+- **`aircond-thermostat-and-sensor` is the page the whole "not cold enough"
+  cluster was missing.** Four earlier guides tell a reader to measure the
+  air-out drop; this one explains why the machine's own number disagrees with
+  the thermometer, which is the question behind most of those calls.
+- **`compressor-short-cycling` is deliberately a separation, not a diagnosis.**
+  Two of the three complaints people bring to it are normal behaviour, and the
+  page's job is to say which is which before anybody is billed for a visit.
+- **`smart-plug-and-aircond-timer` refuses the gadget.** It says a plug is a
+  convenience device and not an efficiency one, and it names the two things it
+  must never be used for — cycling a live compressor and feeding an
+  isolator-wired unit through an extension lead.
+
 ## Status
 
-Batches 1–3: twenty posts, sixty URLs, **137 posts, 2,550 sitemap URLs**, 23/23
-QA gates exit 0, quality 98.0 average / 100 median / 0 blocked, 0 duplicate
-titles or descriptions, 0 orphans, 283 inbound non-blog links (median 1, max 19).
+Batches 1–4a: twenty-seven posts, eighty-one URLs, **144 posts, 2,571 sitemap
+URLs**, 23/23 QA gates exit 0, quality 98.0 average / 100 median / 0 blocked, 0
+duplicate titles or descriptions, 0 orphans, 288 inbound non-blog links (median
+1, max 18).
 
-Gates caught three things worth recording across the four batches:
-`post-links.mjs` failed on four posts that declared only one `related` service,
-so each gained a second real one; a `related.posts` key was written to a slug
-that did not exist twice, which the link gate found; and three heroes were
-regenerated on inspection — one window unit, one moulded badge, and one drain
-photographed running *level*, which is the exact fault the article describes.
+Gates caught four things worth recording: `post-links.mjs` failed on six posts
+across the batches that declared a single `related` service; `tsc` rejected a
+service key (`relocation`) and a problem key (`noise`) that do not exist as
+RouteKeys, which is the cheap version of the same mistake; and three heroes were
+regenerated on inspection — a window unit, a moulded badge, and a drain
+photographed running level, which is the exact fault its article describes.
 
-Remaining to the 150 target: **13 posts**, batch 4 not yet specified.
+Remaining to the 150 target: **six posts** — the commercial pair (open-front
+shop, after-hours scheduling), the inverter-at-low-load page, capacity derating
+on a hot day, a service history record, and a partitioned room.

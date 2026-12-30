@@ -123,7 +123,7 @@ by the thin filter and the average-words calculation.
 
 ## Where it stands
 
-`phases.mjs`, all 2,550 sitemap URLs:
+`phases.mjs`, all 2,571 sitemap URLs:
 
 ```
 P2-systems  thin:0   P3-bulk  thin:0   P4-hp  thin:0   P5-segments  thin:0
