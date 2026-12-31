@@ -63,7 +63,7 @@ const copy = {
     faqTitle: "Questions we are asked before a booking",
     faqs: [
       { question: "Do you charge to come out and quote?", answer: "No. Within Kuala Lumpur and Selangor, travel time and access are inside the quotation — there is no separate call-out charge. The figure you are quoted before the visit is the figure on the invoice unless you agree to something extra in writing." },
-      { question: "How soon can you come?", answer: "Enquiries are answered during working hours, Monday to Sunday, 9am to 6pm, and coverage is confirmed when you book rather than promised in advance. A message sent after seven in the evening is answered the next working morning, so the earliest slot you can be offered is the next working day." },
+      { question: "How soon can you come?", answer: "Enquiries are answered during working hours, Monday to Sunday, 9am to 6pm, and coverage is confirmed when you book rather than promised in advance. A message sent after six in the evening is answered the next working morning, so the earliest slot you can be offered is the next working day." },
       { question: "Can I send photos instead of a description?", answer: "Yes, and it usually shortens the conversation. A photo of the indoor unit's label gives capacity and model; a photo of the outdoor unit shows whether the pipe run and clearance are workable. What a photo cannot show is access to a finished ceiling or a fault that only appears under load, which is why those jobs are quoted after a look." },
       { question: "Do you work on weekends?", answer: "Every day is a working day, including Sunday, 9am to 6pm — the same hours as our Google listing. If a unit is tripping or dripping into a ceiling, say so in the message — that is what moves a booking forward." },
     ],
@@ -112,7 +112,7 @@ const copy = {
     faqTitle: "Soalan yang biasa ditanya sebelum tempahan",
     faqs: [
       { question: "Adakah anda mengenakan bayaran untuk datang menilai?", answer: "Tidak. Dalam Kuala Lumpur dan Selangor, masa perjalanan dan akses termasuk dalam sebut harga — tiada caj panggilan berasingan. Angka yang disebut sebelum lawatan ialah angka pada invois melainkan anda bersetuju dengan tambahan secara bertulis." },
-      { question: "Berapa cepat anda boleh datang?", answer: "Pertanyaan dijawab pada waktu bekerja, Isnin hingga Ahad, 9 pagi hingga 6 petang, dan liputan disahkan semasa anda menempah, bukan dijanjikan lebih awal. Mesej selepas pukul tujuh malam dijawab pagi bekerja berikutnya, jadi slot paling awal yang boleh ditawarkan ialah hari bekerja seterusnya." },
+      { question: "Berapa cepat anda boleh datang?", answer: "Pertanyaan dijawab pada waktu bekerja, Isnin hingga Ahad, 9 pagi hingga 6 petang, dan liputan disahkan semasa anda menempah, bukan dijanjikan lebih awal. Mesej selepas pukul enam petang dijawab pagi bekerja berikutnya, jadi slot paling awal yang boleh ditawarkan ialah hari bekerja seterusnya." },
       { question: "Bolehkah saya hantar gambar sahaja tanpa penerangan?", answer: "Boleh, dan ia selalunya memendekkan perbualan. Gambar label unit dalam memberi kapasiti dan model; gambar unit luar menunjukkan sama ada laluan paip dan ruangnya boleh dikerjakan. Yang tidak dapat ditunjukkan gambar ialah akses ke siling yang sudah siap atau kerosakan yang hanya muncul di bawah beban — sebab itu kerja begitu disebut harga selepas ditinjau." },
       { question: "Adakah anda bekerja pada hujung minggu?", answer: "Setiap hari ialah hari bekerja, termasuk Ahad, 9 pagi hingga 6 petang — sama seperti penyenaraian Google kami. Jika unit trip atau menitis ke siling, nyatakan dalam mesej — itulah yang menggerakkan tempahan ke hadapan." },
     ],
@@ -161,7 +161,7 @@ const copy = {
     faqTitle: "预约之前常被问到的问题",
     faqs: [
       { question: "上门看现场报价要收费吗？", answer: "不收费。在吉隆坡与雪兰莪范围内，车程和进出场都含在报价里 —— 不另收上门费。上门前报给您的数字，就是发票上的数字，除非您书面同意追加。" },
-      { question: "最快什么时候能来？", answer: "询问在工作时间内回复：周一至周日，上午九点到晚上六点；覆盖是预约时才确认，不会提前承诺。晚上七点后发的消息，下一个工作日上午回复，所以最早能给的时段是下一个工作日。" },
+      { question: "最快什么时候能来？", answer: "询问在工作时间内回复：周一至周日，上午九点到晚上六点；覆盖是预约时才确认，不会提前承诺。晚上六点后发的消息，下一个工作日上午回复，所以最早能给的时段是下一个工作日。" },
       { question: "只发照片、不写描述可以吗？", answer: "可以，而且通常能省掉一半对话。室内机铭牌的照片给出冷量和型号；室外机的照片能看出管路与前方空间做不做得来。照片看不出来的是做好天花后怎么进场，以及只在带负荷时才出现的故障 —— 这类工程要先看现场再报价。" },
       { question: "周末做不做？", answer: "每天都上班，包括周日，上午九点到晚上六点 —— 与我们的 Google 商家资料一致。如果机器跳电或往天花板滴水，请在消息里说明 —— 这类情况最能把预约往前排。" },
     ],
