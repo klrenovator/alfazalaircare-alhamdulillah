@@ -1,4 +1,4 @@
-import { Check, Clock, Mail, MapPin, MessageSquare, Phone } from "lucide-react";
+import { Check, Clock, ExternalLink, Mail, MapPin, MessageSquare, Phone } from "lucide-react";
 import { PageHeader } from "@/components/page-header";
 import { QuoteForm } from "@/components/quote-form";
 import { FaqList } from "@/components/faq-list";
@@ -38,6 +38,10 @@ const copy = {
     addressTitle: "Address",
     addressNote: "Visits are booked ahead — message us before dropping by.",
     addressCta: "Open in Google Maps",
+    googleTitle: "Google listing",
+    googleBody:
+      "Our Google Business Profile is the listing the number above is verified against — photos, hours and directions, plus a place to leave a review after the visit.",
+    googleCta: "Open on Google",
     hoursTitle: "Hours",
     hoursBody: "Monday to Saturday, 9am – 7pm. Messages sent later are answered the next working morning.",
     areaTitle: "Coverage",
@@ -83,6 +87,10 @@ const copy = {
     addressTitle: "Alamat",
     addressNote: "Lawatan ditempah lebih awal — hubungi kami sebelum datang.",
     addressCta: "Buka dalam Google Maps",
+    googleTitle: "Perniagaan di Google",
+    googleBody:
+      "Profil Google Business kami ialah penyenaraian yang mengesahkan nombor di atas — gambar, waktu operasi dan arah, serta tempat untuk meninggalkan ulasan selepas lawatan.",
+    googleCta: "Buka di Google",
     hoursTitle: "Waktu",
     hoursBody: "Isnin hingga Sabtu, 9 pagi – 7 malam. Mesej selepas itu dijawab pagi bekerja berikutnya.",
     areaTitle: "Liputan",
@@ -128,6 +136,10 @@ const copy = {
     addressTitle: "地址",
     addressNote: "上门服务需提前预约 —— 到访前请先联络我们。",
     addressCta: "在 Google 地图打开",
+    googleTitle: "Google 商家资料",
+    googleBody:
+      "上面的电话号码以我们的 Google 商家资料为准——照片、营业时间和路线都在这里，服务结束后也可以留下评价。",
+    googleCta: "在 Google 打开",
     hoursTitle: "营业时间",
     hoursBody: "周一至周六 上午9点 – 晚上7点。之后发来的信息，会在下一个工作日上午回复。",
     areaTitle: "服务范围",
@@ -277,6 +289,26 @@ export function ContactPage({
                   </span>
                   <span className="mt-1 block text-[12px] font-semibold text-brand-700 group-hover:underline">
                     {c.addressCta} →
+                  </span>
+                </span>
+              </a>
+
+              <a
+                href={siteConfig.googleBusiness.profileUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="group flex items-start gap-3 rounded-2xl border border-border bg-muted/40 p-4 transition hover:border-brand-200 sm:col-span-2 lg:col-span-1"
+              >
+                <span className="inline-flex size-9 shrink-0 items-center justify-center rounded-xl bg-white text-ink-600 ring-1 ring-border">
+                  <ExternalLink aria-hidden className="size-4" />
+                </span>
+                <span>
+                  <span className="block text-[13px] font-bold text-ink-900">{c.googleTitle}</span>
+                  <span className="mt-0.5 block text-[12px] leading-relaxed text-ink-600">
+                    {c.googleBody}
+                  </span>
+                  <span className="mt-1 block text-[12px] font-semibold text-brand-700 group-hover:underline">
+                    {c.googleCta} →
                   </span>
                 </span>
               </a>

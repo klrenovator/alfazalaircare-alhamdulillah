@@ -84,6 +84,30 @@ export const siteConfig = {
   warranties: {
     workmanship: "one-month workmanship warranty",
   },
+  /**
+   * Google Business Profile — the listing this business actually owns, verified
+   * on 30 December 2026 from its knowledge panel (kgmid /g/11p84024lc, CID
+   * 2945458308060496298, category "Air conditioning repair service").
+   *
+   * `profileUrl` is the CID form of the Maps URL, which is the stable one: the
+   * `share.google/...` short link expires, and a `q=` search URL is not a claim
+   * to a specific listing. `reviewUrl` opens the same listing, where Google
+   * shows its own "write a review" affordance — we do not fabricate one.
+   *
+   * The listing had no reviews at the time of writing, so no `aggregateRating`
+   * is emitted anywhere. When reviews exist, `ratingValue` and `reviewCount`
+   * get added here with the date they were read, and nowhere else.
+   */
+  googleBusiness: {
+    /** The name on the listing. The site brand is styled differently — see alternateName. */
+    name: "Alfazal Aircare",
+    /** Knowledge graph id, used by Google to disambiguate the entity. */
+    kgmid: "/g/11p84024lc",
+    /** Customer id in decimal form. */
+    cid: "2945458308060496298",
+    profileUrl: "https://maps.google.com/?cid=2945458308060496298",
+    category: "Air conditioning repair service",
+  },
   socials: {
     facebook: "", // e.g. "https://facebook.com/alfazalaircare"
     instagram: "", // e.g. "https://instagram.com/alfazalaircare"
@@ -151,10 +175,42 @@ export function addressLine(locale: Locale = "en"): string {
  * the link simply opens whatever maps app the visitor already has.
  */
 export function mapsLink(): string {
+  // The verified listing beats a search for the address: `hasMap` should point
+  // at the place a customer can read, call and review, not at a query.
+  if (siteConfig.googleBusiness.profileUrl) return siteConfig.googleBusiness.profileUrl;
   const { street, locality, countryName } = siteConfig.address;
   return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(
     `${street}, ${locality}, ${countryName}`,
   )}`;
+}
+
+/**
+ * Every public profile a visitor can check us on, in one list.
+ *
+ * Google is always present; the social networks appear the moment their URL is
+ * filled in `socials`, so adding Facebook or TikTok later is one line here and
+ * nothing in the components changes. Used by the footer, the contact page and
+ * the `sameAs` array in the structured data — the same list, so the site cannot
+ * claim a profile it does not link to.
+ */
+export type ProfileKey = "google" | "facebook" | "instagram" | "tiktok";
+
+export interface ProfileLink {
+  key: ProfileKey;
+  href: string;
+  /** Brand name, not translated. */
+  label: string;
+}
+
+export function profileLinks(): ProfileLink[] {
+  const links: ProfileLink[] = [
+    { key: "google", href: siteConfig.googleBusiness.profileUrl, label: "Google" },
+  ];
+  const { facebook, instagram, tiktok } = siteConfig.socials;
+  if (facebook) links.push({ key: "facebook", href: facebook, label: "Facebook" });
+  if (instagram) links.push({ key: "instagram", href: instagram, label: "Instagram" });
+  if (tiktok) links.push({ key: "tiktok", href: tiktok, label: "TikTok" });
+  return links;
 }
 
 /** Where a "call" button should go: the dialler, or the enquiry form. */

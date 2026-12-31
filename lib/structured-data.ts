@@ -2,6 +2,7 @@ import { services } from "@/lib/content";
 import {
   flatCoverageAreas,
   mapsLink,
+  profileLinks,
   phoneIsPlaceholder,
   siteConfig,
   siteUrl,
@@ -59,7 +60,7 @@ export function getOrganizationSchema() {
       availableLanguage: ["English", "Malay", "Chinese"],
       areaServed: "MY",
     },
-    sameAs: Object.values(siteConfig.socials).filter(Boolean),
+    sameAs: profileLinks().map((link) => link.href),
   };
 }
 
@@ -129,7 +130,10 @@ export function getLocalBusinessSchema(locale: Locale = "en") {
         },
       })),
     },
-    sameAs: Object.values(siteConfig.socials).filter(Boolean),
+    // The brand is styled "ALFAZAL AIR CARE"; the listing says "Alfazal Aircare".
+    // Naming both keeps the entity unambiguous instead of looking like two firms.
+    alternateName: siteConfig.googleBusiness.name,
+    sameAs: profileLinks().map((link) => link.href),
   };
 }
 

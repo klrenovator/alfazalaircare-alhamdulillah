@@ -352,6 +352,7 @@ export function GET() {
         ]
       : [`Email: ${siteConfig.email} (mailto:${siteConfig.email})`, ""]),
     `Address: ${addressLine("en")} — service base; visits are booked ahead.`,
+    `Google Business Profile: ${siteConfig.googleBusiness.name} (${siteConfig.googleBusiness.category}) — ${siteConfig.googleBusiness.profileUrl}`,
     `Service hours: ${siteConfig.openingHours[0].label}, ${siteConfig.openingHours[0].opens}–${siteConfig.openingHours[0].closes}, ${siteConfig.address.locality}.`,
     `Every price is confirmed in writing before work starts. Workmanship is covered by a ${siteConfig.warranties.workmanship}.`,
     "",

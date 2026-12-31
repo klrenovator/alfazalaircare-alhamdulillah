@@ -12,7 +12,7 @@ import { locales, localeMeta } from "@/lib/i18n/config";
 import sitemap from "@/app/sitemap";
 import { routes } from "@/lib/i18n/routes";
 import { priceListMeta, publicRows } from "@/lib/pricing";
-import { siteUrl } from "@/lib/site";
+import { profileLinks, siteUrl } from "@/lib/site";
 
 /**
  * /site-summary.json — the facts a machine needs before it reads a single page.
@@ -36,6 +36,12 @@ export function GET() {
   const body = {
     generatedFrom: `${siteUrl}/site-summary.json`,
     business: facts,
+    /**
+     * Every profile a reader can verify us on, in the same list the footer and
+     * the schema.org `sameAs` use. One source, so this file cannot claim a
+     * profile the website does not link to.
+     */
+    profiles: profileLinks().map(({ key, label, href }) => ({ key, label, url: href })),
     inventory: {
       ...counts,
       /* The sitemap is the count, not an estimate: it is the same function that

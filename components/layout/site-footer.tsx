@@ -4,6 +4,7 @@ import { Logo } from "@/components/brand/logo";
 import { LanguageSwitcher } from "@/components/layout/language-switcher";
 import { ConsentSettingsButton } from "@/components/consent-settings-button";
 import { WhatsAppIcon } from "@/components/icons/whatsapp";
+import { ProfileLinks } from "@/components/site/profile-links";
 import { Button } from "@/components/ui/button";
 import { services } from "@/lib/content";
 import { dictionaries } from "@/lib/i18n/dictionary";
@@ -175,6 +176,7 @@ export function SiteFooter({ locale }: { locale: Locale }) {
                 {t.footer.hours}
               </li>
             </ul>
+            <ProfileLinks locale={locale} className="mt-6" />
           </div>
 
           <div className="lg:col-span-3">
