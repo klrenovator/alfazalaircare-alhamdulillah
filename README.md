@@ -247,6 +247,15 @@ canonical host and the deployed commit. No value is echoed, and `/api/*` is
 already `no-store` + `noindex`. Open it after setting variables in Vercel and
 after every deploy that changes them.
 
+### Google Search Console verification
+
+`docs/search-console.md` has the full sequence, including what to type in the
+property box and which of the two property types to pick. In short: the site
+already renders a Google verification tag **only** when
+`NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION` is set, so the HTML-tag route needs no code
+change — set the variable in Vercel and redeploy. A Domain property verified by
+DNS never asks the site for anything.
+
 ### `npm run preflight`
 
 The 23 `.qa/*.mjs` gates answer *is the site correct?*. `npm run preflight` answers
