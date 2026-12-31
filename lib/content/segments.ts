@@ -4910,7 +4910,7 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
       excluded: [
         "Ducted, VRV and chilled-water central plant — outside what we take, so it is neither a project nor a PPM line for us.",
         "BMS and controls, electrical infrastructure, lifts and fire systems — other trades, and we say so instead of absorbing them.",
-        "A standing twenty-four-hour promise. We work Monday to Saturday, 9am to 7pm; night and Sunday work is arranged in advance and priced for that visit. If your contract sells 24/7 cover, we will say plainly that we cannot be the whole answer.",
+        "A standing twenty-four-hour promise. We work Monday to Sunday, 9am to 6pm; night work is arranged in advance and priced for that visit. If your contract sells 24/7 cover, we will say plainly that we cannot be the whole answer.",
       ],
       priceTitle: "Where the figures come from",
       priceBody:
@@ -5054,7 +5054,7 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
       excluded: [
         "Loji pusat ducted, VRV dan air sejuk — di luar apa yang kami ambil, jadi ia bukan projek mahupun baris PPM untuk kami.",
         "BMS dan kawalan, infrastruktur elektrik, lif dan sistem kebakaran — bidang lain, dan kami nyatakan begitu daripada menyerapnya.",
-        "Janji dua puluh empat jam yang tetap. Kami bekerja Isnin hingga Sabtu, 9 pagi hingga 7 malam; kerja malam dan Ahad diatur lebih awal dan dinilai untuk lawatan itu. Jika kontrak anda menjual perlindungan 24/7, kami akan katakan dengan jelas bahawa kami tidak boleh menjadi jawapan sepenuhnya.",
+        "Janji dua puluh empat jam yang tetap. Kami bekerja Isnin hingga Ahad, 9 pagi hingga 6 petang; kerja malam diatur lebih awal dan dinilai untuk lawatan itu. Jika kontrak anda menjual perlindungan 24/7, kami akan katakan dengan jelas bahawa kami tidak boleh menjadi jawapan sepenuhnya.",
       ],
       priceTitle: "Dari mana angka datang",
       priceBody:
@@ -5197,7 +5197,7 @@ export const segmentCopy: Record<SegmentKey, Record<Locale, SegmentCopy>> = {
       excluded: [
         "管道机、VRV 与冷冻水中央机组 —— 不在我们承接的范围内，既不是工程，也不是保养行项。",
         "楼宇自控、电气基础设施、电梯与消防 —— 属于别的工种，我们直说，而不是硬接下来。",
-        "固定的二十四小时承诺。我们周一到周六、上午九点到晚上七点作业；夜间与周日需要提前安排并按那一次上门计价。如果你的合同卖的是 24/7，我们会坦白说我们不能成为全部答案。",
+        "固定的二十四小时承诺。我们周一到周日、上午九点到晚上六点作业；夜间需要提前安排并按那一次上门计价。如果你的合同卖的是 24/7，我们会坦白说我们不能成为全部答案。",
       ],
       priceTitle: "数字从哪里来",
       priceBody:

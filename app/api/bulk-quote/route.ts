@@ -164,10 +164,10 @@ export async function POST(request: Request) {
     reference,
     emailed,
     message: emailed
-      ? `Thanks ${data.name.split(" ")[0]}! Your bulk request (${reference}) is with our team — we reply during working hours (Mon–Sat 9am–7pm) with a written quotation.`
+      ? `Thanks ${data.name.split(" ")[0]}! Your bulk request (${reference}) is with our team — we reply during working hours (Mon–Sun 9am–6pm) with a written quotation.`
       : publishedPhone
         ? `Thanks ${data.name.split(" ")[0]}! Your request is logged as ${reference}. For the fastest reply, tap "Continue on WhatsApp" — your details are pre-filled.`
-        : `Thanks ${data.name.split(" ")[0]}! Your request is logged as ${reference}. We reply during working hours (Mon–Sat 9am–7pm) with a written quotation.`,
+        : `Thanks ${data.name.split(" ")[0]}! Your request is logged as ${reference}. We reply during working hours (Mon–Sun 9am–6pm) with a written quotation.`,
   });
 }
 

@@ -31,7 +31,7 @@ const post: BlogPost = {
       {
         heading: "Our hours, stated plainly",
         paragraphs: [
-          "ALFAZAL AIR CARE works Monday to Saturday, 9am to 7pm. We do not run a 24-hour call-out and we will not pretend otherwise. If you are reading this at midnight with water coming through a ceiling or a burning smell at a socket, isolate the circuit and call an electrician — or the fire service if there is smoke or flame — and book us for the first working slot.",
+          "ALFAZAL AIR CARE works Monday to Sunday, 9am to 6pm. We do not run a 24-hour call-out and we will not pretend otherwise. If you are reading this at midnight with water coming through a ceiling or a burning smell at a socket, isolate the circuit and call an electrician — or the fire service if there is smoke or flame — and book us for the first working slot.",
           "What follows is how to tell a genuine emergency from an inconvenience, so that nobody pays a night premium for a problem that would have kept until morning.",
         ],
       },
@@ -106,7 +106,7 @@ const post: BlogPost = {
       {
         heading: "Waktu kami, dinyatakan terus",
         paragraphs: [
-          "ALFAZAL AIR CARE bekerja Isnin hingga Sabtu, 9 pagi hingga 7 malam. Kami tidak menjalankan panggilan 24 jam dan kami tidak akan berpura-pura sebaliknya. Jika anda membaca ini pada tengah malam dengan air mencurah melalui siling atau bau terbakar pada soket, asingkan litar dan hubungi juruelektrik — atau bomba jika ada asap atau api — dan tempah kami untuk slot bekerja yang pertama.",
+          "ALFAZAL AIR CARE bekerja Isnin hingga Ahad, 9 pagi hingga 6 petang. Kami tidak menjalankan panggilan 24 jam dan kami tidak akan berpura-pura sebaliknya. Jika anda membaca ini pada tengah malam dengan air mencurah melalui siling atau bau terbakar pada soket, asingkan litar dan hubungi juruelektrik — atau bomba jika ada asap atau api — dan tempah kami untuk slot bekerja yang pertama.",
           "Apa yang berikut ialah cara membezakan kecemasan sebenar daripada kesulitan, supaya tiada siapa membayar premium malam untuk masalah yang boleh menunggu pagi.",
         ],
       },
@@ -181,7 +181,7 @@ const post: BlogPost = {
       {
         heading: "我们的时间，直接说明",
         paragraphs: [
-          "ALFAZAL AIR CARE 的工作时间是周一至周六，上午九点到晚上七点。我们不提供 24 小时上门，也不会假装有。如果您半夜读到这一段，而天花板正在灌水、或者插座有烧焦味：先断开该回路，叫电工——有烟有火就叫消防——然后预约我们第一个可排的工作时段。",
+          "ALFAZAL AIR CARE 的工作时间是周一至周日，上午九点到晚上七点。我们不提供 24 小时上门，也不会假装有。如果您半夜读到这一段，而天花板正在灌水、或者插座有烧焦味：先断开该回路，叫电工——有烟有火就叫消防——然后预约我们第一个可排的工作时段。",
           "下面讲的是怎么分辨真正的紧急情况和只是不方便，免得有人为一个本来能等到早上的问题，付了夜间附加费。",
         ],
       },

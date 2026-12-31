@@ -877,10 +877,10 @@ export function BulkServicingPage({ locale }: { locale: Locale }) {
             <div className="mt-6 rounded-xl border border-border bg-white p-4">
               <p className="text-[12px] leading-relaxed text-ink-500">
                 {locale === "en"
-                  ? "Prefer to talk it through? Call during working hours (Mon–Sat, 9am–7pm) and ask for the bulk servicing team."
+                  ? "Prefer to talk it through? Call during working hours (Mon–Sun, 9am–6pm) and ask for the bulk servicing team."
                   : locale === "ms"
-                    ? "Lebih suka berbincang? Hubungi kami pada waktu bekerja (Isnin–Sabtu, 9 pagi–7 malam) dan minta pasukan servis pukal."
-                    : "想先聊一聊？在工作时间（周一至周六，上午9点–晚上7点）来电，说明要联系批量保养团队。"}
+                    ? "Lebih suka berbincang? Hubungi kami pada waktu bekerja (Isnin–Ahad, 9 pagi–6 petang) dan minta pasukan servis pukal."
+                    : "想先聊一聊？在工作时间（周一至周日，上午9点–晚上6点）来电，说明要联系批量保养团队。"}
               </p>
               <a
                 href={whatsappHref}

@@ -276,7 +276,7 @@ const post: BlogPost = {
     en: [
       {
         question: "Can this be done outside office hours so the staff are not disturbed?",
-        answer: "Our hours are Monday to Saturday, 09:00 to 19:00, and a site that can only give access outside that window needs a different arrangement — which we will state up front rather than promise and then miss. Most offices solve it by doing one floor at a time during the working day.",
+        answer: "Our hours are Monday to Sunday, 09:00 to 18:00, and a site that can only give access outside that window needs a different arrangement — which we will state up front rather than promise and then miss. Most offices solve it by doing one floor at a time during the working day.",
       },
       {
         question: "Do we need a purchase order before the first visit?",
@@ -300,7 +300,7 @@ const post: BlogPost = {
     ms: [
       {
         question: "Bolehkah kerja dibuat di luar waktu pejabat supaya kakitangan tidak terganggu?",
-        answer: "Waktu kami ialah Isnin hingga Sabtu, 09:00 hingga 19:00, dan tapak yang hanya boleh memberi akses di luar waktu itu memerlukan pengaturan lain — yang akan kami nyatakan di hadapan dan bukan janjikan kemudian terlepas. Kebanyakan pejabat menyelesaikannya dengan membuat satu tingkat pada satu masa dalam waktu bekerja.",
+        answer: "Waktu kami ialah Isnin hingga Ahad, 09:00 hingga 18:00, dan tapak yang hanya boleh memberi akses di luar waktu itu memerlukan pengaturan lain — yang akan kami nyatakan di hadapan dan bukan janjikan kemudian terlepas. Kebanyakan pejabat menyelesaikannya dengan membuat satu tingkat pada satu masa dalam waktu bekerja.",
       },
       {
         question: "Perlukah pesanan belian sebelum lawatan pertama?",
@@ -324,7 +324,7 @@ const post: BlogPost = {
     zh: [
       {
         question: "可以安排在非办公时间做，不打扰员工吗？",
-        answer: "我们的时间是周一至周六 09:00–19:00。只能在这个时段之外进场的工地，需要另一种安排 —— 我们会事先讲清楚，而不是先答应、到时候做不到。多数办公室的做法是工作日里一层一层地做。",
+        answer: "我们的时间是周一至周日 09:00–18:00。只能在这个时段之外进场的工地，需要另一种安排 —— 我们会事先讲清楚，而不是先答应、到时候做不到。多数办公室的做法是工作日里一层一层地做。",
       },
       {
         question: "第一次上门之前需要采购单吗？",
