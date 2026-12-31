@@ -567,7 +567,7 @@ export const cheras: AreaContent = {
         question:
           "We have five units and only Saturdays free. Can you hold a Saturday morning?",
         answer:
-          "Saturday is a normal working day for us, 9am to 7pm. Five wall units is most of a morning, so book a week ahead and we hold the slot rather than squeezing you between two other jobs.",
+          "Saturday and Sunday are normal working days for us, 9am to 6pm. Five wall units is most of a morning, so book a week ahead and we hold the slot rather than squeezing you between two other jobs.",
       },
       {
         question:
@@ -587,7 +587,7 @@ export const cheras: AreaContent = {
         question:
           "Kami ada lima unit dan hanya lapang pada Sabtu. Bolehkah anda pegang pagi Sabtu?",
         answer:
-          "Sabtu ialah hari bekerja biasa bagi kami, 9 pagi hingga 7 malam. Lima unit dinding mengambil sebahagian besar pagi, jadi tempah seminggu lebih awal dan kami pegang slot itu dan bukan menyelitkan anda antara dua kerja lain.",
+          "Sabtu dan Ahad ialah hari bekerja biasa bagi kami, 9 pagi hingga 6 petang. Lima unit dinding mengambil sebahagian besar pagi, jadi tempah seminggu lebih awal dan kami pegang slot itu dan bukan menyelitkan anda antara dua kerja lain.",
       },
       {
         question:

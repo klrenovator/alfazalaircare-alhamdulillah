@@ -484,7 +484,7 @@ export const legalDocs: Record<LegalKey, Record<Locale, LegalDoc>> = {
           heading: "Access, permits and building rules",
           paragraphs: [
             "You are responsible for access: someone aged 18 or over on site to open the door, move a car if the outdoor unit is behind one, and approve any change. In a managed building or strata property, the approval of the JMB or management office for outdoor unit placement, facade appearance, lift booking and working hours is yours to obtain; we can supply insurance and crew details for the application.",
-            `Working hours are Monday to Saturday, 9am to 7pm. Work outside those hours, or in a building that requires a permit, an induction or a spotter, is arranged in advance and may carry an attendance charge, which is stated before booking.`,
+            `Working hours are Monday to Sunday, 9am to 6pm. Work outside those hours, or in a building that requires a permit, an induction or a spotter, is arranged in advance and may carry an attendance charge, which is stated before booking.`,
           ],
         },
         {
@@ -603,7 +603,7 @@ export const legalDocs: Record<LegalKey, Record<Locale, LegalDoc>> = {
           heading: "Akses, permit dan peraturan bangunan",
           paragraphs: [
             "Anda bertanggungjawab untuk akses: seseorang berumur 18 tahun ke atas di tapak untuk membuka pintu, mengalihkan kereta jika unit luar terhalang, dan meluluskan sebarang perubahan. Di bangunan berurus niaga atau hartanah strata, kelulusan JMB atau pejabat pengurusan untuk penempatan unit luar, rupa fasad, tempahan lif dan waktu kerja ialah tanggungjawab anda; kami boleh membekalkan butiran insurans dan krew untuk permohonan itu.",
-            `Waktu bekerja ialah Mon–Sat 9am–7pm. Kerja di luar waktu itu, atau di bangunan yang memerlukan permit, induksi atau pemantau, diatur terlebih dahulu dan mungkin dikenakan caj kehadiran, yang dinyatakan sebelum tempahan.`,
+            `Waktu bekerja ialah Mon–Sun 9am–6pm. Kerja di luar waktu itu, atau di bangunan yang memerlukan permit, induksi atau pemantau, diatur terlebih dahulu dan mungkin dikenakan caj kehadiran, yang dinyatakan sebelum tempahan.`,
           ],
         },
         {
@@ -722,7 +722,7 @@ export const legalDocs: Record<LegalKey, Record<Locale, LegalDoc>> = {
           heading: "进出、许可与楼宇规定",
           paragraphs: [
             "进出由您负责：现场要有一位 18 岁以上的成年人开门、在室外机被挡住时挪车、批准任何变更。在有人管理或分层地契的楼里，室外机位置、外观、电梯预约与施工时段需要 JMB 或管理处批准，这份申请由您办理；我们可以提供保险与人员名单等申请材料。",
-            "工作时间是周一至周六 9am–7pm。这个时段之外的工程，或需要许可证、安全培训、监护人的楼宇，都要提前安排，可能收取到场费，并在预约前说明。",
+            "工作时间是周一至周日 9am–6pm。这个时段之外的工程，或需要许可证、安全培训、监护人的楼宇，都要提前安排，可能收取到场费，并在预约前说明。",
           ],
         },
         {

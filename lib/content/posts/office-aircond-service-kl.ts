@@ -288,7 +288,7 @@ const post: BlogPost = {
     en: [
       {
         question: "Can office units be serviced outside working hours without a premium?",
-        answer: "Before 9am or after 7pm is after-hours work, and it is scheduled and quoted separately — that is the honest structure, because the crew is being asked to work when the building is empty. What we will not do is call it an emergency and charge an emergency rate.",
+        answer: "Before 9am or after 6pm is after-hours work, and it is scheduled and quoted separately — that is the honest structure, because the crew is being asked to work when the building is empty. What we will not do is call it an emergency and charge an emergency rate.",
       },
       {
         question: "How do you handle a server room that cannot lose cooling?",
@@ -312,7 +312,7 @@ const post: BlogPost = {
     ms: [
       {
         question: "Bolehkah unit pejabat diservis di luar waktu kerja tanpa caj tambahan?",
-        answer: "Sebelum 9 pagi atau selepas 7 malam ialah kerja luar waktu, dan ia dijadualkan serta disebut harga berasingan — itulah struktur yang jujur, kerana krew diminta bekerja ketika bangunan kosong. Yang kami tidak akan lakukan ialah memanggilnya kecemasan dan mengenakan kadar kecemasan.",
+        answer: "Sebelum 9 pagi atau selepas 6 petang ialah kerja luar waktu, dan ia dijadualkan serta disebut harga berasingan — itulah struktur yang jujur, kerana krew diminta bekerja ketika bangunan kosong. Yang kami tidak akan lakukan ialah memanggilnya kecemasan dan mengenakan kadar kecemasan.",
       },
       {
         question: "Bagaimana anda mengendalikan bilik pelayan yang tidak boleh kehilangan penyejukan?",

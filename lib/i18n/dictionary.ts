@@ -29,7 +29,7 @@ const en = {
     footerLabel: "Footer navigation",
   },
   header: {
-    hours: "Mon–Sat 9am–7pm",
+    hours: "Mon–Sun 9am–6pm",
     promise: "Serving all of the Klang Valley · Written quote before work",
     call: "Call now",
     callShort: "Call us",
@@ -62,7 +62,7 @@ const en = {
     terms: "Terms",
     cookies: "Cookies",
     cookieSettings: "Cookie settings",
-    hours: "Mon–Sat 9am–7pm",
+    hours: "Mon–Sun 9am–6pm",
   },
   actions: {
     whatsapp: "WhatsApp",
@@ -90,7 +90,7 @@ const en = {
     pricing: "Hi ALFAZAL AIR CARE, I'd like a quote based on your price list. My area is:",
     callNudgeTitle: "Need a quick quote?",
     callNudgeBody:
-      "Send us a photo of your unit and your area — we reply during working hours, Mon–Sat 9am–7pm.",
+      "Send us a photo of your unit and your area — we reply during working hours, Mon–Sun 9am–6pm.",
     dismiss: "Dismiss chat invitation",
     chatAria: "Chat with ALFAZAL AIR CARE on WhatsApp",
   },
@@ -125,7 +125,7 @@ const en = {
     submitting: "Sending…",
     successTitle: "Request received",
     successBody:
-      "Thank you — we have your details. Enquiries are answered during working hours, Mon–Sat 9am–7pm; anything after that is answered the next working morning.",
+      "Thank you — we have your details. Enquiries are answered during working hours, Mon–Sun 9am–6pm; anything after that is answered the next working morning.",
     errorTitle: "Something went wrong",
     errorBody: "Please try again, or message us directly on WhatsApp.",
     whatsappFallback: "Send on WhatsApp instead",
@@ -204,7 +204,7 @@ const ms: Dictionary = {
     footerLabel: "Navigasi pengaki",
   },
   header: {
-    hours: "Isnin–Sabtu, 9 pagi–7 malam",
+    hours: "Isnin–Ahad, 9 pagi–6 petang",
     promise: "Meliputi seluruh Lembah Klang · Sebut harga bertulis sebelum kerja",
     call: "Hubungi sekarang",
     callShort: "Hubungi kami",
@@ -237,7 +237,7 @@ const ms: Dictionary = {
     terms: "Terma",
     cookies: "Kuki",
     cookieSettings: "Tetapan kuki",
-    hours: "Isnin–Sabtu, 9 pagi–7 malam",
+    hours: "Isnin–Ahad, 9 pagi–6 petang",
   },
   actions: {
     whatsapp: "WhatsApp",
@@ -265,7 +265,7 @@ const ms: Dictionary = {
     pricing: "Hai ALFAZAL AIR CARE, saya ingin sebut harga berdasarkan senarai harga anda. Kawasan saya:",
     callNudgeTitle: "Perlu sebut harga cepat?",
     callNudgeBody:
-      "Hantar gambar unit anda dan kawasan anda — kami membalas pada waktu bekerja, Isnin–Sabtu 9 pagi–7 malam.",
+      "Hantar gambar unit anda dan kawasan anda — kami membalas pada waktu bekerja, Isnin–Ahad 9 pagi–6 petang.",
     dismiss: "Tutup jemputan sembang",
     chatAria: "Sembang dengan ALFAZAL AIR CARE di WhatsApp",
   },
@@ -300,7 +300,7 @@ const ms: Dictionary = {
     submitting: "Menghantar…",
     successTitle: "Permintaan diterima",
     successBody:
-      "Terima kasih — butiran anda telah kami terima. Pertanyaan dibalas pada waktu bekerja (Isnin–Sabtu, 9 pagi–7 malam); mesej selepas itu dijawab pada pagi bekerja berikutnya.",
+      "Terima kasih — butiran anda telah kami terima. Pertanyaan dibalas pada waktu bekerja (Isnin–Ahad, 9 pagi–6 petang); mesej selepas itu dijawab pada pagi bekerja berikutnya.",
     errorTitle: "Ada masalah",
     errorBody: "Sila cuba lagi, atau hubungi kami terus di WhatsApp.",
     whatsappFallback: "Hantar melalui WhatsApp",
@@ -367,7 +367,7 @@ const zh: Dictionary = {
     footerLabel: "页脚导航",
   },
   header: {
-    hours: "周一至周六 上午9点–晚上7点",
+    hours: "周一至周日 上午9点–晚上6点",
     promise: "覆盖整个巴生谷 · 开工前提供书面报价",
     call: "立即致电",
     callShort: "致电我们",
@@ -399,7 +399,7 @@ const zh: Dictionary = {
     terms: "条款",
     cookies: "Cookie",
     cookieSettings: "Cookie 设置",
-    hours: "周一至周六 上午9点–晚上7点",
+    hours: "周一至周日 上午9点–晚上6点",
   },
   actions: {
     whatsapp: "WhatsApp",
@@ -425,7 +425,7 @@ const zh: Dictionary = {
     area: "您好 ALFAZAL AIR CARE，我在寻找以下地区的空调服务：",
     pricing: "您好 ALFAZAL AIR CARE，我想根据您的价目表索取报价。我的地区是：",
     callNudgeTitle: "需要快速报价？",
-    callNudgeBody: "发送您空调的照片和所在地区给我们 —— 我们在工作时间（周一至周六 上午9点–晚上7点）内回复。",
+    callNudgeBody: "发送您空调的照片和所在地区给我们 —— 我们在工作时间（周一至周日 上午9点–晚上6点）内回复。",
     dismiss: "关闭聊天邀请",
     chatAria: "在 WhatsApp 与 ALFAZAL AIR CARE 聊天",
   },
@@ -458,7 +458,7 @@ const zh: Dictionary = {
     submit: "索取免费报价",
     submitting: "发送中…",
     successTitle: "已收到您的请求",
-    successBody: "谢谢 —— 我们已收到您的资料。我们在工作时间（周一至周六 上午9点–晚上7点）内回复；其后的讯息会在下一个工作日上午回复。",
+    successBody: "谢谢 —— 我们已收到您的资料。我们在工作时间（周一至周日 上午9点–晚上6点）内回复；其后的讯息会在下一个工作日上午回复。",
     errorTitle: "出了点问题",
     errorBody: "请再试一次，或直接在 WhatsApp 联系我们。",
     whatsappFallback: "改用 WhatsApp 发送",

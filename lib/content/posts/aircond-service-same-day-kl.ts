@@ -194,7 +194,7 @@ const post: BlogPost = {
       {
         question: "Does same-day cost more?",
         answer:
-          "No. Servicing, chemical wash, gas top-up and standard installation are charged on the same published rows whatever day they happen. There is no same-day surcharge, and no after-hours premium inside our Mon–Sat 9am–7pm hours.",
+          "No. Servicing, chemical wash, gas top-up and standard installation are charged on the same published rows whatever day they happen. There is no same-day surcharge, and no after-hours premium inside our Mon–Sun 9am–6pm hours.",
       },
       {
         question: "What if the technician needs a part that is not on the van?",
@@ -211,7 +211,7 @@ const post: BlogPost = {
       {
         question: "Adakah hari sama lebih mahal?",
         answer:
-          "Tidak. Servis, cuci kimia, tambah gas dan pemasangan standard dicaj pada baris rasmi yang sama tanpa mengira hari. Tiada caj tambahan hari sama, dan tiada premium selepas waktu dalam waktu Isnin–Sabtu 9 pagi–7 petang kami.",
+          "Tidak. Servis, cuci kimia, tambah gas dan pemasangan standard dicaj pada baris rasmi yang sama tanpa mengira hari. Tiada caj tambahan hari sama, dan tiada premium selepas waktu dalam waktu Isnin–Ahad 9 pagi–6 petang kami.",
       },
       {
         question: "Bagaimana jika juruteknik perlukan alat ganti yang tiada dalam van?",
@@ -228,7 +228,7 @@ const post: BlogPost = {
       {
         question: "当天上门会比较贵吗？",
         answer:
-          "不会。保养、化学清洗、加冷媒与标准安装，不论哪天做，都按同一份公开价目计。没有当天附加费，在我们的周一至周六 9:00–19:00 内也没有加班溢价。",
+          "不会。保养、化学清洗、加冷媒与标准安装，不论哪天做，都按同一份公开价目计。没有当天附加费，在我们的周一至周日 9:00–18:00 内也没有加班溢价。",
       },
       {
         question: "如果师傅需要车上没有的零件呢？",

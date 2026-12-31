@@ -24,7 +24,7 @@ const copy = {
       {
         icon: Timer,
         title: "Answer during working hours",
-        body: "Mon–Sat, 9am–7pm. Every enquiry gets a real answer from a person — not an automated reply and a wait. Messages that arrive after hours are answered the next working morning.",
+        body: "Mon–Sun, 9am–6pm. Every enquiry gets a real answer from a person — not an automated reply and a wait. Messages that arrive after hours are answered the next working morning.",
       },
       {
         icon: Wrench,
@@ -64,7 +64,7 @@ const copy = {
       {
         icon: Timer,
         title: "Dijawab pada waktu bekerja",
-        body: "Isnin–Sabtu, 9 pagi–7 malam. Setiap pertanyaan dijawab oleh manusia — bukan balasan automatik kemudian menunggu. Mesej selepas waktu bekerja dijawab pada pagi bekerja berikutnya.",
+        body: "Isnin–Ahad, 9 pagi–6 petang. Setiap pertanyaan dijawab oleh manusia — bukan balasan automatik kemudian menunggu. Mesej selepas waktu bekerja dijawab pada pagi bekerja berikutnya.",
       },
       {
         icon: Wrench,
@@ -104,7 +104,7 @@ const copy = {
       {
         icon: Timer,
         title: "工作时间内回复",
-        body: "周一至周六 上午9点–晚上7点。每个询问都由真人回复 —— 不是自动回复后再让您干等。非工作时间的讯息会在下一个工作日上午回复。",
+        body: "周一至周日 上午9点–晚上6点。每个询问都由真人回复 —— 不是自动回复后再让您干等。非工作时间的讯息会在下一个工作日上午回复。",
       },
       {
         icon: Wrench,

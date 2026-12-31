@@ -1275,7 +1275,7 @@ const enForm: BulkFormCopy = {
   submitting: "Sending…",
   successTitle: "Request received",
   successBody:
-    "Your bulk quotation request is with our team. We reply during working hours (Mon–Sat 9am–7pm) with the next questions and a written quotation.",
+    "Your bulk quotation request is with our team. We reply during working hours (Mon–Sun 9am–6pm) with the next questions and a written quotation.",
   successAgain: "Submit another request",
   whatsappFallback: "Continue on WhatsApp",
   emailFallback: "Continue by email",
@@ -1352,7 +1352,7 @@ const msForm: BulkFormCopy = {
   submitting: "Menghantar…",
   successTitle: "Permintaan diterima",
   successBody:
-    "Permintaan sebut harga pukal anda sudah sampai kepada pasukan kami. Kami membalas pada waktu bekerja (Isnin–Sabtu 9 pagi–7 malam) dengan soalan seterusnya dan sebut harga bertulis.",
+    "Permintaan sebut harga pukal anda sudah sampai kepada pasukan kami. Kami membalas pada waktu bekerja (Isnin–Ahad 9 pagi–6 petang) dengan soalan seterusnya dan sebut harga bertulis.",
   successAgain: "Hantar permintaan lain",
   whatsappFallback: "Teruskan di WhatsApp",
   emailFallback: "Teruskan melalui e-mel",
@@ -1428,7 +1428,7 @@ const zhForm: BulkFormCopy = {
   submitting: "提交中…",
   successTitle: "已收到",
   successBody:
-    "您的批量报价请求已交给我们的团队。我们会在工作时间（周一至周六 上午9点–晚上7点）回复，附上需要进一步确认的问题与书面报价。",
+    "您的批量报价请求已交给我们的团队。我们会在工作时间（周一至周日 上午9点–晚上6点）回复，附上需要进一步确认的问题与书面报价。",
   successAgain: "再提交一次",
   whatsappFallback: "在 WhatsApp 继续",
   emailFallback: "改用电子邮件继续",

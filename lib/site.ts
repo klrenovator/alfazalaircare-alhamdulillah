@@ -60,6 +60,12 @@ export const siteConfig = {
   },
   /** Areas served, used by the LocalBusiness schema and footer. */
   mapCenter: { latitude: 3.139, longitude: 101.6869 }, // Kuala Lumpur
+  /**
+   * Seven days, 9am–6pm — the owner's decision when the Google listing
+   * (Mon–Sun 9am–6pm) disagreed with the site (Mon–Sat 9am–7pm). The listing
+   * won, so every page, the schema and the e-mail replies now say the same
+   * thing: open every day, closing at six.
+   */
   openingHours: [
     {
       days: [
@@ -69,14 +75,15 @@ export const siteConfig = {
         "Thursday",
         "Friday",
         "Saturday",
+        "Sunday",
       ],
-      label: "Mon – Sat",
+      label: "Mon – Sun",
       opens: "09:00",
-      closes: "19:00",
+      closes: "18:00",
     },
   ],
   hoursNote: "Messages outside these hours are answered the next working morning.",
-  responseNote: "Enquiries are answered during working hours, Mon–Sat 9am–7pm.",
+  responseNote: "Enquiries are answered during working hours, Mon–Sun 9am–6pm.",
 
   // ── Trust / commerce ─────────────────────────────────────────────────────
   currency: "MYR",
@@ -108,8 +115,16 @@ export const siteConfig = {
     profileUrl: "https://maps.google.com/?cid=2945458308060496298",
     category: "Air conditioning repair service",
   },
+  /**
+   * Public profiles. Each filled-in value appears in the footer, the contact
+   * page, `sameAs` and /site-summary.json — one list, four readers.
+   *
+   * Facebook: the owner sent a `share/` short link, which redirects to a
+   * people-URL. The numeric id is the stable part, so the redirect target is
+   * what is stored here and not the short link.
+   */
   socials: {
-    facebook: "", // e.g. "https://facebook.com/alfazalaircare"
+    facebook: "https://www.facebook.com/people/Alfazal-Aircare/61597885847966/",
     instagram: "", // e.g. "https://instagram.com/alfazalaircare"
     tiktok: "",
   },

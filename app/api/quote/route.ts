@@ -173,10 +173,10 @@ export async function POST(request: Request) {
      * visitor cannot see.
      */
     message: emailed
-      ? `Thanks ${data.name.split(" ")[0]}! Your request (${reference}) is with our team — we'll reply during working hours (Mon–Sat 9am–7pm).`
+      ? `Thanks ${data.name.split(" ")[0]}! Your request (${reference}) is with our team — we'll reply during working hours (Mon–Sun 9am–6pm).`
       : publishedPhone
         ? `Thanks ${data.name.split(" ")[0]}! Your request is logged as ${reference}. For the fastest reply, tap "Continue on WhatsApp" — your details are pre-filled.`
-        : `Thanks ${data.name.split(" ")[0]}! Your request is logged as ${reference}. We'll reply during working hours (Mon–Sat 9am–7pm).`,
+        : `Thanks ${data.name.split(" ")[0]}! Your request is logged as ${reference}. We'll reply during working hours (Mon–Sun 9am–6pm).`,
   });
 }
 

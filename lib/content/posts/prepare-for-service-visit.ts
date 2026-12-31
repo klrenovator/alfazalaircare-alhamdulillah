@@ -75,7 +75,7 @@ const post: BlogPost = {
         heading: "Pets, children and the working day",
         paragraphs: [
           "A service is noisy, involves chemicals, and has the casing off a machine at head height. Pets are better in another room, and children are better out of the room entirely for the twenty minutes the unit is open.",
-          "We work Monday to Saturday, 09:00 to 19:00. The last slot of the day and the first slot are the two that matter for a bedroom — one means the room is usable that night, the other means it is cool before the afternoon.",
+          "We work Monday to Sunday, 09:00 to 18:00. The last slot of the day and the first slot are the two that matter for a bedroom — one means the room is usable that night, the other means it is cool before the afternoon.",
           "If somebody needs to be home and cannot be, say so when booking. A service needs access to the unit and to a tap; it does not need a conversation, so an arrangement with a neighbour or a helper works fine.",
         ],
       },
@@ -128,7 +128,7 @@ const post: BlogPost = {
         heading: "Haiwan, kanak-kanak dan hari bekerja",
         paragraphs: [
           "Servis bising, melibatkan bahan kimia, dan membuka selongsong mesin pada ketinggian kepala. Haiwan lebih baik di bilik lain, dan kanak-kanak lebih baik keluar dari bilik sepenuhnya selama dua puluh minit unit dibuka.",
-          "Kami bekerja Isnin hingga Sabtu, 09:00 hingga 19:00. Slot terakhir hari itu dan slot pertama ialah dua yang penting bagi bilik tidur — satu bermakna bilik boleh digunakan malam itu, satu lagi bermakna ia sejuk sebelum petang.",
+          "Kami bekerja Isnin hingga Ahad, 09:00 hingga 18:00. Slot terakhir hari itu dan slot pertama ialah dua yang penting bagi bilik tidur — satu bermakna bilik boleh digunakan malam itu, satu lagi bermakna ia sejuk sebelum petang.",
           "Jika seseorang perlu berada di rumah dan tidak boleh, sebutkan semasa menempah. Servis perlukan akses ke unit dan ke paip; ia tidak perlukan perbualan, jadi pengaturan dengan jiran atau pembantu berfungsi.",
         ],
       },
@@ -181,7 +181,7 @@ const post: BlogPost = {
         heading: "宠物、小孩，和工作日",
         paragraphs: [
           "保养有噪音、有药水，还要在头部高度把机壳拆开。宠物最好在另一个房间，小孩最好在那二十分钟里整个离开这个房间。",
-          "我们周一到周六、09:00 到 19:00 上门。一天里的最后一档和第一档对卧室最要紧 —— 一个是当天晚上就能用，一个是下午之前就凉了。",
+          "我们周一到周日、09:00 到 18:00 上门。一天里的最后一档和第一档对卧室最要紧 —— 一个是当天晚上就能用，一个是下午之前就凉了。",
           "如果家里必须有人、而实在安排不了，预约时说。保养要的是够得着机器和水龙头，不需要一场对话，所以跟邻居或者帮佣安排好完全可以。",
         ],
       },
