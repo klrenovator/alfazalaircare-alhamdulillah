@@ -921,17 +921,17 @@ export const wangsaMaju: AreaContent = {
     en: [
       "Flats: no lift in several blocks — confirm floor and carrying distance.",
       "Condominiums: guardhouse registration, and lift booking usually needs a day's notice.",
-      "Evening slots available for commuter households; the last start is 6pm.",
+      "Evening slots available for commuter households; the last start is 5pm.",
     ],
     ms: [
       "Flat: beberapa blok tiada lif — sahkan tingkat dan jarak mengangkat.",
       "Kondominium: pendaftaran pondok pengawal, dan tempahan lif biasanya perlu notis sehari.",
-      "Slot petang tersedia untuk isi rumah komuter; permulaan terakhir 6 petang.",
+      "Slot petang tersedia untuk isi rumah komuter; permulaan terakhir 5 petang.",
     ],
     zh: [
       "组屋：部分楼栋没有电梯 —— 请确认楼层与搬运距离。",
       "公寓：须在保安亭登记，电梯预约通常当天可办。",
-      "通勤家庭可安排傍晚时段；最晚开工时间晚上 6 点。",
+      "通勤家庭可安排傍晚时段；最晚开工时间下午 5 点。",
     ],
   },
   nearby: ["setapak", "kepong", "ampang", "kuala-lumpur-city", "selayang"],
