@@ -125,7 +125,13 @@ export const siteConfig = {
    */
   socials: {
     facebook: "https://www.facebook.com/people/Alfazal-Aircare/61597885847966/",
-    instagram: "", // e.g. "https://instagram.com/alfazalaircare"
+    /**
+     * Instagram: supplied with a `?cnvx=` share token on the end. The token is
+     * per-share tracking, so it is stripped and only the canonical handle is
+     * published. The profile itself is login-walled from a server, so the
+     * handle is the owner's word, not a scrape.
+     */
+    instagram: "https://www.instagram.com/alfazalaircare/",
     tiktok: "",
   },
 } as const;
