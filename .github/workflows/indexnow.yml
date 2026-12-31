@@ -1,0 +1,56 @@
+name: IndexNow
+
+# Pushing URLs to Bing does not need a deployment, a secret, or a laptop.
+# `scripts/indexnow.mjs` reads the live sitemap and posts the URL list to
+# api.indexnow.org, with the key file that is already served from public/.
+#
+# Run it from the Actions tab: "Run workflow", optionally naming a few paths
+# (`/pricing,/faq`) or capping the batch. With no inputs it submits all 2,619
+# URLs, which is what a first submission wants.
+#
+# The alternative is `node scripts/indexnow.mjs` locally, or POSTing the
+# /api/indexnow route, which additionally needs INDEXNOW_SECRET. This workflow
+# deliberately needs neither: nothing is written to the site, so nothing has to
+# be authorised.
+
+on:
+  workflow_dispatch:
+    inputs:
+      only:
+        description: "Comma-separated paths to submit, e.g. /pricing,/faq. Empty = every URL in the sitemap."
+        required: false
+        default: ""
+      limit:
+        description: "Submit at most this many URLs. 0 = no cap."
+        required: false
+        default: "0"
+      dry:
+        description: "Dry run — print what would be sent, send nothing."
+        type: boolean
+        required: false
+        default: false
+
+concurrency:
+  group: indexnow
+  cancel-in-progress: false
+
+jobs:
+  submit:
+    name: Submit sitemap URLs to IndexNow
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      # No npm ci: the script imports nothing but node:fs and uses global fetch.
+      - name: Submit
+        run: |
+          args=()
+          if [ -n "${{ inputs.only }}" ]; then args+=("--only=${{ inputs.only }}"); fi
+          if [ -n "${{ inputs.limit }}" ] && [ "${{ inputs.limit }}" != "0" ]; then args+=("--limit=${{ inputs.limit }}"); fi
+          if [ "${{ inputs.dry }}" = "true" ]; then args+=("--dry"); fi
+          node scripts/indexnow.mjs "${args[@]}"
