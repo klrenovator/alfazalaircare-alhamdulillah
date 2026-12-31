@@ -100,8 +100,45 @@ It is one more file to remember, which is why the tag is the documented route.
   manual nudge that works on single URLs, not on thousands.
 - **Performance** stays empty for a few days. That is normal and not a fault.
 - **Bing Webmaster Tools** can import a verified Search Console property in one
-  click — do that instead of pasting a second token. After that, IndexNow can be
-  switched on (`INDEXNOW_SECRET`) so new URLs are pushed the moment they ship.
+  click — do that instead of pasting a second token. See "Bing" below.
+
+---
+
+## 6. Bing, and the IndexNow shortcut
+
+Bing reads sitemaps and indexes on its own, but it is slower than Google at
+discovering a new URL, which is why IndexNow exists: the site tells Bing "these
+URLs changed" instead of waiting to be crawled.
+
+### Claiming the site
+
+1. Open <https://www.bing.com/webmasters> and sign in with a Microsoft account.
+2. Choose **Import from Google Search Console** and authorise the Google account
+   that owns the property. Bing copies every verified property across and marks
+   it verified — no tag, no file, no DNS record.
+3. If the import is refused, use **Add site** with `https://www.alfazalaircare.com`
+   and pick one of Bing's methods. The meta-tag method is already wired: set
+   `NEXT_PUBLIC_BING_SITE_VERIFICATION` in Vercel and redeploy, and the layout
+   renders `<meta name="msvalidate.01" ...>`. The XML-file method also works —
+   the file goes in `public/`.
+4. **Sitemaps → Submit sitemap** → `https://www.alfazalaircare.com/sitemap.xml`.
+
+### Pushing URLs with IndexNow
+
+The key file is already deployed at
+`https://www.alfazalaircare.com/a6914602614b0562fe777bf17776b7bc.txt` and the
+script reads the live sitemap, so there is nothing to configure:
+
+| How | Command | Needs a secret? |
+| --- | --- | --- |
+| GitHub Actions (no laptop) | Actions → **IndexNow** → *Run workflow*, optionally `only=/pricing,/faq` | No |
+| Locally | `node scripts/indexnow.mjs` (`--dry`, `--limit=50`, `--only=/pricing`) | No |
+| The API route | `POST /api/indexnow` with `Authorization: Bearer $INDEXNOW_SECRET` | Yes |
+
+The workflow is the one to use after a content release: it submits the whole
+sitemap in one batch of up to 10,000 URLs, and it cannot write anything to the
+site, so it needs no credentials. The API route stays available for a scheduler
+that wants to push a handful of URLs without touching GitHub.
 
 ---
 
