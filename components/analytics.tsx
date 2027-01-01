@@ -10,6 +10,7 @@ import {
   type AnalyticsConsent,
 } from "@/lib/consent";
 import { trackClick } from "@/lib/analytics";
+import { siteConfig, siteUrl } from "@/lib/site";
 
 /**
  * Analytics, in three layers:
@@ -50,7 +51,19 @@ function useStoredConsent(): AnalyticsConsent | null {
   return consent;
 }
 
-const GA_ID = process.env.NEXT_PUBLIC_GA_ID;
+/**
+ * Which measurement ID to use, if any.
+ *
+ * `NEXT_PUBLIC_GA_ID` wins when it is set. Otherwise the ID in `siteConfig` is
+ * used, but only on the canonical host (see `ga` below): a preview deployment
+ * or a laptop would otherwise write its own traffic into the property that
+ * reports the real business, which is the kind of quiet wrong number nobody
+ * notices again.
+ */
+const GA_ID = process.env.NEXT_PUBLIC_GA_ID || siteConfig.analytics.ga4MeasurementId;
+/** An ID set in the environment was pinned to that environment on purpose. */
+const GA_ID_FROM_ENV = Boolean(process.env.NEXT_PUBLIC_GA_ID);
+const CANONICAL_HOST = new URL(siteUrl).host;
 
 /** Best effort: someone who declines afterwards should not keep Google's cookies. */
 function dropGaCookies(): void {
@@ -69,7 +82,23 @@ function dropGaCookies(): void {
 
 export function WebAnalytics() {
   const consent = useStoredConsent();
-  const ga = Boolean(GA_ID) && consent === "granted";
+  /**
+   * Read after mount, not during render: the server has no `location`, and a
+   * value that differs between the two renders is a hydration mismatch. One
+   * extra render is free here — GA4 cannot load before the visitor accepts
+   * anything anyway.
+   */
+  const [onCanonicalHost, setOnCanonicalHost] = React.useState(false);
+  React.useEffect(() => {
+    setOnCanonicalHost(window.location.hostname === CANONICAL_HOST);
+  }, []);
+
+  /*
+   * Three conditions, and the middle one is the promise the privacy page makes:
+   * no GA4 without an explicit Accept. The last one keeps preview deployments
+   * and laptops out of the production property.
+   */
+  const ga = Boolean(GA_ID) && consent === "granted" && (GA_ID_FROM_ENV || onCanonicalHost);
 
   React.useEffect(() => {
     if (!allowed()) return;

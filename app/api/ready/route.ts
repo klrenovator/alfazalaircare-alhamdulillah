@@ -1,5 +1,5 @@
 import { NextResponse } from "next/server";
-import { siteUrl } from "@/lib/site";
+import { siteConfig, siteUrl } from "@/lib/site";
 
 /**
  * Deployment readiness, answerable from the outside.
@@ -27,8 +27,14 @@ export function GET() {
     emailDelivery: emailConfigured,
     /** Not required, but a verified sender is the difference from spam. */
     verifiedSender: Boolean(process.env.QUOTE_FROM_EMAIL?.trim()),
-    /** Measurement, not delivery. */
-    analytics: Boolean(process.env.NEXT_PUBLIC_GA_ID?.trim()),
+    /**
+     * Measurement, not delivery. True when a tag can load on the canonical
+     * host: either the environment variable is set, or the ID is configured in
+     * `siteConfig.analytics`.
+     */
+    analytics: Boolean(
+      process.env.NEXT_PUBLIC_GA_ID?.trim() || siteConfig.analytics.ga4MeasurementId,
+    ),
     /** Lets `npm run indexnow` push changed URLs to Bing and friends. */
     indexNow: Boolean(process.env.INDEXNOW_SECRET?.trim()),
   };

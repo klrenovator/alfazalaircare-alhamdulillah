@@ -123,6 +123,24 @@ export const siteConfig = {
    * people-URL. The numeric id is the stable part, so the redirect target is
    * what is stored here and not the short link.
    */
+  /**
+   * Analytics.
+   *
+   * The GA4 measurement ID is public by design — it ships in the page source of
+   * every site that has one, and it grants nothing. It lives here rather than in
+   * a Vercel environment variable so that the deployment cannot lose it, and so
+   * that `NEXT_PUBLIC_GA_ID` stays free to override it per environment:
+   *
+   *   · Vercel production  → this ID is used;
+   *   · preview deploys    → nothing loads, so test traffic never lands in the
+   *                          property that reports the real business;
+   *   · a laptop           → nothing loads unless .env.local sets the variable.
+   *
+   * The consent gate is unchanged: GA4 still waits for an explicit Accept.
+   */
+  analytics: {
+    ga4MeasurementId: "G-R0RP1PH4X8",
+  },
   socials: {
     facebook: "https://www.facebook.com/people/Alfazal-Aircare/61597885847966/",
     /**
