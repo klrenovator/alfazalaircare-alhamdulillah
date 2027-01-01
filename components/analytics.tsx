@@ -28,6 +28,14 @@ import { siteConfig, siteUrl } from "@/lib/site";
  *
  * Both layers are suppressed when the visitor has chosen "off" — the same
  * switch the consent strip and the footer's "Cookie settings" use.
+ *
+ * The `gtag('config')` call is deliberately explicit rather than relying on
+ * property defaults, because a property is a shared account setting somebody
+ * can change without touching this repository: beacon transport (a WhatsApp or
+ * `tel:` click leaves the page mid-request, and a beacon still lands), Google
+ * signals off, ad personalisation off, IP anonymised. The two conversion events
+ * that matter here — `whatsapp_click` and `call_click` — are exactly the ones
+ * most likely to be lost on navigation.
  */
 function allowed(): boolean {
   return readStoredConsent() !== "denied";
@@ -134,7 +142,13 @@ export function WebAnalytics() {
           <Script id="ga4-init" strategy="afterInteractive">
             {`window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
 gtag('js', new Date());
-gtag('config','${GA_ID}',{send_page_view:true,anonymize_ip:true});
+gtag('config','${GA_ID}',{
+  send_page_view: true,                     // first view; later route changes are counted by enhanced measurement
+  anonymize_ip: true,                       // GA4 hashes the IP anyway; stated here so it cannot drift
+  transport_type: 'beacon',                 // a WhatsApp or call click navigates away — beacon still delivers
+  allow_google_signals: false,              // no cross-device Google data; matches the property setting
+  allow_ad_personalization_signals: false   // no remarketing audiences built from this traffic
+});
 window.gtag=gtag;`}
           </Script>
         </>
