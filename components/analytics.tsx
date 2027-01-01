@@ -10,6 +10,7 @@ import {
   type AnalyticsConsent,
 } from "@/lib/consent";
 import { trackClick } from "@/lib/analytics";
+import { siteConfig, siteUrl } from "@/lib/site";
 
 /**
  * Analytics, in three layers:
@@ -50,7 +51,23 @@ function useStoredConsent(): AnalyticsConsent | null {
   return consent;
 }
 
-const GA_ID = process.env.NEXT_PUBLIC_GA_ID;
+/**
+ * Which measurement ID to use, if any.
+ *
+ * `NEXT_PUBLIC_GA_ID` wins when it is set. Otherwise the ID in `siteConfig` is
+ * used, but only on the canonical host (see `ga` below): a preview deployment
+ * or a laptop would otherwise write its own traffic into the property that
+ * reports the real business, which is the kind of quiet wrong number nobody
+ * notices again.
+ */
+const GA_ID = process.env.NEXT_PUBLIC_GA_ID || siteConfig.analytics.ga4MeasurementId;
+/** An ID set in the environment was pinned to that environment on purpose. */
+const GA_ID_FROM_ENV = Boolean(process.env.NEXT_PUBLIC_GA_ID);
+const CANONICAL_HOST = new URL(siteUrl).host;
+const isCanonicalHost = () => window.location.hostname === CANONICAL_HOST;
+const isCanonicalHostOnServer = () => false;
+/** Nothing to subscribe to: the host does not change between renders. */
+const subscribeToNothing = () => () => {};
 
 /** Best effort: someone who declines afterwards should not keep Google's cookies. */
 function dropGaCookies(): void {
@@ -69,7 +86,24 @@ function dropGaCookies(): void {
 
 export function WebAnalytics() {
   const consent = useStoredConsent();
-  const ga = Boolean(GA_ID) && consent === "granted";
+  /**
+   * Read through `useSyncExternalStore` rather than an effect: the server has no
+   * `location`, so the snapshot differs between server and client and this is
+   * the hook built for exactly that. (An effect that setState'd would be a
+   * cascading render, and the lint rule is right to refuse it.)
+   */
+  const onCanonicalHost = React.useSyncExternalStore(
+    subscribeToNothing,
+    isCanonicalHost,
+    isCanonicalHostOnServer,
+  );
+
+  /*
+   * Three conditions, and the middle one is the promise the privacy page makes:
+   * no GA4 without an explicit Accept. The last one keeps preview deployments
+   * and laptops out of the production property.
+   */
+  const ga = Boolean(GA_ID) && consent === "granted" && (GA_ID_FROM_ENV || onCanonicalHost);
 
   React.useEffect(() => {
     if (!allowed()) return;
