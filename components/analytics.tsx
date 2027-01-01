@@ -64,6 +64,10 @@ const GA_ID = process.env.NEXT_PUBLIC_GA_ID || siteConfig.analytics.ga4Measureme
 /** An ID set in the environment was pinned to that environment on purpose. */
 const GA_ID_FROM_ENV = Boolean(process.env.NEXT_PUBLIC_GA_ID);
 const CANONICAL_HOST = new URL(siteUrl).host;
+const isCanonicalHost = () => window.location.hostname === CANONICAL_HOST;
+const isCanonicalHostOnServer = () => false;
+/** Nothing to subscribe to: the host does not change between renders. */
+const subscribeToNothing = () => () => {};
 
 /** Best effort: someone who declines afterwards should not keep Google's cookies. */
 function dropGaCookies(): void {
@@ -83,15 +87,16 @@ function dropGaCookies(): void {
 export function WebAnalytics() {
   const consent = useStoredConsent();
   /**
-   * Read after mount, not during render: the server has no `location`, and a
-   * value that differs between the two renders is a hydration mismatch. One
-   * extra render is free here — GA4 cannot load before the visitor accepts
-   * anything anyway.
+   * Read through `useSyncExternalStore` rather than an effect: the server has no
+   * `location`, so the snapshot differs between server and client and this is
+   * the hook built for exactly that. (An effect that setState'd would be a
+   * cascading render, and the lint rule is right to refuse it.)
    */
-  const [onCanonicalHost, setOnCanonicalHost] = React.useState(false);
-  React.useEffect(() => {
-    setOnCanonicalHost(window.location.hostname === CANONICAL_HOST);
-  }, []);
+  const onCanonicalHost = React.useSyncExternalStore(
+    subscribeToNothing,
+    isCanonicalHost,
+    isCanonicalHostOnServer,
+  );
 
   /*
    * Three conditions, and the middle one is the promise the privacy page makes:
