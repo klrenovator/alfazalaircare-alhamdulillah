@@ -18,11 +18,12 @@ import { siteConfig, siteUrl } from "@/lib/site";
  *   1. Vercel Web Analytics + Speed Insights — cookieless, on unless the
  *      visitor has switched analytics off (the strip is a notice with a real
  *      opt-out, not a wall);
- *   2. GA4 — only when NEXT_PUBLIC_GA_ID is set *and* the visitor has pressed
- *      Accept. It sets Google's own cookies, so it waits for an explicit yes
- *      while the cookieless layer does not have to. The property is optional on
- *      purpose: the site measures conversions without it, and the owner can
- *      paste an ID into Vercel later without a code change;
+ *   2. GA4 — once a measurement ID exists and the visitor has not said
+ *      Decline. It follows the same implied-consent rule as the cookieless
+ *      layer, which is what the consent strip and the privacy notice describe:
+ *      a notice with a real opt-out, not a wall. Decline stops it and deletes
+ *      Google's cookies. The property is optional on purpose: the site measures
+ *      conversions without it;
  *   3. a single delegated click listener that records calls, WhatsApp taps and
  *      guide clicks (see lib/analytics.ts).
  *
@@ -107,11 +108,13 @@ export function WebAnalytics() {
   );
 
   /*
-   * Three conditions, and the middle one is the promise the privacy page makes:
-   * no GA4 without an explicit Accept. The last one keeps preview deployments
-   * and laptops out of the production property.
+   * Three conditions. The middle one is the same rule the cookieless counters
+   * have always followed and the privacy notice now states plainly: measurement
+   * runs unless the visitor has said Decline, and Declining also deletes
+   * Google's cookies. The last condition keeps preview deployments and laptops
+   * out of the production property.
    */
-  const ga = Boolean(GA_ID) && consent === "granted" && (GA_ID_FROM_ENV || onCanonicalHost);
+  const ga = Boolean(GA_ID) && consent !== "denied" && (GA_ID_FROM_ENV || onCanonicalHost);
 
   React.useEffect(() => {
     if (!allowed()) return;

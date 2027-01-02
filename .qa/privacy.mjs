@@ -12,13 +12,20 @@
  *      (Vercel Analytics, Speed Insights, the conversion events, consent);
  *   2. it does not tell the visitor about Google Analytics and its `_ga`
  *      cookies — present or not, the notice must say which;
- *   3. the notice's on/off state disagrees with `NEXT_PUBLIC_GA_ID` in this
- *      build, so "we do not run Google Analytics" cannot survive the switch;
+ *   3. the notice's on/off state disagrees with the build — the measurement ID
+ *      may come from `NEXT_PUBLIC_GA_ID` or from `siteConfig.analytics` — so
+ *      "we do not run Google Analytics" cannot survive the switch;
  *   4. Google's script appears in server HTML, which would mean it loads before
- *      anyone has pressed Accept.
+ *      the visitor has had the chance to press Decline.
  *
  *   node .qa/privacy.mjs
  */
+import fs from "node:fs";
+import path from "node:path";
+
+const root = path.resolve(import.meta.dirname, "..");
+const read = (file) => fs.readFileSync(path.join(root, file), "utf8");
+
 const BASE = "http://127.0.0.1:3310";
 
 const PAGES = [
@@ -95,8 +102,12 @@ for (const page of PAGES.filter((p) => p.kind === "cookie")) {
   }
 }
 
-// 4. The notice's state must match the build.
-const expected = process.env.NEXT_PUBLIC_GA_ID ? "on" : "off";
+// 4. The notice's state must match the build. The measurement ID may come from
+//    the environment or from `siteConfig.analytics` (lib/site.ts); both count,
+//    or the notice would say "we do not run Google Analytics" on a site that
+//    plainly does.
+const GA_IN_CONFIG = /ga4MeasurementId:\s*"G-[A-Z0-9]+"/.test(read("lib/site.ts"));
+const expected = process.env.NEXT_PUBLIC_GA_ID || GA_IN_CONFIG ? "on" : "off";
 const seen = new Set();
 for (const page of PAGES.filter((p) => p.kind === "privacy")) {
   const body = html(page.path);
@@ -120,12 +131,12 @@ if (seen.size === 1 && !seen.has(expected)) {
 }
 
 // 5. Nothing from Google may appear in server HTML: the loader is client-side
-//    and waits for Accept, so a server-rendered gtag would be a consent breach.
+//    and stops on a Decline, so a server-rendered gtag would be a consent breach.
 for (const page of PAGES) {
   const body = html(page.path);
   for (const marker of ["googletagmanager.com", "gtag/js", "google-analytics.com"]) {
     if (body.includes(marker)) {
-      problems.push(`${page.path} server-renders ${marker} — GA4 must wait for an explicit Accept`);
+      problems.push(`${page.path} server-renders ${marker} — GA4 must stop on a Decline`);
     }
   }
 }
