@@ -16,10 +16,10 @@ import { href } from "@/lib/i18n/routes";
 /**
  * Small, non-blocking consent strip for cookieless analytics.
  *
- * No analytics event is sent while the choice is still "unset". If the visitor
- * keeps browsing, the choice is closed as accepted (implied consent) — the
- * strip is a notice with a real opt-out, not a wall. `openAnalyticsSettings()`
- * from the footer re-opens it.
+ * Implied consent: measurement runs unless the visitor presses Decline, and
+ * Decline stops both layers — the cookieless counters and Google Analytics —
+ * and deletes Google's cookies. The strip is a notice with a real opt-out, not a
+ * wall. `openAnalyticsSettings()` from the footer re-opens it.
  */
 export function ConsentBanner({ locale }: { locale: Locale }) {
   const [open, setOpen] = React.useState(false);

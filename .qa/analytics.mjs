@@ -10,9 +10,9 @@
  *      so nothing can bypass the sanitiser;
  *   2. no payload built for `track()` carries an identifying field, and the
  *      sanitiser is present with its e-mail and phone patterns;
- *   3. GA4 is only loaded when `NEXT_PUBLIC_GA_ID` is set *and* the visitor has
- *      pressed Accept — the privacy notice says exactly that, so the code has
- *      to mean it;
+ *   3. GA4 is loaded only when a measurement ID exists *and* the visitor has
+ *      not pressed Decline — the privacy notice says exactly that, so the code
+ *      has to mean it;
  *   4. the quote forms record both the accepted and the failed path, because a
  *      funnel with no bottom is not a funnel.
  *
@@ -85,13 +85,13 @@ if (!/readStoredConsent\(\)\s*===\s*"denied"/.test(analytics)) {
   problems.push("lib/analytics.ts no longer checks consent before sending");
 }
 
-// 5. GA4 must be conditional on the env var *and* on an explicit Accept.
+// 5. GA4 must be conditional on a measurement ID *and* must stop on a decline.
 const shell = read("components/analytics.tsx");
 if (!/process\.env\.NEXT_PUBLIC_GA_ID/.test(shell)) {
   problems.push("components/analytics.tsx does not read NEXT_PUBLIC_GA_ID");
 }
-if (!/const ga = Boolean\(GA_ID\) && consent === "granted"/.test(shell)) {
-  problems.push("GA4 is not gated on an explicit Accept — the privacy notice says it is");
+if (!/const ga = Boolean\(GA_ID\) && consent !== "denied"/.test(shell)) {
+  problems.push("GA4 no longer respects a Decline — the privacy notice promises it does");
 }
 if (!/\{ga \? \(/.test(shell)) {
   problems.push("GA4 script block is not behind the `ga` flag");

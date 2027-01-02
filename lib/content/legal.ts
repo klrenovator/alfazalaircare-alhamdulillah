@@ -18,52 +18,58 @@ import type { Locale } from "@/lib/i18n/config";
 import { siteConfig } from "@/lib/site";
 
 /**
- * GA4 is dormant unless the owner sets NEXT_PUBLIC_GA_ID, and the loader waits
- * for an explicit Accept either way. The notice therefore follows the build: it
- * can describe a site that is live, but never one that is not. The next
- * `npm run build` after the env var changes rewrites these sentences with it.
+ * GA4 is on when either the environment variable is set or `siteConfig.analytics`
+ * carries a measurement ID — the ID moved into config on 31 Dec 2026 so a
+ * deployment cannot lose it, and this flag had to move with it or the notice
+ * would keep saying "we do not run Google Analytics" forever.
+ *
+ * The policy described below is implied consent, the same rule the cookieless
+ * Vercel counters already follow: the strip tells the visitor it is on, and
+ * Decline stops it and deletes Google's cookies.
  */
-const GA_ENABLED = Boolean(process.env.NEXT_PUBLIC_GA_ID);
+const GA_ENABLED = Boolean(
+  process.env.NEXT_PUBLIC_GA_ID || siteConfig.analytics.ga4MeasurementId,
+);
 
 const GA_POLICY: Record<Locale, { privacy: string; cookie: string }> = GA_ENABLED
   ? {
       en: {
         privacy:
-          "Google Analytics is switched on for this site, and it loads only after you press Accept on the consent strip. It sets Google's own _ga cookies, is configured with IP anonymisation, and uses no advertising or cross-site tracking features.",
+          "Google Analytics is switched on for this site. It follows the same implied-consent rule as our cookieless counters: the strip tells you it is on, and pressing Decline stops it and deletes its cookies. It sets Google's own _ga cookies, is configured with IP anonymisation, and uses no advertising or cross-site tracking features.",
         cookie:
-          "Analytics cookies, once you accept: Google Analytics sets its _ga and _ga_<property> cookies, which stay for up to two years. Switching analytics off deletes them.",
+          "Analytics cookies: Google Analytics sets its _ga and _ga_<property> cookies, which stay for up to two years. Pressing Decline on the strip, or switching analytics off from the footer, stops it and deletes them.",
       },
       ms: {
         privacy:
-          "Google Analytics diaktifkan untuk laman ini, dan ia hanya dimuatkan selepas anda menekan Terima pada jalur persetujuan. Ia menetapkan kuki _ga milik Google sendiri, ditetapkan dengan penyamaran IP, dan tidak menggunakan ciri pengiklanan atau penjejakan merentas laman.",
+          "Google Analytics diaktifkan untuk laman ini. Ia mengikut peraturan persetujuan tersirat yang sama seperti pembilang tanpa kuki kami: jalur itu memberitahu anda ia aktif, dan menekan Tolak akan menghentikannya serta memadamkan kukinya. Ia menetapkan kuki _ga milik Google sendiri, ditetapkan dengan penyamaran IP, dan tidak menggunakan ciri pengiklanan atau penjejakan merentas laman.",
         cookie:
-          "Kuki analitik, selepas anda menerima: Google Analytics menetapkan kuki _ga dan _ga_<sifat> miliknya, yang kekal sehingga dua tahun. Mematikan analitik akan memadamkannya.",
+          "Kuki analitik: Google Analytics menetapkan kuki _ga dan _ga_<sifat> miliknya, yang kekal sehingga dua tahun. Menekan Tolak pada jalur itu, atau mematikan analitik dari pengaki, akan menghentikannya dan memadamkannya.",
       },
       zh: {
         privacy:
-          "本站已启用 Google Analytics，且只有在您于同意提示条按下「接受」后才会加载。它设置 Google 自己的 _ga Cookie，已配置 IP 匿名化，且不使用广告或跨站追踪功能。",
+          "本站已启用 Google Analytics。它与我们的无 Cookie 统计采用同样的「默示同意」方式：提示条会告知您它已开启，按「拒绝」即会停止并删除其 Cookie。它设置 Google 自己的 _ga Cookie，已配置 IP 匿名化，且不使用广告或跨站追踪功能。",
         cookie:
-          "您接受后才会出现的分析 Cookie：Google Analytics 会设置 _ga 与 _ga_<资源编号> Cookie，最长保留两年。关闭分析时会被删除。",
+          "分析 Cookie：Google Analytics 会设置 _ga 与 _ga_<资源编号> Cookie，最长保留两年。在提示条按「拒绝」，或从页脚关闭分析，都会停止并删除它们。",
       },
     }
   : {
       en: {
         privacy:
-          "We do not run Google Analytics today. The site is built so it can be switched on later without a code change, and if that happens this notice already covers it: GA4 loads only after you press Accept, sets Google's own _ga cookies, and uses IP anonymisation with no advertising or cross-site tracking features.",
+          "We do not run Google Analytics today. The site is built so it can be switched on later without a code change, and if that happens this notice already covers it: GA4 would follow the same implied-consent rule as our cookieless counters — the strip tells you, Decline stops it — and it sets Google's own _ga cookies, with IP anonymisation and no advertising or cross-site tracking features.",
         cookie:
-          "Analytics cookies are only used if Google Analytics is switched on — and then only after you press Accept. It would set its _ga and _ga_<property> cookies for up to two years; switching analytics off deletes them.",
+          "Analytics cookies are only used if Google Analytics is switched on, and only until you press Decline. It would set its _ga and _ga_<property> cookies for up to two years; declining, or switching analytics off from the footer, deletes them.",
       },
       ms: {
         privacy:
-          "Kami tidak menjalankan Google Analytics pada masa ini. Laman dibina supaya ia boleh diaktifkan kemudian tanpa mengubah kod, dan jika itu berlaku notis ini sudah merangkuminya: GA4 dimuatkan hanya selepas anda menekan Terima, menetapkan kuki _ga milik Google sendiri, dan menggunakan penyamaran IP tanpa ciri pengiklanan atau penjejakan merentas laman.",
+          "Kami tidak menjalankan Google Analytics pada masa ini. Laman dibina supaya ia boleh diaktifkan kemudian tanpa mengubah kod, dan jika itu berlaku notis ini sudah merangkuminya: GA4 akan mengikut peraturan persetujuan tersirat yang sama seperti pembilang tanpa kuki kami — jalur memberitahu anda, Tolak menghentikannya — dan ia menetapkan kuki _ga milik Google sendiri, dengan penyamaran IP tanpa ciri pengiklanan atau penjejakan merentas laman.",
         cookie:
-          "Kuki analitik hanya digunakan jika Google Analytics diaktifkan — dan hanya selepas anda menekan Terima. Ia akan menetapkan kuki _ga dan _ga_<sifat> sehingga dua tahun; mematikan analitik akan memadamkannya.",
+          "Kuki analitik hanya digunakan jika Google Analytics diaktifkan, dan hanya sehingga anda menekan Tolak. Ia akan menetapkan kuki _ga dan _ga_<sifat> sehingga dua tahun; menolak, atau mematikan analitik dari pengaki, akan memadamkannya.",
       },
       zh: {
         privacy:
-          "我们目前没有启用 Google Analytics。网站架构允许日后无需更改代码即可启用；一旦启用，本声明已经涵盖：GA4 只在您按下「接受」后加载，设置 Google 自己的 _ga Cookie，并使用 IP 匿名化，不启用广告或跨站追踪功能。",
+          "我们目前没有启用 Google Analytics。网站架构允许日后无需更改代码即可启用；一旦启用，本声明已经涵盖：GA4 将采用与无 Cookie 统计相同的「默示同意」方式 —— 提示条会告知您，按「拒绝」即会停止 —— 并设置 Google 自己的 _ga Cookie，使用 IP 匿名化，不启用广告或跨站追踪功能。",
         cookie:
-          "只有在启用 Google Analytics 且您按下「接受」后，才会使用分析 Cookie。它会设置 _ga 与 _ga_<资源编号> Cookie，最长保留两年；关闭分析即会删除。",
+          "只有在启用 Google Analytics 时才会使用分析 Cookie，且在您按下「拒绝」后即停止。它会设置 _ga 与 _ga_<资源编号> Cookie，最长保留两年；按下「拒绝」或从页脚关闭分析，都会删除。",
       },
     };
 
