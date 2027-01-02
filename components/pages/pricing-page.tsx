@@ -1,6 +1,8 @@
 import Link from "next/link";
 import { ArrowRight, Check, Info, ShieldCheck } from "lucide-react";
 import { PageHeader } from "@/components/page-header";
+import { PriceGlance } from "@/components/pricing/price-glance";
+import { ItemPriceTable, UnitPriceTable } from "@/components/pricing/price-table";
 import { JsonLd } from "@/components/json-ld";
 import { HomeCta } from "@/components/sections/home-cta";
 import { SeeAlso } from "@/components/seo/see-also";
@@ -28,7 +30,6 @@ import {
   unitGroups,
   unitTypeLabels,
   type PriceRow,
-  type UnitType,
 } from "@/lib/pricing";
 
 const copy = {
@@ -44,6 +45,13 @@ const copy = {
     colPrice: "Price",
     colBasis: "Basis",
     perUnitNote: "Prices are per unit, for one visit.",
+    glanceTitle: "Starting prices",
+    glanceNote: "Every figure is the published rate for the smallest machine in that service — the table below carries the rest.",
+    glancePerUnit: "per unit · 1.0–1.5 HP",
+    glancePerPsi: "per PSI used · R22 to R410A",
+    glanceGasLabel: "Gas top-up",
+    glanceDiagLabel: "Diagnosis",
+    glancePerJob: "per job",
     overhaulTitle: "How a chemical overhaul is built",
     overhaulBody:
       "An overhaul is three jobs on the same machine: the unit comes off the wall, the coil is chemically cleaned front and back, and the unit goes back on and is tested. The figure below is the approved package price for that combination — you are not charged the three lines separately on top of it.",
@@ -109,6 +117,13 @@ const copy = {
     colPrice: "Harga",
     colBasis: "Asas",
     perUnitNote: "Harga adalah seunit, untuk satu lawatan.",
+    glanceTitle: "Harga permulaan",
+    glanceNote: "Setiap angka ialah kadar rasmi untuk mesin terkecil dalam perkhidmatan itu — jadual di bawah membawa selebihnya.",
+    glancePerUnit: "seunit · 1.0–1.5 HP",
+    glancePerPsi: "setiap PSI digunakan · R22 hingga R410A",
+    glanceGasLabel: "Tambah gas",
+    glanceDiagLabel: "Pemeriksaan",
+    glancePerJob: "setiap kerja",
     overhaulTitle: "Bagaimana overhaul kimia dibina",
     overhaulBody:
       "Overhaul ialah tiga kerja pada mesin yang sama: unit ditanggalkan, gegelung dicuci secara kimia di depan dan belakang, kemudian dipasang semula dan diuji. Angka di bawah ialah harga pakej yang diluluskan untuk gabungan itu — anda tidak dicaj tiga baris itu secara berasingan di atasnya.",
@@ -174,6 +189,13 @@ const copy = {
     colPrice: "价格",
     colBasis: "计费方式",
     perUnitNote: "价格为每台、单次上门的费用。",
+    glanceTitle: "起价",
+    glanceNote: "每个数字都是该项服务里最小机型的公开价格 —— 其余的在下方表格。",
+    glancePerUnit: "每台 · 1.0–1.5 HP",
+    glancePerPsi: "每使用 1 PSI · R22 至 R410A",
+    glanceGasLabel: "冷媒加注",
+    glanceDiagLabel: "故障检测",
+    glancePerJob: "每次上门",
     overhaulTitle: "化学大修是怎么组成的",
     overhaulBody:
       "大修是同一台机器的三项工作：拆下机器、以化学方式清洗盘管正反面、再装回并测试。下方是该组合的核准套餐价 —— 不会在这之上再逐项加收三条费用。",
@@ -252,19 +274,6 @@ const routeFor: Record<string, Parameters<typeof href>[1]> = {
   Dismantling: "installation",
 };
 
-function PriceCell({ row, locale }: { row: PriceRow; locale: Locale }) {
-  const approved = hasApprovedPrice(row);
-  return (
-    <td
-      className={`whitespace-nowrap px-4 py-2.5 text-right text-[13px] sm:px-5 ${
-        approved ? "font-display font-bold text-ink-950" : "italic text-ink-500"
-      }`}
-    >
-      {approved ? priceText(row, locale) : CONTACT_FOR_QUOTATION[locale]}
-    </td>
-  );
-}
-
 function UnitTable({
   category,
   locale,
@@ -278,65 +287,12 @@ function UnitTable({
   if (!groups.length) return null;
 
   return (
-    <div className="overflow-hidden rounded-2xl border border-border bg-white shadow-soft">
-      <table className="w-full border-collapse text-left">
-        <caption className="sr-only">{categoryLabels[category][locale]}</caption>
-        <thead>
-          <tr className="bg-ink-950 text-white">
-            <th scope="col" className="px-4 py-3 text-[12.5px] font-semibold sm:px-5">
-              {c.colUnit}
-            </th>
-            <th scope="col" className="px-4 py-3 text-[12.5px] font-semibold sm:px-5">
-              {c.colCapacity}
-            </th>
-            <th scope="col" className="px-4 py-3 text-right text-[12.5px] font-semibold sm:px-5">
-              {c.colPrice}
-            </th>
-          </tr>
-        </thead>
-        <tbody>
-          {groups.map((group) => (
-            <GroupRows key={group.unitType} unitType={group.unitType} rows={group.rows} locale={locale} />
-          ))}
-        </tbody>
-      </table>
-    </div>
-  );
-}
-
-function GroupRows({
-  unitType,
-  rows,
-  locale,
-}: {
-  unitType: UnitType;
-  rows: PriceRow[];
-  locale: Locale;
-}) {
-  return (
-    <>
-      <tr className="border-t border-border bg-brand-50/60">
-        <th
-          scope="colgroup"
-          colSpan={3}
-          className="px-4 py-2 text-left text-[11.5px] font-bold uppercase tracking-wide text-brand-800 sm:px-5"
-        >
-          {unitTypeLabels[unitType][locale]}
-        </th>
-      </tr>
-      {rows.map((row) => (
-        <tr key={`${row.service}-${row.hp}`} className="border-t border-border/70">
-          <th
-            scope="row"
-            colSpan={2}
-            className="px-4 py-2.5 text-[12.5px] font-medium text-ink-700 sm:px-5"
-          >
-            {row.hp} HP
-          </th>
-          <PriceCell row={row} locale={locale} />
-        </tr>
-      ))}
-    </>
+    <UnitPriceTable
+      groups={groups}
+      locale={locale}
+      caption={categoryLabels[category][locale]}
+      labels={{ unit: c.colUnit, capacity: c.colCapacity, price: c.colPrice }}
+    />
   );
 }
 
@@ -353,37 +309,12 @@ function ItemTable({
   if (!rows.length) return null;
 
   return (
-    <div className="overflow-hidden rounded-2xl border border-border bg-white shadow-soft">
-      <table className="w-full border-collapse text-left">
-        <caption className="sr-only">{categoryLabels[category][locale]}</caption>
-        <thead>
-          <tr className="bg-ink-950 text-white">
-            <th scope="col" className="px-4 py-3 text-[12.5px] font-semibold sm:px-5">
-              {c.colItem}
-            </th>
-            <th scope="col" className="hidden px-4 py-3 text-[12.5px] font-semibold sm:table-cell sm:px-5">
-              {c.colBasis}
-            </th>
-            <th scope="col" className="px-4 py-3 text-right text-[12.5px] font-semibold sm:px-5">
-              {c.colPrice}
-            </th>
-          </tr>
-        </thead>
-        <tbody>
-          {rows.map((row) => (
-            <tr key={`${row.category}-${row.service}-${row.specification}`} className="border-t border-border first:border-t-0">
-              <th scope="row" className="px-4 py-2.5 text-[12.5px] font-medium text-ink-700 sm:px-5">
-                {row.service}
-              </th>
-              <td className="hidden px-4 py-2.5 text-[12px] text-ink-500 sm:table-cell sm:px-5">
-                {row.unit}
-              </td>
-              <PriceCell row={row} locale={locale} />
-            </tr>
-          ))}
-        </tbody>
-      </table>
-    </div>
+    <ItemPriceTable
+      rows={rows}
+      locale={locale}
+      caption={categoryLabels[category][locale]}
+      labels={{ item: c.colItem, basis: c.colBasis, price: c.colPrice }}
+    />
   );
 }
 
@@ -426,6 +357,64 @@ const bulkCallout = {
 export function PricingPage({ locale }: { locale: Locale }) {
   const t = dictionaries[locale];
   const c = copy[locale];
+  /** A figure, or the quotation line — the header strip never shows a blank. */
+  const figure = (row: PriceRow | null) =>
+    row && hasApprovedPrice(row) ? priceText(row, locale) : CONTACT_FOR_QUOTATION[locale];
+
+  /**
+   * The six starting figures, straight from `headline` in lib/pricing. Each card
+   * jumps to the table it was read from, so the number is never more than one
+   * tap away from the row that explains it.
+   */
+  // Gas is sold per PSI, and the three refrigerants differ (2.50 to 3.00), so
+  // the card states the range rather than one refrigerant's rate.
+  const psiRows = rowsInCategory("Gas & Troubleshooting").filter(
+    (row) => /psi/i.test(row.unit) && hasApprovedPrice(row),
+  );
+  const gasFigure = psiRows.length
+    ? `RM ${Math.min(...psiRows.map((row) => row.priceFrom)).toFixed(2)}–${Math.max(
+        ...psiRows.map((row) => row.priceTo ?? row.priceFrom),
+      ).toFixed(2)}`
+    : figure(headline.gasTopUp);
+
+  const glanceItems = [
+    {
+      label: categoryLabels["Normal Servicing"][locale],
+      price: figure(headline.servicing),
+      note: c.glancePerUnit,
+      href: "#normal-servicing",
+    },
+    {
+      label: categoryLabels["Chemical Wash"][locale],
+      price: figure(headline.chemicalWash),
+      note: c.glancePerUnit,
+      href: "#chemical-wash",
+    },
+    {
+      label: categoryLabels["Chemical Overhaul"][locale],
+      price: figure(headline.chemicalOverhaul),
+      note: c.glancePerUnit,
+      href: "#chemical-overhaul",
+    },
+    {
+      label: categoryLabels["New Installation"][locale],
+      price: figure(headline.installation),
+      note: c.glancePerUnit,
+      href: "#new-installation",
+    },
+    {
+      label: c.glanceGasLabel,
+      price: gasFigure,
+      note: c.glancePerPsi,
+      href: "#gas-troubleshooting",
+    },
+    {
+      label: c.glanceDiagLabel,
+      price: figure(headline.troubleshooting),
+      note: c.glancePerJob,
+      href: "#gas-troubleshooting",
+    },
+  ];
 
   // The price questions, in long form. These four posts are where the "why is
   // it this much" answers actually live, so the table does not have to carry
@@ -494,7 +483,36 @@ export function PricingPage({ locale }: { locale: Locale }) {
 
       <section className="bg-white py-12 sm:py-14 lg:py-16">
         <div className="container-page space-y-12">
-          <p className="max-w-3xl text-[13px] leading-relaxed text-ink-600">{c.perUnitNote}</p>
+          {/* Prices first: six figures, then the argument. */}
+          <div>
+            <h2 className="font-display text-lg font-extrabold tracking-tight text-ink-950 sm:text-xl">
+              {c.glanceTitle}
+            </h2>
+            <PriceGlance items={glanceItems} className="mt-4" />
+            <p className="mt-3 max-w-3xl text-[12.5px] leading-relaxed text-ink-500">
+              {c.glanceNote} {c.perUnitNote}
+            </p>
+          </div>
+
+          {unitCategories.map((category) => (
+            <div key={category} id={category.toLowerCase().replace(/\s+/g, "-")}>
+              <h2 className="font-display text-xl font-extrabold tracking-tight text-ink-950 sm:text-2xl">
+                {routeFor[category] ? (
+                  <Link
+                    href={href(locale, routeFor[category])}
+                    className="underline-offset-4 hover:text-brand-700 hover:underline"
+                  >
+                    {categoryLabels[category][locale]}
+                  </Link>
+                ) : (
+                  categoryLabels[category][locale]
+                )}
+              </h2>
+              <div className="mt-4">
+                <UnitTable category={category} locale={locale} c={c} />
+              </div>
+            </div>
+          ))}
 
           <div className="rounded-2xl border border-brand-200 bg-brand-50/60 p-5 sm:p-6">
             <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
@@ -535,26 +553,6 @@ export function PricingPage({ locale }: { locale: Locale }) {
               </Link>
             </div>
           </div>
-
-          {unitCategories.map((category) => (
-            <div key={category} id={category.toLowerCase().replace(/\s+/g, "-")}>
-              <h2 className="font-display text-xl font-extrabold tracking-tight text-ink-950 sm:text-2xl">
-                {routeFor[category] ? (
-                  <Link
-                    href={href(locale, routeFor[category])}
-                    className="underline-offset-4 hover:text-brand-700 hover:underline"
-                  >
-                    {categoryLabels[category][locale]}
-                  </Link>
-                ) : (
-                  categoryLabels[category][locale]
-                )}
-              </h2>
-              <div className="mt-4">
-                <UnitTable category={category} locale={locale} c={c} />
-              </div>
-            </div>
-          ))}
 
           {/* Installation inclusions */}
           <div className="rounded-2xl border border-brand-200 bg-brand-50/50 p-5 sm:p-6">
