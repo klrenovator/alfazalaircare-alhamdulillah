@@ -1,3 +1,4 @@
+import { Fragment } from "react";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import type { Locale } from "@/lib/i18n/config";
@@ -19,6 +20,7 @@ const copy = {
   en: {
     title: "What a visit costs in this area",
     body: "The same published rates apply across the Klang Valley — there is no surcharge for a particular neighbourhood. Figures below are per unit, before any work is agreed.",
+    capacity: "Capacity",
     service: "Normal service",
     wash: "Chemical wash",
     wall: "Wall-mounted",
@@ -29,6 +31,7 @@ const copy = {
   ms: {
     title: "Kos lawatan di kawasan ini",
     body: "Kadar yang diterbitkan sama di seluruh Lembah Klang — tiada caj tambahan untuk kawasan tertentu. Angka di bawah ialah seunit, sebelum apa-apa kerja dipersetujui.",
+    capacity: "Kapasiti",
     service: "Servis biasa",
     wash: "Cuci kimia",
     wall: "Unit dinding",
@@ -39,6 +42,7 @@ const copy = {
   zh: {
     title: "本区上门的价格",
     body: "整个巴生谷适用同一份已公布价格 —— 不会因为某个社区而加价。下列数字为每台价格，是在确认工程之前。",
+    capacity: "匹数",
     service: "常规保养",
     wash: "化学清洗",
     wall: "壁挂式",
@@ -80,58 +84,58 @@ export function AreaPriceBlock({ locale }: { locale: Locale }) {
         {c.body}
       </p>
 
-      <div className="mt-5 overflow-x-auto">
-        <table className="w-full min-w-[26rem] border-collapse text-left text-[13px]">
+      <div className="mt-5 overflow-x-auto rounded-2xl border border-border bg-white">
+        <table className="w-full min-w-[26rem] border-collapse text-left">
           <thead>
-            <tr className="text-[11.5px] uppercase tracking-wide text-ink-500">
-              <th scope="col" className="pb-2 pr-3 font-medium">
-                &nbsp;
+            <tr className="bg-brand-700 text-white">
+              <th scope="col" className="px-4 py-2.5 text-[11.5px] font-semibold">
+                {c.capacity}
               </th>
-              <th scope="col" className="pb-2 pr-3 font-medium">
+              <th scope="col" className="px-4 py-2.5 text-right text-[11.5px] font-semibold">
                 {c.service}
               </th>
-              <th scope="col" className="pb-2 font-medium">
+              <th scope="col" className="px-4 py-2.5 text-right text-[11.5px] font-semibold">
                 {c.wash}
               </th>
             </tr>
           </thead>
           <tbody>
             {systems.map((system) => (
-              <tr key={system.key} className="border-t border-border/70">
-                <th
-                  scope="row"
-                  className="py-2 pr-3 text-left font-semibold text-ink-900"
-                >
-                  <Link
-                    href={href(locale, system.page)}
-                    className="hover:text-brand-700"
+              <Fragment key={system.key}>
+                <tr className="border-t border-border bg-brand-50">
+                  <th
+                    scope="rowgroup"
+                    colSpan={3}
+                    className="px-4 py-2 text-left text-[12.5px] font-bold text-brand-800"
                   >
-                    {c[system.labelKey]}
-                  </Link>
-                </th>
-                <td className="py-2 pr-3 tabular-nums text-ink-700">
-                  {hpBands[system.key]
-                    .map((band) =>
-                      figure(
-                        system.key,
-                        "Normal Servicing",
-                        band.label.replace(" HP", ""),
-                      ),
-                    )
-                    .join(" · ")}
-                </td>
-                <td className="py-2 text-ink-700">
-                  {hpBands[system.key]
-                    .map((band) =>
-                      figure(
-                        system.key,
-                        "Chemical Wash",
-                        band.label.replace(" HP", ""),
-                      ),
-                    )
-                    .join(" · ")}
-                </td>
-              </tr>
+                    <Link href={href(locale, system.page)} className="hover:underline">
+                      {c[system.labelKey]}
+                    </Link>
+                  </th>
+                </tr>
+                {hpBands[system.key].map((band) => {
+                  const hp = band.label.replace(" HP", "");
+                  return (
+                    <tr
+                      key={band.label}
+                      className="border-t border-border/60 transition hover:bg-brand-50/40"
+                    >
+                      <th
+                        scope="row"
+                        className="px-4 py-2 text-left text-[12.5px] font-medium tabular-nums text-ink-700"
+                      >
+                        {band.label}
+                      </th>
+                      <td className="px-4 py-2 text-right font-display text-[13px] font-bold tabular-nums text-brand-800">
+                        {figure(system.key, "Normal Servicing", hp)}
+                      </td>
+                      <td className="px-4 py-2 text-right font-display text-[13px] font-bold tabular-nums text-brand-800">
+                        {figure(system.key, "Chemical Wash", hp)}
+                      </td>
+                    </tr>
+                  );
+                })}
+              </Fragment>
             ))}
           </tbody>
         </table>

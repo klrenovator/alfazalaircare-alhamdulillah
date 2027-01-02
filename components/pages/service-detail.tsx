@@ -11,6 +11,7 @@ import {
   X,
 } from "lucide-react";
 import { PageHeader } from "@/components/page-header";
+import { ItemPriceTable, UnitPriceTable } from "@/components/pricing/price-table";
 import { FaqList } from "@/components/faq-list";
 import { Illustration, serviceImageAlt, serviceImages } from "@/components/media/illustration";
 import { HomeCta } from "@/components/sections/home-cta";
@@ -27,7 +28,6 @@ import { problems, services } from "@/lib/content";
 import {
   CONTACT_FOR_QUOTATION,
   categoryLabels,
-  hasApprovedPrice,
   priceText,
   relocationQuotes,
   ringgit,
@@ -362,6 +362,42 @@ export function ServiceDetailPage({
       <section className="bg-white py-12 sm:py-14 lg:py-16">
         <div className="container-page grid gap-10 lg:grid-cols-[1fr_20rem] lg:gap-14">
           <div className="min-w-0">
+            {/* Prices first — before the prose, so the figure is not buried. */}
+            {priceCategory && (unitPriceGroups.length > 0 || itemPriceRows.length > 0) ? (
+              <div className="mb-8">
+                <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
+                  <h2 className="font-display text-xl font-bold text-ink-950">{p.title}</h2>
+                  <Link
+                    href={href(locale, "pricing")}
+                    className="inline-flex items-center gap-1 text-[12.5px] font-semibold text-brand-700 hover:underline"
+                  >
+                    {p.seeAll}
+                    <ArrowRight aria-hidden className="size-3" />
+                  </Link>
+                </div>
+                <p className="mt-1.5 max-w-2xl text-[13px] leading-relaxed text-ink-600">{p.body}</p>
+                <div className="mt-4 space-y-4">
+                  {unitPriceGroups.length > 0 ? (
+                    <UnitPriceTable
+                      groups={unitPriceGroups}
+                      locale={locale}
+                      caption={categoryLabels[priceCategory][locale]}
+                      labels={{ unit: p.unit, capacity: p.capacity, price: p.price }}
+                    />
+                  ) : null}
+                  {itemPriceRows.length > 0 ? (
+                    <ItemPriceTable
+                      rows={itemPriceRows}
+                      locale={locale}
+                      caption={categoryLabels[priceCategory][locale]}
+                      labels={{ item: p.item, basis: p.basis, price: p.price }}
+                    />
+                  ) : null}
+                </div>
+                <p className="mt-2.5 text-[11.5px] text-ink-500">{p.pendingNote}</p>
+              </div>
+            ) : null}
+
             {/* Hero illustration for this service — illustrative, not documentary. */}
             <Illustration
               src={serviceImages[service.route] ?? serviceImages.servicing}
@@ -432,74 +468,6 @@ export function ServiceDetailPage({
               </ol>
             </div>
 
-            {/* Prices for this service — straight from the master list */}
-            {priceCategory && (unitPriceGroups.length > 0 || itemPriceRows.length > 0) ? (
-              <div className="mt-9">
-                <h2 className="font-display text-xl font-bold text-ink-950">{p.title}</h2>
-                <p className="mt-1.5 text-[13px] leading-relaxed text-ink-600">{p.body}</p>
-                <div className="mt-4 overflow-hidden rounded-2xl border border-border bg-white shadow-soft">
-                  <table className="w-full border-collapse text-left">
-                    <caption className="sr-only">{categoryLabels[priceCategory][locale]}</caption>
-                    <thead>
-                      <tr className="bg-ink-950 text-white">
-                        <th scope="col" className="px-4 py-2.5 text-[12px] font-semibold">
-                          {unitPriceGroups.length > 0 ? p.unit : p.item}
-                        </th>
-                        <th scope="col" className="px-4 py-2.5 text-[12px] font-semibold">
-                          {unitPriceGroups.length > 0 ? p.capacity : p.basis}
-                        </th>
-                        <th scope="col" className="px-4 py-2.5 text-right text-[12px] font-semibold">
-                          {p.price}
-                        </th>
-                      </tr>
-                    </thead>
-                    <tbody>
-                      {unitPriceGroups.map((group) => (
-                        <tr key={group.unitType} className="border-t border-border">
-                          <th scope="row" className="px-4 py-2 text-[12.5px] font-medium text-ink-700">
-                            {unitTypeLabels[group.unitType][locale]}
-                          </th>
-                          <td className="px-4 py-2 text-[12px] text-ink-600">
-                            {group.rows.map((row) => row.hp).join(" · ")} HP
-                          </td>
-                          <td className="px-4 py-2 text-right font-display text-[12.5px] font-bold text-ink-950">
-                            {group.rows.map((row) => priceText(row, locale)).join(" · ")}
-                          </td>
-                        </tr>
-                      ))}
-                      {itemPriceRows.map((row) => (
-                        <tr key={row.service} className="border-t border-border">
-                          <th scope="row" className="px-4 py-2 text-[12.5px] font-medium text-ink-700">
-                            {row.service}
-                          </th>
-                          <td className="px-4 py-2 text-[12px] text-ink-500">{row.unit}</td>
-                          <td
-                            className={`px-4 py-2 text-right text-[12.5px] ${
-                              hasApprovedPrice(row)
-                                ? "font-display font-bold text-ink-950"
-                                : "italic text-ink-500"
-                            }`}
-                          >
-                            {hasApprovedPrice(row) ? priceText(row, locale) : CONTACT_FOR_QUOTATION[locale]}
-                          </td>
-                        </tr>
-                      ))}
-                    </tbody>
-                  </table>
-                </div>
-                <div className="mt-2.5 flex flex-wrap items-center gap-x-3 gap-y-1">
-                  <Link
-                    href={href(locale, "pricing")}
-                    className="inline-flex items-center gap-1 text-[12.5px] font-semibold text-brand-700 hover:underline"
-                  >
-                    {p.seeAll}
-                    <ArrowRight aria-hidden className="size-3" />
-                  </Link>
-                  <span className="text-[11.5px] text-ink-500">{p.pendingNote}</span>
-                </div>
-              </div>
-            ) : null}
-
             {/* Relocation — the same components, for a customer moving a unit */}
             {service.route === "installation" ? (
               <div className="mt-9">
@@ -508,7 +476,7 @@ export function ServiceDetailPage({
                 <div className="mt-4 overflow-x-auto rounded-2xl border border-border bg-white shadow-soft">
                   <table className="w-full border-collapse text-left">
                     <thead>
-                      <tr className="bg-ink-950 text-white">
+                      <tr className="bg-brand-700 text-white">
                         <th scope="col" className="px-4 py-2.5 text-[12px] font-semibold">{p.unit}</th>
                         <th scope="col" className="px-4 py-2.5 text-[12px] font-semibold">{p.capacity}</th>
                         <th scope="col" className="px-4 py-2.5 text-right text-[12px] font-semibold">{p.moveDismantle}</th>
